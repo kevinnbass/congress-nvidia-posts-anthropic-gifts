@@ -71,6 +71,8 @@ INPUTS = {
                               "Final two-round harvest topic export with the fields used by selection and analysis."),
     "posts/window2/posts_all.tsv": ("All second-window post identities, selectively retained text and original field hashes.",
                                   "Final two-round harvest all-post export. The same text selection and hashing rule as the first window is applied."),
+    "posts/window2/author_quote_text.tsv": ("Collected text of the author-related quote whose text was omitted from the all-posts export.",
+                                          "Final hearing-week harvest. The exact UTF-8 text is checked against the original-text hash in the all-posts export."),
     "posts/window2/batch_e_topic_order.tsv": ("Identity and ordering of topic rows in the earlier second-window snapshot.",
                                             "First collection round. The selection tool takes the full post fields for these identities from the final export."),
     "posts/window2/walks.tsv": ("One paired-pass outcome and latest stops per account-register row.",
@@ -175,6 +177,12 @@ def describe(path):
         return "Frozen analysis report including the exploratory results and limits.", "The statistical analysis report, with portable rerun commands."
     elif path.name == "third_reader.tsv":
         return "Binary criticism vote counts for the third-read sensitivity.", "Derived from all three code files in the release. The primary analysis remains A/B."
+    elif path == EXPECTED / "author_posts_in_collection.tsv":
+        return ("Collected posts that quote or repost the study author's posts, with the recorded post text and each reader's codes where available.",
+                "The all-posts exports, supplemental quote text and three blind selections. The outcome flag tests removing each post on its own in all primary analyses.")
+    elif path == EXPECTED / "author_posts_sensitivity.tsv":
+        return ("Number of changed contingency cells in the headline table and post tallies before and after setting aside all listed posts.",
+                "One row per primary analysis. Collected posts count the full exports. Other tallies use the analysis cohort. Changes subtract the original count from the count after setting aside the posts.")
     elif path == EXPECTED / "analysis_extra/subject_by_source.tsv":
         return ("Consensus subject-posting comparison for every source in the mirror card, with four member counts, the odds ratio, its Woolf interval and two-sided Fisher p.",
                 "[The subject-posting script](src/analysis/subject_by_source.py) uses the rebuilt member table and is run by [the reproducer](reproduce.py).")
@@ -256,6 +264,10 @@ The per-member control and fundraising totals are the inputs to the offline mode
                 sections.append("Columns " + ", ".join(f"`{field}`" for field in fields) + ".\n\n")
             else:
                 sections.append("Free text.\n\n")
+    script = ROOT / "src/analysis/author_posts_in_collection.py"
+    rel = script.relative_to(ROOT).as_posix()
+    sections.append(f"## Disclosure script\n\n### [{rel}]({rel})\n\n"
+                    f"Rebuilds the two disclosure tables. SHA-256 `{hash_file(script)}`\n")
     return "".join(sections).rstrip() + "\n"
 
 

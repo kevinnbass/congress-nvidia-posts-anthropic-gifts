@@ -622,6 +622,14 @@ SHA-256 `837985bfbc4651c631288e69fb847c74b43fbc03bc65de07786a73d47070eb4e`
 
 Columns `bioguide`, `name`, `handles_in_register`, `handles_finished_both_passes`, `official_handle_finished`, `every_handle_finished`, `posts_exported`, `posts_on_topic`.
 
+### [data/posts/window2/author_quote_text.tsv](data/posts/window2/author_quote_text.tsv)
+
+Collected text of the author-related quote whose text was omitted from the all-posts export. Final hearing-week harvest. The exact UTF-8 text is checked against the original-text hash in the all-posts export.
+
+SHA-256 `bc13ec839c893453ed6295772bdb05c318d9f79d6dd78deda8ae085c2ed808b7`
+
+Columns `bioguide`, `handle`, `url`, `date`, `is_repost`, `text`.
+
 ### [data/posts/window2/batch_e_topic_order.tsv](data/posts/window2/batch_e_topic_order.tsv)
 
 Identity and ordering of topic rows in the earlier second-window snapshot. First collection round. The selection tool takes the full post fields for these identities from the final export.
@@ -1200,6 +1208,22 @@ SHA-256 `eb640efb2441f6e9cb14769018a2a1cc81e5b21c7ef09a10f47b20e5fcd1508f`
 
 Columns `coding`, `n`, `definition`, `bioguide`, `member_key`, `name`, `party`, `chamber`, `state`, `house_china`, `senate_banking`, `house_foreign_affairs`, `house_intelligence`, `committee_leader`, `about`, `names_huang`, `critical`, `hostile`, `critical_hostile`, `own_critical_hostile`, `supportive`, `neutral`, `max_intensity`, `sum_intensity`, `admin_critical`, `hn_and_admin_critical`, `admin_critical_without_hn`, `explicit_huang_critical_hostile`, `person_targeted_huang_critical_hostile`, `critical_hostile_with_inferred_repost_day`, `first_critical_hostile`, `last_critical_hostile`, `anthropic_employee_all`, `anthropic_employee_since_2025`, `anthropic_employee_since_2026`, `anthropic_pac`, `anthropic_pac_since_2025`, `anthropic_pac_since_2026`, `anthropic_lobbyist`, `anthropic_lobbyist_since_2025`, `anthropic_lobbyist_since_2026`, `nvidia_employee_all`, `nvidia_employee_since_2025`, `nvidia_employee_since_2026`, `nvidia_lobbyist_since_2025`, `nvidia_lobbyist_since_2026`, `anthropic_employee_replay_all`, `anthropic_employee_replay_since_2025`, `anthropic_employee_replay_since_2026`, `anthropic_any_channel`.
 
+### [expected/author_posts_in_collection.tsv](expected/author_posts_in_collection.tsv)
+
+Collected posts that quote or repost the study author's posts, with the recorded post text and each reader's codes where available. The all-posts exports, supplemental quote text and three blind selections. The outcome flag tests removing each post on its own in all primary analyses.
+
+SHA-256 `5f139fb13f80c8fcf94aee3792466c9d90efb493ad2164d681109267b435ebe0`
+
+Columns `window`, `member`, `bioguide`, `handle`, `account_type`, `date`, `status_url`, `kind`, `author_handle`, `author_status_url`, `own_text`, `pid`, `coder_a_about`, `coder_a_stance_hn`, `coder_a_intensity`, `coder_b_about`, `coder_b_stance_hn`, `coder_b_intensity`, `coder_c_about`, `coder_c_stance_hn`, `coder_c_intensity`, `consensus_about`, `consensus_critical_hostile`, `member_outcome_changes_if_set_aside`.
+
+### [expected/author_posts_sensitivity.tsv](expected/author_posts_sensitivity.tsv)
+
+Number of changed contingency cells in the headline table and post tallies before and after setting aside all listed posts. One row per primary analysis. Collected posts count the full exports. Other tallies use the analysis cohort. Changes subtract the original count from the count after setting aside the posts.
+
+SHA-256 `88dc6520fdd0b65abab912573bc9b11d1a80094354140cfad89d7e002b0017c5`
+
+Columns `analysis`, `headline_cells_changed`, `collected_posts_before`, `collected_posts_after`, `collected_posts_change`, `selected_posts_before`, `selected_posts_after`, `selected_posts_change`, `posts_all_before`, `posts_all_after`, `posts_all_change`, `posts_original_before`, `posts_original_after`, `posts_original_change`, `posts_reposts_before`, `posts_reposts_after`, `posts_reposts_change`, `subject_posts_before`, `subject_posts_after`, `subject_posts_change`, `neutral_subject_posts_before`, `neutral_subject_posts_after`, `neutral_subject_posts_change`, `critical_subject_posts_before`, `critical_subject_posts_after`, `critical_subject_posts_change`.
+
 ### [expected/cards/both/a/cards_text.tsv](expected/cards/both/a/cards_text.tsv)
 
 Visible strings per card and page element. Final draft shares and tiers card builder. Static design facts use public design labels.
@@ -1439,3 +1463,9 @@ Binary criticism vote counts for the third-read sensitivity. Derived from all th
 SHA-256 `4bc5a148e1dd8f0d9c67a26642f4368e38544bcfd728480b2514c70c06e4626e`
 
 Columns `measure`, `count`.
+
+## Disclosure script
+
+### [src/analysis/author_posts_in_collection.py](src/analysis/author_posts_in_collection.py)
+
+Rebuilds the two disclosure tables. SHA-256 `98fed74afac47df78bfdfbdf604217d43b6f0f766f07452fb8c35fa6ab61d097`

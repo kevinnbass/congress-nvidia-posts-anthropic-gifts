@@ -1,6 +1,6 @@
 # Congressional X posts about Nvidia and Jensen Huang
 
-**Draft; not independently audited.** The posts collection and the joins between posts, authors and filing records still need independent source audits.
+**Draft; not independently audited.** The posts collection and the joins between posts, authors and filing records still need independent source audits. See [the disclosure about the author's posts](#the-authors-own-posts).
 
 Members with recorded gifts from Anthropic employees were more likely to post about Nvidia, Jensen Huang or advanced chips for China, and more likely to post criticism of Nvidia or Huang. The pattern appeared in the first month and again in the hearing week. Among members who posted on the subject, the share posting criticism was similar in the two groups. Both independent readers had to agree on the topic and on the critical or hostile classification.
 
@@ -134,6 +134,10 @@ In the adjusted indicator model, Anthropic’s employee-gift intervals were the 
 - Added the hearing week, with completed timeline and replies passes required for every account accepted in the first window. Also added a pooled analysis and kept the stricter every-register-row rule as a sensitivity check.
 - Added the four-way split to show the overlap between the employee-gift groups.
 - Added other employers’ employee gifts and fundraising controls, fitted the combined adjusted model and rebuilt the cards for the three windows.
+
+## The author's own posts
+
+The author, @kevinnbass on X, posts about the subject, including cards about gifts to members of Congress from Anthropic employees, its PAC and its registered lobbyists. Two posts collected in the hearing week quoted his posts, and none did in the first window. Of those posts, one was selected and coded, a repost from Rep. Claudia Tenney’s personal account @claudiatenney dated Dec. 3, 2026. Readers A, B and C each coded it as on the subject and neutral toward Huang or Nvidia, with intensity 0. Setting the posts aside changes no member-level counts in the headline table. One post in the hearing-week and pooled subject tallies is that repost. [Collected posts](expected/author_posts_in_collection.tsv) · [Counts with the posts set aside](expected/author_posts_sensitivity.tsv)
 
 ## What is still open
 

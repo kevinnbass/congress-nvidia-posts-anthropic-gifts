@@ -286,6 +286,36 @@ def parse_group_counts(path, employers):
     return dict(other_tech_count=len(tech), nontech_count=len(other))
 
 
+def author_disclosure():
+    listed = list(rows(EXPECTED / "author_posts_in_collection.tsv"))
+    sensitivity = {row["analysis"]: row for row in rows(EXPECTED / "author_posts_sensitivity.tsv")}
+    counts = Counter(row["window"] for row in listed)
+    coded, = (row for row in listed if row["pid"])
+    handle, = {row["author_handle"] for row in listed}
+    stance, = {coded[f"coder_{r}_stance_hn"] for r in "abc"}
+    intensity, = {coded[f"coder_{r}_intensity"] for r in "abc"}
+    assert all(coded[f"coder_{r}_about"] == "yes" for r in "abc")
+    assert coded["kind"] == "repost" and coded["window"] == "w2"
+    member = match(rows(EXPECTED / "analysis_w2/member_table.tsv"), bioguide=coded["bioguide"])
+    title = {"House": "Rep.", "Senate": "Sen."}[member["chamber"]]
+    day = date.fromisoformat(coded["date"])
+    effect = sum(int(row["headline_cells_changed"]) for row in sensitivity.values())
+    subject = -int(sensitivity["w2"]["subject_posts_change"])
+    assert int(sensitivity["both"]["subject_posts_change"]) == -subject
+    assert subject == sum(row["consensus_about"] == "yes" for row in listed if row["pid"])
+    count_words = ("no", "one", "two", "three")
+    hearing = count_words[counts["w2"]]
+    first = count_words[counts["w1"]] if counts["w1"] else "none"
+    subject_word = count_words[subject]
+    return dict(author_handle=handle, author_hearing_count=hearing, author_hearing_count_start=hearing.capitalize(),
+                author_first_count=first, author_coded_count=count_words[sum(bool(row["pid"]) for row in listed)],
+                author_member=f"{title} {coded['member']}", author_account=coded["handle"],
+                author_account_type=coded["account_type"], author_date=f"{short_date(coded['date'])}, {day.year}",
+                author_stance=stance, author_intensity=intensity, author_subject_count=subject_word,
+                author_subject_count_start=subject_word.capitalize(),
+                author_headline_count=str(effect) if effect else "no")
+
+
 def prepare(meta):
     start, end, next_start, next_end = (meta[k] for k in
                                        ("window_start", "window_end", "next_window_start", "next_window_end"))
@@ -355,6 +385,7 @@ def prepare(meta):
     grouped = parse_group_counts(ROOT / "src/controls/employer_rules.py", employer_terms)
     bridge.update(grouped)
     bridge.update(coverage_bridge(), **study_tables())
+    bridge.update(author_disclosure())
     bridge.update(comparisons(EXPECTED, WINDOWS, rows, match, table, cells, share, estimate))
     bridge.update(commands(bridge))
     return bridge

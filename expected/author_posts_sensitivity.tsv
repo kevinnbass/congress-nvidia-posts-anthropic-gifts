@@ -1,0 +1,4 @@
+analysis	headline_cells_changed	collected_posts_before	collected_posts_after	collected_posts_change	selected_posts_before	selected_posts_after	selected_posts_change	posts_all_before	posts_all_after	posts_all_change	posts_original_before	posts_original_after	posts_original_change	posts_reposts_before	posts_reposts_after	posts_reposts_change	subject_posts_before	subject_posts_after	subject_posts_change	neutral_subject_posts_before	neutral_subject_posts_after	neutral_subject_posts_change	critical_subject_posts_before	critical_subject_posts_after	critical_subject_posts_change
+w1	0	42642	42642	0	799	799	0	42642	42642	0	33092	33092	0	9550	9550	0	567	567	0	227	227	0	273	273	0
+w2	0	8848	8846	-2	525	524	-1	8460	8458	-2	6761	6760	-1	1699	1698	-1	406	405	-1	154	153	-1	203	203	0
+both	0	51490	51488	-2	1217	1216	-1	48562	48560	-2	38043	38042	-1	10519	10518	-1	892	891	-1	347	346	-1	438	438	0

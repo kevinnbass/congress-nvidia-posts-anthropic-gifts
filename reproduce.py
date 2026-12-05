@@ -270,6 +270,16 @@ def reproduce(output, built, analysis_only=False):
                    ["--members", str(analysis / "analysis-w1/member_table.tsv"), "--out", str(subject)],
                    subject.name)
     compare(EXPECTED / "analysis_extra/subject_by_source.tsv", subject)
+    if not differences:
+        run_script(ANALYSIS / "author_posts_in_collection.py",
+                   ["--analyses", *(str(analysis / f"analysis-{window}") for window in ("w1", "w2", "both")),
+                    "--out", str(output)], "author posts disclosure")
+        for name in ("author_posts_in_collection.tsv", "author_posts_sensitivity.tsv"):
+            pinned, observed = EXPECTED / name, output / name
+            if not observed.is_file() or pinned.read_bytes() != observed.read_bytes():
+                compare(pinned, observed, kind="exact")
+                if name not in differences:
+                    record(f"{name}: differs from the pinned bytes")
     controls = output / "controls"
     if not differences:
         run_script(ROOT / "src/controls/analyse.py", ["--analysis", str(analysis),
