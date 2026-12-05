@@ -1,0 +1,10 @@
+PASS | eleven columns | 799 rows; malformed=[]
+PASS | pid coverage and order | input=799; coded=799; unique=799; missing=[]; extra=[]; duplicate=[]; in_order=True
+PASS | allowed values | violations=[]
+PASS | about=no columns 3–9 are na | violations=[]
+PASS | basis exact substring | 568/568 (100.00%); exceptions=[]
+PASS | basis at most 20 words | violations=[]
+PASS | stance and intensity agree | violations=[]
+PASS | recode coverage and validity | rows=40; matches_first_40_pids=True; malformed=[]; invalid_values=[]; violations=[]
+PASS | validation controls | missing PID, duplicate PID, invalid value, invalid na, absent basis and incompatible intensity detected
+PASS | codes.tsv readback | header and ordered rows match the validated batches

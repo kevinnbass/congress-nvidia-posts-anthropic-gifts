@@ -1,0 +1,41 @@
+pid	about	names_huang	target	stance_hn	intensity	stance_admin	calls_for	own_words	basis	confidence
+P0001	yes	yes	huang	supportive	0	not_mentioned	other	yes	Bring Jensen back.	high
+P0002	yes	yes	other	supportive	0	not_mentioned	none	yes	accused (with no evidence) of being a Chinese spy	high
+P0003	yes	yes	other	neutral	0	not_mentioned	none	yes	export-controlled Nvidia chips in Shenzhen	medium
+P0004	yes	yes	huang	neutral	0	not_mentioned	none	repost_only	still has security clearance, sources say	high
+P0005	no	na	na	na	na	na	na	na	conditional warning to unspecified Jensen	medium
+P0006	yes	yes	administration	hostile	3	critical	resignation_or_removal	yes	his buddy Jensen Huang's spy affair	high
+P0007	yes	yes	administration	neutral	0	critical	investigation	yes	why the administration intervened.	high
+P0008	yes	no	process	neutral	0	not_mentioned	none	repost_only	Where are all of NVIDIA's chips made? Taiwan.	high
+P0009	yes	yes	nvidia	critical	2	not_mentioned	testimony	repost_only	We cannot allow the premier company at the forefront of this to, in some way, be irresponsible.	high
+P0010	no	na	na	na	na	na	na	na	link only	high
+P0011	no	na	na	na	na	na	na	na	Georgia data centers and electricity	high
+P0012	yes	yes	huang	critical	2	not_mentioned	investigation	repost_only	Congress needs to investigate, and the American people deserve answers.	high
+P0013	yes	no	administration	neutral	0	critical	none	yes	Trump and Lutnick have allowed this to happen.	high
+P0014	no	na	na	na	na	na	na	na	division of responsibilities among Cabinet officials	high
+P0015	yes	no	china	neutral	0	not_mentioned	halt_sales	yes	we need stronger safeguards to keep them out of the hands of our adversaries.	high
+P0016	yes	no	administration	neutral	0	critical	investigation	yes	It was a grave mistake to allow our high tech computer chips to be sold to China.	high
+P0017	no	na	na	na	na	na	na	na	link only	high
+P0018	yes	no	administration	critical	2	critical	investigation	yes	what companies contributing millions to Trump's projects expected in return—and whether they received special treatment.	medium
+P0019	no	na	na	na	na	na	na	na	energy bill and newspaper coverage	high
+P0020	yes	yes	huang	unclear	0	not_mentioned	none	yes	🤔	low
+P0021	yes	yes	other	neutral	0	not_mentioned	none	repost_only	Jensen and Alice may only be part of the story which eventually emerges.	medium
+P0022	yes	no	china	neutral	0	critical	legislation	yes	if Nvidia chips were illegally smuggled through Megaspeed.	high
+P0023	yes	yes	other	neutral	0	neutral	other	yes	the U.S. government should not bail out these AI companies.	medium
+P0024	no	na	na	na	na	na	na	na	Huawei espionage verdict and legislation	high
+P0025	no	na	na	na	na	na	na	na	advanced AI chip export loopholes without destination	medium
+P0026	no	na	na	na	na	na	na	na	MATCH Act and Chinese access to unspecified technology	medium
+P0027	no	na	na	na	na	na	na	na	US and China in drones and AI	high
+P0028	yes	no	administration	neutral	0	critical	legislation	yes	We cannot leave the enforcement of critical semiconductor export controls to the discretion of the White House.	high
+P0029	no	na	na	na	na	na	na	na	Lutnick resignation without stated grounds	high
+P0030	yes	no	administration	neutral	0	critical	none	yes	this Administration cannot be an impartial regulator while they’re taking a cut of the action.	high
+P0031	yes	yes	administration	hostile	3	critical	legislation	yes	Trump trades NVIDIA stock, they give $25M to his ballroom & now Trump gets Huang hired back.	medium
+P0032	yes	yes	process	neutral	0	neutral	none	repost_only	sent letters to Nvidia and @CommerceGov seeking briefings	high
+P0033	no	na	na	na	na	na	na	na	Cuba sanctions and Chinese suppliers	high
+P0034	yes	yes	huang	hostile	3	not_mentioned	none	repost_only	try not to have an affair with a Chinese spy.	medium
+P0035	yes	no	other	neutral	0	not_mentioned	none	repost_only	Nvidia chips have already been found in Russian drones.	high
+P0036	no	na	na	na	na	na	na	na	chip stock ownership and congressional votes	medium
+P0037	yes	yes	administration	neutral	0	critical	none	yes	Pressuring NVIDIA to bring Jensen Huang back	high
+P0038	no	na	na	na	na	na	na	na	legislation on permitting in general	high
+P0039	yes	no	nvidia	critical	2	not_mentioned	investigation	yes	these recent reports are troubling. Congress must get to the bottom of what happened	high
+P0040	no	na	na	na	na	na	na	na	sanctions on Chinese firms linked to forced labor	high

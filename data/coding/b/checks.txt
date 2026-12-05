@@ -1,0 +1,7 @@
+PASS | pids | 799 output rows, 799 unique pids, missing [], unexpected [], repeated []
+PASS | allowed values | 0 invalid values []
+PASS | about=no columns 3-9 | 205 off-topic rows, violations []
+PASS | about=yes exact basis | 594/594 exact matches (100.00%), unmatched pids []
+PASS | basis length | over 20 words on about=yes [], empty []
+PASS | stance/intensity | 594 on-topic rows, violations []
+PASS | validation controls | deliberately wrong PID coverage, invalid value, illegal non-na, blank basis and intensity mismatch were detected

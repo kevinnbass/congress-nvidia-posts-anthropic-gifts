@@ -1,0 +1,534 @@
+seat,chamber,state,district,party,name,bioguide,x_official,x_official_id,website
+AK-S2,Senate,AK,,R,Dan Sullivan,S001198,@SenDanSullivan,2891210047,https://www.sullivan.senate.gov
+AK-S3,Senate,AK,,R,Lisa Murkowski,M001153,@LisaMurkowski,18061669,https://www.murkowski.senate.gov
+AL-S3,Senate,AL,,R,Katie Boyd Britt,B001319,@SenKatieBritt,,https://www.britt.senate.gov
+AL-S2,Senate,AL,,R,Tommy Tuberville,T000278,@SenTuberville,1345739193721487362,https://www.tuberville.senate.gov
+AR-S3,Senate,AR,,R,John Boozman,B001236,@JohnBoozman,5558312,https://www.boozman.senate.gov/public
+AR-S2,Senate,AR,,R,Tom Cotton,C001095,@SenTomCotton,968650362,https://www.cotton.senate.gov
+AZ-S3,Senate,AZ,,D,Mark Kelly,K000377,@SenMarkKelly,1324926274888888320,https://www.kelly.senate.gov
+AZ-S1,Senate,AZ,,D,Ruben Gallego,G000574,@RepRubenGallego,2966570782,https://www.gallego.senate.gov
+CA-S1,Senate,CA,,D,Adam B. Schiff,S001150,@SenAdamSchiff,,https://www.schiff.senate.gov
+CA-S3,Senate,CA,,D,Alex Padilla,P000145,@SenAlexPadilla,1351236267707654145,https://www.padilla.senate.gov
+CO-S2,Senate,CO,,D,John W. Hickenlooper,H000273,@SenatorHick,1318728336923787264,https://www.hickenlooper.senate.gov
+CO-S3,Senate,CO,,D,Michael F. Bennet,B001267,@SenatorBennet,224285242,https://www.bennet.senate.gov
+CT-S1,Senate,CT,,D,Christopher Murphy,M001169,@SenMurphyOffice,2853793517,https://www.murphy.senate.gov
+CT-S3,Senate,CT,,D,Richard Blumenthal,B001277,@SenBlumenthal,278124059,https://www.blumenthal.senate.gov
+DE-S2,Senate,DE,,D,Christopher A. Coons,C001088,@ChrisCoons,15324851,https://www.coons.senate.gov
+DE-S1,Senate,DE,,D,Lisa Blunt Rochester,B001303,@SenLBR,817050219007328258,https://www.bluntrochester.senate.gov
+FL-S3,Senate,FL,,R,Ashley Moody,M001244,,,https://www.moody.senate.gov
+FL-S1,Senate,FL,,R,Rick Scott,S001217,@SenRickScott,131546062,https://www.rickscott.senate.gov
+GA-S2,Senate,GA,,D,Jon Ossoff,O000174,@SenOssoff,1356714265894408196,https://www.ossoff.senate.gov
+GA-S3,Senate,GA,,D,Raphael G. Warnock,W000790,@SenatorWarnock,1352287997853622273,https://www.warnock.senate.gov
+HI-S3,Senate,HI,,D,Brian Schatz,S001194,@SenBrianSchatz,1262099252,https://www.schatz.senate.gov
+HI-S1,Senate,HI,,D,Mazie K. Hirono,H001042,@MazieHirono,92186819,https://www.hirono.senate.gov
+IA-S3,Senate,IA,,R,Chuck Grassley,G000386,@ChuckGrassley,10615232,https://www.grassley.senate.gov
+IA-S2,Senate,IA,,R,Joni Ernst,E000295,@SenJoniErnst,2856787757,https://www.ernst.senate.gov
+ID-S2,Senate,ID,,R,James E. Risch,R000584,@SenatorRisch,1096059529,https://www.risch.senate.gov
+ID-S3,Senate,ID,,R,Mike Crapo,C000880,@MikeCrapo,600463589,https://www.crapo.senate.gov
+IL-S2,Senate,IL,,D,Richard J. Durbin,D000563,@SenatorDurbin,247334603,https://www.durbin.senate.gov
+IL-S3,Senate,IL,,D,Tammy Duckworth,D000622,@SenDuckworth,1058520120,https://www.duckworth.senate.gov
+IN-S1,Senate,IN,,R,Jim Banks,B001299,@RepJimBanks,816131319033950208,https://www.banks.senate.gov
+IN-S3,Senate,IN,,R,Todd Young,Y000064,@SenToddYoung,234128524,https://www.young.senate.gov
+KS-S3,Senate,KS,,R,Jerry Moran,M000934,@JerryMoran,18632666,https://www.moran.senate.gov
+KS-S2,Senate,KS,,R,Roger Marshall,M001198,@SenatorMarshall,1336344005588738052,https://www.marshall.senate.gov
+KY-S2,Senate,KY,,R,Mitch McConnell,M000355,@McConnellPress,339822881,https://www.mcconnell.senate.gov
+KY-S3,Senate,KY,,R,Rand Paul,P000603,@SenRandPaul,1298624375692894210,https://www.paul.senate.gov
+LA-S2,Senate,LA,,R,Bill Cassidy,C001075,@SenBillCassidy,1017500185356853248,https://www.cassidy.senate.gov
+LA-S3,Senate,LA,,R,John Kennedy,K000393,@SenJohnKennedy,816683274076614656,https://www.kennedy.senate.gov/public
+MA-S2,Senate,MA,,D,Edward J. Markey,M000133,@SenMarkey,21406834,https://www.markey.senate.gov
+MA-S1,Senate,MA,,D,Elizabeth Warren,W000817,@SenWarren,970207298,https://www.warren.senate.gov
+MD-S1,Senate,MD,,D,Angela D. Alsobrooks,A000382,,,https://www.alsobrooks.senate.gov
+MD-S3,Senate,MD,,D,Chris Van Hollen,V000128,@ChrisVanHollen,18137749,https://www.vanhollen.senate.gov
+ME-S1,Senate,ME,,I,"Angus S., Jr. King",K000383,@SenAngusKing,1068481578,https://www.king.senate.gov
+ME-S2,Senate,ME,,R,Susan M. Collins,C001035,@SenatorCollins,19726613,https://www.collins.senate.gov
+MI-S1,Senate,MI,,D,Elissa Slotkin,S001208,@RepSlotkin,1078401427347857408,https://www.slotkin.senate.gov
+MI-S2,Senate,MI,,D,Gary C. Peters,P000595,@SenGaryPeters,236511574,https://www.peters.senate.gov
+MN-S1,Senate,MN,,D,Amy Klobuchar,K000367,@SenAmyKlobuchar,22044727,https://www.klobuchar.senate.gov
+MN-S2,Senate,MN,,D,Tina Smith,S001203,@SenTinaSmith,941000686275387392,https://www.smith.senate.gov
+MO-S3,Senate,MO,,R,Eric Schmitt,S001227,@SenEricSchmitt,,https://www.schmitt.senate.gov
+MO-S1,Senate,MO,,R,Josh Hawley,H001089,@SenHawleyPress,1080960924687704064,https://www.hawley.senate.gov
+MS-S2,Senate,MS,,R,Cindy Hyde-Smith,H001079,@SenHydeSmith,983348251972816896,https://www.hydesmith.senate.gov
+MS-S1,Senate,MS,,R,Roger F. Wicker,W000437,@SenatorWicker,264219447,https://www.wicker.senate.gov
+MT-S2,Senate,MT,,R,Steve Daines,D000618,@SteveDaines,11651202,https://www.daines.senate.gov
+MT-S1,Senate,MT,,R,Tim Sheehy,S001232,,,https://www.sheehy.senate.gov
+NC-S3,Senate,NC,,R,Ted Budd,B001305,@RepTedBudd,817138492614524928,https://www.budd.senate.gov
+NC-S2,Senate,NC,,R,Thom Tillis,T000476,@SenThomTillis,2964174789,https://www.tillis.senate.gov
+ND-S3,Senate,ND,,R,John Hoeven,H001061,@SenJohnHoeven,382791093,https://www.hoeven.senate.gov
+ND-S1,Senate,ND,,R,Kevin Cramer,C001096,@SenKevinCramer,1048784496,https://www.cramer.senate.gov
+NE-S1,Senate,NE,,R,Deb Fischer,F000463,@SenatorFischer,1071402577,https://www.fischer.senate.gov
+NE-S2,Senate,NE,,R,Pete Ricketts,R000618,@SenatorRicketts,,https://www.ricketts.senate.gov
+NH-S2,Senate,NH,,D,Jeanne Shaheen,S001181,@SenatorShaheen,109287731,https://www.shaheen.senate.gov
+NH-S3,Senate,NH,,D,Margaret Wood Hassan,H001076,@SenatorHassan,946549322,https://www.hassan.senate.gov
+NJ-S1,Senate,NJ,,D,Andy Kim,K000394,,,https://www.kim.senate.gov
+NJ-S2,Senate,NJ,,D,Cory A. Booker,B001288,@SenBooker,2167097881,https://www.booker.senate.gov
+NM-S2,Senate,NM,,D,Ben Ray Luján,L000570,@SenatorLujan,19318314,https://www.lujan.senate.gov
+NM-S1,Senate,NM,,D,Martin Heinrich,H001046,@MartinHeinrich,1099199839,https://www.heinrich.senate.gov
+NV-S3,Senate,NV,,D,Catherine Cortez Masto,C001113,@SenCortezMasto,811313565760163844,https://www.cortezmasto.senate.gov
+NV-S1,Senate,NV,,D,Jacky Rosen,R000608,@SenJackyRosen,818554054309715969,https://www.rosen.senate.gov
+NY-S3,Senate,NY,,D,Charles E. Schumer,S000148,@SenSchumer,17494010,https://www.schumer.senate.gov
+NY-S1,Senate,NY,,D,Kirsten E. Gillibrand,G000555,@GillibrandNY,899978622416695297,https://www.gillibrand.senate.gov
+OH-S1,Senate,OH,,R,Bernie Moreno,M001242,@berniemoreno,,https://www.moreno.senate.gov
+OH-S3,Senate,OH,,R,Jon Husted,H001104,,,https://www.husted.senate.gov
+OK-S3,Senate,OK,,R,James Lankford,L000575,@SenatorLankford,225921757,https://www.lankford.senate.gov
+OK-S2,Senate,OK,,R,Alan Armstrong,A000383,,,https://www.armstrong.senate.gov
+OR-S2,Senate,OR,,D,Jeff Merkley,M001176,@SenJeffMerkley,29201047,https://www.merkley.senate.gov
+OR-S3,Senate,OR,,D,Ron Wyden,W000779,@RonWyden,250188760,https://www.wyden.senate.gov
+PA-S1,Senate,PA,,R,David McCormick,M001243,,,https://www.mccormick.senate.gov
+PA-S3,Senate,PA,,D,John Fetterman,F000479,,,https://www.fetterman.senate.gov
+RI-S2,Senate,RI,,D,Jack Reed,R000122,@SenJackReed,486694111,https://www.reed.senate.gov
+RI-S1,Senate,RI,,D,Sheldon Whitehouse,W000802,@SenWhitehouse,242555999,https://www.whitehouse.senate.gov
+SC-S2,Senate,SC,,R,Darline Graham,G000608,,,https://www.dgraham.senate.gov
+SC-S3,Senate,SC,,R,Tim Scott,S001184,@SenatorTimScott,217543151,https://www.scott.senate.gov
+SD-S3,Senate,SD,,R,John Thune,T000250,@SenJohnThune,296361085,https://www.thune.senate.gov
+SD-S2,Senate,SD,,R,Mike Rounds,R000605,@SenatorRounds,2955485182,https://www.rounds.senate.gov
+TN-S2,Senate,TN,,R,Bill Hagerty,H000601,@SenatorHagerty,1346873610875654147,https://www.hagerty.senate.gov
+TN-S1,Senate,TN,,R,Marsha Blackburn,B001243,@MarshaBlackburn,278145569,https://www.blackburn.senate.gov
+TX-S2,Senate,TX,,R,John Cornyn,C001056,@JohnCornyn,13218102,https://www.cornyn.senate.gov
+TX-S1,Senate,TX,,R,Ted Cruz,C001098,@SenTedCruz,1074480192,https://www.cruz.senate.gov
+UT-S1,Senate,UT,,R,John R. Curtis,C001114,@RepJohnCurtis,931614483050414080,https://www.curtis.senate.gov
+UT-S3,Senate,UT,,R,Mike Lee,L000577,@SenMikeLee,88784440,https://www.lee.senate.gov
+VA-S2,Senate,VA,,D,Mark R. Warner,W000805,@MarkWarner,7429102,https://www.warner.senate.gov
+VA-S1,Senate,VA,,D,Tim Kaine,K000384,,,https://www.kaine.senate.gov
+VT-S1,Senate,VT,,I,Bernard Sanders,S000033,@SenSanders,29442313,https://www.sanders.senate.gov
+VT-S3,Senate,VT,,D,Peter Welch,W000800,@PeterWelch,1410590874,https://www.welch.senate.gov
+WA-S1,Senate,WA,,D,Maria Cantwell,C000127,@SenatorCantwell,117501995,https://www.cantwell.senate.gov
+WA-S3,Senate,WA,,D,Patty Murray,M001111,@PattyMurray,293131808,https://www.murray.senate.gov
+WI-S3,Senate,WI,,R,Ron Johnson,J000293,@SenRonJohnson,233737858,https://www.ronjohnson.senate.gov
+WI-S1,Senate,WI,,D,Tammy Baldwin,B001230,@SenatorBaldwin,1074518754,https://www.baldwin.senate.gov
+WV-S1,Senate,WV,,R,James C. Justice,J000312,,,https://www.justice.senate.gov
+WV-S2,Senate,WV,,R,Shelley Moore Capito,C001047,@SenCapito,193794406,https://www.capito.senate.gov
+WY-S2,Senate,WY,,R,Cynthia M. Lummis,L000571,@SenLummis,22831059,https://www.lummis.senate.gov
+WY-S1,Senate,WY,,R,John Barrasso,B001261,@SenJohnBarrasso,202206694,https://www.barrasso.senate.gov
+AK-00,House,AK,0,R,Nicholas J. Begich III,B001323,@repnickbegich,,https://begich.house.gov
+AL-01,House,AL,1,R,Barry Moore,M001212,@RepBarryMoore,1339006078688825344,https://barrymoore.house.gov
+AL-02,House,AL,2,D,Shomari Figures,F000481,@repscfigures,,https://figures.house.gov
+AL-03,House,AL,3,R,Mike Rogers,R000575,@RepMikeRogersAL,33977070,https://mikerogers.house.gov
+AL-04,House,AL,4,R,Robert B. Aderholt,A000055,@Robert_Aderholt,76452765,https://aderholt.house.gov
+AL-05,House,AL,5,R,Dale W. Strong,S001220,@RepDaleStrong,,https://strong.house.gov
+AL-06,House,AL,6,R,Gary J. Palmer,P000609,@USRepGaryPalmer,2861616083,https://palmer.house.gov
+AL-07,House,AL,7,D,Terri A. Sewell,S001185,@RepTerriSewell,381152398,https://sewell.house.gov
+AR-01,House,AR,1,R,"Eric A. ""Rick"" Crawford",C001087,@RepRickCrawford,233693291,https://crawford.house.gov
+AR-02,House,AR,2,R,J. French Hill,H001072,@RepFrenchHill,2953974395,https://hill.house.gov
+AR-03,House,AR,3,R,Steve Womack,W000809,@Rep_SteveWomack,234469322,https://womack.house.gov
+AR-04,House,AR,4,R,Bruce Westerman,W000821,@RepWesterman,2852998461,https://westerman.house.gov
+AZ-01,House,AZ,1,R,David Schweikert,S001183,@RepDavid,229197216,https://schweikert.house.gov
+AZ-02,House,AZ,2,R,Elijah Crane,C001132,@RepEliCrane,1608891205902794753,https://crane.house.gov
+AZ-03,House,AZ,3,D,Yassamin Ansari,A000381,@RepYassAnsari,,https://ansari.house.gov
+AZ-04,House,AZ,4,D,Greg Stanton,S001211,@RepGregStanton,1080885078425784320,https://stanton.house.gov
+AZ-05,House,AZ,5,R,Andy Biggs,B001302,@RepAndyBiggsAZ,816652616625168388,https://biggs.house.gov
+AZ-06,House,AZ,6,R,Juan Ciscomani,C001133,@RepCiscomani,1603530970593775616,https://ciscomani.house.gov
+AZ-07,House,AZ,7,D,Adelita S. Grijalva,G000606,@rep_grijalva,,https://grijalva.house.gov
+AZ-08,House,AZ,8,R,Abraham J. Hamadeh,H001098,@RepAbeHamadeh,,https://hamadeh.house.gov
+AZ-09,House,AZ,9,R,Paul A. Gosar,G000565,@RepGosar,240760644,https://gosar.house.gov
+CA-01,House,CA,1,R,James Gallagher,G000607,@RepGallagherCA1,,https://gallagher.house.gov/
+CA-02,House,CA,2,D,Jared Huffman,H001068,@RepHuffman,1071102246,https://huffman.house.gov
+CA-03,House,CA,3,I,Kevin Kiley,K000401,@RepKiley,1610356961475809280,https://kiley.house.gov
+CA-04,House,CA,4,D,Mike Thompson,T000460,@RepThompson,303861808,https://mikethompson.house.gov
+CA-05,House,CA,5,R,Tom McClintock,M001177,@RepMcClintock,50152441,https://mcclintock.house.gov
+CA-06,House,CA,6,D,Ami Bera,B001287,@RepBera,950783972,https://bera.house.gov
+CA-07,House,CA,7,D,Doris O. Matsui,M001163,@DorisMatsui,38254095,https://matsui.house.gov
+CA-08,House,CA,8,D,John Garamendi,G000559,@RepGaramendi,88806753,https://garamendi.house.gov
+CA-09,House,CA,9,D,Josh Harder,H001090,@RepJoshHarder,1080851152151953410,https://harder.house.gov
+CA-10,House,CA,10,D,Mark DeSaulnier,D000623,@RepDeSaulnier,2968007206,https://desaulnier.house.gov
+CA-11,House,CA,11,D,Nancy Pelosi,P000197,@SpeakerPelosi,15764644,https://pelosi.house.gov
+CA-12,House,CA,12,D,Lateefah Simon,S001231,@RepLSimon,,https://simon.house.gov
+CA-13,House,CA,13,D,Adam Gray,G000605,@RepAdamGrayCA,,https://gray.house.gov
+CA-14,House,CA,14,D,Aisha Wahab,W000832,,,https://wahab.house.gov/
+CA-15,House,CA,15,D,Kevin Mullin,M001225,@RepKevinMullin,1610411994888409088,https://kevinmullin.house.gov
+CA-16,House,CA,16,D,Sam T. Liccardo,L000607,@repliccardo,,https://liccardo.house.gov
+CA-17,House,CA,17,D,Ro Khanna,K000389,@RepRoKhanna,816298918468259841,https://khanna.house.gov
+CA-18,House,CA,18,D,Zoe Lofgren,L000397,@RepZoeLofgren,267938462,https://lofgren.house.gov
+CA-19,House,CA,19,D,Jimmy Panetta,P000613,@RepJimmyPanetta,796736612554117120,https://panetta.house.gov
+CA-20,House,CA,20,R,Vince Fong,F000480,@RepVinceFong,,https://fong.house.gov
+CA-21,House,CA,21,D,Jim Costa,C001059,@RepJimCosta,245451804,https://costa.house.gov
+CA-22,House,CA,22,R,David G. Valadao,V000129,@RepDavidValadao,1128514404,https://valadao.house.gov
+CA-23,House,CA,23,R,Jay Obernolte,O000019,@JayObernolte,272482466,https://obernolte.house.gov
+CA-24,House,CA,24,D,Salud O. Carbajal,C001112,@RepCarbajal,816157667882373120,https://carbajal.house.gov
+CA-25,House,CA,25,D,Raul Ruiz,R000599,@RepRaulRuizMD,1089859058,https://ruiz.house.gov
+CA-26,House,CA,26,D,Julia Brownley,B001285,@RepBrownley,1243902714,https://juliabrownley.house.gov
+CA-27,House,CA,27,D,George Whitesides,W000830,@Rep_Whitesides,,https://whitesides.house.gov
+CA-28,House,CA,28,D,Judy Chu,C001080,@RepJudyChu,193732179,https://chu.house.gov
+CA-29,House,CA,29,D,Luz M. Rivas,R000620,@RepLuzRivas,,https://rivas.house.gov
+CA-30,House,CA,30,D,Laura Friedman,F000483,@RepFriedmanCA,,https://friedman.house.gov
+CA-31,House,CA,31,D,"Gilbert Ray Cisneros, Jr.",C001123,,,https://cisneros.house.gov
+CA-32,House,CA,32,D,Brad Sherman,S000344,@BradSherman,30216513,https://sherman.house.gov
+CA-33,House,CA,33,D,Pete Aguilar,A000371,@RepPeteAguilar,3018670151,https://aguilar.house.gov
+CA-34,House,CA,34,D,Jimmy Gomez,G000585,@RepJimmyGomez,2371339658,https://gomez.house.gov
+CA-35,House,CA,35,D,Norma J. Torres,T000474,@NormaJTorres,236279233,https://torres.house.gov
+CA-36,House,CA,36,D,Ted Lieu,L000582,@RepTedLieu,3044993235,https://lieu.house.gov
+CA-37,House,CA,37,D,Sydney Kamlager-Dove,K000400,@RepKamlagerDove,,https://kamlager-dove.house.gov
+CA-38,House,CA,38,D,Linda T. Sánchez,S001156,@RepLindaSanchez,312134473,https://lindasanchez.house.gov
+CA-39,House,CA,39,D,Mark Takano,T000472,@RepMarkTakano,1037321378,https://takano.house.gov
+CA-40,House,CA,40,R,Young Kim,K000397,@RepYoungKim,1344677401465397249,https://youngkim.house.gov
+CA-41,House,CA,41,R,Ken Calvert,C000059,@KenCalvert,22545491,https://calvert.house.gov
+CA-42,House,CA,42,D,Robert Garcia,G000598,@RepRobertGarcia,1602792195878047744,https://robertgarcia.house.gov
+CA-43,House,CA,43,D,Maxine Waters,W000187,@RepMaxineWaters,36686040,https://waters.house.gov
+CA-44,House,CA,44,D,Nanette Diaz Barragán,B001300,@RepBarragan,816833925456789505,https://barragan.house.gov
+CA-45,House,CA,45,D,Derek Tran,T000491,@RepDerekTranCA,,https://tran.house.gov
+CA-46,House,CA,46,D,J. Luis Correa,C001110,@RepLouCorrea,815985039485837312,https://correa.house.gov
+CA-47,House,CA,47,D,Dave Min,M001241,@CongressMin,,https://min.house.gov
+CA-48,House,CA,48,R,Darrell Issa,I000056,@repdarrellissa,63650107,https://issa.house.gov
+CA-49,House,CA,49,D,Mike Levin,L000593,@RepMikeLevin,1072134139560620033,https://levin.house.gov
+CA-50,House,CA,50,D,Scott H. Peters,P000608,@RepScottPeters,1135486501,https://scottpeters.house.gov
+CA-51,House,CA,51,D,Sara Jacobs,J000305,@RepSaraJacobs,1345103905869455361,https://sarajacobs.house.gov
+CA-52,House,CA,52,D,Juan Vargas,V000130,@RepJuanVargas,1260172386,https://vargas.house.gov
+CO-01,House,CO,1,D,Diana DeGette,D000197,@RepDianaDeGette,28599820,https://degette.house.gov
+CO-02,House,CO,2,D,Joe Neguse,N000191,@RepJoeNeguse,1078749802765139968,https://neguse.house.gov
+CO-03,House,CO,3,R,Jeff Hurd,H001100,@RepJeffHurd,,https://hurd.house.gov
+CO-04,House,CO,4,R,Lauren Boebert,B000825,@RepBoebert,1342989756611907584,https://boebert.house.gov
+CO-05,House,CO,5,R,Jeff Crank,C001137,@RepJeffCrank,,https://crank.house.gov
+CO-06,House,CO,6,D,Jason Crow,C001121,@RepJasonCrow,1080191866509901826,https://crow.house.gov
+CO-07,House,CO,7,D,Brittany Pettersen,P000620,@reppettersen,,https://pettersen.house.gov
+CO-08,House,CO,8,R,Gabe Evans,E000300,@repgabeevans,,https://gabeevans.house.gov
+CT-01,House,CT,1,D,John B. Larson,L000557,@RepJohnLarson,50452197,https://larson.house.gov
+CT-02,House,CT,2,D,Joe Courtney,C001069,@RepJoeCourtney,85396297,https://courtney.house.gov
+CT-03,House,CT,3,D,Rosa L. DeLauro,D000216,@RosaDeLauro,140519774,https://delauro.house.gov
+CT-04,House,CT,4,D,James A. Himes,H001047,@jahimes,,https://himes.house.gov
+CT-05,House,CT,5,D,Jahana Hayes,H001081,@RepJahanaHayes,1082086081238102018,https://hayes.house.gov
+DE-00,House,DE,0,D,Sarah McBride,M001238,,,https://mcbride.house.gov
+FL-01,House,FL,1,R,Jimmy Patronis,P000622,@PatronisFL,,https://patronis.house.gov
+FL-02,House,FL,2,R,Neal P. Dunn,D000628,@DrNealDunnFL2,815952318487298048,https://dunn.house.gov
+FL-03,House,FL,3,R,Kat Cammack,C001039,@RepKatCammack,1344325638983987201,https://cammack.house.gov
+FL-04,House,FL,4,R,Aaron Bean,B001314,@RepAaronBean,1604927550081359875,https://bean.house.gov
+FL-05,House,FL,5,R,John H. Rutherford,R000609,@RepRutherfordFL,828977216595849216,https://rutherford.house.gov
+FL-06,House,FL,6,R,Randy Fine,F000484,@RepFine,,https://fine.house.gov
+FL-07,House,FL,7,R,Cory Mills,M001216,@RepMillsPress,,https://mills.house.gov
+FL-08,House,FL,8,R,Mike Haridopolos,H001099,@repharidopolos,,https://haridopolos.house.gov
+FL-09,House,FL,9,D,Darren Soto,S001200,@RepDarrenSoto,818713465653051392,https://soto.house.gov
+FL-10,House,FL,10,D,Maxwell Frost,F000476,@RepMaxwellFrost,1608494113174822925,https://frost.house.gov
+FL-11,House,FL,11,R,Daniel Webster,W000806,@RepWebster,281540744,https://webster.house.gov
+FL-12,House,FL,12,R,Gus M. Bilirakis,B001257,@RepGusBilirakis,26051676,https://bilirakis.house.gov
+FL-13,House,FL,13,R,Anna Paulina Luna,L000596,@RepLuna,1610230835289923584,https://luna.house.gov
+FL-14,House,FL,14,D,Kathy Castor,C001066,@USRepKCastor,1880674038,https://castor.house.gov
+FL-15,House,FL,15,R,Laurel M. Lee,L000597,@RepLaurelLee,1608230657796227072,https://laurellee.house.gov
+FL-16,House,FL,16,R,Vern Buchanan,B001260,@VernBuchanan,20467163,https://buchanan.house.gov
+FL-17,House,FL,17,R,W. Gregory Steube,S001214,@RepGregSteube,1083125649609506816,https://steube.house.gov
+FL-18,House,FL,18,R,Scott Franklin,F000472,@RepFranklin,1343664721384398849,https://franklin.house.gov
+FL-19,House,FL,19,R,Byron Donalds,D000032,@RepDonaldsPress,1343968646050283522,https://donalds.house.gov
+FL-21,House,FL,21,R,Brian J. Mast,M001199,@RepBrianMast,814103950404239360,https://mast.house.gov
+FL-22,House,FL,22,D,Lois Frankel,F000462,@RepLoisFrankel,1077121945,https://frankel.house.gov
+FL-23,House,FL,23,D,Jared Moskowitz,M001217,@RepMoskowitz,1610009027743830018,https://moskowitz.house.gov
+FL-24,House,FL,24,D,Frederica S. Wilson,W000808,@RepWilson,234014087,https://wilson.house.gov
+FL-25,House,FL,25,D,Debbie Wasserman Schultz,W000797,@RepDWStweets,1140648348,https://wassermanschultz.house.gov
+FL-26,House,FL,26,R,Mario Diaz-Balart,D000600,@MarioDB,37094727,https://mariodiazbalart.house.gov
+FL-27,House,FL,27,R,Maria Elvira Salazar,S000168,@RepMariaSalazar,1325928411689349120,https://salazar.house.gov
+FL-28,House,FL,28,R,Carlos A. Gimenez,G000593,@RepCarlos,1343679195034103808,https://gimenez.house.gov
+GA-01,House,GA,1,R,"Earl L. ""Buddy"" Carter",C001103,@RepBuddyCarter,2973870195,https://buddycarter.house.gov
+GA-02,House,GA,2,D,"Sanford D. Bishop, Jr.",B000490,@SanfordBishop,249410485,https://bishop.house.gov
+GA-03,House,GA,3,R,Brian Jack,J000311,@RepBrianJack,,https://jack.house.gov
+GA-04,House,GA,4,D,"Henry C. ""Hank"" Johnson, Jr.",J000288,@RepHankJohnson,24745957,https://hankjohnson.house.gov
+GA-05,House,GA,5,D,Nikema Williams,W000788,@RepNikema,1345461797361504259,https://nikemawilliams.house.gov
+GA-06,House,GA,6,D,Lucy McBath,M001208,@RepLucyMcBath,1082380458976051202,https://mcbath.house.gov
+GA-07,House,GA,7,R,Richard McCormick,M001218,@RepMcCormick,1610689483929780225,https://mccormick.house.gov
+GA-08,House,GA,8,R,Austin Scott,S001189,@AustinScottGA08,234797704,https://austinscott.house.gov
+GA-09,House,GA,9,R,Andrew S. Clyde,C001116,@Rep_Clyde,1357017361568694274,https://clyde.house.gov
+GA-10,House,GA,10,R,Mike Collins,C001129,@RepMikeCollins,1601030771124408325,https://collins.house.gov
+GA-11,House,GA,11,R,Barry Loudermilk,L000583,@RepLoudermilk,2914163523,https://loudermilk.house.gov
+GA-12,House,GA,12,R,Rick W. Allen,A000372,@RepRickAllen,2964287128,https://allen.house.gov
+GA-13,House,GA,13,D,Everton Blair Jr.,B001328,@repevertonblair,,https://blair.house.gov/
+GA-14,House,GA,14,R,Clay Fuller,F000485,@RepClayFuller,,https://fuller.house.gov
+HI-01,House,HI,1,D,Ed Case,C001055,@RepEdCase,1081350574589833221,https://case.house.gov
+HI-02,House,HI,2,D,Jill N. Tokuda,T000487,@RepJillTokuda,1610730477563805699,https://tokuda.house.gov
+IA-01,House,IA,1,R,Mariannette Miller-Meeks,M001215,@RepMMM,1345807954604412929,https://millermeeks.house.gov
+IA-02,House,IA,2,R,Ashley Hinson,H001091,@RepAshleyHinson,1340783304304410625,https://hinson.house.gov
+IA-03,House,IA,3,R,Zachary Nunn,N000193,@ZachNunn,1610323831809363971,https://nunn.house.gov
+IA-04,House,IA,4,R,Randy Feenstra,F000446,@RepFeenstra,1345135363761852416,https://feenstra.house.gov
+ID-01,House,ID,1,R,Russ Fulcher,F000469,@RepRussFulcher,1078741899572240384,https://fulcher.house.gov
+ID-02,House,ID,2,R,Michael K. Simpson,S001148,@CongMikeSimpson,76132891,https://simpson.house.gov
+IL-01,House,IL,1,D,Jonathan L. Jackson,J000309,,,https://jonathanjackson.house.gov
+IL-02,House,IL,2,D,Robin L. Kelly,K000385,@RepRobinKelly,1339931490,https://robinkelly.house.gov
+IL-03,House,IL,3,D,Delia C. Ramirez,R000617,@repdeliaramirez,,https://ramirez.house.gov
+IL-04,House,IL,4,D,"Jesús G. ""Chuy"" García",G000586,@RepChuyGarcia,1082427779583541248,https://chuygarcia.house.gov
+IL-05,House,IL,5,D,Mike Quigley,Q000023,@RepMikeQuigley,56864092,https://quigley.house.gov
+IL-06,House,IL,6,D,Sean Casten,C001117,@RepCasten,1083472286089396224,https://casten.house.gov
+IL-07,House,IL,7,D,Danny K. Davis,D000096,@RepDannyDavis,789244177,https://davis.house.gov
+IL-08,House,IL,8,D,Raja Krishnamoorthi,K000391,@CongressmanRaja,814179031956488192,https://krishnamoorthi.house.gov
+IL-09,House,IL,9,D,Janice D. Schakowsky,S001145,@JanSchakowsky,24195214,https://schakowsky.house.gov
+IL-10,House,IL,10,D,Bradley Scott Schneider,S001190,@RepSchneider,1071840474,https://schneider.house.gov
+IL-11,House,IL,11,D,Bill Foster,F000454,@RepBillFoster,1080509366,https://foster.house.gov
+IL-12,House,IL,12,R,Mike Bost,B001295,@RepBost,2964877294,https://bost.house.gov
+IL-13,House,IL,13,D,Nikki Budzinski,B001315,@RepNikkiB,1603476713995911168,https://budzinski.house.gov
+IL-14,House,IL,14,D,Lauren Underwood,U000040,@RepUnderwood,1080539438508400642,https://underwood.house.gov
+IL-15,House,IL,15,R,Mary E. Miller,M001211,@RepMaryMiller,1343656635907125250,https://marymiller.house.gov
+IL-16,House,IL,16,R,Darin LaHood,L000585,@RepLaHood,3686482216,https://lahood.house.gov
+IL-17,House,IL,17,D,Eric Sorensen,S001225,@RepEricSorensen,1611441794704674828,https://sorensen.house.gov
+IN-01,House,IN,1,D,Frank J. Mrvan,M001214,@RepMrvan,1346205046036377601,https://mrvan.house.gov
+IN-02,House,IN,2,R,Rudy Yakym III,Y000067,@RepRudyYakym,1605665632858607617,https://yakym.house.gov
+IN-03,House,IN,3,R,Marlin A. Stutzman,S001188,@RepStutzman,,https://stutzman.house.gov
+IN-04,House,IN,4,R,James R. Baird,B001307,@RepJimBaird,1086316494450032640,https://baird.house.gov
+IN-05,House,IN,5,R,Victoria Spartz,S000929,@RepSpartz,1344845201479663621,https://spartz.house.gov
+IN-06,House,IN,6,R,Jefferson Shreve,S001229,@repshreve,,https://shreve.house.gov
+IN-07,House,IN,7,D,André Carson,C001072,@RepAndreCarson,199325935,https://carson.house.gov
+IN-08,House,IN,8,R,Mark B. Messmer,M001233,,,https://messmer.house.gov
+IN-09,House,IN,9,R,Erin Houchin,H001093,@RepHouchin,1603694348725526528,https://houchin.house.gov
+KS-01,House,KS,1,R,Tracey Mann,M000871,@RepMann,1345825008887721986,https://mann.house.gov
+KS-02,House,KS,2,R,Derek Schmidt,S001228,@repderekschmidt,,https://schmidt.house.gov
+KS-03,House,KS,3,D,Sharice Davids,D000629,@RepDavids,1080516116395499522,https://davids.house.gov
+KS-04,House,KS,4,R,Ron Estes,E000298,@RepRonEstes,854715071116849157,https://estes.house.gov
+KY-01,House,KY,1,R,James Comer,C001108,@RepJamesComer,1274852794206388225,https://comer.house.gov
+KY-02,House,KY,2,R,Brett Guthrie,G000558,@RepGuthrie,1908143071,https://guthrie.house.gov
+KY-03,House,KY,3,D,Morgan McGarvey,M001220,@RepMcGarvey,1610300298303787008,https://mcgarvey.house.gov
+KY-04,House,KY,4,R,Thomas Massie,M001184,@RepThomasMassie,975200486,https://massie.house.gov
+KY-05,House,KY,5,R,Harold Rogers,R000395,@RepHalRogers,550401754,https://halrogers.house.gov
+KY-06,House,KY,6,R,Andy Barr,B001282,@RepAndyBarr,1089334250,https://barr.house.gov
+LA-01,House,LA,1,R,Steve Scalise,S001176,@SteveScalise,1209417007,https://scalise.house.gov
+LA-02,House,LA,2,D,Troy A. Carter,C001125,@RepTroyCarter,1352760304271241218,https://troycarter.house.gov
+LA-03,House,LA,3,R,Clay Higgins,H001077,@RepClayHiggins,843636970538618880,https://clayhiggins.house.gov
+LA-04,House,LA,4,R,Mike Johnson,J000299,@RepMikeJohnson,827279765287559171,https://mikejohnson.house.gov
+LA-05,House,LA,5,R,Julia Letlow,L000595,@RepJuliaLetlow,1382395679700439041,https://letlow.house.gov
+LA-06,House,LA,6,D,Cleo Fields,F000110,@repfields,,https://fields.house.gov
+MA-01,House,MA,1,D,Richard E. Neal,N000015,@RepRichardNeal,442824717,https://neal.house.gov
+MA-02,House,MA,2,D,James P. McGovern,M000312,@RepMcGovern,242426145,https://mcgovern.house.gov
+MA-03,House,MA,3,D,Lori Trahan,T000482,@RepLoriTrahan,1079802482640019456,https://trahan.house.gov
+MA-04,House,MA,4,D,Jake Auchincloss,A000148,@RepAuchincloss,1330278736554582016,https://auchincloss.house.gov
+MA-05,House,MA,5,D,Katherine M. Clark,C001101,@RepKClark,2293131060,https://katherineclark.house.gov
+MA-06,House,MA,6,D,Seth Moulton,M001196,@RepMoulton,3091316093,https://moulton.house.gov
+MA-07,House,MA,7,D,Ayanna Pressley,P000617,@RepPressley,1080584229510172678,https://pressley.house.gov
+MA-08,House,MA,8,D,Stephen F. Lynch,L000562,@RepStephenLynch,310310133,https://lynch.house.gov
+MA-09,House,MA,9,D,William R. Keating,K000375,@USRepKeating,232992031,https://keating.house.gov
+MD-01,House,MD,1,R,Andy Harris,H001052,@RepAndyHarrisMD,960962340,https://harris.house.gov
+MD-02,House,MD,2,D,"Johnny Olszewski, Jr.",O000176,@RepJohnnyO,,https://olszewski.house.gov
+MD-03,House,MD,3,D,Sarah Elfreth,E000301,@repsarahelfreth,,https://elfreth.house.gov
+MD-04,House,MD,4,D,Glenn Ivey,I000058,@RepGlennIvey,1610111693836664834,https://ivey.house.gov
+MD-05,House,MD,5,D,Steny H. Hoyer,H000874,@RepStenyHoyer,22012091,https://hoyer.house.gov
+MD-06,House,MD,6,D,April McClain Delaney,M001232,@RepAprilDelaney,,https://mcclaindelaney.house.gov
+MD-07,House,MD,7,D,Kweisi Mfume,M000687,@RepKweisiMfume,1276209702322438148,https://mfume.house.gov
+MD-08,House,MD,8,D,Jamie Raskin,R000606,@RepRaskin,806906355214852096,https://raskin.house.gov
+ME-01,House,ME,1,D,Chellie Pingree,P000597,@ChelliePingree,14984637,https://pingree.house.gov
+ME-02,House,ME,2,D,Jared F. Golden,G000592,@RepGolden,1080891667308298240,https://golden.house.gov
+MI-01,House,MI,1,R,Jack Bergman,B001301,@RepJackBergman,815241612154417152,https://bergman.house.gov
+MI-02,House,MI,2,R,John R. Moolenaar,M001194,@RepMoolenaar,2696643955,https://moolenaar.house.gov
+MI-03,House,MI,3,D,Hillary J. Scholten,S001221,@RepScholten,,https://scholten.house.gov
+MI-04,House,MI,4,R,Bill Huizenga,H001058,@RepHuizenga,233949261,https://huizenga.house.gov
+MI-05,House,MI,5,R,Tim Walberg,W000798,@RepWalberg,237862972,https://walberg.house.gov
+MI-06,House,MI,6,D,Debbie Dingell,D000624,@RepDebDingell,2970279814,https://debbiedingell.house.gov
+MI-07,House,MI,7,R,Tom Barrett,B001321,@reptombarrett,,https://barrett.house.gov
+MI-08,House,MI,8,D,Kristen McDonald Rivet,M001237,@repkmr,,https://mcdonaldrivet.house.gov
+MI-09,House,MI,9,R,Lisa C. McClain,M001136,@RepLisaMcClain,1344032292432437248,https://mcclain.house.gov
+MI-10,House,MI,10,R,John James,J000307,@RepJames,,https://james.house.gov
+MI-11,House,MI,11,D,Haley M. Stevens,S001215,@RepHaleyStevens,1076161611033968640,https://stevens.house.gov
+MI-12,House,MI,12,D,Rashida Tlaib,T000481,@RepRashida,1079769536730140672,https://tlaib.house.gov
+MI-13,House,MI,13,D,Shri Thanedar,T000488,@RepShriThanedar,1610719275265802253,https://thanedar.house.gov
+MN-01,House,MN,1,R,Brad Finstad,F000475,@RepFinstad,,https://finstad.house.gov
+MN-02,House,MN,2,D,Angie Craig,C001119,@RepAngieCraig,1080222360643485698,https://craig.house.gov
+MN-03,House,MN,3,D,Kelly Morrison,M001234,@kellymorrisonmn,,https://morrison.house.gov
+MN-04,House,MN,4,D,Betty McCollum,M001143,@BettyMcCollum04,516880804,https://mccollum.house.gov
+MN-05,House,MN,5,D,Ilhan Omar,O000173,@Ilhan,1082334352711790593,https://omar.house.gov
+MN-06,House,MN,6,R,Tom Emmer,E000294,@RepTomEmmer,2914515430,https://emmer.house.gov
+MN-07,House,MN,7,R,Michelle Fischbach,F000470,@RepFischbach,1344375287484723205,https://fischbach.house.gov
+MN-08,House,MN,8,R,Pete Stauber,S001212,@RepPeteStauber,1075830599007510535,https://stauber.house.gov
+MO-01,House,MO,1,D,Wesley Bell,B001324,@RepWesleyBellMO,,https://bell.house.gov
+MO-02,House,MO,2,R,Ann Wagner,W000812,@RepAnnWagner,1051446626,https://wagner.house.gov
+MO-03,House,MO,3,R,"Robert F. Onder, Jr.",O000177,@RepBobOnder,,https://onder.house.gov
+MO-04,House,MO,4,R,Mark Alford,A000379,@RepMarkAlford,,https://alford.house.gov
+MO-05,House,MO,5,D,Emanuel Cleaver,C001061,@RepCleaver,163570705,https://cleaver.house.gov
+MO-06,House,MO,6,R,Sam Graves,G000546,@RepSamGraves,29766367,https://graves.house.gov
+MO-07,House,MO,7,R,Eric Burlison,B001316,@RepEricBurlison,1606342594765590528,https://burlison.house.gov
+MO-08,House,MO,8,R,Jason Smith,S001195,@RepJasonSmith,1623308912,https://jasonsmith.house.gov
+MS-01,House,MS,1,R,Trent Kelly,K000388,@RepTrentKelly,3317799825,https://trentkelly.house.gov
+MS-02,House,MS,2,D,Bennie G. Thompson,T000193,@BennieGThompson,82453460,https://benniethompson.house.gov
+MS-03,House,MS,3,R,Michael Guest,G000591,@RepMichaelGuest,1081243468327018496,https://guest.house.gov
+MS-04,House,MS,4,R,Mike Ezell,E000235,@RepEzell,1602788004749344768,https://ezell.house.gov
+MT-01,House,MT,1,R,Ryan K. Zinke,Z000018,@RepRyanZinke,,https://zinke.house.gov
+MT-02,House,MT,2,R,Troy Downing,D000634,@reptroydowning,,https://downing.house.gov
+NC-01,House,NC,1,D,Donald G. Davis,D000230,@RepDonDavis,,https://dondavis.house.gov
+NC-02,House,NC,2,D,Deborah K. Ross,R000305,@RepDeborahRoss,1348683154815655940,https://ross.house.gov
+NC-03,House,NC,3,R,Gregory F. Murphy,M001210,@RepGregMurphy,1173978070535024642,https://murphy.house.gov
+NC-04,House,NC,4,D,Valerie P. Foushee,F000477,@ValerieFoushee,1611471154732060692,https://foushee.house.gov
+NC-05,House,NC,5,R,Virginia Foxx,F000450,@VirginiaFoxx,16256269,https://foxx.house.gov
+NC-06,House,NC,6,R,Addison P. McDowell,M001240,@RepMcDowell,,https://mcdowell.house.gov
+NC-07,House,NC,7,R,David Rouzer,R000603,@RepDavidRouzer,834069080,https://rouzer.house.gov
+NC-08,House,NC,8,R,Mark Harris,H001102,@RepMarkHarrisNC,,https://markharris.house.gov
+NC-09,House,NC,9,R,Richard Hudson,H001067,@RepRichHudson,935033864,https://hudson.house.gov
+NC-10,House,NC,10,R,Pat Harrigan,H001101,@RepPatHarrigan,,https://harrigan.house.gov
+NC-11,House,NC,11,R,Chuck Edwards,E000246,@RepChuckEdwards,1602748099792879616,https://edwards.house.gov
+NC-12,House,NC,12,D,Alma S. Adams,A000370,@RepAdams,2916086925,https://adams.house.gov
+NC-13,House,NC,13,R,Brad Knott,K000405,@RepKnott,,https://knott.house.gov
+NC-14,House,NC,14,R,Tim Moore,M001236,@RepTimMooreNC,,https://timmoore.house.gov
+ND-00,House,ND,0,R,Julie Fedorchak,F000482,@RepFedorchak,,https://fedorchak.house.gov
+NE-01,House,NE,1,R,Mike Flood,F000474,@USRepMikeFlood,,https://flood.house.gov
+NE-02,House,NE,2,R,Don Bacon,B001298,@RepDonBacon,818975124460335106,https://bacon.house.gov
+NE-03,House,NE,3,R,Adrian Smith,S001172,@RepAdrianSmith,296245061,https://adriansmith.house.gov
+NH-01,House,NH,1,D,Chris Pappas,P000614,@RepChrisPappas,1067748650485497862,https://pappas.house.gov
+NH-02,House,NH,2,D,Maggie Goodlander,G000604,@RepGoodlander,,https://goodlander.house.gov
+NJ-01,House,NJ,1,D,Donald Norcross,N000188,@DonaldNorcross,3122099613,https://norcross.house.gov
+NJ-02,House,NJ,2,R,Jefferson Van Drew,V000133,@Congressman_JVD,1468677099594698757,https://vandrew.house.gov
+NJ-03,House,NJ,3,D,"Herbert C. Conaway, Jr.",C001136,@RepHerbConaway,,https://conaway.house.gov
+NJ-04,House,NJ,4,R,Christopher H. Smith,S000522,,,https://chrissmith.house.gov
+NJ-05,House,NJ,5,D,Josh Gottheimer,G000583,@RepJoshG,815310506596691968,https://gottheimer.house.gov
+NJ-06,House,NJ,6,D,"Frank Pallone, Jr.",P000034,@FrankPallone,31801993,https://pallone.house.gov
+NJ-07,House,NJ,7,R,"Thomas H. Kean, Jr.",K000398,@CongressmanKean,1607422757670641665,https://kean.house.gov
+NJ-08,House,NJ,8,D,Robert Menendez,M001226,@RepMenendez,1603468242852397057,https://menendez.house.gov
+NJ-09,House,NJ,9,D,Nellie Pou,P000621,@RepNellie,,https://pou.house.gov
+NJ-10,House,NJ,10,D,LaMonica McIver,M001229,@RepLaMonica,,https://mciver.house.gov
+NJ-11,House,NJ,11,D,Analilia Mejia,M001246,@RepAnalilia,,https://mejia.house.gov
+NJ-12,House,NJ,12,D,Bonnie Watson Coleman,W000822,@RepBonnie,2968451607,https://watsoncoleman.house.gov
+NM-01,House,NM,1,D,Melanie A. Stansbury,S001218,@Rep_Stansbury,1404519992582942724,https://stansbury.house.gov
+NM-02,House,NM,2,D,Gabe Vasquez,V000136,@RepGabeVasquez,,https://vasquez.house.gov
+NM-03,House,NM,3,D,Teresa Leger Fernandez,L000273,@RepTeresaLF,1345147845926670337,https://fernandez.house.gov
+NV-01,House,NV,1,D,Dina Titus,T000468,@RepDinaTitus,122174004,https://titus.house.gov
+NV-02,House,NV,2,R,Mark E. Amodei,A000369,@MarkAmodeiNV2,402719755,https://amodei.house.gov
+NV-03,House,NV,3,D,Susie Lee,L000590,@RepSusieLee,1079061579973439488,https://susielee.house.gov
+NV-04,House,NV,4,D,Steven Horsford,H001066,@RepHorsford,389840566,https://horsford.house.gov
+NY-01,House,NY,1,R,Nick LaLota,L000598,@RepLaLota,1588581125177442305,https://lalota.house.gov
+NY-02,House,NY,2,R,Andrew R. Garbarino,G000597,@RepGarbarino,1344349650447433729,https://garbarino.house.gov
+NY-03,House,NY,3,D,Thomas R. Suozzi,S001201,@reptomsuozzi,,https://suozzi.house.gov
+NY-04,House,NY,4,D,Laura Gillen,G000602,@RepLauraGillen,,https://gillen.house.gov
+NY-05,House,NY,5,D,Gregory W. Meeks,M001137,@RepGregoryMeeks,22812754,https://meeks.house.gov
+NY-06,House,NY,6,D,Grace Meng,M001188,@RepGraceMeng,1051127714,https://meng.house.gov
+NY-07,House,NY,7,D,Nydia M. Velázquez,V000081,@NydiaVelazquez,164369297,https://velazquez.house.gov
+NY-08,House,NY,8,D,Hakeem S. Jeffries,J000294,@RepJeffries,467823431,https://jeffries.house.gov
+NY-09,House,NY,9,D,Yvette D. Clarke,C001067,@RepYvetteClarke,240812994,https://clarke.house.gov
+NY-10,House,NY,10,D,Daniel S. Goldman,G000599,@RepDanGoldman,1610019555371372544,https://goldman.house.gov
+NY-11,House,NY,11,R,Nicole Malliotakis,M000317,@RepNicole,1344750588026900481,https://malliotakis.house.gov
+NY-12,House,NY,12,D,Jerrold Nadler,N000002,@RepJerryNadler,40302336,https://nadler.house.gov
+NY-13,House,NY,13,D,Adriano Espaillat,E000297,@RepEspaillat,817076257770835968,https://espaillat.house.gov
+NY-14,House,NY,14,D,Alexandria Ocasio-Cortez,O000172,@RepAOC,1079104563280527364,https://ocasio-cortez.house.gov
+NY-15,House,NY,15,D,Ritchie Torres,T000486,@RepRitchie,1276403757224546304,https://ritchietorres.house.gov
+NY-16,House,NY,16,D,George Latimer,L000606,@RepGLatimer,,https://latimer.house.gov
+NY-17,House,NY,17,R,Michael Lawler,L000599,@RepMikeLawler,1590372047015886853,https://lawler.house.gov
+NY-18,House,NY,18,D,Patrick Ryan,R000579,@RepPatRyanNY,1569400849130049537,https://patryan.house.gov
+NY-19,House,NY,19,D,Josh Riley,R000622,,,https://riley.house.gov
+NY-20,House,NY,20,D,Paul Tonko,T000469,@RepPaulTonko,84119348,https://tonko.house.gov
+NY-21,House,NY,21,R,Elise M. Stefanik,S001196,@RepStefanik,2962813893,https://stefanik.house.gov
+NY-22,House,NY,22,D,John W. Mannion,M001231,@JohnMannionNY22,,https://mannion.house.gov
+NY-23,House,NY,23,R,Nicholas A. Langworthy,L000600,@RepLangworthy,,https://langworthy.house.gov
+NY-24,House,NY,24,R,Claudia Tenney,T000478,@RepTenney,797201048490430465,https://tenney.house.gov
+NY-25,House,NY,25,D,Joseph D. Morelle,M001206,@RepJoeMorelle,1064595993222615040,https://morelle.house.gov
+NY-26,House,NY,26,D,Timothy M. Kennedy,K000402,@reptimkennedy,,https://kennedy.house.gov
+OH-01,House,OH,1,D,Greg Landsman,L000601,@repgreglandsman,,https://landsman.house.gov
+OH-02,House,OH,2,R,David J. Taylor,T000490,@RepDaveTaylor,,https://taylor.house.gov
+OH-03,House,OH,3,D,Joyce Beatty,B001281,@RepBeatty,1531521632,https://beatty.house.gov
+OH-04,House,OH,4,R,Jim Jordan,J000289,@Jim_Jordan,18166778,https://jordan.house.gov
+OH-05,House,OH,5,R,Robert E. Latta,L000566,@BobLatta,15394954,https://latta.house.gov
+OH-06,House,OH,6,R,Michael A. Rulli,R000619,@repmichaelrulli,,https://rulli.house.gov
+OH-07,House,OH,7,R,Max L. Miller,M001222,@repmaxmiller,,https://maxmiller.house.gov
+OH-08,House,OH,8,R,Warren Davidson,D000626,@Rep_Davidson,1762595748238213120,https://davidson.house.gov
+OH-09,House,OH,9,D,Marcy Kaptur,K000009,@RepMarcyKaptur,581141508,https://kaptur.house.gov
+OH-10,House,OH,10,R,Michael R. Turner,T000463,@RepMikeTurner,51228911,https://turner.house.gov
+OH-11,House,OH,11,D,Shontel M. Brown,B001313,@RepShontelBrown,1456381091598700556,https://shontelbrown.house.gov
+OH-12,House,OH,12,R,Troy Balderson,B001306,@RepBalderson,1037341536592310272,https://balderson.house.gov
+OH-13,House,OH,13,D,Emilia Strong Sykes,S001223,@RepEmiliaSykes,1611527835742519297,https://sykes.house.gov
+OH-14,House,OH,14,R,David P. Joyce,J000295,@RepDaveJoyce,976969338,https://joyce.house.gov
+OH-15,House,OH,15,R,Mike Carey,C001126,@RepMikeCarey,1457745193197780993,https://carey.house.gov
+OK-01,House,OK,1,R,Kevin Hern,H001082,@repkevinhern,1067818539179024386,https://hern.house.gov
+OK-02,House,OK,2,R,Josh Brecheen,B001317,@repbrecheen,,https://brecheen.house.gov
+OK-03,House,OK,3,R,Frank D. Lucas,L000491,@RepFrankLucas,242772524,https://lucas.house.gov
+OK-04,House,OK,4,R,Tom Cole,C001053,@TomColeOK04,23124635,https://cole.house.gov
+OK-05,House,OK,5,R,Stephanie I. Bice,B000740,@RepBice,1344260196227555334,https://bice.house.gov
+OR-01,House,OR,1,D,Suzanne Bonamici,B001278,@RepBonamici,558769636,https://bonamici.house.gov
+OR-02,House,OR,2,R,Cliff Bentz,B000668,@RepBentz,1345788865911656454,https://bentz.house.gov
+OR-03,House,OR,3,D,Maxine Dexter,D000635,@RepDexterOR,,https://dexter.house.gov
+OR-04,House,OR,4,D,Val T. Hoyle,H001094,@repvalhoyle,1612865196489412608,https://hoyle.house.gov
+OR-05,House,OR,5,D,Janelle S. Bynum,B001326,@RepBynum,,https://bynum.house.gov
+OR-06,House,OR,6,D,Andrea Salinas,S001226,@repsalinas,,https://salinas.house.gov
+PA-01,House,PA,1,R,Brian K. Fitzpatrick,F000466,@RepBrianFitz,816303263586914304,https://fitzpatrick.house.gov
+PA-02,House,PA,2,D,Brendan F. Boyle,B001296,@CongBoyle,4304448314,https://boyle.house.gov
+PA-03,House,PA,3,D,Dwight Evans,E000296,@RepDwightEvans,90639372,https://evans.house.gov
+PA-04,House,PA,4,D,Madeleine Dean,D000631,@RepDean,567508925,https://dean.house.gov
+PA-05,House,PA,5,D,Mary Gay Scanlon,S001205,@RepMGS,1067541214671577093,https://scanlon.house.gov
+PA-06,House,PA,6,D,Chrissy Houlahan,H001085,@RepHoulahan,1052896620797460481,https://houlahan.house.gov
+PA-07,House,PA,7,R,Ryan Mackenzie,M001230,@RepMackenzie,,https://mackenzie.house.gov
+PA-08,House,PA,8,R,"Robert P. Bresnahan, Jr.",B001327,@RepBresnahan,,https://bresnahan.house.gov
+PA-09,House,PA,9,R,Daniel Meuser,M001204,@RepMeuser,1080574793630527505,https://meuser.house.gov
+PA-10,House,PA,10,R,Scott Perry,P000605,@RepScottPerry,18773159,https://perry.house.gov
+PA-11,House,PA,11,R,Lloyd Smucker,S001199,@RepSmucker,41417564,https://smucker.house.gov
+PA-12,House,PA,12,D,Summer L. Lee,L000602,@RepSummerLee,,https://summerlee.house.gov
+PA-13,House,PA,13,R,John Joyce,J000302,@RepJohnJoyce,1082311988926124036,https://johnjoyce.house.gov
+PA-14,House,PA,14,R,Guy Reschenthaler,R000610,@GReschenthaler,4205133682,https://reschenthaler.house.gov
+PA-15,House,PA,15,R,Glenn Thompson,T000467,@CongressmanGT,18967498,https://thompson.house.gov
+PA-16,House,PA,16,R,Mike Kelly,K000376,@MikeKellyPA,935368364,https://kelly.house.gov
+PA-17,House,PA,17,D,Christopher R. Deluzio,D000530,@RepDeluzio,1608934316779921408,https://deluzio.house.gov
+RI-01,House,RI,1,D,Gabe Amo,A000380,@RepGabeAmo,,https://amo.house.gov
+RI-02,House,RI,2,D,Seth Magaziner,M001223,@Rep_Magaziner,,https://magaziner.house.gov
+SC-01,House,SC,1,R,Nancy Mace,M000194,@RepNancyMace,1343597700542038017,https://mace.house.gov
+SC-02,House,SC,2,R,Joe Wilson,W000795,@RepJoeWilson,254082173,https://joewilson.house.gov
+SC-03,House,SC,3,R,Sheri Biggs,B001325,@repsheribiggs,,https://sheribiggs.house.gov
+SC-04,House,SC,4,R,William R. Timmons IV,T000480,@RepTimmons,1079770852302958592,https://timmons.house.gov
+SC-05,House,SC,5,R,Ralph Norman,N000190,@RepRalphNorman,880480631108644864,https://norman.house.gov
+SC-06,House,SC,6,D,James E. Clyburn,C000537,@RepJamesClyburn,188019606,https://clyburn.house.gov
+SC-07,House,SC,7,R,Russell Fry,F000478,@RepRussellFry,1603514304354983941,https://fry.house.gov
+SD-00,House,SD,0,R,Dusty Johnson,J000301,@RepDustyJohnson,1074782372594413569,https://dustyjohnson.house.gov
+TN-01,House,TN,1,R,Diana Harshbarger,H001086,@RepHarshbarger,1345787285179162624,https://harshbarger.house.gov
+TN-02,House,TN,2,R,Tim Burchett,B001309,@RepTimBurchett,1028854804087492613,https://burchett.house.gov
+TN-03,House,TN,3,R,"Charles J. ""Chuck"" Fleischmann",F000459,@RepChuck,235190657,https://fleischmann.house.gov
+TN-04,House,TN,4,R,Scott DesJarlais,D000616,@DesJarlaisTN04,235312723,https://desjarlais.house.gov
+TN-05,House,TN,5,R,Andrew Ogles,O000175,@repogles,,https://ogles.house.gov
+TN-06,House,TN,6,R,John W. Rose,R000612,@RepJohnRose,1081312310059253763,https://johnrose.house.gov
+TN-07,House,TN,7,R,Matt Van Epps,V000139,@repvanepps,,https://vanepps.house.gov
+TN-08,House,TN,8,R,David Kustoff,K000392,@RepDavidKustoff,816012124505931780,https://kustoff.house.gov
+TN-09,House,TN,9,D,Steve Cohen,C001068,@RepCohen,162069635,https://cohen.house.gov
+TX-01,House,TX,1,R,Nathaniel Moran,M001224,@RepNateMoran,,https://moran.house.gov
+TX-02,House,TX,2,R,Dan Crenshaw,C001120,@RepDanCrenshaw,1080894931311431682,https://crenshaw.house.gov
+TX-03,House,TX,3,R,Keith Self,S001224,@repkeithself,,https://keithself.house.gov
+TX-04,House,TX,4,R,Pat Fallon,F000246,@RepPatFallon,1343258042704527362,https://fallon.house.gov
+TX-05,House,TX,5,R,Lance Gooden,G000589,,,https://gooden.house.gov
+TX-06,House,TX,6,R,Jake Ellzey,E000071,@RepEllzey,1366523868253458437,https://ellzey.house.gov
+TX-07,House,TX,7,D,Lizzie Fletcher,F000468,@RepFletcher,1075904377221722113,https://fletcher.house.gov
+TX-08,House,TX,8,R,Morgan Luttrell,L000603,@RepLuttrell,1603028043454447621,https://luttrell.house.gov
+TX-09,House,TX,9,D,Al Green,G000553,@RepAlGreen,156333623,https://algreen.house.gov
+TX-10,House,TX,10,R,Michael T. McCaul,M001157,@RepMcCaul,26424123,https://mccaul.house.gov
+TX-11,House,TX,11,R,August Pfluger,P000048,@RepPfluger,1341120751399809026,https://pfluger.house.gov
+TX-12,House,TX,12,R,Craig A. Goldman,G000601,@RepCraigGoldman,,https://craiggoldman.house.gov
+TX-13,House,TX,13,R,Ronny Jackson,J000304,@RepRonnyJackson,1341903465610686464,https://jackson.house.gov
+TX-14,House,TX,14,R,"Randy K. Weber, Sr.",W000814,@TXRandy14,1058051748,https://weber.house.gov
+TX-15,House,TX,15,R,Monica De La Cruz,D000594,@RepMonicaDLC,,https://delacruz.house.gov
+TX-16,House,TX,16,D,Veronica Escobar,E000299,@RepEscobar,1075517806551154689,https://escobar.house.gov
+TX-17,House,TX,17,R,Pete Sessions,S000250,@PeteSessions,24735461,https://sessions.house.gov
+TX-18,House,TX,18,D,Christian D. Menefee,M001245,@RepCDMenefee,,https://menefee.house.gov
+TX-19,House,TX,19,R,Jodey C. Arrington,A000375,@RepArrington,816284664658874368,https://arrington.house.gov
+TX-20,House,TX,20,D,Joaquin Castro,C001091,@JoaquinCastrotx,231510077,https://castro.house.gov
+TX-21,House,TX,21,R,Chip Roy,R000614,@RepChipRoy,1082790600292925440,https://roy.house.gov
+TX-22,House,TX,22,R,Troy E. Nehls,N000026,@RepTroyNehls,1347318288850825217,https://nehls.house.gov
+TX-24,House,TX,24,R,Beth Van Duyne,V000134,@RepBethVanDuyne,1339633259349745670,https://vanduyne.house.gov
+TX-25,House,TX,25,R,Roger Williams,W000816,@RepRWilliams,1077446982,https://williams.house.gov
+TX-26,House,TX,26,R,Brandon Gill,G000603,@repbrandongill,,https://gill.house.gov
+TX-27,House,TX,27,R,Michael Cloud,C001115,@RepMichaelCloud,1039879658400112640,https://cloud.house.gov
+TX-28,House,TX,28,D,Henry Cuellar,C001063,@RepCuellar,210926192,https://cuellar.house.gov
+TX-29,House,TX,29,D,Sylvia R. Garcia,G000587,@RepSylviaGarcia,1080587263132733442,https://sylviagarcia.house.gov
+TX-30,House,TX,30,D,Jasmine Crockett,C001130,@RepJasmine,1609974443631157248,https://crockett.house.gov
+TX-31,House,TX,31,R,John R. Carter,C001051,@JudgeCarter,18030431,https://carter.house.gov
+TX-32,House,TX,32,D,Julie Johnson,J000310,@RepJulieJohnson,,https://juliejohnson.house.gov
+TX-33,House,TX,33,D,Marc A. Veasey,V000131,@RepVeasey,1074129612,https://veasey.house.gov
+TX-34,House,TX,34,D,Vicente Gonzalez,G000581,@RepGonzalez,818536152588238849,https://gonzalez.house.gov
+TX-35,House,TX,35,D,Greg Casar,C001131,@RepCasar,1499512178013057032,https://casar.house.gov
+TX-36,House,TX,36,R,Brian Babin,B001291,@RepBrianBabin,2929491549,https://babin.house.gov
+TX-37,House,TX,37,D,Lloyd Doggett,D000399,@RepLloydDoggett,153944899,https://doggett.house.gov
+TX-38,House,TX,38,R,Wesley Hunt,H001095,@RepWPH,1602751001756311556,https://hunt.house.gov
+UT-01,House,UT,1,R,Blake D. Moore,M001213,@RepBlakeMoore,1337452596093587462,https://blakemoore.house.gov
+UT-02,House,UT,2,R,Celeste Maloy,M001228,@RepMaloyUtah,,https://maloy.house.gov
+UT-03,House,UT,3,R,Mike Kennedy,K000403,@repmikekennedy,,https://mikekennedy.house.gov
+UT-04,House,UT,4,R,Burgess Owens,O000086,@RepBurgessOwens,1344481217685692416,https://owens.house.gov
+VA-01,House,VA,1,R,Robert J. Wittman,W000804,@RobWittman,15356407,https://wittman.house.gov
+VA-02,House,VA,2,R,Jennifer A. Kiggans,K000399,@RepJenKiggans,,https://kiggans.house.gov
+VA-03,House,VA,3,D,"Robert C. ""Bobby"" Scott",S000185,@BobbyScott,161791703,https://bobbyscott.house.gov
+VA-04,House,VA,4,D,Jennifer L. McClellan,M001227,@RepMcClellan,,https://mcclellan.house.gov
+VA-05,House,VA,5,R,John J. McGuire III,M001239,@RepJohnMcGuire,,https://mcguire.house.gov
+VA-06,House,VA,6,R,Ben Cline,C001118,@RepBenCline,1072158357237174272,https://cline.house.gov
+VA-07,House,VA,7,D,Eugene Simon Vindman,V000138,@RepVindman,,https://vindman.house.gov
+VA-08,House,VA,8,D,"Donald S. Beyer, Jr.",B001292,@RepDonBeyer,2962868158,https://beyer.house.gov
+VA-09,House,VA,9,R,H. Morgan Griffith,G000568,@RepMGriffith,234057152,https://morgangriffith.house.gov
+VA-10,House,VA,10,D,Suhas Subramanyam,S001230,@RepSuhas,,https://subramanyam.house.gov
+VA-11,House,VA,11,D,James R. Walkinshaw,W000831,@Rep_Walkinshaw,,https://walkinshaw.house.gov
+VT-00,House,VT,0,D,Becca Balint,B001318,@RepBeccaB,1606115178210365448,https://balint.house.gov
+WA-01,House,WA,1,D,Suzan K. DelBene,D000617,@RepDelBene,995193054,https://delbene.house.gov
+WA-02,House,WA,2,D,Rick Larsen,L000560,@RepRickLarsen,404132211,https://larsen.house.gov
+WA-03,House,WA,3,D,Marie Gluesenkamp Perez,G000600,@RepMGP,1603127874512453632,https://gluesenkampperez.house.gov
+WA-04,House,WA,4,R,Dan Newhouse,N000189,@RepNewhouse,2930635215,https://newhouse.house.gov
+WA-05,House,WA,5,R,Michael Baumgartner,B001322,@repbaumgartner,,https://baumgartner.house.gov
+WA-06,House,WA,6,D,Emily Randall,R000621,,,https://randall.house.gov
+WA-07,House,WA,7,D,Pramila Jayapal,J000298,@RepJayapal,815733290955112448,https://jayapal.house.gov
+WA-08,House,WA,8,D,Kim Schrier,S001216,@RepKimSchrier,1080462532815532032,https://schrier.house.gov
+WA-09,House,WA,9,D,Adam Smith,S000510,@RepAdamSmith,58928690,https://adamsmith.house.gov
+WA-10,House,WA,10,D,Marilyn Strickland,S001159,@RepStricklandWA,1343646545955213312,https://strickland.house.gov
+WI-01,House,WI,1,R,Bryan Steil,S001213,@RepBryanSteil,1075205691621720064,https://steil.house.gov
+WI-02,House,WI,2,D,Mark Pocan,P000607,@RepMarkPocan,1206227149,https://pocan.house.gov
+WI-03,House,WI,3,R,Derrick Van Orden,V000135,@RepVanOrden,1598778014401269760,https://vanorden.house.gov
+WI-04,House,WI,4,D,Gwen Moore,M001160,@RepGwenMoore,22669526,https://gwenmoore.house.gov
+WI-05,House,WI,5,R,Scott Fitzgerald,F000471,@RepFitzgerald,1004891731,https://fitzgerald.house.gov
+WI-06,House,WI,6,R,Glenn Grothman,G000576,@RepGrothman,2976606250,https://grothman.house.gov
+WI-07,House,WI,7,R,Thomas P. Tiffany,T000165,@RepTiffany,1267841066335682562,https://tiffany.house.gov
+WI-08,House,WI,8,R,Tony Wied,W000829,@RepTonyWied,,https://wied.house.gov
+WV-01,House,WV,1,R,Carol D. Miller,M001205,@RepCarolMiller,1081318716573470720,https://miller.house.gov
+WV-02,House,WV,2,R,Riley M. Moore,M001235,@RepRileyMoore,,https://rileymoore.house.gov
+WY-00,House,WY,0,R,Harriet M. Hageman,H001096,@RepHageman,,https://hageman.house.gov

@@ -1,0 +1,35 @@
+# Congressional X posts about Nvidia and Jensen Huang
+
+**Draft; not independently audited.** The posts collection and the joins between posts, authors and filing records still need independent source audits.
+
+Among {{members}} serving members of Congress, {{crit_yes}} of {{gift_yes}} ({{crit_yes_pct}}) with recorded gifts from people listing Anthropic as their employer posted criticism of Nvidia or its chief executive, Jensen Huang. Among members with no recorded gifts in that channel, {{crit_no}} of {{gift_no}} ({{crit_no_pct}}) did. The odds ratio was {{main_or}} ({{conf}}% confidence interval {{main_ci}}). Across the gift tiers the share rose from {{zero_whole}} of members with no such gifts to {{top_whole}} of members with {{top_amount}} or more. Both independent readers had to classify a post as critical or hostile for it to count.
+
+Most of the gap was in **who posted on the subject at all**. The subject includes Nvidia, Jensen Huang and advanced chips for China. The two groups' rates were {{about_yes}} of {{gift_yes}} ({{about_yes_pct}}) and {{about_no}} of {{gift_no}} ({{about_no_pct}}). Among members who posted on the subject, about the same share posted criticism: {{crit_yes}} of {{about_yes}} ({{cond_yes_pct}}) and {{crit_no}} of {{about_no}} ({{cond_no_pct}}). The odds ratio for this comparison was {{cond_or}} ({{conf}}% confidence interval {{cond_ci}}). Criticism also accounted for about {{mix_pct}} of the on-topic posts in each group ({{mix_yes}} and {{mix_no}}). The subject-posting comparison was added after looking at the first results. [Analysis report](expected/analysis_report.md) · [Subject-posting calculations](expected/cards/derived.tsv)
+
+The Democratic-only and Senate-only intervals for the headline comparison include equal odds. Members with Anthropic employee gifts also posted more criticism of the administration's chip policy, including posts that faulted the policy alone. On the matched filing basis (gifts since {{mirror_start}}), {{nv_subject_with}} with Nvidia employee gifts and {{nv_subject_without}} without them posted on the subject (odds ratio {{nv_subject_or}}, {{conf}}% confidence interval {{nv_subject_ci}}), and the corresponding counts for Anthropic employee gifts were {{anth_subject_with}} and {{anth_subject_without}} (odds ratio {{anth_subject_or}}, {{conf}}% interval {{anth_subject_ci}}). Gifts from either company's employees went together with posting on the subject, more strongly for Anthropic, and only the Anthropic employee comparison had a criticism interval above equal odds (Anthropic odds ratio {{anth_crit_or}}, {{conf}}% interval {{anth_crit_ci}}, and Nvidia odds ratio {{nv_crit_or}}, {{conf}}% interval {{nv_crit_ci}}). A record of giving alongside a record of posts shows an association. A person's gift is that person's own money. Employer labels come from filings, and the dates on file do not establish that gifts came first. [Methods](METHODS.md)
+
+## Draft cards
+
+[![Gift tiers and share posting criticism](cards/a1-staircase.png)](cards/a1-staircase.html)
+
+[![Posting on the subject, then posting criticism among those who posted](cards/d1-two-steps.png)](cards/d1-two-steps.html)
+
+[![Who posts about it and who posts criticism, by gift tier](cards/d3-one-rises-one-stays-flat.png)](cards/d3-one-rises-one-stays-flat.html)
+
+[![Anthropic and Nvidia employee, PAC and named lobbyist comparisons](cards/b2-mirror.png)](cards/b2-mirror.html)
+
+[![Post types, including criticism of the administration](cards/b4-post-types.png)](cards/b4-post-types.html)
+
+[All {{cards}} draft cards and their HTML](cards/README.md)
+
+[b2-mirror](cards/b2-mirror.html) and [b6-staircases](cards/b6-staircases.html) show the criticism outcome only.
+
+## Coverage
+
+The collection covers {{window}} in America/Chicago. The timeline snapshot contains {{posts}} posts and the blind coding file contains {{selected}}. Some account timelines were unreachable or incomplete. Deleted or withheld posts, exact repost dates and image-only material can be missing. Pure reposts can carry the date of the original status. The primary results include reliably placed reposts. The daily checks omit those with only inferred dates. [Collection and coding details](METHODS.md)
+
+A second window, {{next_window}}, is being collected and coded. This release covers the first window only.
+
+## Reproduce
+
+With Python {{python_min}} or later and NumPy {{numpy_pin}}, run `python3 reproduce.py` from the repository root. It works offline, writes to a new directory and ends with `REPRODUCED` or `NOT REPRODUCED` with the differences. [Instructions for independent and AI-agent reproduction](AGENTS.md) · [Data dictionary and file hashes](DATA.md) · [License](LICENSE)

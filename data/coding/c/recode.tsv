@@ -1,0 +1,41 @@
+pid	about	names_huang	target	stance_hn	intensity	stance_admin	calls_for	own_words	basis	confidence
+P0380	yes	no	nvidia	neutral	0	not_mentioned	none	yes	These are NVIDIA's most significant rivals in AI training and inference chips	high
+P0381	no	na	na	na	na	na	na	na	Housing affordability and interest rates	high
+P0382	yes	no	china	neutral	0	neutral	other	yes	is China trying to steal sensitive information from large US tech companies?	high
+P0383	yes	yes	process	neutral	0	not_mentioned	none	yes	Jensen Huang is set to testify before key House committees.	medium
+P0384	no	na	na	na	na	na	na	na	Huawei criminal conviction	high
+P0385	yes	yes	administration	critical	2	critical	testimony	yes	Secretary Lutnick and Jensen Huang must answer them before Congress.	high
+P0386	no	na	na	na	na	na	na	na	Historic school designation	high
+P0387	yes	no	other	neutral	0	not_mentioned	other	repost_only	allowed to own Nvidia while they write the chip rules	medium
+P0388	no	na	na	na	na	na	na	na	AI regulation and export of unspecified technology	medium
+P0389	yes	yes	nvidia	critical	1	neutral	none	yes	No national security risk? Based on what?	medium
+P0390	yes	no	nvidia	hostile	3	not_mentioned	legislation	repost_only	This is the opposite of what Nvidia and the Chinese Communist Party wanted. Seems like their operation backfired spectacularly.	medium
+P0391	yes	no	administration	neutral	0	critical	other	yes	Why didn’t the Department of Commerce block the sale of our most advanced chips to China?	high
+P0392	yes	yes	huang	hostile	3	not_mentioned	none	repost_only	Jensen Huang had romantic relationship with alleged Chinese spy	medium
+P0393	no	na	na	na	na	na	na	na	AI competition and export legislation without named products	medium
+P0394	yes	yes	administration	hostile	3	critical	none	yes	a CEO who let chips reach China &amp; was compromised by a spy!	high
+P0395	yes	no	administration	neutral	0	critical	none	yes	Trump is laser-focused on undercutting national security to keep his NVIDIA stock booming.	high
+P0396	yes	no	administration	neutral	0	critical	other	yes	demanding that the Trump Administration preserve all records related to NVIDIA’s AI chip exports to China	high
+P0397	no	na	na	na	na	na	na	na	Funding for semiconductor research and training	high
+P0398	yes	yes	administration	critical	2	critical	testimony	yes	Jensen Huang, Secretary Lutnick, and Secretary Bessent must also testify under oath	high
+P0399	yes	yes	huang	critical	2	critical	other	yes	serious questions are emerging about his ties to an alleged Chinese spy and what Trump knew	medium
+P0400	yes	no	other	neutral	0	not_mentioned	halt_sales	yes	demand an immediate ban on the exporting of advanced AI chips to the PRC	high
+P0401	no	na	na	na	na	na	na	na	Restrictions involving AI chips and unnamed foreign buyers	medium
+P0402	yes	yes	huang	critical	1	not_mentioned	other	repost_only	Does he still have a security clearance?	high
+P0403	yes	yes	huang	hostile	3	not_mentioned	investigation	yes	We need to know how much the Chinese spy influenced CEO Jensen’s decision.	high
+P0404	yes	yes	administration	hostile	3	critical	none	yes	was involved with a Chinese spy suspected of smuggling advanced American technology into China	high
+P0405	yes	yes	administration	neutral	0	critical	none	repost_only	So why reinstate him if the investigation isn’t completed?	medium
+P0406	yes	yes	administration	hostile	3	critical	investigation	yes	Jensen Huang reportedly had a relationship with a woman linked to Chinese intelligence.	high
+P0407	no	na	na	na	na	na	na	na	Closing a chip loophole with no named destination	medium
+P0408	no	na	na	na	na	na	na	na	Veterans technology training	high
+P0409	no	na	na	na	na	na	na	na	Energy legislation and newspaper criticism	high
+P0410	yes	no	china	neutral	0	not_mentioned	halt_sales	yes	America’s most advanced chips should power American innovation, not China’s military and AI ambitions.	high
+P0411	yes	no	administration	neutral	0	critical	none	yes	The president is supposed to be looking out for the country's national security, not NVIDIA's stock price	high
+P0412	yes	no	nvidia	critical	1	not_mentioned	investigation	yes	The Nvidia scandal may be just the tip of the iceberg.	medium
+P0413	no	na	na	na	na	na	na	na	Markets, elections and semiconductor production in Arizona	high
+P0414	yes	yes	administration	critical	2	critical	testimony	yes	Lutnick, his nepo sons and Jensen have to come before the Senate Banking Committee.	high
+P0415	no	na	na	na	na	na	na	na	Regulations for unspecified advanced AI technology	medium
+P0416	yes	no	administration	neutral	0	critical	none	repost_only	Did Trump's Commerce Secretary compromise our national security	high
+P0417	yes	yes	administration	neutral	0	neutral	none	repost_only	Jensen Huang's reinstatement may have added as much as $15 million	medium
+P0418	yes	yes	huang	hostile	3	not_mentioned	none	repost_only	resigning was the right choice	high
+P0419	yes	yes	huang	critical	2	critical	none	yes	the national security threat posed by his push to export advanced AI chips to China	high

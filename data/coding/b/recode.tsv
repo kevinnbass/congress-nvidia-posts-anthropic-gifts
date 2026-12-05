@@ -1,0 +1,41 @@
+pid	about	names_huang	target	stance_hn	intensity	stance_admin	calls_for	own_words	basis	confidence
+P0799	yes	no	nvidia	critical	2	critical	none	repost_only	There are serious national security questions we need answered about the Nvidia situation.	medium
+P0798	yes	no	nvidia	critical	1	not_mentioned	none	repost_only	The Nvidia scandal is way worse than you think	medium
+P0797	yes	yes	huang	critical	2	neutral	investigation	repost_only	calling for a full investigation into Jensen Huang’s actions	medium
+P0796	yes	yes	process	neutral	0	neutral	none	repost_only	statement on Trump Administration involvment with reinstatement of Nvidia CEO Jensen Huang	high
+P0795	yes	no	other	neutral	0	supportive	legislation	yes	stop our chips from being sold to China	medium
+P0794	yes	yes	administration	hostile	3	critical	none	yes	including with a woman U.S. officials believed was working with Chinese intelligence.	high
+P0793	yes	no	administration	neutral	0	critical	other	yes	a shell company was smuggling advanced AI chips to China	high
+P0792	yes	yes	nvidia	hostile	3	neutral	none	repost_only	Jensen Huang’s affair with a Chinese intelligence asset	high
+P0791	yes	yes	nvidia	critical	1	neutral	other	repost_only	on what basis did the board conclude there was no risk?	medium
+P0790	no	na	na	na	na	na	na	na	investigation of Trump administration over unspecified news	low
+P0789	yes	yes	administration	critical	1	critical	testimony	repost_only	The real scandal here is not just what Jensen Huang did	medium
+P0788	yes	yes	administration	hostile	3	critical	none	yes	whose reckless transgressions undermined our competitiveness with China along with U.S. national security	high
+P0787	yes	yes	administration	neutral	0	critical	legislation	yes	The Commerce Department cannot continue jeopardizing our national security	high
+P0786	yes	yes	huang	critical	1	neutral	other	yes	Did he ignore it?	medium
+P0785	no	na	na	na	na	na	na	na	cloud security legislation	high
+P0784	yes	no	other	neutral	0	supportive	legislation	yes	We need to pass my MATCH Act	medium
+P0783	yes	no	administration	neutral	0	critical	none	repost_only	didn’t get full cooperation from the U.S. government	high
+P0782	yes	no	administration	neutral	0	critical	legislation	yes	stop the Trump administration from ignoring intelligence	high
+P0781	yes	yes	nvidia	critical	2	critical	legislation	yes	Huang and NVIDIA still owe Congress answers.	high
+P0780	yes	no	administration	neutral	0	critical	investigation	repost_only	probe whether Lutnick’s family finances shaped his response to the NVIDIA spy scandal	medium
+P0779	yes	no	other	neutral	0	not_mentioned	legislation	yes	stop our chips from being sold to China	high
+P0778	no	na	na	na	na	na	na	na	restrictions on advanced chips with no destination named	medium
+P0777	yes	no	administration	neutral	0	critical	testimony	yes	must explain to Congress why they have not closed export control loopholes	high
+P0776	yes	no	nvidia	critical	2	not_mentioned	none	yes	when you sell Nvidia chips to China, you are selling them to Autocracy Inc	medium
+P0775	yes	yes	administration	supportive	0	supportive	none	repost_only	I believe my intervention was very important.	medium
+P0774	yes	no	administration	neutral	0	critical	none	repost_only	“inexcusable” that the Commerce Department has not closed loopholes that allow China to access advanced artificial intelligence chips	high
+P0773	yes	no	administration	neutral	0	supportive	legislation	yes	This is a good first step by @CommerceGov	high
+P0772	yes	yes	huang	critical	2	not_mentioned	testimony	yes	Jensen Huang needs to testify before Congress	high
+P0771	no	na	na	na	na	na	na	na	energy bill and news coverage	high
+P0770	yes	yes	administration	neutral	0	critical	other	yes	Putting aside the question of rehiring Huang, we should all be concerned about the Administration’s role	high
+P0769	no	na	na	na	na	na	na	na	advancing AI in the face of proposed pause	high
+P0768	no	na	na	na	na	na	na	na	veterans benefits and training	high
+P0767	no	na	na	na	na	na	na	na	account of a woman passing intelligence to a foreign service	medium
+P0766	yes	yes	administration	hostile	3	critical	other	yes	a powerful AI CEO compromised by his affair with a Chinese spy	high
+P0765	yes	yes	huang	critical	2	critical	testimony	yes	Their greed and selfishness have put America’s security at risk.	high
+P0764	yes	no	nvidia	critical	1	not_mentioned	none	yes	Who is paying for this influence campaign? China, @nvidia ?	medium
+P0763	yes	yes	administration	hostile	3	critical	none	yes	We still don’t know how compromised Huang is!	high
+P0762	yes	no	other	neutral	0	not_mentioned	none	yes	Spying Suspect’s Chip Network Has Ties to Chinese Military Suppliers	medium
+P0761	yes	no	other	neutral	0	not_mentioned	none	yes	Blackwell servers started shipping in December 2024	medium
+P0760	yes	yes	nvidia	hostile	3	not_mentioned	legislation	repost_only	may very well be convicted in the United States or other nations of violating espionage and export control laws	high

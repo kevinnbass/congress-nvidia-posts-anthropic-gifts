@@ -1,0 +1,17 @@
+PASS | input | 799 rows, 799 distinct pids
+PASS | pid coverage | 799 rows, 799 distinct pids, expected 799, missing [], extra [], duplicate []
+PASS | allowed values | 799 rows checked
+PASS | na in columns 3–9 | 799 rows checked
+PASS | exact basis | 585/585 (100.00%), exceptions none
+PASS | basis length | 799 rows checked
+PASS | stance and intensity | 585 about=yes rows checked
+PASS | batch order | 799 rows expected in this pass
+PASS | recode pid coverage | 40 rows, 40 distinct pids, expected 40, missing [], extra [], duplicate []
+PASS | recode allowed values | 40 rows checked
+PASS | recode na in columns 3–9 | 40 rows checked
+PASS | recode exact basis | 28/28 (100.00%), exceptions none
+PASS | recode basis length | 40 rows checked
+PASS | recode stance and intensity | 28 about=yes rows checked
+PASS | recode batch order | 40 rows expected in this pass
+PASS | validation controls | valid and deliberately invalid sample rows checked
+PASS | codes.tsv read-back | header and all rows match the validated table

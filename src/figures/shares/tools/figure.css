@@ -1,0 +1,49 @@
+.mast .pg{white-space:nowrap}
+.sub{margin-top:7px;font-size:11.5px;line-height:1.45;color:#4A4843}
+.figure{padding:12px 13px 10px}
+.figure svg{width:100%;height:auto}
+.figure-title{font-size:11.5px;font-weight:700;line-height:1.35;margin-bottom:7px}
+.figure-key{color:#77736A;font-size:10px;line-height:1.4}
+.figure-key b{color:#141413;font-size:10.5px}
+.card-notes{margin-top:9px;font-size:10.5px;line-height:1.43;color:#4A4843}
+.card-notes p+p{margin-top:4px}
+.svg-label{font-size:10px;line-height:1.2;text-align:center;white-space:nowrap;color:#141413}
+.svg-label.left{text-align:left}
+.svg-label.right{text-align:right}
+.svg-label.inline{font-size:9.5px}
+.svg-label.muted{color:#77736A}
+.svg-label.value{font-size:12px;font-weight:600}
+.svg-label.large{font-size:13px;font-weight:700}
+.svg-label.accent{color:#9A3E20}
+.svg-label.tier{font-size:9.5px;line-height:1.15}
+.interval-sample{display:inline-block;width:14px;margin-right:4px;height:6px;vertical-align:baseline;border-bottom:1px solid #77736A}
+.unit-key{display:flex;align-items:center;gap:11px;margin-bottom:12px}
+.unit-key span{display:inline-flex;align-items:center;gap:4px}
+.swatch{display:inline-block;width:8px;height:8px;border-radius:50%;border:1px solid #A9A396;background:#fff;flex:none}
+.swatch.filled{background:#C96442;border-color:#C96442}
+.units+.units{border-top:1px solid #EEEBE2;margin-top:9px;padding-top:8px}
+.unit-head{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin-bottom:4px;font-size:11px}
+.unit-head strong{font-size:14px}
+.unit-head small{font-size:10px;color:#77736A}
+.heroes{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:8px}
+.heroes .hero{margin-top:0;padding-left:9px}
+.heroes .hero.none{border-color:#A9A396}
+.heroes .hero .n{font-size:47px}
+.heroes .hero .l{font-size:12px;margin-top:6px}
+.heroes .hero .s{margin-top:4px}
+.party-heads{display:grid;grid-template-columns:1fr 1fr;text-align:center;padding-left:26px}
+.party-heads .figure-title{margin-bottom:2px}
+.odds-line{font-size:10.4px;line-height:1.42;color:#4A4843}
+.odds-line b{white-space:nowrap}
+.mosaic-key{display:flex;justify-content:space-between;gap:6px;flex-wrap:wrap;margin-top:4px}
+.svg-label.mosaic-share{font-size:10.25px}
+.stack-key{display:flex;justify-content:space-between;gap:8px;margin-bottom:11px}
+.stack-key span{display:flex;align-items:center;gap:5px}
+.stack-key .swatch{border-radius:1px}
+.stack-key .swatch.none{background:#A9A396}
+.stack-row+.stack-row{margin-top:12px}
+.stack-row .figure-title{margin-bottom:4px}
+.stack-details{font-size:9.5px;line-height:1.35;color:#77736A;font-weight:400}
+.gap-key{display:flex;justify-content:space-between;gap:10px;margin-top:5px}
+.gap-legend .swatch{margin-right:4px}
+.gap-legend .swatch.filled{border-radius:1px}

@@ -1,0 +1,11 @@
+{
+  "timezone": "America/Chicago",
+  "window_start": "2026-10-27",
+  "window_end": "2026-11-26",
+  "published_build_date": "2026-12-04",
+  "pid_prefix": "P",
+  "selection_seed": 20261204,
+  "next_window_end": "2026-12-04",
+  "population_date": "2026-11-26",
+  "conduit_on_file_through": "2026-11-23"
+}

@@ -1,0 +1,19 @@
+company	channel	window	dollars	gifts	members	givers_or_lobbyists	first_date	last_date	on_file_through	basis	control
+anthropic	employees	since_2026	7041727.73	1214	206	86	2026-01-08	2026-11-22	2026-12-03	same latest-report receipt, earmark, notice and shared-allocation ledger	PARTIAL: symmetric latest-report replay differs from frozen cards
+nvidia	employees	since_2026	168684.10	970	108	219	2026-01-01	2026-11-19	2026-12-03	same latest-report receipt, earmark, notice and shared-allocation ledger	PARTIAL: symmetric latest-report replay differs from frozen cards
+anthropic	employees	since_2025	7550361.08	1364	215	96	2025-01-28	2026-11-22	2026-12-03	same latest-report receipt, earmark, notice and shared-allocation ledger	PARTIAL: symmetric latest-report replay differs from frozen cards
+nvidia	employees	since_2025	289483.13	1989	147	352	2025-01-01	2026-11-19	2026-12-03	same latest-report receipt, earmark, notice and shared-allocation ledger	PARTIAL: symmetric latest-report replay differs from frozen cards
+anthropic	employees	all_on_file	7575961.08	1381	217	101	2022-10-30	2026-11-22	2026-12-03	same latest-report receipt, earmark, notice and shared-allocation ledger plus 2021–24 itemised FEC bulk	PARTIAL: symmetric latest-report replay differs from frozen cards
+nvidia	employees	all_on_file	613140.13	3136	176	429	2021-01-01	2026-11-19	2026-12-03	same latest-report receipt, earmark, notice and shared-allocation ledger plus 2021–24 itemised FEC bulk	PARTIAL: symmetric latest-report replay differs from frozen cards
+anthropic	company PAC	since_2026	220750.00	94	89	1	2026-06-29	2026-09-30	2026-10-14	company PAC own reports to serving members, net of recorded reversals	PASS
+nvidia	company PAC	since_2026	0.00	0	0	0			2026-11-23	company PAC own reports to serving members, net of recorded reversals	PASS
+anthropic	company PAC	since_2025	220750.00	94	89	1	2026-06-29	2026-09-30	2026-10-14	company PAC own reports to serving members, net of recorded reversals	PASS
+nvidia	company PAC	since_2025	0.00	0	0	0			2026-11-23	company PAC own reports to serving members, net of recorded reversals	PASS
+anthropic	company PAC	all_on_file	220750.00	94	89	1	2026-06-29	2026-09-30	2026-10-14	company PAC own reports to serving members, net of recorded reversals	PASS
+nvidia	company PAC	all_on_file	0.00	0	0	0			2026-11-23	company PAC own reports to serving members, net of recorded reversals	PASS
+anthropic	lobbyists	since_2026	398552.00	266	143	27	2026-01-05	2026-06-30	2026-06-30	current lobbyist LD-203, named for client at date, member recipient and receipt adjustments	PASS
+nvidia	lobbyists	since_2026	247473.00	223	114	25	2026-01-13	2026-06-30	2026-06-30	current lobbyist LD-203, named for client at date, member recipient and receipt adjustments	PASS
+anthropic	lobbyists	since_2025	541502.00	392	186	29	2025-01-14	2026-06-30	2026-06-30	current lobbyist LD-203, named for client at date, member recipient and receipt adjustments	PASS
+nvidia	lobbyists	since_2025	444323.00	414	157	31	2025-02-19	2026-06-30	2026-06-30	current lobbyist LD-203, named for client at date, member recipient and receipt adjustments	PASS
+anthropic	lobbyists	all_on_file	640993.02	498	213	30	2023-01-23	2026-06-30	2026-06-30	current lobbyist LD-203, named for client at date, member recipient and receipt adjustments	PASS
+nvidia	lobbyists	all_on_file	595483.00	551	186	35	2023-01-24	2026-06-30	2026-06-30	current lobbyist LD-203, named for client at date, member recipient and receipt adjustments	PASS

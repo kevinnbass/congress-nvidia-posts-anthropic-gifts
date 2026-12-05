@@ -1,0 +1,15 @@
+body.card{min-height:0}
+.mast{white-space:nowrap;gap:8px}
+.mast .pg{flex:none}
+.ph h2{font-size:20.5px}
+.scope{font-size:11.2px;line-height:1.42;color:#4A4843;margin-top:6px}
+.box.figure{padding:9px 10px 8px}
+.figure svg{width:100%;height:auto;overflow:visible}
+.figlabel{color:#141413;font-family:'Inter',system-ui,sans-serif;font-variant-numeric:tabular-nums;line-height:1.18}
+.figlabel.muted{color:#77736A}
+.figlabel.accent{color:#9A3E20}
+.figlabel.nowrap{white-space:nowrap}
+.figlabel.padded{width:max-content;max-width:100%;margin:auto;background:#fff;border-radius:3px;padding:1px 3px}
+.reading{color:#4A4843;font-size:10.6px;line-height:1.36;margin-top:7px}
+.reading p+p{margin-top:3px}
+.foot{margin-top:10px}
