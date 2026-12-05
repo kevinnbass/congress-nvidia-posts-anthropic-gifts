@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>View C5</title><style>/* copied 2026-11-29 from special/kreiss-tomkins/tools/card_style.css (itself from the project card files); not edited there */
+@font-face{font-family:'Inter';font-weight:400;font-style:normal;src:url('file:///usr/share/fonts/opentype/inter/Inter-Regular.otf');}@font-face{font-family:'Inter';font-weight:500;font-style:normal;src:url('file:///usr/share/fonts/opentype/inter/Inter-Medium.otf');}@font-face{font-family:'Inter';font-weight:600;font-style:normal;src:url('file:///usr/share/fonts/opentype/inter/Inter-SemiBold.otf');}@font-face{font-family:'Inter';font-weight:700;font-style:normal;src:url('file:///usr/share/fonts/opentype/inter/Inter-Bold.otf');}@font-face{font-family:'Noto Serif';font-weight:400;font-style:normal;src:url('file:///usr/share/fonts/truetype/noto/NotoSerif-Regular.ttf');}@font-face{font-family:'Noto Serif';font-weight:700;font-style:normal;src:url('file:///usr/share/fonts/truetype/noto/NotoSerif-Bold.ttf');}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:430px;background:#FAF9F5;color:#141413;font-family:'Inter',system-ui,sans-serif;font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased;text-rendering:geometricPrecision}
+body{padding:17px 20px 15px;display:flex;flex-direction:column}
+body.card{min-height:538px}
+body.lead{height:538px}
+body.lead .foot{margin-top:auto}
+svg{display:block}
+b{font-weight:700}
+.mast{display:flex;justify-content:space-between;align-items:baseline;font-size:8.8px;letter-spacing:1.5px;font-weight:700;color:#77736A;text-transform:uppercase;padding-bottom:9px;border-bottom:1px solid #E1DCD0}
+.mast .pg{letter-spacing:0.6px;color:#4A4843}
+.who{margin-top:15px}
+.name{font-family:'Noto Serif',Georgia,serif;font-weight:700;font-size:28px;letter-spacing:-0.5px;line-height:1.1}
+.role{font-size:11.5px;color:#4A4843;margin-top:6px;line-height:1.35;font-weight:500}
+.hero{margin-top:22px;padding-left:13px;border-left:3px solid #C96442}
+.hero .n{font-family:'Noto Serif',Georgia,serif;font-weight:700;font-size:66px;letter-spacing:-2px;line-height:0.98}
+.hero .l{font-size:15.5px;font-weight:600;margin-top:8px;line-height:1.28}
+.hero .l em{font-style:normal;color:#9A3E20}
+.hero .s{font-size:11px;color:#4A4843;margin-top:6px;line-height:1.4}
+.rk{margin-top:9px}
+.rkh{display:flex;justify-content:space-between;align-items:baseline;font-size:8.4px;letter-spacing:1.2px;font-weight:700;color:#77736A;text-transform:uppercase;padding-bottom:3px}
+.rkh .rks{letter-spacing:0;text-transform:none;font-weight:500;font-size:9.4px}
+.rkg{display:grid;grid-template-columns:0.9fr auto 1.2fr auto 1.2fr;align-items:start;border-top:1px solid #E1DCD0;border-bottom:1px solid #E1DCD0}
+.rkc{padding:3px 0}
+.rko{font-family:'Noto Serif',Georgia,serif;font-weight:700;font-size:16px;line-height:1.1;color:#77736A;padding:4px 8px 0}
+.rkn{white-space:nowrap;line-height:1.1}
+.rkr{font-family:'Noto Serif',Georgia,serif;font-weight:700;font-size:18px;letter-spacing:-0.4px;color:#141413}
+.rkt{font-family:'Inter',system-ui,sans-serif;font-size:9px;font-weight:600;letter-spacing:0;color:#77736A}
+.rkv{font-size:11.5px;font-weight:700;color:#9A3E20}
+.rkl{font-size:9.4px;line-height:1.25;color:#4A4843;margin-top:1px}
+.rkx{color:#77736A}
+.rk+.pts{margin-top:1px;border-top:0}
+.pts{list-style:none;margin-top:18px;border-top:1px solid #E1DCD0;padding-top:4px}
+.pts li{position:relative;padding:9px 0 9px 15px;font-size:12.8px;line-height:1.42;color:#141413;border-bottom:1px solid #EEEBE2}
+.pts li:last-child{border-bottom:0}
+.pts li:before{content:"";position:absolute;left:0;top:15px;width:5.5px;height:5.5px;background:#C96442;border-radius:1px}
+.foot{margin-top:12px;padding-top:9px;border-top:1px solid #E1DCD0;font-size:9.4px;line-height:1.45;color:#77736A}
+.foot b{color:#4A4843;font-weight:600}
+.ph{margin-top:12px}
+.ph .k{font-size:9.2px;letter-spacing:1.2px;text-transform:uppercase;font-weight:700;color:#9A3E20}
+.ph h2{font-family:'Noto Serif',Georgia,serif;font-weight:700;font-size:20.5px;line-height:1.18;letter-spacing:-0.3px;margin-top:5px}
+.box{background:#FFFFFF;border:1px solid #E1DCD0;border-radius:9px;padding:12px 13px 10px;margin-top:11px}
+.box.chart{padding:9px 0 5px}
+.sec{font-size:9.2px;letter-spacing:1.1px;text-transform:uppercase;font-weight:700;color:#77736A;margin-bottom:7px}
+.row{display:flex;justify-content:space-between;gap:10px;align-items:baseline;padding-top:8px}
+.row:first-of-type{padding-top:0}
+.row .l{font-size:13px;font-weight:600;line-height:1.3}
+.row .v{font-size:13.2px;font-weight:700;white-space:nowrap}
+.row.zero .l,.row.zero .v{color:#77736A;font-weight:500}
+.det{font-size:11.4px;color:#4A4843;line-height:1.44;padding:3px 0 9px;border-bottom:1px solid #EEEBE2}
+.det:last-child{border-bottom:0;padding-bottom:1px}
+.split{display:flex;height:6px;border-radius:3px;overflow:hidden;margin:6px 0 4px;background:#EEEBE2}
+.split i{display:block;height:100%;background:#C96442}
+.split i.j{background:repeating-linear-gradient(135deg,#C96442 0 3px,#F8ECE6 3px 6px)}
+.mo{display:grid;grid-template-columns:58px 1fr auto;gap:0 7px;align-items:center;font-size:11px;line-height:1.9}
+.mo.wide{grid-template-columns:78px 1fr 70px;font-size:11.6px}
+.mo2{display:grid;grid-template-columns:1fr 1fr;gap:0 18px;align-items:start}
+.mo.g{grid-template-columns:auto 1fr auto;font-size:11.2px}
+.mo .b i.j{background:repeating-linear-gradient(135deg,#C96442 0 3px,#F8ECE6 3px 6px)}
+tr.tot td{border-top:1.5px solid #E1DCD0;font-size:11.2px;color:#4A4843;padding-top:8px} tr.tot td.a{color:#9A3E20;font-size:12.6px} tr.tot td.nv{color:#6F7B62;font-size:12.6px}
+.sec.in,.note.in{padding:0 13px}
+.under{margin:9px 13px 5px;padding-top:10px;border-top:1px solid #EEEBE2} .note.in{margin-top:2px;padding-bottom:4px}
+td .hw{display:block;color:#77736A;font-size:10.2px;margin-top:2px;line-height:1.3;font-weight:400}
+.mo .m{color:#4A4843;font-weight:500}
+.mo .b{height:7px;background:#EEEBE2;border-radius:2px;overflow:hidden}
+.mo .b i{display:block;height:100%;background:#C96442;border-radius:2px}
+.mo .a{text-align:right;font-weight:600}
+.mo .a span{color:#77736A;font-weight:400}
+table{width:100%;border-collapse:collapse;table-layout:fixed}
+table.txt th+th{width:104px}
+th{font-size:8.6px;letter-spacing:0.8px;text-transform:uppercase;color:#77736A;font-weight:700;text-align:right;padding:0 0 5px 6px;vertical-align:bottom;line-height:1.25}
+th:first-child{text-align:left;padding-left:0}
+th+th{width:60px}
+td{font-size:12.2px;padding:8px 0 8px 6px;border-top:1px solid #EEEBE2;vertical-align:top;text-align:right;font-weight:700}
+td:first-child{text-align:left;padding-left:0;font-weight:400}
+td .bn{font-weight:700;font-size:12.6px}
+td .nm{color:#4A4843;font-size:11.2px;display:block;margin-top:2px;line-height:1.3}
+td.a{color:#9A3E20} td.z{color:#77736A;font-weight:400} td.nv{color:#6F7B62}
+.pill{display:inline-block;font-size:7.8px;letter-spacing:0.7px;font-weight:700;text-transform:uppercase;padding:1.5px 5px;border-radius:3px;margin-right:6px;vertical-align:1.5px;border:1px solid #E1DCD0;color:#4A4843;background:#FAF9F5}
+.pill.s{background:#C96442;border-color:#C96442;color:#fff}
+.feed{list-style:none;position:relative;margin-left:4px}
+.feed:before{content:"";position:absolute;left:3.5px;top:8px;bottom:10px;width:1.2px;background:#E1DCD0}
+.feed li{position:relative;padding:0 0 9px 17px;display:grid;grid-template-columns:90px 1fr;gap:0 6px;align-items:baseline}
+.feed li:last-child{padding-bottom:0}
+.feed li:before{content:"";position:absolute;left:0;top:3px;width:8px;height:8px;border-radius:50%;background:#FFFFFF;border:1.8px solid #3B4A5E}
+.feed li.money:before{background:#C96442;border-color:#C96442}
+.feed li.pfa:before{border-color:#9A3E20;background:#F8ECE6}
+.feed li.anth:before{border-color:#C96442}
+.feed .d{font-size:10.4px;font-weight:700;color:#4A4843;line-height:1.4}
+.feed .tg{font-size:7.4px;letter-spacing:0.6px;font-weight:700;padding:1.2px 4px;border-radius:3px;margin-right:5px;vertical-align:1.2px;background:#EEF1F4;color:#3B4A5E}
+.feed li.money .tg,.feed li.pfa .tg,.feed li.anth .tg{background:#F8ECE6;color:#9A3E20}
+.feed .x{font-size:11.8px;line-height:1.38}
+.note{font-size:10.8px;line-height:1.45;color:#4A4843;margin-top:8px}
+.lim{font-size:10.8px;line-height:1.48;color:#4A4843}
+.lim b{color:#141413}
+.gl{display:grid;grid-template-columns:54px 1fr auto;gap:0 8px;align-items:baseline;padding:4.5px 0;border-bottom:1px solid #EEEBE2}
+.gl:last-of-type{border-bottom:0}
+.gl .gd{font-size:10.4px;font-weight:700;color:#4A4843}
+.gl .gn{font-size:12.2px;font-weight:600;line-height:1.3}
+.gl .gn i{font-style:normal;font-weight:400;color:#4A4843;font-size:11.2px}
+.gl .gv{font-size:12.6px;font-weight:700;white-space:nowrap}
+.gl.a .gn,.gl.a .gv{color:#9A3E20}
+.gl.t{border-top:1.5px solid #E1DCD0;border-bottom:0;padding-top:6px;margin-top:2px}
+.gl.t .gn,.gl.t .gv{font-weight:700}
+.qb{display:grid;grid-template-columns:88px 1fr 128px;gap:0 8px;align-items:center;padding:3px 0}
+.qb .ql{font-size:10.6px;color:#4A4843;font-weight:600}
+.qb .qt{height:9px;background:#EEEBE2;border-radius:2px;position:relative;overflow:hidden}
+.qb .qt b{position:absolute;left:0;top:0;bottom:0;background:#3B4A5E;opacity:.38;border-radius:2px}
+.qb .qt i{position:absolute;left:0;top:0;bottom:0;background:#C96442;border-radius:2px}
+.qb .qv{font-size:10.6px;font-weight:700;text-align:right;white-space:nowrap}
+.qb .qv.z{color:#77736A;font-weight:500}
+.node{border:1px solid #E1DCD0;border-radius:8px;padding:8px 11px;background:#FAF9F5}
+.node.a{border-color:#C96442;background:#F8ECE6}
+.node .nn{font-size:13.6px;font-weight:700;line-height:1.25}
+.node .nd{font-size:11.2px;color:#4A4843;line-height:1.44;margin-top:3px}
+.node .nd b{color:#141413}
+.arr{position:relative;padding:8px 0 11px 34px}
+.arr:before{content:"";position:absolute;left:15px;top:0;bottom:6px;width:2px;background:#77736A}
+.arr:after{content:"";position:absolute;left:10.5px;bottom:0;border-left:5.5px solid transparent;border-right:5.5px solid transparent;border-top:7px solid #77736A}
+.arr.a:before{background:#C96442} .arr.a:after{border-top-color:#C96442}
+.arr.end{padding-bottom:2px} .arr.end:after{display:none} .arr.end:before{bottom:auto;height:14px}
+.arr .amt{font-family:'Noto Serif',Georgia,serif;font-weight:700;font-size:19px;letter-spacing:-0.4px;line-height:1.1}
+.arr.a .amt{color:#9A3E20}
+.arr .how{font-size:10.8px;color:#4A4843;line-height:1.4;margin-top:2px}
+.split3{display:flex;gap:2px;height:9px;border-radius:3px;overflow:hidden;margin:1px 0 7px}
+.split3 i{display:block;height:100%}
+.lg{display:grid;grid-template-columns:10px 1fr auto;gap:0 7px;align-items:center;font-size:11.6px;line-height:1.75}
+.lg .sw{width:9px;height:9px;border-radius:2px}
+.lg .lv{font-weight:700}
+.bl{display:grid;grid-template-columns:1fr auto;gap:2px 8px;padding:6px 0 5px;border-top:1px solid #EEEBE2;align-items:baseline}
+.sec+.bl{border-top:0;padding-top:0}
+.bl .bn2{font-size:12.2px;font-weight:600}
+.bl .bv{font-size:12.4px;font-weight:700}
+.bl .bb{grid-column:1 / 3;height:6px;background:#EEEBE2;border-radius:3px;overflow:hidden}
+.bl .bb i{display:block;height:100%;border-radius:3px;background:#3B4A5E}
+.bl .bb i.a{background:#C96442}
+.bl .bq{grid-column:1 / 3;font-size:10.6px;color:#4A4843;line-height:1.35}
+.bl.ref .bn2,.bl.ref .bv{font-weight:500;color:#4A4843} .bl.ref .bb i{background:#77736A}
+.rg{display:flex;gap:2px;height:15px;border-radius:4px;overflow:hidden;background:#EEEBE2;margin:2px 0 7px}
+.rg i{display:block;height:100%} .rg i.d{background:#9A3E20} .rg i.m{background:#C96442}
+.rg i.p{background:repeating-linear-gradient(135deg,#C96442 0 3px,#F8ECE6 3px 6px)}
+.rgk{display:flex;flex-wrap:wrap;gap:3px 13px;font-size:10.4px;color:#4A4843;margin-bottom:9px}
+.rgk .sw{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:4px;vertical-align:-1px;background:#EEEBE2}
+.rgk .sw.d{background:#9A3E20} .rgk .sw.m{background:#C96442} .rgk .sw.p{background:repeating-linear-gradient(135deg,#C96442 0 3px,#F8ECE6 3px 6px)}
+.sp{flex:1 1 auto}
+.stack{display:block;padding:0;background:#FAF9F5}
+
+.sub{font-size:11.6px;color:#4A4843;line-height:1.42;margin-top:7px}
+.dais{display:grid;grid-template-columns:repeat(5,1fr);gap:5px;margin-top:13px}
+.seat{border:1px solid #E9C9BB;border-radius:6px;padding:5px 6px 6px;background:#F8ECE6}
+.seat.off{background:#FFFFFF;border:1px dashed #A9A396}
+.seat .o{font-size:7.6px;color:#77736A;font-weight:600;letter-spacing:.3px}
+.seat .nm{font-size:10.2px;font-weight:700;line-height:1.12;margin-top:1px;min-height:23px}
+.seat.off .nm{color:#4A4843}
+.sqs{display:flex;gap:2px;margin-top:3px}
+.sq{width:12px;height:12px;border-radius:2.5px;font-size:7.4px;font-weight:700;line-height:10.5px;text-align:center;border:1px solid #D9D4C7;color:#C9C3B5;background:#fff}
+.sq.f{background:#C96442;border-color:#C96442;color:#fff}
+.key{font-size:9.6px;color:#4A4843;line-height:1.45;margin-top:8px}
+.key .sq{display:inline-block;vertical-align:-2px;margin:0 2px 0 6px} .key .sq:first-child{margin-left:0}
+.tri{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:9px;margin-top:13px}
+.tri .t{border-top:2px solid #C96442;padding-top:5px}
+.tri .v{font-family:'Noto Serif',Georgia,serif;font-weight:700;font-size:20px;letter-spacing:-.4px;line-height:1.1}
+.tri .d{font-size:10px;color:#4A4843;line-height:1.3;margin-top:2px}
+.br{display:grid;grid-template-columns:112px 1fr 58px 26px;gap:0 6px;align-items:center;padding:3px 0;font-size:10.8px}
+.br .n{font-weight:600;white-space:nowrap} .br .n span{color:#77736A;font-weight:400;font-size:8.8px;margin-left:3px}
+.br .b{height:10px;background:#EEEBE2;border-radius:2px;overflow:hidden} .br .b i{display:block;height:100%;background:#C96442;border-radius:2px}
+.br.top .b i{background:#9A3E20} .br.top .n,.br.top .v{color:#9A3E20}
+.br .v{text-align:right;font-weight:700} .br .r{text-align:right;color:#77736A;font-weight:600;font-size:9.6px} .br.top .r{color:#9A3E20;font-weight:700}
+.brh{display:grid;grid-template-columns:112px 1fr 58px 26px;gap:0 6px;font-size:7.8px;letter-spacing:.8px;text-transform:uppercase;color:#77736A;font-weight:700;padding:0 0 4px}
+.brh span:nth-child(n+3){text-align:right}
+.tm{display:grid;grid-template-columns:126px 1fr 32px 44px 52px;gap:0 5px;align-items:center;padding:2.7px 0;font-size:10.6px}
+.tm .n{font-weight:600;white-space:nowrap} .tm .n span{color:#77736A;font-weight:400;font-size:8.8px;margin-left:3px}
+.tm .b{height:10px;background:#EEEBE2;border-radius:2px;overflow:hidden} .tm .b i{display:block;height:100%;background:#3B4A5E;border-radius:2px}
+.tm .t{text-align:right;font-weight:700} .tm .sqs{margin-top:0;justify-content:flex-end} .tm .v{text-align:right;font-weight:600;color:#9A3E20;font-size:10px}
+.tm .v.z{color:#77736A;font-weight:400}
+.tm.zero .n{color:#141413} .tm.zero{background:#F3F1EA;border-radius:3px;margin:0 -4px;padding-left:4px;padding-right:4px}
+.tmh{display:grid;grid-template-columns:126px 1fr 32px 44px 52px;gap:0 5px;font-size:7.8px;letter-spacing:.8px;text-transform:uppercase;color:#77736A;font-weight:700;padding:0 0 4px}
+.tmh span:nth-child(n+3){text-align:right}
+.cut{border-top:1.5px dashed #A9A396;margin:3px 0 3px;position:relative}
+.bill{padding:8px 0 8px;border-top:1px solid #EEEBE2} .bill:first-of-type{border-top:0;padding-top:0}
+.bill .bt{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.bill .bn{font-size:12.6px;font-weight:700;line-height:1.25} .bill .bn span{font-weight:400;color:#77736A;font-size:10.4px}
+.bill .bc{font-family:'Noto Serif',Georgia,serif;font-weight:700;font-size:18px;color:#9A3E20;white-space:nowrap}
+.bill .bc span{font-family:'Inter',system-ui,sans-serif;font-size:8.8px;color:#77736A;font-weight:600;margin-left:3px}
+.bill .bp{font-size:10.6px;color:#4A4843;line-height:1.35;margin-top:1px}
+.pips{display:flex;gap:2px;margin:5px 0 4px} .pips i{display:block;width:13px;height:8px;border-radius:2px;background:#EEEBE2} .pips i.f{background:#C96442} .pips i.s{background:#9A3E20}
+.bill .bw{font-size:10.6px;line-height:1.4} .bill .bw b{color:#9A3E20}
+.wd{display:grid;grid-template-columns:74px 1fr 34px;gap:0 7px;align-items:center;padding:2.6px 0;font-size:11px}
+.wd .n{font-weight:600} .wd .b{height:10px;background:#EEEBE2;border-radius:2px;overflow:hidden} .wd .b i{display:block;height:100%;background:#3B4A5E;border-radius:2px}
+.wd.a .b i{background:#C96442} .wd.a .n,.wd.a .v{color:#9A3E20} .wd .v{text-align:right;font-weight:700}
+.ex{margin-top:11px;border-left:3px solid #C96442;padding:1px 0 1px 11px}
+.ex .w{font-size:9.2px;letter-spacing:1px;text-transform:uppercase;font-weight:700;color:#77736A;margin-top:8px} .ex .w:first-child{margin-top:0}
+.ex .q{font-family:'Noto Serif',Georgia,serif;font-size:13.4px;line-height:1.36;margin-top:2px}
+.ex .q.h{font-weight:700;font-size:15.5px}
+
+.dais-section{margin-top:13px}
+.dais-section .dais{margin-top:4px}
+.room-seats{grid-template-columns:repeat(2,1fr)}
+.room-seats .seat{padding:7px 8px}
+.room-seats .seat .nm{min-height:0;font-size:12px}
+.seat-title,.seat-money{font-size:9.4px;line-height:1.4;margin-top:3px}
+.seat-money{color:#4A4843}
+.br,.brh{grid-template-columns:142px 1fr 63px 37px}
+.br .n small{font-size:8px;color:#4A4843;font-weight:500;margin-left:3px}
+.br .r small{font-weight:400}
+.ex .q+.q{margin-top:5px}
+.compare{margin-top:10px}
+.cmp{display:grid;grid-template-columns:84px repeat(2,minmax(0,1fr));gap:8px;align-items:start;padding:4px 0;border-top:1px solid #EEEBE2}
+.cmp-head{border-top:0;font-size:10px;color:#4A4843}
+.cmp-label,.cmp-value{font-size:10.6px}
+.cmp-label{font-weight:600;padding-top:2px}
+.cmp-value small{display:block;margin-top:2px;color:#4A4843;font-size:8.5px}
+.cmp-bar{height:6px;background:#EEEBE2;border-radius:2px;overflow:hidden}
+.cmp-bar i{display:block;height:100%;background:#C96442}
+.cmp-value.nvidia .cmp-bar i{background:#3B4A5E}
+
+.card-bills .bill{padding-top:5px;padding-bottom:5px}
+.card-bills .bill:first-of-type{padding-top:0}
+.card-bills .pips{margin-top:3px;margin-bottom:3px}
+.bill-reports{white-space:nowrap}
+</style><style>
+.box.figure{padding:10px 10px 9px}
+.figure svg{width:100%;height:auto;overflow:visible;font-family:'Inter',system-ui,sans-serif}
+.axis-label{font-size:9.5px;line-height:12px;color:#141413}
+.axis-label strong{font-weight:600}
+.axis-label .muted,.chart-key .muted{color:#77736A}
+.axis-label .value{font-size:11px;font-weight:600}
+.axis-label .emphasis{color:#9A3E20}
+.axis-label .rank-name{display:flex;align-items:center;height:100%;white-space:normal;font-size:10.4px;line-height:11.5px}
+.axis-label .rank-name small{color:#77736A;font-size:9.5px;white-space:nowrap}
+.axis-label .axis-cap{font-size:9.5px;font-weight:600;color:#77736A}
+.axis-label .point-number{font-weight:600}
+.axis-label .point-number,.axis-label .point-tally{background:#fff;white-space:nowrap}
+.axis-label .curve-label{margin-left:2px;-webkit-text-stroke:1.5px white;paint-order:stroke fill}
+.c-member-key{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:12px;row-gap:5px;
+  margin-top:8px;padding-top:7px;border-top:1px solid #EEEBE2;font-size:10.2px;line-height:1.4}
+.c-member-key p{padding-left:14px;position:relative}
+.c-member-key .ordinal{position:absolute;left:0;font-weight:600}
+.c-member-key .details{color:#77736A}
+.ph h2.c-rank-headline{font-size:19.5px}
+.chart-key{font-size:10.2px;line-height:1.42;color:#141413;display:flex;flex-wrap:wrap;gap:3px 13px}
+.chart-key + svg{margin-top:7px}
+svg + .chart-key{margin-top:6px}
+.chart-key .swatch{display:inline-block;width:8px;height:8px;vertical-align:-.3px;margin-right:4px;border-radius:1px}
+.chart-key .round{border-radius:50%}
+.chart-key .critical{background:#C96442}
+.chart-key .hostile{background:#7F2D12}
+.chart-key .empty{border:1px solid #A9A396;background:#fff}
+.chart-key .reference{width:13px;height:1px;background:#A9A396;vertical-align:3px}
+.chart-key .boundary{width:1px;height:9px;background:#77736A;vertical-align:-1px}
+.chart-key .triangle{width:0;height:0;border:4.5px solid transparent;border-top:0;border-bottom:8px solid #C96442;border-radius:0}
+.c-stat{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:9px}
+.c-stat>div{border-top:2px solid #C96442;padding-top:5px;min-width:0}
+.c-stat>div:last-child{border-color:#A9A396}
+.c-stat .value{font-size:17px;font-weight:700}
+.c-stat p{font-size:10px;line-height:1.36}
+.c-event{margin-top:7px;padding-top:6px;border-top:1px solid #EEEBE2}
+.c-event p,.c-curve-key p{font-size:10.2px;line-height:1.4;margin-top:2px}
+.c-event .date,.c-curve-key .date{font-weight:600}
+.c-curve-key{display:grid;grid-template-columns:1fr;gap:3px;margin-top:6px}
+.c-curve-key p{border-top:1px solid #EEEBE2;padding:4px 0 0}
+</style><style>.stat-token{white-space:nowrap}</style></head>
+<body class="card"><div class="mast"><span>X posts and money · <span class="stat-token"><span data-fact="c5-044">Nov. 27–Dec. 4, 2026</span></span></span><span class="pg">View C<span data-fact="c5-053">5</span></span></div><div class="ph"><div class="k">Every member</div><h2>Members who posted criticism more than <span data-fact="c5-001">5</span> times appear in every employee-gift tier.</h2></div><p class="sub"><span class="stat-token"><span data-fact="c5-049">508</span> of <span data-fact="c5-050">533</span></span> serving members had all their X accounts collected for this window. Marks show critics among the <span data-fact="c5-048">508</span> members counted, by employee gifts. Vertical scale uses square roots.</p><div class="box figure"><svg xmlns="http://www.w3.org/2000/svg" width="368" height="364" viewBox="0 0 368 364" aria-label="Critical posts by employee-gift tier and party, with a compressed zero row"><line x1="26.00" y1="287.00" x2="368.00" y2="287.00" stroke="#E1DCD0" stroke-width="0.8" /><line x1="26.00" y1="226.25" x2="45.75" y2="226.25" stroke="#EEEBE2" stroke-width="0.8" /><line x1="68.25" y1="226.25" x2="75.25" y2="226.25" stroke="#EEEBE2" stroke-width="0.8" /><line x1="91.25" y1="226.25" x2="368.00" y2="226.25" stroke="#EEEBE2" stroke-width="0.8" /><line x1="26.00" y1="165.50" x2="368.00" y2="165.50" stroke="#EEEBE2" stroke-width="0.8" /><line x1="26.00" y1="104.75" x2="368.00" y2="104.75" stroke="#EEEBE2" stroke-width="0.8" /><line x1="26.00" y1="44.00" x2="368.00" y2="44.00" stroke="#EEEBE2" stroke-width="0.8" /><foreignObject x="1.00" y="1.00" width="367.00" height="13.00"><div xmlns="http://www.w3.org/1999/xhtml" class="axis-label" style="height:100%;text-align:left"><span class="axis-cap">Critical posts per member</span></div></foreignObject><foreignObject x="0.00" y="281.00" width="21.00" height="13.00"><div xmlns="http://www.w3.org/1999/xhtml" class="axis-label" style="height:100%;text-align:right"><span class="muted"><span data-fact="c5-010">0</span></span></div></foreignObject><foreignObject x="0.00" y="220.25" width="21.00" height="13.00"><div xmlns="http://www.w3.org/1999/xhtml" class="axis-label" style="height:100%;text-align:right"><span class="muted"><span data-fact="c5-011">1</span></span></div></foreignObject><foreignObject x="0.00" y="159.50" width="21.00" height="13.00"><div xmlns="http://www.w3.org/1999/xhtml" class="axis-label" style="height:100%;text-align:right"><span class="muted"><span data-fact="c5-012">4</span></span></div></foreignObject><foreignObject x="0.00" y="98.75" width="21.00" height="13.00"><div xmlns="http://www.w3.org/1999/xhtml" class="axis-label" style="height:100%;text-align:right"><span class="muted"><span data-fact="c5-013">9</span></span></div></foreignObject><foreignObject x="0.00" y="38.00" width="21.00" height="13.00"><div xmlns="http://www.w3.org/1999/xhtml" class="axis-label" style="height:100%;text-align:right"><span class="muted"><span data-fact="c5-014">16</span></span></div></foreignObject><rect x="47.00" y="299.50" width="6.00" height="6.00" rx="1.3" fill="#FFFFFF" stroke="#A9A396" stroke-width="1" data-zero-tier="0" data-count="275"/><foreignObject x="59.00" y="296.00" width="39.00" height="13.00"><div xmlns="http://www.w3.org/1999/xhtml" class="axis-label" style="height:100%;text-align:left"><span data-fact="c5-017">275</span></div></foreignObject><rect x="134.00" y="299.50" width="6.00" height="6.00" rx="1.3" fill="#FFFFFF" stroke="#A9A396" stroke-width="1" data-zero-tier="1" data-count="55"/><foreignObject x="146.00" y="296.00" width="39.00" height="13.00"><div xmlns="http://www.w3.org/1999/xhtml" class="axis-label" style="height:100%;text-align:left"><span data-fact="c5-018">55</span></div></foreignObject><rect x="224.00" y="299.50" width="6.00" height="6.00" rx="1.3" fill="#FFFFFF" stroke="#A9A396" stroke-width="1" data-zero-tier="2" data-count="67"/><foreignObject x="236.00" y="296.00" width="39.00" height="13.00"><div xmlns="http://www.w3.org/1999/xhtml" class="axis-label" style="height:100%;text-align:left"><span data-fact="c5-019">67</span></div></foreignObject><rect x="308.00" y="299.50" width="6.00" height="6.00" rx="1.3" fill="#FFFFFF" stroke="#A9A396" stroke-width="1" data-zero-tier="3" data-count="28"/><foreignObject x="320.00" y="296.00" width="39.00" height="13.00"><div xmlns="http://www.w3.org/1999/xhtml" class="axis-label" style="height:100%;text-align:left"><span data-fact="c5-020">28</span></div></foreignObject><foreignObject x="22.00" y="315.00" width="84.00" height="26.00"><div xmlns="http://www.w3.org/1999/xhtml" class="axis-label" style="height:100%;text-align:center"><strong><span data-fact="c5-021">$0</span></strong></div></foreignObject><foreignObject x="109.00" y="315.00" width="84.00" height="26.00"><div xmlns="http://www.w3.org/1999/xhtml" class="axis-label" style="height:100%;text-align:center">Above <span data-fact="c5-021">$0</span><br>to under <strong><span data-fact="c5-023">$10,000</span></strong></div></foreignObject><foreignObject x="199.00" y="315.00" width="84.00" height="26.00"><div xmlns="http://www.w3.org/1999/xhtml" class="axis-label" style="height:100%;text-align:center"><strong><span data-fact="c5-022">$10,000</span></strong><br>to under <strong><span data-fact="c5-025">$50,000</span></strong></div></foreignObject><foreignObject x="283.00" y="315.00" width="84.00" height="26.00"><div xmlns="http://www.w3.org/1999/xhtml" class="axis-label" style="height:100%;text-align:center"><strong><span data-fact="c5-024">$50,000</span></strong><br>or more</div></foreignObject><foreignObject x="26.00" y="348.00" width="342.00" height="13.00"><div xmlns="http://www.w3.org/1999/xhtml" class="axis-label" style="height:100%;text-align:center"><strong>Gifts from Anthropic employees</strong></div></foreignObject><foreignObject x="46.75" y="220.25" width="20.50" height="13.00" data-point-tally="0:1:D"><div xmlns="http://www.w3.org/1999/xhtml" class="axis-label" style="height:100%;text-align:left"><span class="point-tally">×<span data-fact="c5-015">14</span></span></div></foreignObject><circle cx="41.75" cy="226.25" r="3.00" fill="#C96442" data-members="B001287 C001072 S000344 H001085 W000797 T000468 I000058 C001121 O000176 J000309 S001218 Q000023 S001230 K000400" data-tier="0" data-posts="1" data-party="D" data-count="14"/><foreignObject x="76.25" y="220.25" width="14.00" height="13.00" data-point-tally="0:1:R"><div xmlns="http://www.w3.org/1999/xhtml" class="axis-label" style="height:100%;text-align:left"><span class="point-tally">×<span data-fact="c5-016">7</span></span></div></foreignObject><polygon points="71.25,223.25 68.25,229.25 74.25,229.25" fill="#C96442" data-members="G000593 K000393 A000379 H001102 M001157 M000194 N000193" data-tier="0" data-posts="1" data-party="R" data-count="7"/><polygon points="55.25,198.09 52.25,204.09 58.25,204.09" fill="#C96442" data-member="S001188" data-posted="1" data-tier="0" data-posts="2" aria-label="Marlin A. Stutzman, R-Ind."/><circle cx="63.75" cy="201.09" r="3.00" fill="#C96442" data-member="S001203" data-posted="1" data-tier="0" data-posts="2" aria-label="Tina Smith, D-Minn."/><circle cx="72.25" cy="201.09" r="3.00" fill="#C96442" data-member="E000299" data-posted="1" data-tier="0" data-posts="2" aria-label="Veronica Escobar, D-Texas"/><circle cx="42.50" cy="181.78" r="3.00" fill="#C96442" data-member="M001143" data-posted="1" data-tier="0" data-posts="3" aria-label="Betty McCollum, D-Minn."/><circle cx="51.00" cy="181.78" r="3.00" fill="#C96442" data-member="W000831" data-posted="1" data-tier="0" data-posts="3" aria-label="James R. Walkinshaw, D-Va."/><polygon points="59.50,178.78 56.50,184.78 62.50,184.78" fill="#C96442" data-member="B001322" data-posted="1" data-tier="0" data-posts="3" aria-label="Michael Baumgartner, R-Wash."/><polygon points="68.00,178.78 65.00,184.78 71.00,184.78" fill="#C96442" data-member="F000484" data-posted="1" data-tier="0" data-posts="3" aria-label="Randy Fine, R-Fla."/><circle cx="76.50" cy="181.78" r="3.00" fill="#C96442" data-member="G000598" data-posted="1" data-tier="0" data-posts="3" aria-label="Robert Garcia, D-Calif."/><polygon points="85.00,178.78 82.00,184.78 88.00,184.78" fill="#C96442" data-member="Y000064" data-posted="1" data-tier="0" data-posts="3" aria-label="Todd Young, R-Ind."/><circle cx="63.75" cy="165.50" r="3.00" fill="#C96442" data-member="L000593" data-posted="1" data-tier="0" data-posts="4" aria-label="Mike Levin, D-Calif."/><foreignObject x="64.00" y="130.94" width="8.00" height="13.00" data-point-number="S000148"><div xmlns="http://www.w3.org/1999/xhtml" class="axis-label" style="height:100%;text-align:left"><span class="point-number"><span data-fact="c5-007">6</span></span></div></foreignObject><circle cx="59.00" cy="138.19" r="3.00" fill="#C96442" data-member="S000148" data-posted="1" data-tier="0" data-posts="6" aria-label="Charles E. Schumer, D-N.Y." data-key-number="6"/><foreignObject x="64.00" y="87.64" width="8.00" height="13.00" data-point-number="W000817"><div xmlns="http://www.w3.org/1999/xhtml" class="axis-label" style="height:100%;text-align:left"><span class="point-number"><span data-fact="c5-002">1</span></span></div></foreignObject><circle cx="59.00" cy="94.89" r="3.00" fill="#C96442" data-member="W000817" data-posted="1" data-tier="0" data-posts="10" aria-label="Elizabeth Warren, D-Mass." data-key-number="1"/><rect x="122.25" y="223.25" width="6.00" height="6.00" rx="0.6" fill="#C96442" data-member="S000033" data-posted="1" data-tier="1" data-posts="1" aria-label="Bernard Sanders, I-Vt."/><polygon points="133.75,223.25 130.75,229.25 136.75,229.25" fill="#C96442" data-member="H000601" data-posted="1" data-tier="1" data-posts="1" aria-label="Bill Hagerty, R-Tenn."/><circle cx="142.25" cy="226.25" r="3.00" fill="#C96442" data-member="D000530" data-posted="1" data-tier="1" data-posts="1" aria-label="Christopher R. Deluzio, D-Pa."/><circle cx="150.75" cy="226.25" r="3.00" fill="#C96442" data-member="C001061" data-posted="1" data-tier="1" data-posts="1" aria-label="Emanuel Cleaver, D-Mo."/><circle cx="159.25" cy="226.25" r="3.00" fill="#C96442" data-member="S001211" data-posted="1" data-tier="1" data-posts="1" aria-label="Greg Stanton, D-Ariz."/><polygon points="167.75,223.25 164.75,229.25 170.75,229.25" fill="#C96442" data-member="B001261" data-posted="1" data-tier="1" data-posts="1" aria-label="John Barrasso, R-Wyo."/><polygon points="176.25,223.25 173.25,229.25 179.25,229.25" fill="#C96442" data-member="P000605" data-posted="1" data-tier="1" data-posts="1" aria-label="Scott Perry, R-Pa."/><polygon points="142.25,198.09 139.25,204.09 145.25,204.09" fill="#C96442" data-member="F000466" data-posted="1" data-tier="1" data-posts="2" aria-label="Brian K. Fitzpatrick, R-Pa."/><circle cx="150.75" cy="201.09" r="3.00" fill="#C96442" data-member="V000138" data-posted="1" data-tier="1" data-posts="2" aria-label="Eugene Simon Vindman, D-Va."/><circle cx="159.25" cy="201.09" r="3.00" fill="#C96442" data-member="P000613" data-posted="1" data-tier="1" data-posts="2" aria-label="Jimmy Panetta, D-Calif."/><foreignObject x="142.00" y="119.02" width="8.00" height="13.00" data-point-number="K000394"><div xmlns="http://www.w3.org/1999/xhtml" class="axis-label" style="height:100%;text-align:left"><span class="point-number"><span data-fact="c5-004">3</span></span></div></foreignObject><circle cx="137.00" cy="126.27" r="3.00" fill="#C96442" data-member="K000394" data-posted="1" data-tier="1" data-posts="7" aria-label="Andy Kim, D-N.J." data-key-number="3"/><foreignObject x="160.00" y="119.02" width="8.00" height="13.00" data-point-number="A000382"><div xmlns="http://www.w3.org/1999/xhtml" class="axis-label" style="height:100%;text-align:left"><span class="point-number"><span data-fact="c5-006">5</span></span></div></foreignObject><circle cx="155.00" cy="126.27" r="3.00" fill="#C96442" data-member="A000382" data-posted="1" data-tier="1" data-posts="7" aria-label="Angela D. Alsobrooks, D-Md." data-key-number="5"/><foreignObject x="151.00" y="107.92" width="8.00" height="13.00" data-point-number="C001056"><div xmlns="http://www.w3.org/1999/xhtml" class="axis-label" style="height:100%;text-align:left"><span class="point-number"><span data-fact="c5-003">2</span></span></div></foreignObject><polygon points="146.00,112.17 143.00,118.17 149.00,118.17" fill="#C96442" data-member="C001056" data-posted="1" data-tier="1" data-posts="8" aria-label="John Cornyn, R-Texas" data-key-number="2"/><circle cx="206.75" cy="226.25" r="3.00" fill="#C96442" data-member="F000454" data-posted="1" data-tier="2" data-posts="1" aria-label="Bill Foster, D-Ill."/><circle cx="215.25" cy="226.25" r="3.00" fill="#C96442" data-member="R000608" data-posted="1" data-tier="2" data-posts="1" aria-label="Jacky Rosen, D-Nev."/><circle cx="223.75" cy="226.25" r="3.00" fill="#C96442" data-member="A000148" data-posted="1" data-tier="2" data-posts="1" aria-label="Jake Auchincloss, D-Mass."/><circle cx="232.25" cy="226.25" r="3.00" fill="#C96442" data-member="C000537" data-posted="1" data-tier="2" data-posts="1" aria-label="James E. Clyburn, D-S.C."/><circle cx="240.75" cy="226.25" r="3.00" fill="#C96442" data-member="C001066" data-posted="1" data-tier="2" data-posts="1" aria-label="Kathy Castor, D-Fla."/><circle cx="249.25" cy="226.25" r="3.00" fill="#C96442" data-member="G000604" data-posted="1" data-tier="2" data-posts="1" aria-label="Maggie Goodlander, D-N.H."/><circle cx="257.75" cy="226.25" r="3.00" fill="#C96442" data-member="R000579" data-posted="1" data-tier="2" data-posts="1" aria-label="Patrick Ryan, D-N.Y."/><circle cx="266.25" cy="226.25" r="3.00" fill="#C96442" data-member="M001223" data-posted="1" data-tier="2" data-posts="1" aria-label="Seth Magaziner, D-R.I."/><circle cx="274.75" cy="226.25" r="3.00" fill="#C96442" data-member="F000477" data-posted="1" data-tier="2" data-posts="1" aria-label="Valerie P. Foushee, D-N.C."/><polygon points="228.00,198.09 225.00,204.09 231.00,204.09" fill="#C96442" data-member="H001058" data-posted="1" data-tier="2" data-posts="2" aria-label="Bill Huizenga, R-Mich."/><polygon points="236.50,198.09 233.50,204.09 239.50,204.09" fill="#C96442" data-member="C001087" data-posted="1" data-tier="2" data-posts="2" aria-label="Eric A. &quot;Rick&quot; Crawford, R-Ark."/><circle cx="245.00" cy="201.09" r="3.00" fill="#C96442" data-member="A000380" data-posted="1" data-tier="2" data-posts="2" aria-label="Gabe Amo, D-R.I."/><circle cx="253.50" cy="201.09" r="3.00" fill="#C96442" data-member="G000583" data-posted="1" data-tier="2" data-posts="2" aria-label="Josh Gottheimer, D-N.J."/><circle cx="240.75" cy="181.78" r="3.00" fill="#C96442" data-member="W000790" data-posted="1" data-tier="2" data-posts="3" aria-label="Raphael G. Warnock, D-Ga."/><circle cx="236.50" cy="165.50" r="3.00" fill="#C96442" data-member="B001318" data-posted="1" data-tier="2" data-posts="4" aria-label="Becca Balint, D-Vt."/><circle cx="245.00" cy="165.50" r="3.00" fill="#C96442" data-member="B001303" data-posted="1" data-tier="2" data-posts="4" aria-label="Lisa Blunt Rochester, D-Del."/><circle cx="232.25" cy="151.16" r="3.00" fill="#C96442" data-member="C001088" data-posted="1" data-tier="2" data-posts="5" aria-label="Christopher A. Coons, D-Del."/><circle cx="240.75" cy="151.16" r="3.00" fill="#C96442" data-member="L000601" data-posted="1" data-tier="2" data-posts="5" aria-label="Greg Landsman, D-Ohio"/><polygon points="249.25,148.16 246.25,154.16 252.25,154.16" fill="#C96442" data-member="M001194" data-posted="1" data-tier="2" data-posts="5" aria-label="John R. Moolenaar, R-Mich."/><foreignObject x="241.00" y="130.94" width="8.00" height="13.00" data-point-number="K000391"><div xmlns="http://www.w3.org/1999/xhtml" class="axis-label" style="height:100%;text-align:left"><span class="point-number"><span data-fact="c5-009">8</span></span></div></foreignObject><circle cx="236.00" cy="138.19" r="3.00" fill="#C96442" data-member="K000391" data-posted="1" data-tier="2" data-posts="6" aria-label="Raja Krishnamoorthi, D-Ill." data-key-number="8"/><foreignObject x="241.00" y="119.02" width="8.00" height="13.00" data-point-number="C001113"><div xmlns="http://www.w3.org/1999/xhtml" class="axis-label" style="height:100%;text-align:left"><span class="point-number"><span data-fact="c5-005">4</span></span></div></foreignObject><circle cx="236.00" cy="126.27" r="3.00" fill="#C96442" data-member="C001113" data-posted="1" data-tier="2" data-posts="7" aria-label="Catherine Cortez Masto, D-Nev." data-key-number="4"/><circle cx="312.00" cy="226.25" r="3.00" fill="#C96442" data-member="P000145" data-posted="1" data-tier="3" data-posts="1" aria-label="Alex Padilla, D-Calif."/><polygon points="320.50,223.25 317.50,229.25 323.50,229.25" fill="#C96442" data-member="M001224" data-posted="1" data-tier="3" data-posts="1" aria-label="Nathaniel Moran, R-Texas"/><circle cx="329.00" cy="226.25" r="3.00" fill="#C96442" data-member="B001277" data-posted="1" data-tier="3" data-posts="1" aria-label="Richard Blumenthal, D-Conn."/><polygon points="337.50,223.25 334.50,229.25 340.50,229.25" fill="#C96442" data-member="S001184" data-posted="1" data-tier="3" data-posts="1" aria-label="Tim Scott, R-S.C."/><circle cx="312.00" cy="201.09" r="3.00" fill="#C96442" data-member="R000122" data-posted="1" data-tier="3" data-posts="2" aria-label="Jack Reed, D-R.I."/><circle cx="320.50" cy="201.09" r="3.00" fill="#C96442" data-member="H000273" data-posted="1" data-tier="3" data-posts="2" aria-label="John W. Hickenlooper, D-Colo."/><polygon points="329.00,198.09 326.00,204.09 332.00,204.09" fill="#C96442" data-member="C001096" data-posted="1" data-tier="3" data-posts="2" aria-label="Kevin Cramer, R-N.D."/><polygon points="337.50,198.09 334.50,204.09 340.50,204.09" fill="#C96442" data-member="C001095" data-posted="1" data-tier="3" data-posts="2" aria-label="Tom Cotton, R-Ark."/><polygon points="316.25,178.78 313.25,184.78 319.25,184.78" fill="#C96442" data-member="M001199" data-posted="1" data-tier="3" data-posts="3" aria-label="Brian J. Mast, R-Fla."/><circle cx="324.75" cy="181.78" r="3.00" fill="#C96442" data-member="M001137" data-posted="1" data-tier="3" data-posts="3" aria-label="Gregory W. Meeks, D-N.Y."/><circle cx="333.25" cy="181.78" r="3.00" fill="#C96442" data-member="W000805" data-posted="1" data-tier="3" data-posts="3" aria-label="Mark R. Warner, D-Va."/><circle cx="324.75" cy="165.50" r="3.00" fill="#C96442" data-member="V000128" data-posted="1" data-tier="3" data-posts="4" aria-label="Chris Van Hollen, D-Md."/><polygon points="320.50,148.16 317.50,154.16 323.50,154.16" fill="#C96442" data-member="B001319" data-posted="1" data-tier="3" data-posts="5" aria-label="Katie Boyd Britt, R-Ala."/><circle cx="329.00" cy="151.16" r="3.00" fill="#C96442" data-member="K000389" data-posted="1" data-tier="3" data-posts="5" aria-label="Ro Khanna, D-Calif."/><polygon points="315.75,135.19 312.75,141.19 318.75,141.19" fill="#C96442" data-member="M001243" data-posted="1" data-tier="3" data-posts="6" aria-label="David McCormick, R-Pa."/><foreignObject x="329.25" y="130.94" width="8.00" height="13.00" data-point-number="R000618"><div xmlns="http://www.w3.org/1999/xhtml" class="axis-label" style="height:100%;text-align:left"><span class="point-number"><span data-fact="c5-008">7</span></span></div></foreignObject><polygon points="324.25,135.19 321.25,141.19 327.25,141.19" fill="#C96442" data-member="R000618" data-posted="1" data-tier="3" data-posts="6" aria-label="Pete Ricketts, R-Neb." data-key-number="7"/></svg><div class="chart-key"><span><i class="swatch critical round" aria-hidden="true"></i>Democrat</span> <span><i class="swatch triangle" aria-hidden="true"></i>Republican</span> <span><i class="swatch critical" aria-hidden="true"></i>Independent</span> <span><i class="swatch empty" aria-hidden="true"></i>No critical posts</span></div><div class="chart-key">×N shows how many members a mark represents.</div><div class="c-member-key"><p data-named="W000817" data-key-number="1"><span class="ordinal"><span data-fact="c5-002">1</span></span> Elizabeth Warren, D-Mass.<br><span class="details"><span data-fact="c5-026">10</span> posts · <span data-fact="c5-027">$0</span></span></p><p data-named="C001056" data-key-number="2"><span class="ordinal"><span data-fact="c5-003">2</span></span> John Cornyn, R-Texas<br><span class="details"><span data-fact="c5-028">8</span> posts · <span data-fact="c5-029">$7,000</span></span></p><p data-named="K000394" data-key-number="3"><span class="ordinal"><span data-fact="c5-004">3</span></span> Andy Kim, D-N.J.<br><span class="details"><span data-fact="c5-030">7</span> posts · <span data-fact="c5-031">$500</span></span></p><p data-named="C001113" data-key-number="4"><span class="ordinal"><span data-fact="c5-005">4</span></span> Catherine Cortez Masto, D-Nev.<br><span class="details"><span data-fact="c5-032">7</span> posts · <span data-fact="c5-033">$10,000</span></span></p><p data-named="A000382" data-key-number="5"><span class="ordinal"><span data-fact="c5-006">5</span></span> Angela D. Alsobrooks, D-Md.<br><span class="details"><span data-fact="c5-034">7</span> posts · <span data-fact="c5-035">$20</span></span></p><p data-named="S000148" data-key-number="6"><span class="ordinal"><span data-fact="c5-007">6</span></span> Charles E. Schumer, D-N.Y.<br><span class="details"><span data-fact="c5-036">6</span> posts · <span data-fact="c5-037">$0</span></span></p><p data-named="R000618" data-key-number="7"><span class="ordinal"><span data-fact="c5-008">7</span></span> Pete Ricketts, R-Neb.<br><span class="details"><span data-fact="c5-038">6</span> posts · <span data-fact="c5-039">$234,500</span></span></p><p data-named="K000391" data-key-number="8"><span class="ordinal"><span data-fact="c5-009">8</span></span> Raja Krishnamoorthi, D-Ill.<br><span class="details"><span data-fact="c5-040">6</span> posts · <span data-fact="c5-041">$37,035</span></span></p></div></div><p class="note"><span class="stat-token"><span data-fact="c5-042">425</span> of <span data-fact="c5-043">508</span></span> members counted had no critical posts.</p><div class="foot"><b>A record of money beside a record of posts shows an association, not a reason. A person’s gift is that person’s own money; employer as filed.</b> Posts: members’ X accounts, <span class="stat-token"><span data-fact="c5-044">Nov. 27–Dec. 4, 2026</span></span>, read by two model readers working apart, blind to author and money (they agreed on <span data-fact="c5-045">93.1%</span> of <span data-fact="c5-046">525</span> posts); a post counts when both called it critical of or hostile to Nvidia or Jensen Huang. Coverage: <span class="stat-token"><span data-fact="c5-051">508</span> of <span data-fact="c5-052">533</span></span> members; the others’ accounts were not collected in full for this window and are left out. Money: FEC filings on the cards record. Draft, built <span class="stat-token"><span data-fact="c5-047">Dec. 4, 2026</span></span>; not independently audited.</div></body></html>

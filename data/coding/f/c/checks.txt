@@ -1,0 +1,6 @@
+PASS | PID coverage | 129 rows, 129 unique, missing none, extra none, duplicated none
+PASS | Allowed values | invalid values none
+PASS | Columns 3–9 | 18 about=no rows require na in all seven columns, about=yes rows require substantive codes, exceptions none
+PASS | Basis length | all basis cells must be nonempty and about=yes excerpts must be at most 20 words, exceptions none
+PASS | Exact basis | 111/111 exact substrings in text or quoted_text, exceptions none
+PASS | Intensity and stance | 0 for neutral, supportive or unclear, 1–3 for critical or hostile, exceptions none

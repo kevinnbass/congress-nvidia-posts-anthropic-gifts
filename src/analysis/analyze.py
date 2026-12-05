@@ -6,11 +6,13 @@ import hashlib
 import math
 import os
 import sys
-from collections import Counter
+from collections import Counter, OrderedDict
+from dataclasses import dataclass
+from datetime import date, datetime, time, timedelta, timezone
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-# The documented invocation uses isolated mode. Load the adjacent analysis modules.
+# The documented invocation uses isolated mode. Load the analysis modules only.
 sys.dont_write_bytecode = True
 sys.path.insert(0, str(HERE))
 for variable in ("OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS", "OMP_NUM_THREADS"):
@@ -26,6 +28,14 @@ from methods import (SEED, SHUFFLES, Permutations, cochran_armitage, empty_binar
 
 PRIMARY_MONEY = "anthropic_employee_all"
 PRIMARY_CASE = "any_critical_hostile"
+FULL = "full recorded window"
+STRICT = "every register handle finished"
+OFFICIAL = "official handle coverage"
+ALL_ZERO = "all 533; second-window uncovered members counted as not posting"
+COVERAGE_RULES = ("every_target_handle_finished", "every_handle_finished", "official_handle_finished")
+W1_COVERAGE_SNAPSHOT = source.POSTS / "window1_coverage_snapshot.tsv"
+SUBJECT_OUTCOMES = ("any_about", "critical_given_about", "three_about")
+DOSE_OUTCOMES = (PRIMARY_CASE, *SUBJECT_OUTCOMES[:2])
 CASES = {
     "any_critical_hostile": ("critical_hostile", 1, "At least one critical or hostile post about Huang/Nvidia"),
     "any_hostile": ("hostile", 1, "At least one hostile post about Huang/Nvidia"),
@@ -36,6 +46,9 @@ CASES = {
     "admin_without_hn": ("admin_critical_without_hn", 1, "At least one post critical of the administration without Huang/Nvidia criticism on that post"),
     "explicit_huang": ("explicit_huang_critical_hostile", 1, "At least one Huang/Nvidia-critical or hostile post that names or unmistakably identifies Huang"),
     "huang_person_target": ("person_targeted_huang_critical_hostile", 1, "At least one critical or hostile post whose coded target is Huang personally"),
+    "any_about": ("about", 1, "At least one post about Huang/Nvidia or advanced chip exports to China"),
+    "critical_given_about": ("critical_hostile", 1, "At least one critical or hostile post, among members with any post on the subject"),
+    "three_about": ("about", 3, "At least three posts about Huang/Nvidia or advanced chip exports to China"),
 }
 MAIN_OUTCOMES = tuple(CASES)[:4]
 STRATA = {"all": "All serving members", "house": "House", "senate": "Senate",
@@ -50,6 +63,8 @@ CORR_METRICS = {
     "any_supportive": "At least one supportive Huang/Nvidia post",
     "admin_critical": "Number of posts critical of the administration's chip policy",
     "admin_critical_without_hn": "Number of administration-critical posts without Huang/Nvidia criticism on the same post",
+    "about": "Number of posts on the subject",
+    "about_share": "Share of all saved posts on the subject among members with at least one saved post",
 }
 CORR_GROUPS = {"all": "all members", "coded_about": "members with at least one coded post about Huang/Nvidia or advanced chip exports to China"}
 MAIN_CORR = (PRIMARY_MONEY, "anthropic_pac", "anthropic_lobbyist")
@@ -137,9 +152,10 @@ def odds_results(mode, version, metrics, exposures, labs, strata, exposure_names
             field, threshold, label = CASES[o_name]
             outcome = metrics[field] >= threshold
             exposure = exposures[e_name]
+            eligible = keep & (metrics["about"] > 0) if o_name == "critical_given_about" else keep
             cells = {}
             for s_name, cohort in strata.items():
-                mask = keep & cohort
+                mask = eligible & cohort
                 cells[s_name] = table(exposure[mask], outcome[mask])
                 yield dict(coding=mode, variant=version, stratum=s_name, exposure=e_name, outcome=o_name,
                            n=int(mask.sum()), definition=f"{STRATA[s_name]}; {labs[e_name]}; {label}",
@@ -151,9 +167,16 @@ def odds_results(mode, version, metrics, exposures, labs, strata, exposure_names
                            definition=f"Stratified by party; {labs[e_name]}; {label}", **mh_fields(party_cells))
 
 
-def dose_results(mode, variant, dollars, metrics, keep):
-    cases = metrics["critical_hostile"][keep] > 0
-    totals = metrics["critical_hostile"][keep]
+def outcome_variant(variant, outcome):
+    # Legacy figure selectors use variant and tier/family without an outcome column.
+    return variant if outcome == PRIMARY_CASE else f"{variant} / {outcome}"
+
+
+def dose_results(mode, variant, dollars, metrics, keep, outcome=PRIMARY_CASE):
+    if outcome == "critical_given_about":
+        keep = keep & (metrics["about"] > 0)
+    totals = metrics[CASES[outcome][0]][keep]
+    cases = totals > 0
     intensity = metrics["sum_intensity"][keep]
     tiers = np.searchsorted(TIERS, dollars[PRIMARY_MONEY][keep], side="right")
     z, p = cochran_armitage(tiers, cases)
@@ -162,29 +185,34 @@ def dose_results(mode, variant, dollars, metrics, keep):
         n = int(group.sum())
         k = int(cases[group].sum())
         lo, hi = wilson(k, n)
-        yield dict(coding=mode, variant=variant, tier=tier, n=n, cases=k,
+        wording = "any critical or hostile Huang/Nvidia post" if outcome == PRIMARY_CASE else CASES[outcome][2]
+        yield dict(coding=mode, variant=outcome_variant(variant, outcome), tier=tier, n=n, cases=k,
                    share=k/n if n else None, ci_low=lo, ci_high=hi,
                    mean_posts=float(totals[group].mean()) if n else None,
                    mean_summed_intensity=float(intensity[group].mean()) if n else None,
                    trend_z=z, trend_p=p, trend_n=len(tiers),
-                   definition=f"{MONEY_FIELDS[PRIMARY_MONEY]}, {label}; any critical or hostile Huang/Nvidia post",
-                   method="Wilson 95% binomial interval; two-sided Cochran–Armitage trend on ordered tiers scored 0–3")
+                   definition=f"{MONEY_FIELDS[PRIMARY_MONEY]}, {label}; {wording}",
+                   method="Wilson 95% binomial interval; two-sided Cochran–Armitage trend on ordered tiers scored 0–3",
+                   outcome=outcome, coverage_variant=variant)
 
 
 def corr_results(mode, variant, dollars, metrics, keep, permutations, money_fields, metric_fields):
     for group in CORR_GROUPS:
-        eligible = keep if group == "all" else keep & (metrics["about"] > 0)
-        n = int(eligible.sum())
-        if n not in permutations:
-            permutations[n] = Permutations(n)
-        engine = permutations[n]
+        cohort = keep if group == "all" else keep & (metrics["about"] > 0)
         for field in money_fields:
-            x = dollars[field][eligible]
             for metric in metric_fields:
+                eligible = cohort & np.isfinite(metrics[metric]) if metric == "about_share" else cohort
+                n = int(eligible.sum())
+                if n not in permutations:
+                    permutations[n] = Permutations(n)
+                    if len(permutations) > 32:
+                        permutations.popitem(last=False)
+                permutations.move_to_end(n)
+                x = dollars[field][eligible]
                 y = (metrics["supportive"][eligible] > 0) if metric == "any_supportive" else metrics[metric][eligible]
                 if y.dtype == np.bool_:
                     y = y.astype(np.int8)
-                rho, p = engine.correlate(x, y)
+                rho, p = permutations[n].correlate(x, y)
                 yield dict(coding=mode, variant=variant, stratum=group, exposure=field, outcome=metric,
                            n=n, rho=rho, permutation_p=p, permutations=SHUFFLES if rho is not None else 0,
                            seed=SEED+n, status="estimated" if rho is not None else "constant margin or too few members",
@@ -211,7 +239,7 @@ def model_design(members, dollars, committees, specification):
     return columns
 
 
-def model_results(mode, variant, members, dollars, metrics, committees, keep, specs):
+def model_results(mode, variant, members, dollars, metrics, committees, keep, specs, outcome=PRIMARY_CASE):
     coefficient_defs = dict(MONEY_FIELDS, **COMMITTEES, party_D="Democrat relative to Republican",
                             party_I="Independent relative to Republican", chamber_senate="Senate relative to House",
                             all_post_volume="log(1 + all window posts)", intercept="Intercept")
@@ -234,14 +262,16 @@ def model_results(mode, variant, members, dollars, metrics, committees, keep, sp
         if len(retained) > 1:
             scale[1:] = np.std(x[:, 1:], axis=0)
         x = x / scale
-        totals = metrics["critical_hostile"][keep].astype(float)
+        totals = metrics[CASES[outcome][0]][keep].astype(float)
         for family in ("logistic", "count"):
             y = (totals > 0).astype(float) if family == "logistic" else totals
             positives = int(np.count_nonzero(y))
-            base = dict(coding=mode, variant=variant, specification=specification, family=family, n=n,
-                        members_with_outcome=positives, total_critical_hostile_posts=int(totals.sum()),
+            base = dict(coding=mode, variant=outcome_variant(variant, outcome), specification=specification, family=family, n=n,
+                        members_with_outcome=positives,
+                        total_critical_hostile_posts=int(totals.sum()) if outcome == PRIMARY_CASE else None,
                         omitted_covariates=",".join(omitted), ratio_kind="odds ratio" if family == "logistic" else "rate ratio")
-            outcome = "Any critical or hostile Huang/Nvidia post" if family == "logistic" else "Number of critical or hostile Huang/Nvidia posts"
+            quantity = "critical or hostile Huang/Nvidia" if outcome == PRIMARY_CASE else "on-subject"
+            wording = f"Any {quantity} post" if family == "logistic" else f"Number of {quantity} posts"
             alpha = None
             failure = None
             method = "Logistic maximum likelihood"
@@ -267,7 +297,7 @@ def model_results(mode, variant, members, dollars, metrics, committees, keep, sp
                 if term in MONEY_FIELDS:
                     definition = f"log(1 + dollars): {definition}"
                 status = failure or ("constant or collinear covariate" if term in omitted else None)
-                row = dict(base, term=term, definition=f"{outcome}; {definition}",
+                row = dict(base, term=term, definition=f"{wording}; {definition}",
                            method=method, dispersion_alpha=alpha, status=status)
                 if failure is None and term in retained:
                     idx = retained.index(term)
@@ -279,12 +309,11 @@ def model_results(mode, variant, members, dollars, metrics, committees, keep, sp
                                    log_likelihood=log_likelihood, status="estimated")
                     else:
                         row["status"] = "nonpositive estimated variance"
-                yield row
+                yield dict(row, outcome=outcome if family == "logistic" else CASES[outcome][0],
+                           total_outcome_posts=int(totals.sum()), coverage_variant=variant)
 
 
-def agreement(a, b):
-    summary, confusion = [], []
-    fields = [
+AGREEMENT_FIELDS = [
         ("about", "all selected posts", ("yes", "no"), "exact"),
         ("stance_hn", "both coders about=yes", STANCES, "exact"),
         ("stance_hn", "all selected posts; na retains out-of-scope judgments", (*STANCES, "na"), "exact"),
@@ -294,23 +323,35 @@ def agreement(a, b):
         ("intensity", "all selected posts; na is a scope category", ("0", "1", "2", "3", "na"), "quadratic plus na"),
         ("target", "both coders about=yes", TARGETS, "exact"),
         ("target", "all selected posts; na retains out-of-scope judgments", (*TARGETS, "na"), "exact"),
-    ]
-    for field, domain, labels, weighting in fields:
+]
+
+
+def coded_value(row, field):
+    if field == "critical_hostile":
+        return "yes" if row["stance_hn"] in NEGATIVE else "no"
+    return row[field]
+
+
+def agreement(a, b, comparison="A–B"):
+    summary, confusion = [], []
+    left_name, right_name = comparison.split("–")
+    for field, domain, labels, weighting in AGREEMENT_FIELDS:
         counts = Counter()
         for pid, left in a.items():
             right = b.get(pid)
             if right is None or (domain.startswith("both") and not left["about"] == right["about"] == "yes"):
                 continue
-            if field == "critical_hostile":
-                x, y = ("yes" if r["stance_hn"] in NEGATIVE else "no" for r in (left, right))
-            else:
-                x, y = left[field], right[field]
+            x, y = (coded_value(row, field) for row in (left, right))
             counts[x, y] += 1
         n = sum(counts.values())
-        pair = dict(field=field, population=domain, n=n, definition=f"Coder A versus coder B, {field}; {domain}")
+        population = domain if comparison == "A–B" else f"{domain} / {comparison}"
+        pair = dict(field=field, population=population, n=n,
+                    definition=f"Coder {left_name} versus coder {right_name}, {field}; {domain}")
         for x in labels:
             for y in labels:
-                confusion.append(dict(pair, coder_a=x, coder_b=y, count=counts[x, y]))
+                confusion.append(dict(pair, coder_a=x if left_name == "A" else "", coder_b=y if right_name == "B" else (x if left_name == "B" else ""),
+                                      count=counts[x, y], comparison=comparison, scope=domain,
+                                      coder_c=y if right_name == "C" else ""))
         raw, kappa = None, None
         if n:
             row = Counter({x: sum(counts[x, y] for y in labels) for x in labels})
@@ -324,8 +365,37 @@ def agreement(a, b):
                     expected += distance * row[x] * col[y] / n**2
             kappa = 1 - observed / expected if expected > 0 else None
         summary.append(dict(pair, raw_agreement=raw, kappa=kappa, weighting=weighting,
-                            status="compared" if n else "second coder unavailable or no paired about=yes posts"))
+                            status="compared" if n else "second coder unavailable or no paired about=yes posts",
+                            comparison=comparison, scope=domain, kappa_type="Cohen", all_raters_agreed=raw))
     return summary, confusion
+
+
+def three_coder_agreement(coders):
+    result = []
+    for field, pair_scope, labels, _ in AGREEMENT_FIELDS:
+        scope = pair_scope.replace("both coders", "all three coders")
+        counts = []
+        if len(coders) == 3:
+            for pid in coders["a"]:
+                choices = [codes[pid] for codes in coders.values()]
+                if pair_scope.startswith("both") and any(row["about"] != "yes" for row in choices):
+                    continue
+                frequencies = Counter(coded_value(row, field) for row in choices)
+                counts.append([frequencies[label] for label in labels])
+        n = len(counts)
+        observed = expected = unanimous = kappa = None
+        if n:
+            matrix = np.array(counts)
+            observed = int((matrix * (matrix - 1)).sum()) / (6 * n)
+            expected = float(((matrix.sum(axis=0) / (3 * n))**2).sum())
+            unanimous = int(np.count_nonzero(matrix.max(axis=1) == 3)) / n
+            kappa = (observed - expected) / (1 - expected) if expected < 1 else None
+        result.append(dict(field=field, population=f"{scope} / A–B–C", n=n,
+                           definition=f"Coders A, B and C, {field}; {scope}; raw agreement is the mean across within-post pairs",
+                           raw_agreement=observed, kappa=kappa, weighting="exact",
+                           status="compared" if n else "three coders unavailable or no common about=yes posts",
+                           comparison="A–B–C", scope=scope, kappa_type="Fleiss", all_raters_agreed=unanimous))
+    return result
 
 
 def rankings(members, summaries, active):
@@ -453,198 +523,643 @@ def write_manifest(out, files):
             stream.write(f"{input_hash(path)}  {path.relative_to(out)}\n")
 
 
-def run(args):
-    from presentation import render_figures, write_report
+TABLE_HEADERS = {
+    'member_table.tsv': (
+        'bioguide member_key name party chamber state house_china senate_banking '
+        'house_foreign_affairs house_intelligence committee_leader committee_full_leader '
+        'committee_leader_roles accounts_collected accounts_with_posts accounts_unreachable '
+        'posts_all posts_original posts_reposts reposts_placed_by_timeline posts_selected '
+        'consensus_about consensus_names_huang consensus_critical consensus_hostile '
+        'consensus_critical_hostile consensus_own_critical_hostile consensus_supportive '
+        'consensus_neutral consensus_max_intensity consensus_sum_intensity consensus_admin_critical '
+        'consensus_hn_and_admin_critical consensus_admin_critical_without_hn '
+        'consensus_explicit_huang_critical_hostile consensus_person_targeted_huang_critical_hostile '
+        'consensus_critical_hostile_with_inferred_repost_day consensus_first_critical_hostile '
+        'consensus_last_critical_hostile coder_a_about coder_a_names_huang coder_a_critical '
+        'coder_a_hostile coder_a_critical_hostile coder_a_own_critical_hostile coder_a_supportive '
+        'coder_a_neutral coder_a_max_intensity coder_a_sum_intensity coder_a_admin_critical '
+        'coder_a_hn_and_admin_critical coder_a_admin_critical_without_hn '
+        'coder_a_explicit_huang_critical_hostile coder_a_person_targeted_huang_critical_hostile '
+        'coder_a_critical_hostile_with_inferred_repost_day coder_a_first_critical_hostile '
+        'coder_a_last_critical_hostile coder_b_about coder_b_names_huang coder_b_critical '
+        'coder_b_hostile coder_b_critical_hostile coder_b_own_critical_hostile coder_b_supportive '
+        'coder_b_neutral coder_b_max_intensity coder_b_sum_intensity coder_b_admin_critical '
+        'coder_b_hn_and_admin_critical coder_b_admin_critical_without_hn '
+        'coder_b_explicit_huang_critical_hostile coder_b_person_targeted_huang_critical_hostile '
+        'coder_b_critical_hostile_with_inferred_repost_day coder_b_first_critical_hostile '
+        'coder_b_last_critical_hostile either_about either_names_huang either_critical '
+        'either_hostile either_critical_hostile either_own_critical_hostile either_supportive '
+        'either_neutral either_max_intensity either_sum_intensity either_admin_critical '
+        'either_hn_and_admin_critical either_admin_critical_without_hn '
+        'either_explicit_huang_critical_hostile either_person_targeted_huang_critical_hostile '
+        'either_critical_hostile_with_inferred_repost_day either_first_critical_hostile '
+        'either_last_critical_hostile anthropic_employee_all anthropic_employee_since_2025 '
+        'anthropic_employee_since_2026 anthropic_pac anthropic_pac_since_2025 '
+        'anthropic_pac_since_2026 anthropic_lobbyist anthropic_lobbyist_since_2025 '
+        'anthropic_lobbyist_since_2026 nvidia_employee_all nvidia_employee_since_2025 '
+        'nvidia_employee_since_2026 nvidia_lobbyist_since_2025 nvidia_lobbyist_since_2026 '
+        'anthropic_employee_replay_all anthropic_employee_replay_since_2025 '
+        'anthropic_employee_replay_since_2026 anthropic_any_channel '
+    ).split(),
+    'coded_posts.tsv': (
+        'pid bioguide name handle date url is_repost repost_time_basis time_utc member_key '
+        'coder_a_about coder_a_names_huang coder_a_target coder_a_stance_hn coder_a_intensity '
+        'coder_a_stance_admin coder_a_calls_for coder_a_own_words coder_a_confidence coder_b_about '
+        'coder_b_names_huang coder_b_target coder_b_stance_hn coder_b_intensity coder_b_stance_admin '
+        'coder_b_calls_for coder_b_own_words coder_b_confidence consensus_about '
+        'consensus_names_huang consensus_critical consensus_hostile consensus_critical_hostile '
+        'consensus_own_critical_hostile consensus_supportive consensus_neutral consensus_intensity '
+        'consensus_admin_critical consensus_hn_and_admin_critical '
+        'consensus_admin_critical_without_hn consensus_explicit_huang_critical_hostile '
+        'consensus_person_targeted_huang_critical_hostile '
+        'consensus_critical_hostile_with_inferred_repost_day either_about either_names_huang '
+        'either_critical either_hostile either_critical_hostile either_own_critical_hostile '
+        'either_supportive either_neutral either_intensity either_admin_critical '
+        'either_hn_and_admin_critical either_admin_critical_without_hn '
+        'either_explicit_huang_critical_hostile either_person_targeted_huang_critical_hostile '
+        'either_critical_hostile_with_inferred_repost_day '
+    ).split(),
+    'committee_rosters.tsv': (
+        'committee bioguide member title in_serving_cohort source '
+    ).split(),
+    'agreement.tsv': (
+        'field population n definition raw_agreement kappa weighting status '
+    ).split(),
+    'agreement_confusion.tsv': (
+        'field population n definition coder_a coder_b count '
+    ).split(),
+    'who_posted.tsv': (
+        'coding n definition bioguide member_key name party chamber state house_china senate_banking '
+        'house_foreign_affairs house_intelligence committee_leader about names_huang critical '
+        'hostile critical_hostile own_critical_hostile supportive neutral max_intensity '
+        'sum_intensity admin_critical hn_and_admin_critical admin_critical_without_hn '
+        'explicit_huang_critical_hostile person_targeted_huang_critical_hostile '
+        'critical_hostile_with_inferred_repost_day first_critical_hostile last_critical_hostile '
+        'anthropic_employee_all anthropic_employee_since_2025 anthropic_employee_since_2026 '
+        'anthropic_pac anthropic_pac_since_2025 anthropic_pac_since_2026 anthropic_lobbyist '
+        'anthropic_lobbyist_since_2025 anthropic_lobbyist_since_2026 nvidia_employee_all '
+        'nvidia_employee_since_2025 nvidia_employee_since_2026 nvidia_lobbyist_since_2025 '
+        'nvidia_lobbyist_since_2026 anthropic_employee_replay_all '
+        'anthropic_employee_replay_since_2025 anthropic_employee_replay_since_2026 '
+        'anthropic_any_channel '
+    ).split(),
+    'posted_by_group.tsv': (
+        'coding group n members_with_post share definition '
+    ).split(),
+    'top_posters.tsv': (
+        'coding ranked_by rank n definition bioguide member_key name party chamber state house_china '
+        'senate_banking house_foreign_affairs house_intelligence committee_leader about names_huang '
+        'critical hostile critical_hostile own_critical_hostile supportive neutral max_intensity '
+        'sum_intensity admin_critical hn_and_admin_critical admin_critical_without_hn '
+        'explicit_huang_critical_hostile person_targeted_huang_critical_hostile '
+        'critical_hostile_with_inferred_repost_day first_critical_hostile last_critical_hostile '
+        'anthropic_employee_all anthropic_employee_since_2025 anthropic_employee_since_2026 '
+        'anthropic_pac anthropic_pac_since_2025 anthropic_pac_since_2026 anthropic_lobbyist '
+        'anthropic_lobbyist_since_2025 anthropic_lobbyist_since_2026 nvidia_employee_all '
+        'nvidia_employee_since_2025 nvidia_employee_since_2026 nvidia_lobbyist_since_2025 '
+        'nvidia_lobbyist_since_2026 anthropic_employee_replay_all '
+        'anthropic_employee_replay_since_2025 anthropic_employee_replay_since_2026 '
+        'anthropic_any_channel '
+    ).split(),
+    'results_or.tsv': (
+        'coding variant stratum exposure outcome n definition exposed_case exposed_noncase '
+        'unexposed_case unexposed_noncase odds_ratio ci_low ci_high fisher_p status method '
+        'interaction_stat interaction_p interaction_strata informative_parties informative_n '
+        'party_cell_counts '
+    ).split(),
+    'results_dose.tsv': (
+        'coding variant tier n cases share ci_low ci_high mean_posts mean_summed_intensity trend_z '
+        'trend_p trend_n definition method '
+    ).split(),
+    'results_corr.tsv': (
+        'coding variant stratum exposure outcome n rho permutation_p permutations seed status '
+        'definition method '
+    ).split(),
+    'results_models.tsv': (
+        'coding variant specification family n term definition ratio ci_low ci_high '
+        'members_with_outcome total_critical_hostile_posts omitted_covariates ratio_kind method '
+        'dispersion_alpha status log_coefficient wald_p log_likelihood '
+    ).split(),
+    'results_mirror.tsv': (
+        'analysis coding variant stratum exposure outcome n definition exposed_case exposed_noncase '
+        'unexposed_case unexposed_noncase odds_ratio ci_low ci_high fisher_p status method '
+        'interaction_stat interaction_p interaction_strata informative_parties informative_n '
+        'party_cell_counts rho permutation_p permutations seed '
+    ).split(),
+    'results_robust.tsv': (
+        'analysis coding variant stratum exposure outcome n definition exposed_case exposed_noncase '
+        'unexposed_case unexposed_noncase odds_ratio ci_low ci_high fisher_p status method '
+        'interaction_stat interaction_p interaction_strata informative_parties informative_n '
+        'party_cell_counts tier cases share mean_posts mean_summed_intensity trend_z trend_p trend_n '
+        'rho permutation_p permutations seed specification family members_with_outcome '
+        'total_critical_hostile_posts omitted_covariates ratio_kind term dispersion_alpha '
+        'log_coefficient ratio wald_p log_likelihood '
+    ).split(),
+    'results_decomposition.tsv': (
+        ''
+    ).split(),
+}
 
-    out = args.out.resolve()
-    if os.path.lexists(args.out):
-        raise ValueError(f"Choose a new output directory: {out}")
-    checks = []
-    key_paths = args.key or [source.STUDY / "key/posts_key.tsv"]
-    post_paths = args.posts_all or [source.POSTS / "posts_all.tsv"]
-    account_paths = args.accounts or [source.POSTS / "accounts_register.tsv"]
-    source_rows = []
-    members = source.load_members(checks)
-    committees, gaps, roster, n_full = source.load_committees(members, checks)
-    key, min_date, max_date = source.load_posts(members, key_paths, post_paths, account_paths, checks)
-    covered = set(members)
-    for path in args.coverage or []:
-        per_window = source.indexed(source.rows(path), "bioguide")
-        source.require(per_window.keys() == members.keys()
-                       and all(r["fully_covered"] in {"yes", "no"} for r in per_window.values()),
-                       f"Coverage requires every serving member and yes/no fully_covered values: {path}")
-        covered.intersection_update(bio for bio, row in per_window.items() if row["fully_covered"] == "yes")
-    if args.coverage:
-        source.require(bool(covered), "No members fully covered across the supplied windows")
-    a = source.load_codes(args.codes_a, key)
-    b = source.load_codes(args.codes_b, key)
-    posts, coded_posts = source.dataset(members, key, a, b)
-    active = list(posts)
-    primary = active[0]
-    summaries = {mode: source.tally(members, values) for mode, values in posts.items()}
-    ag, confusion = agreement(a, b)
-    exposures, descriptions, dollars, mirror_exposures = exposure_specs(members)
+
+@dataclass
+class Window:
+    members: dict
+    key: dict
+    accounts: dict
+    handles: dict
+    coders: dict
+
+
+def merge_windows(first, second, include_w2):
+    members = {}
+    for bio, w1 in first.members.items():
+        w2 = second.members[bio]
+        member = dict(w1)
+        if bio in include_w2:
+            for field in source.POST_FIELDS:
+                member[field] += w2[field]
+            member["accounts_collected"] = max(len(first.accounts[bio] | second.accounts[bio]),
+                                               w1["accounts_collected"], w2["accounts_collected"])
+            member["accounts_with_posts"] = len(first.handles.get(bio, {}).keys() | second.handles.get(bio, {}).keys())
+            member["accounts_unreachable"] = w1["accounts_unreachable"]
+        members[bio] = member
+    key = dict(first.key)
+    key.update((pid, row) for pid, row in second.key.items() if row["bioguide"] in include_w2)
+    coders = {coder: {pid: code.get(pid, second.coders[coder].get(pid)) for pid in key}
+              for coder, code in first.coders.items() if coder in second.coders}
+    return Window(members, key, {}, {}, coders)
+
+
+def load_window(base_members, key_paths, all_path, account_paths, codes, checks, *, topic_path=None):
+    members = {bio: dict(member) for bio, member in base_members.items()}
+    key, accounts, handles, topics = source.load_posts(members, key_paths, [all_path], account_paths, checks,
+                                                      topic_path=topic_path, second_window=bool(topic_path))
+    if topic_path and len(key_paths) == 2:
+        batches = [{pid: row for pid, row in key.items() if pid.startswith(prefix)} for prefix in "EF"]
+        source.require(all(batches) and sum(map(len, batches)) == len(key), "Expected disjoint E and F key batches")
+        coders = {}
+        for coder, paths in codes.items():
+            if not paths:
+                continue
+            source.require(len(paths) == len(batches), f"Coder {coder.upper()} needs one file per E and F key batch")
+            e_codes, f_codes = (source.load_codes([path], batch) for path, batch in zip(paths, batches))
+            coders[coder] = e_codes | f_codes
+            source.record_check(checks, f"coder {coder.upper()} batch F exact PID coverage",
+                                f_codes.keys() == batches[1].keys(), f"{len(f_codes)} unique F PIDs",
+                                (f_codes.keys() - {next(iter(f_codes))}) != batches[1].keys())
+    else:
+        coders = {coder: source.load_codes(paths, key) for coder, paths in codes.items() if paths}
+    return Window(members, key, accounts, handles, coders), topics
+
+
+def retained_window(window, keep, *, missing_zero=False):
+    members = {bio: dict(member) for bio, member in window.members.items() if missing_zero or bio in keep}
+    if missing_zero:
+        for bio, member in members.items():
+            if bio not in keep:
+                member.update(dict.fromkeys(source.POST_FIELDS, 0))
+    key = {pid: row for pid, row in window.key.items() if row["bioguide"] in keep}
+    coders = {coder: {pid: rows[pid] for pid in key} for coder, rows in window.coders.items()}
+    return Window(members, key, window.accounts, window.handles, coders)
+
+
+def posting_metrics(members, summary, posts_all):
+    values = arrays(members, summary)
+    values["about_share"] = np.divide(values["about"], posts_all, out=np.full(len(members), np.nan), where=posts_all > 0)
+    return values
+
+
+def decomposition(mode, variant, dollars, metrics, post_counts, keep, strata):
+    tiers = np.searchsorted(TIERS, dollars[PRIMARY_MONEY], side="right")
+    slices = [("all", tiers >= 0, "All members"), ("gifts", tiers > 0, "Any positive employee gifts"),
+              ("no_gifts", tiers == 0, "No positive employee gifts")]
+    slices.extend((f"tier_{i}", tiers == i, label) for i, label in enumerate(TIER_LABELS))
+    for stratum, cohort in strata.items():
+        for group, selection, label in slices:
+            mask = keep & cohort & selection
+            n = int(mask.sum())
+            about = metrics["about"][mask]
+            critics = metrics["critical_hostile"][mask]
+            posters = int(np.count_nonzero(about))
+            critical_posters = int(np.count_nonzero(critics))
+            subject = int(about.sum())
+            critical = int(critics.sum())
+            all_posts = int(post_counts[mask].sum())
+            yield dict(coding=mode, variant=variant, stratum=stratum, group=group, members=n,
+                       members_with_subject_post=posters, share_with_subject_post=posters/n if n else None,
+                       members_with_critical_post_given_subject=critical_posters,
+                       share_critical_given_subject=critical_posters/posters if posters else None,
+                       subject_posts=subject, subject_posts_per_100_members=100*subject/n if n else None,
+                       all_posts=all_posts, all_posts_per_member=all_posts/n if n else None,
+                       share_of_all_posts_on_subject=subject/all_posts if all_posts else None,
+                       critical_subject_posts=critical, critical_share_of_subject_posts=critical/subject if subject else None,
+                       definition=f"{STRATA[stratum]}; {label}; frozen cards employee gifts")
+
+
+def coverage_balance(members, coverage):
+    result = []
+    for field in COVERAGE_RULES:
+        for status in ("covered", "uncovered"):
+            mask = ((coverage[bio][field] == "yes") == (status == "covered") for bio in members)
+            cohort = [member for member, keep in zip(members.values(), mask) if keep]
+            groups = {"all": Counter({"all": len(cohort)}),
+                      "party": Counter(m["party"] for m in cohort),
+                      "chamber": Counter(m["chamber"] for m in cohort),
+                      "gifts_tier": Counter(str(np.searchsorted(TIERS, m[PRIMARY_MONEY], side="right")) for m in cohort),
+                      "any_employee_gifts": Counter("yes" if m[PRIMARY_MONEY] > 0 else "no" for m in cohort)}
+            for dimension, categories in (("all", ("all",)), ("party", ("D", "R", "I")),
+                                          ("chamber", ("House", "Senate")), ("gifts_tier", ("0", "1", "2", "3")),
+                                          ("any_employee_gifts", ("yes", "no"))):
+                for category in categories:
+                    n = groups[dimension][category]
+                    result.append(dict(definition=field, coverage=status, dimension=dimension, category=category,
+                                       members=n, cohort_members=len(cohort), share=n/len(cohort) if cohort else None))
+    return result
+
+
+def conditional_is_subset(conditional, about, critical):
+    a, b, c, d = CELL_FIELDS
+    return (conditional[a] == critical[a] and conditional[c] == critical[c]
+            and conditional[a] + conditional[b] == about[a] and conditional[c] + conditional[d] == about[c]
+            and conditional[b] <= critical[b] and conditional[d] <= critical[d])
+
+
+def check_conditionals(checks, odds_rows):
+    indexed = {(r["coding"], r["variant"], r["stratum"], r["exposure"], r["outcome"]): r
+               for r in odds_rows if "exposed_case" in r}
+    comparisons = [(conditional, indexed[(*key[:-1], "any_about")], indexed[(*key[:-1], PRIMARY_CASE)])
+                   for key, conditional in indexed.items() if key[-1] == "critical_given_about"]
+    errors = sum(not conditional_is_subset(*triplet) for triplet in comparisons)
+    control = False
+    if comparisons:
+        cond, about, critical = comparisons[0]
+        control = not conditional_is_subset(dict(cond, exposed_case=cond["exposed_case"]+1), about, critical)
+    source.record_check(checks, "conditional 2×2 cells are subsets of the unconditional tables",
+                        bool(comparisons) and not errors, f"{len(comparisons)} subgroup tables; {errors} discrepancies", control)
+
+
+CELL_FIELDS = ("exposed_case", "exposed_noncase", "unexposed_case", "unexposed_noncase")
+MAIN_ANALYSIS_EXPOSURES = (*MAIN_EXPOSURES, "anthropic_pac_any", "anthropic_lobbyist_any")
+MAIN_ANALYSIS_OUTCOMES = (*MAIN_OUTCOMES, "explicit_huang", "huang_person_target", "any_admin_critical",
+                          "admin_without_hn", *SUBJECT_OUTCOMES)
+MIRROR_OUTCOMES = (*MAIN_OUTCOMES, "any_supportive", "any_admin_critical", "admin_without_hn", "any_about")
+CORE_CORR_OUTCOMES = (*tuple(CORR_METRICS)[:3], "admin_critical", "admin_critical_without_hn", "about", "about_share")
+
+
+def add_results(outcomes, context, window, summary, mode, variant, mirror_exposures, committees, perms):
+    exposures, descriptions, dollars = context
+    members = window.members
+    counts = np.array([m["posts_all"] for m in members.values()])
+    metrics = posting_metrics(members, summary, counts)
     strata = strata_specs(members)
-    perms = {}
-    results_or, results_dose, results_corr, results_models, results_mirror, robust = ([] for _ in range(6))
+    keep = strata["all"]
+    outcomes["results_or.tsv"].extend(odds_results(mode, variant, metrics, exposures, descriptions, strata,
+                                                  MAIN_ANALYSIS_EXPOSURES, MAIN_ANALYSIS_OUTCOMES, keep))
+    for outcome in DOSE_OUTCOMES:
+        outcomes["results_dose.tsv"].extend(dose_results(mode, variant, dollars, metrics, keep, outcome))
+    outcomes["results_corr.tsv"].extend(corr_results(mode, variant, dollars, metrics, keep, perms,
+                                                     (*MAIN_CORR, "anthropic_employee_since_2025", "anthropic_employee_since_2026"),
+                                                     CORE_CORR_OUTCOMES))
+    for outcome in (PRIMARY_CASE, "any_about"):
+        outcomes["results_models.tsv"].extend(model_results(mode, variant, members, dollars, metrics, committees,
+                                                            keep, ("cards", "replay_base", "replay_with_nvidia"), outcome))
+    outcomes["results_mirror.tsv"].extend(dict(analysis="odds ratio", **row) for row in
+        odds_results(mode, variant, metrics, exposures, descriptions, strata, mirror_exposures, MIRROR_OUTCOMES, keep))
+    outcomes["results_mirror.tsv"].extend(dict(analysis="correlation", **row) for row in
+        corr_results(mode, variant, dollars, metrics, keep, perms, MIRROR_CORR, tuple(CORR_METRICS)))
+    outcomes["results_decomposition.tsv"].extend(decomposition(mode, variant, dollars, metrics, counts, keep, strata))
+    return metrics
 
-    for mode in active:
-        metrics = arrays(members, summaries[mode])
-        keep = strata["all"]
-        main_outcomes = (*MAIN_OUTCOMES, "explicit_huang", "huang_person_target", "any_admin_critical", "admin_without_hn")
-        main_exposures = (*MAIN_EXPOSURES, "anthropic_pac_any", "anthropic_lobbyist_any")
-        results_or.extend(odds_results(mode, "full recorded window", metrics, exposures, descriptions,
-                                       strata, main_exposures, main_outcomes, keep))
-        results_dose.extend(dose_results(mode, "full recorded window", dollars, metrics, keep))
-        results_corr.extend(corr_results(mode, "full recorded window", dollars, metrics, keep, perms,
-                                         (*MAIN_CORR, "anthropic_employee_since_2025", "anthropic_employee_since_2026"),
-                                         (*tuple(CORR_METRICS)[:3], "admin_critical", "admin_critical_without_hn")))
-        results_models.extend(model_results(mode, "full recorded window", members, dollars, metrics, committees,
-                                             keep, ("cards", "replay_base", "replay_with_nvidia")))
-        results_mirror.extend(dict(analysis="odds ratio", **row) for row in
-                              odds_results(mode, "full recorded window", metrics, exposures, descriptions, strata,
-                                           mirror_exposures, (*MAIN_OUTCOMES, "any_supportive", "any_admin_critical",
-                                                              "admin_without_hn"), keep))
-        results_mirror.extend(dict(analysis="correlation", **row) for row in
-                              corr_results(mode, "full recorded window", dollars, metrics, keep, perms,
-                                           MIRROR_CORR, tuple(CORR_METRICS)))
-        variants = [("All coded posts", metrics, keep)]
-        variants += [
-            ("Exclude pure reposts", arrays(members, source.tally(
-                members, [row for row in posts[mode] if row["is_repost"] != "yes"])), keep),
-            ("At most one post per member per date (highest intensity first; omit inferred repost days)",
-             arrays(members, source.tally(members, source.one_per_day(posts[mode]))), keep),
-            (f"Exclude the {n_full} full-committee chairs and ranking members", metrics,
-             np.array([not m["committee_full_leader"] for m in members.values()])),
-            (f"Exclude {sum(m['committee_leader'] for m in members.values())} full-committee or related subcommittee leaders",
-             metrics, np.array([not m["committee_leader"] for m in members.values()])),
-            ("Only members with at least one collected account", metrics,
-             np.array([m["accounts_collected"] > 0 for m in members.values()])),
-        ]
-        if args.coverage:
-            variants.append(("Only members with complete supplied coverage", metrics,
-                             np.array([bio in covered for bio in members])))
-        top = sorted((bio for bio in members if summaries[mode][bio]["critical_hostile"]),
-                     key=lambda bio: (-summaries[mode][bio]["critical_hostile"],
-                                      -summaries[mode][bio]["sum_intensity"], bio))[:5]
-        for rank, bio in enumerate(top, 1):
-            variants.append((f"Exclude #{rank} by count: {members[bio]['name']}", metrics,
-                             np.array([k != bio for k in members])))
-        for label, values, mask in variants:
-            robust.extend(dict(analysis="odds ratio", **row) for row in
-                          odds_results(mode, label, values, exposures, descriptions, strata,
-                                       ROBUST_EXPOSURES, MAIN_OUTCOMES, mask))
-            if label != "All coded posts":
-                robust.extend(dict(analysis="dose response", **row) for row in
-                              dose_results(mode, label, dollars, values, mask))
-                robust.extend(dict(analysis="correlation", **row) for row in
-                              corr_results(mode, label, dollars, values, mask, perms,
-                                           (PRIMARY_MONEY,), tuple(CORR_METRICS)[:3]))
-                robust.extend(dict(analysis="model", **row) for row in
-                              model_results(mode, label, members, dollars, values, committees, mask, ("cards",)))
 
-    who, groups, top = rankings(members, summaries, active)
+def robustness(rows, context, members, summary, metrics, posts, mode, committees, perms):
+    exposures, descriptions, dollars = context
+    strata = strata_specs(members)
+    keep = strata["all"]
+    n_full = sum(m["committee_full_leader"] for m in members.values())
+    n_leaders = sum(m["committee_leader"] for m in members.values())
+    variants = [
+        ("All coded posts", metrics, keep),
+        ("Exclude pure reposts", arrays(members, source.tally(members, [r for r in posts if r["is_repost"] != "yes"])), keep),
+        ("At most one post per member per date (highest intensity first; omit inferred repost days)",
+         arrays(members, source.tally(members, source.one_per_day(posts))), keep),
+        (f"Exclude the {n_full} full-committee chairs and ranking members", metrics,
+         np.array([not m["committee_full_leader"] for m in members.values()], dtype=bool)),
+        (f"Exclude {n_leaders} full-committee or related subcommittee leaders", metrics,
+         np.array([not m["committee_leader"] for m in members.values()], dtype=bool)),
+        ("Only members with at least one collected account", metrics,
+         np.array([m["accounts_collected"] > 0 for m in members.values()], dtype=bool)),
+    ]
+    top = sorted((bio for bio in members if summary[bio]["critical_hostile"]),
+                 key=lambda bio: (-summary[bio]["critical_hostile"], -summary[bio]["sum_intensity"], bio))[:5]
+    for rank, bio in enumerate(top, 1):
+        variants.append((f"Exclude #{rank} by count: {members[bio]['name']}", metrics,
+                         np.array([k != bio for k in members], dtype=bool)))
+    for label, values, mask in variants:
+        rows.extend(dict(analysis="odds ratio", **row) for row in
+                    odds_results(mode, label, values, exposures, descriptions, strata,
+                                 ROBUST_EXPOSURES, (*MAIN_OUTCOMES, *SUBJECT_OUTCOMES), mask))
+        if label != "All coded posts":
+            rows.extend(dict(analysis="dose response", **{k: v for k, v in row.items() if k != "outcome"})
+                        for row in dose_results(mode, label, dollars, values, mask))
+            rows.extend(dict(analysis="correlation", **row) for row in
+                        corr_results(mode, label, dollars, values, mask, perms, (PRIMARY_MONEY,), tuple(CORR_METRICS)[:3]))
+            rows.extend(dict(analysis="model", **{k: v for k, v in row.items() if k != "outcome"}) for row in
+                        model_results(mode, label, members, dollars, values, committees, mask, ("cards",)))
+
+
+def codebook_controls(checks):
+    def rating(stance, intensity):
+        return {"about": "no" if stance == "na" else "yes", "stance_hn": stance, "intensity": str(intensity),
+                "stance_admin": "neutral", "target": "huang", "names_huang": "yes", "own_words": "yes"}
+
+    a, b, c = rating("hostile", 3), rating("critical", 1), rating("na", "na")
+    majority = source.post_codes([a, b, c], "two_of_three", False)
+    unanimous = source.post_codes([a, b, c], "unanimous", False)
+    all_critical = source.post_codes([a, b, rating("hostile", 2)], "unanimous", False)
+    majority_all = source.post_codes([a, b, rating("hostile", 2)], "two_of_three", False)
+    source.record_check(checks, "three-coder thresholds, class and intensity",
+                        majority["about"] and majority["critical"] and majority["intensity"] == 1
+                        and not unanimous["about"] and not unanimous["critical_hostile"]
+                        and all_critical["critical"] and all_critical["intensity"] == 1
+                        and majority_all["hostile"] and majority_all["intensity"] == 2,
+                        "matched hand-worked 2–1 and 3–0 votes",
+                        not source.post_codes([a, c, c], "two_of_three", False)["critical_hostile"])
+    sample = {"a": {"1": a, "2": c}, "b": {"1": a, "2": c}, "c": {"1": c, "2": c}}
+    about = next(row for row in three_coder_agreement(sample) if row["field"] == "about")
+    source.record_check(checks, "Fleiss agreement against a hand-worked three-rater case",
+                        math.isclose(about["raw_agreement"], 2/3) and math.isclose(about["kappa"], .25),
+                        f"raw={display(about['raw_agreement'])}, κ={display(about['kappa'])}",
+                        three_coder_agreement({"a": sample["a"], "b": sample["b"]})[0]["kappa"] is None)
+
+
+def agreement_tables(coders, extra_cohorts):
+    all_agreement, all_confusion = [], []
+    cohorts = {"primary": coders}
+    cohorts.update(extra_cohorts)
+    for cohort, codes in cohorts.items():
+        summaries, confusions = [], []
+        for a, b in ("ab", "ac", "bc"):
+            summary, counts = agreement(codes.get(a, {}), codes.get(b, {}), f"{a.upper()}–{b.upper()}")
+            summaries.extend(summary)
+            confusions.extend(counts)
+        summaries.extend(three_coder_agreement(codes))
+        for row in summaries + confusions:
+            row["agreement_cohort"] = cohort
+            if cohort != "primary":
+                row["population"] += f" / {cohort}"
+        all_agreement.extend(summaries)
+        all_confusion.extend(confusions)
+    return all_agreement, all_confusion
+
+
+def window_analysis(out, windows, universe, roster, coverage, committees, provenance, checks, agreement_cohorts):
+    primary_window = windows[FULL]
+    primary_members = primary_window.members
+    products = {f"results_{kind}.tsv": [] for kind in ("or", "dose", "corr", "models", "mirror", "robust", "decomposition")}
+    perms = OrderedDict()
+    for variant, window in windows.items():
+        members = window.members
+        posts, coded_posts = source.dataset(members, window.key, window.coders)
+        summaries = {mode: source.tally(members, values) for mode, values in posts.items()}
+        exposures, descriptions, dollars, mirror = exposure_specs(members)
+        context = (exposures, descriptions, dollars)
+        for mode, summary in summaries.items():
+            metrics = add_results(products, context, window, summary, mode, variant, mirror, committees, perms)
+            if variant == FULL:
+                robustness(products["results_robust.tsv"], context, members, summary,
+                           metrics, posts[mode], mode, committees, perms)
+        source.record_check(checks, f"coding coverage and member conservation / {variant}",
+                            sum(m["posts_selected"] for m in members.values()) == len(window.key)
+                            and all(code.keys() == window.key.keys() for code in window.coders.values())
+                            and all(sum(r["critical_hostile"] for r in values) == sum(r["critical_hostile"] for r in summaries[mode].values())
+                                    and all(r["critical_hostile"] <= r["about"] <= members[bio]["posts_all"] for bio, r in summaries[mode].items())
+                                    for mode, values in posts.items()),
+                            f"{len(members)} members, {len(window.key)} selected, coders {','.join(window.coders)}, {len(posts)} coding variants",
+                            sum(m["posts_selected"] for m in members.values()) + 1 != len(window.key))
+        if variant == FULL:
+            primary_posts, primary_summaries = coded_posts, summaries
+            primary_metrics = arrays(members, summaries[next(iter(summaries))])
+            primary_exposures = context[0]
+    active = list(primary_summaries)
+    primary = active[0]
+    who, groups, top = rankings(primary_members, primary_summaries, active)
+    ag, confusion = agreement_tables(primary_window.coders, agreement_cohorts)
     output_members = []
-    for bio, member in members.items():
+    for bio, member in primary_members.items():
         row = {field: value for field, value in member.items() if field not in MONEY_FIELDS and field != "anthropic_any_channel"}
-        for mode in MODES:
+        for mode in MODES[:4]:
             for metric in METRICS:
-                row[f"{mode}_{metric}"] = summaries[mode][bio][metric] if mode in summaries else None
+                row[f"{mode}_{metric}"] = primary_summaries[mode][bio][metric] if mode in active else None
         row.update(money_for_table(member, (*MONEY_FIELDS, "anthropic_any_channel")))
+        for mode in MODES[4:]:
+            for metric in METRICS:
+                row[f"{mode}_{metric}"] = primary_summaries[mode][bio][metric] if mode in active else None
+        row.update({key: coverage[bio][key] for key in source.COVERAGE_FIELDS},
+                   posts_all_w1=universe[bio]["posts_all_w1"], posts_all_w2=coverage[bio]["posts_exported"])
         output_members.append(row)
-    paired = bool(a and b)
-    member_metrics = arrays(members, summaries[primary])
-    source.record_check(checks, "coding coverage and member-level conservation",
-                        sum(m["posts_selected"] for m in members.values()) == len(key)
-                        and all(len(set(v) & set(key)) == len(key) for v in (a, b) if v)
-                        and all(sum(r["critical_hostile"] for r in values)
-                                == sum(r["critical_hostile"] for r in summaries[mode].values())
-                                for mode, values in posts.items()),
-                        f"{len(key)} selected; coder A {len(a)}, coder B {len(b)}; "
-                        f"{len(active)} coding variants; consensus supported: {'yes' if paired else 'no'}",
-                        len(key.keys() - {pid for i, pid in enumerate(key) if i}) == 1)
-    statistical_controls(checks, exposures, member_metrics, results_or + results_mirror + robust, len(key), args.synthetic)
-    out.mkdir(parents=True)
+    all_odds = products["results_or.tsv"] + products["results_mirror.tsv"] + products["results_robust.tsv"]
+    statistical_controls(checks, primary_exposures, primary_metrics, all_odds, len(primary_window.key), False)
+    check_conditionals(checks, products["results_or.tsv"] + products["results_robust.tsv"])
+    codebook_controls(checks)
     all_tables = {
-        "member_table.tsv": output_members,
-        "coded_posts.tsv": coded_posts,
-        "committee_rosters.tsv": roster,
-        "agreement.tsv": ag,
-        "agreement_confusion.tsv": confusion,
-        "who_posted.tsv": who,
-        "posted_by_group.tsv": groups,
-        "top_posters.tsv": top,
-        "results_or.tsv": results_or,
-        "results_dose.tsv": results_dose,
-        "results_corr.tsv": results_corr,
-        "results_models.tsv": results_models,
-        "results_mirror.tsv": results_mirror,
-        "results_robust.tsv": robust,
+        "member_table.tsv": output_members, "coded_posts.tsv": primary_posts, "committee_rosters.tsv": roster,
+        "agreement.tsv": ag, "agreement_confusion.tsv": confusion, "who_posted.tsv": who,
+        "posted_by_group.tsv": groups, "top_posters.tsv": top, **products,
     }
-    products = []
-    table_headers = {
-        "who_posted.tsv": ("coding", "n", "definition", "bioguide", "member_key", "name", "party", "chamber", "state"),
-        "top_posters.tsv": ("coding", "ranked_by", "rank", "n", "definition", "bioguide", "member_key", "name"),
-        "results_models.tsv": ("coding", "variant", "specification", "family", "n", "term", "definition", "ratio", "ci_low", "ci_high"),
-    }
+    out.mkdir(parents=True, exist_ok=True)
+    files = []
     for name, records in all_tables.items():
         path = out / name
-        write_table(path, records, table_headers.get(name, ()))
-        products.append(path)
-    figures = render_figures(out, members, summaries[primary], primary, results_dose)
-    products.extend(figures)
-    report = out / "REPORT.md"
-    write_report(report, primary, active, members, len(key), (min_date, max_date), gaps, n_full, checks,
-                 results_or, results_dose, results_corr, results_models, results_mirror, robust, groups, ag, args.synthetic)
-    products.append(report)
-    paths = [*key_paths, *post_paths, *account_paths, *(args.codes_a or []), *(args.codes_b or []),
-             *(args.coverage or []),
-             source.MEMBERS / "members.tsv", source.MEMBERS / "posts_roster.csv",
-             source.MEMBERS / "committee_rosters.tsv", source.POSTS / "posts.tsv",
-             source.MONEY / "anthropac_gifts.tsv", source.MONEY / "frozen_employee_totals.tsv",
-             source.MONEY / "frozen_employee_gifts.tsv", source.MONEY / "anthropic_lobbyist_gifts.tsv",
-             source.MONEY / "member_totals.tsv",
-             source.REPLAY / "by_member_all.tsv", source.REPLAY / "windows_all.tsv",
-             source.REPLAY / "employee_lines.tsv", source.REPLAY / "nvidia_lobbyist_gifts.tsv",
-             source.STUDY / "CODEBOOK.md",
-             HERE / "analyze.py", HERE / "inputs.py", HERE / "methods.py", HERE / "presentation.py"]
-    for path in sorted({path.resolve() for path in paths}):
-        if path.is_file():
-            source_rows.append(dict(path=os.path.relpath(path, HERE.parents[1]),
-                                    sha256=input_hash(path), bytes=path.stat().st_size,
-                                    hash_basis="File bytes"))
+        headers = TABLE_HEADERS[name]
+        if name == "coded_posts.tsv":
+            flags = [field.removeprefix("consensus_") for field in headers if field.startswith("consensus_")]
+            c_fields = [field.replace("coder_a_", "coder_c_", 1) for field in headers if field.startswith("coder_a_")]
+            headers = [*headers, *c_fields, *(f"{mode}_{field}" for mode in MODES[5:] for field in flags)]
+        write_table(path, records, headers)
+        files.append(path)
+    from presentation import render_figures
+    files += render_figures(out, primary_members, primary_summaries[primary], primary, products["results_dose.tsv"])
     inventory = out / "input_manifest.tsv"
-    write_table(inventory, source_rows)
-    products.append(inventory)
+    write_table(inventory, provenance)
     check_path = out / "check.txt"
-    products.append(check_path)
-    # The ladder compares independent reruns, including this file and the manifest.
-    # Its byte-comparison receipt is written independently by verify.py.
-    with check_path.open("w", encoding="utf-8") as handle:
-        for status, label, detail, control in checks:
-            handle.write(f"{status} | {label} | {detail} | control: {control}\n")
-    write_manifest(out, products)
-    print(f"{len(members)} members, {len(key)} selected posts, {', '.join(active)}, "
-          f"{len(all_tables)} analysis tables, {len(figures)} figures, {len(checks)} checks")
-    if any(status != "PASS" or control != "PASS" for status, _, _, control in checks):
-        print(f"One or more checks failed. See {check_path}", file=sys.stderr)
-        return 1
-    return 0
+    write_checks(check_path, checks)
+    write_manifest(out, [*files, inventory, check_path])
+    print(f"{out.name}: {len(primary_members)} members, {len(primary_window.key)} selected posts, "
+          f"{', '.join(active)}, {len(all_tables)} analysis tables, {len(checks)} checks", flush=True)
+    return all_tables
 
 
-def parse_args():
+def write_checks(path, checks):
+    path.write_text("".join(f"{status} | {label} | {detail} | control: {control}\n"
+                            for status, label, detail, control in checks), encoding="utf-8")
+
+
+def common_inputs():
+    return [source.MEMBERS / name for name in ("members.tsv", "posts_roster.csv", "committee_rosters.tsv")] + [
+        source.MONEY / name for name in ("frozen_employee_totals.tsv", "frozen_employee_gifts.tsv",
+        "anthropic_lobbyist_gifts.tsv", "anthropac_gifts.tsv", "by_member_all.tsv", "employee_lines.tsv",
+        "nvidia_lobbyist_gifts.tsv", "windows_all.tsv", "member_totals.tsv")] + [
+        source.POSTS / "posts.tsv", source.STUDY / "CODEBOOK.md",
+        *(HERE / name for name in ("analyze.py", "inputs.py", "methods.py", "presentation.py", "verify.py",
+                                    "joint.py", "joint_report.py", "verify_joint.py", "four_groups.py")
+          if (HERE / name).is_file())]
+
+
+def manifest_label(path):
+    root = HERE.parents[1]
+    return path.relative_to(root).as_posix() if path.is_relative_to(root) else path.name
+
+
+def manifest_rows(paths):
+    return [dict(path=manifest_label(path), sha256=input_hash(path), bytes=path.stat().st_size, hash_basis="File bytes")
+            for path in sorted({path.resolve() for path in paths if path})]
+
+
+def run(args):
+    from presentation import write_report
+
+    if args.w2_start is not None:
+        start = datetime.combine(args.w2_start, time.min, source.CHICAGO)
+        end = args.w2_end_exclusive
+        source.require(end.tzinfo is not None and end > start, "Later cutoff must follow the start and include an offset")
+        source.W2_START = args.w2_start.isoformat()
+        source.W2_UTC_START = start.astimezone(timezone.utc)
+        source.W2_UTC_END = end.astimezone(timezone.utc)
+        source.W2_END = (end - timedelta(microseconds=1)).astimezone(source.CHICAGO).date().isoformat()
+
+    out = args.out.resolve()
+    out.mkdir(parents=True, exist_ok=True)
+    common_checks, w1_checks, w2_checks = [], [], []
+    base = source.load_members(common_checks)
+    committees, _, roster, _ = source.load_committees(base, common_checks)
+    first_codes = {c: getattr(args, f"w1_codes_{c}") for c in "abc"}
+    second_codes = {c: getattr(args, f"w2_codes_{c}") for c in "abc"}
+    common_inputs_list = common_inputs() + [args.accounts]
+    w1_inputs = [args.w1_key, args.w1_posts_all, *(p for paths in first_codes.values() if paths for p in paths)]
+    w2_inputs = [*args.w2_key, args.w2_posts_all, args.w2_posts_topic, args.walks, args.coverage,
+                 args.f_harvest_key, args.remaining_handles,
+                 *(p for paths in second_codes.values() if paths for p in paths)]
+    w1, _ = load_window(base, [args.w1_key], args.w1_posts_all, [args.accounts], first_codes, w1_checks)
+    w2, topics = load_window(base, args.w2_key, args.w2_posts_all, [], second_codes, w2_checks,
+                             topic_path=args.w2_posts_topic)
+    source.require(not w1.key.keys() & w2.key.keys(), "Coding IDs must be unique across windows")
+    coverage, finished = source.load_coverage(w2.members, args.accounts, args.walks, args.coverage, topics,
+                                              w2.handles, w1.handles, w2_checks)
+    if args.f_harvest_key:
+        published_f = args.w2_key[-1]
+        digest = input_hash(published_f)
+        expected = {f"F{i:04d}" for i in range(1, 130)}
+        pids = {pid for pid in w2.key if pid.startswith("F")}
+        source.require(digest == input_hash(args.f_harvest_key), "Published batch F key differs from the harvest key")
+        source.record_check(w2_checks, "published F key matches the harvest and expected PID sequence",
+                            pids == expected, f"{len(pids)} F PIDs, SHA-256 {digest}", pids - {"F0001"} != expected)
+    for bio, handles in finished.items():
+        w2.accounts[bio].update(f"@{handle}" for handle in handles)
+    for bio, member in base.items():
+        member["posts_all_w1"] = w1.members[bio]["posts_all"]
+    strict = {bio for bio, row in coverage.items() if row["every_handle_finished"] == "yes"}
+    target = {bio for bio, row in coverage.items() if row["every_target_handle_finished"] == "yes"}
+    official = {bio for bio, row in coverage.items() if row["official_handle_finished"] == "yes"}
+    source.require(target and strict <= target, "The strict cohort must be a subset of target coverage")
+    merged = merge_windows(w1, w2, set(base))
+    source.require(bool(merged.coders), "At least one coder must cover both windows to pool the analyses")
+    plans = {
+        "w1": {FULL: w1},
+        "w2": {FULL: retained_window(w2, target), STRICT: retained_window(w2, strict),
+               OFFICIAL: retained_window(w2, official), ALL_ZERO: retained_window(w2, target, missing_zero=True)},
+        "both": {FULL: retained_window(merged, target), STRICT: retained_window(merged, strict),
+                 OFFICIAL: retained_window(merged, official), ALL_ZERO: merge_windows(w1, w2, target)},
+    }
+    balance = coverage_balance(base, coverage)
+    write_table(out / "coverage_members.tsv", list(coverage.values()))
+    write_table(out / "coverage_balance.tsv", balance)
+    common_provenance = manifest_rows(common_inputs_list)
+    w1_provenance = manifest_rows(w1_inputs)
+    w2_provenance = manifest_rows(w2_inputs)
+    legacy_coverage = source.indexed(source.rows(W1_COVERAGE_SNAPSHOT), "bioguide")
+    source.require(legacy_coverage.keys() == base.keys(), "Legacy W1 coverage metadata must match the serving roster")
+    batch_f = {coder: {pid: row for pid, row in codes.items() if pid.startswith("F")}
+               for coder, codes in w2.coders.items()}
+    agreement_cohorts = {"w1": {}, "w2": {"whole coded input": w2.coders}, "both": {"whole coded input": merged.coders}}
+    if any(batch_f.values()):
+        agreement_cohorts["w2"]["batch F"] = batch_f
+    results = {}
+    checks = []
+    for name, plan in plans.items():
+        window_checks = list(common_checks)
+        if name in {"w1", "both"}:
+            window_checks.extend(w1_checks)
+        if name in {"w2", "both"}:
+            window_checks.extend(w2_checks)
+        provenance = common_provenance + w1_provenance
+        provenance += manifest_rows([W1_COVERAGE_SNAPSHOT]) if name == "w1" else w2_provenance
+        results[name] = window_analysis(out / f"analysis-{name}", plan, base, roster,
+                                        legacy_coverage if name == "w1" else coverage, committees,
+                                        provenance, window_checks, agreement_cohorts[name])
+        checks.extend((s, f"{name} / {label}", detail, c) for s, label, detail, c in window_checks)
+    from joint import build_joint
+    joint_tables = {}
+    for name in plans:
+        folder = out / f"analysis-{name}"
+        joint_tables[name] = build_joint(folder, name)
+        previous = [(folder / line.split("  ", 1)[1])
+                    for line in (folder / "out.sha256").read_text().splitlines()]
+        write_manifest(folder, [*previous, *(folder / filename for filename in joint_tables[name])])
+    if args.synthetic:
+        synthetic_receipt(results["w2"], checks)
+    report_path = out / "REPORT.md"
+    write_report(report_path, results, plans, balance, coverage, args, w2)
+    if args.w2_start is None and all({"a", "b", "c"} <= plan[FULL].coders.keys() for plan in plans.values()):
+        from joint_report import format_section
+        base_report, audit = report_path.read_text().rstrip().rsplit("\n\n", 1)
+        report_path.write_text(base_report + "\n\n" + format_section(joint_tables) + "\n\n" + audit + "\n")
+    write_checks(out / "check.txt", checks)
+    write_manifest(out, [out / name for name in ("coverage_members.tsv", "coverage_balance.tsv", "REPORT.md", "check.txt")]
+                   + [out / f"analysis-{name}" / "out.sha256" for name in plans])
+    return int(any(status != "PASS" or control != "PASS" for status, _, _, control in checks))
+
+
+def synthetic_receipt(result, checks):
+    head = [row for row in result["results_or.tsv"] if row["variant"] == FULL and row["coding"] == "consensus"
+            and row["stratum"] == "all" and row["exposure"] == "anthropic_employee_any" and row["outcome"] == "any_about"]
+    rows = result["member_table.tsv"]
+    x = np.array([float(r[PRIMARY_MONEY]) > 0 for r in rows])
+    y = np.array([r["consensus_about"] > 0 for r in rows])
+    planted = head[0]
+    shuffled = shuffle_odds(x, y)
+    passed = (tuple(planted[k] for k in CELL_FIELDS) == (60, 40, 15, 87) and planted["odds_ratio"] > 8
+              and planted["fisher_p"] < 1e-9 and .8 < shuffled[1] < 1.25 and shuffled[0] < 1 < shuffled[2])
+    source.record_check(checks, "synthetic second-window file join, planted association and shuffled null", passed,
+                        f"planted cells {'/'.join(str(planted[k]) for k in CELL_FIELDS)}, OR={display(planted['odds_ratio'])}; "
+                        f"{SHUFFLES:,} shuffled-exposure 2.5%, median, 97.5% = {', '.join(f'{value:.5g}' for value in shuffled)}",
+                        not math.isclose(odds(table(~x, y))[0], planted["odds_ratio"]))
+
+
+def parse_args(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--codes-a", action="extend", nargs="+", type=Path)
-    parser.add_argument("--codes-b", action="extend", nargs="+", type=Path)
-    parser.add_argument("--key", action="extend", nargs="+", type=Path)
-    parser.add_argument("--posts-all", action="extend", nargs="+", type=Path)
-    parser.add_argument("--accounts", action="extend", nargs="+", type=Path)
-    parser.add_argument("--coverage", action="extend", nargs="+", type=Path)
+    for window in ("w1", "w2"):
+        for coder in "abc":
+            parser.add_argument(f"--{window}-codes-{coder}", action="extend", nargs="+", type=Path)
+    parser.add_argument("--w1-key", required=True, type=Path)
+    parser.add_argument("--w1-posts-all", required=True, type=Path)
+    parser.add_argument("--w2-key", required=True, action="extend", nargs="+", type=Path)
+    parser.add_argument("--w2-posts-all", required=True, type=Path)
+    parser.add_argument("--w2-posts-topic", required=True, type=Path)
+    parser.add_argument("--accounts", required=True, type=Path)
+    parser.add_argument("--walks", required=True, type=Path)
+    parser.add_argument("--coverage", type=Path)
+    parser.add_argument("--f-harvest-key", type=Path)
+    parser.add_argument("--remaining-handles", type=Path)
     parser.add_argument("--out", required=True, type=Path)
     parser.add_argument("--synthetic", action="store_true")
-    args = parser.parse_args()
-    if not (args.codes_a or args.codes_b):
-        parser.error("provide at least one complete coder file set")
+    parser.add_argument("--w2-start", type=date.fromisoformat)
+    parser.add_argument("--w2-end-exclusive", type=datetime.fromisoformat)
+    args = parser.parse_args(argv)
+    if (args.w2_start is None) != (args.w2_end_exclusive is None):
+        parser.error("supply both --w2-start and --w2-end-exclusive")
+    for window in ("w1", "w2"):
+        if not any(getattr(args, f"{window}_codes_{c}") for c in "abc"):
+            parser.error(f"provide at least one complete coder file set for {window}")
     return args
 
 

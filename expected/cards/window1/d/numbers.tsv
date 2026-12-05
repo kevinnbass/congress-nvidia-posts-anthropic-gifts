@@ -1,0 +1,911 @@
+id	view	printed	raw	source_file	selector_or_formula	format
+b1-n001	B1	0.5	0.5	chart scale	Power-of-two tick on logarithmic odds-ratio scale	axis
+b1-n002	B1	1	1	chart scale	Power-of-two tick on logarithmic odds-ratio scale	axis
+b1-n003	B1	2	2	chart scale	Power-of-two tick on logarithmic odds-ratio scale	axis
+b1-n004	B1	4	4	chart scale	Power-of-two tick on logarithmic odds-ratio scale	axis
+b1-n005	B1	8	8	chart scale	Power-of-two tick on logarithmic odds-ratio scale	axis
+b1-n006	B1	95%	0.95	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_any' and outcome='any_critical_hostile' → Confidence level named in method	percent0
+b1-n007	B1	2.57	2.572062084	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_any' and outcome='any_critical_hostile' → odds_ratio	ratio2
+b1-n008	B1	1.65	1.647194176	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_any' and outcome='any_critical_hostile' → ci_low	ratio2
+b1-n009	B1	4.02	4.016225568	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_any' and outcome='any_critical_hostile' → ci_high	ratio2
+b1-n010	B1	1.72	1.716777409	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='D' and exposure='anthropic_employee_any' and outcome='any_critical_hostile' → odds_ratio	ratio2
+b1-n011	B1	0.98	0.9780199388	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='D' and exposure='anthropic_employee_any' and outcome='any_critical_hostile' → ci_low	ratio2
+b1-n012	B1	3.01	3.013562969	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='D' and exposure='anthropic_employee_any' and outcome='any_critical_hostile' → ci_high	ratio2
+b1-n013	B1	3.58	3.575200918	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='R' and exposure='anthropic_employee_any' and outcome='any_critical_hostile' → odds_ratio	ratio2
+b1-n014	B1	1.66	1.660162564	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='R' and exposure='anthropic_employee_any' and outcome='any_critical_hostile' → ci_low	ratio2
+b1-n015	B1	7.70	7.699283121	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='R' and exposure='anthropic_employee_any' and outcome='any_critical_hostile' → ci_high	ratio2
+b1-n016	B1	2.22	2.220828774	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='party_MH' and exposure='anthropic_employee_any' and outcome='any_critical_hostile' → odds_ratio	ratio2
+b1-n017	B1	1.41	1.413340208	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='party_MH' and exposure='anthropic_employee_any' and outcome='any_critical_hostile' → ci_low	ratio2
+b1-n018	B1	3.49	3.489662585	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='party_MH' and exposure='anthropic_employee_any' and outcome='any_critical_hostile' → ci_high	ratio2
+b1-n019	B1	2.66	2.663157895	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='house' and exposure='anthropic_employee_any' and outcome='any_critical_hostile' → odds_ratio	ratio2
+b1-n020	B1	1.56	1.563516251	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='house' and exposure='anthropic_employee_any' and outcome='any_critical_hostile' → ci_low	ratio2
+b1-n021	B1	4.54	4.53619204	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='house' and exposure='anthropic_employee_any' and outcome='any_critical_hostile' → ci_high	ratio2
+b1-n022	B1	1.35	1.35	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='senate' and exposure='anthropic_employee_any' and outcome='any_critical_hostile' → odds_ratio	ratio2
+b1-n023	B1	0.56	0.5638842387	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='senate' and exposure='anthropic_employee_any' and outcome='any_critical_hostile' → ci_low	ratio2
+b1-n024	B1	3.23	3.232046358	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='senate' and exposure='anthropic_employee_any' and outcome='any_critical_hostile' → ci_high	ratio2
+b1-n025	B1	2.72	2.723809524	results_robust.tsv	analysis='odds ratio' and coding='consensus' and variant='Exclude pure reposts' and stratum='all' and exposure='anthropic_employee_any' and outcome='any_critical_hostile' → odds_ratio	ratio2
+b1-n026	B1	1.70	1.704331841	results_robust.tsv	analysis='odds ratio' and coding='consensus' and variant='Exclude pure reposts' and stratum='all' and exposure='anthropic_employee_any' and outcome='any_critical_hostile' → ci_low	ratio2
+b1-n027	B1	4.35	4.353106681	results_robust.tsv	analysis='odds ratio' and coding='consensus' and variant='Exclude pure reposts' and stratum='all' and exposure='anthropic_employee_any' and outcome='any_critical_hostile' → ci_high	ratio2
+b1-n028	B1	2.57	2.572062084	results_robust.tsv	analysis='odds ratio' and coding='consensus' and variant='At most one post per member per date (highest intensity first; omit inferred repost days)' and stratum='all' and exposure='anthropic_employee_any' and outcome='any_critical_hostile' → odds_ratio	ratio2
+b1-n029	B1	1.65	1.647194176	results_robust.tsv	analysis='odds ratio' and coding='consensus' and variant='At most one post per member per date (highest intensity first; omit inferred repost days)' and stratum='all' and exposure='anthropic_employee_any' and outcome='any_critical_hostile' → ci_low	ratio2
+b1-n030	B1	4.02	4.016225568	results_robust.tsv	analysis='odds ratio' and coding='consensus' and variant='At most one post per member per date (highest intensity first; omit inferred repost days)' and stratum='all' and exposure='anthropic_employee_any' and outcome='any_critical_hostile' → ci_high	ratio2
+b1-n031	B1	2.47	2.472299169	results_robust.tsv	analysis='odds ratio' and coding='consensus' and variant='Exclude 12 full-committee or related subcommittee leaders' and stratum='all' and exposure='anthropic_employee_any' and outcome='any_critical_hostile' → odds_ratio	ratio2
+b1-n032	B1	1.55	1.554307396	results_robust.tsv	analysis='odds ratio' and coding='consensus' and variant='Exclude 12 full-committee or related subcommittee leaders' and stratum='all' and exposure='anthropic_employee_any' and outcome='any_critical_hostile' → ci_low	ratio2
+b1-n033	B1	3.93	3.932467412	results_robust.tsv	analysis='odds ratio' and coding='consensus' and variant='Exclude 12 full-committee or related subcommittee leaders' and stratum='all' and exposure='anthropic_employee_any' and outcome='any_critical_hostile' → ci_high	ratio2
+b1-n034	B1	2.50	2.501855288	results_or.tsv	coding='coder_a' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_any' and outcome='any_critical_hostile' → odds_ratio	ratio2
+b1-n035	B1	1.61	1.606170086	results_or.tsv	coding='coder_a' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_any' and outcome='any_critical_hostile' → ci_low	ratio2
+b1-n036	B1	3.90	3.897021825	results_or.tsv	coding='coder_a' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_any' and outcome='any_critical_hostile' → ci_high	ratio2
+b1-n037	B1	2.85	2.845890411	results_or.tsv	coding='coder_b' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_any' and outcome='any_critical_hostile' → odds_ratio	ratio2
+b1-n038	B1	1.85	1.849581208	results_or.tsv	coding='coder_b' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_any' and outcome='any_critical_hostile' → ci_low	ratio2
+b1-n039	B1	4.38	4.378878956	results_or.tsv	coding='coder_b' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_any' and outcome='any_critical_hostile' → ci_high	ratio2
+b1-n040	B1	2.77	2.77260274	results_or.tsv	coding='either' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_any' and outcome='any_critical_hostile' → odds_ratio	ratio2
+b1-n041	B1	1.81	1.805916494	results_or.tsv	coding='either' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_any' and outcome='any_critical_hostile' → ci_low	ratio2
+b1-n042	B1	4.26	4.25674497	results_or.tsv	coding='either' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_any' and outcome='any_critical_hostile' → ci_high	ratio2
+b1-n043	B1	2.26	2.263856362	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_any' and outcome='huang_person_target' → odds_ratio	ratio2
+b1-n044	B1	1.25	1.253762612	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_any' and outcome='huang_person_target' → ci_low	ratio2
+b1-n045	B1	4.09	4.087732063	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_any' and outcome='huang_person_target' → ci_high	ratio2
+b1-n046	B1	2.02	2.0178114992549143	results_controls_models.tsv	window='w1' and coding='consensus' and outcome='any_critical_hostile' and model='employee_indicators_adjusted' and term='anthropic_any' → odds_ratio	ratio2
+b1-n047	B1	1.13	1.1312450945757424	results_controls_models.tsv	window='w1' and coding='consensus' and outcome='any_critical_hostile' and model='employee_indicators_adjusted' and term='anthropic_any' → ci_low	ratio2
+b1-n048	B1	3.60	3.5991875377389793	results_controls_models.tsv	window='w1' and coding='consensus' and outcome='any_critical_hostile' and model='employee_indicators_adjusted' and term='anthropic_any' → ci_high	ratio2
+b1-n049	B1	2.6	2.572062084	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_any' and outcome='any_critical_hostile' → odds_ratio	ratio1
+b1-n050	B1	533	533	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_any' and outcome='any_critical_hostile' → n	integer
+b1-n051	B1	8	8	results_or.tsv and results_robust.tsv and results_controls_models.tsv	Count of plotted rows in the sensitivity-check block	integer
+b1-n052	B1	8	8	results_or.tsv and results_robust.tsv and results_controls_models.tsv	Count of sensitivity-check rows with confidence interval lower bound above one	integer
+b1-n053	B1	B11	B11	Card design	View identifier for the adjusted comparison	id
+b1-n054	B1	Oct. 27	2026-10-27	CLI	--window-start	short_date
+b1-n055	B1	Nov. 26, 2026	2026-11-26	CLI	--window-end	date
+b1-n056	B1	Oct. 27	2026-10-27	CLI	--window-start	short_date
+b1-n057	B1	Nov. 26, 2026	2026-11-26	CLI	--window-end	date
+b1-n058	B1	B1	B1	Card design	Fixed view id B1	id
+b1-n059	B1	92.0%	0.9198998748	agreement.tsv	field='critical_hostile' and population='all selected posts' → raw_agreement	percent1
+b1-n060	B1	799	799	agreement.tsv	field='critical_hostile' and population='all selected posts' → n	integer
+b1-n061	B1	Dec. 4, 2026	2026-12-04	TZ=America/Chicago date +%F	Builder calendar date in America/Chicago	date
+b2-n001	B2	Jan. 1, 2025	2025-01-01	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_replay_since_2025_any' and outcome='any_critical_hostile' → Start date named in the monetary exposure definition	date
+b2-n002	B2	Jan. 1, 2025	2025-01-01	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_lobbyist_since_2025_any' and outcome='any_critical_hostile' → Start date named in the monetary exposure definition	date
+b2-n003	B2	Jan. 1, 2025	2025-01-01	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='nvidia_employee_since_2025_any' and outcome='any_critical_hostile' → Start date named in the monetary exposure definition	date
+b2-n004	B2	Jan. 1, 2025	2025-01-01	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='nvidia_lobbyist_since_2025_any' and outcome='any_critical_hostile' → Start date named in the monetary exposure definition	date
+b2-n005	B2	533	533	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_replay_since_2025_any' and outcome='any_critical_hostile' → n	integer
+b2-n006	B2	2.02	2.0178114992549143	results_controls_models.tsv	window='w1' and coding='consensus' and outcome='any_critical_hostile' and model='employee_indicators_adjusted' and term='anthropic_any' → odds_ratio	ratio2
+b2-n007	B2	1.13	1.1312450945757424	results_controls_models.tsv	window='w1' and coding='consensus' and outcome='any_critical_hostile' and model='employee_indicators_adjusted' and term='anthropic_any' → ci_low	ratio2
+b2-n008	B2	3.60	3.5991875377389793	results_controls_models.tsv	window='w1' and coding='consensus' and outcome='any_critical_hostile' and model='employee_indicators_adjusted' and term='anthropic_any' → ci_high	ratio2
+b2-n009	B2	0.36	0.3591597690138127	results_controls_models.tsv	window='w1' and coding='consensus' and outcome='any_critical_hostile' and model='employee_indicators_adjusted' and term='nvidia_any' → odds_ratio	ratio2
+b2-n010	B2	0.19	0.18543212659750194	results_controls_models.tsv	window='w1' and coding='consensus' and outcome='any_critical_hostile' and model='employee_indicators_adjusted' and term='nvidia_any' → ci_low	ratio2
+b2-n011	B2	0.70	0.6956493572338348	results_controls_models.tsv	window='w1' and coding='consensus' and outcome='any_critical_hostile' and model='employee_indicators_adjusted' and term='nvidia_any' → ci_high	ratio2
+b2-n012	B2	B11	B11	Card design	View identifier for the adjusted comparison	id
+b2-n013	B2	95%	0.95	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_replay_since_2025_any' and outcome='any_critical_hostile' → Confidence level named in method	percent0
+b2-n014	B2	0%	0.0	chart scale	Shared share axis starts at zero	percent0
+b2-n015	B2	10%	0.1	chart scale	Shared share axis starts at zero	percent0
+b2-n016	B2	20%	0.2	chart scale	Shared share axis starts at zero	percent0
+b2-n017	B2	30%	0.3	chart scale	Shared share axis starts at zero	percent0
+b2-n018	B2	40%	0.4	chart scale	Shared share axis starts at zero	percent0
+b2-n019	B2	2.50	2.495883175	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_replay_since_2025_any' and outcome='any_critical_hostile' → odds_ratio	ratio2
+b2-n020	B2	1.60	1.598996549	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_replay_since_2025_any' and outcome='any_critical_hostile' → ci_low	ratio2
+b2-n021	B2	3.90	3.895838817	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_replay_since_2025_any' and outcome='any_critical_hostile' → ci_high	ratio2
+b2-n022	B2	27.0%	0.2697674418604651162790697674	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_replay_since_2025_any' and outcome='any_critical_hostile' → exposed_case divided by the sum of exposed_case and exposed_noncase	percent1
+b2-n023	B2	58	58	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_replay_since_2025_any' and outcome='any_critical_hostile' → exposed_case	integer
+b2-n024	B2	215	215	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_replay_since_2025_any' and outcome='any_critical_hostile' → exposed_case plus exposed_noncase	integer
+b2-n025	B2	12.9%	0.1289308176100628930817610063	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_replay_since_2025_any' and outcome='any_critical_hostile' → unexposed_case divided by the sum of unexposed_case and unexposed_noncase	percent1
+b2-n026	B2	41	41	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_replay_since_2025_any' and outcome='any_critical_hostile' → unexposed_case	integer
+b2-n027	B2	318	318	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_replay_since_2025_any' and outcome='any_critical_hostile' → unexposed_case plus unexposed_noncase	integer
+b2-n028	B2	3.16	3.158942131	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_pac_any' and outcome='any_critical_hostile' → odds_ratio	ratio2
+b2-n029	B2	1.91	1.906553671	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_pac_any' and outcome='any_critical_hostile' → ci_low	ratio2
+b2-n030	B2	5.23	5.234007069	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_pac_any' and outcome='any_critical_hostile' → ci_high	ratio2
+b2-n031	B2	36.0%	0.3595505617977528089887640449	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_pac_any' and outcome='any_critical_hostile' → exposed_case divided by the sum of exposed_case and exposed_noncase	percent1
+b2-n032	B2	32	32	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_pac_any' and outcome='any_critical_hostile' → exposed_case	integer
+b2-n033	B2	89	89	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_pac_any' and outcome='any_critical_hostile' → exposed_case plus exposed_noncase	integer
+b2-n034	B2	15.1%	0.1509009009009009009009009009	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_pac_any' and outcome='any_critical_hostile' → unexposed_case divided by the sum of unexposed_case and unexposed_noncase	percent1
+b2-n035	B2	67	67	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_pac_any' and outcome='any_critical_hostile' → unexposed_case	integer
+b2-n036	B2	444	444	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_pac_any' and outcome='any_critical_hostile' → unexposed_case plus unexposed_noncase	integer
+b2-n037	B2	1.34	1.33735779	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_lobbyist_since_2025_any' and outcome='any_critical_hostile' → odds_ratio	ratio2
+b2-n038	B2	0.85	0.8543567211	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_lobbyist_since_2025_any' and outcome='any_critical_hostile' → ci_low	ratio2
+b2-n039	B2	2.09	2.09341814	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_lobbyist_since_2025_any' and outcome='any_critical_hostile' → ci_high	ratio2
+b2-n040	B2	21.5%	0.2150537634408602150537634409	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_lobbyist_since_2025_any' and outcome='any_critical_hostile' → exposed_case divided by the sum of exposed_case and exposed_noncase	percent1
+b2-n041	B2	40	40	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_lobbyist_since_2025_any' and outcome='any_critical_hostile' → exposed_case	integer
+b2-n042	B2	186	186	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_lobbyist_since_2025_any' and outcome='any_critical_hostile' → exposed_case plus exposed_noncase	integer
+b2-n043	B2	17.0%	0.1700288184438040345821325648	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_lobbyist_since_2025_any' and outcome='any_critical_hostile' → unexposed_case divided by the sum of unexposed_case and unexposed_noncase	percent1
+b2-n044	B2	59	59	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_lobbyist_since_2025_any' and outcome='any_critical_hostile' → unexposed_case	integer
+b2-n045	B2	347	347	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_lobbyist_since_2025_any' and outcome='any_critical_hostile' → unexposed_case plus unexposed_noncase	integer
+b2-n046	B2	1.11	1.109443099	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='nvidia_employee_since_2025_any' and outcome='any_critical_hostile' → odds_ratio	ratio2
+b2-n047	B2	0.69	0.6853257786	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='nvidia_employee_since_2025_any' and outcome='any_critical_hostile' → ci_low	ratio2
+b2-n048	B2	1.80	1.796027567	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='nvidia_employee_since_2025_any' and outcome='any_critical_hostile' → ci_high	ratio2
+b2-n049	B2	19.7%	0.1972789115646258503401360544	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='nvidia_employee_since_2025_any' and outcome='any_critical_hostile' → exposed_case divided by the sum of exposed_case and exposed_noncase	percent1
+b2-n050	B2	29	29	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='nvidia_employee_since_2025_any' and outcome='any_critical_hostile' → exposed_case	integer
+b2-n051	B2	147	147	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='nvidia_employee_since_2025_any' and outcome='any_critical_hostile' → exposed_case plus exposed_noncase	integer
+b2-n052	B2	18.1%	0.1813471502590673575129533679	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='nvidia_employee_since_2025_any' and outcome='any_critical_hostile' → unexposed_case divided by the sum of unexposed_case and unexposed_noncase	percent1
+b2-n053	B2	70	70	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='nvidia_employee_since_2025_any' and outcome='any_critical_hostile' → unexposed_case	integer
+b2-n054	B2	386	386	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='nvidia_employee_since_2025_any' and outcome='any_critical_hostile' → unexposed_case plus unexposed_noncase	integer
+b2-n055	B2	0.99	0.9904017857	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='nvidia_lobbyist_since_2025_any' and outcome='any_critical_hostile' → odds_ratio	ratio2
+b2-n056	B2	0.61	0.6131589776	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='nvidia_lobbyist_since_2025_any' and outcome='any_critical_hostile' → ci_low	ratio2
+b2-n057	B2	1.60	1.59974123	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='nvidia_lobbyist_since_2025_any' and outcome='any_critical_hostile' → ci_high	ratio2
+b2-n058	B2	18.5%	0.1847133757961783439490445860	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='nvidia_lobbyist_since_2025_any' and outcome='any_critical_hostile' → exposed_case divided by the sum of exposed_case and exposed_noncase	percent1
+b2-n059	B2	29	29	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='nvidia_lobbyist_since_2025_any' and outcome='any_critical_hostile' → exposed_case	integer
+b2-n060	B2	157	157	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='nvidia_lobbyist_since_2025_any' and outcome='any_critical_hostile' → exposed_case plus exposed_noncase	integer
+b2-n061	B2	18.6%	0.1861702127659574468085106383	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='nvidia_lobbyist_since_2025_any' and outcome='any_critical_hostile' → unexposed_case divided by the sum of unexposed_case and unexposed_noncase	percent1
+b2-n062	B2	70	70	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='nvidia_lobbyist_since_2025_any' and outcome='any_critical_hostile' → unexposed_case	integer
+b2-n063	B2	376	376	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='nvidia_lobbyist_since_2025_any' and outcome='any_critical_hostile' → unexposed_case plus unexposed_noncase	integer
+b2-n064	B2	Oct. 27	2026-10-27	CLI	--window-start	short_date
+b2-n065	B2	Nov. 26, 2026	2026-11-26	CLI	--window-end	date
+b2-n066	B2	Oct. 27	2026-10-27	CLI	--window-start	short_date
+b2-n067	B2	Nov. 26, 2026	2026-11-26	CLI	--window-end	date
+b2-n068	B2	B2	B2	Card design	Fixed view id B2	id
+b2-n069	B2	92.0%	0.9198998748	agreement.tsv	field='critical_hostile' and population='all selected posts' → raw_agreement	percent1
+b2-n070	B2	799	799	agreement.tsv	field='critical_hostile' and population='all selected posts' → n	integer
+b2-n071	B2	Dec. 4, 2026	2026-12-04	TZ=America/Chicago date +%F	Builder calendar date in America/Chicago	date
+b3-n001	B3	0.5	0.5	chart scale	Power-of-two tick on logarithmic odds-ratio scale	axis
+b3-n002	B3	1	1	chart scale	Power-of-two tick on logarithmic odds-ratio scale	axis
+b3-n003	B3	2	2	chart scale	Power-of-two tick on logarithmic odds-ratio scale	axis
+b3-n004	B3	4	4	chart scale	Power-of-two tick on logarithmic odds-ratio scale	axis
+b3-n005	B3	8	8	chart scale	Power-of-two tick on logarithmic odds-ratio scale	axis
+b3-n006	B3	95%	0.95	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_1' and outcome='any_critical_hostile' → Confidence level named in method	percent0
+b3-n007	B3	$1	1	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_1' and outcome='any_critical_hostile' → Dollar cutoff named in the exposure definition	dollar
+b3-n008	B3	2.57	2.572062084	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_1' and outcome='any_critical_hostile' → odds_ratio	ratio2
+b3-n009	B3	1.65	1.647194176	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_1' and outcome='any_critical_hostile' → ci_low	ratio2
+b3-n010	B3	4.02	4.016225568	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_1' and outcome='any_critical_hostile' → ci_high	ratio2
+b3-n011	B3	58	58	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_1' and outcome='any_critical_hostile' → exposed_case	integer
+b3-n012	B3	212	212	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_1' and outcome='any_critical_hostile' → exposed_case plus exposed_noncase	integer
+b3-n013	B3	41	41	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_1' and outcome='any_critical_hostile' → unexposed_case	integer
+b3-n014	B3	321	321	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_1' and outcome='any_critical_hostile' → unexposed_case plus unexposed_noncase	integer
+b3-n015	B3	$10,000	10000	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_10000' and outcome='any_critical_hostile' → Dollar cutoff named in the exposure definition	dollar
+b3-n016	B3	2.67	2.667709867	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_10000' and outcome='any_critical_hostile' → odds_ratio	ratio2
+b3-n017	B3	1.69	1.688981816	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_10000' and outcome='any_critical_hostile' → ci_low	ratio2
+b3-n018	B3	4.21	4.213589435	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_10000' and outcome='any_critical_hostile' → ci_high	ratio2
+b3-n019	B3	43	43	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_10000' and outcome='any_critical_hostile' → exposed_case	integer
+b3-n020	B3	140	140	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_10000' and outcome='any_critical_hostile' → exposed_case plus exposed_noncase	integer
+b3-n021	B3	56	56	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_10000' and outcome='any_critical_hostile' → unexposed_case	integer
+b3-n022	B3	393	393	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_10000' and outcome='any_critical_hostile' → unexposed_case plus unexposed_noncase	integer
+b3-n023	B3	$25,000	25000	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_25000' and outcome='any_critical_hostile' → Dollar cutoff named in the exposure definition	dollar
+b3-n024	B3	2.75	2.749565972	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_25000' and outcome='any_critical_hostile' → odds_ratio	ratio2
+b3-n025	B3	1.70	1.69549064	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_25000' and outcome='any_critical_hostile' → ci_low	ratio2
+b3-n026	B3	4.46	4.458952977	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_25000' and outcome='any_critical_hostile' → ci_high	ratio2
+b3-n027	B3	35	35	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_25000' and outcome='any_critical_hostile' → exposed_case	integer
+b3-n028	B3	107	107	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_25000' and outcome='any_critical_hostile' → exposed_case plus exposed_noncase	integer
+b3-n029	B3	64	64	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_25000' and outcome='any_critical_hostile' → unexposed_case	integer
+b3-n030	B3	426	426	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_25000' and outcome='any_critical_hostile' → unexposed_case plus unexposed_noncase	integer
+b3-n031	B3	$47,000	47000.00	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_top_decile' and outcome='any_critical_hostile' → Dollar cutoff named in the exposure definition	dollar
+b3-n032	B3	2.46	2.456790123	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_top_decile' and outcome='any_critical_hostile' → odds_ratio	ratio2
+b3-n033	B3	1.33	1.329350491	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_top_decile' and outcome='any_critical_hostile' → ci_low	ratio2
+b3-n034	B3	4.54	4.540426134	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_top_decile' and outcome='any_critical_hostile' → ci_high	ratio2
+b3-n035	B3	18	18	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_top_decile' and outcome='any_critical_hostile' → exposed_case	integer
+b3-n036	B3	54	54	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_top_decile' and outcome='any_critical_hostile' → exposed_case plus exposed_noncase	integer
+b3-n037	B3	81	81	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_top_decile' and outcome='any_critical_hostile' → unexposed_case	integer
+b3-n038	B3	479	479	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_top_decile' and outcome='any_critical_hostile' → unexposed_case plus unexposed_noncase	integer
+b3-n039	B3	Oct. 27	2026-10-27	CLI	--window-start	short_date
+b3-n040	B3	Nov. 26, 2026	2026-11-26	CLI	--window-end	date
+b3-n041	B3	533	533	member_table.tsv	Count rows in the selected analysis member table	integer
+b3-n042	B3	Oct. 27	2026-10-27	CLI	--window-start	short_date
+b3-n043	B3	Nov. 26, 2026	2026-11-26	CLI	--window-end	date
+b3-n044	B3	B3	B3	Card design	Fixed view id B3	id
+b3-n045	B3	92.0%	0.9198998748	agreement.tsv	field='critical_hostile' and population='all selected posts' → raw_agreement	percent1
+b3-n046	B3	799	799	agreement.tsv	field='critical_hostile' and population='all selected posts' → n	integer
+b3-n047	B3	Dec. 4, 2026	2026-12-04	TZ=America/Chicago date +%F	Builder calendar date in America/Chicago	date
+b4-n001	B4	5	5	member_table.tsv	Count of serving members with consensus_supportive ≥ 1	integer
+b4-n002	B4	95%	0.95	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_any' and outcome='any_critical_hostile' → Confidence level named in method	percent0
+b4-n003	B4	0%	0.0	chart scale	Shared share axis starts at zero	percent0
+b4-n004	B4	10%	0.1	chart scale	Shared share axis starts at zero	percent0
+b4-n005	B4	20%	0.2	chart scale	Shared share axis starts at zero	percent0
+b4-n006	B4	30%	0.3	chart scale	Shared share axis starts at zero	percent0
+b4-n007	B4	2.57	2.572062084	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_any' and outcome='any_critical_hostile' → odds_ratio	ratio2
+b4-n008	B4	1.65	1.647194176	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_any' and outcome='any_critical_hostile' → ci_low	ratio2
+b4-n009	B4	4.02	4.016225568	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_any' and outcome='any_critical_hostile' → ci_high	ratio2
+b4-n010	B4	27.4%	0.2735849056603773584905660377	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_any' and outcome='any_critical_hostile' → exposed_case divided by the sum of exposed_case and exposed_noncase	percent1
+b4-n011	B4	58	58	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_any' and outcome='any_critical_hostile' → exposed_case	integer
+b4-n012	B4	212	212	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_any' and outcome='any_critical_hostile' → exposed_case plus exposed_noncase	integer
+b4-n013	B4	12.8%	0.1277258566978193146417445483	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_any' and outcome='any_critical_hostile' → unexposed_case divided by the sum of unexposed_case and unexposed_noncase	percent1
+b4-n014	B4	41	41	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_any' and outcome='any_critical_hostile' → unexposed_case	integer
+b4-n015	B4	321	321	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_any' and outcome='any_critical_hostile' → unexposed_case plus unexposed_noncase	integer
+b4-n016	B4	2.61	2.608950721	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_any' and outcome='any_admin_critical' → odds_ratio	ratio2
+b4-n017	B4	1.65	1.651703789	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_any' and outcome='any_admin_critical' → ci_low	ratio2
+b4-n018	B4	4.12	4.120971271	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_any' and outcome='any_admin_critical' → ci_high	ratio2
+b4-n019	B4	25.9%	0.2594339622641509433962264151	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_any' and outcome='any_admin_critical' → exposed_case divided by the sum of exposed_case and exposed_noncase	percent1
+b4-n020	B4	55	55	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_any' and outcome='any_admin_critical' → exposed_case	integer
+b4-n021	B4	212	212	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_any' and outcome='any_admin_critical' → exposed_case plus exposed_noncase	integer
+b4-n022	B4	11.8%	0.1183800623052959501557632399	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_any' and outcome='any_admin_critical' → unexposed_case divided by the sum of unexposed_case and unexposed_noncase	percent1
+b4-n023	B4	38	38	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_any' and outcome='any_admin_critical' → unexposed_case	integer
+b4-n024	B4	321	321	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_any' and outcome='any_admin_critical' → unexposed_case plus unexposed_noncase	integer
+b4-n025	B4	3.16	3.160676533	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_any' and outcome='admin_without_hn' → odds_ratio	ratio2
+b4-n026	B4	1.82	1.818054772	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_any' and outcome='admin_without_hn' → ci_low	ratio2
+b4-n027	B4	5.49	5.494815834	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_any' and outcome='admin_without_hn' → ci_high	ratio2
+b4-n028	B4	18.9%	0.1886792452830188679245283019	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_any' and outcome='admin_without_hn' → exposed_case divided by the sum of exposed_case and exposed_noncase	percent1
+b4-n029	B4	40	40	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_any' and outcome='admin_without_hn' → exposed_case	integer
+b4-n030	B4	212	212	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_any' and outcome='admin_without_hn' → exposed_case plus exposed_noncase	integer
+b4-n031	B4	6.9%	0.06853582554517133956386292835	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_any' and outcome='admin_without_hn' → unexposed_case divided by the sum of unexposed_case and unexposed_noncase	percent1
+b4-n032	B4	22	22	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_any' and outcome='admin_without_hn' → unexposed_case	integer
+b4-n033	B4	321	321	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_any' and outcome='admin_without_hn' → unexposed_case plus unexposed_noncase	integer
+b4-n034	B4	0.5%	0.004716981132075471698113207547	member_table.tsv	anthropic_employee_all > 0 versus no positive total and consensus_supportive ≥ 1. Members with the named gifts, number with the posted outcome divided by total	percent1
+b4-n035	B4	1	1	member_table.tsv	anthropic_employee_all > 0 versus no positive total and consensus_supportive ≥ 1. Members with the named gifts, counting those with the posted outcome	integer
+b4-n036	B4	212	212	member_table.tsv	anthropic_employee_all > 0 versus no positive total and consensus_supportive ≥ 1. Members with the named gifts, total	integer
+b4-n037	B4	1.2%	0.01246105919003115264797507788	member_table.tsv	anthropic_employee_all > 0 versus no positive total and consensus_supportive ≥ 1. Members without the named gifts, number with the posted outcome divided by total	percent1
+b4-n038	B4	4	4	member_table.tsv	anthropic_employee_all > 0 versus no positive total and consensus_supportive ≥ 1. Members without the named gifts, counting those with the posted outcome	integer
+b4-n039	B4	321	321	member_table.tsv	anthropic_employee_all > 0 versus no positive total and consensus_supportive ≥ 1. Members without the named gifts, total	integer
+b4-n040	B4	Oct. 27	2026-10-27	CLI	--window-start	short_date
+b4-n041	B4	Nov. 26, 2026	2026-11-26	CLI	--window-end	date
+b4-n042	B4	533	533	member_table.tsv	Count rows in the selected analysis member table	integer
+b4-n043	B4	Oct. 27	2026-10-27	CLI	--window-start	short_date
+b4-n044	B4	Nov. 26, 2026	2026-11-26	CLI	--window-end	date
+b4-n045	B4	B4	B4	Card design	Fixed view id B4	id
+b4-n046	B4	92.0%	0.9198998748	agreement.tsv	field='critical_hostile' and population='all selected posts' → raw_agreement	percent1
+b4-n047	B4	799	799	agreement.tsv	field='critical_hostile' and population='all selected posts' → n	integer
+b4-n048	B4	Dec. 4, 2026	2026-12-04	TZ=America/Chicago date +%F	Builder calendar date in America/Chicago	date
+b5-n001	B5	48%	0.4806201550387596899224806202	coded_posts.tsv + member_table.tsv	Join on bioguide. consensus_about=yes. Frozen Anthropic employee gifts, positive net amount. Count with consensus_critical_hostile=yes divided by all on-topic posts in the group. Same whole-percent result for zero or no positive net amount	percent0
+b5-n002	B5	$0	0	results_dose.tsv	coding='consensus' and variant='full recorded window' and tier='0' → zero tier in definition	dollar
+b5-n003	B5	$0	0	results_dose.tsv	coding='consensus' and variant='full recorded window' and tier='0' → zero tier in definition	dollar
+b5-n004	B5	$10,000	10000	results_dose.tsv	coding='consensus' and variant='full recorded window' and tier='1' → upper bound in definition	dollar
+b5-n005	B5	$10,000	10000	results_dose.tsv	coding='consensus' and variant='full recorded window' and tier='1' → upper bound in definition	dollar
+b5-n006	B5	$50,000	50000	results_dose.tsv	coding='consensus' and variant='full recorded window' and tier='3' → lower bound in definition	dollar
+b5-n007	B5	$50,000	50000	results_dose.tsv	coding='consensus' and variant='full recorded window' and tier='3' → lower bound in definition	dollar
+b5-n008	B5	387	387	coded_posts.tsv + member_table.tsv	Join on bioguide. consensus_about=yes. Frozen Anthropic employee gifts, positive net amount. Count of on-topic posts	integer
+b5-n009	B5	186	186	coded_posts.tsv + member_table.tsv	Join on bioguide. consensus_about=yes. Frozen Anthropic employee gifts, positive net amount. Count with consensus_critical_hostile=yes	integer
+b5-n010	B5	51	51	coded_posts.tsv + member_table.tsv	Join on bioguide. consensus_about=yes. Frozen Anthropic employee gifts, positive net amount. Count with consensus_hostile=yes	integer
+b5-n011	B5	13.2%	0.1317829457364341085271317829	coded_posts.tsv + member_table.tsv	Join on bioguide. consensus_about=yes. Frozen Anthropic employee gifts, positive net amount. Count with consensus_hostile=yes, divided by group post count	percent1
+b5-n012	B5	135	135	coded_posts.tsv + member_table.tsv	Join on bioguide. consensus_about=yes. Frozen Anthropic employee gifts, positive net amount. Count with consensus_critical=yes	integer
+b5-n013	B5	34.9%	0.3488372093023255813953488372	coded_posts.tsv + member_table.tsv	Join on bioguide. consensus_about=yes. Frozen Anthropic employee gifts, positive net amount. Count with consensus_critical=yes, divided by group post count	percent1
+b5-n014	B5	200	200	coded_posts.tsv + member_table.tsv	Join on bioguide. consensus_about=yes. Frozen Anthropic employee gifts, positive net amount. Count with no yes flag in consensus_critical, consensus_hostile or consensus_supportive	integer
+b5-n015	B5	51.7%	0.5167958656330749354005167959	coded_posts.tsv + member_table.tsv	Join on bioguide. consensus_about=yes. Frozen Anthropic employee gifts, positive net amount. Count with no yes flag in consensus_critical, consensus_hostile or consensus_supportive, divided by group post count	percent1
+b5-n016	B5	1	1	coded_posts.tsv + member_table.tsv	Join on bioguide. consensus_about=yes. Frozen Anthropic employee gifts, positive net amount. Count with consensus_supportive=yes	integer
+b5-n017	B5	0.3%	0.002583979328165374677002583979	coded_posts.tsv + member_table.tsv	Join on bioguide. consensus_about=yes. Frozen Anthropic employee gifts, positive net amount. Count with consensus_supportive=yes, divided by group post count	percent1
+b5-n018	B5	180	180	coded_posts.tsv + member_table.tsv	Join on bioguide. consensus_about=yes. Frozen Anthropic employee gifts, zero or no positive net amount. Count of on-topic posts	integer
+b5-n019	B5	87	87	coded_posts.tsv + member_table.tsv	Join on bioguide. consensus_about=yes. Frozen Anthropic employee gifts, zero or no positive net amount. Count with consensus_critical_hostile=yes	integer
+b5-n020	B5	24	24	coded_posts.tsv + member_table.tsv	Join on bioguide. consensus_about=yes. Frozen Anthropic employee gifts, zero or no positive net amount. Count with consensus_hostile=yes	integer
+b5-n021	B5	13.3%	0.1333333333333333333333333333	coded_posts.tsv + member_table.tsv	Join on bioguide. consensus_about=yes. Frozen Anthropic employee gifts, zero or no positive net amount. Count with consensus_hostile=yes, divided by group post count	percent1
+b5-n022	B5	63	63	coded_posts.tsv + member_table.tsv	Join on bioguide. consensus_about=yes. Frozen Anthropic employee gifts, zero or no positive net amount. Count with consensus_critical=yes	integer
+b5-n023	B5	35.0%	0.35	coded_posts.tsv + member_table.tsv	Join on bioguide. consensus_about=yes. Frozen Anthropic employee gifts, zero or no positive net amount. Count with consensus_critical=yes, divided by group post count	percent1
+b5-n024	B5	87	87	coded_posts.tsv + member_table.tsv	Join on bioguide. consensus_about=yes. Frozen Anthropic employee gifts, zero or no positive net amount. Count with no yes flag in consensus_critical, consensus_hostile or consensus_supportive	integer
+b5-n025	B5	48.3%	0.4833333333333333333333333333	coded_posts.tsv + member_table.tsv	Join on bioguide. consensus_about=yes. Frozen Anthropic employee gifts, zero or no positive net amount. Count with no yes flag in consensus_critical, consensus_hostile or consensus_supportive, divided by group post count	percent1
+b5-n026	B5	6	6	coded_posts.tsv + member_table.tsv	Join on bioguide. consensus_about=yes. Frozen Anthropic employee gifts, zero or no positive net amount. Count with consensus_supportive=yes	integer
+b5-n027	B5	3.3%	0.03333333333333333333333333333	coded_posts.tsv + member_table.tsv	Join on bioguide. consensus_about=yes. Frozen Anthropic employee gifts, zero or no positive net amount. Count with consensus_supportive=yes, divided by group post count	percent1
+b5-n028	B5	180	180	coded_posts.tsv + member_table.tsv	Join on bioguide. consensus_about=yes. Frozen Anthropic employee gifts, tier 0 in results_dose.tsv. Count of on-topic posts	integer
+b5-n029	B5	24	24	coded_posts.tsv + member_table.tsv	Join on bioguide. consensus_about=yes. Frozen Anthropic employee gifts, tier 0 in results_dose.tsv. Count with consensus_hostile=yes	integer
+b5-n030	B5	13.3%	0.1333333333333333333333333333	coded_posts.tsv + member_table.tsv	Join on bioguide. consensus_about=yes. Frozen Anthropic employee gifts, tier 0 in results_dose.tsv. Count with consensus_hostile=yes, divided by group post count	percent1
+b5-n031	B5	63	63	coded_posts.tsv + member_table.tsv	Join on bioguide. consensus_about=yes. Frozen Anthropic employee gifts, tier 0 in results_dose.tsv. Count with consensus_critical=yes	integer
+b5-n032	B5	35.0%	0.35	coded_posts.tsv + member_table.tsv	Join on bioguide. consensus_about=yes. Frozen Anthropic employee gifts, tier 0 in results_dose.tsv. Count with consensus_critical=yes, divided by group post count	percent1
+b5-n033	B5	87	87	coded_posts.tsv + member_table.tsv	Join on bioguide. consensus_about=yes. Frozen Anthropic employee gifts, tier 0 in results_dose.tsv. Count with no yes flag in consensus_critical, consensus_hostile or consensus_supportive	integer
+b5-n034	B5	48.3%	0.4833333333333333333333333333	coded_posts.tsv + member_table.tsv	Join on bioguide. consensus_about=yes. Frozen Anthropic employee gifts, tier 0 in results_dose.tsv. Count with no yes flag in consensus_critical, consensus_hostile or consensus_supportive, divided by group post count	percent1
+b5-n035	B5	6	6	coded_posts.tsv + member_table.tsv	Join on bioguide. consensus_about=yes. Frozen Anthropic employee gifts, tier 0 in results_dose.tsv. Count with consensus_supportive=yes	integer
+b5-n036	B5	3.3%	0.03333333333333333333333333333	coded_posts.tsv + member_table.tsv	Join on bioguide. consensus_about=yes. Frozen Anthropic employee gifts, tier 0 in results_dose.tsv. Count with consensus_supportive=yes, divided by group post count	percent1
+b5-n037	B5	140	140	coded_posts.tsv + member_table.tsv	Join on bioguide. consensus_about=yes. Frozen Anthropic employee gifts, tier 1 in results_dose.tsv. Count of on-topic posts	integer
+b5-n038	B5	15	15	coded_posts.tsv + member_table.tsv	Join on bioguide. consensus_about=yes. Frozen Anthropic employee gifts, tier 1 in results_dose.tsv. Count with consensus_hostile=yes	integer
+b5-n039	B5	10.7%	0.1071428571428571428571428571	coded_posts.tsv + member_table.tsv	Join on bioguide. consensus_about=yes. Frozen Anthropic employee gifts, tier 1 in results_dose.tsv. Count with consensus_hostile=yes, divided by group post count	percent1
+b5-n040	B5	54	54	coded_posts.tsv + member_table.tsv	Join on bioguide. consensus_about=yes. Frozen Anthropic employee gifts, tier 1 in results_dose.tsv. Count with consensus_critical=yes	integer
+b5-n041	B5	38.6%	0.3857142857142857142857142857	coded_posts.tsv + member_table.tsv	Join on bioguide. consensus_about=yes. Frozen Anthropic employee gifts, tier 1 in results_dose.tsv. Count with consensus_critical=yes, divided by group post count	percent1
+b5-n042	B5	70	70	coded_posts.tsv + member_table.tsv	Join on bioguide. consensus_about=yes. Frozen Anthropic employee gifts, tier 1 in results_dose.tsv. Count with no yes flag in consensus_critical, consensus_hostile or consensus_supportive	integer
+b5-n043	B5	50.0%	0.5	coded_posts.tsv + member_table.tsv	Join on bioguide. consensus_about=yes. Frozen Anthropic employee gifts, tier 1 in results_dose.tsv. Count with no yes flag in consensus_critical, consensus_hostile or consensus_supportive, divided by group post count	percent1
+b5-n044	B5	1	1	coded_posts.tsv + member_table.tsv	Join on bioguide. consensus_about=yes. Frozen Anthropic employee gifts, tier 1 in results_dose.tsv. Count with consensus_supportive=yes	integer
+b5-n045	B5	0.7%	0.007142857142857142857142857143	coded_posts.tsv + member_table.tsv	Join on bioguide. consensus_about=yes. Frozen Anthropic employee gifts, tier 1 in results_dose.tsv. Count with consensus_supportive=yes, divided by group post count	percent1
+b5-n046	B5	141	141	coded_posts.tsv + member_table.tsv	Join on bioguide. consensus_about=yes. Frozen Anthropic employee gifts, tier 2 in results_dose.tsv. Count of on-topic posts	integer
+b5-n047	B5	24	24	coded_posts.tsv + member_table.tsv	Join on bioguide. consensus_about=yes. Frozen Anthropic employee gifts, tier 2 in results_dose.tsv. Count with consensus_hostile=yes	integer
+b5-n048	B5	17.0%	0.1702127659574468085106382979	coded_posts.tsv + member_table.tsv	Join on bioguide. consensus_about=yes. Frozen Anthropic employee gifts, tier 2 in results_dose.tsv. Count with consensus_hostile=yes, divided by group post count	percent1
+b5-n049	B5	47	47	coded_posts.tsv + member_table.tsv	Join on bioguide. consensus_about=yes. Frozen Anthropic employee gifts, tier 2 in results_dose.tsv. Count with consensus_critical=yes	integer
+b5-n050	B5	33.3%	0.3333333333333333333333333333	coded_posts.tsv + member_table.tsv	Join on bioguide. consensus_about=yes. Frozen Anthropic employee gifts, tier 2 in results_dose.tsv. Count with consensus_critical=yes, divided by group post count	percent1
+b5-n051	B5	70	70	coded_posts.tsv + member_table.tsv	Join on bioguide. consensus_about=yes. Frozen Anthropic employee gifts, tier 2 in results_dose.tsv. Count with no yes flag in consensus_critical, consensus_hostile or consensus_supportive	integer
+b5-n052	B5	49.6%	0.4964539007092198581560283688	coded_posts.tsv + member_table.tsv	Join on bioguide. consensus_about=yes. Frozen Anthropic employee gifts, tier 2 in results_dose.tsv. Count with no yes flag in consensus_critical, consensus_hostile or consensus_supportive, divided by group post count	percent1
+b5-n053	B5	0	0	coded_posts.tsv + member_table.tsv	Join on bioguide. consensus_about=yes. Frozen Anthropic employee gifts, tier 2 in results_dose.tsv. Count with consensus_supportive=yes	integer
+b5-n054	B5	0.0%	0	coded_posts.tsv + member_table.tsv	Join on bioguide. consensus_about=yes. Frozen Anthropic employee gifts, tier 2 in results_dose.tsv. Count with consensus_supportive=yes, divided by group post count	percent1
+b5-n055	B5	106	106	coded_posts.tsv + member_table.tsv	Join on bioguide. consensus_about=yes. Frozen Anthropic employee gifts, tier 3 in results_dose.tsv. Count of on-topic posts	integer
+b5-n056	B5	12	12	coded_posts.tsv + member_table.tsv	Join on bioguide. consensus_about=yes. Frozen Anthropic employee gifts, tier 3 in results_dose.tsv. Count with consensus_hostile=yes	integer
+b5-n057	B5	11.3%	0.1132075471698113207547169811	coded_posts.tsv + member_table.tsv	Join on bioguide. consensus_about=yes. Frozen Anthropic employee gifts, tier 3 in results_dose.tsv. Count with consensus_hostile=yes, divided by group post count	percent1
+b5-n058	B5	34	34	coded_posts.tsv + member_table.tsv	Join on bioguide. consensus_about=yes. Frozen Anthropic employee gifts, tier 3 in results_dose.tsv. Count with consensus_critical=yes	integer
+b5-n059	B5	32.1%	0.3207547169811320754716981132	coded_posts.tsv + member_table.tsv	Join on bioguide. consensus_about=yes. Frozen Anthropic employee gifts, tier 3 in results_dose.tsv. Count with consensus_critical=yes, divided by group post count	percent1
+b5-n060	B5	60	60	coded_posts.tsv + member_table.tsv	Join on bioguide. consensus_about=yes. Frozen Anthropic employee gifts, tier 3 in results_dose.tsv. Count with no yes flag in consensus_critical, consensus_hostile or consensus_supportive	integer
+b5-n061	B5	56.6%	0.5660377358490566037735849057	coded_posts.tsv + member_table.tsv	Join on bioguide. consensus_about=yes. Frozen Anthropic employee gifts, tier 3 in results_dose.tsv. Count with no yes flag in consensus_critical, consensus_hostile or consensus_supportive, divided by group post count	percent1
+b5-n062	B5	0	0	coded_posts.tsv + member_table.tsv	Join on bioguide. consensus_about=yes. Frozen Anthropic employee gifts, tier 3 in results_dose.tsv. Count with consensus_supportive=yes	integer
+b5-n063	B5	0.0%	0	coded_posts.tsv + member_table.tsv	Join on bioguide. consensus_about=yes. Frozen Anthropic employee gifts, tier 3 in results_dose.tsv. Count with consensus_supportive=yes, divided by group post count	percent1
+b5-n064	B5	Oct. 27	2026-10-27	CLI	--window-start	short_date
+b5-n065	B5	Nov. 26, 2026	2026-11-26	CLI	--window-end	date
+b5-n066	B5	533	533	member_table.tsv	Count rows in the selected analysis member table	integer
+b5-n067	B5	Oct. 27	2026-10-27	CLI	--window-start	short_date
+b5-n068	B5	Nov. 26, 2026	2026-11-26	CLI	--window-end	date
+b5-n069	B5	B5	B5	Card design	Fixed view id B5	id
+b5-n070	B5	92.0%	0.9198998748	agreement.tsv	field='critical_hostile' and population='all selected posts' → raw_agreement	percent1
+b5-n071	B5	799	799	agreement.tsv	field='critical_hostile' and population='all selected posts' → n	integer
+b5-n072	B5	Dec. 4, 2026	2026-12-04	TZ=America/Chicago date +%F	Builder calendar date in America/Chicago	date
+b6-n001	B6	$0	0	results_dose.tsv	coding='consensus' and variant='full recorded window' and tier='0' → zero tier in definition	dollar
+b6-n002	B6	$70	70.00	member_table.tsv	nvidia_employee_since_2025 positive, sorted by net dollars then bioguide. Observed bounds in third 1, maximum	dollar
+b6-n003	B6	$0	0	results_dose.tsv	coding='consensus' and variant='full recorded window' and tier='0' → zero tier in definition	dollar
+b6-n004	B6	$1,010	1010.00	member_table.tsv	nvidia_employee_since_2025 positive, sorted by net dollars then bioguide. Observed bounds in third 2, maximum	dollar
+b6-n005	B6	$90	90.00	member_table.tsv	nvidia_employee_since_2025 positive, sorted by net dollars then bioguide. Observed bounds in third 2, minimum	dollar
+b6-n006	B6	$38,138	38137.90	member_table.tsv	nvidia_employee_since_2025 positive, sorted by net dollars then bioguide. Observed bounds in third 3, maximum	dollar
+b6-n007	B6	$1,025	1025.00	member_table.tsv	nvidia_employee_since_2025 positive, sorted by net dollars then bioguide. Observed bounds in third 3, minimum	dollar
+b6-n008	B6	$0	0	results_dose.tsv	coding='consensus' and variant='full recorded window' and tier='0' → zero tier in definition	dollar
+b6-n009	B6	$0	0	results_dose.tsv	coding='consensus' and variant='full recorded window' and tier='0' → zero tier in definition	dollar
+b6-n010	B6	$10,000	10000	results_dose.tsv	coding='consensus' and variant='full recorded window' and tier='1' → upper bound in definition	dollar
+b6-n011	B6	$10,000	10000	results_dose.tsv	coding='consensus' and variant='full recorded window' and tier='1' → upper bound in definition	dollar
+b6-n012	B6	$50,000	50000	results_dose.tsv	coding='consensus' and variant='full recorded window' and tier='3' → lower bound in definition	dollar
+b6-n013	B6	$50,000	50000	results_dose.tsv	coding='consensus' and variant='full recorded window' and tier='3' → lower bound in definition	dollar
+b6-n014	B6	4.7	4.686198338955971	member_table.tsv	Anthropic employees: Score the four ordered gift tiers from zero to three. Subtract the member-weighted mean score from each tier score. Sum cases times centered scores and divide by the fixed-margin standard deviation of that sum.	ratio1
+b6-n015	B6	0.001	2.7832655177390018e-06	member_table.tsv	Anthropic employees: Two-sided normal tail of the ordered tier trend z.	pvalue
+b6-n016	B6	0.3	0.26849999156771176	member_table.tsv	Nvidia employees: Score the four ordered gift tiers from zero to three. Subtract the member-weighted mean score from each tier score. Sum cases times centered scores and divide by the fixed-margin standard deviation of that sum.	ratio1
+b6-n017	B6	0.788	0.7883144813588508	member_table.tsv	Nvidia employees: Two-sided normal tail of the ordered tier trend z.	pvalue
+b6-n018	B6	Jan. 1, 2025	2025-01-01	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_replay_since_2025_any' and outcome='any_critical_hostile' → Start date named in the monetary exposure definition	date
+b6-n019	B6	0%	0.0	chart scale	Shared share axis starts at zero	percent0
+b6-n020	B6	20%	0.2	chart scale	Shared share axis starts at zero	percent0
+b6-n021	B6	40%	0.4	chart scale	Shared share axis starts at zero	percent0
+b6-n022	B6	60%	0.6	chart scale	Shared share axis starts at zero	percent0
+b6-n023	B6	12.9%	0.1289308176100628930817610063	member_table.tsv	anthropic_employee_replay_since_2025 using the dose table’s dollar cutoffs, tier 0: members with critical post divided by total	percent1
+b6-n024	B6	41	41	member_table.tsv	anthropic_employee_replay_since_2025 using the dose table’s dollar cutoffs, tier 0: count with consensus_critical_hostile ≥ 1	integer
+b6-n025	B6	318	318	member_table.tsv	anthropic_employee_replay_since_2025 using the dose table’s dollar cutoffs, tier 0: total members	integer
+b6-n026	B6	20.6%	0.2058823529411764705882352941	member_table.tsv	anthropic_employee_replay_since_2025 using the dose table’s dollar cutoffs, tier 1: members with critical post divided by total	percent1
+b6-n027	B6	14	14	member_table.tsv	anthropic_employee_replay_since_2025 using the dose table’s dollar cutoffs, tier 1: count with consensus_critical_hostile ≥ 1	integer
+b6-n028	B6	68	68	member_table.tsv	anthropic_employee_replay_since_2025 using the dose table’s dollar cutoffs, tier 1: total members	integer
+b6-n029	B6	25.8%	0.2580645161290322580645161290	member_table.tsv	anthropic_employee_replay_since_2025 using the dose table’s dollar cutoffs, tier 2: members with critical post divided by total	percent1
+b6-n030	B6	24	24	member_table.tsv	anthropic_employee_replay_since_2025 using the dose table’s dollar cutoffs, tier 2: count with consensus_critical_hostile ≥ 1	integer
+b6-n031	B6	93	93	member_table.tsv	anthropic_employee_replay_since_2025 using the dose table’s dollar cutoffs, tier 2: total members	integer
+b6-n032	B6	37.0%	0.3703703703703703703703703704	member_table.tsv	anthropic_employee_replay_since_2025 using the dose table’s dollar cutoffs, tier 3: members with critical post divided by total	percent1
+b6-n033	B6	20	20	member_table.tsv	anthropic_employee_replay_since_2025 using the dose table’s dollar cutoffs, tier 3: count with consensus_critical_hostile ≥ 1	integer
+b6-n034	B6	54	54	member_table.tsv	anthropic_employee_replay_since_2025 using the dose table’s dollar cutoffs, tier 3: total members	integer
+b6-n035	B6	18.1%	0.1813471502590673575129533679	member_table.tsv	nvidia_employee_since_2025, zero or no positive total: members with critical post divided by total	percent1
+b6-n036	B6	70	70	member_table.tsv	nvidia_employee_since_2025, zero or no positive total: count with consensus_critical_hostile ≥ 1	integer
+b6-n037	B6	386	386	member_table.tsv	nvidia_employee_since_2025, zero or no positive total: total members	integer
+b6-n038	B6	18.4%	0.1836734693877551020408163265	member_table.tsv	nvidia_employee_since_2025, positive totals sorted by dollars and then bioguide, third 1: members with critical post divided by total	percent1
+b6-n039	B6	9	9	member_table.tsv	nvidia_employee_since_2025, positive totals sorted by dollars and then bioguide, third 1: count with consensus_critical_hostile ≥ 1	integer
+b6-n040	B6	49	49	member_table.tsv	nvidia_employee_since_2025, positive totals sorted by dollars and then bioguide, third 1: total members	integer
+b6-n041	B6	24.5%	0.2448979591836734693877551020	member_table.tsv	nvidia_employee_since_2025, positive totals sorted by dollars and then bioguide, third 2: members with critical post divided by total	percent1
+b6-n042	B6	12	12	member_table.tsv	nvidia_employee_since_2025, positive totals sorted by dollars and then bioguide, third 2: count with consensus_critical_hostile ≥ 1	integer
+b6-n043	B6	49	49	member_table.tsv	nvidia_employee_since_2025, positive totals sorted by dollars and then bioguide, third 2: total members	integer
+b6-n044	B6	16.3%	0.1632653061224489795918367347	member_table.tsv	nvidia_employee_since_2025, positive totals sorted by dollars and then bioguide, third 3: members with critical post divided by total	percent1
+b6-n045	B6	8	8	member_table.tsv	nvidia_employee_since_2025, positive totals sorted by dollars and then bioguide, third 3: count with consensus_critical_hostile ≥ 1	integer
+b6-n046	B6	49	49	member_table.tsv	nvidia_employee_since_2025, positive totals sorted by dollars and then bioguide, third 3: total members	integer
+b6-n047	B6	95%	0.95	results_dose.tsv	coding='consensus' and variant='full recorded window' and tier='0' → Confidence level named in method	percent0
+b6-n048	B6	2.02	2.0178114992549143	results_controls_models.tsv	window='w1' and coding='consensus' and outcome='any_critical_hostile' and model='employee_indicators_adjusted' and term='anthropic_any' → odds_ratio	ratio2
+b6-n049	B6	1.13	1.1312450945757424	results_controls_models.tsv	window='w1' and coding='consensus' and outcome='any_critical_hostile' and model='employee_indicators_adjusted' and term='anthropic_any' → ci_low	ratio2
+b6-n050	B6	3.60	3.5991875377389793	results_controls_models.tsv	window='w1' and coding='consensus' and outcome='any_critical_hostile' and model='employee_indicators_adjusted' and term='anthropic_any' → ci_high	ratio2
+b6-n051	B6	0.36	0.3591597690138127	results_controls_models.tsv	window='w1' and coding='consensus' and outcome='any_critical_hostile' and model='employee_indicators_adjusted' and term='nvidia_any' → odds_ratio	ratio2
+b6-n052	B6	0.19	0.18543212659750194	results_controls_models.tsv	window='w1' and coding='consensus' and outcome='any_critical_hostile' and model='employee_indicators_adjusted' and term='nvidia_any' → ci_low	ratio2
+b6-n053	B6	0.70	0.6956493572338348	results_controls_models.tsv	window='w1' and coding='consensus' and outcome='any_critical_hostile' and model='employee_indicators_adjusted' and term='nvidia_any' → ci_high	ratio2
+b6-n054	B6	B11	B11	Card design	View identifier for the adjusted comparison	id
+b6-n055	B6	Oct. 27	2026-10-27	CLI	--window-start	short_date
+b6-n056	B6	Nov. 26, 2026	2026-11-26	CLI	--window-end	date
+b6-n057	B6	533	533	member_table.tsv	Count rows in the selected analysis member table	integer
+b6-n058	B6	Oct. 27	2026-10-27	CLI	--window-start	short_date
+b6-n059	B6	Nov. 26, 2026	2026-11-26	CLI	--window-end	date
+b6-n060	B6	B6	B6	Card design	Fixed view id B6	id
+b6-n061	B6	92.0%	0.9198998748	agreement.tsv	field='critical_hostile' and population='all selected posts' → raw_agreement	percent1
+b6-n062	B6	799	799	agreement.tsv	field='critical_hostile' and population='all selected posts' → n	integer
+b6-n063	B6	Dec. 4, 2026	2026-12-04	TZ=America/Chicago date +%F	Builder calendar date in America/Chicago	date
+b7-n001	B7	Jan. 1, 2025	2025-01-01	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_replay_since_2025_any' and outcome='any_about' → Start date named in the monetary exposure definition	date
+b7-n002	B7	Jan. 1, 2025	2025-01-01	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_lobbyist_since_2025_any' and outcome='any_about' → Start date named in the monetary exposure definition	date
+b7-n003	B7	Jan. 1, 2025	2025-01-01	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='nvidia_employee_since_2025_any' and outcome='any_about' → Start date named in the monetary exposure definition	date
+b7-n004	B7	Jan. 1, 2025	2025-01-01	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='nvidia_lobbyist_since_2025_any' and outcome='any_about' → Start date named in the monetary exposure definition	date
+b7-n005	B7	three	3	results_mirror.tsv + results_or.tsv	Count any_about rows with an odds interval excluding 1 in this view	count_word
+b7-n006	B7	five	5	results_mirror.tsv + results_or.tsv	Count any_about comparisons shown in this view	count_word
+b7-n007	B7	2.26	2.260428510695651	results_controls_models.tsv	window='w1' and coding='consensus' and outcome='any_about' and model='employee_indicators_adjusted' and term='anthropic_any' → odds_ratio	ratio2
+b7-n008	B7	1.34	1.337251870439406	results_controls_models.tsv	window='w1' and coding='consensus' and outcome='any_about' and model='employee_indicators_adjusted' and term='anthropic_any' → ci_low	ratio2
+b7-n009	B7	3.82	3.8209234661880274	results_controls_models.tsv	window='w1' and coding='consensus' and outcome='any_about' and model='employee_indicators_adjusted' and term='anthropic_any' → ci_high	ratio2
+b7-n010	B7	0.50	0.4982943079805829	results_controls_models.tsv	window='w1' and coding='consensus' and outcome='any_about' and model='employee_indicators_adjusted' and term='nvidia_any' → odds_ratio	ratio2
+b7-n011	B7	0.28	0.2784794155852065	results_controls_models.tsv	window='w1' and coding='consensus' and outcome='any_about' and model='employee_indicators_adjusted' and term='nvidia_any' → ci_low	ratio2
+b7-n012	B7	0.89	0.8916178484649123	results_controls_models.tsv	window='w1' and coding='consensus' and outcome='any_about' and model='employee_indicators_adjusted' and term='nvidia_any' → ci_high	ratio2
+b7-n013	B7	B11	B11	Card design	View identifier for the adjusted comparison	id
+b7-n014	B7	95%	0.95	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_replay_since_2025_any' and outcome='any_about' → Confidence level named in method	percent0
+b7-n015	B7	0%	0.0	chart scale	Shared share axis starts at zero	percent0
+b7-n016	B7	20%	0.2	chart scale	Shared share axis starts at zero	percent0
+b7-n017	B7	40%	0.4	chart scale	Shared share axis starts at zero	percent0
+b7-n018	B7	60%	0.6	chart scale	Shared share axis starts at zero	percent0
+b7-n019	B7	2.76	2.757251908	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_replay_since_2025_any' and outcome='any_about' → odds_ratio	ratio2
+b7-n020	B7	1.86	1.862361081	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_replay_since_2025_any' and outcome='any_about' → ci_low	ratio2
+b7-n021	B7	4.08	4.082150429	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_replay_since_2025_any' and outcome='any_about' → ci_high	ratio2
+b7-n022	B7	39.1%	0.3906976744186046511627906977	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_replay_since_2025_any' and outcome='any_about' → exposed_case divided by the sum of exposed_case and exposed_noncase	percent1
+b7-n023	B7	84	84	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_replay_since_2025_any' and outcome='any_about' → exposed_case	integer
+b7-n024	B7	215	215	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_replay_since_2025_any' and outcome='any_about' → exposed_case plus exposed_noncase	integer
+b7-n025	B7	18.9%	0.1886792452830188679245283019	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_replay_since_2025_any' and outcome='any_about' → unexposed_case divided by the sum of unexposed_case and unexposed_noncase	percent1
+b7-n026	B7	60	60	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_replay_since_2025_any' and outcome='any_about' → unexposed_case	integer
+b7-n027	B7	318	318	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_replay_since_2025_any' and outcome='any_about' → unexposed_case plus unexposed_noncase	integer
+b7-n028	B7	3.17	3.17455876	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_pac_any' and outcome='any_about' → odds_ratio	ratio2
+b7-n029	B7	1.98	1.981620488	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_pac_any' and outcome='any_about' → ci_low	ratio2
+b7-n030	B7	5.09	5.08564752	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_pac_any' and outcome='any_about' → ci_high	ratio2
+b7-n031	B7	48.3%	0.4831460674157303370786516854	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_pac_any' and outcome='any_about' → exposed_case divided by the sum of exposed_case and exposed_noncase	percent1
+b7-n032	B7	43	43	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_pac_any' and outcome='any_about' → exposed_case	integer
+b7-n033	B7	89	89	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_pac_any' and outcome='any_about' → exposed_case plus exposed_noncase	integer
+b7-n034	B7	22.7%	0.2274774774774774774774774775	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_pac_any' and outcome='any_about' → unexposed_case divided by the sum of unexposed_case and unexposed_noncase	percent1
+b7-n035	B7	101	101	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_pac_any' and outcome='any_about' → unexposed_case	integer
+b7-n036	B7	444	444	results_or.tsv	coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_pac_any' and outcome='any_about' → unexposed_case plus unexposed_noncase	integer
+b7-n037	B7	1.38	1.375181686	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_lobbyist_since_2025_any' and outcome='any_about' → odds_ratio	ratio2
+b7-n038	B7	0.93	0.9268963076	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_lobbyist_since_2025_any' and outcome='any_about' → ci_low	ratio2
+b7-n039	B7	2.04	2.040276409	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_lobbyist_since_2025_any' and outcome='any_about' → ci_high	ratio2
+b7-n040	B7	31.2%	0.3118279569892473118279569892	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_lobbyist_since_2025_any' and outcome='any_about' → exposed_case divided by the sum of exposed_case and exposed_noncase	percent1
+b7-n041	B7	58	58	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_lobbyist_since_2025_any' and outcome='any_about' → exposed_case	integer
+b7-n042	B7	186	186	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_lobbyist_since_2025_any' and outcome='any_about' → exposed_case plus exposed_noncase	integer
+b7-n043	B7	24.8%	0.2478386167146974063400576369	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_lobbyist_since_2025_any' and outcome='any_about' → unexposed_case divided by the sum of unexposed_case and unexposed_noncase	percent1
+b7-n044	B7	86	86	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_lobbyist_since_2025_any' and outcome='any_about' → unexposed_case	integer
+b7-n045	B7	347	347	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_lobbyist_since_2025_any' and outcome='any_about' → unexposed_case plus unexposed_noncase	integer
+b7-n046	B7	1.53	1.531578947	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='nvidia_employee_since_2025_any' and outcome='any_about' → odds_ratio	ratio2
+b7-n047	B7	1.01	1.012574533	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='nvidia_employee_since_2025_any' and outcome='any_about' → ci_low	ratio2
+b7-n048	B7	2.32	2.31660386	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='nvidia_employee_since_2025_any' and outcome='any_about' → ci_high	ratio2
+b7-n049	B7	33.3%	0.3333333333333333333333333333	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='nvidia_employee_since_2025_any' and outcome='any_about' → exposed_case divided by the sum of exposed_case and exposed_noncase	percent1
+b7-n050	B7	49	49	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='nvidia_employee_since_2025_any' and outcome='any_about' → exposed_case	integer
+b7-n051	B7	147	147	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='nvidia_employee_since_2025_any' and outcome='any_about' → exposed_case plus exposed_noncase	integer
+b7-n052	B7	24.6%	0.2461139896373056994818652850	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='nvidia_employee_since_2025_any' and outcome='any_about' → unexposed_case divided by the sum of unexposed_case and unexposed_noncase	percent1
+b7-n053	B7	95	95	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='nvidia_employee_since_2025_any' and outcome='any_about' → unexposed_case	integer
+b7-n054	B7	386	386	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='nvidia_employee_since_2025_any' and outcome='any_about' → unexposed_case plus unexposed_noncase	integer
+b7-n055	B7	0.98	0.9810741688	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='nvidia_lobbyist_since_2025_any' and outcome='any_about' → odds_ratio	ratio2
+b7-n056	B7	0.64	0.6444976782	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='nvidia_lobbyist_since_2025_any' and outcome='any_about' → ci_low	ratio2
+b7-n057	B7	1.49	1.493421245	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='nvidia_lobbyist_since_2025_any' and outcome='any_about' → ci_high	ratio2
+b7-n058	B7	26.8%	0.2675159235668789808917197452	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='nvidia_lobbyist_since_2025_any' and outcome='any_about' → exposed_case divided by the sum of exposed_case and exposed_noncase	percent1
+b7-n059	B7	42	42	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='nvidia_lobbyist_since_2025_any' and outcome='any_about' → exposed_case	integer
+b7-n060	B7	157	157	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='nvidia_lobbyist_since_2025_any' and outcome='any_about' → exposed_case plus exposed_noncase	integer
+b7-n061	B7	27.1%	0.2712765957446808510638297872	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='nvidia_lobbyist_since_2025_any' and outcome='any_about' → unexposed_case divided by the sum of unexposed_case and unexposed_noncase	percent1
+b7-n062	B7	102	102	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='nvidia_lobbyist_since_2025_any' and outcome='any_about' → unexposed_case	integer
+b7-n063	B7	376	376	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='nvidia_lobbyist_since_2025_any' and outcome='any_about' → unexposed_case plus unexposed_noncase	integer
+b7-n064	B7	Oct. 27	2026-10-27	CLI	--window-start	short_date
+b7-n065	B7	Nov. 26, 2026	2026-11-26	CLI	--window-end	date
+b7-n066	B7	533	533	member_table.tsv	Count rows in the selected analysis member table	integer
+b7-n067	B7	Oct. 27	2026-10-27	CLI	--window-start	short_date
+b7-n068	B7	Nov. 26, 2026	2026-11-26	CLI	--window-end	date
+b7-n069	B7	B7	B7	Card design	Fixed view id B7	id
+b7-n070	B7	92.0%	0.9198998748	agreement.tsv	field='critical_hostile' and population='all selected posts' → raw_agreement	percent1
+b7-n071	B7	799	799	agreement.tsv	field='critical_hostile' and population='all selected posts' → n	integer
+b7-n072	B7	Dec. 4, 2026	2026-12-04	TZ=America/Chicago date +%F	Builder calendar date in America/Chicago	date
+b8-n001	B8	$0	0	results_dose.tsv	coding='consensus' and variant='full recorded window' and tier='0' → zero tier in definition	dollar
+b8-n002	B8	$70	70.00	member_table.tsv	nvidia_employee_since_2025 positive, sorted by net dollars then bioguide. Observed bounds in third 1, maximum	dollar
+b8-n003	B8	$0	0	results_dose.tsv	coding='consensus' and variant='full recorded window' and tier='0' → zero tier in definition	dollar
+b8-n004	B8	$1,010	1010.00	member_table.tsv	nvidia_employee_since_2025 positive, sorted by net dollars then bioguide. Observed bounds in third 2, maximum	dollar
+b8-n005	B8	$90	90.00	member_table.tsv	nvidia_employee_since_2025 positive, sorted by net dollars then bioguide. Observed bounds in third 2, minimum	dollar
+b8-n006	B8	$38,138	38137.90	member_table.tsv	nvidia_employee_since_2025 positive, sorted by net dollars then bioguide. Observed bounds in third 3, maximum	dollar
+b8-n007	B8	$1,025	1025.00	member_table.tsv	nvidia_employee_since_2025 positive, sorted by net dollars then bioguide. Observed bounds in third 3, minimum	dollar
+b8-n008	B8	$0	0	results_dose.tsv	coding='consensus' and variant='full recorded window' and tier='0' → zero tier in definition	dollar
+b8-n009	B8	$0	0	results_dose.tsv	coding='consensus' and variant='full recorded window' and tier='0' → zero tier in definition	dollar
+b8-n010	B8	$10,000	10000	results_dose.tsv	coding='consensus' and variant='full recorded window' and tier='1' → upper bound in definition	dollar
+b8-n011	B8	$10,000	10000	results_dose.tsv	coding='consensus' and variant='full recorded window' and tier='1' → upper bound in definition	dollar
+b8-n012	B8	$50,000	50000	results_dose.tsv	coding='consensus' and variant='full recorded window' and tier='3' → lower bound in definition	dollar
+b8-n013	B8	$50,000	50000	results_dose.tsv	coding='consensus' and variant='full recorded window' and tier='3' → lower bound in definition	dollar
+b8-n014	B8	5.8	5.836269484307444	member_table.tsv	Anthropic employees: Score the four ordered gift tiers from zero to three. Subtract the member-weighted mean score from each tier score. Sum cases times centered scores and divide by the fixed-margin standard deviation of that sum.	ratio1
+b8-n015	B8	0.001	5.338253080572271e-09	member_table.tsv	Anthropic employees: Two-sided normal tail of the ordered tier trend z.	pvalue
+b8-n016	B8	1.9	1.9238289349948134	member_table.tsv	Nvidia employees: Score the four ordered gift tiers from zero to three. Subtract the member-weighted mean score from each tier score. Sum cases times centered scores and divide by the fixed-margin standard deviation of that sum.	ratio1
+b8-n017	B8	0.054	0.054376029268498785	member_table.tsv	Nvidia employees: Two-sided normal tail of the ordered tier trend z.	pvalue
+b8-n018	B8	Jan. 1, 2025	2025-01-01	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_replay_since_2025_any' and outcome='any_about' → Start date named in the monetary exposure definition	date
+b8-n019	B8	0%	0.0	chart scale	Shared share axis starts at zero	percent0
+b8-n020	B8	20%	0.2	chart scale	Shared share axis starts at zero	percent0
+b8-n021	B8	40%	0.4	chart scale	Shared share axis starts at zero	percent0
+b8-n022	B8	60%	0.6	chart scale	Shared share axis starts at zero	percent0
+b8-n023	B8	80%	0.8	chart scale	Shared share axis starts at zero	percent0
+b8-n024	B8	18.9%	0.1886792452830188679245283019	member_table.tsv	Anthropic employees, tier 0: anthropic_employee_replay_since_2025 using the dose table’s dollar cutoffs, tier 0: subject posters divided by tier size	percent1
+b8-n025	B8	60	60	member_table.tsv	Anthropic employees, tier 0: anthropic_employee_replay_since_2025 using the dose table’s dollar cutoffs, tier 0: count with consensus_about ≥ 1	integer
+b8-n026	B8	318	318	member_table.tsv	Anthropic employees, tier 0: anthropic_employee_replay_since_2025 using the dose table’s dollar cutoffs, tier 0: total members	integer
+b8-n027	B8	27.9%	0.2794117647058823529411764706	member_table.tsv	Anthropic employees, tier 1: anthropic_employee_replay_since_2025 using the dose table’s dollar cutoffs, tier 1: subject posters divided by tier size	percent1
+b8-n028	B8	19	19	member_table.tsv	Anthropic employees, tier 1: anthropic_employee_replay_since_2025 using the dose table’s dollar cutoffs, tier 1: count with consensus_about ≥ 1	integer
+b8-n029	B8	68	68	member_table.tsv	Anthropic employees, tier 1: anthropic_employee_replay_since_2025 using the dose table’s dollar cutoffs, tier 1: total members	integer
+b8-n030	B8	40.9%	0.4086021505376344086021505376	member_table.tsv	Anthropic employees, tier 2: anthropic_employee_replay_since_2025 using the dose table’s dollar cutoffs, tier 2: subject posters divided by tier size	percent1
+b8-n031	B8	38	38	member_table.tsv	Anthropic employees, tier 2: anthropic_employee_replay_since_2025 using the dose table’s dollar cutoffs, tier 2: count with consensus_about ≥ 1	integer
+b8-n032	B8	93	93	member_table.tsv	Anthropic employees, tier 2: anthropic_employee_replay_since_2025 using the dose table’s dollar cutoffs, tier 2: total members	integer
+b8-n033	B8	50.0%	0.5	member_table.tsv	Anthropic employees, tier 3: anthropic_employee_replay_since_2025 using the dose table’s dollar cutoffs, tier 3: subject posters divided by tier size	percent1
+b8-n034	B8	27	27	member_table.tsv	Anthropic employees, tier 3: anthropic_employee_replay_since_2025 using the dose table’s dollar cutoffs, tier 3: count with consensus_about ≥ 1	integer
+b8-n035	B8	54	54	member_table.tsv	Anthropic employees, tier 3: anthropic_employee_replay_since_2025 using the dose table’s dollar cutoffs, tier 3: total members	integer
+b8-n036	B8	24.6%	0.2461139896373056994818652850	member_table.tsv	Nvidia employees, tier 0: nvidia_employee_since_2025, zero or no positive total: subject posters divided by tier size	percent1
+b8-n037	B8	95	95	member_table.tsv	Nvidia employees, tier 0: nvidia_employee_since_2025, zero or no positive total: count with consensus_about ≥ 1	integer
+b8-n038	B8	386	386	member_table.tsv	Nvidia employees, tier 0: nvidia_employee_since_2025, zero or no positive total: total members	integer
+b8-n039	B8	30.6%	0.3061224489795918367346938776	member_table.tsv	Nvidia employees, tier 1: nvidia_employee_since_2025, positive totals sorted by dollars and then bioguide, third 1: subject posters divided by tier size	percent1
+b8-n040	B8	15	15	member_table.tsv	Nvidia employees, tier 1: nvidia_employee_since_2025, positive totals sorted by dollars and then bioguide, third 1: count with consensus_about ≥ 1	integer
+b8-n041	B8	49	49	member_table.tsv	Nvidia employees, tier 1: nvidia_employee_since_2025, positive totals sorted by dollars and then bioguide, third 1: total members	integer
+b8-n042	B8	36.7%	0.3673469387755102040816326531	member_table.tsv	Nvidia employees, tier 2: nvidia_employee_since_2025, positive totals sorted by dollars and then bioguide, third 2: subject posters divided by tier size	percent1
+b8-n043	B8	18	18	member_table.tsv	Nvidia employees, tier 2: nvidia_employee_since_2025, positive totals sorted by dollars and then bioguide, third 2: count with consensus_about ≥ 1	integer
+b8-n044	B8	49	49	member_table.tsv	Nvidia employees, tier 2: nvidia_employee_since_2025, positive totals sorted by dollars and then bioguide, third 2: total members	integer
+b8-n045	B8	32.7%	0.3265306122448979591836734694	member_table.tsv	Nvidia employees, tier 3: nvidia_employee_since_2025, positive totals sorted by dollars and then bioguide, third 3: subject posters divided by tier size	percent1
+b8-n046	B8	16	16	member_table.tsv	Nvidia employees, tier 3: nvidia_employee_since_2025, positive totals sorted by dollars and then bioguide, third 3: count with consensus_about ≥ 1	integer
+b8-n047	B8	49	49	member_table.tsv	Nvidia employees, tier 3: nvidia_employee_since_2025, positive totals sorted by dollars and then bioguide, third 3: total members	integer
+b8-n048	B8	95%	0.95	results_dose.tsv	coding='consensus' and variant='full recorded window' and tier='0' → Confidence level named in method	percent0
+b8-n049	B8	2.26	2.260428510695651	results_controls_models.tsv	window='w1' and coding='consensus' and outcome='any_about' and model='employee_indicators_adjusted' and term='anthropic_any' → odds_ratio	ratio2
+b8-n050	B8	1.34	1.337251870439406	results_controls_models.tsv	window='w1' and coding='consensus' and outcome='any_about' and model='employee_indicators_adjusted' and term='anthropic_any' → ci_low	ratio2
+b8-n051	B8	3.82	3.8209234661880274	results_controls_models.tsv	window='w1' and coding='consensus' and outcome='any_about' and model='employee_indicators_adjusted' and term='anthropic_any' → ci_high	ratio2
+b8-n052	B8	0.50	0.4982943079805829	results_controls_models.tsv	window='w1' and coding='consensus' and outcome='any_about' and model='employee_indicators_adjusted' and term='nvidia_any' → odds_ratio	ratio2
+b8-n053	B8	0.28	0.2784794155852065	results_controls_models.tsv	window='w1' and coding='consensus' and outcome='any_about' and model='employee_indicators_adjusted' and term='nvidia_any' → ci_low	ratio2
+b8-n054	B8	0.89	0.8916178484649123	results_controls_models.tsv	window='w1' and coding='consensus' and outcome='any_about' and model='employee_indicators_adjusted' and term='nvidia_any' → ci_high	ratio2
+b8-n055	B8	B11	B11	Card design	View identifier for the adjusted comparison	id
+b8-n056	B8	Oct. 27	2026-10-27	CLI	--window-start	short_date
+b8-n057	B8	Nov. 26, 2026	2026-11-26	CLI	--window-end	date
+b8-n058	B8	533	533	member_table.tsv	Count rows in the selected analysis member table	integer
+b8-n059	B8	Oct. 27	2026-10-27	CLI	--window-start	short_date
+b8-n060	B8	Nov. 26, 2026	2026-11-26	CLI	--window-end	date
+b8-n061	B8	B8	B8	Card design	Fixed view id B8	id
+b8-n062	B8	92.0%	0.9198998748	agreement.tsv	field='critical_hostile' and population='all selected posts' → raw_agreement	percent1
+b8-n063	B8	799	799	agreement.tsv	field='critical_hostile' and population='all selected posts' → n	integer
+b8-n064	B8	Dec. 4, 2026	2026-12-04	TZ=America/Chicago date +%F	Builder calendar date in America/Chicago	date
+b9-n001	B9	Jan. 1, 2025	2025-01-01	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_replay_since_2025_any' and outcome='any_about' → Start date named in the monetary exposure definition	date
+b9-n002	B9	0.5	0.5	chart scale	Power-of-two tick on shared logarithmic odds-ratio scale	axis
+b9-n003	B9	1	1	chart scale	Power-of-two tick on shared logarithmic odds-ratio scale	axis
+b9-n004	B9	2	2	chart scale	Power-of-two tick on shared logarithmic odds-ratio scale	axis
+b9-n005	B9	4	4	chart scale	Power-of-two tick on shared logarithmic odds-ratio scale	axis
+b9-n006	B9	8	8	chart scale	Power-of-two tick on shared logarithmic odds-ratio scale	axis
+b9-n007	B9	95%	0.95	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_replay_since_2025_any' and outcome='any_about' → Confidence level named in method	percent0
+b9-n008	B9	131	131	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_replay_since_2025_any' and outcome='any_about' → exposed_noncase	integer
+b9-n009	B9	39.1%	0.3906976744186046511627906977	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_replay_since_2025_any' and outcome='any_about' → exposed_case divided by the sum of exposed_case and exposed_noncase	percent1
+b9-n010	B9	84	84	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_replay_since_2025_any' and outcome='any_about' → exposed_case	integer
+b9-n011	B9	215	215	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_replay_since_2025_any' and outcome='any_about' → exposed_case plus exposed_noncase	integer
+b9-n012	B9	258	258	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_replay_since_2025_any' and outcome='any_about' → unexposed_noncase	integer
+b9-n013	B9	18.9%	0.1886792452830188679245283019	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_replay_since_2025_any' and outcome='any_about' → unexposed_case divided by the sum of unexposed_case and unexposed_noncase	percent1
+b9-n014	B9	60	60	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_replay_since_2025_any' and outcome='any_about' → unexposed_case	integer
+b9-n015	B9	318	318	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_replay_since_2025_any' and outcome='any_about' → unexposed_case plus unexposed_noncase	integer
+b9-n016	B9	2.76	2.757251908	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_replay_since_2025_any' and outcome='any_about' → odds_ratio	ratio2
+b9-n017	B9	1.86	1.862361081	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_replay_since_2025_any' and outcome='any_about' → ci_low	ratio2
+b9-n018	B9	4.08	4.082150429	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_replay_since_2025_any' and outcome='any_about' → ci_high	ratio2
+b9-n019	B9	98	98	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='nvidia_employee_since_2025_any' and outcome='any_about' → exposed_noncase	integer
+b9-n020	B9	33.3%	0.3333333333333333333333333333	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='nvidia_employee_since_2025_any' and outcome='any_about' → exposed_case divided by the sum of exposed_case and exposed_noncase	percent1
+b9-n021	B9	49	49	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='nvidia_employee_since_2025_any' and outcome='any_about' → exposed_case	integer
+b9-n022	B9	147	147	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='nvidia_employee_since_2025_any' and outcome='any_about' → exposed_case plus exposed_noncase	integer
+b9-n023	B9	291	291	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='nvidia_employee_since_2025_any' and outcome='any_about' → unexposed_noncase	integer
+b9-n024	B9	24.6%	0.2461139896373056994818652850	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='nvidia_employee_since_2025_any' and outcome='any_about' → unexposed_case divided by the sum of unexposed_case and unexposed_noncase	percent1
+b9-n025	B9	95	95	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='nvidia_employee_since_2025_any' and outcome='any_about' → unexposed_case	integer
+b9-n026	B9	386	386	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='nvidia_employee_since_2025_any' and outcome='any_about' → unexposed_case plus unexposed_noncase	integer
+b9-n027	B9	1.53	1.531578947	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='nvidia_employee_since_2025_any' and outcome='any_about' → odds_ratio	ratio2
+b9-n028	B9	1.01	1.012574533	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='nvidia_employee_since_2025_any' and outcome='any_about' → ci_low	ratio2
+b9-n029	B9	2.32	2.31660386	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='nvidia_employee_since_2025_any' and outcome='any_about' → ci_high	ratio2
+b9-n030	B9	157	157	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_replay_since_2025_any' and outcome='any_critical_hostile' → exposed_noncase	integer
+b9-n031	B9	27.0%	0.2697674418604651162790697674	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_replay_since_2025_any' and outcome='any_critical_hostile' → exposed_case divided by the sum of exposed_case and exposed_noncase	percent1
+b9-n032	B9	58	58	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_replay_since_2025_any' and outcome='any_critical_hostile' → exposed_case	integer
+b9-n033	B9	215	215	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_replay_since_2025_any' and outcome='any_critical_hostile' → exposed_case plus exposed_noncase	integer
+b9-n034	B9	277	277	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_replay_since_2025_any' and outcome='any_critical_hostile' → unexposed_noncase	integer
+b9-n035	B9	12.9%	0.1289308176100628930817610063	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_replay_since_2025_any' and outcome='any_critical_hostile' → unexposed_case divided by the sum of unexposed_case and unexposed_noncase	percent1
+b9-n036	B9	41	41	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_replay_since_2025_any' and outcome='any_critical_hostile' → unexposed_case	integer
+b9-n037	B9	318	318	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_replay_since_2025_any' and outcome='any_critical_hostile' → unexposed_case plus unexposed_noncase	integer
+b9-n038	B9	2.50	2.495883175	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_replay_since_2025_any' and outcome='any_critical_hostile' → odds_ratio	ratio2
+b9-n039	B9	1.60	1.598996549	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_replay_since_2025_any' and outcome='any_critical_hostile' → ci_low	ratio2
+b9-n040	B9	3.90	3.895838817	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_replay_since_2025_any' and outcome='any_critical_hostile' → ci_high	ratio2
+b9-n041	B9	118	118	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='nvidia_employee_since_2025_any' and outcome='any_critical_hostile' → exposed_noncase	integer
+b9-n042	B9	19.7%	0.1972789115646258503401360544	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='nvidia_employee_since_2025_any' and outcome='any_critical_hostile' → exposed_case divided by the sum of exposed_case and exposed_noncase	percent1
+b9-n043	B9	29	29	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='nvidia_employee_since_2025_any' and outcome='any_critical_hostile' → exposed_case	integer
+b9-n044	B9	147	147	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='nvidia_employee_since_2025_any' and outcome='any_critical_hostile' → exposed_case plus exposed_noncase	integer
+b9-n045	B9	316	316	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='nvidia_employee_since_2025_any' and outcome='any_critical_hostile' → unexposed_noncase	integer
+b9-n046	B9	18.1%	0.1813471502590673575129533679	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='nvidia_employee_since_2025_any' and outcome='any_critical_hostile' → unexposed_case divided by the sum of unexposed_case and unexposed_noncase	percent1
+b9-n047	B9	70	70	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='nvidia_employee_since_2025_any' and outcome='any_critical_hostile' → unexposed_case	integer
+b9-n048	B9	386	386	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='nvidia_employee_since_2025_any' and outcome='any_critical_hostile' → unexposed_case plus unexposed_noncase	integer
+b9-n049	B9	1.11	1.109443099	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='nvidia_employee_since_2025_any' and outcome='any_critical_hostile' → odds_ratio	ratio2
+b9-n050	B9	0.69	0.6853257786	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='nvidia_employee_since_2025_any' and outcome='any_critical_hostile' → ci_low	ratio2
+b9-n051	B9	1.80	1.796027567	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='nvidia_employee_since_2025_any' and outcome='any_critical_hostile' → ci_high	ratio2
+b9-n052	B9	2.02	2.0178114992549143	results_controls_models.tsv	window='w1' and coding='consensus' and outcome='any_critical_hostile' and model='employee_indicators_adjusted' and term='anthropic_any' → odds_ratio	ratio2
+b9-n053	B9	1.13	1.1312450945757424	results_controls_models.tsv	window='w1' and coding='consensus' and outcome='any_critical_hostile' and model='employee_indicators_adjusted' and term='anthropic_any' → ci_low	ratio2
+b9-n054	B9	3.60	3.5991875377389793	results_controls_models.tsv	window='w1' and coding='consensus' and outcome='any_critical_hostile' and model='employee_indicators_adjusted' and term='anthropic_any' → ci_high	ratio2
+b9-n055	B9	0.36	0.3591597690138127	results_controls_models.tsv	window='w1' and coding='consensus' and outcome='any_critical_hostile' and model='employee_indicators_adjusted' and term='nvidia_any' → odds_ratio	ratio2
+b9-n056	B9	0.19	0.18543212659750194	results_controls_models.tsv	window='w1' and coding='consensus' and outcome='any_critical_hostile' and model='employee_indicators_adjusted' and term='nvidia_any' → ci_low	ratio2
+b9-n057	B9	0.70	0.6956493572338348	results_controls_models.tsv	window='w1' and coding='consensus' and outcome='any_critical_hostile' and model='employee_indicators_adjusted' and term='nvidia_any' → ci_high	ratio2
+b9-n058	B9	B11	B11	Card design	View identifier for the adjusted comparison	id
+b9-n059	B9	Oct. 27	2026-10-27	CLI	--window-start	short_date
+b9-n060	B9	Nov. 26, 2026	2026-11-26	CLI	--window-end	date
+b9-n061	B9	533	533	member_table.tsv	Count rows in the selected analysis member table	integer
+b9-n062	B9	Oct. 27	2026-10-27	CLI	--window-start	short_date
+b9-n063	B9	Nov. 26, 2026	2026-11-26	CLI	--window-end	date
+b9-n064	B9	B9	B9	Card design	Fixed view id B9	id
+b9-n065	B9	92.0%	0.9198998748	agreement.tsv	field='critical_hostile' and population='all selected posts' → raw_agreement	percent1
+b9-n066	B9	799	799	agreement.tsv	field='critical_hostile' and population='all selected posts' → n	integer
+b9-n067	B9	Dec. 4, 2026	2026-12-04	TZ=America/Chicago date +%F	Builder calendar date in America/Chicago	date
+b10-n001	B10	11%	0.1098484848484848484848484848	member_table.tsv	Neither company: anthropic_employee_replay_since_2025 <= 0 and nvidia_employee_since_2025 <= 0; divide members with consensus_critical_hostile > 0 by group size. Wilson 95% interval.	percent0
+b10-n002	B10	34%	0.3360655737704918032786885246	member_table.tsv	Anthropic’s only: anthropic_employee_replay_since_2025 > 0 and nvidia_employee_since_2025 <= 0; divide members with consensus_critical_hostile > 0 by group size. Wilson 95% interval.	percent0
+b10-n003	B10	22%	0.2222222222222222222222222222	member_table.tsv	Nvidia’s only: anthropic_employee_replay_since_2025 <= 0 and nvidia_employee_since_2025 > 0; divide members with consensus_critical_hostile > 0 by group size. Wilson 95% interval.	percent0
+b10-n004	B10	18%	0.1827956989247311827956989247	member_table.tsv	Both: anthropic_employee_replay_since_2025 > 0 and nvidia_employee_since_2025 > 0; divide members with consensus_critical_hostile > 0 by group size. Wilson 95% interval.	percent0
+b10-n005	B10	Jan. 1, 2025	2025-01-01	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_replay_since_2025_any' and outcome='any_about' → Start date named in the monetary exposure definition	date
+b10-n006	B10	0%	0	chart scale	Percentage tick on shared member-share axis	percent0
+b10-n007	B10	25%	0.25	chart scale	Percentage tick on shared member-share axis	percent0
+b10-n008	B10	50%	0.5	chart scale	Percentage tick on shared member-share axis	percent0
+b10-n009	B10	75%	0.75	chart scale	Percentage tick on shared member-share axis	percent0
+b10-n010	B10	100%	1	chart scale	Percentage tick on shared member-share axis	percent0
+b10-n011	B10	264	264	member_table.tsv	Neither company: Count roster rows with anthropic_employee_replay_since_2025 <= 0 and nvidia_employee_since_2025 <= 0	integer
+b10-n012	B10	16.3%	0.1628787878787878787878787879	member_table.tsv	Neither company: anthropic_employee_replay_since_2025 <= 0 and nvidia_employee_since_2025 <= 0; divide members with consensus_about > 0 by group size. Wilson 95% interval.	percent1
+b10-n013	B10	43	43	member_table.tsv	Neither company: anthropic_employee_replay_since_2025 <= 0 and nvidia_employee_since_2025 <= 0; count members with consensus_about > 0	integer
+b10-n014	B10	264	264	member_table.tsv	Neither company: Count roster rows with anthropic_employee_replay_since_2025 <= 0 and nvidia_employee_since_2025 <= 0	integer
+b10-n015	B10	11.0%	0.1098484848484848484848484848	member_table.tsv	Neither company: anthropic_employee_replay_since_2025 <= 0 and nvidia_employee_since_2025 <= 0; divide members with consensus_critical_hostile > 0 by group size. Wilson 95% interval.	percent1
+b10-n016	B10	29	29	member_table.tsv	Neither company: anthropic_employee_replay_since_2025 <= 0 and nvidia_employee_since_2025 <= 0; count members with consensus_critical_hostile > 0	integer
+b10-n017	B10	264	264	member_table.tsv	Neither company: Count roster rows with anthropic_employee_replay_since_2025 <= 0 and nvidia_employee_since_2025 <= 0	integer
+b10-n018	B10	122	122	member_table.tsv	Anthropic’s only: Count roster rows with anthropic_employee_replay_since_2025 > 0 and nvidia_employee_since_2025 <= 0	integer
+b10-n019	B10	42.6%	0.4262295081967213114754098361	member_table.tsv	Anthropic’s only: anthropic_employee_replay_since_2025 > 0 and nvidia_employee_since_2025 <= 0; divide members with consensus_about > 0 by group size. Wilson 95% interval.	percent1
+b10-n020	B10	52	52	member_table.tsv	Anthropic’s only: anthropic_employee_replay_since_2025 > 0 and nvidia_employee_since_2025 <= 0; count members with consensus_about > 0	integer
+b10-n021	B10	122	122	member_table.tsv	Anthropic’s only: Count roster rows with anthropic_employee_replay_since_2025 > 0 and nvidia_employee_since_2025 <= 0	integer
+b10-n022	B10	33.6%	0.3360655737704918032786885246	member_table.tsv	Anthropic’s only: anthropic_employee_replay_since_2025 > 0 and nvidia_employee_since_2025 <= 0; divide members with consensus_critical_hostile > 0 by group size. Wilson 95% interval.	percent1
+b10-n023	B10	41	41	member_table.tsv	Anthropic’s only: anthropic_employee_replay_since_2025 > 0 and nvidia_employee_since_2025 <= 0; count members with consensus_critical_hostile > 0	integer
+b10-n024	B10	122	122	member_table.tsv	Anthropic’s only: Count roster rows with anthropic_employee_replay_since_2025 > 0 and nvidia_employee_since_2025 <= 0	integer
+b10-n025	B10	54	54	member_table.tsv	Nvidia’s only: Count roster rows with anthropic_employee_replay_since_2025 <= 0 and nvidia_employee_since_2025 > 0	integer
+b10-n026	B10	31.5%	0.3148148148148148148148148148	member_table.tsv	Nvidia’s only: anthropic_employee_replay_since_2025 <= 0 and nvidia_employee_since_2025 > 0; divide members with consensus_about > 0 by group size. Wilson 95% interval.	percent1
+b10-n027	B10	17	17	member_table.tsv	Nvidia’s only: anthropic_employee_replay_since_2025 <= 0 and nvidia_employee_since_2025 > 0; count members with consensus_about > 0	integer
+b10-n028	B10	54	54	member_table.tsv	Nvidia’s only: Count roster rows with anthropic_employee_replay_since_2025 <= 0 and nvidia_employee_since_2025 > 0	integer
+b10-n029	B10	22.2%	0.2222222222222222222222222222	member_table.tsv	Nvidia’s only: anthropic_employee_replay_since_2025 <= 0 and nvidia_employee_since_2025 > 0; divide members with consensus_critical_hostile > 0 by group size. Wilson 95% interval.	percent1
+b10-n030	B10	12	12	member_table.tsv	Nvidia’s only: anthropic_employee_replay_since_2025 <= 0 and nvidia_employee_since_2025 > 0; count members with consensus_critical_hostile > 0	integer
+b10-n031	B10	54	54	member_table.tsv	Nvidia’s only: Count roster rows with anthropic_employee_replay_since_2025 <= 0 and nvidia_employee_since_2025 > 0	integer
+b10-n032	B10	93	93	member_table.tsv	Both: Count roster rows with anthropic_employee_replay_since_2025 > 0 and nvidia_employee_since_2025 > 0	integer
+b10-n033	B10	34.4%	0.3440860215053763440860215054	member_table.tsv	Both: anthropic_employee_replay_since_2025 > 0 and nvidia_employee_since_2025 > 0; divide members with consensus_about > 0 by group size. Wilson 95% interval.	percent1
+b10-n034	B10	32	32	member_table.tsv	Both: anthropic_employee_replay_since_2025 > 0 and nvidia_employee_since_2025 > 0; count members with consensus_about > 0	integer
+b10-n035	B10	93	93	member_table.tsv	Both: Count roster rows with anthropic_employee_replay_since_2025 > 0 and nvidia_employee_since_2025 > 0	integer
+b10-n036	B10	18.3%	0.1827956989247311827956989247	member_table.tsv	Both: anthropic_employee_replay_since_2025 > 0 and nvidia_employee_since_2025 > 0; divide members with consensus_critical_hostile > 0 by group size. Wilson 95% interval.	percent1
+b10-n037	B10	17	17	member_table.tsv	Both: anthropic_employee_replay_since_2025 > 0 and nvidia_employee_since_2025 > 0; count members with consensus_critical_hostile > 0	integer
+b10-n038	B10	93	93	member_table.tsv	Both: Count roster rows with anthropic_employee_replay_since_2025 > 0 and nvidia_employee_since_2025 > 0	integer
+b10-n039	B10	2.32	2.315270935960591	member_table.tsv	Nvidia employee gifts, no Anthropic employee gifts: Subset anthropic_employee_replay_since_2025 <= 0; compare nvidia_employee_since_2025 > 0 with <= 0 for consensus_critical_hostile > 0; odds_ratio with Woolf 95% interval from cells (12, 42, 29, 235)	ratio2
+b10-n040	B10	1.10	1.0951933913780294	member_table.tsv	Nvidia employee gifts, no Anthropic employee gifts: Subset anthropic_employee_replay_since_2025 <= 0; compare nvidia_employee_since_2025 > 0 with <= 0 for consensus_critical_hostile > 0; ci_low with Woolf 95% interval from cells (12, 42, 29, 235)	ratio2
+b10-n041	B10	4.89	4.894550632887766	member_table.tsv	Nvidia employee gifts, no Anthropic employee gifts: Subset anthropic_employee_replay_since_2025 <= 0; compare nvidia_employee_since_2025 > 0 with <= 0 for consensus_critical_hostile > 0; ci_high with Woolf 95% interval from cells (12, 42, 29, 235)	ratio2
+b10-n042	B10	95%	0.95	results_mirror.tsv	analysis='odds ratio' and coding='consensus' and variant='full recorded window' and stratum='all' and exposure='anthropic_employee_replay_since_2025_any' and outcome='any_about' → Confidence level named in method	percent0
+b10-n043	B10	4.10	4.101745423584504	member_table.tsv	Anthropic employee gifts, no Nvidia employee gifts: Subset nvidia_employee_since_2025 <= 0; compare anthropic_employee_replay_since_2025 > 0 with <= 0 for consensus_critical_hostile > 0; odds_ratio with Woolf 95% interval from cells (41, 81, 29, 235)	ratio2
+b10-n044	B10	2.39	2.3939886499299585	member_table.tsv	Anthropic employee gifts, no Nvidia employee gifts: Subset nvidia_employee_since_2025 <= 0; compare anthropic_employee_replay_since_2025 > 0 with <= 0 for consensus_critical_hostile > 0; ci_low with Woolf 95% interval from cells (41, 81, 29, 235)	ratio2
+b10-n045	B10	7.03	7.027734037247273	member_table.tsv	Anthropic employee gifts, no Nvidia employee gifts: Subset nvidia_employee_since_2025 <= 0; compare anthropic_employee_replay_since_2025 > 0 with <= 0 for consensus_critical_hostile > 0; ci_high with Woolf 95% interval from cells (41, 81, 29, 235)	ratio2
+b10-n046	B10	0.36	0.3591597690138127	results_controls_models.tsv	window='w1' and coding='consensus' and outcome='any_critical_hostile' and model='employee_indicators_adjusted' and term='nvidia_any' → odds_ratio	ratio2
+b10-n047	B10	0.19	0.18543212659750194	results_controls_models.tsv	window='w1' and coding='consensus' and outcome='any_critical_hostile' and model='employee_indicators_adjusted' and term='nvidia_any' → ci_low	ratio2
+b10-n048	B10	0.70	0.6956493572338348	results_controls_models.tsv	window='w1' and coding='consensus' and outcome='any_critical_hostile' and model='employee_indicators_adjusted' and term='nvidia_any' → ci_high	ratio2
+b10-n049	B10	B11	B11	Card design	View identifier for the adjusted comparison	id
+b10-n050	B10	Oct. 27	2026-10-27	CLI	--window-start	short_date
+b10-n051	B10	Nov. 26, 2026	2026-11-26	CLI	--window-end	date
+b10-n052	B10	533	533	member_table.tsv	Count rows in the selected analysis member table	integer
+b10-n053	B10	Oct. 27	2026-10-27	CLI	--window-start	short_date
+b10-n054	B10	Nov. 26, 2026	2026-11-26	CLI	--window-end	date
+b10-n055	B10	B10	B10	Card design	Fixed view id B10	id
+b10-n056	B10	92.0%	0.9198998748	agreement.tsv	field='critical_hostile' and population='all selected posts' → raw_agreement	percent1
+b10-n057	B10	799	799	agreement.tsv	field='critical_hostile' and population='all selected posts' → n	integer
+b10-n058	B10	Dec. 4, 2026	2026-12-04	TZ=America/Chicago date +%F	Builder calendar date in America/Chicago	date
+b11-n001	B11	0.25	0.25	chart scale	Power-of-two tick on shared logarithmic odds-ratio scale	axis
+b11-n002	B11	0.5	0.5	chart scale	Power-of-two tick on shared logarithmic odds-ratio scale	axis
+b11-n003	B11	1	1	chart scale	Power-of-two tick on shared logarithmic odds-ratio scale	axis
+b11-n004	B11	2	2	chart scale	Power-of-two tick on shared logarithmic odds-ratio scale	axis
+b11-n005	B11	4	4	chart scale	Power-of-two tick on shared logarithmic odds-ratio scale	axis
+b11-n006	B11	95%	0.95	figure method	Nominal Wald confidence level for the adjusted model	percent0
+b11-n007	B11	2.26	2.260428510695651	results_controls_models.tsv	window='w1' and coding='consensus' and outcome='any_about' and model='employee_indicators_adjusted' and term='anthropic_any' → odds_ratio	ratio2
+b11-n008	B11	1.34	1.337251870439406	results_controls_models.tsv	window='w1' and coding='consensus' and outcome='any_about' and model='employee_indicators_adjusted' and term='anthropic_any' → ci_low	ratio2
+b11-n009	B11	3.82	3.8209234661880274	results_controls_models.tsv	window='w1' and coding='consensus' and outcome='any_about' and model='employee_indicators_adjusted' and term='anthropic_any' → ci_high	ratio2
+b11-n010	B11	2.76	2.7572519083969467	results_controls_or.tsv	window='w1' and coding='consensus' and outcome='any_about' and exposure='anthropic_employee_replay_since_2025_any' and direction='positive net dollars since Jan. 1, 2025' → odds_ratio	ratio2
+b11-n011	B11	1.86	1.8623610811019258	results_controls_or.tsv	window='w1' and coding='consensus' and outcome='any_about' and exposure='anthropic_employee_replay_since_2025_any' and direction='positive net dollars since Jan. 1, 2025' → ci_low	ratio2
+b11-n012	B11	4.08	4.082150429099592	results_controls_or.tsv	window='w1' and coding='consensus' and outcome='any_about' and exposure='anthropic_employee_replay_since_2025_any' and direction='positive net dollars since Jan. 1, 2025' → ci_high	ratio2
+b11-n013	B11	0.50	0.4982943079805829	results_controls_models.tsv	window='w1' and coding='consensus' and outcome='any_about' and model='employee_indicators_adjusted' and term='nvidia_any' → odds_ratio	ratio2
+b11-n014	B11	0.28	0.2784794155852065	results_controls_models.tsv	window='w1' and coding='consensus' and outcome='any_about' and model='employee_indicators_adjusted' and term='nvidia_any' → ci_low	ratio2
+b11-n015	B11	0.89	0.8916178484649123	results_controls_models.tsv	window='w1' and coding='consensus' and outcome='any_about' and model='employee_indicators_adjusted' and term='nvidia_any' → ci_high	ratio2
+b11-n016	B11	1.53	1.5315789473684212	results_controls_or.tsv	window='w1' and coding='consensus' and outcome='any_about' and exposure='nvidia_employee_since_2025_any' and direction='positive net dollars since Jan. 1, 2025' → odds_ratio	ratio2
+b11-n017	B11	1.01	1.0125745333234182	results_controls_or.tsv	window='w1' and coding='consensus' and outcome='any_about' and exposure='nvidia_employee_since_2025_any' and direction='positive net dollars since Jan. 1, 2025' → ci_low	ratio2
+b11-n018	B11	2.32	2.316603859592555	results_controls_or.tsv	window='w1' and coding='consensus' and outcome='any_about' and exposure='nvidia_employee_since_2025_any' and direction='positive net dollars since Jan. 1, 2025' → ci_high	ratio2
+b11-n019	B11	11	11	employer_patterns.tsv	Count distinct employers in the Other technology group	integer
+b11-n020	B11	0.76	0.7598330876912335	results_controls_models.tsv	window='w1' and coding='consensus' and outcome='any_about' and model='employee_indicators_adjusted' and term='tech_other_any' → odds_ratio	ratio2
+b11-n021	B11	0.34	0.344381090501425	results_controls_models.tsv	window='w1' and coding='consensus' and outcome='any_about' and model='employee_indicators_adjusted' and term='tech_other_any' → ci_low	ratio2
+b11-n022	B11	1.68	1.676475094232866	results_controls_models.tsv	window='w1' and coding='consensus' and outcome='any_about' and model='employee_indicators_adjusted' and term='tech_other_any' → ci_high	ratio2
+b11-n023	B11	2.64	2.6355492692126354	results_controls_or.tsv	window='w1' and coding='consensus' and outcome='any_about' and exposure='tech_other' and direction='positive net dollars since Jan. 1, 2025' → odds_ratio	ratio2
+b11-n024	B11	1.44	1.4448724691622972	results_controls_or.tsv	window='w1' and coding='consensus' and outcome='any_about' and exposure='tech_other' and direction='positive net dollars since Jan. 1, 2025' → ci_low	ratio2
+b11-n025	B11	4.81	4.807427713308464	results_controls_or.tsv	window='w1' and coding='consensus' and outcome='any_about' and exposure='tech_other' and direction='positive net dollars since Jan. 1, 2025' → ci_high	ratio2
+b11-n026	B11	8	8	employer_patterns.tsv	Count distinct employers in the Non-technology group	integer
+b11-n027	B11	1.10	1.102490895881087	results_controls_models.tsv	window='w1' and coding='consensus' and outcome='any_about' and model='employee_indicators_adjusted' and term='non_tech_any' → odds_ratio	ratio2
+b11-n028	B11	0.45	0.44581022916826896	results_controls_models.tsv	window='w1' and coding='consensus' and outcome='any_about' and model='employee_indicators_adjusted' and term='non_tech_any' → ci_low	ratio2
+b11-n029	B11	2.73	2.726465424017676	results_controls_models.tsv	window='w1' and coding='consensus' and outcome='any_about' and model='employee_indicators_adjusted' and term='non_tech_any' → ci_high	ratio2
+b11-n030	B11	2.75	2.7462001720676805	results_controls_or.tsv	window='w1' and coding='consensus' and outcome='any_about' and exposure='non_tech' and direction='positive net dollars since Jan. 1, 2025' → odds_ratio	ratio2
+b11-n031	B11	1.41	1.410862690140729	results_controls_or.tsv	window='w1' and coding='consensus' and outcome='any_about' and exposure='non_tech' and direction='positive net dollars since Jan. 1, 2025' → ci_low	ratio2
+b11-n032	B11	5.35	5.345392884627422	results_controls_or.tsv	window='w1' and coding='consensus' and outcome='any_about' and exposure='non_tech' and direction='positive net dollars since Jan. 1, 2025' → ci_high	ratio2
+b11-n033	B11	2.02	2.0178114992549143	results_controls_models.tsv	window='w1' and coding='consensus' and outcome='any_critical_hostile' and model='employee_indicators_adjusted' and term='anthropic_any' → odds_ratio	ratio2
+b11-n034	B11	1.13	1.1312450945757424	results_controls_models.tsv	window='w1' and coding='consensus' and outcome='any_critical_hostile' and model='employee_indicators_adjusted' and term='anthropic_any' → ci_low	ratio2
+b11-n035	B11	3.60	3.5991875377389793	results_controls_models.tsv	window='w1' and coding='consensus' and outcome='any_critical_hostile' and model='employee_indicators_adjusted' and term='anthropic_any' → ci_high	ratio2
+b11-n036	B11	2.50	2.4958831753922635	results_controls_or.tsv	window='w1' and coding='consensus' and outcome='any_critical_hostile' and exposure='anthropic_employee_replay_since_2025_any' and direction='positive net dollars since Jan. 1, 2025' → odds_ratio	ratio2
+b11-n037	B11	1.60	1.598996549428235	results_controls_or.tsv	window='w1' and coding='consensus' and outcome='any_critical_hostile' and exposure='anthropic_employee_replay_since_2025_any' and direction='positive net dollars since Jan. 1, 2025' → ci_low	ratio2
+b11-n038	B11	3.90	3.895838816809	results_controls_or.tsv	window='w1' and coding='consensus' and outcome='any_critical_hostile' and exposure='anthropic_employee_replay_since_2025_any' and direction='positive net dollars since Jan. 1, 2025' → ci_high	ratio2
+b11-n039	B11	0.36	0.3591597690138127	results_controls_models.tsv	window='w1' and coding='consensus' and outcome='any_critical_hostile' and model='employee_indicators_adjusted' and term='nvidia_any' → odds_ratio	ratio2
+b11-n040	B11	0.19	0.18543212659750194	results_controls_models.tsv	window='w1' and coding='consensus' and outcome='any_critical_hostile' and model='employee_indicators_adjusted' and term='nvidia_any' → ci_low	ratio2
+b11-n041	B11	0.70	0.6956493572338348	results_controls_models.tsv	window='w1' and coding='consensus' and outcome='any_critical_hostile' and model='employee_indicators_adjusted' and term='nvidia_any' → ci_high	ratio2
+b11-n042	B11	1.11	1.1094430992736077	results_controls_or.tsv	window='w1' and coding='consensus' and outcome='any_critical_hostile' and exposure='nvidia_employee_since_2025_any' and direction='positive net dollars since Jan. 1, 2025' → odds_ratio	ratio2
+b11-n043	B11	0.69	0.6853257785845669	results_controls_or.tsv	window='w1' and coding='consensus' and outcome='any_critical_hostile' and exposure='nvidia_employee_since_2025_any' and direction='positive net dollars since Jan. 1, 2025' → ci_low	ratio2
+b11-n044	B11	1.80	1.7960275667259813	results_controls_or.tsv	window='w1' and coding='consensus' and outcome='any_critical_hostile' and exposure='nvidia_employee_since_2025_any' and direction='positive net dollars since Jan. 1, 2025' → ci_high	ratio2
+b11-n045	B11	11	11	employer_patterns.tsv	Count distinct employers in the Other technology group	integer
+b11-n046	B11	0.68	0.6794178738839515	results_controls_models.tsv	window='w1' and coding='consensus' and outcome='any_critical_hostile' and model='employee_indicators_adjusted' and term='tech_other_any' → odds_ratio	ratio2
+b11-n047	B11	0.29	0.2852960865211616	results_controls_models.tsv	window='w1' and coding='consensus' and outcome='any_critical_hostile' and model='employee_indicators_adjusted' and term='tech_other_any' → ci_low	ratio2
+b11-n048	B11	1.62	1.6179985256080598	results_controls_models.tsv	window='w1' and coding='consensus' and outcome='any_critical_hostile' and model='employee_indicators_adjusted' and term='tech_other_any' → ci_high	ratio2
+b11-n049	B11	2.06	2.063768115942029	results_controls_or.tsv	window='w1' and coding='consensus' and outcome='any_critical_hostile' and exposure='tech_other' and direction='positive net dollars since Jan. 1, 2025' → odds_ratio	ratio2
+b11-n050	B11	1.06	1.0574106107367616	results_controls_or.tsv	window='w1' and coding='consensus' and outcome='any_critical_hostile' and exposure='tech_other' and direction='positive net dollars since Jan. 1, 2025' → ci_low	ratio2
+b11-n051	B11	4.03	4.027894928547496	results_controls_or.tsv	window='w1' and coding='consensus' and outcome='any_critical_hostile' and exposure='tech_other' and direction='positive net dollars since Jan. 1, 2025' → ci_high	ratio2
+b11-n052	B11	8	8	employer_patterns.tsv	Count distinct employers in the Non-technology group	integer
+b11-n053	B11	0.92	0.920684672667169	results_controls_models.tsv	window='w1' and coding='consensus' and outcome='any_critical_hostile' and model='employee_indicators_adjusted' and term='non_tech_any' → odds_ratio	ratio2
+b11-n054	B11	0.35	0.3472776983522839	results_controls_models.tsv	window='w1' and coding='consensus' and outcome='any_critical_hostile' and model='employee_indicators_adjusted' and term='non_tech_any' → ci_low	ratio2
+b11-n055	B11	2.44	2.440871586359031	results_controls_models.tsv	window='w1' and coding='consensus' and outcome='any_critical_hostile' and model='employee_indicators_adjusted' and term='non_tech_any' → ci_high	ratio2
+b11-n056	B11	2.06	2.0555555555555554	results_controls_or.tsv	window='w1' and coding='consensus' and outcome='any_critical_hostile' and exposure='non_tech' and direction='positive net dollars since Jan. 1, 2025' → odds_ratio	ratio2
+b11-n057	B11	0.99	0.9911379485732693	results_controls_or.tsv	window='w1' and coding='consensus' and outcome='any_critical_hostile' and exposure='non_tech' and direction='positive net dollars since Jan. 1, 2025' → ci_low	ratio2
+b11-n058	B11	4.26	4.263088350171222	results_controls_or.tsv	window='w1' and coding='consensus' and outcome='any_critical_hostile' and exposure='non_tech' and direction='positive net dollars since Jan. 1, 2025' → ci_high	ratio2
+b11-n059	B11	0.36	0.3591597690138127	results_controls_models.tsv	window='w1' and coding='consensus' and outcome='any_critical_hostile' and model='employee_indicators_adjusted' and term='nvidia_any' → odds_ratio	ratio2
+b11-n060	B11	0.19	0.18543212659750194	results_controls_models.tsv	window='w1' and coding='consensus' and outcome='any_critical_hostile' and model='employee_indicators_adjusted' and term='nvidia_any' → ci_low	ratio2
+b11-n061	B11	0.70	0.6956493572338348	results_controls_models.tsv	window='w1' and coding='consensus' and outcome='any_critical_hostile' and model='employee_indicators_adjusted' and term='nvidia_any' → ci_high	ratio2
+b11-n062	B11	1.03	1.0329378983249946	results_controls_models.tsv	window='w1' and coding='consensus' and outcome='any_critical_hostile' and model='employee_indicators_adjusted' and term='fundraising_log_dollars' → odds_ratio	ratio2
+b11-n063	B11	0.82	0.819631407769965	results_controls_models.tsv	window='w1' and coding='consensus' and outcome='any_critical_hostile' and model='employee_indicators_adjusted' and term='fundraising_log_dollars' → ci_low	ratio2
+b11-n064	B11	1.30	1.3017567307468365	results_controls_models.tsv	window='w1' and coding='consensus' and outcome='any_critical_hostile' and model='employee_indicators_adjusted' and term='fundraising_log_dollars' → ci_high	ratio2
+b11-n065	B11	10	10	results_controls_models.tsv	window='w1' and coding='consensus' and outcome='any_critical_hostile' and model='employee_indicators_adjusted' and term='anthropic_any' → cutoff in sparsity_note	integer
+b11-n066	B11	Oct. 27	2026-10-27	CLI	--window-start	short_date
+b11-n067	B11	Nov. 26, 2026	2026-11-26	CLI	--window-end	date
+b11-n068	B11	533	533	member_table.tsv	Count rows in the selected analysis member table	integer
+b11-n069	B11	Oct. 27	2026-10-27	CLI	--window-start	short_date
+b11-n070	B11	Nov. 26, 2026	2026-11-26	CLI	--window-end	date
+b11-n071	B11	B11	B11	Card design	Fixed view id B11	id
+b11-n072	B11	92.0%	0.9198998748	agreement.tsv	field='critical_hostile' and population='all selected posts' → raw_agreement	percent1
+b11-n073	B11	799	799	agreement.tsv	field='critical_hostile' and population='all selected posts' → n	integer
+b11-n074	B11	Dec. 4, 2026	2026-12-04	TZ=America/Chicago date +%F	Builder calendar date in America/Chicago	date
+d1-n001	D1	twice	2.060238168883390040210330962	member_table.tsv	with gifts divided by no gifts: Divide the proportion posting on the subject among members with gifts by that among members with no gifts	twice
+d1-n002	D1	95%	0.95	figure method	method: Nominal confidence level for the Woolf interval	percent0
+d1-n003	D1	0%	0	chart scale	chart scale: Share axis tick at 0 used as an axis reference	percent0
+d1-n004	D1	25%	0.25	chart scale	chart scale: Share axis tick at 0.25 used as an axis reference	percent0
+d1-n005	D1	50%	0.5	chart scale	chart scale: Share axis tick at 0.5 used as an axis reference	percent0
+d1-n006	D1	75%	0.75	chart scale	chart scale: Share axis tick at 0.75 used as an axis reference	percent0
+d1-n007	D1	100%	1	chart scale	chart scale: Share axis tick at 1 used as an axis reference	percent0
+d1-n008	D1	39.2%	0.3915094339622641509433962264	member_table.tsv	With gifts: Select members with positive anthropic_employee_all. Divide members where consensus_about is at least one by all members in group	percent1
+d1-n009	D1	83	83	member_table.tsv	With gifts: Select members with positive anthropic_employee_all. Count members where consensus_about is at least one	integer
+d1-n010	D1	212	212	member_table.tsv	With gifts: Select members with positive anthropic_employee_all. Count all members in group	integer
+d1-n011	D1	19.0%	0.1900311526479750778816199377	member_table.tsv	No gifts: Select members with nonpositive anthropic_employee_all. Divide members where consensus_about is at least one by all members in group	percent1
+d1-n012	D1	61	61	member_table.tsv	No gifts: Select members with nonpositive anthropic_employee_all. Count members where consensus_about is at least one	integer
+d1-n013	D1	321	321	member_table.tsv	No gifts: Select members with nonpositive anthropic_employee_all. Count all members in group	integer
+d1-n014	D1	1	1	chart scale	chart scale: No difference in odds used as an axis reference	axis
+d1-n015	D1	2.74	2.7424069132037108	member_table.tsv	Posted on the subject at all: In the displayed population, form four counts by gift status and whether the member posted the outcome. Multiply the with-gifts case and no-gifts noncase counts and divide by the product of the other two counts. Add a half to all cells if a cell is zero and both margins vary.	ratio2
+d1-n016	D1	1.85	1.8527083877114472	member_table.tsv	Posted on the subject at all: In the displayed population, form four counts by gift status and whether the member posted the outcome. Multiply the with-gifts case and no-gifts noncase counts and divide by the product of the other two counts. Add a half to all cells if a cell is zero and both margins vary. Take the lower Woolf limit on the log-odds scale and exponentiate.	ratio2
+d1-n017	D1	4.06	4.059352096353138	member_table.tsv	Posted on the subject at all: In the displayed population, form four counts by gift status and whether the member posted the outcome. Multiply the with-gifts case and no-gifts noncase counts and divide by the product of the other two counts. Add a half to all cells if a cell is zero and both margins vary. Take the upper Woolf limit on the log-odds scale and exponentiate.	ratio2
+d1-n018	D1	0.001	5.026263596018388e-07	member_table.tsv	Posted on the subject at all: With fixed margins from the displayed groups, add hypergeometric probabilities no greater than the probability of the observed four cells.	pvalue
+d1-n019	D1	69.9%	0.6987951807228915662650602410	member_table.tsv	With gifts: Select members with positive anthropic_employee_all. Divide members where consensus_critical_hostile is at least one by members with consensus_about at least one	percent1
+d1-n020	D1	58	58	member_table.tsv	With gifts: Select members with positive anthropic_employee_all. Count members where consensus_critical_hostile is at least one	integer
+d1-n021	D1	83	83	member_table.tsv	With gifts: Select members with positive anthropic_employee_all. Count members with consensus_about at least one	integer
+d1-n022	D1	67.2%	0.6721311475409836065573770492	member_table.tsv	No gifts: Select members with nonpositive anthropic_employee_all. Divide members where consensus_critical_hostile is at least one by members with consensus_about at least one	percent1
+d1-n023	D1	41	41	member_table.tsv	No gifts: Select members with nonpositive anthropic_employee_all. Count members where consensus_critical_hostile is at least one	integer
+d1-n024	D1	61	61	member_table.tsv	No gifts: Select members with nonpositive anthropic_employee_all. Count members with consensus_about at least one	integer
+d1-n025	D1	1	1	chart scale	chart scale: No difference in odds used as an axis reference	axis
+d1-n026	D1	1.13	1.1317073170731706	member_table.tsv	Among those who posted, posted criticism: In the displayed population, form four counts by gift status and whether the member posted the outcome. Multiply the with-gifts case and no-gifts noncase counts and divide by the product of the other two counts. Add a half to all cells if a cell is zero and both margins vary.	ratio2
+d1-n027	D1	0.56	0.5557878821323596	member_table.tsv	Among those who posted, posted criticism: In the displayed population, form four counts by gift status and whether the member posted the outcome. Multiply the with-gifts case and no-gifts noncase counts and divide by the product of the other two counts. Add a half to all cells if a cell is zero and both margins vary. Take the lower Woolf limit on the log-odds scale and exponentiate.	ratio2
+d1-n028	D1	2.30	2.304406937774767	member_table.tsv	Among those who posted, posted criticism: In the displayed population, form four counts by gift status and whether the member posted the outcome. Multiply the with-gifts case and no-gifts noncase counts and divide by the product of the other two counts. Add a half to all cells if a cell is zero and both margins vary. Take the upper Woolf limit on the log-odds scale and exponentiate.	ratio2
+d1-n029	D1	0.856	0.8557972794320052	member_table.tsv	Among those who posted, posted criticism: With fixed margins from the displayed groups, add hypergeometric probabilities no greater than the probability of the observed four cells.	pvalue
+d1-n030	D1	39.2%	0.3915094339622641509433962264	member_table.tsv	With gifts: Select members with positive anthropic_employee_all. Divide members where consensus_about is at least one by all members in group	percent1
+d1-n031	D1	69.9%	0.6987951807228915662650602410	member_table.tsv	With gifts: Select members with positive anthropic_employee_all. Divide members where consensus_critical_hostile is at least one by members with consensus_about at least one	percent1
+d1-n032	D1	27%	0.2735849056603773584905660377	member_table.tsv	With gifts: Select members with positive anthropic_employee_all. Multiply the share posting on the subject by the share posting criticism among those who posted	percent0
+d1-n033	D1	58	58	member_table.tsv	With gifts: Select members with positive anthropic_employee_all. Count members where consensus_critical_hostile is at least one	integer
+d1-n034	D1	212	212	member_table.tsv	With gifts: Select members with positive anthropic_employee_all. Count all members in group	integer
+d1-n035	D1	19.0%	0.1900311526479750778816199377	member_table.tsv	No gifts: Select members with nonpositive anthropic_employee_all. Divide members where consensus_about is at least one by all members in group	percent1
+d1-n036	D1	67.2%	0.6721311475409836065573770492	member_table.tsv	No gifts: Select members with nonpositive anthropic_employee_all. Divide members where consensus_critical_hostile is at least one by members with consensus_about at least one	percent1
+d1-n037	D1	13%	0.1277258566978193146417445483	member_table.tsv	No gifts: Select members with nonpositive anthropic_employee_all. Multiply the share posting on the subject by the share posting criticism among those who posted	percent0
+d1-n038	D1	41	41	member_table.tsv	No gifts: Select members with nonpositive anthropic_employee_all. Count members where consensus_critical_hostile is at least one	integer
+d1-n039	D1	321	321	member_table.tsv	No gifts: Select members with nonpositive anthropic_employee_all. Count all members in group	integer
+d1-n040	D1	70%	0.6987951807228915662650602410	member_table.tsv	With gifts: Select members with positive anthropic_employee_all. Divide members where consensus_critical_hostile is at least one by members with consensus_about at least one	percent0
+d1-n041	D1	67%	0.6721311475409836065573770492	member_table.tsv	No gifts: Select members with nonpositive anthropic_employee_all. Divide members where consensus_critical_hostile is at least one by members with consensus_about at least one	percent0
+d1-n042	D1	1	1	chart scale	chart scale: No difference in odds used as an axis reference	axis
+d1-n043	D1	B11	B11	Card design	View identifier for the adjusted comparison	id
+d1-n044	D1	2.26	2.260428510695651	results_controls_models.tsv	window='w1' and coding='consensus' and outcome='any_about' and model='employee_indicators_adjusted' and term='anthropic_any' → odds_ratio	ratio2
+d1-n045	D1	1.34	1.337251870439406	results_controls_models.tsv	window='w1' and coding='consensus' and outcome='any_about' and model='employee_indicators_adjusted' and term='anthropic_any' → ci_low	ratio2
+d1-n046	D1	3.82	3.8209234661880274	results_controls_models.tsv	window='w1' and coding='consensus' and outcome='any_about' and model='employee_indicators_adjusted' and term='anthropic_any' → ci_high	ratio2
+d1-n047	D1	Oct. 27	2026-10-27	CLI	--window-start	short_date
+d1-n048	D1	Nov. 26, 2026	2026-11-26	CLI	--window-end	date
+d1-n049	D1	533	533	member_table.tsv	Count rows in the selected analysis member table	integer
+d1-n050	D1	Oct. 27	2026-10-27	CLI	--window-start	short_date
+d1-n051	D1	Nov. 26, 2026	2026-11-26	CLI	--window-end	date
+d1-n052	D1	D1	D1	Card design	Fixed view id D1	id
+d1-n053	D1	92.0%	0.9198998748	agreement.tsv	field='critical_hostile' and population='all selected posts' → raw_agreement	percent1
+d1-n054	D1	799	799	agreement.tsv	field='critical_hostile' and population='all selected posts' → n	integer
+d1-n055	D1	Dec. 4, 2026	2026-12-04	TZ=America/Chicago date +%F	Builder calendar date in America/Chicago	date
+d2-n001	D2	50%	0.5	member_table.tsv	tier 3: Select members where employee gifts at or above the higher cutoff (results_dose.tsv definitions). Divide members where consensus_about is at least one by all members in group	percent0
+d2-n002	D2	19%	0.1900311526479750778816199377	member_table.tsv	tier 0: Select members where employee gifts equal zero (results_dose.tsv definitions). Divide members where consensus_about is at least one by all members in group	percent0
+d2-n003	D2	$50,000	50000	results_dose.tsv	coding='consensus' and variant='full recorded window' and tier='3' → lower bound in definition: Read the dollar threshold in the frozen gift-tier definition	dollar
+d2-n004	D2	0%	0.0	chart scale	chart scale: Share axis tick at 0.0 used as an axis reference	percent0
+d2-n005	D2	20%	0.2	chart scale	chart scale: Share axis tick at 0.2 used as an axis reference	percent0
+d2-n006	D2	40%	0.4	chart scale	chart scale: Share axis tick at 0.4 used as an axis reference	percent0
+d2-n007	D2	60%	0.6	chart scale	chart scale: Share axis tick at 0.6 used as an axis reference	percent0
+d2-n008	D2	80%	0.8	chart scale	chart scale: Share axis tick at 0.8 used as an axis reference	percent0
+d2-n009	D2	19.0%	0.1900311526479750778816199377	member_table.tsv	tier 0: Select members where employee gifts equal zero (results_dose.tsv definitions). Divide members where consensus_about is at least one by all members in group	percent1
+d2-n010	D2	61	61	member_table.tsv	tier 0: Select members where employee gifts equal zero (results_dose.tsv definitions). Count members where consensus_about is at least one	integer
+d2-n011	D2	321	321	member_table.tsv	tier 0: Select members where employee gifts equal zero (results_dose.tsv definitions). Count all members in group	integer
+d2-n012	D2	$0	0	results_dose.tsv	coding='consensus' and variant='full recorded window' and tier='0' → zero tier in definition: Read the dollar threshold in the frozen gift-tier definition	dollar
+d2-n013	D2	15.1%	0.1508758132591980155301133035	member_table.tsv	tier 0: Select members where employee gifts equal zero (results_dose.tsv definitions). Lower Wilson 95% binomial confidence limit for the member share	percent1
+d2-n014	D2	23.7%	0.2365176533184657965127552433	member_table.tsv	tier 0: Select members where employee gifts equal zero (results_dose.tsv definitions). Upper Wilson 95% binomial confidence limit for the member share	percent1
+d2-n015	D2	27.8%	0.2777777777777777777777777778	member_table.tsv	tier 1: Select members where employee gifts above zero and below the lower cutoff (results_dose.tsv definitions). Divide members where consensus_about is at least one by all members in group	percent1
+d2-n016	D2	20	20	member_table.tsv	tier 1: Select members where employee gifts above zero and below the lower cutoff (results_dose.tsv definitions). Count members where consensus_about is at least one	integer
+d2-n017	D2	72	72	member_table.tsv	tier 1: Select members where employee gifts above zero and below the lower cutoff (results_dose.tsv definitions). Count all members in group	integer
+d2-n018	D2	$0	0	results_dose.tsv	coding='consensus' and variant='full recorded window' and tier='0' → zero tier in definition: Read the dollar threshold in the frozen gift-tier definition	dollar
+d2-n019	D2	$10,000	10000	results_dose.tsv	coding='consensus' and variant='full recorded window' and tier='1' → upper bound in definition: Read the dollar threshold in the frozen gift-tier definition	dollar
+d2-n020	D2	18.8%	0.1876028585682936961278092356	member_table.tsv	tier 1: Select members where employee gifts above zero and below the lower cutoff (results_dose.tsv definitions). Lower Wilson 95% binomial confidence limit for the member share	percent1
+d2-n021	D2	39.0%	0.3904643292523542154028709914	member_table.tsv	tier 1: Select members where employee gifts above zero and below the lower cutoff (results_dose.tsv definitions). Upper Wilson 95% binomial confidence limit for the member share	percent1
+d2-n022	D2	42.4%	0.4239130434782608695652173913	member_table.tsv	tier 2: Select members where employee gifts from the lower cutoff up to the higher cutoff (results_dose.tsv definitions). Divide members where consensus_about is at least one by all members in group	percent1
+d2-n023	D2	39	39	member_table.tsv	tier 2: Select members where employee gifts from the lower cutoff up to the higher cutoff (results_dose.tsv definitions). Count members where consensus_about is at least one	integer
+d2-n024	D2	92	92	member_table.tsv	tier 2: Select members where employee gifts from the lower cutoff up to the higher cutoff (results_dose.tsv definitions). Count all members in group	integer
+d2-n025	D2	$10,000	10000	results_dose.tsv	coding='consensus' and variant='full recorded window' and tier='1' → upper bound in definition: Read the dollar threshold in the frozen gift-tier definition	dollar
+d2-n026	D2	$50,000	50000	results_dose.tsv	coding='consensus' and variant='full recorded window' and tier='3' → lower bound in definition: Read the dollar threshold in the frozen gift-tier definition	dollar
+d2-n027	D2	32.8%	0.3279798490407483796743097507	member_table.tsv	tier 2: Select members where employee gifts from the lower cutoff up to the higher cutoff (results_dose.tsv definitions). Lower Wilson 95% binomial confidence limit for the member share	percent1
+d2-n028	D2	52.6%	0.5259455797635853607129446423	member_table.tsv	tier 2: Select members where employee gifts from the lower cutoff up to the higher cutoff (results_dose.tsv definitions). Upper Wilson 95% binomial confidence limit for the member share	percent1
+d2-n029	D2	50.0%	0.5	member_table.tsv	tier 3: Select members where employee gifts at or above the higher cutoff (results_dose.tsv definitions). Divide members where consensus_about is at least one by all members in group	percent1
+d2-n030	D2	24	24	member_table.tsv	tier 3: Select members where employee gifts at or above the higher cutoff (results_dose.tsv definitions). Count members where consensus_about is at least one	integer
+d2-n031	D2	48	48	member_table.tsv	tier 3: Select members where employee gifts at or above the higher cutoff (results_dose.tsv definitions). Count all members in group	integer
+d2-n032	D2	$50,000	50000	results_dose.tsv	coding='consensus' and variant='full recorded window' and tier='3' → lower bound in definition: Read the dollar threshold in the frozen gift-tier definition	dollar
+d2-n033	D2	36.4%	0.3638933050267938772195383114	member_table.tsv	tier 3: Select members where employee gifts at or above the higher cutoff (results_dose.tsv definitions). Lower Wilson 95% binomial confidence limit for the member share	percent1
+d2-n034	D2	63.6%	0.6361066949732061227804616886	member_table.tsv	tier 3: Select members where employee gifts at or above the higher cutoff (results_dose.tsv definitions). Upper Wilson 95% binomial confidence limit for the member share	percent1
+d2-n035	D2	95%	0.95	figure method	method: Nominal confidence level for the Wilson interval	percent0
+d2-n036	D2	5.8	5.827132740521861	member_table.tsv	four gift tiers: Score the four ordered gift tiers from zero to three. Subtract the member-weighted mean score from each tier score. Sum cases times centered scores and divide by the fixed-margin standard deviation of that sum.	ratio1
+d2-n037	D2	0.001	5.638776121588269e-09	member_table.tsv	four gift tiers: Score the four ordered gift tiers from zero to three. Subtract the member-weighted mean score from each tier score. Sum cases times centered scores and divide by the fixed-margin standard deviation of that sum. Take the two-sided standard normal tail probability.	pvalue
+d2-n038	D2	B11	B11	Card design	View identifier for the adjusted comparison	id
+d2-n039	D2	2.26	2.260428510695651	results_controls_models.tsv	window='w1' and coding='consensus' and outcome='any_about' and model='employee_indicators_adjusted' and term='anthropic_any' → odds_ratio	ratio2
+d2-n040	D2	1.34	1.337251870439406	results_controls_models.tsv	window='w1' and coding='consensus' and outcome='any_about' and model='employee_indicators_adjusted' and term='anthropic_any' → ci_low	ratio2
+d2-n041	D2	3.82	3.8209234661880274	results_controls_models.tsv	window='w1' and coding='consensus' and outcome='any_about' and model='employee_indicators_adjusted' and term='anthropic_any' → ci_high	ratio2
+d2-n042	D2	Oct. 27	2026-10-27	CLI	--window-start	short_date
+d2-n043	D2	Nov. 26, 2026	2026-11-26	CLI	--window-end	date
+d2-n044	D2	533	533	member_table.tsv	Count rows in the selected analysis member table	integer
+d2-n045	D2	Oct. 27	2026-10-27	CLI	--window-start	short_date
+d2-n046	D2	Nov. 26, 2026	2026-11-26	CLI	--window-end	date
+d2-n047	D2	D2	D2	Card design	Fixed view id D2	id
+d2-n048	D2	92.0%	0.9198998748	agreement.tsv	field='critical_hostile' and population='all selected posts' → raw_agreement	percent1
+d2-n049	D2	799	799	agreement.tsv	field='critical_hostile' and population='all selected posts' → n	integer
+d2-n050	D2	Dec. 4, 2026	2026-12-04	TZ=America/Chicago date +%F	Builder calendar date in America/Chicago	date
+d3-n001	D3	0%	0	chart scale	chart scale: Share axis tick at 0 used as an axis reference	percent0
+d3-n002	D3	25%	0.25	chart scale	chart scale: Share axis tick at 0.25 used as an axis reference	percent0
+d3-n003	D3	50%	0.5	chart scale	chart scale: Share axis tick at 0.5 used as an axis reference	percent0
+d3-n004	D3	75%	0.75	chart scale	chart scale: Share axis tick at 0.75 used as an axis reference	percent0
+d3-n005	D3	100%	1	chart scale	chart scale: Share axis tick at 1 used as an axis reference	percent0
+d3-n006	D3	$0	0	results_dose.tsv	coding='consensus' and variant='full recorded window' and tier='0' → zero tier in definition: Read the dollar threshold in the frozen gift-tier definition	dollar
+d3-n007	D3	$0	0	results_dose.tsv	coding='consensus' and variant='full recorded window' and tier='0' → zero tier in definition: Read the dollar threshold in the frozen gift-tier definition	dollar
+d3-n008	D3	$10,000	10000	results_dose.tsv	coding='consensus' and variant='full recorded window' and tier='1' → upper bound in definition: Read the dollar threshold in the frozen gift-tier definition	dollar
+d3-n009	D3	$10,000	10000	results_dose.tsv	coding='consensus' and variant='full recorded window' and tier='1' → upper bound in definition: Read the dollar threshold in the frozen gift-tier definition	dollar
+d3-n010	D3	$50,000	50000	results_dose.tsv	coding='consensus' and variant='full recorded window' and tier='3' → lower bound in definition: Read the dollar threshold in the frozen gift-tier definition	dollar
+d3-n011	D3	$50,000	50000	results_dose.tsv	coding='consensus' and variant='full recorded window' and tier='3' → lower bound in definition: Read the dollar threshold in the frozen gift-tier definition	dollar
+d3-n012	D3	19.0%	0.1900311526479750778816199377	member_table.tsv	tier 0: Select members where employee gifts equal zero (results_dose.tsv definitions). Divide members where consensus_about is at least one by all members in group	percent1
+d3-n013	D3	61	61	member_table.tsv	tier 0: Select members where employee gifts equal zero (results_dose.tsv definitions). Count members where consensus_about is at least one	integer
+d3-n014	D3	321	321	member_table.tsv	tier 0: Select members where employee gifts equal zero (results_dose.tsv definitions). Count all members in group	integer
+d3-n015	D3	27.8%	0.2777777777777777777777777778	member_table.tsv	tier 1: Select members where employee gifts above zero and below the lower cutoff (results_dose.tsv definitions). Divide members where consensus_about is at least one by all members in group	percent1
+d3-n016	D3	20	20	member_table.tsv	tier 1: Select members where employee gifts above zero and below the lower cutoff (results_dose.tsv definitions). Count members where consensus_about is at least one	integer
+d3-n017	D3	72	72	member_table.tsv	tier 1: Select members where employee gifts above zero and below the lower cutoff (results_dose.tsv definitions). Count all members in group	integer
+d3-n018	D3	42.4%	0.4239130434782608695652173913	member_table.tsv	tier 2: Select members where employee gifts from the lower cutoff up to the higher cutoff (results_dose.tsv definitions). Divide members where consensus_about is at least one by all members in group	percent1
+d3-n019	D3	39	39	member_table.tsv	tier 2: Select members where employee gifts from the lower cutoff up to the higher cutoff (results_dose.tsv definitions). Count members where consensus_about is at least one	integer
+d3-n020	D3	92	92	member_table.tsv	tier 2: Select members where employee gifts from the lower cutoff up to the higher cutoff (results_dose.tsv definitions). Count all members in group	integer
+d3-n021	D3	50.0%	0.5	member_table.tsv	tier 3: Select members where employee gifts at or above the higher cutoff (results_dose.tsv definitions). Divide members where consensus_about is at least one by all members in group	percent1
+d3-n022	D3	24	24	member_table.tsv	tier 3: Select members where employee gifts at or above the higher cutoff (results_dose.tsv definitions). Count members where consensus_about is at least one	integer
+d3-n023	D3	48	48	member_table.tsv	tier 3: Select members where employee gifts at or above the higher cutoff (results_dose.tsv definitions). Count all members in group	integer
+d3-n024	D3	67.2%	0.6721311475409836065573770492	member_table.tsv	tier 0: Select members where employee gifts equal zero (results_dose.tsv definitions). Divide members where consensus_critical_hostile is at least one by members with consensus_about at least one	percent1
+d3-n025	D3	41	41	member_table.tsv	tier 0: Select members where employee gifts equal zero (results_dose.tsv definitions). Count members where consensus_critical_hostile is at least one	integer
+d3-n026	D3	61	61	member_table.tsv	tier 0: Select members where employee gifts equal zero (results_dose.tsv definitions). Count members with consensus_about at least one	integer
+d3-n027	D3	75.0%	0.75	member_table.tsv	tier 1: Select members where employee gifts above zero and below the lower cutoff (results_dose.tsv definitions). Divide members where consensus_critical_hostile is at least one by members with consensus_about at least one	percent1
+d3-n028	D3	15	15	member_table.tsv	tier 1: Select members where employee gifts above zero and below the lower cutoff (results_dose.tsv definitions). Count members where consensus_critical_hostile is at least one	integer
+d3-n029	D3	20	20	member_table.tsv	tier 1: Select members where employee gifts above zero and below the lower cutoff (results_dose.tsv definitions). Count members with consensus_about at least one	integer
+d3-n030	D3	64.1%	0.6410256410256410256410256410	member_table.tsv	tier 2: Select members where employee gifts from the lower cutoff up to the higher cutoff (results_dose.tsv definitions). Divide members where consensus_critical_hostile is at least one by members with consensus_about at least one	percent1
+d3-n031	D3	25	25	member_table.tsv	tier 2: Select members where employee gifts from the lower cutoff up to the higher cutoff (results_dose.tsv definitions). Count members where consensus_critical_hostile is at least one	integer
+d3-n032	D3	39	39	member_table.tsv	tier 2: Select members where employee gifts from the lower cutoff up to the higher cutoff (results_dose.tsv definitions). Count members with consensus_about at least one	integer
+d3-n033	D3	75.0%	0.75	member_table.tsv	tier 3: Select members where employee gifts at or above the higher cutoff (results_dose.tsv definitions). Divide members where consensus_critical_hostile is at least one by members with consensus_about at least one	percent1
+d3-n034	D3	18	18	member_table.tsv	tier 3: Select members where employee gifts at or above the higher cutoff (results_dose.tsv definitions). Count members where consensus_critical_hostile is at least one	integer
+d3-n035	D3	24	24	member_table.tsv	tier 3: Select members where employee gifts at or above the higher cutoff (results_dose.tsv definitions). Count members with consensus_about at least one	integer
+d3-n036	D3	95%	0.95	figure method	method: Nominal confidence level for the Wilson interval	percent0
+d3-n037	D3	55%	0.5472180631353663505003709074	member_table.tsv	tier 0: Select members where employee gifts equal zero (results_dose.tsv definitions). Lower Wilson 95% binomial confidence limit for the member share	percent0
+d3-n038	D3	78%	0.7766488020144636622361168246	member_table.tsv	tier 0: Select members where employee gifts equal zero (results_dose.tsv definitions). Upper Wilson 95% binomial confidence limit for the member share	percent0
+d3-n039	D3	53%	0.5312991223812559895451468719	member_table.tsv	tier 1: Select members where employee gifts above zero and below the lower cutoff (results_dose.tsv definitions). Lower Wilson 95% binomial confidence limit for the member share	percent0
+d3-n040	D3	89%	0.8881382985923343331226694235	member_table.tsv	tier 1: Select members where employee gifts above zero and below the lower cutoff (results_dose.tsv definitions). Upper Wilson 95% binomial confidence limit for the member share	percent0
+d3-n041	D3	48%	0.4841814855954854113324706995	member_table.tsv	tier 2: Select members where employee gifts from the lower cutoff up to the higher cutoff (results_dose.tsv definitions). Lower Wilson 95% binomial confidence limit for the member share	percent0
+d3-n042	D3	77%	0.7725791454100713695181898597	member_table.tsv	tier 2: Select members where employee gifts from the lower cutoff up to the higher cutoff (results_dose.tsv definitions). Upper Wilson 95% binomial confidence limit for the member share	percent0
+d3-n043	D3	55%	0.5510055599484599498893972329	member_table.tsv	tier 3: Select members where employee gifts at or above the higher cutoff (results_dose.tsv definitions). Lower Wilson 95% binomial confidence limit for the member share	percent0
+d3-n044	D3	88%	0.8800063377140499577504582737	member_table.tsv	tier 3: Select members where employee gifts at or above the higher cutoff (results_dose.tsv definitions). Upper Wilson 95% binomial confidence limit for the member share	percent0
+d3-n045	D3	Oct. 27	2026-10-27	CLI	--window-start	short_date
+d3-n046	D3	Nov. 26, 2026	2026-11-26	CLI	--window-end	date
+d3-n047	D3	533	533	member_table.tsv	Count rows in the selected analysis member table	integer
+d3-n048	D3	Oct. 27	2026-10-27	CLI	--window-start	short_date
+d3-n049	D3	Nov. 26, 2026	2026-11-26	CLI	--window-end	date
+d3-n050	D3	D3	D3	Card design	Fixed view id D3	id
+d3-n051	D3	92.0%	0.9198998748	agreement.tsv	field='critical_hostile' and population='all selected posts' → raw_agreement	percent1
+d3-n052	D3	799	799	agreement.tsv	field='critical_hostile' and population='all selected posts' → n	integer
+d3-n053	D3	Dec. 4, 2026	2026-12-04	TZ=America/Chicago date +%F	Builder calendar date in America/Chicago	date
+d4-n001	D4	3.3	3.255424528301886792452830189	member_table.tsv	with gifts divided by no gifts: Divide the subject-post rate per member with gifts by the corresponding rate for members with no gifts	ratio1
+d4-n002	D4	100	100	figure method	method: Express the subject-post rate per one hundred members	integer
+d4-n003	D4	$0	0	results_dose.tsv	coding='consensus' and variant='full recorded window' and tier='0' → zero tier in definition: Read the dollar threshold in the frozen gift-tier definition	dollar
+d4-n004	D4	$0	0	results_dose.tsv	coding='consensus' and variant='full recorded window' and tier='0' → zero tier in definition: Read the dollar threshold in the frozen gift-tier definition	dollar
+d4-n005	D4	$10,000	10000	results_dose.tsv	coding='consensus' and variant='full recorded window' and tier='1' → upper bound in definition: Read the dollar threshold in the frozen gift-tier definition	dollar
+d4-n006	D4	$10,000	10000	results_dose.tsv	coding='consensus' and variant='full recorded window' and tier='1' → upper bound in definition: Read the dollar threshold in the frozen gift-tier definition	dollar
+d4-n007	D4	$50,000	50000	results_dose.tsv	coding='consensus' and variant='full recorded window' and tier='3' → lower bound in definition: Read the dollar threshold in the frozen gift-tier definition	dollar
+d4-n008	D4	$50,000	50000	results_dose.tsv	coding='consensus' and variant='full recorded window' and tier='3' → lower bound in definition: Read the dollar threshold in the frozen gift-tier definition	dollar
+d4-n009	D4	0	0	chart scale	chart scale: Panel 1 scale minimum used as an axis reference	axis
+d4-n010	D4	100	100	chart scale	chart scale: Panel 1 scale maximum used as an axis reference	axis
+d4-n011	D4	85.3	85.30660377358490566037735849	member_table.tsv	With gifts: Select members with positive anthropic_employee_all. Sum posts_all and divide by the number of members	ratio1
+d4-n012	D4	76.5	76.50155763239875389408099688	member_table.tsv	No gifts: Select members with nonpositive anthropic_employee_all. Sum posts_all and divide by the number of members	ratio1
+d4-n013	D4	76.5	76.50155763239875389408099688	member_table.tsv	tier 0: Select members where employee gifts equal zero (results_dose.tsv definitions). Sum posts_all and divide by the number of members	ratio1
+d4-n014	D4	88.1	88.11111111111111111111111111	member_table.tsv	tier 1: Select members where employee gifts above zero and below the lower cutoff (results_dose.tsv definitions). Sum posts_all and divide by the number of members	ratio1
+d4-n015	D4	78.6	78.59782608695652173913043478	member_table.tsv	tier 2: Select members where employee gifts from the lower cutoff up to the higher cutoff (results_dose.tsv definitions). Sum posts_all and divide by the number of members	ratio1
+d4-n016	D4	94.0	93.95833333333333333333333333	member_table.tsv	tier 3: Select members where employee gifts at or above the higher cutoff (results_dose.tsv definitions). Sum posts_all and divide by the number of members	ratio1
+d4-n017	D4	0	0	chart scale	chart scale: Panel 2 scale minimum used as an axis reference	axis
+d4-n018	D4	250	250	chart scale	chart scale: Panel 2 scale maximum used as an axis reference	axis
+d4-n019	D4	182.5	182.5471698113207547169811321	member_table.tsv	With gifts: Select members with positive anthropic_employee_all. Sum consensus_about, divide by the number of members and multiply by one hundred	ratio1
+d4-n020	D4	56.1	56.07476635514018691588785047	member_table.tsv	No gifts: Select members with nonpositive anthropic_employee_all. Sum consensus_about, divide by the number of members and multiply by one hundred	ratio1
+d4-n021	D4	56.1	56.07476635514018691588785047	member_table.tsv	tier 0: Select members where employee gifts equal zero (results_dose.tsv definitions). Sum consensus_about, divide by the number of members and multiply by one hundred	ratio1
+d4-n022	D4	194.4	194.4444444444444444444444444	member_table.tsv	tier 1: Select members where employee gifts above zero and below the lower cutoff (results_dose.tsv definitions). Sum consensus_about, divide by the number of members and multiply by one hundred	ratio1
+d4-n023	D4	153.3	153.2608695652173913043478261	member_table.tsv	tier 2: Select members where employee gifts from the lower cutoff up to the higher cutoff (results_dose.tsv definitions). Sum consensus_about, divide by the number of members and multiply by one hundred	ratio1
+d4-n024	D4	220.8	220.8333333333333333333333333	member_table.tsv	tier 3: Select members where employee gifts at or above the higher cutoff (results_dose.tsv definitions). Sum consensus_about, divide by the number of members and multiply by one hundred	ratio1
+d4-n025	D4	0%	0	chart scale	chart scale: Panel 3 scale minimum used as an axis reference	percent0
+d4-n026	D4	2.5%	0.025	chart scale	chart scale: Panel 3 scale maximum used as an axis reference	percent1
+d4-n027	D4	2.1%	0.02139894940558473873375725740	member_table.tsv	With gifts: Select members with positive anthropic_employee_all. Divide the sum of consensus_about by the sum of posts_all	percent1
+d4-n028	D4	387	387	member_table.tsv	With gifts: Select members with positive anthropic_employee_all. Sum consensus_about	integer
+d4-n029	D4	18,085	18085	member_table.tsv	With gifts: Select members with positive anthropic_employee_all. Sum posts_all	integer
+d4-n030	D4	0.7%	0.007329885572341898440363236552	member_table.tsv	No gifts: Select members with nonpositive anthropic_employee_all. Divide the sum of consensus_about by the sum of posts_all	percent1
+d4-n031	D4	180	180	member_table.tsv	No gifts: Select members with nonpositive anthropic_employee_all. Sum consensus_about	integer
+d4-n032	D4	24,557	24557	member_table.tsv	No gifts: Select members with nonpositive anthropic_employee_all. Sum posts_all	integer
+d4-n033	D4	0.7%	0.007329885572341898440363236552	member_table.tsv	tier 0: Select members where employee gifts equal zero (results_dose.tsv definitions). Divide the sum of consensus_about by the sum of posts_all	percent1
+d4-n034	D4	180	180	member_table.tsv	tier 0: Select members where employee gifts equal zero (results_dose.tsv definitions). Sum consensus_about	integer
+d4-n035	D4	24,557	24557	member_table.tsv	tier 0: Select members where employee gifts equal zero (results_dose.tsv definitions). Sum posts_all	integer
+d4-n036	D4	2.2%	0.02206809583858764186633039092	member_table.tsv	tier 1: Select members where employee gifts above zero and below the lower cutoff (results_dose.tsv definitions). Divide the sum of consensus_about by the sum of posts_all	percent1
+d4-n037	D4	140	140	member_table.tsv	tier 1: Select members where employee gifts above zero and below the lower cutoff (results_dose.tsv definitions). Sum consensus_about	integer
+d4-n038	D4	6,344	6344	member_table.tsv	tier 1: Select members where employee gifts above zero and below the lower cutoff (results_dose.tsv definitions). Sum posts_all	integer
+d4-n039	D4	1.9%	0.01949937767943576268842483751	member_table.tsv	tier 2: Select members where employee gifts from the lower cutoff up to the higher cutoff (results_dose.tsv definitions). Divide the sum of consensus_about by the sum of posts_all	percent1
+d4-n040	D4	141	141	member_table.tsv	tier 2: Select members where employee gifts from the lower cutoff up to the higher cutoff (results_dose.tsv definitions). Sum consensus_about	integer
+d4-n041	D4	7,231	7231	member_table.tsv	tier 2: Select members where employee gifts from the lower cutoff up to the higher cutoff (results_dose.tsv definitions). Sum posts_all	integer
+d4-n042	D4	2.4%	0.02350332594235033259423503326	member_table.tsv	tier 3: Select members where employee gifts at or above the higher cutoff (results_dose.tsv definitions). Divide the sum of consensus_about by the sum of posts_all	percent1
+d4-n043	D4	106	106	member_table.tsv	tier 3: Select members where employee gifts at or above the higher cutoff (results_dose.tsv definitions). Sum consensus_about	integer
+d4-n044	D4	4,510	4510	member_table.tsv	tier 3: Select members where employee gifts at or above the higher cutoff (results_dose.tsv definitions). Sum posts_all	integer
+d4-n045	D4	9	9	member_table.tsv	With gifts: Select members with positive anthropic_employee_all. Sort members by consensus_about from most to fewest and count the smallest prefix whose sum is at least half the group total	integer
+d4-n046	D4	11	11	member_table.tsv	No gifts: Select members with nonpositive anthropic_employee_all. Sort members by consensus_about from most to fewest and count the smallest prefix whose sum is at least half the group total	integer
+d4-n047	D4	Oct. 27	2026-10-27	CLI	--window-start	short_date
+d4-n048	D4	Nov. 26, 2026	2026-11-26	CLI	--window-end	date
+d4-n049	D4	533	533	member_table.tsv	Count rows in the selected analysis member table	integer
+d4-n050	D4	Oct. 27	2026-10-27	CLI	--window-start	short_date
+d4-n051	D4	Nov. 26, 2026	2026-11-26	CLI	--window-end	date
+d4-n052	D4	D4	D4	Card design	Fixed view id D4	id
+d4-n053	D4	92.0%	0.9198998748	agreement.tsv	field='critical_hostile' and population='all selected posts' → raw_agreement	percent1
+d4-n054	D4	799	799	agreement.tsv	field='critical_hostile' and population='all selected posts' → n	integer
+d4-n055	D4	Dec. 4, 2026	2026-12-04	TZ=America/Chicago date +%F	Builder calendar date in America/Chicago	date

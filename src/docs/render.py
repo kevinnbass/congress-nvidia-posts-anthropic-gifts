@@ -1,236 +1,406 @@
-"""Render and check the release documentation against the pinned tables."""
+"""Render the narrative, reproduction instructions and card index from the release tables."""
 import argparse
 import ast
 from collections import Counter
 import csv
-from datetime import date, timedelta
+from datetime import date, datetime
 from decimal import Decimal, ROUND_HALF_UP
 import json
 from pathlib import Path
 import re
+import sys
 
 ROOT = Path(__file__).resolve().parents[2]
 HERE = Path(__file__).resolve().parent
+sys.dont_write_bytecode = True
+sys.path.insert(0, str(HERE))
+from control_tables import comparisons
+
 DATA = ROOT / "data"
-TABLES = ROOT / "expected/analysis"
-CARD_TABLES = ROOT / "expected/cards"
-SUBJECT = ROOT / "expected/analysis_extra/subject_by_source.tsv"
+EXPECTED = ROOT / "expected"
+WINDOW2 = DATA / "posts/window2"
 REQUIRED_PYTHON = "3.11"
 REFERENCE_PYTHON = "3.14.4"
 REFERENCE_NUMPY = "2.3.5"
 
-
-def data_rows(path):
-    with path.open(encoding="utf-8", newline="") as handle:
-        yield from csv.DictReader(handle, delimiter="," if path.suffix == ".csv" else "\t")
-
-
-def match(rows, **filters):
-    matching = [row for row in rows if all(row.get(k) == str(v) for k, v in filters.items())]
-    if len(matching) != 1:
-        raise ValueError(f"Expected one row for {filters}, found {len(matching)}")
-    return matching[0]
+WINDOWS = {"w1": "First window", "w2": "Hearing week", "both": "Both windows"}
+CARD_DIRS = {"w1": "window1", "w2": "window2", "both": "both"}
+OUTCOMES = {"any_about": "Posted on the subject", "any_critical_hostile": "Posted criticism",
+            "critical_given_about": "Posted criticism among subject posters"}
+GROUPS = {"neither": "Neither", "anthropic_only": "Anthropic employees only",
+          "nvidia_only": "Nvidia employees only", "both": "Both"}
+CELLS = ("exposed_case", "exposed_noncase", "unexposed_case", "unexposed_noncase")
+CORE = dict(coding="consensus", variant="full recorded window", stratum="all")
+MATCHED = dict(CORE, basis="matched_replay_since_2025")
 
 
-def decimal(number, places):
-    return f"{Decimal(number).quantize(Decimal(1).scaleb(-places), rounding=ROUND_HALF_UP):.{places}f}"
+def rows(path):
+    with path.open(encoding="utf-8", newline="") as stream:
+        yield from csv.DictReader(stream, delimiter="\t")
 
 
-def percent(number, places=1):
-    return decimal(Decimal(number) * 100, places) + "%"
+def match(records, **filters):
+    result = [row for row in records if all(row.get(key) == str(value) for key, value in filters.items())]
+    if len(result) != 1:
+        raise ValueError(f"Expected one row for {filters}, found {len(result)}")
+    return result[0]
+
+
+def decimal(value, places):
+    return f"{Decimal(value).quantize(Decimal(1).scaleb(-places), rounding=ROUND_HALF_UP):.{places}f}"
+
+
+def percent(value, places=1):
+    return decimal(Decimal(value) * 100, places) + "%"
+
+
+def share(k, n):
+    return f"{k}/{n} ({percent(Decimal(k) / n)})"
+
+
+def estimate(row):
+    low, high = (decimal(row[field], 2) for field in ("ci_low", "ci_high"))
+    return f"{decimal(row['odds_ratio'], 2)} ({low}–{high})"
+
+
+def cells(row):
+    return tuple(int(row[field]) for field in CELLS)
+
+
+def table(headers, records):
+    lines = [headers, ["---"] * len(headers), *records]
+    return "\n".join("| " + " | ".join(map(str, line)) + " |" for line in lines)
 
 
 def parse_constants(path):
-    return {
-        node.targets[0].id: ast.literal_eval(node.value) for node in ast.parse(path.read_text()).body
-        if isinstance(node, ast.Assign) and len(node.targets) == 1
-        and isinstance(node.targets[0], ast.Name) and isinstance(node.value, ast.Constant)
-    }
+    found = {}
+    for node in ast.parse(path.read_text()).body:
+        if isinstance(node, ast.Assign) and len(node.targets) == 1 and isinstance(node.targets[0], ast.Name):
+            expr = node.value
+            if isinstance(expr, ast.Constant):
+                found[node.targets[0].id] = expr.value
+            elif (isinstance(expr, ast.BinOp) and isinstance(expr.op, ast.Div)
+                  and isinstance(expr.left, ast.Constant) and isinstance(expr.right, ast.Constant)):
+                found[node.targets[0].id] = expr.left.value / expr.right.value
+    return found
 
 
 def short_date(value):
     day = date.fromisoformat(value)
-    month = ("Jan.", "Feb.", "March", "April", "May", "June", "July", "Aug.", "Sept.", "Oct.", "Nov.", "Dec.")
-    return f"{month[day.month - 1]} {day.day}"
+    months = ("Jan.", "Feb.", "March", "April", "May", "June", "July", "Aug.", "Sept.", "Oct.", "Nov.", "Dec.")
+    return f"{months[day.month - 1]} {day.day}"
 
 
-def prepare():
-    meta = json.loads((DATA / "study.json").read_text())
-    start, end = meta["window_start"], meta["window_end"]
-    summary = list(data_rows(TABLES / "member_table.tsv"))
-    posts = list(data_rows(TABLES / "coded_posts.tsv"))
-    core_filter = dict(coding="consensus", variant="full recorded window")
-    odds = list(data_rows(TABLES / "results_or.tsv"))
-    main_filter = dict(**core_filter, outcome="any_critical_hostile", exposure="anthropic_employee_any")
-    main = match(odds, stratum="all", **main_filter)
-    for stratum in ("D", "senate"):
-        row = match(odds, stratum=stratum, **main_filter)
-        assert Decimal(row["ci_low"]) <= 1 <= Decimal(row["ci_high"])
-    admin = match(odds, **core_filter, exposure="anthropic_employee_any", outcome="admin_without_hn", stratum="all")
-    assert Decimal(admin["odds_ratio"]) > 1
-    mirrors = list(data_rows(TABLES / "results_mirror.tsv"))
-    mirror_filter = dict(**core_filter, stratum="all", analysis="odds ratio")
-    employee_exposures = {"nv": "nvidia_employee_since_2025_any",
-                          "anth": "anthropic_employee_replay_since_2025_any"}
-    criticism = {company: match(mirrors, **mirror_filter, exposure=exposure, outcome="any_critical_hostile")
-                 for company, exposure in employee_exposures.items()}
-    subject_rows = list(data_rows(SUBJECT))
-    subject = {company: match(subject_rows, **mirror_filter, exposure=exposure, outcome="any_about")
-               for company, exposure in employee_exposures.items()}
-    nv_lobbyist_crit = match(mirrors, **mirror_filter, exposure="nvidia_lobbyist_since_2025_any",
-                             outcome="any_critical_hostile")
-    nv_lobbyist_subject = match(subject_rows, **mirror_filter, exposure="nvidia_lobbyist_since_2025_any",
-                                outcome="any_about")
-    for row in (criticism["nv"], nv_lobbyist_crit, nv_lobbyist_subject):
-        assert Decimal(row["ci_low"]) < 1 < Decimal(row["ci_high"])
-    assert all(decimal(row["odds_ratio"], 1) == "1.0" for row in (nv_lobbyist_crit, nv_lobbyist_subject))
-    assert Decimal(criticism["anth"]["ci_low"]) > 1
-    assert 1 < Decimal(subject["nv"]["odds_ratio"]) < Decimal(subject["anth"]["odds_ratio"])
-    a, b, c, d = (int(main[f]) for f in ("exposed_case", "exposed_noncase", "unexposed_case", "unexposed_noncase"))
-    assert a + b + c + d == len(summary)
-    dose = [match(data_rows(TABLES / "results_dose.tsv"), **core_filter, tier=i) for i in range(4)]
-    tier_names = [row["definition"].split(", frozen cards, ", 1)[1].split("; ", 1)[0] for row in dose]
-    top_amount = re.search(r"(\$[\d,]+) or more$", tier_names[-1])[1]
-    assert [Decimal(row["share"]) for row in dose] == sorted(Decimal(row["share"]) for row in dose)
-    derived = list(data_rows(CARD_TABLES / "derived.tsv"))
-    yes, no = (match(derived, view="D1", measure="posted on the subject", group=group) for group in ("With gifts", "No gifts"))
-    cy, cn = (match(derived, view="D1", measure="posted criticism among subject posters", group=group)
-              for group in ("With gifts", "No gifts"))
-    cond = match(derived, view="D1", measure="odds ratio", group="Among those who posted, posted criticism")
-    about = match(derived, view="D1", measure="odds ratio", group="Posted on the subject at all")
-    mix = {}
-    for row in summary:
-        gift = Decimal(row["anthropic_employee_all"]) > 0
-        tallies = mix.setdefault(gift, Counter())
-        tallies["about"] += int(row["consensus_about"])
-        tallies["crit"] += int(row["consensus_critical_hostile"])
-    assert all(mix[group]["about"] for group in (True, False))
-    mix_pct = [percent(Decimal(value["crit"]) / value["about"], 0) for value in mix.values()]
-    assert len(set(mix_pct)) == 1
-    assert (int(yes["n"]), int(no["n"]), int(cy["k"]), int(cn["k"])) == (a+b, c+d, a, c)
-    account_counts = Counter(row["decision"] for row in data_rows(DATA / "posts/accounts_register.tsv"))
-    by_chamber = Counter(row["chamber"] for row in summary)
-    bridge = dict(start=start, end=end, population_date=meta["population_date"], prefix=meta["pid_prefix"],
-                  seed=meta["selection_seed"], members=len(summary), house=by_chamber["House"], senate=by_chamber["Senate"],
-                  window=f"{short_date(start)} to {short_date(end)}, {end[:4]}",
-                  next_window=f"{short_date(str(date.fromisoformat(end) + timedelta(days=1)))} to "
-                              f"{short_date(meta['next_window_end'])}, {meta['next_window_end'][:4]}",
-                  cards=len(list((ROOT / "cards").glob("*.html"))),
-                  crit_yes=a, noncrit_yes=b, crit_no=c, noncrit_no=d,
-                  gift_yes=a+b, gift_no=c+d,
-                  crit_yes_pct=percent(Decimal(a)/(a+b)), crit_no_pct=percent(Decimal(c)/(c+d)),
-                  main_or=decimal(main["odds_ratio"], 2),
-                  main_ci="–".join(decimal(main[f], 2) for f in ("ci_low", "ci_high")),
-                  zero_whole=percent(dose[0]["share"], 0), top_whole=percent(dose[-1]["share"], 0),
-                  top_amount=top_amount,
-                  tier_names=", ".join(tier_names), about_yes=yes["k"], about_no=no["k"],
-                  nonabout_yes=a+b-int(yes["k"]), nonabout_no=c+d-int(no["k"]),
-                  about_yes_pct=percent(yes["value"]), about_no_pct=percent(no["value"]),
-                  subject_noncrit_yes=int(yes["k"])-a, subject_noncrit_no=int(no["k"])-c,
-                  cond_yes_pct=percent(cy["value"]), cond_no_pct=percent(cn["value"]),
-                  about_or=decimal(about["value"], 2), cond_or=decimal(cond["value"], 2),
-                  cond_ci="–".join(decimal(x, 2) for x in cond["interval"].split(" to ")),
-                  about_tiers=", ".join(f"{row['k']}/{row['n']}" for row in (
-                      match(derived, view="D2", measure="posted on the subject", group=f"tier {i}") for i in range(len(dose)))),
-                  mix_pct=mix_pct[0], mix_yes=f"{mix[True]['crit']} of {mix[True]['about']}",
-                  mix_no=f"{mix[False]['crit']} of {mix[False]['about']}",
-                  posts=f"{sum(int(r['posts_all']) for r in summary):,}",
-                  selected=len(posts), no_saved=sum(int(r["posts_all"]) == 0 for r in summary),
-                  no_accounts=sum(int(r["accounts_collected"]) == 0 for r in summary),
-                  reposts=f"{sum(int(r['posts_reposts']) for r in summary):,}",
+def format_window(start, end):
+    return f"{short_date(start)} to {short_date(end)}, {end[:4]}"
+
+
+def card_title(value, view):
+    if view == "B11":
+        # The card itself supplies the full headline, model and context.
+        return (value + " Adjusted indicator model. Sparse data and multiple comparisons."
+                if "held fixed" in value else value)
+    # The index carries the bounded meaning of a one-company headline.
+    if re.search(r"\bonly Anthropic(?:['’]s)?\b|\bcriticism.{0,45}\bonly.{0,12}\bAnthropic\b", value, re.I):
+        safe = re.split(r"\.\s+", value)[0]
+        lead = safe + ". " if re.search(r"\bsubject\b|\bposting about\b", safe, re.I) and "only anthropic" not in safe.casefold() else ""
+        return lead + "The criticism estimates compare each company separately. See B10 for the four gift groups."
+    if re.search(r"\bno such link\b|\bunlike Nvidia\b", value, re.I):
+        return "Employee gifts and posting in the one-company comparisons. See B10 for the four gift groups."
+    return value.replace("|", "&#124;")
+
+
+def cards_info(mode):
+    folders = {"w1": ROOT / "cards"} if mode == "first-release" else {
+        w: ROOT / "cards" / sub for w, sub in CARD_DIRS.items()}
+    cards = {w: {p.name.split("-", 1)[0].upper(): p for p in folder.glob("*.html")}
+             for w, folder in folders.items()}
+    ledger_root = EXPECTED / "cards"
+    titles = {
+        w: {r["view"].upper(): r["text"] for p in (ledger_root if len(folders) == 1 else ledger_root / sub).rglob("cards_text.tsv")
+            for r in rows(p) if r["element"] == "headline"}
+        for w, sub in CARD_DIRS.items() if w in folders
+    }
+    for w in folders:
+        if cards[w].keys() != titles[w].keys():
+            raise ValueError(f"Cards and headline ledger differ for {w}")
+    return cards, titles
+
+
+def render_cards_index(cards, titles):
+    output = ["# Draft cards", "",
+              "**Draft; not independently audited.** The posts collection and the filing and author joins still need independent source audits.", "",
+              "Each entry links to the HTML page and the reference PNG. See the [methods](../METHODS.md) for the contribution basis by view.", ""]
+    if len(cards) == 1:
+        output += ["These cards are from the first release. See the [current analysis](../README.md) for the corrected comparison and later windows.", ""]
+    views = sorted(set().union(*(set(items) for items in cards.values())),
+                   key=lambda item: (item[0], int(item[1:])))
+    records = []
+    for view in views:
+        cells_ = [view]
+        for w, items in cards.items():
+            if view not in items:
+                cells_.append("—")
+                continue
+            page = items[view].relative_to(ROOT / "cards")
+            cells_.append(f"[{card_title(titles[w][view], view)}]({page}) · [PNG]({page.with_suffix('.png')})")
+        records.append(cells_)
+    output.append(table(["View", *(WINDOWS[w] for w in cards)], records))
+    return "\n".join(output) + "\n"
+
+
+def card_bridge(meta):
+    cards, titles = cards_info(meta["cards_mode"])
+    expanded = len(cards) > 1
+    first = cards["w1"]
+    chosen = []
+    chosen += [("w1", v) for v in ("D1", "B11", "A1", "B9", "B10") if v in first]
+    if expanded and "B11" in cards["both"]:
+        chosen.append(("both", "B11"))
+    if not expanded:
+        chosen += [("w1", "B2")]
+    figures = []
+    for w, view in chosen:
+        html = cards[w][view].relative_to(ROOT)
+        alt = f"{WINDOWS[w]} · {view} · {card_title(titles[w][view], view)}"
+        figures.append(f"[![{alt}]({html.with_suffix('.png')})]({html})")
+    change = ("- Rebuilt the draft cards for all three windows." if expanded else
+              "- The draft cards below are from the first release.")
+    extra = (" B8 uses both employee sides on the matched replay start date. "
+             "B7 and B9 show both companies on the matched bases, with the PAC and lobbyists separate where included. "
+             "B10 uses the four matched employee-gift groups. B11 shows the control model." if expanded else "")
+    return dict(cards=sum(map(len, cards.values())), inline_cards="\n\n".join(figures),
+                cards_change=change, additional_card_methods=extra), cards, titles
+
+
+def coverage_bridge():
+    coverage = list(rows(EXPECTED / "coverage_members.tsv"))
+    walks = Counter(row["status"] for row in rows(WINDOW2 / "walks.tsv"))
+    overlap = Counter()
+    for row in rows(WINDOW2 / "overlap_differences.tsv"):
+        if row["both_passes_done"] == "True":
+            overlap[row["comparison"]] += 1
+            overlap["rewalk_reposts"] += row["comparison"] == "new_only" and row["note"] == "retweet_timing_unverified"
+    count = sum(row["every_target_handle_finished"] == "yes" for row in coverage)
+    remaining = sum(1 for _ in rows(WINDOW2 / "remaining_handles.tsv"))
+    if remaining + walks["done"] + walks["not_collected"] != walks.total():
+        raise ValueError("The walk ledger and remaining-handle file disagree")
+    return dict(target_members=count, uncovered_members=len(coverage) - count,
+                strict_members=sum(row["every_handle_finished"] == "yes" for row in coverage),
+                zero_targets=sum(row["target_handles"] == "0" for row in coverage),
+                target_handles=walks.total() - walks["not_collected"], outside_handles=walks["not_collected"],
+                finished_handles=walks["done"], unfinished_handles=remaining,
+                overlap_matched=overlap["both"], overlap_old_only=overlap["study_only"],
+                overlap_new_only=overlap["new_only"], overlap_reposts=overlap["rewalk_reposts"])
+
+
+def study_tables():
+    headline, headline_cells, four, four_counts, stratified, agreements = [], [], [], [], [], []
+    details = {}
+    for tag, label in WINDOWS.items():
+        folder = EXPECTED / f"analysis_{tag}"
+        odds_rows = list(rows(folder / "results_or.tsv"))
+        cross = list(rows(folder / "results_crosstab.tsv"))
+        strat = list(rows(folder / "results_stratified.tsv"))
+        agreement = list(rows(folder / "agreement.tsv"))
+        mirror = list(rows(folder / "results_mirror.tsv"))
+        for outcome, title in OUTCOMES.items():
+            row = match(odds_rows, **CORE, exposure="anthropic_employee_any", outcome=outcome)
+            a, b, c, d = cells(row)
+            if outcome == "critical_given_about":
+                assert Decimal(row["ci_low"]) < 1 < Decimal(row["ci_high"])
+            else:
+                assert Decimal(a)/(a+b) > Decimal(c)/(c+d)
+            headline.append([label, title, share(a, a+b), share(c, c+d), f"{a}/{b}/{c}/{d}", estimate(row)])
+            headline_cells.append([label, title, a, b, c, d])
+            details["conf"] = re.search(r"(\d+)%", row["method"])[1]
+        group_sizes = {}
+        shares = {}
+        for group, title in GROUPS.items():
+            (o, k) = (match(cross, **MATCHED, group=group, outcome=outcome)
+                       for outcome in tuple(OUTCOMES)[:2])
+            assert o["members"] == k["members"]
+            n, about, crit = int(o["members"]), int(o["cases"]), int(k["cases"])
+            group_sizes[group] = n
+            shares[group] = (Decimal(about)/n, Decimal(crit)/n)
+            four.append([label, title, n, share(about, n), share(crit, n)])
+            four_counts.append([label, title, n, about, crit])
+        assert all(x > y for group in ("anthropic_only", "nvidia_only", "both")
+                   for x, y in zip(shares[group], shares["neither"]))
+        if tag == "w1":
+            both = group_sizes["both"]
+            start_row = match(mirror, **CORE, analysis="odds ratio", outcome="any_about",
+                              exposure="nvidia_employee_since_2025_any")
+            details.update(overlap_both=both, overlap_anthropic=group_sizes["anthropic_only"] + both,
+                           overlap_nvidia=group_sizes["nvidia_only"] + both,
+                           mirror_start=re.search(r"since (Jan\. 1, \d{4})", start_row["definition"])[1],
+                           nv_subject_cells=", ".join(map(str, cells(start_row))))
+        for exposed, fixed in (("anthropic", "Nvidia"), ("nvidia", "Anthropic")):
+            for level in ("without", "with"):
+                pair = [match(strat, **MATCHED, exposure=exposed, other_company_gifts=level,
+                              estimate_type="within_stratum", outcome=outcome)
+                        for outcome in tuple(OUTCOMES)[:2]]
+                stratified.append([label, exposed.title(), f"{level.title()} {fixed} employee gifts",
+                                   *(estimate(r) for r in pair)])
+                if (tag, exposed, level) == ("w1", "nvidia", "without"):
+                    a, b, c, d = cells(pair[1])
+                    calculated = Decimal(a*d) / (b*c)
+                    assert decimal(calculated, 2) == decimal(pair[1]["odds_ratio"], 2)
+                    details["nvidia_first_example"] = (
+                        f"In the first window, among members without Anthropic employee gifts, "
+                        f"the Nvidia employee criticism cells were {a}/{b}/{c}/{d}, with an odds ratio of {estimate(pair[1])}.")
+        for title, field, population in (("Topic scope", "about", "all selected posts"),
+                                          ("Critical or hostile", "critical_hostile", "all selected posts"),
+                                          ("Huang/Nvidia stance", "stance_hn", "both coders about=yes"),
+                                          ("Intensity (quadratic)", "intensity", "both coders about=yes"),
+                                          ("Target", "target", "both coders about=yes")):
+            r = match(agreement, comparison="A–B", field=field, population=population, agreement_cohort="primary")
+            agreements.append([label, title, population, r["n"], percent(r["raw_agreement"]), decimal(r["kappa"], 3)])
+    critical = f"Odds ratio ({details['conf']}% CI)"
+    return dict(details, headline_table=table(["Window", "Outcome", "With Anthropic employee gifts",
+               "Without Anthropic employee gifts", "Cells", critical], headline),
+                headline_cells_table=table(["Window", "Outcome", "Gifts and outcome", "Gifts without outcome",
+                                            "No gifts and outcome", "Neither"], headline_cells),
+                four_group_table=table(["Window", "Recorded employee gifts", "Members", "Posted on the subject",
+                                        "Posted criticism"], four),
+                four_group_counts_table=table(["Window", "Recorded employee gifts", "Members",
+                                               "Posted on the subject", "Posted criticism"], four_counts),
+                stratified_table=table(["Window", "Employee gift exposure", "Members in stratum",
+                                         "Subject posting odds ratio (CI)", "Criticism odds ratio (CI)"], stratified),
+                agreement_table=table(["Window", "Field", "Population", "Paired posts", "Raw agreement", "κ"], agreements))
+
+
+def parse_group_counts(path, employers):
+    # The three named employer groups are tuples of filed-label keys.
+    assignments = {node.targets[0].id: node.value for node in ast.parse(path.read_text()).body
+                   if isinstance(node, ast.Assign) and len(node.targets) == 1
+                   and isinstance(node.targets[0], ast.Name)}
+    expressions = assignments["GROUPS"]
+    using = {ast.literal_eval(key): ast.literal_eval(value)
+             for key, value in zip(expressions.keys, expressions.values)
+             if isinstance(value, ast.Tuple)}
+    names = {row["employer"] for row in employers}
+    tech = set(using["ai_platforms"]) | set(using["chip_companies"])
+    other = set(using["non_tech"])
+    assert tech | other | {"anthropic", "nvidia"} == names
+    return dict(other_tech_count=len(tech), nontech_count=len(other))
+
+
+def prepare(meta):
+    start, end, next_start, next_end = (meta[k] for k in
+                                       ("window_start", "window_end", "next_window_start", "next_window_end"))
+    cutoff = datetime.fromisoformat(meta["next_window_cutoff"])
+    tables = EXPECTED / "analysis_w1"
+    summary = list(rows(tables / "member_table.tsv"))
+    by_chamber = Counter(r["chamber"] for r in summary)
+    account_counts = Counter(r["decision"] for r in rows(DATA / "posts/accounts_register.tsv"))
+    dose = list(rows(tables / "results_dose.tsv"))
+    tier_rows = [match(dose, coding="consensus", coverage_variant="full recorded window", tier=i, outcome="any_about")
+                 for i in range(4)]
+    tier_names = [r["definition"].split(", frozen cards, ", 1)[1].split("; ", 1)[0] for r in tier_rows]
+    decomposition = list(rows(tables / "results_decomposition.tsv"))
+    mix = [match(decomposition, **CORE, group=g) for g in ("gifts", "no_gifts")]
+    collector = parse_constants(ROOT / "src/collect/collect.py")
+    second_collector = parse_constants(ROOT / "src/collect/window2/collect.py")
+    numeric = parse_constants(ROOT / "src/analysis/methods.py")
+    tolerance = parse_constants(ROOT / "src/figures/numeric_compare.py")
+    assert meta["selection_seed"] == numeric["SEED"]
+    assert all(r["seed"] == str(numeric["SEED"] + int(r["n"])) for r in rows(tables / "results_corr.tsv"))
+    third = {r["measure"]: r["count"] for r in rows(EXPECTED / "third_reader.tsv")}
+    retained = Counter(r["text_retained"] for r in rows(WINDOW2 / "posts_all.tsv"))
+    batches = [sum(1 for _ in rows(DATA / "coding" / f"posts_blind_{b}.tsv")) for b in "ef"]
+    bridge = dict(start=start, end=end, next_start=next_start, next_end=next_end,
+                  window=format_window(start, end), next_window=format_window(next_start, next_end),
+                  second_cutoff=cutoff.strftime("%H:%M:%S"), cutoff_iso=cutoff.isoformat(),
+                  members=len(summary), house=by_chamber["House"], senate=by_chamber["Senate"],
+                  population_date=meta["population_date"], seed=meta["selection_seed"], prefix=meta["pid_prefix"],
+                  e_seed=meta["batch_e_seed"], f_seed=meta["batch_f_seed"], e_count=batches[0], f_count=batches[1],
+                  second_selected=sum(batches), second_retained=f'{retained["yes"]:,}',
+                  second_emptied=f'{retained["no"]:,}', second_posts=f"{retained.total():,}",
+                  second_topics=sum(1 for _ in rows(WINDOW2 / "posts.tsv")),
+                  posts=f'{sum(int(r["posts_all"]) for r in summary):,}', selected=sum(1 for _ in rows(tables / "coded_posts.tsv")),
+                  no_saved=sum(r["posts_all"] == "0" for r in summary),
+                  no_accounts=sum(r["accounts_collected"] == "0" for r in summary),
+                  reposts=f'{sum(int(r["posts_reposts"]) for r in summary):,}',
                   inferred=sum(int(r["reposts_placed_by_timeline"]) for r in summary),
-                  topic_rows=f"{sum(1 for _ in data_rows(DATA / 'posts/posts.tsv')):,}",
+                  topic_rows=f'{sum(1 for _ in rows(DATA / "posts/posts.tsv")):,}',
                   account_total=f"{account_counts.total():,}", account_collected=account_counts["collected"],
                   account_unreachable=account_counts["unreachable"],
                   python_min=REQUIRED_PYTHON, python_used=REFERENCE_PYTHON, numpy_pin=REFERENCE_NUMPY,
-                  conf=re.search(r"(\d+)%", main["method"])[1])
-    mirror_dates = {re.search(r"since (Jan\. 1, \d{4})", row["definition"])[1] for row in subject.values()}
-    bridge["mirror_start"], = mirror_dates
-    cell_fields = ("exposed_case", "exposed_noncase", "unexposed_case", "unexposed_noncase")
-    for company, row in subject.items():
-        yes_count, yes_noncase, no_count, no_noncase = (int(row[field]) for field in cell_fields)
-        assert yes_count + yes_noncase + no_count + no_noncase == len(summary)
-        for side, count, noncase in (("with", yes_count, yes_noncase), ("without", no_count, no_noncase)):
-            bridge[f"{company}_subject_{side}"] = f"{count} of {count + noncase}"
-        for outcome, results in (("subject", row), ("crit", criticism[company])):
-            bridge[f"{company}_{outcome}_or"] = decimal(results["odds_ratio"], 2)
-            bridge[f"{company}_{outcome}_ci"] = "–".join(decimal(results[field], 2) for field in ("ci_low", "ci_high"))
-    bridge["nv_subject_cells"] = ", ".join(subject["nv"][field] for field in cell_fields)
-    collector = parse_constants(ROOT / "src/collect/collect.py")
-    numeric = parse_constants(ROOT / "src/analysis/methods.py")
-    reproduction = parse_constants(ROOT / "reproduce.py")
-    assert all(row["seed"] == str(numeric["SEED"] + int(row["n"]))
-               for row in data_rows(TABLES / "results_corr.tsv"))
-    assert meta["selection_seed"] == numeric["SEED"]
-    bridge.update(shuffles=f'{numeric["SHUFFLES"]:,}', client=collector["UA"],
-                  workers=collector["WORKERS"], req_gap=f'{1/collector["RATE_PER_SEC"]:g}',
-                  rel_tol=str(reproduction["REL_TOL"]), abs_tol=str(reproduction["ABS_TOL"]))
-    samples = {sum(1 for _ in data_rows(DATA / f"coding/{letter}/recode.tsv")) for letter in "abc"}
-    bridge["batch"], = samples
-    third = {row["measure"]: row["count"] for row in data_rows(ROOT / "expected/third_reader.tsv")}
-    bridge.update(c_with_both=third["all_three"], both_crit=third["both_A_B"],
+                  client=collector["UA"], workers=collector["WORKERS"], req_gap=f'{1/collector["RATE_PER_SEC"]:g}',
+                  second_workers=second_collector["WORKERS"], second_gap=f'{1/second_collector["RATE_PER_SEC"]:g}',
+                  shuffles=f'{numeric["SHUFFLES"]:,}', rel_tol=str(tolerance["REL_TOL"]), abs_tol=str(tolerance["ABS_TOL"]),
+                  tier_names=", ".join(tier_names),
+                  about_tiers=", ".join(f"{r['cases']}/{r['n']}" for r in tier_rows),
+                  mix_yes=f"{mix[0]['critical_subject_posts']} of {mix[0]['subject_posts']}",
+                  mix_no=f"{mix[1]['critical_subject_posts']} of {mix[1]['subject_posts']}",
+                  c_with_both=third["all_three"], both_crit=third["both_A_B"],
                   majority=third["at_least_two"], unanimous=third["all_three"])
-    agreement = list(data_rows(TABLES / "agreement.tsv"))
-    important = [("Topic scope", "about", "all selected posts"),
-                 ("Critical or hostile", "critical_hostile", "all selected posts"),
-                 ("Huang/Nvidia stance", "stance_hn", "both coders about=yes"),
-                 ("Intensity (quadratic)", "intensity", "both coders about=yes"),
-                 ("Target", "target", "both coders about=yes")]
-    agreement_table = ["| Field | Population | Paired posts | Raw agreement | κ |",
-                       "| --- | --- | ---: | ---: | ---: |"]
-    for label, field, population in important:
-        row = match(agreement, field=field, population=population)
-        agreement_table.append(f"| {label} | {population} | {row['n']} | "
-                               f"{percent(row['raw_agreement'])} | {decimal(row['kappa'], 3)} |")
-    bridge["agreement_table"] = "\n".join(agreement_table)
+    samples = {sum(1 for _ in rows(DATA / "coding" / c / "recode.tsv")) for c in "abc"}
+    bridge["batch"], = samples
     for name, file in (("frozen", "frozen_employee_gifts.tsv"), ("pac", "anthropac_gifts.tsv"),
                        ("anthro_lob", "anthropic_lobbyist_gifts.tsv"), ("nv_lob", "nvidia_lobbyist_gifts.tsv"),
                        ("replay", "employee_lines.tsv")):
-        dates = [r["date"] for r in data_rows(DATA / "money" / file)]
+        dates = [r["date"] for r in rows(DATA / "money" / file)]
         bridge[f"{name}_first"], bridge[f"{name}_last"] = min(dates), max(dates)
-    windows = list(data_rows(DATA / "money/windows_all.tsv"))
+    windows = list(rows(DATA / "money/windows_all.tsv"))
     bridge["pac_through"] = match(windows, company="anthropic", channel="company PAC", window="all_on_file")["on_file_through"]
     replay = match(windows, company="anthropic", channel="employees", window="since_2025")
     bridge["replay_through"], bridge["replay_year"] = replay["on_file_through"], replay["window"].split("_")[-1]
     bridge["conduit_through"] = meta["conduit_on_file_through"]
+    for key in ("harvest_done", "batch_sent", "coverage_decision", "coverage_analysis",
+                "omitted_off_blind_emails", "omitted_off_blind_street_addresses"):
+        bridge[key] = meta[key]
+    employer_terms = list(rows(DATA / "controls/employer_patterns.tsv"))
+    grouped = parse_group_counts(ROOT / "src/controls/employer_rules.py", employer_terms)
+    bridge.update(grouped)
+    bridge.update(coverage_bridge(), **study_tables())
+    bridge.update(comparisons(EXPECTED, WINDOWS, rows, match, table, cells, share, estimate))
+    bridge.update(commands(bridge))
     return bridge
 
 
-def render_cards_index():
-    output = ["# Draft cards", "", "**Draft; not independently audited.** The posts collection and the filing and author joins still need independent source audits.", "",
-              "Each card has an HTML version and reference PNG. See the [methods](../METHODS.md) for the money basis by view.", "",
-              "| View | Headline | Image |", "| --- | --- | --- |"]
-    cards = {path.name.split("-", 1)[0].upper(): path.name for path in (ROOT / "cards").glob("*.html")}
-    tables = list(CARD_TABLES.glob("*/cards_text.tsv"))
-    headlines = {r["view"]: r["text"] for p in tables for r in data_rows(p) if r["element"] == "headline"}
-    assert cards.keys() == headlines.keys()
-    for view, file in sorted(cards.items()):
-        output.append(f"| [{view}]({file}) | {headlines[view]} | [PNG]({file[:-5]}.png) |")
-    return "\n".join(output) + "\n"
+def commands(values):
+    def joined(lines):
+        return " \\\n  ".join(lines)
+    command = joined(["python3 -I src/analysis/analyze.py --out independent/analysis",
+                     "--accounts data/posts/accounts_register.tsv --w1-posts-all data/posts/posts_all.tsv",
+                     "--w1-key data/coding/key/posts_key.tsv --w1-codes-a independent/a-p.tsv --w1-codes-b independent/b-p.tsv",
+                     "--w2-posts-all data/posts/window2/posts_all.tsv --w2-posts-topic data/posts/window2/posts.tsv",
+                     "--walks data/posts/window2/walks.tsv --coverage data/posts/window2/coverage_members.tsv",
+                     "--w2-key data/coding/key/posts_key_e.tsv data/coding/key/posts_key_f.tsv",
+                     "--w2-codes-a independent/a-e.tsv independent/a-f.tsv --w2-codes-b independent/b-e.tsv independent/b-f.tsv"])
+    collect = [f'python3 -I src/collect/window2/run.py --start {values["next_start"]} --end-exclusive {values["cutoff_iso"]}',
+               "--accounts data/posts/accounts_register.tsv --members data/members/posts_roster.csv",
+               "--prior-posts data/posts/posts_all.tsv --out recollected-week"]
+    return dict(independent_analysis_command="```sh\n" + command + "\n```",
+                second_collect_command=joined(collect + ["--stage first"]) + "\n" + joined(collect + ["--stage follow-up"]))
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--write", action="store_true", help="Update generated Markdown. Default checks it.")
     args = parser.parse_args()
-    values = prepare()
-    outputs = {}
+    meta = json.loads((DATA / "study.json").read_text())
+    values = prepare(meta)
+    card_values, cards, titles = card_bridge(meta)
+    values.update(card_values)
+    outputs = {ROOT / "cards/README.md": render_cards_index(cards, titles)}
     for name in ("README.md", "AGENTS.md", "METHODS.md"):
         template = (HERE / (name + ".in")).read_text(encoding="utf-8")
         outputs[ROOT / name] = re.sub(r"\{\{([a-z_]+)\}\}", lambda found: str(values[found[1]]), template)
-    outputs[ROOT / "cards/README.md"] = render_cards_index()
     differs = []
-    for path, text in outputs.items():
+    for path, value in outputs.items():
         if args.write:
-            path.write_text(text, encoding="utf-8")
-        elif not path.is_file() or path.read_text(encoding="utf-8") != text:
+            path.write_text(value, encoding="utf-8")
+        elif not path.is_file() or path.read_text(encoding="utf-8") != value:
             differs.append(path.relative_to(ROOT).as_posix())
     if differs:
-        print("Generated Markdown differs: " + ", ".join(differs))
+        print("Generated Markdown differs in " + ", ".join(differs))
         return 1
     print("Markdown agrees with source tables, analysis parameters and documented runtime versions.")
     return 0
 
 
 if __name__ == "__main__":
-    raise SystemExit(main())
+    sys.exit(main())

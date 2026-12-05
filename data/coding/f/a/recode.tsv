@@ -1,0 +1,41 @@
+pid	about	names_huang	target	stance_hn	intensity	stance_admin	calls_for	own_words	basis	confidence
+F0001	yes	yes	nvidia	critical	1	not_mentioned	other	yes	Unfortunately we know Nvidia has advocated against export controls	medium
+F0002	yes	yes	huang	critical	2	critical	other	yes	Jensen Huang and the Trump Admin. don't get to sweep it under the rug. There must be accountability.	medium
+F0003	yes	no	other	neutral	0	not_mentioned	investigation	yes	Congress must get to the bottom of who knew what	medium
+F0004	yes	yes	huang	hostile	3	not_mentioned	testimony	yes	Mr. Huang’s special relationship with an alleged Chinese spy. Did that relationship jeopardize our national security?	medium
+F0005	yes	yes	huang	critical	1	not_mentioned	none	yes	were made not out of naivety, they were made out of arrogance.	high
+F0006	yes	no	other	unclear	0	not_mentioned	none	yes	buying billions in Nvidia chips for the CCP	low
+F0007	yes	yes	huang	critical	1	not_mentioned	none	repost_only	Your judgment, your trustworthiness, your truthfulness is coming into serious doubt today	medium
+F0008	yes	yes	nvidia	hostile	3	critical	investigation	yes	It smacks of pay to play	high
+F0009	yes	yes	nvidia	critical	1	not_mentioned	none	yes	I have deep concerns that Nvidia isn’t taking the proper steps	high
+F0010	yes	yes	administration	supportive	0	supportive	none	repost_only	Trump and Marco would be all over this if there was a true national security risk happening.	medium
+F0011	yes	yes	huang	critical	2	not_mentioned	other	repost_only	lawmakers need more answers from Nvidia CEO Jensen Huang	high
+F0012	no	na	na	na	na	na	na	na	Federal research funding cuts and graduate enrollment	high
+F0013	yes	yes	huang	unclear	0	not_mentioned	none	repost_only	This is just an incredible quote.	low
+F0014	yes	yes	huang	critical	1	not_mentioned	none	yes	Jensen Huang is too comfortable and cozy with China because they’re a major customer	high
+F0015	no	na	na	na	na	na	na	na	Superintelligence ban and competition with China	high
+F0016	yes	no	other	critical	2	not_mentioned	legislation	yes	It’s unacceptable that Communist China had access to Nvidia’s most advanced chips.	medium
+F0017	yes	yes	administration	hostile	3	critical	none	repost_only	What if a subordinate had a romantic relationship with a Chinese spy and with employees they supervise	medium
+F0018	yes	no	other	neutral	0	not_mentioned	legislation	yes	European companies to keep selling high-end microchip manufacturing equipment to China	high
+F0019	yes	yes	huang	critical	1	not_mentioned	investigation	yes	The answers I received from Jensen Huang today gave me great pause.	high
+F0020	yes	yes	administration	neutral	0	critical	investigation	yes	raises serious concerns about the Trump Admin’s corruption	high
+F0021	yes	yes	process	neutral	0	not_mentioned	none	repost_only	questioned NVIDIA CEO Jensen Huang about his relationship with Alice Huang, an alleged Chinese spy	medium
+F0022	yes	yes	administration	neutral	0	critical	investigation	yes	How much are he and Lutnick profiting from all of this?	high
+F0023	yes	yes	china	neutral	0	not_mentioned	none	yes	when Jensen Huang testifies before the Senate Banking Committee this Thursday	high
+F0024	yes	yes	process	neutral	0	not_mentioned	none	yes	Questioned Nvidia CEO Jensen Huang at today’s @BankingGOP hearing.	high
+F0025	yes	no	nvidia	hostile	3	critical	none	yes	There is blood on the hands of Nvidia leadership	high
+F0026	yes	yes	huang	critical	2	not_mentioned	halt_sales	yes	We need to keep pressing for answers and strengthen our export controls.	high
+F0027	yes	yes	other	neutral	0	not_mentioned	halt_sales	yes	to discuss my upcoming questioning of Nvidia CEO Jensen Huang	medium
+F0028	yes	no	administration	neutral	0	critical	none	yes	show he puts enriching himself ahead of enhancing affordability	high
+F0029	yes	yes	huang	critical	2	not_mentioned	none	repost_only	The first argument discounts what China is already doing with AI against the US.	medium
+F0030	no	na	na	na	na	na	na	na	China trade enforcement and unspecified advanced technology controls	medium
+F0031	yes	yes	huang	critical	1	not_mentioned	none	repost_only	You are under oath. Was that a true statement?	medium
+F0032	yes	yes	huang	supportive	0	not_mentioned	none	yes	Jensen Huang Being Back at NVIDIA is Good for America	high
+F0033	yes	no	process	neutral	0	not_mentioned	none	repost_only	RICKETTS suggested the panel subpoena the board	medium
+F0034	yes	yes	process	neutral	0	not_mentioned	none	yes	Jensen Huang got grilled in front of the Senate Banking Committee today.	high
+F0035	no	na	na	na	na	na	na	na	Opposes adversary access to unnamed US technology	medium
+F0036	yes	yes	administration	critical	2	critical	investigation	repost_only	basically giving Jensen Huang a pass	medium
+F0037	yes	yes	huang	critical	2	not_mentioned	testimony	yes	We need answers, and that's what we're going to get.	medium
+F0038	no	na	na	na	na	na	na	na	Cancer treatment and wishes for recovery	high
+F0039	yes	yes	huang	critical	2	not_mentioned	none	yes	Nvidia’s Jensen Huang put America’s national security at risk.	high
+F0040	yes	yes	huang	critical	2	not_mentioned	investigation	yes	Jensen Huang’s actions threaten to undermine American leadership and our military.	high

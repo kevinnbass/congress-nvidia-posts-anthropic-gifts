@@ -1,0 +1,446 @@
+pid	about	names_huang	target	stance_hn	intensity	stance_admin	calls_for	own_words	basis	confidence
+E0001	yes	yes	huang	hostile	3	critical	investigation	yes	selling out our national security to China	high
+E0002	no	na	na	na	na	na	na	na	TSMC factory expansion in Phoenix	high
+E0003	yes	yes	administration	critical	2	critical	investigation	yes	Huang’s responses were insufficient, but the Trump administration needs to answer questions as well.	high
+E0004	yes	no	other	neutral	0	not_mentioned	none	yes	TSMC makes the advanced chips that power NVIDIA’s AI systems.	medium
+E0005	no	na	na	na	na	na	na	na	Arizona chip plant expansion	high
+E0006	yes	yes	administration	hostile	3	critical	investigation	yes	the CEO involved with a Chinese spy that was smuggling advanced American technology into China	high
+E0007	yes	yes	huang	critical	2	critical	investigation	yes	Expect a full wide-reaching investigation.	medium
+E0008	no	na	na	na	na	na	na	na	Congress and civil liberties	high
+E0009	no	na	na	na	na	na	na	na	Praise for Chip	high
+E0010	no	na	na	na	na	na	na	na	TSMC groundbreaking travel	high
+E0011	yes	no	nvidia	critical	1	not_mentioned	none	yes	it’s a lie, a damn lie, or this is a coincidence of some sort.	medium
+E0012	yes	yes	huang	critical	2	not_mentioned	investigation	repost_only	We need to know what Jensen knew, what the board knew.	high
+E0013	no	na	na	na	na	na	na	na	TSMC expansion in congressional district	high
+E0014	no	na	na	na	na	na	na	na	TSMC fabrication facility groundbreaking	high
+E0015	yes	yes	administration	neutral	0	critical	none	yes	Trump and his family have nearly a dozen financial links to Nvidia	medium
+E0016	yes	yes	administration	neutral	0	critical	investigation	repost_only	The vice president has a lot to answer for.	high
+E0017	yes	yes	administration	neutral	0	critical	legislation	yes	Trump made up to $15mn on Nvidia shares after Huang’s return	high
+E0018	yes	yes	huang	critical	1	neutral	none	repost_only	After that, I don't recall exactly what happened.	medium
+E0019	yes	no	administration	neutral	0	critical	none	yes	they began channeling probes to the FBI	medium
+E0020	yes	yes	huang	neutral	0	neutral	none	repost_only	Nvidia CEO Jensen Huang said his company’s older-generation products should be allowed for purchase in China	medium
+E0021	yes	yes	huang	hostile	2	not_mentioned	none	yes	Nvidia chose to sell to Megaspeed — the company headed by his girlfriend Alice Huang	medium
+E0022	yes	no	other	neutral	0	not_mentioned	none	yes	TSMC’s first Arizona fab is already shipping Nvidia Blackwell chips.	medium
+E0023	yes	no	administration	neutral	0	critical	none	repost_only	Commerce Secretary Lutnick and his deputies impeded investigations into Nvidia chip smuggling	high
+E0024	no	na	na	na	na	na	na	na	Chinese and Russian military activity in space	medium
+E0025	no	na	na	na	na	na	na	na	Arizona TSMC factory	high
+E0026	yes	yes	huang	hostile	3	not_mentioned	none	repost_only	Mr. Huang lied when he said he, quote, counted every one of Megaspeed's chips.	high
+E0027	yes	no	administration	neutral	0	critical	investigation	yes	Howard Lutnick allowed Nvidia chips to be sold abroad.	high
+E0028	yes	no	nvidia	critical	2	not_mentioned	investigation	yes	I want to know what NVIDIA knew, when they knew it, and what they did to stop it.	high
+E0029	yes	no	nvidia	critical	2	supportive	halt_sales	repost_only	NVIDIA wants profits. Our job is national security.	high
+E0030	yes	yes	administration	critical	2	critical	investigation	yes	Did he break export laws? Could Chinese intelligence have leverage over him?	high
+E0031	yes	yes	administration	neutral	0	critical	none	yes	By brilliant people he means billionaires	high
+E0032	yes	no	administration	neutral	0	not_mentioned	none	repost_only	reports on a tough day for @realDonaldTrump on Capitol Hill	medium
+E0033	no	na	na	na	na	na	na	na	TSMC hiring and investment in Arizona	high
+E0034	yes	yes	huang	critical	2	not_mentioned	investigation	yes	raised serious questions about his honesty and awareness of his company’s activities	high
+E0035	yes	yes	nvidia	critical	1	not_mentioned	none	yes	whether that was a lie, a damn lie, or a coincidence.	medium
+E0036	yes	no	other	neutral	0	not_mentioned	halt_sales	repost_only	our most advanced chips should not end up in China or be accessible to China.	high
+E0037	yes	no	china	neutral	0	supportive	legislation	yes	stopping China from using shell companies to get advanced American chips	high
+E0038	yes	yes	huang	critical	1	not_mentioned	none	repost_only	even the lobbying part	high
+E0039	yes	yes	administration	neutral	0	critical	none	repost_only	questions whether President Trump pushed to reinstate Jensen Huang to boost his own wealth	high
+E0040	no	na	na	na	na	na	na	na	Four AI technology safeguards for defense bill	medium
+E0041	yes	yes	huang	critical	2	not_mentioned	testimony	yes	3 simple questions the American people need answered	medium
+E0042	yes	no	administration	neutral	0	critical	resignation_or_removal	repost_only	Lutnick definitely needs to resign now for obstructing investigations into suspicious exports of advanced AI Chips.	high
+E0043	yes	no	china	neutral	0	supportive	legislation	repost_only	China shouldn’t be able to buy America’s most advanced AI chips or get them through a back door.	high
+E0044	yes	yes	nvidia	critical	1	not_mentioned	legislation	yes	Jensen Huang’s hearing demonstrates that corporations can't be trusted to act in the public’s benefit.	high
+E0045	yes	no	nvidia	critical	1	not_mentioned	none	repost_only	Senator Banks didn’t get a straight answer.	high
+E0046	no	na	na	na	na	na	na	na	Frontier AI lab security and espionage	high
+E0047	yes	yes	huang	hostile	3	not_mentioned	testimony	repost_only	has done everything possible to evade US exports and get Nvidia chips into China.	high
+E0048	yes	yes	huang	hostile	3	not_mentioned	resignation_or_removal	repost_only	Huang should step down.	high
+E0049	no	na	na	na	na	na	na	na	Credit for TSMC expansion	high
+E0050	yes	yes	huang	critical	2	not_mentioned	testimony	yes	Huang owes us answers about his affair with a suspected Chinese spy.	high
+E0051	no	na	na	na	na	na	na	na	Link to unspecified letter	low
+E0052	yes	no	other	neutral	0	not_mentioned	none	yes	the alleged AI/GPU scandal	medium
+E0053	yes	yes	administration	critical	1	critical	none	yes	Nvidia's board has completed its investigation, yet Jensen Huang is back in charge.	medium
+E0054	yes	yes	huang	critical	2	not_mentioned	investigation	yes	what Jensen Huang knows, when he knew it, and whether our national security was put at risk	high
+E0055	yes	yes	huang	critical	1	not_mentioned	none	repost_only	Jensen Huang doesn’t recall a lot of convenient information	high
+E0056	yes	yes	process	neutral	0	not_mentioned	none	yes	#NVIDIA CEO #JensenHuang’s meetings on Capitol Hill	high
+E0057	yes	no	huang	critical	2	not_mentioned	investigation	yes	"We need real answers, not ""I don't recall."""	medium
+E0058	yes	no	nvidia	hostile	2	not_mentioned	none	yes	Nvidia accountable for putting our national security at risk to pad their profits.	high
+E0059	no	na	na	na	na	na	na	na	Cancer diagnosis and support	high
+E0060	yes	yes	process	neutral	0	not_mentioned	none	yes	My questions for Jensen Huang at this week’s Banking hearing	high
+E0061	yes	no	other	neutral	0	not_mentioned	other	yes	"""Complicated supply chains"" can't be an excuse when restricted AI hardware ends up in China."	medium
+E0062	yes	yes	administration	neutral	0	critical	investigation	yes	What did the Trump Administration know, when did they know it, and why did they fail to act?	high
+E0063	yes	no	nvidia	critical	2	not_mentioned	investigation	yes	the outstanding national security questions surrounding NVIDIA	high
+E0064	yes	yes	other	critical	1	not_mentioned	legislation	repost_only	Recent safety incidents and the Jensen Huang scandal	medium
+E0065	yes	yes	huang	critical	2	not_mentioned	investigation	yes	the critical national security questions surrounding Jensen Huang’s reinstatement	high
+E0066	yes	yes	administration	critical	1	critical	legislation	repost_only	We may not know for years what the Jensen Huang scandal has cost our national security.	medium
+E0067	yes	yes	other	critical	2	not_mentioned	legislation	yes	Huang's testimony is a powerful reminder that we must also protect American technology through stronger export controls	medium
+E0068	yes	yes	nvidia	critical	2	not_mentioned	none	yes	It's clear Nvidia failed to engage in rigorous vetting, putting our national security at risk.	high
+E0069	no	na	na	na	na	na	na	na	Praise for Chip Roy	high
+E0070	yes	yes	huang	critical	1	not_mentioned	none	repost_only	Anyone pussyfooting around with adversaries of the United States	medium
+E0071	yes	no	other	neutral	0	not_mentioned	other	yes	like backdooring chips for China	high
+E0072	yes	yes	other	neutral	0	not_mentioned	investigation	yes	If there were lapses in our counterintelligence protocols, they must be identified and corrected.	medium
+E0073	yes	yes	huang	critical	1	not_mentioned	none	yes	She was *really* interested in you for you.	high
+E0074	no	na	na	na	na	na	na	na	Advanced chip safeguards for unspecified adversaries	medium
+E0075	yes	yes	administration	neutral	0	critical	none	yes	he spent the week getting his billionaire friend reinstated at Nvidia.	high
+E0076	yes	yes	nvidia	critical	2	not_mentioned	none	yes	more concerned about the role Nvidia played in damaging our national security	high
+E0077	yes	yes	huang	critical	1	not_mentioned	none	repost_only	He appears to be the dumbest smart guy l've ever seen in my life.	high
+E0078	yes	yes	huang	critical	1	not_mentioned	none	yes	Republicans and Democrats still have serious questions.	medium
+E0079	no	na	na	na	na	na	na	na	Tribute to Chip Roy	high
+E0080	no	na	na	na	na	na	na	na	Tribute to Chip Roy	high
+E0081	yes	yes	administration	neutral	0	critical	testimony	yes	@CommerceSec Lutnick must answer for letting our most sensitive AI tech end up in China.	high
+E0082	no	na	na	na	na	na	na	na	Farewell tribute to boss	high
+E0083	yes	yes	huang	critical	2	critical	investigation	yes	Jensen Huang’s testimony left key questions unanswered	high
+E0084	yes	yes	huang	critical	2	not_mentioned	investigation	yes	They’re exactly the people who need to be looking in to his ties to a suspected Chinese spy.	high
+E0085	yes	yes	huang	critical	1	not_mentioned	none	repost_only	He claims his attorneys advised him he didn’t need to disclose his relationship with Ms. Huang.	medium
+E0086	yes	yes	process	neutral	0	not_mentioned	none	repost_only	testimony with Nvidia CEO Jensen Huang	high
+E0087	yes	no	china	neutral	0	not_mentioned	halt_sales	repost_only	Getting China hooked on our chips so they don't develop their own isn’t a credible argument.	medium
+E0088	no	na	na	na	na	na	na	na	Export controls and trade with Syria	high
+E0089	no	na	na	na	na	na	na	na	Holiday greetings to Chip and Carrah	high
+E0090	yes	no	administration	neutral	0	critical	resignation_or_removal	yes	He killed the investigations into NVIDIA after our most sensitive chips were found in China.	high
+E0091	yes	no	other	critical	1	not_mentioned	legislation	yes	The recent Nvidia scandal revealed dangerous gaps in our nation’s export controls	medium
+E0092	no	na	na	na	na	na	na	na	Veteran hiring at Arizona TSMC	high
+E0093	no	na	na	na	na	na	na	na	Gratitude for former bosses	high
+E0094	yes	no	nvidia	critical	1	not_mentioned	none	repost_only	raising serious concerns about the company’s ability to safeguard its technology from foreign adversaries.	high
+E0095	no	na	na	na	na	na	na	na	Presidential corruption and national security	low
+E0096	no	na	na	na	na	na	na	na	Energy permitting and data center costs	high
+E0097	yes	yes	other	critical	2	critical	investigation	yes	Americans deserve answers about how the powerful are managing or mismanaging our most sensitive technology.	medium
+E0098	yes	yes	huang	critical	1	critical	none	yes	What information did Alice Huang obtain from Jensen Huang?	high
+E0099	yes	no	other	neutral	0	not_mentioned	none	yes	Restricted Nvidia Chips Found at Firms in China Linked to Alice Huang	high
+E0100	no	na	na	na	na	na	na	na	Reply about a date	low
+E0101	yes	yes	nvidia	critical	1	not_mentioned	none	repost_only	I am concerned, very much, about some of the deals that were taking place	high
+E0102	yes	no	administration	neutral	0	critical	testimony	yes	relating to NVIDIA and Megaspeed	high
+E0103	no	na	na	na	na	na	na	na	Healthcare reform	high
+E0104	yes	yes	other	neutral	0	not_mentioned	other	yes	a substantial leak in our export controls with regard to AI chips	medium
+E0105	yes	yes	other	neutral	0	not_mentioned	none	repost_only	whether or not China had access and was awarded any chip	medium
+E0106	yes	yes	huang	critical	2	not_mentioned	testimony	repost_only	requested Jensen Huang appear before the @HouseIntel Committee for a classified hearing	high
+E0107	yes	no	other	neutral	0	not_mentioned	none	repost_only	Another example of the powerful, the well-connected, being treated differently	medium
+E0108	yes	yes	huang	hostile	2	not_mentioned	none	repost_only	gross negligence	medium
+E0109	yes	yes	nvidia	critical	1	not_mentioned	none	yes	NVIDIA’s national security credibility took a serious hit this week	medium
+E0110	no	na	na	na	na	na	na	na	Export control legislation and administration enforcement	medium
+E0111	yes	no	administration	neutral	0	critical	testimony	yes	Lutnick must answer for this.	high
+E0112	yes	yes	nvidia	critical	2	critical	investigation	yes	I have a lot of questions about Nvidia reinstating Jensen Huang as CEO	high
+E0113	yes	no	china	neutral	0	not_mentioned	none	repost_only	The Huang honeypot made markets wince.	medium
+E0114	yes	no	other	neutral	0	not_mentioned	none	repost_only	questioning the outrage over a relatively small NVIDIA stock sale	medium
+E0115	yes	yes	huang	hostile	3	critical	none	yes	he’s only back because of a $25 million bribe to Trump.	high
+E0116	yes	yes	huang	critical	2	not_mentioned	investigation	yes	my focus will be on securing answers, identifying any gaps in our security protocols	medium
+E0117	no	na	na	na	na	na	na	na	Congressional review of overseas chip exports	medium
+E0118	yes	yes	process	neutral	0	not_mentioned	none	repost_only	Nvidia Jensen Huang’s testimony	high
+E0119	yes	no	administration	neutral	0	critical	none	yes	the Trump admin is either lying to us or they’re absolutely beyond incompetent.	high
+E0120	yes	yes	administration	neutral	0	critical	investigation	yes	Trump has made the following trades of Nvidia stock before personally demanding Jensen Huang be reinstated as CEO	high
+E0121	yes	yes	administration	neutral	0	critical	testimony	repost_only	Lutnick has a lot to answer for.	high
+E0122	no	na	na	na	na	na	na	na	TSMC investment and domestic manufacturing	high
+E0123	no	na	na	na	na	na	na	na	Office newsletter and TSMC groundbreaking	high
+E0124	no	na	na	na	na	na	na	na	Tribute to Chip Roy	high
+E0125	yes	no	china	neutral	0	not_mentioned	halt_sales	yes	keep our most advanced chips out of the hands of the Chinese Communist Party	high
+E0126	no	na	na	na	na	na	na	na	Domestic chip manufacturing and CHIPS Act	high
+E0127	no	na	na	na	na	na	na	na	Call to safeguard unspecified chips	low
+E0128	yes	no	other	supportive	0	critical	none	yes	the restrictions hurt US exporters, accelerated Chinese chip innovation	medium
+E0129	yes	yes	administration	hostile	3	critical	none	yes	Total coincidence, right?	medium
+E0130	yes	yes	huang	hostile	3	critical	none	yes	That $25 million ballroom donation is paying off big time for Jensen Huang.	medium
+E0131	no	na	na	na	na	na	na	na	Chip Roy for governor	high
+E0132	yes	yes	huang	critical	2	not_mentioned	investigation	repost_only	Did Jensen Huang sell out his country to turn a quick buck?	medium
+E0133	yes	no	other	neutral	0	not_mentioned	halt_sales	yes	ban all AI chips to China	high
+E0134	yes	no	nvidia	supportive	0	not_mentioned	none	yes	Nvidia is indispensable now	high
+E0135	yes	yes	process	neutral	0	not_mentioned	none	repost_only	tomorrow’s Senate Banking Committee hearing with Nvidia CEO Jensen Huang	high
+E0136	yes	yes	huang	hostile	2	critical	none	yes	was “willfully blind” about his own conduct with an alleged Chinese spy	high
+E0137	yes	yes	huang	critical	2	not_mentioned	testimony	repost_only	Jensen Huang should answer questions	high
+E0138	yes	no	other	neutral	0	not_mentioned	none	yes	TSMC alone is investing $265 billion in advanced semiconductor chips—critical for NVIDIA	medium
+E0139	yes	yes	huang	neutral	0	not_mentioned	none	repost_only	Huang clearance was revoked in the days after he resigned from Nvidia.	high
+E0140	yes	yes	huang	hostile	3	not_mentioned	resignation_or_removal	yes	He needs to go, NOW.	high
+E0141	yes	no	other	neutral	0	not_mentioned	none	yes	Chips, China, and who gets access to American technology.	medium
+E0142	yes	yes	huang	critical	2	not_mentioned	investigation	yes	he often didn't answer them, acting as if he didn't know what was going on in his own company.	high
+E0143	yes	yes	administration	neutral	0	critical	none	yes	Trump personally intervened to secure Jensen Huang’s return as CEO.	high
+E0144	yes	yes	huang	critical	2	not_mentioned	testimony	yes	requested Mr. Huang testify in a classified hearing	high
+E0145	yes	yes	nvidia	critical	2	not_mentioned	legislation	repost_only	serious questions about the company’s exposure to the Chinese military and the national security risks	high
+E0146	yes	yes	huang	supportive	0	not_mentioned	none	repost_only	Huang has remained calm under pressure	medium
+E0147	yes	yes	administration	neutral	0	critical	none	yes	Is Trump selling out American national security for his own payday?	high
+E0148	yes	yes	nvidia	hostile	3	not_mentioned	none	yes	This whole thing smacks of corruption.	medium
+E0149	yes	yes	nvidia	hostile	3	critical	none	repost_only	Increasingly it looks like they were in bed with communist China	high
+E0150	no	na	na	na	na	na	na	na	Global AI safeguards	high
+E0151	no	na	na	na	na	na	na	na	Guardrails for frontier AI developers	high
+E0152	yes	yes	huang	critical	1	not_mentioned	none	repost_only	just went after Nvidia CEO Jensen Huang over a report	medium
+E0153	yes	no	nvidia	critical	2	not_mentioned	investigation	yes	I’m sickened and outraged on behalf of our service members. We can’t let this scandal go.	medium
+E0154	yes	yes	other	neutral	0	not_mentioned	investigation	yes	NVIDIA CEO Jensen Huang can help Congress.	high
+E0155	yes	yes	huang	critical	1	not_mentioned	none	repost_only	"Jensen Huang removed a statement about how ""Nvidia complied with all export controls"""	high
+E0156	yes	yes	huang	critical	1	not_mentioned	none	yes	the worst performance by a corporate executive before the United States Congress in recent memory	high
+E0157	yes	no	administration	neutral	0	critical	none	yes	Howard Lutnick was turning the other way and seemingly allowing our high tech chips to go through to China.	high
+E0158	yes	yes	huang	hostile	2	critical	investigation	yes	willful blindness at the top and witness coaching from this administration put our national security at risk	high
+E0159	no	na	na	na	na	na	na	na	Cybersecurity funding after alleged China-linked hacking	medium
+E0160	yes	yes	other	critical	2	not_mentioned	investigation	yes	he is aware of his responsibility to file what we call foreign contact reports	medium
+E0161	yes	no	nvidia	critical	1	not_mentioned	none	yes	Success does not immunize you from responsibility.	medium
+E0162	no	na	na	na	na	na	na	na	Chip Roy's political future	high
+E0163	no	na	na	na	na	na	na	na	Lutnick's position and library donation	high
+E0164	yes	yes	huang	hostile	3	not_mentioned	resignation_or_removal	yes	Intentional omission on a security clearance form is a criminal act	high
+E0165	yes	no	other	neutral	0	not_mentioned	none	yes	Export controls and chips going to China aren't a side issue.	high
+E0166	yes	yes	process	neutral	0	not_mentioned	none	yes	Jensen Huang’s appearance on Capitol Hill	high
+E0167	no	na	na	na	na	na	na	na	TSMC groundbreaking in Phoenix	high
+E0168	no	na	na	na	na	na	na	na	Criticism of an unspecified administration action	low
+E0169	yes	yes	administration	critical	2	critical	testimony	yes	The NVIDIA board originally did the right thing by having Jensen Huang resign.	high
+E0170	yes	no	administration	neutral	0	critical	testimony	yes	Trump owns tens of millions in Nvidia stock	high
+E0171	yes	no	other	neutral	0	not_mentioned	legislation	yes	I'm leading the AI Overwatch Act to block our best chips from getting to China.	high
+E0172	yes	no	administration	neutral	0	critical	none	yes	Iran. Epstein. Nvidia. @JDVance in 3 words.	low
+E0173	yes	no	administration	neutral	0	critical	investigation	yes	whether decisions about AI chips and China are being made for our national security or for the Trump family's portfolio	high
+E0174	yes	yes	nvidia	critical	1	not_mentioned	none	yes	NVIDIA changed its accounting practices. Jensen Huang’s testimony today only raises more questions.	high
+E0175	yes	no	administration	neutral	0	critical	none	yes	just to keep the party going in the stock market for companies like Nvidia	high
+E0176	no	na	na	na	na	na	na	na	Arizona economy and TSMC expansion	high
+E0177	no	na	na	na	na	na	na	na	Intelligence Committee absence from unspecified proceedings	low
+E0178	yes	yes	nvidia	critical	1	not_mentioned	none	yes	So, it’s one of three things: a lie, a damn lie, or a coincidence…	medium
+E0179	yes	no	other	neutral	0	not_mentioned	investigation	yes	Our job in Congress is to do what is best for the American people, not Nvidia’s shareholders.	medium
+E0180	yes	yes	huang	hostile	2	not_mentioned	none	yes	I warned him about meeting with Chinese military companies and companies trying to circumvent our export controls.	medium
+E0181	yes	no	china	neutral	0	not_mentioned	legislation	yes	stop China from accessing our advanced chips	high
+E0182	yes	yes	huang	critical	2	critical	testimony	yes	Huang must testify at a full public hearing	high
+E0183	no	na	na	na	na	na	na	na	TSMC expansion announcement	high
+E0184	yes	yes	process	neutral	0	not_mentioned	none	yes	discuss Jensen Huang’s hearing before the Senate Banking Committee	high
+E0185	yes	yes	huang	hostile	2	not_mentioned	none	yes	"Huang had all those facts. It's not a ""delight,"" it's a danger to our national security."	high
+E0186	yes	yes	huang	critical	1	not_mentioned	none	repost_only	Watch @SenWarren hold him accountable	medium
+E0187	no	na	na	na	na	na	na	na	Praise for congressional colleagues	high
+E0188	yes	yes	process	neutral	0	not_mentioned	none	yes	talk about the latest on Jensen Huang	high
+E0189	yes	no	huang	critical	1	not_mentioned	none	yes	How could such a smart man have been so stupid?	medium
+E0190	yes	no	nvidia	critical	2	not_mentioned	other	yes	"NVIDIA's board deserves an ""F"" in corporate governance."	high
+E0191	yes	yes	other	critical	1	not_mentioned	legislation	repost_only	the Jensen Huang scandal make clear that 'just trust us' is no longer acceptable policy	medium
+E0192	yes	no	administration	neutral	0	supportive	legislation	yes	build on @POTUS’s policies to stop our best chips from being sold to China	high
+E0193	no	na	na	na	na	na	na	na	Lutnick testimony and unspecified export controls	medium
+E0194	yes	yes	nvidia	critical	2	not_mentioned	investigation	repost_only	Congress must find out if Nvidia knew that some of its customers appear to have been front companies	high
+E0195	yes	yes	huang	hostile	3	not_mentioned	none	repost_only	These lies were not accidental. They were part of a deliberate strategy	high
+E0196	no	na	na	na	na	na	na	na	Arizona TSMC investment	high
+E0197	no	na	na	na	na	na	na	na	GOP leadership and congressional leverage	high
+E0198	yes	yes	huang	critical	1	not_mentioned	other	repost_only	he failed to recognize the national security risks of China gaining access to America’s most advanced AI chips	high
+E0199	no	na	na	na	na	na	na	na	Link-only reply	low
+E0200	yes	no	china	neutral	0	not_mentioned	none	repost_only	We’re winning the chip war and the software battle — we cannot hand that advantage over.	medium
+E0201	yes	yes	other	neutral	0	not_mentioned	none	yes	Jensen Huang says his company didn’t donate $25 million for President Trump’s ballroom	high
+E0202	yes	yes	other	neutral	0	not_mentioned	none	repost_only	Senate Banking Committee members who spoke today at the Jensen Huang hearing	high
+E0203	no	na	na	na	na	na	na	na	Fifth TSMC factory groundbreaking	high
+E0204	yes	no	administration	critical	2	critical	investigation	yes	Allegations that NVIDIA chips were funneled to China for military use demand a full investigation	high
+E0205	yes	no	other	neutral	0	not_mentioned	legislation	yes	We are in a Super Intelligence arms race with China powered by advanced chips	medium
+E0206	yes	yes	huang	critical	2	not_mentioned	other	repost_only	Whether Jensen Huang was naive, willfully ignorant, or overtly complicit	high
+E0207	yes	yes	process	neutral	0	not_mentioned	none	repost_only	Nvidia &amp; Jensen Huang	high
+E0208	yes	yes	administration	neutral	0	critical	none	yes	Why was he so desperate to reinstate Jensen Huang?	high
+E0209	yes	yes	process	neutral	0	not_mentioned	none	yes	What we learned from Nvidia CEO Jensen Huang’s testimony	high
+E0210	yes	yes	huang	hostile	3	not_mentioned	none	yes	failing to disclose his relationship with Alice Huang, I would have been fired and prosecuted.	high
+E0211	yes	yes	huang	critical	1	not_mentioned	none	yes	How could he not have known the company was selling billions of dollars worth of chips to China?	medium
+E0212	no	na	na	na	na	na	na	na	TSMC groundbreaking and US production	high
+E0213	no	na	na	na	na	na	na	na	Arizona chipmaking and US competitiveness	high
+E0214	yes	no	nvidia	critical	2	not_mentioned	testimony	yes	Congress needs answers from NVIDIA	high
+E0215	yes	yes	administration	neutral	0	critical	testimony	yes	Reports that he interfered in investigations into national security threats involving Jensen Huang	high
+E0216	no	na	na	na	na	na	na	na	Christmas party and food	high
+E0217	yes	yes	administration	neutral	0	critical	other	yes	Trump and his family have nearly a dozen financial links to Nvidia	high
+E0218	yes	yes	nvidia	hostile	2	not_mentioned	investigation	yes	Nvidia and Jensen Huang are trying to do cleanup and damage control.	medium
+E0219	yes	no	other	neutral	0	not_mentioned	investigation	yes	How did advanced American AI chips end up in China?	high
+E0220	yes	yes	huang	supportive	0	not_mentioned	none	repost_only	Jensen Huang is an American Hero	high
+E0221	yes	yes	huang	critical	2	not_mentioned	testimony	yes	Congress still needs answers from NVIDIA CEO Jensen Huang about what information may have been accessed.	high
+E0222	no	na	na	na	na	na	na	na	Domestic chips and technology leadership	high
+E0223	yes	yes	administration	neutral	0	critical	testimony	yes	JD Vance and the White House have a lot of questions to answer.	high
+E0224	yes	yes	huang	critical	1	neutral	none	repost_only	I find that incredible. He didn't mention that yesterday.	high
+E0225	yes	yes	huang	hostile	3	not_mentioned	resignation_or_removal	repost_only	Jensen Huang remains as CEO after less than two weeks out of the job.	medium
+E0226	yes	yes	process	neutral	0	not_mentioned	none	repost_only	says he doesn’t know how his company’s chips allegedly helped train Chinese satellites	high
+E0227	yes	yes	huang	critical	2	not_mentioned	investigation	yes	after Nvidia sold them to her company, Megaspeed	high
+E0228	no	na	na	na	na	na	na	na	Praise for Chip Roy	high
+E0229	yes	yes	huang	critical	2	critical	investigation	yes	unconvincing answers - about everything from Jensen Huang's affairs to just what he knew about Nvidia's chips going to China	high
+E0230	no	na	na	na	na	na	na	na	Global race to develop AI	high
+E0231	yes	yes	huang	hostile	3	not_mentioned	none	repost_only	I think it's painfully obvious that you were dishonest to your investors	high
+E0232	yes	yes	process	neutral	0	neutral	none	repost_only	Prosecutors are treating Nvidia as a witness	high
+E0233	yes	yes	huang	critical	2	not_mentioned	testimony	yes	the critical counterintelligence questions raised by Jensen Huang’s testimony today, and why further questioning in a classified setting is imperative	high
+E0234	yes	yes	huang	critical	2	not_mentioned	testimony	repost_only	they deserve clear, public answers	high
+E0235	no	na	na	na	na	na	na	na	TSMC investment and competitiveness with China	high
+E0236	yes	yes	huang	supportive	0	supportive	none	yes	there aren’t enough facts showing he was in a relationship with a Chinese spy	high
+E0237	yes	yes	other	neutral	0	not_mentioned	legislation	yes	Those [chip] controls aren't nearly as secure as they need to be.	medium
+E0238	yes	no	china	neutral	0	not_mentioned	halt_sales	repost_only	"China ""smuggles about 22% of the chips"" through data centers overseas."	high
+E0239	yes	yes	process	neutral	0	not_mentioned	none	yes	I'm heading to the Capitol to question Jensen Huang, the CEO of NVIDIA.	high
+E0240	no	na	na	na	na	na	na	na	TSMC expansion in Phoenix	high
+E0241	yes	no	nvidia	critical	2	not_mentioned	investigation	yes	dedicate more resources at NVIDIA to investigate these cases and prevent this from happening again.	high
+E0242	yes	yes	other	neutral	0	neutral	other	repost_only	demanding that he turn over the reported classified March memo	medium
+E0243	no	na	na	na	na	na	na	na	US and Texas manufacturing investment	high
+E0244	no	na	na	na	na	na	na	na	Praise for Chip Roy	high
+E0245	yes	yes	nvidia	critical	1	not_mentioned	none	yes	Now he claims to support its America First principle. Their reversal is not credible.	high
+E0246	yes	yes	huang	critical	1	not_mentioned	none	repost_only	Huang says he doesn’t recall the legislation even though he has personally attacked the bill publicly.	high
+E0247	yes	yes	administration	neutral	0	critical	other	yes	The Jensen Huang scandal exposes exactly what’s wrong with this corrupt administration	high
+E0248	yes	yes	huang	critical	1	not_mentioned	none	yes	Or is he just lying?	medium
+E0249	no	na	na	na	na	na	na	na	Timeline for TSMC Arizona project	high
+E0250	yes	yes	administration	critical	1	critical	testimony	yes	Jensen Huang’s testimony today raised more questions than it answered	high
+E0251	yes	no	nvidia	critical	2	not_mentioned	halt_sales	yes	we need stronger guardrails to stop U.S. AI chips from being smuggled abroad.	medium
+E0252	yes	yes	huang	hostile	2	not_mentioned	none	repost_only	Your RECKLESSNESS led to your chips ending up in the hands of our biggest adversary!	high
+E0253	yes	yes	process	neutral	0	not_mentioned	none	yes	discuss Nvidia CEO Jensen Huang’s testimony on Capitol Hill	high
+E0254	yes	yes	administration	critical	2	critical	testimony	yes	We should be having open, transparent hearings on Nvidia with Jensen Huang	high
+E0255	no	na	na	na	na	na	na	na	TSMC groundbreaking announcement	high
+E0256	yes	yes	process	neutral	0	not_mentioned	none	repost_only	Huang: I don't know	high
+E0257	yes	yes	huang	critical	2	not_mentioned	testimony	yes	Either Jensen Huang didn't know, or he was complicit.	medium
+E0258	no	na	na	na	na	na	na	na	Export-control bills and request for support	medium
+E0259	no	na	na	na	na	na	na	na	US chip production and TSMC groundbreaking	high
+E0260	no	na	na	na	na	na	na	na	Arizona visit and TSMC groundbreaking	high
+E0261	yes	yes	other	neutral	0	not_mentioned	none	yes	Where was Abdul and the rest of the socialists when Eric Swalwell was sleeping with a Chinese spy?	medium
+E0262	yes	yes	huang	critical	2	critical	investigation	yes	Why did Jensen Huang donate $25 million to Trump's ballroom	high
+E0263	no	na	na	na	na	na	na	na	Link-only reply	low
+E0264	no	na	na	na	na	na	na	na	AI-assisted intrusions linked to China	high
+E0265	yes	yes	huang	critical	1	neutral	none	yes	Jensen Huang claims he didn't know Trump and Howard Lutnick were major investors in Nvidia.	high
+E0266	yes	yes	other	critical	1	not_mentioned	none	yes	one standard for billionaires and another for everyone else	medium
+E0267	yes	no	process	neutral	0	not_mentioned	none	repost_only	following a transcribed interview with NVIDIA General Counsel Tim Teter	high
+E0268	yes	no	nvidia	critical	1	not_mentioned	none	repost_only	Nvidia’s national security credibility did not take a hit this week, because it never existed in the first place.	high
+E0269	yes	yes	huang	hostile	3	critical	investigation	yes	he cannot be trusted to tell the truth	high
+E0270	yes	no	administration	neutral	0	critical	investigation	yes	the Judiciary committee should start probing whether high crimes were committed within the Commerce Department	high
+E0271	yes	no	other	neutral	0	not_mentioned	other	yes	No one has tied these modules to Megaspeed	high
+E0272	yes	yes	huang	critical	2	not_mentioned	testimony	yes	Congress needs answers, and Huang’s testimony this week will hopefully be a start.	high
+E0273	yes	yes	huang	critical	2	critical	halt_sales	yes	Jensen Huang has pressured the admin to do just that — boosting NVIDIA’s profits but threatening our national security.	high
+E0274	yes	yes	huang	hostile	2	critical	investigation	yes	Huang’s misconduct, Nvidia’s business practices and how they undermined national security	high
+E0275	yes	yes	huang	critical	2	not_mentioned	testimony	yes	We need answers from Jensen Huang on two things.	high
+E0276	yes	yes	process	neutral	0	not_mentioned	none	repost_only	Embattled Nvidia CEO Jensen Huang Just Testified Before The House in a Closed-Door Interview	high
+E0277	yes	yes	administration	hostile	3	critical	none	yes	he then gave $25 million to Trump and got the exemption	high
+E0278	no	na	na	na	na	na	na	na	Unspecified gap in US AI policy	low
+E0279	yes	yes	huang	neutral	0	not_mentioned	none	repost_only	Jensen Huang could not recall if he had an active security clearance	medium
+E0280	yes	yes	administration	neutral	0	critical	none	repost_only	Donald Trump helps out his billionaire benefactors.	high
+E0281	yes	yes	huang	hostile	3	not_mentioned	none	repost_only	Mr. Huang has repeatedly lied to the American people, lied to his investors, and perhaps lied to government regulators.	high
+E0282	yes	no	china	neutral	0	not_mentioned	halt_sales	yes	We cannot give China the upper hand by allowing our most advanced chips to fall into its hands.	high
+E0283	no	na	na	na	na	na	na	na	TSMC investment announcement	high
+E0284	yes	yes	administration	neutral	0	critical	testimony	repost_only	Howard Luttnick is cheerleading the sale of these chips into Asia	high
+E0285	yes	yes	huang	hostile	2	not_mentioned	none	repost_only	Banks accused Huang of dismissing national security warnings.	high
+E0286	yes	no	administration	neutral	0	critical	investigation	repost_only	urging them to review conflicts of interests between the White House and Nivdia	medium
+E0287	yes	yes	process	neutral	0	not_mentioned	none	yes	What do you want to hear senators ask him?	high
+E0288	yes	no	administration	neutral	0	critical	testimony	yes	he should have no problem answering our questions in public, under oath.	high
+E0289	yes	yes	huang	critical	2	critical	investigation	yes	Now Huang thinks he has some sort of immunity.	high
+E0290	no	na	na	na	na	na	na	na	Federal oversight and generic AI export controls	medium
+E0291	no	na	na	na	na	na	na	na	Tribute to Chip Roy	high
+E0292	yes	yes	huang	hostile	3	not_mentioned	none	repost_only	It's been publicly reported that you concealed information to investors again	high
+E0293	no	na	na	na	na	na	na	na	Hearing and smuggling to unspecified adversaries	medium
+E0294	yes	yes	huang	critical	1	not_mentioned	none	yes	edited out of his opening statement that “Nvidia complied with all U.S. export controls.” Weird.	high
+E0295	yes	yes	administration	neutral	0	critical	none	yes	Donald Trump allegedly made up to $15 million on Nvidia stock after pushing for Jensen Huang’s return.	high
+E0296	yes	yes	huang	critical	2	critical	testimony	yes	Americans need full, public, and transparent testimony from Jensen Huang.	high
+E0297	no	na	na	na	na	na	na	na	Alice Huang's ties and FBI investigation	medium
+E0298	no	na	na	na	na	na	na	na	Data center power costs	high
+E0299	no	na	na	na	na	na	na	na	Arizona TSMC groundbreaking	high
+E0300	no	na	na	na	na	na	na	na	TSMC Phoenix investment and groundbreaking	high
+E0301	yes	yes	huang	hostile	3	critical	none	yes	accused of allowing the most advanced AI chips to get into the hands of the Chinese government	high
+E0302	yes	yes	huang	critical	1	not_mentioned	none	repost_only	What I found not believable is that he denied ever knowing Kang Wei	medium
+E0303	yes	yes	huang	hostile	3	not_mentioned	none	repost_only	basic questions? AUCHINCLOSS: Yes	high
+E0304	yes	no	other	neutral	0	not_mentioned	legislation	repost_only	the ongoing Nvidia scandal	medium
+E0305	yes	no	administration	neutral	0	critical	testimony	yes	why he has let Nvidia sell chips to China	high
+E0306	yes	no	administration	neutral	0	critical	none	repost_only	I have big questions for him. I think that he is integral in this.	high
+E0307	yes	yes	huang	hostile	2	critical	testimony	yes	spent years boosting the profits of his company by putting America’s national security at risk	high
+E0308	yes	yes	huang	critical	1	not_mentioned	none	yes	I have little confidence in his ability to safeguard America’s national security interests.	high
+E0309	yes	yes	administration	neutral	0	neutral	none	repost_only	Now, Jensen said it was not connected	medium
+E0310	yes	yes	huang	critical	1	not_mentioned	none	repost_only	I appreciate that he acknowledged mistakes he made	high
+E0311	no	na	na	na	na	na	na	na	Caucus endorsement of permitting bill	medium
+E0312	yes	yes	administration	neutral	0	critical	none	yes	Perhaps they’re covering up for putting Trump and his cabinet's financial interests ahead of our national security.	high
+E0313	yes	yes	huang	supportive	0	not_mentioned	investigation	repost_only	must be allowed to go and continue to develop what he does better than anyone in the World	high
+E0314	yes	yes	other	neutral	0	not_mentioned	other	repost_only	Disappointing to most Americans because they want to know what's going on.	high
+E0315	yes	yes	other	critical	2	not_mentioned	testimony	yes	THE QUESTIONS AND HIS ANSWERS SHOULD BE PUBLIC.	medium
+E0316	yes	yes	nvidia	hostile	3	critical	other	yes	Nvidia has spent years flouting, circumventing, and seeking to weaken export controls.	high
+E0317	yes	yes	administration	neutral	0	critical	none	repost_only	why he didn’t close obvious loopholes	high
+E0318	yes	yes	process	neutral	0	not_mentioned	none	repost_only	what he plans to ask Nvidia’s Jensen Huang	high
+E0319	no	na	na	na	na	na	na	na	Trump stock trading and trading ban	high
+E0320	yes	yes	administration	critical	2	critical	testimony	yes	investigations into Jensen Huang's threat to national security	high
+E0321	yes	no	other	neutral	0	not_mentioned	other	yes	the alleged AI/GPU scandal	medium
+E0322	yes	yes	administration	critical	2	critical	investigation	yes	serious questions involving our national security and potential violations of the law	medium
+E0323	no	na	na	na	na	na	na	na	News segment and interview link	low
+E0324	yes	yes	huang	critical	1	not_mentioned	none	repost_only	Jensen Huang has been very naive about the challenge we face from China.	high
+E0325	yes	no	administration	neutral	0	critical	none	yes	President Trump seems to prioritize raising Nvidia stock over U.S. national security.	high
+E0326	no	na	na	na	na	na	na	na	Healthcare price competition and HSAs	high
+E0327	yes	yes	other	neutral	0	not_mentioned	legislation	yes	Yesterday's hearing with Jensen Huang showed exactly why Congress needs to take action NOW.	high
+E0328	yes	yes	nvidia	hostile	3	not_mentioned	none	repost_only	it said that Alice Huang was NOT in fact the chairwoman, but just a Megaspeed sales executive.	medium
+E0329	yes	yes	administration	critical	1	critical	investigation	yes	sure looks like an effort to get ahead of real oversight.	high
+E0330	no	na	na	na	na	na	na	na	TSMC expansion and Arizona employment	high
+E0331	yes	yes	huang	hostile	3	not_mentioned	none	repost_only	Even when you sleep with a spy, endanger our national security and our national economy.	high
+E0332	yes	yes	process	neutral	0	not_mentioned	none	repost_only	Huang says has no knowledge of China’s Ministry of State of Security	high
+E0333	yes	yes	huang	critical	1	not_mentioned	none	yes	Why would Jensen Huang have taken this out of his testimony?	medium
+E0334	yes	yes	nvidia	neutral	0	not_mentioned	none	repost_only	Nvidia strengthens AI chip export controls	high
+E0335	yes	yes	huang	hostile	3	not_mentioned	resignation_or_removal	yes	Jensen Huang should resign.	high
+E0336	yes	yes	huang	hostile	3	critical	investigation	repost_only	borderline espionage	high
+E0337	yes	no	administration	neutral	0	critical	none	yes	Nobody has assurances on everything.	medium
+E0338	yes	yes	huang	hostile	3	not_mentioned	none	repost_only	his fidelity ought to be to the United States of America	high
+E0339	yes	no	nvidia	critical	2	not_mentioned	testimony	yes	"The American people deserve more than ""I don't know."" We need real answers."	medium
+E0340	yes	yes	other	critical	1	not_mentioned	legislation	yes	the Jensen Huang scandal make clear that 'just trust us' is no longer acceptable policy	medium
+E0341	yes	no	nvidia	critical	2	not_mentioned	investigation	yes	if Nvidia adequately protected our chips.	high
+E0342	yes	no	administration	neutral	0	critical	none	yes	Questions Trump's Chip Sale to China	medium
+E0343	yes	yes	other	neutral	0	not_mentioned	other	yes	72 Hours to Apologize Over Jensen Huang Hearing	medium
+E0344	no	na	na	na	na	na	na	na	Unspecified reaction	low
+E0345	no	na	na	na	na	na	na	na	US investment and trade with Syria	high
+E0346	yes	no	other	neutral	0	not_mentioned	other	yes	As yesterday’s NVIDIA hearing showed, strengthening domestic R&amp;D and enforcing strict export guardrails go hand in hand.	high
+E0347	yes	no	administration	neutral	0	critical	other	yes	Trump’s involvement in the Nvidia scandal raises serious questions	high
+E0348	yes	yes	other	critical	2	not_mentioned	testimony	yes	Why are Congressional Republicans shielding Jensen Huang from a public hearing?	medium
+E0349	no	na	na	na	na	na	na	na	Family vacation and praise for Chip	high
+E0350	no	na	na	na	na	na	na	na	Affordability and energy permitting	high
+E0351	no	na	na	na	na	na	na	na	House floor tribute to Chip Roy	high
+E0352	no	na	na	na	na	na	na	na	Chip Roy's future party role	high
+E0353	yes	no	administration	neutral	0	critical	testimony	yes	I hope we can hold a joint hearing with Secretary Lutnick.	high
+E0354	yes	yes	administration	neutral	0	critical	investigation	yes	how did hundreds of servers in China end up with America’s most advanced AI chips	medium
+E0355	yes	yes	china	neutral	0	not_mentioned	none	repost_only	Substantive, focused on CCP leaders, and brought up the Chinese regime's genocide of Uyghurs	high
+E0356	yes	yes	huang	critical	2	not_mentioned	testimony	yes	There are many, many questions that Mr. Huang still needs to answer.	high
+E0357	yes	yes	huang	critical	1	not_mentioned	none	yes	You think that was a true statement?	medium
+E0358	yes	yes	huang	hostile	3	not_mentioned	none	yes	Anyone else who withheld what Jensen Huang withheld would've been fired or even prosecuted.	high
+E0359	yes	yes	huang	critical	1	critical	none	repost_only	he testified, which I’m not sure is really believable, that he didn’t know who Alice Huang’s husband was.	high
+E0360	no	na	na	na	na	na	na	na	Domestic chip investment and race with China	high
+E0361	yes	yes	huang	critical	2	critical	testimony	yes	I’ll be pressing for answers from Nvidia CEO Jensen Huang	high
+E0362	no	na	na	na	na	na	na	na	AI development and Trump family interests	high
+E0363	no	na	na	na	na	na	na	na	Praise for Chip Roy	high
+E0364	yes	yes	administration	critical	2	critical	investigation	yes	whether a U.S. company, the President, VP, or Commerce Secretary jeopardized national security	medium
+E0365	no	na	na	na	na	na	na	na	Presidential shout-out at TSMC groundbreaking	high
+E0366	yes	yes	administration	neutral	0	critical	testimony	yes	why you sold out the American people to help the NVIDIA CEO turn a profit	medium
+E0367	no	na	na	na	na	na	na	na	US AI advantage and Beijing	medium
+E0368	yes	yes	nvidia	hostile	2	not_mentioned	none	repost_only	NVIDIA had a pattern of disregard for national security that endangered America’s lead in the AI race	high
+E0369	yes	yes	huang	hostile	3	not_mentioned	none	yes	Jensen Huang’s stream of lies continues to flow.	high
+E0370	yes	yes	administration	neutral	0	critical	other	yes	apparently that only applies to his buddy Jensen	medium
+E0371	no	na	na	na	na	na	na	na	Hearing on unspecified export controls	medium
+E0372	yes	yes	huang	critical	1	neutral	none	yes	I know very little about what’s happening at my company.	medium
+E0373	yes	yes	administration	critical	1	critical	none	yes	Pres. Trump pressured Nvidia to reinstate its CEO, despite an affair with an alleged Chinese spy.	medium
+E0374	no	na	na	na	na	na	na	na	Link-only reply	low
+E0375	yes	yes	administration	neutral	0	critical	investigation	yes	Trump pushed for Jensen to get his job back. This reeks of corruption.	high
+E0376	no	na	na	na	na	na	na	na	TSMC expansion and Arizona jobs	high
+E0377	yes	yes	huang	critical	1	not_mentioned	none	repost_only	This shows no concern for human rights.	high
+E0378	yes	yes	administration	neutral	0	critical	none	repost_only	Nothing funnier than Trump just throwing anchor after anchor at Vance	high
+E0379	yes	no	other	neutral	0	not_mentioned	none	repost_only	It's also why export controls on advanced AI chips matter: they keep the gap.	medium
+E0380	yes	no	administration	neutral	0	critical	investigation	repost_only	Trump is keeping Americans and Congress in the dark on his Nvidia intervention	high
+E0381	yes	no	administration	neutral	0	critical	investigation	yes	We need a full investigation, not a shrug from the Trump Administration.	high
+E0382	yes	yes	administration	neutral	0	critical	testimony	repost_only	The vice president has a lot to answer for	high
+E0383	yes	yes	huang	critical	1	not_mentioned	none	repost_only	That didn’t raise any red flags?	high
+E0384	yes	yes	process	neutral	0	not_mentioned	none	repost_only	Huang has been getting grilled by both sides of the aisle.	high
+E0385	yes	yes	huang	critical	1	not_mentioned	none	repost_only	claims his personal relationship had no bearing on policies that directly benefited the woman involved.	medium
+E0386	yes	yes	administration	neutral	0	critical	legislation	yes	putting his own income ahead of our national security	high
+E0387	yes	yes	huang	hostile	2	not_mentioned	none	repost_only	"what he’s calling ""willful blindness"" from CEO Jensen Huang"	high
+E0388	yes	yes	administration	neutral	0	critical	none	yes	Millions made from advocating for Huang’s reinstatement.	medium
+E0389	no	na	na	na	na	na	na	na	Lutnick's deputies going to the FBI	low
+E0390	yes	yes	nvidia	critical	2	supportive	halt_sales	repost_only	it found ways to skirt export control laws	medium
+E0391	yes	no	nvidia	critical	1	not_mentioned	none	yes	It just keeps getting worse	high
+E0392	yes	yes	huang	hostile	3	critical	none	yes	Jensen Huang lied about his affair to his own company	high
+E0393	no	na	na	na	na	na	na	na	Gender comparison over a CEO's reinstatement	medium
+E0394	yes	yes	huang	hostile	3	not_mentioned	none	yes	Jensen Huang's testimony today was riddled with misleading statements and unbelievable claims of ignorance.	high
+E0395	yes	yes	huang	hostile	2	not_mentioned	testimony	yes	a man trying to avoid responsibility for jeopardizing our national security.	high
+E0396	no	na	na	na	na	na	na	na	China and domestic superintelligence development	high
+E0397	yes	yes	huang	critical	1	not_mentioned	none	repost_only	Was that a true statement?	high
+E0398	yes	yes	huang	hostile	3	not_mentioned	investigation	yes	Huang was lying when he told Bloomberg he had no knowledge of Chinese chip smuggling.	high
+E0399	yes	yes	huang	critical	2	not_mentioned	testimony	yes	With Jensen Huang before Congress this week, here's what I told @BBCNews: We need answers.	medium
+E0400	yes	yes	nvidia	critical	1	not_mentioned	none	yes	I am concerned, very much, about some of the deals that were taking place	medium
+E0401	yes	yes	huang	critical	1	not_mentioned	none	yes	None of Jensen Huang's stories add up.	medium
+E0402	yes	yes	huang	critical	1	not_mentioned	none	yes	the guy in the Senate today who seems to know almost nothing about how his company works.	high
+E0403	no	na	na	na	na	na	na	na	Character expectations for leaders	low
+E0404	yes	yes	other	critical	2	not_mentioned	testimony	yes	I wish this hearing with NVIDIA CEO Jensen Huang was open to the public.	medium
+E0405	yes	no	other	neutral	0	not_mentioned	legislation	yes	so that our most advanced chips and powerful compute don't end up in China	high
+E0406	yes	yes	huang	hostile	3	not_mentioned	none	repost_only	I think you sold out your country.	high
+E0407	no	na	na	na	na	na	na	na	AI development race with China	high
+E0408	yes	no	other	neutral	0	not_mentioned	none	yes	All the Places Nvidia Chips Have Turned Up Where They Don’t Belong	high
+E0409	yes	yes	administration	hostile	3	critical	none	repost_only	the money that they're making off of selling our critical national secrets, advanced AI chips to China	high
+E0410	yes	yes	administration	neutral	0	critical	investigation	yes	whether this president and his family profited because of it	medium
+E0411	yes	yes	other	neutral	0	not_mentioned	legislation	yes	Your family’s trust sold Nvidia stock just weeks before these allegations involving Jensen Huang were made public	high
+E0412	no	na	na	na	na	na	na	na	Endorsement emoji and link	low
+E0413	yes	no	nvidia	critical	2	not_mentioned	investigation	yes	Nvidia can't hide from questions when our national security and our AI race with China are on the line.	high
+E0414	yes	no	administration	neutral	0	critical	none	yes	Howard Lutnick just backed out of testifying in front of the Senate about his role in the NVIDIA scandal.	medium
+E0415	yes	yes	other	critical	2	not_mentioned	other	yes	Jensen Huang’s testimony underscored the need to protect American technology through stronger export controls	medium
+E0416	yes	yes	administration	hostile	2	critical	resignation_or_removal	yes	ignored Jensen Huang’s recklessness	high
+E0417	yes	no	china	neutral	0	not_mentioned	none	yes	advanced American chips are being diverted to Chinese-owned companies	high
+E0418	yes	yes	administration	neutral	0	critical	none	repost_only	I believe this shows this administration has put our national security up for sale.	high
+E0419	yes	yes	huang	hostile	3	not_mentioned	none	yes	Jensen Huang lied to the public and he lied to his investors.	high
+E0420	yes	yes	other	neutral	0	not_mentioned	legislation	yes	Nvidia CEO Jensen Huang is headed to Capitol Hill this week to answer serious questions	medium
+E0421	yes	yes	administration	critical	1	critical	investigation	yes	Nvidia’s CEO was reportedly involved with a Chinese spy.	medium
+E0422	yes	yes	huang	critical	2	not_mentioned	none	yes	We cannot afford to be careless with technology that puts American service members’ lives at risk.	high
+E0423	no	na	na	na	na	na	na	na	Arizona TSMC factory	high
+E0424	yes	no	other	neutral	0	not_mentioned	none	yes	The Key Question of the Nvidia Scandal	medium
+E0425	no	na	na	na	na	na	na	na	American investment and Syrian trade	high
+E0426	yes	yes	administration	hostile	2	critical	none	yes	Then Huang, Trump and Lutnick handed China Nvidia’s top chips.	high
+E0427	yes	no	administration	neutral	0	critical	investigation	yes	Congress must learn what actual computer chips were sold to China.	high
+E0428	yes	yes	huang	critical	2	not_mentioned	testimony	yes	Jensen Huang needs to answer the hard questions	high
+E0429	yes	yes	huang	hostile	3	not_mentioned	none	yes	Jensen Huang put profit over American national security over and over again. I don't think he told the truth today.	high
+E0430	yes	yes	huang	critical	1	not_mentioned	none	yes	"Huang knew this and was still ""delighted."""	medium
+E0431	yes	no	process	neutral	0	not_mentioned	none	yes	A quick update on the Congressional stock trading ban, permitting, and the NVIDIA hearings	high
+E0432	yes	yes	huang	hostile	3	not_mentioned	none	repost_only	I think you sold out your country. You sold us out just to keep the stock market high.	high
+E0433	yes	yes	other	critical	2	not_mentioned	testimony	repost_only	ask Mr. Huang how export controls on chips may have been evaded	high
+E0434	yes	no	china	neutral	0	not_mentioned	halt_sales	repost_only	these chips did end up in China's hands, we have to make sure that that never happens again	medium
+E0435	yes	yes	huang	critical	2	not_mentioned	investigation	yes	Yet when billions of dollars worth of Nvidia chips end up in China, suddenly he claims he didn't know?	high
+E0436	yes	no	other	neutral	0	not_mentioned	halt_sales	yes	Why should we allow our most advanced semiconductor chips to power China’s military?	medium
+E0437	no	na	na	na	na	na	na	na	TSMC investment and US reindustrialization	high
+E0438	no	na	na	na	na	na	na	na	TSMC investments and Phoenix employment	high
+E0439	yes	yes	huang	hostile	3	critical	resignation_or_removal	repost_only	Jensen Huang should resign immediately, and if he refuses, Nvidia’s board should fire him.	high
+E0440	yes	no	nvidia	critical	1	not_mentioned	none	repost_only	corporate interest versus national interest	medium
+E0441	yes	yes	administration	neutral	0	critical	none	yes	Refusing to clearly answer whether Jensen Huang was investigated	high
+E0442	yes	yes	administration	neutral	0	critical	legislation	yes	The reinstatement of NVIDIA CEO Jensen Huang after Trump's interference	high
+E0443	no	na	na	na	na	na	na	na	Allegation of unspecified administration conspiracy	low
+E0444	yes	yes	administration	critical	2	critical	testimony	yes	Congress needs answers from Blanche, not just Huang.	medium
+E0445	yes	yes	huang	critical	2	not_mentioned	testimony	yes	He must explain what he knew and when he knew it	high

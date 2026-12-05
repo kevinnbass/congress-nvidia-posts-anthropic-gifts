@@ -1,0 +1,598 @@
+field	population	n	definition	coder_a	coder_b	count	comparison	scope	coder_c	agreement_cohort
+about	all selected posts	799	Coder A versus coder B, about; all selected posts	yes	yes	567	A–B	all selected posts		primary
+about	all selected posts	799	Coder A versus coder B, about; all selected posts	yes	no	1	A–B	all selected posts		primary
+about	all selected posts	799	Coder A versus coder B, about; all selected posts	no	yes	27	A–B	all selected posts		primary
+about	all selected posts	799	Coder A versus coder B, about; all selected posts	no	no	204	A–B	all selected posts		primary
+stance_hn	both coders about=yes	567	Coder A versus coder B, stance_hn; both coders about=yes	hostile	hostile	75	A–B	both coders about=yes		primary
+stance_hn	both coders about=yes	567	Coder A versus coder B, stance_hn; both coders about=yes	hostile	critical	12	A–B	both coders about=yes		primary
+stance_hn	both coders about=yes	567	Coder A versus coder B, stance_hn; both coders about=yes	hostile	neutral	7	A–B	both coders about=yes		primary
+stance_hn	both coders about=yes	567	Coder A versus coder B, stance_hn; both coders about=yes	hostile	supportive	0	A–B	both coders about=yes		primary
+stance_hn	both coders about=yes	567	Coder A versus coder B, stance_hn; both coders about=yes	hostile	unclear	0	A–B	both coders about=yes		primary
+stance_hn	both coders about=yes	567	Coder A versus coder B, stance_hn; both coders about=yes	critical	hostile	20	A–B	both coders about=yes		primary
+stance_hn	both coders about=yes	567	Coder A versus coder B, stance_hn; both coders about=yes	critical	critical	166	A–B	both coders about=yes		primary
+stance_hn	both coders about=yes	567	Coder A versus coder B, stance_hn; both coders about=yes	critical	neutral	6	A–B	both coders about=yes		primary
+stance_hn	both coders about=yes	567	Coder A versus coder B, stance_hn; both coders about=yes	critical	supportive	0	A–B	both coders about=yes		primary
+stance_hn	both coders about=yes	567	Coder A versus coder B, stance_hn; both coders about=yes	critical	unclear	0	A–B	both coders about=yes		primary
+stance_hn	both coders about=yes	567	Coder A versus coder B, stance_hn; both coders about=yes	neutral	hostile	17	A–B	both coders about=yes		primary
+stance_hn	both coders about=yes	567	Coder A versus coder B, stance_hn; both coders about=yes	neutral	critical	21	A–B	both coders about=yes		primary
+stance_hn	both coders about=yes	567	Coder A versus coder B, stance_hn; both coders about=yes	neutral	neutral	227	A–B	both coders about=yes		primary
+stance_hn	both coders about=yes	567	Coder A versus coder B, stance_hn; both coders about=yes	neutral	supportive	0	A–B	both coders about=yes		primary
+stance_hn	both coders about=yes	567	Coder A versus coder B, stance_hn; both coders about=yes	neutral	unclear	0	A–B	both coders about=yes		primary
+stance_hn	both coders about=yes	567	Coder A versus coder B, stance_hn; both coders about=yes	supportive	hostile	0	A–B	both coders about=yes		primary
+stance_hn	both coders about=yes	567	Coder A versus coder B, stance_hn; both coders about=yes	supportive	critical	0	A–B	both coders about=yes		primary
+stance_hn	both coders about=yes	567	Coder A versus coder B, stance_hn; both coders about=yes	supportive	neutral	0	A–B	both coders about=yes		primary
+stance_hn	both coders about=yes	567	Coder A versus coder B, stance_hn; both coders about=yes	supportive	supportive	7	A–B	both coders about=yes		primary
+stance_hn	both coders about=yes	567	Coder A versus coder B, stance_hn; both coders about=yes	supportive	unclear	1	A–B	both coders about=yes		primary
+stance_hn	both coders about=yes	567	Coder A versus coder B, stance_hn; both coders about=yes	unclear	hostile	1	A–B	both coders about=yes		primary
+stance_hn	both coders about=yes	567	Coder A versus coder B, stance_hn; both coders about=yes	unclear	critical	4	A–B	both coders about=yes		primary
+stance_hn	both coders about=yes	567	Coder A versus coder B, stance_hn; both coders about=yes	unclear	neutral	0	A–B	both coders about=yes		primary
+stance_hn	both coders about=yes	567	Coder A versus coder B, stance_hn; both coders about=yes	unclear	supportive	1	A–B	both coders about=yes		primary
+stance_hn	both coders about=yes	567	Coder A versus coder B, stance_hn; both coders about=yes	unclear	unclear	2	A–B	both coders about=yes		primary
+stance_hn	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, stance_hn; all selected posts; na retains out-of-scope judgments	hostile	hostile	75	A–B	all selected posts; na retains out-of-scope judgments		primary
+stance_hn	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, stance_hn; all selected posts; na retains out-of-scope judgments	hostile	critical	12	A–B	all selected posts; na retains out-of-scope judgments		primary
+stance_hn	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, stance_hn; all selected posts; na retains out-of-scope judgments	hostile	neutral	7	A–B	all selected posts; na retains out-of-scope judgments		primary
+stance_hn	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, stance_hn; all selected posts; na retains out-of-scope judgments	hostile	supportive	0	A–B	all selected posts; na retains out-of-scope judgments		primary
+stance_hn	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, stance_hn; all selected posts; na retains out-of-scope judgments	hostile	unclear	0	A–B	all selected posts; na retains out-of-scope judgments		primary
+stance_hn	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, stance_hn; all selected posts; na retains out-of-scope judgments	hostile	na	0	A–B	all selected posts; na retains out-of-scope judgments		primary
+stance_hn	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, stance_hn; all selected posts; na retains out-of-scope judgments	critical	hostile	20	A–B	all selected posts; na retains out-of-scope judgments		primary
+stance_hn	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, stance_hn; all selected posts; na retains out-of-scope judgments	critical	critical	166	A–B	all selected posts; na retains out-of-scope judgments		primary
+stance_hn	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, stance_hn; all selected posts; na retains out-of-scope judgments	critical	neutral	6	A–B	all selected posts; na retains out-of-scope judgments		primary
+stance_hn	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, stance_hn; all selected posts; na retains out-of-scope judgments	critical	supportive	0	A–B	all selected posts; na retains out-of-scope judgments		primary
+stance_hn	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, stance_hn; all selected posts; na retains out-of-scope judgments	critical	unclear	0	A–B	all selected posts; na retains out-of-scope judgments		primary
+stance_hn	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, stance_hn; all selected posts; na retains out-of-scope judgments	critical	na	0	A–B	all selected posts; na retains out-of-scope judgments		primary
+stance_hn	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, stance_hn; all selected posts; na retains out-of-scope judgments	neutral	hostile	17	A–B	all selected posts; na retains out-of-scope judgments		primary
+stance_hn	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, stance_hn; all selected posts; na retains out-of-scope judgments	neutral	critical	21	A–B	all selected posts; na retains out-of-scope judgments		primary
+stance_hn	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, stance_hn; all selected posts; na retains out-of-scope judgments	neutral	neutral	227	A–B	all selected posts; na retains out-of-scope judgments		primary
+stance_hn	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, stance_hn; all selected posts; na retains out-of-scope judgments	neutral	supportive	0	A–B	all selected posts; na retains out-of-scope judgments		primary
+stance_hn	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, stance_hn; all selected posts; na retains out-of-scope judgments	neutral	unclear	0	A–B	all selected posts; na retains out-of-scope judgments		primary
+stance_hn	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, stance_hn; all selected posts; na retains out-of-scope judgments	neutral	na	1	A–B	all selected posts; na retains out-of-scope judgments		primary
+stance_hn	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, stance_hn; all selected posts; na retains out-of-scope judgments	supportive	hostile	0	A–B	all selected posts; na retains out-of-scope judgments		primary
+stance_hn	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, stance_hn; all selected posts; na retains out-of-scope judgments	supportive	critical	0	A–B	all selected posts; na retains out-of-scope judgments		primary
+stance_hn	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, stance_hn; all selected posts; na retains out-of-scope judgments	supportive	neutral	0	A–B	all selected posts; na retains out-of-scope judgments		primary
+stance_hn	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, stance_hn; all selected posts; na retains out-of-scope judgments	supportive	supportive	7	A–B	all selected posts; na retains out-of-scope judgments		primary
+stance_hn	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, stance_hn; all selected posts; na retains out-of-scope judgments	supportive	unclear	1	A–B	all selected posts; na retains out-of-scope judgments		primary
+stance_hn	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, stance_hn; all selected posts; na retains out-of-scope judgments	supportive	na	0	A–B	all selected posts; na retains out-of-scope judgments		primary
+stance_hn	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, stance_hn; all selected posts; na retains out-of-scope judgments	unclear	hostile	1	A–B	all selected posts; na retains out-of-scope judgments		primary
+stance_hn	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, stance_hn; all selected posts; na retains out-of-scope judgments	unclear	critical	4	A–B	all selected posts; na retains out-of-scope judgments		primary
+stance_hn	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, stance_hn; all selected posts; na retains out-of-scope judgments	unclear	neutral	0	A–B	all selected posts; na retains out-of-scope judgments		primary
+stance_hn	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, stance_hn; all selected posts; na retains out-of-scope judgments	unclear	supportive	1	A–B	all selected posts; na retains out-of-scope judgments		primary
+stance_hn	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, stance_hn; all selected posts; na retains out-of-scope judgments	unclear	unclear	2	A–B	all selected posts; na retains out-of-scope judgments		primary
+stance_hn	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, stance_hn; all selected posts; na retains out-of-scope judgments	unclear	na	0	A–B	all selected posts; na retains out-of-scope judgments		primary
+stance_hn	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, stance_hn; all selected posts; na retains out-of-scope judgments	na	hostile	1	A–B	all selected posts; na retains out-of-scope judgments		primary
+stance_hn	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, stance_hn; all selected posts; na retains out-of-scope judgments	na	critical	7	A–B	all selected posts; na retains out-of-scope judgments		primary
+stance_hn	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, stance_hn; all selected posts; na retains out-of-scope judgments	na	neutral	17	A–B	all selected posts; na retains out-of-scope judgments		primary
+stance_hn	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, stance_hn; all selected posts; na retains out-of-scope judgments	na	supportive	1	A–B	all selected posts; na retains out-of-scope judgments		primary
+stance_hn	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, stance_hn; all selected posts; na retains out-of-scope judgments	na	unclear	1	A–B	all selected posts; na retains out-of-scope judgments		primary
+stance_hn	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, stance_hn; all selected posts; na retains out-of-scope judgments	na	na	204	A–B	all selected posts; na retains out-of-scope judgments		primary
+critical_hostile	all selected posts	799	Coder A versus coder B, critical_hostile; all selected posts	yes	yes	273	A–B	all selected posts		primary
+critical_hostile	all selected posts	799	Coder A versus coder B, critical_hostile; all selected posts	yes	no	13	A–B	all selected posts		primary
+critical_hostile	all selected posts	799	Coder A versus coder B, critical_hostile; all selected posts	no	yes	51	A–B	all selected posts		primary
+critical_hostile	all selected posts	799	Coder A versus coder B, critical_hostile; all selected posts	no	no	462	A–B	all selected posts		primary
+critical_hostile	both coders about=yes	567	Coder A versus coder B, critical_hostile; both coders about=yes	yes	yes	273	A–B	both coders about=yes		primary
+critical_hostile	both coders about=yes	567	Coder A versus coder B, critical_hostile; both coders about=yes	yes	no	13	A–B	both coders about=yes		primary
+critical_hostile	both coders about=yes	567	Coder A versus coder B, critical_hostile; both coders about=yes	no	yes	43	A–B	both coders about=yes		primary
+critical_hostile	both coders about=yes	567	Coder A versus coder B, critical_hostile; both coders about=yes	no	no	238	A–B	both coders about=yes		primary
+intensity	both coders about=yes	567	Coder A versus coder B, intensity; both coders about=yes	0	0	238	A–B	both coders about=yes		primary
+intensity	both coders about=yes	567	Coder A versus coder B, intensity; both coders about=yes	0	1	10	A–B	both coders about=yes		primary
+intensity	both coders about=yes	567	Coder A versus coder B, intensity; both coders about=yes	0	2	15	A–B	both coders about=yes		primary
+intensity	both coders about=yes	567	Coder A versus coder B, intensity; both coders about=yes	0	3	18	A–B	both coders about=yes		primary
+intensity	both coders about=yes	567	Coder A versus coder B, intensity; both coders about=yes	1	0	3	A–B	both coders about=yes		primary
+intensity	both coders about=yes	567	Coder A versus coder B, intensity; both coders about=yes	1	1	39	A–B	both coders about=yes		primary
+intensity	both coders about=yes	567	Coder A versus coder B, intensity; both coders about=yes	1	2	21	A–B	both coders about=yes		primary
+intensity	both coders about=yes	567	Coder A versus coder B, intensity; both coders about=yes	1	3	7	A–B	both coders about=yes		primary
+intensity	both coders about=yes	567	Coder A versus coder B, intensity; both coders about=yes	2	0	3	A–B	both coders about=yes		primary
+intensity	both coders about=yes	567	Coder A versus coder B, intensity; both coders about=yes	2	1	9	A–B	both coders about=yes		primary
+intensity	both coders about=yes	567	Coder A versus coder B, intensity; both coders about=yes	2	2	112	A–B	both coders about=yes		primary
+intensity	both coders about=yes	567	Coder A versus coder B, intensity; both coders about=yes	2	3	15	A–B	both coders about=yes		primary
+intensity	both coders about=yes	567	Coder A versus coder B, intensity; both coders about=yes	3	0	7	A–B	both coders about=yes		primary
+intensity	both coders about=yes	567	Coder A versus coder B, intensity; both coders about=yes	3	1	3	A–B	both coders about=yes		primary
+intensity	both coders about=yes	567	Coder A versus coder B, intensity; both coders about=yes	3	2	4	A–B	both coders about=yes		primary
+intensity	both coders about=yes	567	Coder A versus coder B, intensity; both coders about=yes	3	3	63	A–B	both coders about=yes		primary
+intensity	all selected posts; na is a scope category	799	Coder A versus coder B, intensity; all selected posts; na is a scope category	0	0	238	A–B	all selected posts; na is a scope category		primary
+intensity	all selected posts; na is a scope category	799	Coder A versus coder B, intensity; all selected posts; na is a scope category	0	1	10	A–B	all selected posts; na is a scope category		primary
+intensity	all selected posts; na is a scope category	799	Coder A versus coder B, intensity; all selected posts; na is a scope category	0	2	15	A–B	all selected posts; na is a scope category		primary
+intensity	all selected posts; na is a scope category	799	Coder A versus coder B, intensity; all selected posts; na is a scope category	0	3	18	A–B	all selected posts; na is a scope category		primary
+intensity	all selected posts; na is a scope category	799	Coder A versus coder B, intensity; all selected posts; na is a scope category	0	na	1	A–B	all selected posts; na is a scope category		primary
+intensity	all selected posts; na is a scope category	799	Coder A versus coder B, intensity; all selected posts; na is a scope category	1	0	3	A–B	all selected posts; na is a scope category		primary
+intensity	all selected posts; na is a scope category	799	Coder A versus coder B, intensity; all selected posts; na is a scope category	1	1	39	A–B	all selected posts; na is a scope category		primary
+intensity	all selected posts; na is a scope category	799	Coder A versus coder B, intensity; all selected posts; na is a scope category	1	2	21	A–B	all selected posts; na is a scope category		primary
+intensity	all selected posts; na is a scope category	799	Coder A versus coder B, intensity; all selected posts; na is a scope category	1	3	7	A–B	all selected posts; na is a scope category		primary
+intensity	all selected posts; na is a scope category	799	Coder A versus coder B, intensity; all selected posts; na is a scope category	1	na	0	A–B	all selected posts; na is a scope category		primary
+intensity	all selected posts; na is a scope category	799	Coder A versus coder B, intensity; all selected posts; na is a scope category	2	0	3	A–B	all selected posts; na is a scope category		primary
+intensity	all selected posts; na is a scope category	799	Coder A versus coder B, intensity; all selected posts; na is a scope category	2	1	9	A–B	all selected posts; na is a scope category		primary
+intensity	all selected posts; na is a scope category	799	Coder A versus coder B, intensity; all selected posts; na is a scope category	2	2	112	A–B	all selected posts; na is a scope category		primary
+intensity	all selected posts; na is a scope category	799	Coder A versus coder B, intensity; all selected posts; na is a scope category	2	3	15	A–B	all selected posts; na is a scope category		primary
+intensity	all selected posts; na is a scope category	799	Coder A versus coder B, intensity; all selected posts; na is a scope category	2	na	0	A–B	all selected posts; na is a scope category		primary
+intensity	all selected posts; na is a scope category	799	Coder A versus coder B, intensity; all selected posts; na is a scope category	3	0	7	A–B	all selected posts; na is a scope category		primary
+intensity	all selected posts; na is a scope category	799	Coder A versus coder B, intensity; all selected posts; na is a scope category	3	1	3	A–B	all selected posts; na is a scope category		primary
+intensity	all selected posts; na is a scope category	799	Coder A versus coder B, intensity; all selected posts; na is a scope category	3	2	4	A–B	all selected posts; na is a scope category		primary
+intensity	all selected posts; na is a scope category	799	Coder A versus coder B, intensity; all selected posts; na is a scope category	3	3	63	A–B	all selected posts; na is a scope category		primary
+intensity	all selected posts; na is a scope category	799	Coder A versus coder B, intensity; all selected posts; na is a scope category	3	na	0	A–B	all selected posts; na is a scope category		primary
+intensity	all selected posts; na is a scope category	799	Coder A versus coder B, intensity; all selected posts; na is a scope category	na	0	19	A–B	all selected posts; na is a scope category		primary
+intensity	all selected posts; na is a scope category	799	Coder A versus coder B, intensity; all selected posts; na is a scope category	na	1	5	A–B	all selected posts; na is a scope category		primary
+intensity	all selected posts; na is a scope category	799	Coder A versus coder B, intensity; all selected posts; na is a scope category	na	2	2	A–B	all selected posts; na is a scope category		primary
+intensity	all selected posts; na is a scope category	799	Coder A versus coder B, intensity; all selected posts; na is a scope category	na	3	1	A–B	all selected posts; na is a scope category		primary
+intensity	all selected posts; na is a scope category	799	Coder A versus coder B, intensity; all selected posts; na is a scope category	na	na	204	A–B	all selected posts; na is a scope category		primary
+target	both coders about=yes	567	Coder A versus coder B, target; both coders about=yes	huang	huang	104	A–B	both coders about=yes		primary
+target	both coders about=yes	567	Coder A versus coder B, target; both coders about=yes	huang	nvidia	4	A–B	both coders about=yes		primary
+target	both coders about=yes	567	Coder A versus coder B, target; both coders about=yes	huang	administration	2	A–B	both coders about=yes		primary
+target	both coders about=yes	567	Coder A versus coder B, target; both coders about=yes	huang	china	0	A–B	both coders about=yes		primary
+target	both coders about=yes	567	Coder A versus coder B, target; both coders about=yes	huang	process	0	A–B	both coders about=yes		primary
+target	both coders about=yes	567	Coder A versus coder B, target; both coders about=yes	huang	other	4	A–B	both coders about=yes		primary
+target	both coders about=yes	567	Coder A versus coder B, target; both coders about=yes	nvidia	huang	8	A–B	both coders about=yes		primary
+target	both coders about=yes	567	Coder A versus coder B, target; both coders about=yes	nvidia	nvidia	55	A–B	both coders about=yes		primary
+target	both coders about=yes	567	Coder A versus coder B, target; both coders about=yes	nvidia	administration	0	A–B	both coders about=yes		primary
+target	both coders about=yes	567	Coder A versus coder B, target; both coders about=yes	nvidia	china	0	A–B	both coders about=yes		primary
+target	both coders about=yes	567	Coder A versus coder B, target; both coders about=yes	nvidia	process	0	A–B	both coders about=yes		primary
+target	both coders about=yes	567	Coder A versus coder B, target; both coders about=yes	nvidia	other	1	A–B	both coders about=yes		primary
+target	both coders about=yes	567	Coder A versus coder B, target; both coders about=yes	administration	huang	8	A–B	both coders about=yes		primary
+target	both coders about=yes	567	Coder A versus coder B, target; both coders about=yes	administration	nvidia	16	A–B	both coders about=yes		primary
+target	both coders about=yes	567	Coder A versus coder B, target; both coders about=yes	administration	administration	219	A–B	both coders about=yes		primary
+target	both coders about=yes	567	Coder A versus coder B, target; both coders about=yes	administration	china	0	A–B	both coders about=yes		primary
+target	both coders about=yes	567	Coder A versus coder B, target; both coders about=yes	administration	process	1	A–B	both coders about=yes		primary
+target	both coders about=yes	567	Coder A versus coder B, target; both coders about=yes	administration	other	7	A–B	both coders about=yes		primary
+target	both coders about=yes	567	Coder A versus coder B, target; both coders about=yes	china	huang	3	A–B	both coders about=yes		primary
+target	both coders about=yes	567	Coder A versus coder B, target; both coders about=yes	china	nvidia	5	A–B	both coders about=yes		primary
+target	both coders about=yes	567	Coder A versus coder B, target; both coders about=yes	china	administration	1	A–B	both coders about=yes		primary
+target	both coders about=yes	567	Coder A versus coder B, target; both coders about=yes	china	china	25	A–B	both coders about=yes		primary
+target	both coders about=yes	567	Coder A versus coder B, target; both coders about=yes	china	process	0	A–B	both coders about=yes		primary
+target	both coders about=yes	567	Coder A versus coder B, target; both coders about=yes	china	other	27	A–B	both coders about=yes		primary
+target	both coders about=yes	567	Coder A versus coder B, target; both coders about=yes	process	huang	7	A–B	both coders about=yes		primary
+target	both coders about=yes	567	Coder A versus coder B, target; both coders about=yes	process	nvidia	2	A–B	both coders about=yes		primary
+target	both coders about=yes	567	Coder A versus coder B, target; both coders about=yes	process	administration	2	A–B	both coders about=yes		primary
+target	both coders about=yes	567	Coder A versus coder B, target; both coders about=yes	process	china	0	A–B	both coders about=yes		primary
+target	both coders about=yes	567	Coder A versus coder B, target; both coders about=yes	process	process	11	A–B	both coders about=yes		primary
+target	both coders about=yes	567	Coder A versus coder B, target; both coders about=yes	process	other	2	A–B	both coders about=yes		primary
+target	both coders about=yes	567	Coder A versus coder B, target; both coders about=yes	other	huang	8	A–B	both coders about=yes		primary
+target	both coders about=yes	567	Coder A versus coder B, target; both coders about=yes	other	nvidia	13	A–B	both coders about=yes		primary
+target	both coders about=yes	567	Coder A versus coder B, target; both coders about=yes	other	administration	0	A–B	both coders about=yes		primary
+target	both coders about=yes	567	Coder A versus coder B, target; both coders about=yes	other	china	1	A–B	both coders about=yes		primary
+target	both coders about=yes	567	Coder A versus coder B, target; both coders about=yes	other	process	0	A–B	both coders about=yes		primary
+target	both coders about=yes	567	Coder A versus coder B, target; both coders about=yes	other	other	31	A–B	both coders about=yes		primary
+target	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, target; all selected posts; na retains out-of-scope judgments	huang	huang	104	A–B	all selected posts; na retains out-of-scope judgments		primary
+target	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, target; all selected posts; na retains out-of-scope judgments	huang	nvidia	4	A–B	all selected posts; na retains out-of-scope judgments		primary
+target	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, target; all selected posts; na retains out-of-scope judgments	huang	administration	2	A–B	all selected posts; na retains out-of-scope judgments		primary
+target	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, target; all selected posts; na retains out-of-scope judgments	huang	china	0	A–B	all selected posts; na retains out-of-scope judgments		primary
+target	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, target; all selected posts; na retains out-of-scope judgments	huang	process	0	A–B	all selected posts; na retains out-of-scope judgments		primary
+target	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, target; all selected posts; na retains out-of-scope judgments	huang	other	4	A–B	all selected posts; na retains out-of-scope judgments		primary
+target	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, target; all selected posts; na retains out-of-scope judgments	huang	na	0	A–B	all selected posts; na retains out-of-scope judgments		primary
+target	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, target; all selected posts; na retains out-of-scope judgments	nvidia	huang	8	A–B	all selected posts; na retains out-of-scope judgments		primary
+target	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, target; all selected posts; na retains out-of-scope judgments	nvidia	nvidia	55	A–B	all selected posts; na retains out-of-scope judgments		primary
+target	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, target; all selected posts; na retains out-of-scope judgments	nvidia	administration	0	A–B	all selected posts; na retains out-of-scope judgments		primary
+target	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, target; all selected posts; na retains out-of-scope judgments	nvidia	china	0	A–B	all selected posts; na retains out-of-scope judgments		primary
+target	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, target; all selected posts; na retains out-of-scope judgments	nvidia	process	0	A–B	all selected posts; na retains out-of-scope judgments		primary
+target	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, target; all selected posts; na retains out-of-scope judgments	nvidia	other	1	A–B	all selected posts; na retains out-of-scope judgments		primary
+target	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, target; all selected posts; na retains out-of-scope judgments	nvidia	na	0	A–B	all selected posts; na retains out-of-scope judgments		primary
+target	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, target; all selected posts; na retains out-of-scope judgments	administration	huang	8	A–B	all selected posts; na retains out-of-scope judgments		primary
+target	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, target; all selected posts; na retains out-of-scope judgments	administration	nvidia	16	A–B	all selected posts; na retains out-of-scope judgments		primary
+target	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, target; all selected posts; na retains out-of-scope judgments	administration	administration	219	A–B	all selected posts; na retains out-of-scope judgments		primary
+target	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, target; all selected posts; na retains out-of-scope judgments	administration	china	0	A–B	all selected posts; na retains out-of-scope judgments		primary
+target	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, target; all selected posts; na retains out-of-scope judgments	administration	process	1	A–B	all selected posts; na retains out-of-scope judgments		primary
+target	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, target; all selected posts; na retains out-of-scope judgments	administration	other	7	A–B	all selected posts; na retains out-of-scope judgments		primary
+target	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, target; all selected posts; na retains out-of-scope judgments	administration	na	1	A–B	all selected posts; na retains out-of-scope judgments		primary
+target	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, target; all selected posts; na retains out-of-scope judgments	china	huang	3	A–B	all selected posts; na retains out-of-scope judgments		primary
+target	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, target; all selected posts; na retains out-of-scope judgments	china	nvidia	5	A–B	all selected posts; na retains out-of-scope judgments		primary
+target	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, target; all selected posts; na retains out-of-scope judgments	china	administration	1	A–B	all selected posts; na retains out-of-scope judgments		primary
+target	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, target; all selected posts; na retains out-of-scope judgments	china	china	25	A–B	all selected posts; na retains out-of-scope judgments		primary
+target	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, target; all selected posts; na retains out-of-scope judgments	china	process	0	A–B	all selected posts; na retains out-of-scope judgments		primary
+target	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, target; all selected posts; na retains out-of-scope judgments	china	other	27	A–B	all selected posts; na retains out-of-scope judgments		primary
+target	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, target; all selected posts; na retains out-of-scope judgments	china	na	0	A–B	all selected posts; na retains out-of-scope judgments		primary
+target	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, target; all selected posts; na retains out-of-scope judgments	process	huang	7	A–B	all selected posts; na retains out-of-scope judgments		primary
+target	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, target; all selected posts; na retains out-of-scope judgments	process	nvidia	2	A–B	all selected posts; na retains out-of-scope judgments		primary
+target	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, target; all selected posts; na retains out-of-scope judgments	process	administration	2	A–B	all selected posts; na retains out-of-scope judgments		primary
+target	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, target; all selected posts; na retains out-of-scope judgments	process	china	0	A–B	all selected posts; na retains out-of-scope judgments		primary
+target	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, target; all selected posts; na retains out-of-scope judgments	process	process	11	A–B	all selected posts; na retains out-of-scope judgments		primary
+target	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, target; all selected posts; na retains out-of-scope judgments	process	other	2	A–B	all selected posts; na retains out-of-scope judgments		primary
+target	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, target; all selected posts; na retains out-of-scope judgments	process	na	0	A–B	all selected posts; na retains out-of-scope judgments		primary
+target	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, target; all selected posts; na retains out-of-scope judgments	other	huang	8	A–B	all selected posts; na retains out-of-scope judgments		primary
+target	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, target; all selected posts; na retains out-of-scope judgments	other	nvidia	13	A–B	all selected posts; na retains out-of-scope judgments		primary
+target	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, target; all selected posts; na retains out-of-scope judgments	other	administration	0	A–B	all selected posts; na retains out-of-scope judgments		primary
+target	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, target; all selected posts; na retains out-of-scope judgments	other	china	1	A–B	all selected posts; na retains out-of-scope judgments		primary
+target	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, target; all selected posts; na retains out-of-scope judgments	other	process	0	A–B	all selected posts; na retains out-of-scope judgments		primary
+target	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, target; all selected posts; na retains out-of-scope judgments	other	other	31	A–B	all selected posts; na retains out-of-scope judgments		primary
+target	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, target; all selected posts; na retains out-of-scope judgments	other	na	0	A–B	all selected posts; na retains out-of-scope judgments		primary
+target	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, target; all selected posts; na retains out-of-scope judgments	na	huang	4	A–B	all selected posts; na retains out-of-scope judgments		primary
+target	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, target; all selected posts; na retains out-of-scope judgments	na	nvidia	3	A–B	all selected posts; na retains out-of-scope judgments		primary
+target	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, target; all selected posts; na retains out-of-scope judgments	na	administration	12	A–B	all selected posts; na retains out-of-scope judgments		primary
+target	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, target; all selected posts; na retains out-of-scope judgments	na	china	0	A–B	all selected posts; na retains out-of-scope judgments		primary
+target	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, target; all selected posts; na retains out-of-scope judgments	na	process	1	A–B	all selected posts; na retains out-of-scope judgments		primary
+target	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, target; all selected posts; na retains out-of-scope judgments	na	other	7	A–B	all selected posts; na retains out-of-scope judgments		primary
+target	all selected posts; na retains out-of-scope judgments	799	Coder A versus coder B, target; all selected posts; na retains out-of-scope judgments	na	na	204	A–B	all selected posts; na retains out-of-scope judgments		primary
+about	all selected posts / A–C	799	Coder A versus coder C, about; all selected posts	yes		567	A–C	all selected posts	yes	primary
+about	all selected posts / A–C	799	Coder A versus coder C, about; all selected posts	yes		1	A–C	all selected posts	no	primary
+about	all selected posts / A–C	799	Coder A versus coder C, about; all selected posts	no		18	A–C	all selected posts	yes	primary
+about	all selected posts / A–C	799	Coder A versus coder C, about; all selected posts	no		213	A–C	all selected posts	no	primary
+stance_hn	both coders about=yes / A–C	567	Coder A versus coder C, stance_hn; both coders about=yes	hostile		90	A–C	both coders about=yes	hostile	primary
+stance_hn	both coders about=yes / A–C	567	Coder A versus coder C, stance_hn; both coders about=yes	hostile		4	A–C	both coders about=yes	critical	primary
+stance_hn	both coders about=yes / A–C	567	Coder A versus coder C, stance_hn; both coders about=yes	hostile		0	A–C	both coders about=yes	neutral	primary
+stance_hn	both coders about=yes / A–C	567	Coder A versus coder C, stance_hn; both coders about=yes	hostile		0	A–C	both coders about=yes	supportive	primary
+stance_hn	both coders about=yes / A–C	567	Coder A versus coder C, stance_hn; both coders about=yes	hostile		0	A–C	both coders about=yes	unclear	primary
+stance_hn	both coders about=yes / A–C	567	Coder A versus coder C, stance_hn; both coders about=yes	critical		34	A–C	both coders about=yes	hostile	primary
+stance_hn	both coders about=yes / A–C	567	Coder A versus coder C, stance_hn; both coders about=yes	critical		149	A–C	both coders about=yes	critical	primary
+stance_hn	both coders about=yes / A–C	567	Coder A versus coder C, stance_hn; both coders about=yes	critical		8	A–C	both coders about=yes	neutral	primary
+stance_hn	both coders about=yes / A–C	567	Coder A versus coder C, stance_hn; both coders about=yes	critical		0	A–C	both coders about=yes	supportive	primary
+stance_hn	both coders about=yes / A–C	567	Coder A versus coder C, stance_hn; both coders about=yes	critical		0	A–C	both coders about=yes	unclear	primary
+stance_hn	both coders about=yes / A–C	567	Coder A versus coder C, stance_hn; both coders about=yes	neutral		17	A–C	both coders about=yes	hostile	primary
+stance_hn	both coders about=yes / A–C	567	Coder A versus coder C, stance_hn; both coders about=yes	neutral		22	A–C	both coders about=yes	critical	primary
+stance_hn	both coders about=yes / A–C	567	Coder A versus coder C, stance_hn; both coders about=yes	neutral		226	A–C	both coders about=yes	neutral	primary
+stance_hn	both coders about=yes / A–C	567	Coder A versus coder C, stance_hn; both coders about=yes	neutral		0	A–C	both coders about=yes	supportive	primary
+stance_hn	both coders about=yes / A–C	567	Coder A versus coder C, stance_hn; both coders about=yes	neutral		1	A–C	both coders about=yes	unclear	primary
+stance_hn	both coders about=yes / A–C	567	Coder A versus coder C, stance_hn; both coders about=yes	supportive		0	A–C	both coders about=yes	hostile	primary
+stance_hn	both coders about=yes / A–C	567	Coder A versus coder C, stance_hn; both coders about=yes	supportive		0	A–C	both coders about=yes	critical	primary
+stance_hn	both coders about=yes / A–C	567	Coder A versus coder C, stance_hn; both coders about=yes	supportive		0	A–C	both coders about=yes	neutral	primary
+stance_hn	both coders about=yes / A–C	567	Coder A versus coder C, stance_hn; both coders about=yes	supportive		7	A–C	both coders about=yes	supportive	primary
+stance_hn	both coders about=yes / A–C	567	Coder A versus coder C, stance_hn; both coders about=yes	supportive		1	A–C	both coders about=yes	unclear	primary
+stance_hn	both coders about=yes / A–C	567	Coder A versus coder C, stance_hn; both coders about=yes	unclear		0	A–C	both coders about=yes	hostile	primary
+stance_hn	both coders about=yes / A–C	567	Coder A versus coder C, stance_hn; both coders about=yes	unclear		1	A–C	both coders about=yes	critical	primary
+stance_hn	both coders about=yes / A–C	567	Coder A versus coder C, stance_hn; both coders about=yes	unclear		1	A–C	both coders about=yes	neutral	primary
+stance_hn	both coders about=yes / A–C	567	Coder A versus coder C, stance_hn; both coders about=yes	unclear		0	A–C	both coders about=yes	supportive	primary
+stance_hn	both coders about=yes / A–C	567	Coder A versus coder C, stance_hn; both coders about=yes	unclear		6	A–C	both coders about=yes	unclear	primary
+stance_hn	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, stance_hn; all selected posts; na retains out-of-scope judgments	hostile		90	A–C	all selected posts; na retains out-of-scope judgments	hostile	primary
+stance_hn	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, stance_hn; all selected posts; na retains out-of-scope judgments	hostile		4	A–C	all selected posts; na retains out-of-scope judgments	critical	primary
+stance_hn	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, stance_hn; all selected posts; na retains out-of-scope judgments	hostile		0	A–C	all selected posts; na retains out-of-scope judgments	neutral	primary
+stance_hn	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, stance_hn; all selected posts; na retains out-of-scope judgments	hostile		0	A–C	all selected posts; na retains out-of-scope judgments	supportive	primary
+stance_hn	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, stance_hn; all selected posts; na retains out-of-scope judgments	hostile		0	A–C	all selected posts; na retains out-of-scope judgments	unclear	primary
+stance_hn	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, stance_hn; all selected posts; na retains out-of-scope judgments	hostile		0	A–C	all selected posts; na retains out-of-scope judgments	na	primary
+stance_hn	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, stance_hn; all selected posts; na retains out-of-scope judgments	critical		34	A–C	all selected posts; na retains out-of-scope judgments	hostile	primary
+stance_hn	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, stance_hn; all selected posts; na retains out-of-scope judgments	critical		149	A–C	all selected posts; na retains out-of-scope judgments	critical	primary
+stance_hn	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, stance_hn; all selected posts; na retains out-of-scope judgments	critical		8	A–C	all selected posts; na retains out-of-scope judgments	neutral	primary
+stance_hn	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, stance_hn; all selected posts; na retains out-of-scope judgments	critical		0	A–C	all selected posts; na retains out-of-scope judgments	supportive	primary
+stance_hn	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, stance_hn; all selected posts; na retains out-of-scope judgments	critical		0	A–C	all selected posts; na retains out-of-scope judgments	unclear	primary
+stance_hn	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, stance_hn; all selected posts; na retains out-of-scope judgments	critical		1	A–C	all selected posts; na retains out-of-scope judgments	na	primary
+stance_hn	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, stance_hn; all selected posts; na retains out-of-scope judgments	neutral		17	A–C	all selected posts; na retains out-of-scope judgments	hostile	primary
+stance_hn	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, stance_hn; all selected posts; na retains out-of-scope judgments	neutral		22	A–C	all selected posts; na retains out-of-scope judgments	critical	primary
+stance_hn	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, stance_hn; all selected posts; na retains out-of-scope judgments	neutral		226	A–C	all selected posts; na retains out-of-scope judgments	neutral	primary
+stance_hn	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, stance_hn; all selected posts; na retains out-of-scope judgments	neutral		0	A–C	all selected posts; na retains out-of-scope judgments	supportive	primary
+stance_hn	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, stance_hn; all selected posts; na retains out-of-scope judgments	neutral		1	A–C	all selected posts; na retains out-of-scope judgments	unclear	primary
+stance_hn	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, stance_hn; all selected posts; na retains out-of-scope judgments	neutral		0	A–C	all selected posts; na retains out-of-scope judgments	na	primary
+stance_hn	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, stance_hn; all selected posts; na retains out-of-scope judgments	supportive		0	A–C	all selected posts; na retains out-of-scope judgments	hostile	primary
+stance_hn	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, stance_hn; all selected posts; na retains out-of-scope judgments	supportive		0	A–C	all selected posts; na retains out-of-scope judgments	critical	primary
+stance_hn	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, stance_hn; all selected posts; na retains out-of-scope judgments	supportive		0	A–C	all selected posts; na retains out-of-scope judgments	neutral	primary
+stance_hn	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, stance_hn; all selected posts; na retains out-of-scope judgments	supportive		7	A–C	all selected posts; na retains out-of-scope judgments	supportive	primary
+stance_hn	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, stance_hn; all selected posts; na retains out-of-scope judgments	supportive		1	A–C	all selected posts; na retains out-of-scope judgments	unclear	primary
+stance_hn	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, stance_hn; all selected posts; na retains out-of-scope judgments	supportive		0	A–C	all selected posts; na retains out-of-scope judgments	na	primary
+stance_hn	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, stance_hn; all selected posts; na retains out-of-scope judgments	unclear		0	A–C	all selected posts; na retains out-of-scope judgments	hostile	primary
+stance_hn	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, stance_hn; all selected posts; na retains out-of-scope judgments	unclear		1	A–C	all selected posts; na retains out-of-scope judgments	critical	primary
+stance_hn	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, stance_hn; all selected posts; na retains out-of-scope judgments	unclear		1	A–C	all selected posts; na retains out-of-scope judgments	neutral	primary
+stance_hn	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, stance_hn; all selected posts; na retains out-of-scope judgments	unclear		0	A–C	all selected posts; na retains out-of-scope judgments	supportive	primary
+stance_hn	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, stance_hn; all selected posts; na retains out-of-scope judgments	unclear		6	A–C	all selected posts; na retains out-of-scope judgments	unclear	primary
+stance_hn	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, stance_hn; all selected posts; na retains out-of-scope judgments	unclear		0	A–C	all selected posts; na retains out-of-scope judgments	na	primary
+stance_hn	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, stance_hn; all selected posts; na retains out-of-scope judgments	na		1	A–C	all selected posts; na retains out-of-scope judgments	hostile	primary
+stance_hn	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, stance_hn; all selected posts; na retains out-of-scope judgments	na		7	A–C	all selected posts; na retains out-of-scope judgments	critical	primary
+stance_hn	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, stance_hn; all selected posts; na retains out-of-scope judgments	na		9	A–C	all selected posts; na retains out-of-scope judgments	neutral	primary
+stance_hn	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, stance_hn; all selected posts; na retains out-of-scope judgments	na		1	A–C	all selected posts; na retains out-of-scope judgments	supportive	primary
+stance_hn	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, stance_hn; all selected posts; na retains out-of-scope judgments	na		0	A–C	all selected posts; na retains out-of-scope judgments	unclear	primary
+stance_hn	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, stance_hn; all selected posts; na retains out-of-scope judgments	na		213	A–C	all selected posts; na retains out-of-scope judgments	na	primary
+critical_hostile	all selected posts / A–C	799	Coder A versus coder C, critical_hostile; all selected posts	yes		277	A–C	all selected posts	yes	primary
+critical_hostile	all selected posts / A–C	799	Coder A versus coder C, critical_hostile; all selected posts	yes		9	A–C	all selected posts	no	primary
+critical_hostile	all selected posts / A–C	799	Coder A versus coder C, critical_hostile; all selected posts	no		48	A–C	all selected posts	yes	primary
+critical_hostile	all selected posts / A–C	799	Coder A versus coder C, critical_hostile; all selected posts	no		465	A–C	all selected posts	no	primary
+critical_hostile	both coders about=yes / A–C	567	Coder A versus coder C, critical_hostile; both coders about=yes	yes		277	A–C	both coders about=yes	yes	primary
+critical_hostile	both coders about=yes / A–C	567	Coder A versus coder C, critical_hostile; both coders about=yes	yes		8	A–C	both coders about=yes	no	primary
+critical_hostile	both coders about=yes / A–C	567	Coder A versus coder C, critical_hostile; both coders about=yes	no		40	A–C	both coders about=yes	yes	primary
+critical_hostile	both coders about=yes / A–C	567	Coder A versus coder C, critical_hostile; both coders about=yes	no		242	A–C	both coders about=yes	no	primary
+intensity	both coders about=yes / A–C	567	Coder A versus coder C, intensity; both coders about=yes	0		242	A–C	both coders about=yes	0	primary
+intensity	both coders about=yes / A–C	567	Coder A versus coder C, intensity; both coders about=yes	0		14	A–C	both coders about=yes	1	primary
+intensity	both coders about=yes / A–C	567	Coder A versus coder C, intensity; both coders about=yes	0		9	A–C	both coders about=yes	2	primary
+intensity	both coders about=yes / A–C	567	Coder A versus coder C, intensity; both coders about=yes	0		17	A–C	both coders about=yes	3	primary
+intensity	both coders about=yes / A–C	567	Coder A versus coder C, intensity; both coders about=yes	1		3	A–C	both coders about=yes	0	primary
+intensity	both coders about=yes / A–C	567	Coder A versus coder C, intensity; both coders about=yes	1		46	A–C	both coders about=yes	1	primary
+intensity	both coders about=yes / A–C	567	Coder A versus coder C, intensity; both coders about=yes	1		7	A–C	both coders about=yes	2	primary
+intensity	both coders about=yes / A–C	567	Coder A versus coder C, intensity; both coders about=yes	1		13	A–C	both coders about=yes	3	primary
+intensity	both coders about=yes / A–C	567	Coder A versus coder C, intensity; both coders about=yes	2		5	A–C	both coders about=yes	0	primary
+intensity	both coders about=yes / A–C	567	Coder A versus coder C, intensity; both coders about=yes	2		6	A–C	both coders about=yes	1	primary
+intensity	both coders about=yes / A–C	567	Coder A versus coder C, intensity; both coders about=yes	2		108	A–C	both coders about=yes	2	primary
+intensity	both coders about=yes / A–C	567	Coder A versus coder C, intensity; both coders about=yes	2		20	A–C	both coders about=yes	3	primary
+intensity	both coders about=yes / A–C	567	Coder A versus coder C, intensity; both coders about=yes	3		0	A–C	both coders about=yes	0	primary
+intensity	both coders about=yes / A–C	567	Coder A versus coder C, intensity; both coders about=yes	3		1	A–C	both coders about=yes	1	primary
+intensity	both coders about=yes / A–C	567	Coder A versus coder C, intensity; both coders about=yes	3		2	A–C	both coders about=yes	2	primary
+intensity	both coders about=yes / A–C	567	Coder A versus coder C, intensity; both coders about=yes	3		74	A–C	both coders about=yes	3	primary
+intensity	all selected posts; na is a scope category / A–C	799	Coder A versus coder C, intensity; all selected posts; na is a scope category	0		242	A–C	all selected posts; na is a scope category	0	primary
+intensity	all selected posts; na is a scope category / A–C	799	Coder A versus coder C, intensity; all selected posts; na is a scope category	0		14	A–C	all selected posts; na is a scope category	1	primary
+intensity	all selected posts; na is a scope category / A–C	799	Coder A versus coder C, intensity; all selected posts; na is a scope category	0		9	A–C	all selected posts; na is a scope category	2	primary
+intensity	all selected posts; na is a scope category / A–C	799	Coder A versus coder C, intensity; all selected posts; na is a scope category	0		17	A–C	all selected posts; na is a scope category	3	primary
+intensity	all selected posts; na is a scope category / A–C	799	Coder A versus coder C, intensity; all selected posts; na is a scope category	0		0	A–C	all selected posts; na is a scope category	na	primary
+intensity	all selected posts; na is a scope category / A–C	799	Coder A versus coder C, intensity; all selected posts; na is a scope category	1		3	A–C	all selected posts; na is a scope category	0	primary
+intensity	all selected posts; na is a scope category / A–C	799	Coder A versus coder C, intensity; all selected posts; na is a scope category	1		46	A–C	all selected posts; na is a scope category	1	primary
+intensity	all selected posts; na is a scope category / A–C	799	Coder A versus coder C, intensity; all selected posts; na is a scope category	1		7	A–C	all selected posts; na is a scope category	2	primary
+intensity	all selected posts; na is a scope category / A–C	799	Coder A versus coder C, intensity; all selected posts; na is a scope category	1		13	A–C	all selected posts; na is a scope category	3	primary
+intensity	all selected posts; na is a scope category / A–C	799	Coder A versus coder C, intensity; all selected posts; na is a scope category	1		1	A–C	all selected posts; na is a scope category	na	primary
+intensity	all selected posts; na is a scope category / A–C	799	Coder A versus coder C, intensity; all selected posts; na is a scope category	2		5	A–C	all selected posts; na is a scope category	0	primary
+intensity	all selected posts; na is a scope category / A–C	799	Coder A versus coder C, intensity; all selected posts; na is a scope category	2		6	A–C	all selected posts; na is a scope category	1	primary
+intensity	all selected posts; na is a scope category / A–C	799	Coder A versus coder C, intensity; all selected posts; na is a scope category	2		108	A–C	all selected posts; na is a scope category	2	primary
+intensity	all selected posts; na is a scope category / A–C	799	Coder A versus coder C, intensity; all selected posts; na is a scope category	2		20	A–C	all selected posts; na is a scope category	3	primary
+intensity	all selected posts; na is a scope category / A–C	799	Coder A versus coder C, intensity; all selected posts; na is a scope category	2		0	A–C	all selected posts; na is a scope category	na	primary
+intensity	all selected posts; na is a scope category / A–C	799	Coder A versus coder C, intensity; all selected posts; na is a scope category	3		0	A–C	all selected posts; na is a scope category	0	primary
+intensity	all selected posts; na is a scope category / A–C	799	Coder A versus coder C, intensity; all selected posts; na is a scope category	3		1	A–C	all selected posts; na is a scope category	1	primary
+intensity	all selected posts; na is a scope category / A–C	799	Coder A versus coder C, intensity; all selected posts; na is a scope category	3		2	A–C	all selected posts; na is a scope category	2	primary
+intensity	all selected posts; na is a scope category / A–C	799	Coder A versus coder C, intensity; all selected posts; na is a scope category	3		74	A–C	all selected posts; na is a scope category	3	primary
+intensity	all selected posts; na is a scope category / A–C	799	Coder A versus coder C, intensity; all selected posts; na is a scope category	3		0	A–C	all selected posts; na is a scope category	na	primary
+intensity	all selected posts; na is a scope category / A–C	799	Coder A versus coder C, intensity; all selected posts; na is a scope category	na		10	A–C	all selected posts; na is a scope category	0	primary
+intensity	all selected posts; na is a scope category / A–C	799	Coder A versus coder C, intensity; all selected posts; na is a scope category	na		3	A–C	all selected posts; na is a scope category	1	primary
+intensity	all selected posts; na is a scope category / A–C	799	Coder A versus coder C, intensity; all selected posts; na is a scope category	na		5	A–C	all selected posts; na is a scope category	2	primary
+intensity	all selected posts; na is a scope category / A–C	799	Coder A versus coder C, intensity; all selected posts; na is a scope category	na		0	A–C	all selected posts; na is a scope category	3	primary
+intensity	all selected posts; na is a scope category / A–C	799	Coder A versus coder C, intensity; all selected posts; na is a scope category	na		213	A–C	all selected posts; na is a scope category	na	primary
+target	both coders about=yes / A–C	567	Coder A versus coder C, target; both coders about=yes	huang		105	A–C	both coders about=yes	huang	primary
+target	both coders about=yes / A–C	567	Coder A versus coder C, target; both coders about=yes	huang		0	A–C	both coders about=yes	nvidia	primary
+target	both coders about=yes / A–C	567	Coder A versus coder C, target; both coders about=yes	huang		2	A–C	both coders about=yes	administration	primary
+target	both coders about=yes / A–C	567	Coder A versus coder C, target; both coders about=yes	huang		3	A–C	both coders about=yes	china	primary
+target	both coders about=yes / A–C	567	Coder A versus coder C, target; both coders about=yes	huang		1	A–C	both coders about=yes	process	primary
+target	both coders about=yes / A–C	567	Coder A versus coder C, target; both coders about=yes	huang		2	A–C	both coders about=yes	other	primary
+target	both coders about=yes / A–C	567	Coder A versus coder C, target; both coders about=yes	nvidia		7	A–C	both coders about=yes	huang	primary
+target	both coders about=yes / A–C	567	Coder A versus coder C, target; both coders about=yes	nvidia		56	A–C	both coders about=yes	nvidia	primary
+target	both coders about=yes / A–C	567	Coder A versus coder C, target; both coders about=yes	nvidia		1	A–C	both coders about=yes	administration	primary
+target	both coders about=yes / A–C	567	Coder A versus coder C, target; both coders about=yes	nvidia		0	A–C	both coders about=yes	china	primary
+target	both coders about=yes / A–C	567	Coder A versus coder C, target; both coders about=yes	nvidia		0	A–C	both coders about=yes	process	primary
+target	both coders about=yes / A–C	567	Coder A versus coder C, target; both coders about=yes	nvidia		0	A–C	both coders about=yes	other	primary
+target	both coders about=yes / A–C	567	Coder A versus coder C, target; both coders about=yes	administration		11	A–C	both coders about=yes	huang	primary
+target	both coders about=yes / A–C	567	Coder A versus coder C, target; both coders about=yes	administration		13	A–C	both coders about=yes	nvidia	primary
+target	both coders about=yes / A–C	567	Coder A versus coder C, target; both coders about=yes	administration		225	A–C	both coders about=yes	administration	primary
+target	both coders about=yes / A–C	567	Coder A versus coder C, target; both coders about=yes	administration		0	A–C	both coders about=yes	china	primary
+target	both coders about=yes / A–C	567	Coder A versus coder C, target; both coders about=yes	administration		0	A–C	both coders about=yes	process	primary
+target	both coders about=yes / A–C	567	Coder A versus coder C, target; both coders about=yes	administration		3	A–C	both coders about=yes	other	primary
+target	both coders about=yes / A–C	567	Coder A versus coder C, target; both coders about=yes	china		3	A–C	both coders about=yes	huang	primary
+target	both coders about=yes / A–C	567	Coder A versus coder C, target; both coders about=yes	china		8	A–C	both coders about=yes	nvidia	primary
+target	both coders about=yes / A–C	567	Coder A versus coder C, target; both coders about=yes	china		4	A–C	both coders about=yes	administration	primary
+target	both coders about=yes / A–C	567	Coder A versus coder C, target; both coders about=yes	china		27	A–C	both coders about=yes	china	primary
+target	both coders about=yes / A–C	567	Coder A versus coder C, target; both coders about=yes	china		0	A–C	both coders about=yes	process	primary
+target	both coders about=yes / A–C	567	Coder A versus coder C, target; both coders about=yes	china		19	A–C	both coders about=yes	other	primary
+target	both coders about=yes / A–C	567	Coder A versus coder C, target; both coders about=yes	process		7	A–C	both coders about=yes	huang	primary
+target	both coders about=yes / A–C	567	Coder A versus coder C, target; both coders about=yes	process		2	A–C	both coders about=yes	nvidia	primary
+target	both coders about=yes / A–C	567	Coder A versus coder C, target; both coders about=yes	process		2	A–C	both coders about=yes	administration	primary
+target	both coders about=yes / A–C	567	Coder A versus coder C, target; both coders about=yes	process		0	A–C	both coders about=yes	china	primary
+target	both coders about=yes / A–C	567	Coder A versus coder C, target; both coders about=yes	process		13	A–C	both coders about=yes	process	primary
+target	both coders about=yes / A–C	567	Coder A versus coder C, target; both coders about=yes	process		0	A–C	both coders about=yes	other	primary
+target	both coders about=yes / A–C	567	Coder A versus coder C, target; both coders about=yes	other		8	A–C	both coders about=yes	huang	primary
+target	both coders about=yes / A–C	567	Coder A versus coder C, target; both coders about=yes	other		14	A–C	both coders about=yes	nvidia	primary
+target	both coders about=yes / A–C	567	Coder A versus coder C, target; both coders about=yes	other		1	A–C	both coders about=yes	administration	primary
+target	both coders about=yes / A–C	567	Coder A versus coder C, target; both coders about=yes	other		1	A–C	both coders about=yes	china	primary
+target	both coders about=yes / A–C	567	Coder A versus coder C, target; both coders about=yes	other		0	A–C	both coders about=yes	process	primary
+target	both coders about=yes / A–C	567	Coder A versus coder C, target; both coders about=yes	other		29	A–C	both coders about=yes	other	primary
+target	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, target; all selected posts; na retains out-of-scope judgments	huang		105	A–C	all selected posts; na retains out-of-scope judgments	huang	primary
+target	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, target; all selected posts; na retains out-of-scope judgments	huang		0	A–C	all selected posts; na retains out-of-scope judgments	nvidia	primary
+target	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, target; all selected posts; na retains out-of-scope judgments	huang		2	A–C	all selected posts; na retains out-of-scope judgments	administration	primary
+target	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, target; all selected posts; na retains out-of-scope judgments	huang		3	A–C	all selected posts; na retains out-of-scope judgments	china	primary
+target	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, target; all selected posts; na retains out-of-scope judgments	huang		1	A–C	all selected posts; na retains out-of-scope judgments	process	primary
+target	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, target; all selected posts; na retains out-of-scope judgments	huang		2	A–C	all selected posts; na retains out-of-scope judgments	other	primary
+target	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, target; all selected posts; na retains out-of-scope judgments	huang		1	A–C	all selected posts; na retains out-of-scope judgments	na	primary
+target	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, target; all selected posts; na retains out-of-scope judgments	nvidia		7	A–C	all selected posts; na retains out-of-scope judgments	huang	primary
+target	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, target; all selected posts; na retains out-of-scope judgments	nvidia		56	A–C	all selected posts; na retains out-of-scope judgments	nvidia	primary
+target	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, target; all selected posts; na retains out-of-scope judgments	nvidia		1	A–C	all selected posts; na retains out-of-scope judgments	administration	primary
+target	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, target; all selected posts; na retains out-of-scope judgments	nvidia		0	A–C	all selected posts; na retains out-of-scope judgments	china	primary
+target	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, target; all selected posts; na retains out-of-scope judgments	nvidia		0	A–C	all selected posts; na retains out-of-scope judgments	process	primary
+target	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, target; all selected posts; na retains out-of-scope judgments	nvidia		0	A–C	all selected posts; na retains out-of-scope judgments	other	primary
+target	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, target; all selected posts; na retains out-of-scope judgments	nvidia		0	A–C	all selected posts; na retains out-of-scope judgments	na	primary
+target	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, target; all selected posts; na retains out-of-scope judgments	administration		11	A–C	all selected posts; na retains out-of-scope judgments	huang	primary
+target	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, target; all selected posts; na retains out-of-scope judgments	administration		13	A–C	all selected posts; na retains out-of-scope judgments	nvidia	primary
+target	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, target; all selected posts; na retains out-of-scope judgments	administration		225	A–C	all selected posts; na retains out-of-scope judgments	administration	primary
+target	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, target; all selected posts; na retains out-of-scope judgments	administration		0	A–C	all selected posts; na retains out-of-scope judgments	china	primary
+target	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, target; all selected posts; na retains out-of-scope judgments	administration		0	A–C	all selected posts; na retains out-of-scope judgments	process	primary
+target	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, target; all selected posts; na retains out-of-scope judgments	administration		3	A–C	all selected posts; na retains out-of-scope judgments	other	primary
+target	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, target; all selected posts; na retains out-of-scope judgments	administration		0	A–C	all selected posts; na retains out-of-scope judgments	na	primary
+target	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, target; all selected posts; na retains out-of-scope judgments	china		3	A–C	all selected posts; na retains out-of-scope judgments	huang	primary
+target	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, target; all selected posts; na retains out-of-scope judgments	china		8	A–C	all selected posts; na retains out-of-scope judgments	nvidia	primary
+target	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, target; all selected posts; na retains out-of-scope judgments	china		4	A–C	all selected posts; na retains out-of-scope judgments	administration	primary
+target	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, target; all selected posts; na retains out-of-scope judgments	china		27	A–C	all selected posts; na retains out-of-scope judgments	china	primary
+target	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, target; all selected posts; na retains out-of-scope judgments	china		0	A–C	all selected posts; na retains out-of-scope judgments	process	primary
+target	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, target; all selected posts; na retains out-of-scope judgments	china		19	A–C	all selected posts; na retains out-of-scope judgments	other	primary
+target	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, target; all selected posts; na retains out-of-scope judgments	china		0	A–C	all selected posts; na retains out-of-scope judgments	na	primary
+target	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, target; all selected posts; na retains out-of-scope judgments	process		7	A–C	all selected posts; na retains out-of-scope judgments	huang	primary
+target	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, target; all selected posts; na retains out-of-scope judgments	process		2	A–C	all selected posts; na retains out-of-scope judgments	nvidia	primary
+target	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, target; all selected posts; na retains out-of-scope judgments	process		2	A–C	all selected posts; na retains out-of-scope judgments	administration	primary
+target	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, target; all selected posts; na retains out-of-scope judgments	process		0	A–C	all selected posts; na retains out-of-scope judgments	china	primary
+target	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, target; all selected posts; na retains out-of-scope judgments	process		13	A–C	all selected posts; na retains out-of-scope judgments	process	primary
+target	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, target; all selected posts; na retains out-of-scope judgments	process		0	A–C	all selected posts; na retains out-of-scope judgments	other	primary
+target	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, target; all selected posts; na retains out-of-scope judgments	process		0	A–C	all selected posts; na retains out-of-scope judgments	na	primary
+target	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, target; all selected posts; na retains out-of-scope judgments	other		8	A–C	all selected posts; na retains out-of-scope judgments	huang	primary
+target	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, target; all selected posts; na retains out-of-scope judgments	other		14	A–C	all selected posts; na retains out-of-scope judgments	nvidia	primary
+target	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, target; all selected posts; na retains out-of-scope judgments	other		1	A–C	all selected posts; na retains out-of-scope judgments	administration	primary
+target	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, target; all selected posts; na retains out-of-scope judgments	other		1	A–C	all selected posts; na retains out-of-scope judgments	china	primary
+target	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, target; all selected posts; na retains out-of-scope judgments	other		0	A–C	all selected posts; na retains out-of-scope judgments	process	primary
+target	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, target; all selected posts; na retains out-of-scope judgments	other		29	A–C	all selected posts; na retains out-of-scope judgments	other	primary
+target	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, target; all selected posts; na retains out-of-scope judgments	other		0	A–C	all selected posts; na retains out-of-scope judgments	na	primary
+target	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, target; all selected posts; na retains out-of-scope judgments	na		4	A–C	all selected posts; na retains out-of-scope judgments	huang	primary
+target	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, target; all selected posts; na retains out-of-scope judgments	na		3	A–C	all selected posts; na retains out-of-scope judgments	nvidia	primary
+target	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, target; all selected posts; na retains out-of-scope judgments	na		6	A–C	all selected posts; na retains out-of-scope judgments	administration	primary
+target	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, target; all selected posts; na retains out-of-scope judgments	na		0	A–C	all selected posts; na retains out-of-scope judgments	china	primary
+target	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, target; all selected posts; na retains out-of-scope judgments	na		1	A–C	all selected posts; na retains out-of-scope judgments	process	primary
+target	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, target; all selected posts; na retains out-of-scope judgments	na		4	A–C	all selected posts; na retains out-of-scope judgments	other	primary
+target	all selected posts; na retains out-of-scope judgments / A–C	799	Coder A versus coder C, target; all selected posts; na retains out-of-scope judgments	na		213	A–C	all selected posts; na retains out-of-scope judgments	na	primary
+about	all selected posts / B–C	799	Coder B versus coder C, about; all selected posts		yes	580	B–C	all selected posts	yes	primary
+about	all selected posts / B–C	799	Coder B versus coder C, about; all selected posts		yes	14	B–C	all selected posts	no	primary
+about	all selected posts / B–C	799	Coder B versus coder C, about; all selected posts		no	5	B–C	all selected posts	yes	primary
+about	all selected posts / B–C	799	Coder B versus coder C, about; all selected posts		no	200	B–C	all selected posts	no	primary
+stance_hn	both coders about=yes / B–C	580	Coder B versus coder C, stance_hn; both coders about=yes		hostile	102	B–C	both coders about=yes	hostile	primary
+stance_hn	both coders about=yes / B–C	580	Coder B versus coder C, stance_hn; both coders about=yes		hostile	8	B–C	both coders about=yes	critical	primary
+stance_hn	both coders about=yes / B–C	580	Coder B versus coder C, stance_hn; both coders about=yes		hostile	2	B–C	both coders about=yes	neutral	primary
+stance_hn	both coders about=yes / B–C	580	Coder B versus coder C, stance_hn; both coders about=yes		hostile	0	B–C	both coders about=yes	supportive	primary
+stance_hn	both coders about=yes / B–C	580	Coder B versus coder C, stance_hn; both coders about=yes		hostile	1	B–C	both coders about=yes	unclear	primary
+stance_hn	both coders about=yes / B–C	580	Coder B versus coder C, stance_hn; both coders about=yes		critical	31	B–C	both coders about=yes	hostile	primary
+stance_hn	both coders about=yes / B–C	580	Coder B versus coder C, stance_hn; both coders about=yes		critical	165	B–C	both coders about=yes	critical	primary
+stance_hn	both coders about=yes / B–C	580	Coder B versus coder C, stance_hn; both coders about=yes		critical	11	B–C	both coders about=yes	neutral	primary
+stance_hn	both coders about=yes / B–C	580	Coder B versus coder C, stance_hn; both coders about=yes		critical	0	B–C	both coders about=yes	supportive	primary
+stance_hn	both coders about=yes / B–C	580	Coder B versus coder C, stance_hn; both coders about=yes		critical	2	B–C	both coders about=yes	unclear	primary
+stance_hn	both coders about=yes / B–C	580	Coder B versus coder C, stance_hn; both coders about=yes		neutral	9	B–C	both coders about=yes	hostile	primary
+stance_hn	both coders about=yes / B–C	580	Coder B versus coder C, stance_hn; both coders about=yes		neutral	10	B–C	both coders about=yes	critical	primary
+stance_hn	both coders about=yes / B–C	580	Coder B versus coder C, stance_hn; both coders about=yes		neutral	226	B–C	both coders about=yes	neutral	primary
+stance_hn	both coders about=yes / B–C	580	Coder B versus coder C, stance_hn; both coders about=yes		neutral	0	B–C	both coders about=yes	supportive	primary
+stance_hn	both coders about=yes / B–C	580	Coder B versus coder C, stance_hn; both coders about=yes		neutral	1	B–C	both coders about=yes	unclear	primary
+stance_hn	both coders about=yes / B–C	580	Coder B versus coder C, stance_hn; both coders about=yes		supportive	0	B–C	both coders about=yes	hostile	primary
+stance_hn	both coders about=yes / B–C	580	Coder B versus coder C, stance_hn; both coders about=yes		supportive	0	B–C	both coders about=yes	critical	primary
+stance_hn	both coders about=yes / B–C	580	Coder B versus coder C, stance_hn; both coders about=yes		supportive	0	B–C	both coders about=yes	neutral	primary
+stance_hn	both coders about=yes / B–C	580	Coder B versus coder C, stance_hn; both coders about=yes		supportive	8	B–C	both coders about=yes	supportive	primary
+stance_hn	both coders about=yes / B–C	580	Coder B versus coder C, stance_hn; both coders about=yes		supportive	1	B–C	both coders about=yes	unclear	primary
+stance_hn	both coders about=yes / B–C	580	Coder B versus coder C, stance_hn; both coders about=yes		unclear	0	B–C	both coders about=yes	hostile	primary
+stance_hn	both coders about=yes / B–C	580	Coder B versus coder C, stance_hn; both coders about=yes		unclear	0	B–C	both coders about=yes	critical	primary
+stance_hn	both coders about=yes / B–C	580	Coder B versus coder C, stance_hn; both coders about=yes		unclear	0	B–C	both coders about=yes	neutral	primary
+stance_hn	both coders about=yes / B–C	580	Coder B versus coder C, stance_hn; both coders about=yes		unclear	0	B–C	both coders about=yes	supportive	primary
+stance_hn	both coders about=yes / B–C	580	Coder B versus coder C, stance_hn; both coders about=yes		unclear	3	B–C	both coders about=yes	unclear	primary
+stance_hn	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, stance_hn; all selected posts; na retains out-of-scope judgments		hostile	102	B–C	all selected posts; na retains out-of-scope judgments	hostile	primary
+stance_hn	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, stance_hn; all selected posts; na retains out-of-scope judgments		hostile	8	B–C	all selected posts; na retains out-of-scope judgments	critical	primary
+stance_hn	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, stance_hn; all selected posts; na retains out-of-scope judgments		hostile	2	B–C	all selected posts; na retains out-of-scope judgments	neutral	primary
+stance_hn	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, stance_hn; all selected posts; na retains out-of-scope judgments		hostile	0	B–C	all selected posts; na retains out-of-scope judgments	supportive	primary
+stance_hn	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, stance_hn; all selected posts; na retains out-of-scope judgments		hostile	1	B–C	all selected posts; na retains out-of-scope judgments	unclear	primary
+stance_hn	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, stance_hn; all selected posts; na retains out-of-scope judgments		hostile	1	B–C	all selected posts; na retains out-of-scope judgments	na	primary
+stance_hn	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, stance_hn; all selected posts; na retains out-of-scope judgments		critical	31	B–C	all selected posts; na retains out-of-scope judgments	hostile	primary
+stance_hn	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, stance_hn; all selected posts; na retains out-of-scope judgments		critical	165	B–C	all selected posts; na retains out-of-scope judgments	critical	primary
+stance_hn	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, stance_hn; all selected posts; na retains out-of-scope judgments		critical	11	B–C	all selected posts; na retains out-of-scope judgments	neutral	primary
+stance_hn	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, stance_hn; all selected posts; na retains out-of-scope judgments		critical	0	B–C	all selected posts; na retains out-of-scope judgments	supportive	primary
+stance_hn	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, stance_hn; all selected posts; na retains out-of-scope judgments		critical	2	B–C	all selected posts; na retains out-of-scope judgments	unclear	primary
+stance_hn	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, stance_hn; all selected posts; na retains out-of-scope judgments		critical	1	B–C	all selected posts; na retains out-of-scope judgments	na	primary
+stance_hn	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, stance_hn; all selected posts; na retains out-of-scope judgments		neutral	9	B–C	all selected posts; na retains out-of-scope judgments	hostile	primary
+stance_hn	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, stance_hn; all selected posts; na retains out-of-scope judgments		neutral	10	B–C	all selected posts; na retains out-of-scope judgments	critical	primary
+stance_hn	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, stance_hn; all selected posts; na retains out-of-scope judgments		neutral	226	B–C	all selected posts; na retains out-of-scope judgments	neutral	primary
+stance_hn	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, stance_hn; all selected posts; na retains out-of-scope judgments		neutral	0	B–C	all selected posts; na retains out-of-scope judgments	supportive	primary
+stance_hn	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, stance_hn; all selected posts; na retains out-of-scope judgments		neutral	1	B–C	all selected posts; na retains out-of-scope judgments	unclear	primary
+stance_hn	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, stance_hn; all selected posts; na retains out-of-scope judgments		neutral	11	B–C	all selected posts; na retains out-of-scope judgments	na	primary
+stance_hn	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, stance_hn; all selected posts; na retains out-of-scope judgments		supportive	0	B–C	all selected posts; na retains out-of-scope judgments	hostile	primary
+stance_hn	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, stance_hn; all selected posts; na retains out-of-scope judgments		supportive	0	B–C	all selected posts; na retains out-of-scope judgments	critical	primary
+stance_hn	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, stance_hn; all selected posts; na retains out-of-scope judgments		supportive	0	B–C	all selected posts; na retains out-of-scope judgments	neutral	primary
+stance_hn	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, stance_hn; all selected posts; na retains out-of-scope judgments		supportive	8	B–C	all selected posts; na retains out-of-scope judgments	supportive	primary
+stance_hn	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, stance_hn; all selected posts; na retains out-of-scope judgments		supportive	1	B–C	all selected posts; na retains out-of-scope judgments	unclear	primary
+stance_hn	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, stance_hn; all selected posts; na retains out-of-scope judgments		supportive	0	B–C	all selected posts; na retains out-of-scope judgments	na	primary
+stance_hn	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, stance_hn; all selected posts; na retains out-of-scope judgments		unclear	0	B–C	all selected posts; na retains out-of-scope judgments	hostile	primary
+stance_hn	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, stance_hn; all selected posts; na retains out-of-scope judgments		unclear	0	B–C	all selected posts; na retains out-of-scope judgments	critical	primary
+stance_hn	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, stance_hn; all selected posts; na retains out-of-scope judgments		unclear	0	B–C	all selected posts; na retains out-of-scope judgments	neutral	primary
+stance_hn	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, stance_hn; all selected posts; na retains out-of-scope judgments		unclear	0	B–C	all selected posts; na retains out-of-scope judgments	supportive	primary
+stance_hn	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, stance_hn; all selected posts; na retains out-of-scope judgments		unclear	3	B–C	all selected posts; na retains out-of-scope judgments	unclear	primary
+stance_hn	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, stance_hn; all selected posts; na retains out-of-scope judgments		unclear	1	B–C	all selected posts; na retains out-of-scope judgments	na	primary
+stance_hn	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, stance_hn; all selected posts; na retains out-of-scope judgments		na	0	B–C	all selected posts; na retains out-of-scope judgments	hostile	primary
+stance_hn	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, stance_hn; all selected posts; na retains out-of-scope judgments		na	0	B–C	all selected posts; na retains out-of-scope judgments	critical	primary
+stance_hn	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, stance_hn; all selected posts; na retains out-of-scope judgments		na	5	B–C	all selected posts; na retains out-of-scope judgments	neutral	primary
+stance_hn	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, stance_hn; all selected posts; na retains out-of-scope judgments		na	0	B–C	all selected posts; na retains out-of-scope judgments	supportive	primary
+stance_hn	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, stance_hn; all selected posts; na retains out-of-scope judgments		na	0	B–C	all selected posts; na retains out-of-scope judgments	unclear	primary
+stance_hn	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, stance_hn; all selected posts; na retains out-of-scope judgments		na	200	B–C	all selected posts; na retains out-of-scope judgments	na	primary
+critical_hostile	all selected posts / B–C	799	Coder B versus coder C, critical_hostile; all selected posts		yes	306	B–C	all selected posts	yes	primary
+critical_hostile	all selected posts / B–C	799	Coder B versus coder C, critical_hostile; all selected posts		yes	18	B–C	all selected posts	no	primary
+critical_hostile	all selected posts / B–C	799	Coder B versus coder C, critical_hostile; all selected posts		no	19	B–C	all selected posts	yes	primary
+critical_hostile	all selected posts / B–C	799	Coder B versus coder C, critical_hostile; all selected posts		no	456	B–C	all selected posts	no	primary
+critical_hostile	both coders about=yes / B–C	580	Coder B versus coder C, critical_hostile; both coders about=yes		yes	306	B–C	both coders about=yes	yes	primary
+critical_hostile	both coders about=yes / B–C	580	Coder B versus coder C, critical_hostile; both coders about=yes		yes	16	B–C	both coders about=yes	no	primary
+critical_hostile	both coders about=yes / B–C	580	Coder B versus coder C, critical_hostile; both coders about=yes		no	19	B–C	both coders about=yes	yes	primary
+critical_hostile	both coders about=yes / B–C	580	Coder B versus coder C, critical_hostile; both coders about=yes		no	239	B–C	both coders about=yes	no	primary
+intensity	both coders about=yes / B–C	580	Coder B versus coder C, intensity; both coders about=yes		0	239	B–C	both coders about=yes	0	primary
+intensity	both coders about=yes / B–C	580	Coder B versus coder C, intensity; both coders about=yes		0	8	B–C	both coders about=yes	1	primary
+intensity	both coders about=yes / B–C	580	Coder B versus coder C, intensity; both coders about=yes		0	2	B–C	both coders about=yes	2	primary
+intensity	both coders about=yes / B–C	580	Coder B versus coder C, intensity; both coders about=yes		0	9	B–C	both coders about=yes	3	primary
+intensity	both coders about=yes / B–C	580	Coder B versus coder C, intensity; both coders about=yes		1	7	B–C	both coders about=yes	0	primary
+intensity	both coders about=yes / B–C	580	Coder B versus coder C, intensity; both coders about=yes		1	43	B–C	both coders about=yes	1	primary
+intensity	both coders about=yes / B–C	580	Coder B versus coder C, intensity; both coders about=yes		1	8	B–C	both coders about=yes	2	primary
+intensity	both coders about=yes / B–C	580	Coder B versus coder C, intensity; both coders about=yes		1	7	B–C	both coders about=yes	3	primary
+intensity	both coders about=yes / B–C	580	Coder B versus coder C, intensity; both coders about=yes		2	6	B–C	both coders about=yes	0	primary
+intensity	both coders about=yes / B–C	580	Coder B versus coder C, intensity; both coders about=yes		2	16	B–C	both coders about=yes	1	primary
+intensity	both coders about=yes / B–C	580	Coder B versus coder C, intensity; both coders about=yes		2	116	B–C	both coders about=yes	2	primary
+intensity	both coders about=yes / B–C	580	Coder B versus coder C, intensity; both coders about=yes		2	16	B–C	both coders about=yes	3	primary
+intensity	both coders about=yes / B–C	580	Coder B versus coder C, intensity; both coders about=yes		3	3	B–C	both coders about=yes	0	primary
+intensity	both coders about=yes / B–C	580	Coder B versus coder C, intensity; both coders about=yes		3	3	B–C	both coders about=yes	1	primary
+intensity	both coders about=yes / B–C	580	Coder B versus coder C, intensity; both coders about=yes		3	5	B–C	both coders about=yes	2	primary
+intensity	both coders about=yes / B–C	580	Coder B versus coder C, intensity; both coders about=yes		3	92	B–C	both coders about=yes	3	primary
+intensity	all selected posts; na is a scope category / B–C	799	Coder B versus coder C, intensity; all selected posts; na is a scope category		0	239	B–C	all selected posts; na is a scope category	0	primary
+intensity	all selected posts; na is a scope category / B–C	799	Coder B versus coder C, intensity; all selected posts; na is a scope category		0	8	B–C	all selected posts; na is a scope category	1	primary
+intensity	all selected posts; na is a scope category / B–C	799	Coder B versus coder C, intensity; all selected posts; na is a scope category		0	2	B–C	all selected posts; na is a scope category	2	primary
+intensity	all selected posts; na is a scope category / B–C	799	Coder B versus coder C, intensity; all selected posts; na is a scope category		0	9	B–C	all selected posts; na is a scope category	3	primary
+intensity	all selected posts; na is a scope category / B–C	799	Coder B versus coder C, intensity; all selected posts; na is a scope category		0	12	B–C	all selected posts; na is a scope category	na	primary
+intensity	all selected posts; na is a scope category / B–C	799	Coder B versus coder C, intensity; all selected posts; na is a scope category		1	7	B–C	all selected posts; na is a scope category	0	primary
+intensity	all selected posts; na is a scope category / B–C	799	Coder B versus coder C, intensity; all selected posts; na is a scope category		1	43	B–C	all selected posts; na is a scope category	1	primary
+intensity	all selected posts; na is a scope category / B–C	799	Coder B versus coder C, intensity; all selected posts; na is a scope category		1	8	B–C	all selected posts; na is a scope category	2	primary
+intensity	all selected posts; na is a scope category / B–C	799	Coder B versus coder C, intensity; all selected posts; na is a scope category		1	7	B–C	all selected posts; na is a scope category	3	primary
+intensity	all selected posts; na is a scope category / B–C	799	Coder B versus coder C, intensity; all selected posts; na is a scope category		1	1	B–C	all selected posts; na is a scope category	na	primary
+intensity	all selected posts; na is a scope category / B–C	799	Coder B versus coder C, intensity; all selected posts; na is a scope category		2	6	B–C	all selected posts; na is a scope category	0	primary
+intensity	all selected posts; na is a scope category / B–C	799	Coder B versus coder C, intensity; all selected posts; na is a scope category		2	16	B–C	all selected posts; na is a scope category	1	primary
+intensity	all selected posts; na is a scope category / B–C	799	Coder B versus coder C, intensity; all selected posts; na is a scope category		2	116	B–C	all selected posts; na is a scope category	2	primary
+intensity	all selected posts; na is a scope category / B–C	799	Coder B versus coder C, intensity; all selected posts; na is a scope category		2	16	B–C	all selected posts; na is a scope category	3	primary
+intensity	all selected posts; na is a scope category / B–C	799	Coder B versus coder C, intensity; all selected posts; na is a scope category		2	0	B–C	all selected posts; na is a scope category	na	primary
+intensity	all selected posts; na is a scope category / B–C	799	Coder B versus coder C, intensity; all selected posts; na is a scope category		3	3	B–C	all selected posts; na is a scope category	0	primary
+intensity	all selected posts; na is a scope category / B–C	799	Coder B versus coder C, intensity; all selected posts; na is a scope category		3	3	B–C	all selected posts; na is a scope category	1	primary
+intensity	all selected posts; na is a scope category / B–C	799	Coder B versus coder C, intensity; all selected posts; na is a scope category		3	5	B–C	all selected posts; na is a scope category	2	primary
+intensity	all selected posts; na is a scope category / B–C	799	Coder B versus coder C, intensity; all selected posts; na is a scope category		3	92	B–C	all selected posts; na is a scope category	3	primary
+intensity	all selected posts; na is a scope category / B–C	799	Coder B versus coder C, intensity; all selected posts; na is a scope category		3	1	B–C	all selected posts; na is a scope category	na	primary
+intensity	all selected posts; na is a scope category / B–C	799	Coder B versus coder C, intensity; all selected posts; na is a scope category		na	5	B–C	all selected posts; na is a scope category	0	primary
+intensity	all selected posts; na is a scope category / B–C	799	Coder B versus coder C, intensity; all selected posts; na is a scope category		na	0	B–C	all selected posts; na is a scope category	1	primary
+intensity	all selected posts; na is a scope category / B–C	799	Coder B versus coder C, intensity; all selected posts; na is a scope category		na	0	B–C	all selected posts; na is a scope category	2	primary
+intensity	all selected posts; na is a scope category / B–C	799	Coder B versus coder C, intensity; all selected posts; na is a scope category		na	0	B–C	all selected posts; na is a scope category	3	primary
+intensity	all selected posts; na is a scope category / B–C	799	Coder B versus coder C, intensity; all selected posts; na is a scope category		na	200	B–C	all selected posts; na is a scope category	na	primary
+target	both coders about=yes / B–C	580	Coder B versus coder C, target; both coders about=yes		huang	129	B–C	both coders about=yes	huang	primary
+target	both coders about=yes / B–C	580	Coder B versus coder C, target; both coders about=yes		huang	3	B–C	both coders about=yes	nvidia	primary
+target	both coders about=yes / B–C	580	Coder B versus coder C, target; both coders about=yes		huang	4	B–C	both coders about=yes	administration	primary
+target	both coders about=yes / B–C	580	Coder B versus coder C, target; both coders about=yes		huang	1	B–C	both coders about=yes	china	primary
+target	both coders about=yes / B–C	580	Coder B versus coder C, target; both coders about=yes		huang	2	B–C	both coders about=yes	process	primary
+target	both coders about=yes / B–C	580	Coder B versus coder C, target; both coders about=yes		huang	1	B–C	both coders about=yes	other	primary
+target	both coders about=yes / B–C	580	Coder B versus coder C, target; both coders about=yes		nvidia	6	B–C	both coders about=yes	huang	primary
+target	both coders about=yes / B–C	580	Coder B versus coder C, target; both coders about=yes		nvidia	84	B–C	both coders about=yes	nvidia	primary
+target	both coders about=yes / B–C	580	Coder B versus coder C, target; both coders about=yes		nvidia	4	B–C	both coders about=yes	administration	primary
+target	both coders about=yes / B–C	580	Coder B versus coder C, target; both coders about=yes		nvidia	0	B–C	both coders about=yes	china	primary
+target	both coders about=yes / B–C	580	Coder B versus coder C, target; both coders about=yes		nvidia	1	B–C	both coders about=yes	process	primary
+target	both coders about=yes / B–C	580	Coder B versus coder C, target; both coders about=yes		nvidia	3	B–C	both coders about=yes	other	primary
+target	both coders about=yes / B–C	580	Coder B versus coder C, target; both coders about=yes		administration	6	B–C	both coders about=yes	huang	primary
+target	both coders about=yes / B–C	580	Coder B versus coder C, target; both coders about=yes		administration	2	B–C	both coders about=yes	nvidia	primary
+target	both coders about=yes / B–C	580	Coder B versus coder C, target; both coders about=yes		administration	221	B–C	both coders about=yes	administration	primary
+target	both coders about=yes / B–C	580	Coder B versus coder C, target; both coders about=yes		administration	0	B–C	both coders about=yes	china	primary
+target	both coders about=yes / B–C	580	Coder B versus coder C, target; both coders about=yes		administration	0	B–C	both coders about=yes	process	primary
+target	both coders about=yes / B–C	580	Coder B versus coder C, target; both coders about=yes		administration	2	B–C	both coders about=yes	other	primary
+target	both coders about=yes / B–C	580	Coder B versus coder C, target; both coders about=yes		china	0	B–C	both coders about=yes	huang	primary
+target	both coders about=yes / B–C	580	Coder B versus coder C, target; both coders about=yes		china	0	B–C	both coders about=yes	nvidia	primary
+target	both coders about=yes / B–C	580	Coder B versus coder C, target; both coders about=yes		china	2	B–C	both coders about=yes	administration	primary
+target	both coders about=yes / B–C	580	Coder B versus coder C, target; both coders about=yes		china	20	B–C	both coders about=yes	china	primary
+target	both coders about=yes / B–C	580	Coder B versus coder C, target; both coders about=yes		china	0	B–C	both coders about=yes	process	primary
+target	both coders about=yes / B–C	580	Coder B versus coder C, target; both coders about=yes		china	4	B–C	both coders about=yes	other	primary
+target	both coders about=yes / B–C	580	Coder B versus coder C, target; both coders about=yes		process	1	B–C	both coders about=yes	huang	primary
+target	both coders about=yes / B–C	580	Coder B versus coder C, target; both coders about=yes		process	1	B–C	both coders about=yes	nvidia	primary
+target	both coders about=yes / B–C	580	Coder B versus coder C, target; both coders about=yes		process	1	B–C	both coders about=yes	administration	primary
+target	both coders about=yes / B–C	580	Coder B versus coder C, target; both coders about=yes		process	0	B–C	both coders about=yes	china	primary
+target	both coders about=yes / B–C	580	Coder B versus coder C, target; both coders about=yes		process	10	B–C	both coders about=yes	process	primary
+target	both coders about=yes / B–C	580	Coder B versus coder C, target; both coders about=yes		process	0	B–C	both coders about=yes	other	primary
+target	both coders about=yes / B–C	580	Coder B versus coder C, target; both coders about=yes		other	3	B–C	both coders about=yes	huang	primary
+target	both coders about=yes / B–C	580	Coder B versus coder C, target; both coders about=yes		other	6	B–C	both coders about=yes	nvidia	primary
+target	both coders about=yes / B–C	580	Coder B versus coder C, target; both coders about=yes		other	7	B–C	both coders about=yes	administration	primary
+target	both coders about=yes / B–C	580	Coder B versus coder C, target; both coders about=yes		other	10	B–C	both coders about=yes	china	primary
+target	both coders about=yes / B–C	580	Coder B versus coder C, target; both coders about=yes		other	2	B–C	both coders about=yes	process	primary
+target	both coders about=yes / B–C	580	Coder B versus coder C, target; both coders about=yes		other	44	B–C	both coders about=yes	other	primary
+target	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, target; all selected posts; na retains out-of-scope judgments		huang	129	B–C	all selected posts; na retains out-of-scope judgments	huang	primary
+target	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, target; all selected posts; na retains out-of-scope judgments		huang	3	B–C	all selected posts; na retains out-of-scope judgments	nvidia	primary
+target	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, target; all selected posts; na retains out-of-scope judgments		huang	4	B–C	all selected posts; na retains out-of-scope judgments	administration	primary
+target	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, target; all selected posts; na retains out-of-scope judgments		huang	1	B–C	all selected posts; na retains out-of-scope judgments	china	primary
+target	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, target; all selected posts; na retains out-of-scope judgments		huang	2	B–C	all selected posts; na retains out-of-scope judgments	process	primary
+target	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, target; all selected posts; na retains out-of-scope judgments		huang	1	B–C	all selected posts; na retains out-of-scope judgments	other	primary
+target	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, target; all selected posts; na retains out-of-scope judgments		huang	2	B–C	all selected posts; na retains out-of-scope judgments	na	primary
+target	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, target; all selected posts; na retains out-of-scope judgments		nvidia	6	B–C	all selected posts; na retains out-of-scope judgments	huang	primary
+target	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, target; all selected posts; na retains out-of-scope judgments		nvidia	84	B–C	all selected posts; na retains out-of-scope judgments	nvidia	primary
+target	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, target; all selected posts; na retains out-of-scope judgments		nvidia	4	B–C	all selected posts; na retains out-of-scope judgments	administration	primary
+target	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, target; all selected posts; na retains out-of-scope judgments		nvidia	0	B–C	all selected posts; na retains out-of-scope judgments	china	primary
+target	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, target; all selected posts; na retains out-of-scope judgments		nvidia	1	B–C	all selected posts; na retains out-of-scope judgments	process	primary
+target	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, target; all selected posts; na retains out-of-scope judgments		nvidia	3	B–C	all selected posts; na retains out-of-scope judgments	other	primary
+target	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, target; all selected posts; na retains out-of-scope judgments		nvidia	0	B–C	all selected posts; na retains out-of-scope judgments	na	primary
+target	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, target; all selected posts; na retains out-of-scope judgments		administration	6	B–C	all selected posts; na retains out-of-scope judgments	huang	primary
+target	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, target; all selected posts; na retains out-of-scope judgments		administration	2	B–C	all selected posts; na retains out-of-scope judgments	nvidia	primary
+target	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, target; all selected posts; na retains out-of-scope judgments		administration	221	B–C	all selected posts; na retains out-of-scope judgments	administration	primary
+target	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, target; all selected posts; na retains out-of-scope judgments		administration	0	B–C	all selected posts; na retains out-of-scope judgments	china	primary
+target	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, target; all selected posts; na retains out-of-scope judgments		administration	0	B–C	all selected posts; na retains out-of-scope judgments	process	primary
+target	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, target; all selected posts; na retains out-of-scope judgments		administration	2	B–C	all selected posts; na retains out-of-scope judgments	other	primary
+target	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, target; all selected posts; na retains out-of-scope judgments		administration	5	B–C	all selected posts; na retains out-of-scope judgments	na	primary
+target	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, target; all selected posts; na retains out-of-scope judgments		china	0	B–C	all selected posts; na retains out-of-scope judgments	huang	primary
+target	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, target; all selected posts; na retains out-of-scope judgments		china	0	B–C	all selected posts; na retains out-of-scope judgments	nvidia	primary
+target	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, target; all selected posts; na retains out-of-scope judgments		china	2	B–C	all selected posts; na retains out-of-scope judgments	administration	primary
+target	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, target; all selected posts; na retains out-of-scope judgments		china	20	B–C	all selected posts; na retains out-of-scope judgments	china	primary
+target	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, target; all selected posts; na retains out-of-scope judgments		china	0	B–C	all selected posts; na retains out-of-scope judgments	process	primary
+target	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, target; all selected posts; na retains out-of-scope judgments		china	4	B–C	all selected posts; na retains out-of-scope judgments	other	primary
+target	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, target; all selected posts; na retains out-of-scope judgments		china	0	B–C	all selected posts; na retains out-of-scope judgments	na	primary
+target	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, target; all selected posts; na retains out-of-scope judgments		process	1	B–C	all selected posts; na retains out-of-scope judgments	huang	primary
+target	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, target; all selected posts; na retains out-of-scope judgments		process	1	B–C	all selected posts; na retains out-of-scope judgments	nvidia	primary
+target	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, target; all selected posts; na retains out-of-scope judgments		process	1	B–C	all selected posts; na retains out-of-scope judgments	administration	primary
+target	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, target; all selected posts; na retains out-of-scope judgments		process	0	B–C	all selected posts; na retains out-of-scope judgments	china	primary
+target	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, target; all selected posts; na retains out-of-scope judgments		process	10	B–C	all selected posts; na retains out-of-scope judgments	process	primary
+target	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, target; all selected posts; na retains out-of-scope judgments		process	0	B–C	all selected posts; na retains out-of-scope judgments	other	primary
+target	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, target; all selected posts; na retains out-of-scope judgments		process	0	B–C	all selected posts; na retains out-of-scope judgments	na	primary
+target	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, target; all selected posts; na retains out-of-scope judgments		other	3	B–C	all selected posts; na retains out-of-scope judgments	huang	primary
+target	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, target; all selected posts; na retains out-of-scope judgments		other	6	B–C	all selected posts; na retains out-of-scope judgments	nvidia	primary
+target	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, target; all selected posts; na retains out-of-scope judgments		other	7	B–C	all selected posts; na retains out-of-scope judgments	administration	primary
+target	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, target; all selected posts; na retains out-of-scope judgments		other	10	B–C	all selected posts; na retains out-of-scope judgments	china	primary
+target	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, target; all selected posts; na retains out-of-scope judgments		other	2	B–C	all selected posts; na retains out-of-scope judgments	process	primary
+target	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, target; all selected posts; na retains out-of-scope judgments		other	44	B–C	all selected posts; na retains out-of-scope judgments	other	primary
+target	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, target; all selected posts; na retains out-of-scope judgments		other	7	B–C	all selected posts; na retains out-of-scope judgments	na	primary
+target	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, target; all selected posts; na retains out-of-scope judgments		na	0	B–C	all selected posts; na retains out-of-scope judgments	huang	primary
+target	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, target; all selected posts; na retains out-of-scope judgments		na	0	B–C	all selected posts; na retains out-of-scope judgments	nvidia	primary
+target	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, target; all selected posts; na retains out-of-scope judgments		na	2	B–C	all selected posts; na retains out-of-scope judgments	administration	primary
+target	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, target; all selected posts; na retains out-of-scope judgments		na	0	B–C	all selected posts; na retains out-of-scope judgments	china	primary
+target	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, target; all selected posts; na retains out-of-scope judgments		na	0	B–C	all selected posts; na retains out-of-scope judgments	process	primary
+target	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, target; all selected posts; na retains out-of-scope judgments		na	3	B–C	all selected posts; na retains out-of-scope judgments	other	primary
+target	all selected posts; na retains out-of-scope judgments / B–C	799	Coder B versus coder C, target; all selected posts; na retains out-of-scope judgments		na	200	B–C	all selected posts; na retains out-of-scope judgments	na	primary

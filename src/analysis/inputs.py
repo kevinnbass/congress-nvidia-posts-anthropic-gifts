@@ -1,9 +1,15 @@
 """Read the frozen congressional roster, contribution records, and post files."""
 import csv
 import hashlib
+import html
+import re
+import unicodedata
+from datetime import timedelta
 from collections import Counter, defaultdict
+from datetime import datetime, timezone
 from decimal import Decimal
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 HERE = Path(__file__).resolve().parent
 DATA = HERE.parents[1] / "data"
@@ -38,7 +44,21 @@ MONEY_FIELDS = {
     "anthropic_employee_replay_since_2026": "Anthropic employees, matched filing replay, since Jan. 1, 2026",
 }
 WINDOWS = {"since_2025": "2025-01-01", "since_2026": "2026-01-01"}
-MODES = ("consensus", "coder_a", "coder_b", "either")
+MODES = ("consensus", "coder_a", "coder_b", "either", "coder_c", "unanimous", "two_of_three")
+MODE_CODERS = {
+    "consensus": "ab", "coder_a": "a", "coder_b": "b", "either": "ab",
+    "coder_c": "c", "unanimous": "abc", "two_of_three": "abc",
+}
+W2_START = "2026-11-27"
+W2_END = "2026-12-04"
+W2_UTC_START = datetime(2026, 11, 27, 6, tzinfo=timezone.utc)
+W2_UTC_END = datetime(2026, 12, 5, 0, 44, 10, tzinfo=timezone.utc)
+CHICAGO = ZoneInfo("America/Chicago")
+POST_FIELDS = ("accounts_collected", "accounts_with_posts", "accounts_unreachable", "posts_all",
+               "posts_original", "posts_reposts", "reposts_placed_by_timeline", "posts_selected")
+COVERAGE_FIELDS = ("handles_in_register", "handles_finished_both_passes", "official_handle_finished",
+                   "every_handle_finished", "posts_exported", "posts_on_topic")
+OUTSIDE_TARGET = {"unreachable", "rejected"}
 NEGATIVE = ("critical", "hostile")
 STANCES = ("hostile", "critical", "neutral", "supportive", "unclear")
 TARGETS = ("huang", "nvidia", "administration", "china", "process", "other")
@@ -217,7 +237,7 @@ def post_key(row):
     return tuple(row[key] for key in ("bioguide", "handle", "url", "date", "is_repost"))
 
 
-def load_posts(members, key_paths, all_paths, account_paths, checks):
+def load_posts(members, key_paths, all_paths, account_paths, checks, *, topic_path=None, second_window=False):
     key = indexed((row for path in key_paths for row in rows(path)), "pid")
     require(bool(key), "At least one selected post is required")
     selected = indexed((dict(row, record_key=post_key(row)) for row in key.values()), "record_key")
@@ -226,9 +246,17 @@ def load_posts(members, key_paths, all_paths, account_paths, checks):
     source = Counter()
     original = Counter()
     placed_reposts = Counter()
-    date_min = date_max = None
     found = set()
     topics_found = set()
+    topic_counts = Counter()
+    if topic_path:
+        for row in rows(topic_path):
+            identity = post_key(row)
+            require(identity not in topics_found, f"Repeated topic export record: {identity}")
+            topics_found.add(identity)
+            topic_counts[row["bioguide"]] += 1
+    window_errors = []
+    collected_handles = defaultdict(set)
     for path in all_paths:
         for row in rows(path):
             identity = post_key(row)
@@ -243,16 +271,28 @@ def load_posts(members, key_paths, all_paths, account_paths, checks):
             original[bio] += repost == "no"
             by_handle[bio][handle.lower()] += 1
             basis = row.get("repost_time_basis", "")
+            if second_window and not valid_w2_time(row):
+                window_errors.append(identity)
             if repost == "yes" and basis == "position":
                 placed_reposts[bio] += 1
-            else:
-                date_min = min(date_min or date, date)
-                date_max = max(date_max or date, date)
             if identity in selected:
                 found.add(identity)
                 key[selected[identity]["pid"]]["repost_time_basis"] = basis
     require(len(found) == len(selected),
             f"Only {len(found)} of {len(selected)} selected posts are present in --posts-all")
+    if topic_path:
+        require(topics_found <= seen.keys() and selected.keys() <= topics_found,
+                "Second-window topic export must contain the selected posts and match the all-post export")
+        record_check(checks, "second-window selected and topic posts against the export", True,
+                     f"{len(selected)} selected, {len(topics_found)} topic rows, {len(seen)} exported posts",
+                     any((*identity[:2], identity[2] + '/missing', *identity[3:]) not in seen
+                         for identity in topics_found))
+    if second_window:
+        require(not window_errors, f"Second-window posts outside the declared time bounds: {window_errors[:3]}")
+        fixture = {"date": (W2_UTC_END - timedelta(seconds=1)).astimezone(CHICAGO).date().isoformat(), "time_utc": W2_UTC_END.isoformat(), "is_repost": "no"}
+        record_check(checks, "second-window dates and exclusive cutoff", True,
+                     f"{len(seen)} post identities within the Chicago window; inferred reposts use their saved placement",
+                     not valid_w2_time(fixture) and valid_w2_time(dict(fixture, time_utc=(W2_UTC_END - timedelta(seconds=1)).isoformat())))
     base_key = STUDY / "key/posts_key.tsv"
     if any(path.resolve() == base_key for path in key_paths):
         topic_count = 0
@@ -276,6 +316,7 @@ def load_posts(members, key_paths, all_paths, account_paths, checks):
     for bio, member in members.items():
         collected = account_sets[bio]["collected"]
         with_posts = set(by_handle[bio])
+        collected_handles[bio].update(collected | with_posts)
         unreachable = account_sets[bio]["unreachable"] - collected - with_posts
         member.update(accounts_collected=len(collected | with_posts), accounts_with_posts=len(with_posts),
                       accounts_unreachable=len(unreachable), posts_all=sum(by_handle[bio].values()),
@@ -291,7 +332,117 @@ def load_posts(members, key_paths, all_paths, account_paths, checks):
                  f"{sum(original.values())} originals, {len(seen) - sum(original.values())} reposts, "
                  f"{sum(placed_reposts.values())} placed by timeline position",
                  members[planted]["posts_all"] + 1 != source[planted])
-    return key, date_min, date_max
+    return key, collected_handles, dict(by_handle), topic_counts
+
+
+def valid_w2_time(row):
+    if not W2_START <= row["date"] <= W2_END:
+        return False
+    if row["is_repost"] == "yes" and row.get("repost_time_basis") == "position":
+        return True
+    stamp = datetime.fromisoformat(row["time_utc"].replace("Z", "+00:00"))
+    return (stamp.tzinfo is not None and W2_UTC_START <= stamp < W2_UTC_END
+            and stamp.astimezone(CHICAGO).date().isoformat() == row["date"])
+
+
+def handle_key(row):
+    return row["bioguide"], row["handle"].casefold().lstrip("@")
+
+
+def load_coverage(members, register_path, walks_path, coverage_path, topic_counts, handles, first_handles, checks):
+    """Rebuild both coverage rules from the register and both-pass receipts."""
+    register = indexed((dict(row, handle_key=handle_key(row)) for row in rows(register_path)), "handle_key")
+    registered = defaultdict(set)
+    targets = defaultdict(set)
+    officials = defaultdict(set)
+    for (bio, handle), row in register.items():
+        require(bio in members, f"Register member is absent from the serving roster: {bio}")
+        registered[bio].add(handle)
+        if row["decision"] in OUTSIDE_TARGET:
+            require(row["posts_in_window"] == "0", f"Excluded register row has first-window posts: {bio}, {handle}")
+        else:
+            targets[bio].add(handle)
+        if row["account_type"] == "official":
+            officials[bio].add(handle)
+    walks = indexed((dict(row, handle_key=handle_key(row)) for row in rows(walks_path)), "handle_key")
+    require(walks.keys() == register.keys(), "Walks and account register disagree on member-handle pairs")
+    stops = {"window_start_reached", "timeline_end_profile_zero"}
+
+    def complete(row):
+        passes = [part.split("=", 1) for part in row["stop_reason"].split(";") if "=" in part]
+        return len(passes) == 2 and {name for name, _ in passes} == {"timeline", "replies"} and all(
+            value in stops for _, value in passes)
+
+    finished = defaultdict(set)
+    display_handles = {}
+    for (bio, handle), row in walks.items():
+        display_handles[bio, handle] = "@" + row["handle"].lstrip("@")
+        require(row["account_type"] == register[bio, handle]["account_type"], "Walks and register disagree on account type")
+        require((row["status"] == "done") == complete(row), f"Walk status disagrees with the pass stops: {bio}, {handle}")
+        require((row["status"] != "not_collected") == (handle in targets[bio]),
+                f"Walk target membership disagrees with the register: {bio}, {handle}")
+        if row["status"] == "done":
+            finished[bio].add(handle)
+    n_done = sum(row["status"] == "done" for row in walks.values())
+    record_check(checks, "second-window both-pass coverage agrees with walks", sum(map(len, finished.values())) == n_done,
+                 f"{n_done} finished of {len(walks)} register member-handle pairs; all paired stop reasons checked",
+                 not complete({"stop_reason": "timeline=window_start_reached;replies=not_attempted"}))
+
+    def post_count(post_handles, bio, excluded):
+        return sum(n for handle, n in post_handles.get(bio, {}).items() if handle.lstrip("@") in excluded)
+
+    excluded_decisions = Counter()
+    for bio in members:
+        excluded = registered[bio] - targets[bio]
+        require(post_count(first_handles, bio, excluded) == post_count(handles, bio, excluded) == 0,
+                f"Posts were exported from a non-target register handle: {bio}")
+        require(targets[bio] or not (first_handles.get(bio) or handles.get(bio)),
+                f"Member with no target handles has recorded posts: {bio}")
+        excluded_decisions.update(register[bio, handle]["decision"] for handle in excluded)
+    record_check(checks, "non-target register handles have zero posts in both exports", True,
+                 f"{excluded_decisions['unreachable']} unreachable, {excluded_decisions['rejected']} rejected",
+                 post_count({"bio": {"@example": 1}}, "bio", {"example"}) == 1)
+
+    replacement = indexed(rows(coverage_path), "bioguide") if coverage_path else None
+    if replacement is not None:
+        require(replacement.keys() == members.keys(), "Coverage export does not match the serving roster")
+    result = {}
+    for bio, member in members.items():
+        n = len(registered[bio])
+        done = len(finished[bio])
+        office = "none" if not officials[bio] else "yes" if officials[bio] <= finished[bio] else "no"
+        all_done = "yes" if n and n == done else "no"
+        if replacement is not None:
+            raw = {re.sub(r"[^a-z0-9]+", "_", key.casefold()).strip("_"): value
+                   for key, value in replacement[bio].items()}
+
+            def field(name, *aliases):
+                for key in (name, *aliases):
+                    if key in raw:
+                        return raw[key]
+                raise ValueError(f"Coverage export missing field {name}: {coverage_path}")
+
+            supplied = (
+                int(field("handles_in_register", "handles_registered", "handles_in_the_register", "handles_total")),
+                int(field("handles_finished_both_passes", "handles_finished", "handles_done", "handles_complete")),
+                field("official_handle_finished", "official_finished", "official_done", "official_complete"),
+                field("every_handle_finished", "every_handle_done", "all_handles_finished", "all_handles_done", "all_handles_complete"),
+                int(field("posts_exported", "posts_all", "exported_posts")),
+                int(field("posts_on_topic", "posts_topic", "topic_posts", "on_topic_posts")),
+            )
+            expected = (n, done, office, all_done, member["posts_all"], topic_counts[bio])
+            require(supplied == expected, f"{coverage_path.name}: disagrees with the register, walk receipts or posts for {bio}")
+        coverage = dict(zip(COVERAGE_FIELDS, (n, done, office, all_done, member["posts_all"], topic_counts[bio])))
+        failed = targets[bio] - finished[bio]
+        reasons = " | ".join(f"{display_handles[bio, handle]} ({walks[bio, handle]['stop_reason']})"
+                             for handle in sorted(failed))
+        result[bio] = dict(bioguide=bio, name=member["name"], **coverage,
+                           target_handles=len(targets[bio]), target_handles_finished=len(targets[bio] & finished[bio]),
+                           every_target_handle_finished="no" if failed else "yes", uncovered_reason=reasons)
+        observed = {handle.lstrip("@") for handle in handles.get(bio, {})}
+        member["accounts_collected"] = max(len(observed | finished[bio]), done)
+        member["accounts_unreachable"] = n - done
+    return result, finished
 
 
 def post_digest(row):
@@ -329,12 +480,18 @@ def load_codes(paths, key):
 
 
 def post_codes(codes, mode, repost):
-    use_all = mode == "consensus"
+    use_all = mode in {"consensus", "unanimous"}
     combine = all if use_all else any
+    if mode == "two_of_three":
+        combine = lambda values: sum(values) >= 2
     about = combine(row["about"] == "yes" for row in codes)
     negative = combine(row["stance_hn"] in NEGATIVE for row in codes)
     hostile = negative and combine(row["stance_hn"] == "hostile" for row in codes)
-    intensities = [int(row["intensity"]) for row in codes if row["stance_hn"] in NEGATIVE]
+    intensities = [int(row["intensity"]) if row["stance_hn"] in NEGATIVE else 0 for row in codes]
+    if mode == "two_of_three":
+        intensity = sorted(intensities)[1]
+    else:
+        intensity = min(intensities) if use_all else max(intensities)
     admin = about and combine(row["stance_admin"] == "critical" for row in codes)
     names = about and combine(row["names_huang"] == "yes" for row in codes)
     return {
@@ -347,7 +504,7 @@ def post_codes(codes, mode, repost):
             row["stance_hn"] in NEGATIVE and row["own_words"] == "yes" for row in codes),
         "supportive": about and combine(row["stance_hn"] == "supportive" for row in codes),
         "neutral": about and combine(row["stance_hn"] == "neutral" for row in codes),
-        "intensity": (min(intensities) if use_all else max(intensities)) if negative else 0,
+        "intensity": intensity if negative else 0,
         "admin_critical": admin,
         "hn_and_admin_critical": negative and admin,
         "admin_critical_without_hn": admin and not negative,
@@ -391,9 +548,8 @@ def one_per_day(posts):
     return [row for _, row in best.values()]
 
 
-def dataset(members, key, a, b):
-    active = ["consensus", "coder_a", "coder_b", "either"] if a and b else (
-        ["coder_a"] if a else ["coder_b"])
+def dataset(members, key, coders):
+    active = [mode for mode in MODES if set(MODE_CODERS[mode]) <= coders.keys()]
     analysis = {mode: [] for mode in active}
     post_records = []
     for pid, source in sorted(key.items()):
@@ -401,16 +557,17 @@ def dataset(members, key, a, b):
         out = {k: source.get(k, "") for k in (
             "pid", "bioguide", "name", "handle", "date", "url", "is_repost", "repost_time_basis", "time_utc")}
         out["member_key"] = members[source["bioguide"]]["member_key"]
-        for mode, code in (("coder_a", a), ("coder_b", b)):
+        for mode in ("coder_a", "coder_b", "coder_c"):
+            code = coders.get(mode[-1])
             for field in CODE_FIELDS + ("confidence",):
                 out[f"{mode}_{field}"] = code[pid][field] if code else ""
         for mode in active:
-            code = [a[pid]] if mode == "coder_a" else [b[pid]] if mode == "coder_b" else [a[pid], b[pid]]
+            code = [coders[coder][pid] for coder in MODE_CODERS[mode]]
             fields = post_codes(code, mode, repost)
             fields["critical_hostile_with_inferred_repost_day"] = (
                 fields["critical_hostile"] and source.get("repost_time_basis") == "position")
             analysis[mode].append(dict(source, **fields))
-            if mode in {"consensus", "either"}:
+            if mode in {"consensus", "either", "unanimous", "two_of_three"}:
                 out.update({f"{mode}_{k}": v for k, v in fields.items()})
         post_records.append(out)
     return analysis, post_records

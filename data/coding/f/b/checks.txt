@@ -1,0 +1,10 @@
+PASS | pid coverage | 129 coded, 129 unique, 129 input, missing none, extra none, duplicate none
+PASS | file order | first-pass pids compared to input in reverse
+PASS | allowed values | invalid values none
+PASS | out-of-scope fields | 18 about=no rows, columns 3–9 violations none
+PASS | exact basis | 111/111 about=yes rows (100.0%), exceptions none
+PASS | basis length | bases exceeding 20 words none, blank bases none
+PASS | stance and intensity | 111 about=yes rows checked, mismatches none
+PASS | recode coverage | 40 rows compared to the last 40 input pids in reverse
+PASS | recode values and bases | none
+PASS | validation control | injected errors detected for missing, extra, duplicates, values, na, basis, intensity

@@ -1,0 +1,34 @@
+window	section	comparison	anthropic	nvidia	tech_other	members	subject_cases	subject_share	criticism_cases	criticism_share	subject_exposed_share	subject_unexposed_share	subject_exposed_case	subject_exposed_noncase	subject_unexposed_case	subject_unexposed_noncase	subject_odds_ratio	subject_ci_low	subject_ci_high	subject_fisher_p	subject_status	criticism_exposed_share	criticism_unexposed_share	criticism_exposed_case	criticism_exposed_noncase	criticism_unexposed_case	criticism_unexposed_noncase	criticism_odds_ratio	criticism_ci_low	criticism_ci_high	criticism_fisher_p	criticism_status
+w1	combination		0	0	0	87	10	0.11494252873563218	8	0.09195402298850575																						
+w1	combination		0	0	1	177	33	0.1864406779661017	21	0.11864406779661017																						
+w1	combination		0	1	0	2	1	0.5	1	0.5																						
+w1	combination		0	1	1	52	16	0.3076923076923077	11	0.21153846153846154																						
+w1	combination		1	0	0	11	3	0.2727272727272727	2	0.18181818181818182																						
+w1	combination		1	0	1	111	49	0.44144144144144143	39	0.35135135135135137																						
+w1	combination		1	1	0	0	0		0																							
+w1	combination		1	1	1	93	32	0.34408602150537637	17	0.1827956989247312																						
+w1	comparison	Other tech among members with neither Anthropic nor Nvidia gifts, subject				264					0.1864406779661017	0.11494252873563218	33	144	10	77	1.7645833333333334	0.825497297326692	3.7719739972031725	0.15871292162108036	estimated											
+w1	comparison	Other tech among members with neither Anthropic nor Nvidia gifts, criticism				264																0.11864406779661017	0.09195402298850575	21	156	8	79	1.3293269230769231	0.5635826236128216	3.135494237010322	0.675901270094439	estimated
+w1	comparison	Adding Anthropic among members with other tech gifts				433					0.39705882352941174	0.21397379912663755	81	123	49	180	2.419113987058238	1.5857105746090203	3.6905300223678763	3.954030947877277e-05	estimated	0.27450980392156865	0.13973799126637554	56	148	32	197	2.329391891891892	1.4358683822428797	3.778944263356486	0.0007480962011874974	estimated
+w2	combination		0	0	0	86	9	0.10465116279069768	5	0.05813953488372093																						
+w2	combination		0	0	1	169	28	0.16568047337278108	15	0.08875739644970414																						
+w2	combination		0	1	0	2	0	0.0	0	0.0																						
+w2	combination		0	1	1	47	16	0.3404255319148936	13	0.2765957446808511																						
+w2	combination		1	0	0	10	2	0.2	1	0.1																						
+w2	combination		1	0	1	104	41	0.3942307692307692	30	0.28846153846153844																						
+w2	combination		1	1	0	0	0		0																							
+w2	combination		1	1	1	90	30	0.3333333333333333	19	0.2111111111111111																						
+w2	comparison	Other tech among members with neither Anthropic nor Nvidia gifts, subject				255					0.16568047337278108	0.10465116279069768	28	141	9	77	1.6989755713159969	0.7628472634953787	3.7838740860161773	0.258921509492939	estimated											
+w2	comparison	Other tech among members with neither Anthropic nor Nvidia gifts, criticism				255																0.08875739644970414	0.05813953488372093	15	154	5	81	1.577922077922078	0.5536880879013996	4.496824364473807	0.46738222035195187	estimated
+w2	comparison	Adding Anthropic among members with other tech gifts				410					0.36597938144329895	0.2037037037037037	71	123	44	172	2.2564671101256466	1.4509798343176121	3.509107224411123	0.0002803125622790019	estimated	0.25257731958762886	0.12962962962962962	49	145	28	188	2.268965517241379	1.3592848569303464	3.7874360861023324	0.0015553531599798972	estimated
+both	combination		0	0	0	86	15	0.1744186046511628	10	0.11627906976744186																						
+both	combination		0	0	1	169	43	0.25443786982248523	26	0.15384615384615385																						
+both	combination		0	1	0	2	1	0.5	1	0.5																						
+both	combination		0	1	1	47	21	0.44680851063829785	16	0.3404255319148936																						
+both	combination		1	0	0	10	3	0.3	2	0.2																						
+both	combination		1	0	1	104	56	0.5384615384615384	44	0.4230769230769231																						
+both	combination		1	1	0	0	0		0																							
+both	combination		1	1	1	90	41	0.45555555555555555	26	0.28888888888888886																						
+both	comparison	Other tech among members with neither Anthropic nor Nvidia gifts, subject				255					0.25443786982248523	0.1744186046511628	43	126	15	71	1.6153439153439153	0.8384368255280183	3.112143795920869	0.1590207604204179	estimated											
+both	comparison	Other tech among members with neither Anthropic nor Nvidia gifts, criticism				255																0.15384615384615385	0.11627906976744186	26	143	10	76	1.3818181818181818	0.633067278505654	3.0161430742566053	0.45355505902898	estimated
+both	comparison	Adding Anthropic among members with other tech gifts				410					0.5	0.2962962962962963	97	97	64	152	2.375	1.5831402102258494	3.5629345799986427	3.108418940984612e-05	estimated	0.36082474226804123	0.19444444444444445	70	124	42	174	2.338709677419355	1.4963954213304906	3.6551588419000827	0.00023120717073011398	estimated

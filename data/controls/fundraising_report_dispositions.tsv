@@ -1,0 +1,8 @@
+member_key	committee_id	form	file	coverage_from	coverage_through	itemised_receipts	itemised_gifts	summary_itemised_individual_receipts	summary_total_receipts	source	cycle_period	replacement_filing	treatment
+blair	C00901157	F3	2012671	2026-09-15	2026-09-30	0.00	0	0.00	0.00	https://docquery.fec.gov/dcdev/posted/2012671.fec	yes	2023555	Both receipt totals use the same-period cross-form amendment
+fine	C00893271	F3	1879113	2024-11-26	2025-01-08	145345.27	120	348650.85	426712.07	https://docquery.fec.gov/dcdev/posted/1879113.fec	outside or crosses cycle start		Itemised receipts use their individual dates; total summary straddles cycle start
+horsford	C00943704	F3X	1994682	2026-04-01	2026-06-30	95500.00	12	95500.00	95500.00	https://docquery.fec.gov/dcdev/posted/1994682.fec	yes	2021475	Both receipt totals use the same-period cross-form amendment
+hydesmith	C00691576	F3X	1869173	2024-11-26	2025-01-31	0.00	0	0.00	0.00	https://docquery.fec.gov/dcdev/posted/1869173.fec	outside or crosses cycle start		Itemised receipts use their individual dates; total summary straddles cycle start
+patronis	C00893594	F3	1879058	2024-12-03	2025-01-08	144603.47	110	765429.99	972363.80	https://docquery.fec.gov/dcdev/posted/1879058.fec	outside or crosses cycle start		Itemised receipts use their individual dates; total summary straddles cycle start
+ricketts	C00832949	F3	1887453	2025-01-01	2025-03-31	688898.35	53	700498.35	713298.35	https://docquery.fec.gov/dcdev/posted/1887453.fec	yes	1926741	Both receipt totals use the same-period cross-form amendment
+ricketts	C00832949	F3	1903440	2025-04-01	2025-06-30	520574.26	60	520574.26	541574.26	https://docquery.fec.gov/dcdev/posted/1903440.fec	yes	1926742	Both receipt totals use the same-period cross-form amendment

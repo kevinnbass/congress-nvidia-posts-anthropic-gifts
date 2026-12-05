@@ -1,75 +1,108 @@
-#!/usr/bin/env python3
-"""Run two clean analysis passes, compare all bytes, and bundle the receipt.
-
-Run with the flags accepted by analyze.py, ending in --out <new directory>.
-The first pass is retained in a sibling recheck directory.
-"""
-import hashlib
-import subprocess
-import sys
+"""Check regenerated tables against the reference and reconcile the matched company margins."""
+import argparse
+import csv
 from pathlib import Path
+import sys
 
 HERE = Path(__file__).resolve().parent
 sys.dont_write_bytecode = True
 sys.path.insert(0, str(HERE))
-from analyze import input_hash, parse_args, write_manifest
-from inputs import require
+WINDOWS = ("w1", "w2", "both")
+BASIS = "matched_replay_since_2025"
+CELLS = ("exposed_case", "exposed_noncase", "unexposed_case", "unexposed_noncase")
+OUTCOMES = ("any_about", "any_critical_hostile", "critical_given_about")
 
 
-def files(out):
-    listing = (out / "out.sha256").read_text(encoding="utf-8").splitlines()
-    product_paths = []
-    for line in listing:
-        digest, file = line.split("  ", 1)
-        path = out / file
-        require(path.is_file() and input_hash(path) == digest, f"Manifest error: {path}")
-        product_paths.append(file)
-    return product_paths
+def rows(path):
+    with path.open(encoding="utf-8", newline="") as stream:
+        yield from csv.DictReader(stream, delimiter="\t")
 
 
-def compare(first, final):
-    names = files(first)
-    values = files(final)
-    require(names == values, "Analysis reruns returned different output paths")
-    require((first/"out.sha256").read_bytes() == (final/"out.sha256").read_bytes(),
-            "Analysis reruns returned different manifest bytes")
-    require(all((first/name).read_bytes() == (final/name).read_bytes() for name in names),
-            "Analysis reruns produced different file bytes")
-    control_name = next(name for name in names if name == "member_table.tsv")
-    current = (final / control_name).read_bytes()
-    mutated = current + b"changed"
-    require(hashlib.sha256(current).digest() != hashlib.sha256(mutated).digest(),
-            "The changed-output control was not detected")
-    return names
+def margins(groups, exposed):
+    a = sum(k for g, (_, k) in groups.items() if g in exposed)
+    b = sum(n-k for g, (n, k) in groups.items() if g in exposed)
+    c = sum(k for g, (_, k) in groups.items() if g not in exposed)
+    d = sum(n-k for g, (n, k) in groups.items() if g not in exposed)
+    return a, b, c, d
+
+
+def matches_margins(folder):
+    crosstab = [r for r in rows(folder / "results_crosstab.tsv")
+                if r["basis"] == BASIS and r["coding"] == "consensus" and r["stratum"] == "all"]
+    replay = {r["outcome"]: {} for r in crosstab}
+    for r in crosstab:
+        group = r["group"]
+        if group in replay[r["outcome"]]:
+            raise ValueError(f"Repeated four-group row for {r['outcome']} {group}")
+        replay[r["outcome"]][group] = (int(r["members"]), int(r["cases"]))
+    mirrors = {(r["outcome"], r["exposure"]): tuple(int(r[f]) for f in CELLS)
+               for r in rows(folder / "results_mirror.tsv")
+               if r["analysis"] == "odds ratio" and r["variant"] == "full recorded window"
+               and r["coding"] == "consensus" and r["stratum"] == "all"
+               and r["outcome"] in OUTCOMES and r["exposure"] in
+               ("anthropic_employee_replay_since_2025_any", "nvidia_employee_since_2025_any")}
+    groups_for = {"anthropic_employee_replay_since_2025_any": {"anthropic_only", "both"},
+                  "nvidia_employee_since_2025_any": {"nvidia_only", "both"}}
+    expected_groups = {"neither", "anthropic_only", "nvidia_only", "both"}
+    checked = []
+    available = set(outcome for outcome, _ in mirrors)
+    for outcome in OUTCOMES:
+        group = replay[outcome]
+        if group.keys() != expected_groups:
+            raise ValueError(f"Expected four gift groups for {outcome}")
+        for exposure, levels in groups_for.items():
+            if outcome in available:
+                expected = mirrors[outcome, exposure]
+                observed = margins(group, levels)
+                if expected != observed:
+                    raise ValueError(f"{folder.name} {outcome} {exposure}: {observed} != {expected}")
+                # Shift one case between the groups to test the margin check.
+                n, cases = group["both"]
+                planted = dict(group, both=(n, cases+1))
+                if margins(planted, levels) == expected:
+                    raise ValueError(f"{folder.name} {outcome} {exposure}: mutation not detected")
+                checked.append((outcome, exposure))
+    if available != set(OUTCOMES[:2]) or len(checked) != 4:
+        raise ValueError(f"{folder.name}: missing one-company rows for an unconditional headline outcome")
+    return len(checked)
+
+
+def check_tables(expected, out):
+    differences = []
+    for w in WINDOWS:
+        ref = expected / f"analysis_{w}"
+        actual = out / f"analysis-{w}"
+        for table in ref.glob("*.tsv"):
+            observed = actual / table.name
+            if not observed.is_file() or observed.read_bytes() != table.read_bytes():
+                differences.append(f"{ref.name}/{table.name}")
+    for name in ("coverage_members.tsv", "coverage_balance.tsv"):
+        if (out / name).read_bytes() != (expected / name).read_bytes():
+            differences.append(name)
+    return differences
 
 
 def main():
-    args = parse_args()
-    out = args.out.resolve()
-    first = out.with_name(out.name + ".recheck")
-    require(not out.exists() and not first.exists(), "Verifier needs two fresh output directories")
-    command = [sys.executable, "-I", str(HERE / "analyze.py")]
-    for name in ("codes_a", "codes_b", "key", "posts_all", "accounts", "coverage"):
-        paths = getattr(args, name)
-        if paths:
-            command += ["--" + name.replace("_", "-"), *map(str, paths)]
-    if args.synthetic:
-        command.append("--synthetic")
-    for target in (first, out):
-        subprocess.run([*command, "--out", str(target)], check=True)
-    names = compare(first, out)
-    check_path = out / "check.txt"
-    with check_path.open("a", encoding="utf-8") as handle:
-        handle.write(f"PASS | independent rerun identical bytes | {len(names)} files plus their output manifest; "
-                     "appended this receipt after comparison | control: PASS\n")
-    write_manifest(out, [out / name for name in names])
-    files(out)
-    print(f"PASS identical bytes in {len(names)} outputs and the rerun manifest")
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--analysis", required=True, type=Path)
+    p.add_argument("--expected", type=Path, default=Path(__file__).resolve().parents[2] / "expected")
+    args = p.parse_args()
+    differences = check_tables(args.expected, args.analysis)
+    if differences:
+        raise SystemExit("Tables differing from the reference: " + ", ".join(differences))
+    checks = sum(matches_margins(args.analysis / f"analysis-{w}") for w in WINDOWS)
+    print(f"Analysis tables match byte for byte. {checks} headline four-group margins match.")
+    if (HERE / "verify_joint.py").is_file():
+        from verify_joint import verify_census, verify_fixtures, verify_replay_amounts
+
+        for line in verify_fixtures():
+            print(line)
+        for window in WINDOWS:
+            for line in verify_census(args.analysis / f"analysis-{window}", window, synthetic=False):
+                print(line)
+        print(verify_replay_amounts(args.analysis / "analysis-w1"))
     return 0
 
 
 if __name__ == "__main__":
-    try:
-        sys.exit(main())
-    except (ValueError, OSError, subprocess.CalledProcessError) as error:
-        sys.exit(str(error))
+    sys.exit(main())

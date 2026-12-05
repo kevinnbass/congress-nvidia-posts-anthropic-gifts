@@ -1,0 +1,8 @@
+PASS | PID coverage | 129 coded rows, 129 distinct PIDs, 129 expected. Missing: none. Duplicated: none. Unexpected: none.
+PASS | input order | 129 output PIDs in input order
+PASS | allowed values | Invalid PID/field pairs: none
+PASS | out-of-scope columns 3–9 | PIDs without all seven na values: none
+PASS | basis is exact | 110/110 in-scope rows match text or quoted_text (100.0%). Nonmatching PIDs: none.
+PASS | basis length | In-scope PIDs over 20 words: none
+PASS | stance and intensity agree | Mismatched PIDs: none
+PASS | recode coverage and values | 40 rows. Failed checks: none.

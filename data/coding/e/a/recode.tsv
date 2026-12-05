@@ -1,0 +1,41 @@
+pid	about	names_huang	target	stance_hn	intensity	stance_admin	calls_for	own_words	basis	confidence
+E0001	yes	yes	huang	hostile	3	critical	other	yes	selling out our national security to China	high
+E0002	no	na	na	na	na	na	na	na	Phoenix TSMC expansion	high
+E0003	yes	yes	administration	critical	2	critical	investigation	yes	Huang’s responses were insufficient	high
+E0004	yes	no	other	neutral	0	not_mentioned	none	yes	TSMC makes the advanced chips that power NVIDIA’s AI systems.	medium
+E0005	no	na	na	na	na	na	na	na	Arizona chip plant groundbreaking	high
+E0006	yes	yes	administration	hostile	3	critical	investigation	yes	the CEO involved with a Chinese spy that was smuggling advanced American technology into China	high
+E0007	yes	yes	huang	critical	2	critical	investigation	yes	Expect a full wide-reaching investigation.	high
+E0008	no	na	na	na	na	na	na	na	Congressional duty to protect civil liberties	high
+E0009	no	na	na	na	na	na	na	na	Praise for Chip	high
+E0010	no	na	na	na	na	na	na	na	Travel to TSMC groundbreaking	high
+E0011	yes	no	nvidia	critical	1	not_mentioned	none	yes	it’s a lie, a damn lie, or this is a coincidence of some sort.	medium
+E0012	yes	yes	huang	critical	2	not_mentioned	investigation	repost_only	We need to know what Jensen knew, what the board knew.	high
+E0013	no	na	na	na	na	na	na	na	Phoenix TSMC semiconductor expansion	high
+E0014	no	na	na	na	na	na	na	na	Arizona TSMC groundbreaking	high
+E0015	yes	yes	administration	neutral	0	critical	none	yes	Trump and his family have nearly a dozen financial links to Nvidia	high
+E0016	yes	yes	administration	neutral	0	critical	testimony	repost_only	The vice president has a lot to answer for.	high
+E0017	yes	yes	administration	neutral	0	critical	legislation	yes	Trump made up to $15mn on Nvidia shares after Huang’s return	high
+E0018	yes	yes	huang	neutral	0	neutral	none	repost_only	Jensen testifies that after his mistress Alice Huang was detained in Singapore	medium
+E0019	yes	no	administration	neutral	0	critical	none	yes	interference from Secretary Howard Lutnick	medium
+E0020	yes	yes	huang	neutral	0	neutral	none	repost_only	Jensen Huang said his company’s older-generation products should be allowed for purchase in China only if the U.S. government approves	medium
+E0021	yes	yes	huang	critical	2	not_mentioned	none	yes	chose to sell to Megaspeed — the company headed by his girlfriend Alice Huang, who’s been tied to smuggling	medium
+E0022	yes	no	other	neutral	0	not_mentioned	none	yes	TSMC’s first Arizona fab is already shipping Nvidia Blackwell chips.	medium
+E0023	yes	no	administration	neutral	0	critical	none	repost_only	Commerce Secretary Lutnick and his deputies impeded investigations into Nvidia chip smuggling	high
+E0024	no	na	na	na	na	na	na	na	Chinese and Russian space weapons	medium
+E0025	no	na	na	na	na	na	na	na	New TSMC factory	high
+E0026	yes	yes	huang	hostile	3	not_mentioned	none	repost_only	Mr. Huang lied when he said he, quote, counted every one of Megaspeed's chips.	high
+E0027	yes	no	administration	neutral	0	critical	investigation	yes	Howard Lutnick allowed Nvidia chips to be sold abroad.	high
+E0028	yes	no	nvidia	critical	2	not_mentioned	investigation	yes	I want to know what NVIDIA knew, when they knew it, and what they did to stop it.	high
+E0029	yes	no	nvidia	critical	2	supportive	halt_sales	repost_only	we cannot let China get these chips and use them against America.	high
+E0030	yes	yes	administration	critical	2	critical	investigation	yes	Did he break export laws? Could Chinese intelligence have leverage over him?	high
+E0031	yes	yes	administration	neutral	0	critical	none	yes	By brilliant people he means billionaires	high
+E0032	yes	no	process	neutral	0	not_mentioned	none	repost_only	covers the Epstein Transparency Act II, @SecDuffy's Senate hearing, &amp; @NVIDIA	medium
+E0033	no	na	na	na	na	na	na	na	TSMC investment and hiring	high
+E0034	yes	yes	huang	critical	2	not_mentioned	investigation	yes	raised serious questions about his honesty and awareness of his company’s activities	high
+E0035	yes	yes	nvidia	critical	1	not_mentioned	none	yes	whether that was a lie, a damn lie, or a coincidence	high
+E0036	yes	no	other	neutral	0	not_mentioned	halt_sales	repost_only	our most advanced chips should not end up in China or be accessible to China.	high
+E0037	yes	no	china	neutral	0	supportive	legislation	yes	stopping China from using shell companies to get advanced American chips	high
+E0038	yes	yes	huang	critical	1	not_mentioned	none	repost_only	lobbying against the bill that Senator Banks had to do what Jensen Huang describes should be our policy.	high
+E0039	yes	yes	administration	neutral	0	critical	none	repost_only	questions whether President Trump pushed to reinstate Jensen Huang to boost his own wealth.	high
+E0040	no	na	na	na	na	na	na	na	Four AI bills for defense authorization	medium

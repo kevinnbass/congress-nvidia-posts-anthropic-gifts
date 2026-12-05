@@ -1,7 +1,7 @@
 """Draft plot rendering and short record-based statistical report."""
 import html
 import math
-from inputs import MONEY_FIELDS
+from inputs import MODES, MODE_CODERS, MONEY_FIELDS, rows
 
 PARTIES = {"D": ("Democrat", "#2663a3", "circle"), "R": ("Republican", "#bb4b38", "triangle"),
            "I": ("Independent", "#725298", "square")}
@@ -167,157 +167,199 @@ def interval(row):
     return "—" if row.get("ci_low") is None else f"{fmt(row['ci_low'])}–{fmt(row['ci_high'])}"
 
 
-def or_phrase(row):
-    return f"OR {fmt(row['odds_ratio'])} (95% CI {interval(row)}, p={fmt(row['fisher_p'])})"
+WINDOW_LABELS = {"w1": "Oct. 27–Nov. 26", "w2": "Nov. 27–Dec. 4", "both": "Both windows"}
 
 
-def write_report(path, mode, active, members, selected, dates, gaps, n_full, checks,
-                 odds_rows, dose_rows, corr_rows, models, mirror, robust, groups, agreement_rows, synthetic):
-    def odds_row(exposure, outcome="any_critical_hostile", stratum="all", coding=mode):
-        return next(r for r in odds_rows if r["coding"] == coding and r["exposure"] == exposure
-                    and r["outcome"] == outcome and r["stratum"] == stratum)
+def write_report(path, tables, plans, balance, coverage, args, full_w2):
+    from analyze import ALL_ZERO, CELL_FIELDS, FULL, OFFICIAL, PRIMARY_CASE, PRIMARY_MONEY, STRICT
 
-    lines = ["# X posts about Jensen Huang and Nvidia, and congressional funding", ""]
-    if synthetic:
-        lines.extend(["**Synthetic coding fixture. The results below are test data.**", ""])
-    lines.extend([
-        "## 1. Who posted and what the primary comparison shows", "",
-        f"The analysis covers {len(members)} serving members and {selected} selected posts. The primary coding is "
-        f"{mode.replace('_', ' ')}. Exposure is any positive employee-gift total in the frozen Anthropic cards record.",
-        "",
-        "| Members | Gifts and posted | Gifts, no post | No gifts, posted | Neither | Odds ratio | 95% CI | Fisher p |",
-        "|---|---:|---:|---:|---:|---:|---:|---:|",
-    ])
-    for s, label in (("all", "All"), ("D", "Democrats"), ("R", "Republicans"), ("I", "Independents")):
-        row = odds_row("anthropic_employee_any", stratum=s)
-        cells = [row[k] for k in ("exposed_case", "exposed_noncase", "unexposed_case", "unexposed_noncase")]
-        lines.append(f"| {label} | {' | '.join(map(str, cells))} | {fmt(row['odds_ratio'])} | {interval(row)} | {fmt(row['fisher_p'])} |")
-    main = odds_row("anthropic_employee_any")
-    upper, lower = main["ci_high"], main["ci_low"]
-    if lower is None:
-        reading = "The pooled odds ratio is undefined because one margin is constant."
-    elif lower <= 1 <= upper:
-        reading = "The pooled interval includes 1."
-    elif lower > 1:
-        reading = "The pooled odds were higher among members with recorded employee gifts."
+    def find(collection, **fields):
+        return next((row for row in collection if all(row.get(k) == v for k, v in fields.items())), None)
+
+    def odds_row(data, outcome, *, mode="consensus", variant=FULL, exposure="anthropic_employee_any", stratum="all"):
+        return find(data["results_or.tsv"], coding=mode, variant=variant, exposure=exposure, outcome=outcome, stratum=stratum)
+
+    def estimate(row, cells=False):
+        if row is None:
+            return "unavailable"
+        entries = "/".join(str(row[field]) for field in CELL_FIELDS) + " · " if cells else ""
+        return f"{entries}{fmt(row['odds_ratio'])} ({interval(row)}), p={fmt(row['fisher_p'])}"
+
+    from inputs import CHICAGO, W2_END, W2_START, W2_UTC_END
+    if args.w2_start is None:
+        labels = WINDOW_LABELS
     else:
-        reading = "The pooled odds were lower among members with recorded employee gifts."
-    mh = odds_row("anthropic_employee_any", stratum="party_MH")
-    lines.extend(["", f"{reading} Mantel–Haenszel across informative parties gives OR {fmt(mh['odds_ratio'])} "
-                  f"(95% CI {interval(mh)}). The D/R Breslow–Day heterogeneity test gives p={fmt(mh['interaction_p'])}. "
-                  "Intervals use Woolf with 0.5 added to each cell when a cell is zero and both margins vary. "
-                  "Fisher’s exact p uses the original cells.",
-                  "", "## 2. Dose and response", "",
-                  "| Employee gifts | Members | Posted | Share | Mean posts | Mean intensity sum |",
-                  "|---|---:|---:|---:|---:|---:|"])
-    dose = [row for row in dose_rows if row["coding"] == mode]
-    for r, label in zip(dose, ("$0", "Above $0 to under $10,000", "$10,000 to under $50,000", "$50,000 or more")):
-        lines.append(f"| {label} | {r['n']} | {r['cases']} | {percent(r['share'])} | "
-                     f"{fmt(r['mean_posts'])} | {fmt(r['mean_summed_intensity'])} |")
-    lines.extend(["", f"Cochran–Armitage trend across the four tiers gives z={fmt(dose[0]['trend_z'])}, "
-                  f"p={fmt(dose[0]['trend_p'])}.", "", "## 3. Rank correlations", ""])
+        labels = dict(WINDOW_LABELS, w2=f"{W2_START} to {W2_END}")
+    outcomes = ("any_about", PRIMARY_CASE, "critical_given_about")
+    primary_mode = {window: next(mode for mode in MODES if set(MODE_CODERS[mode]) <= plan[FULL].coders.keys())
+                    for window, plan in plans.items()}
+    title = "# Congressional X posts about Jensen Huang, Nvidia and AI chips for China"
+    lines = [title + (" (synthetic fixture)" if args.synthetic else ""), ""]
+    lines += ["## 1. Any gifts from Anthropic employees and who posted", "",
+              "Exposure uses positive employee gifts in the frozen cards record. "
+              + ("The primary coding requires agreement from A and B. " if primary_mode["w2"] == "consensus"
+                 else f"The second and pooled tables use {primary_mode['w2'].replace('_', ' ')} because both A and B were unavailable together. ")
+              + "The first window includes all serving members. The second and pooled windows require both passes on every target handle. "
+              "Cells show gifts and posted / gifts and no post / no gifts and posted / neither. Each estimate gives the odds ratio, Woolf 95% CI and Fisher p. "
+              "The conditional denominator is members with a subject post. A 0.5 correction applies if a cell is zero and both margins vary.", "",
+              "| Window | Members | On the subject | Critical or hostile | Critical or hostile among subject posters |",
+              "|---|---|---|---|---|"]
+    for window, data in tables.items():
+        label = labels[window]
+        for group, party in (("All", "all"), ("Democrats", "D"), ("Republicans", "R"), ("Independents", "I")):
+            reports = [estimate(odds_row(data, o, mode=primary_mode[window], stratum=party), cells=True) for o in outcomes]
+            lines.append(f"| {label} | {group} | " + " | ".join(reports) + " |")
+    lines += ["## 2. How much members posted", "",
+              "Comparisons below give members with gifts first. Subject and critical-post shares use the posts recorded in the window."]
+    for window, data in tables.items():
+        d = [find(data["results_decomposition.tsv"], coding=primary_mode[window], variant=FULL, stratum="all", group=g)
+             for g in ("gifts", "no_gifts")]
+        if not all(d):
+            continue
+        with_gifts, no_gifts = d
+        def both(key, fn=fmt):
+            return "/".join(fn(r[key]) for r in d)
+        lines.append(f"- {labels[window]}. {with_gifts['members_with_subject_post']}/{with_gifts['members']} and "
+                     f"{no_gifts['members_with_subject_post']}/{no_gifts['members']} posted on the subject "
+                     f"({both('share_with_subject_post', percent)}). Among them, {both('share_critical_given_subject', percent)} posted criticism. "
+                     f"Subject posts per 100 members were {both('subject_posts_per_100_members')}, all posts per member {both('all_posts_per_member')}, "
+                     f"subject share of all posts {both('share_of_all_posts_on_subject', percent)}, and critical share of subject posts "
+                     f"{both('critical_share_of_subject_posts', percent)}.")
+    lines += ["## 3. Dose and response", "",
+              "Tiers are $0, above $0 to under $10,000, $10,000 to under $50,000, and $50,000 or more. Values are cases/eligible members and the two-sided trend p. "
+              "The dose tables contain each share and its Wilson 95% interval."]
+    for window, data in tables.items():
+        doses = []
+        for outcome, label in zip((outcomes[0], outcomes[2], outcomes[1]), ("Subject", "Conditional criticism", "Criticism")):
+            tiers = [r for r in data["results_dose.tsv"] if r["coding"] == primary_mode[window] and r["coverage_variant"] == FULL and r["outcome"] == outcome]
+            if tiers:
+                counts = ", ".join(f"{r['cases']}/{r['n']}" for r in tiers)
+                doses.append(f"{label} {counts} (z={fmt(tiers[0]['trend_z'])}, p={fmt(tiers[0]['trend_p'])})")
+        if doses:
+            lines.append(f"- {labels[window]}. " + ". ".join(doses) + ".")
+    lines += ["## 4. What the third coder changes", ""]
+    coder_estimates = []
+    for mode in ("consensus", "coder_c", "unanimous", "two_of_three"):
+        w1 = tables["w1"]
+        head = [odds_row(w1, o, mode=mode) for o in outcomes]
+        coder_estimates.append(f"{mode.replace('_', ' ')}. Subject {estimate(head[0], True)}. "
+                               f"Criticism {estimate(head[1], True)}. Conditional {estimate(head[2], True)}.")
+    lines += ["- First window. " + " ".join(coder_estimates[:2]), "- First window. " + " ".join(coder_estimates[2:])]
+    selected_f = sum(pid.startswith("F") for pid in full_w2.key)
+    lines += ["", f"Second-window agreement covers {len(full_w2.key)} coded posts, including {selected_f} in batch F. "
+              "Raw agreement / κ (n) is ordered by subject, five-class stance, critical/hostile, intensity and target. "
+              "Stance, intensity and target require common about=yes. Pairwise intensity uses quadratic weights. "
+              "Fleiss κ is nominal, with raw agreement averaged over pairs.", ""]
+    collection = tables["w2"]["agreement.tsv"]
+    for comparison in ("A–B", "A–C", "B–C", "A–B–C"):
+        scope = "all three coders about=yes" if comparison == "A–B–C" else "both coders about=yes"
+        fields = (("about", "all selected posts"), ("stance_hn", scope), ("critical_hostile", "all selected posts"),
+                  ("intensity", scope), ("target", scope))
+        entries = []
+        for cohort, title in (("whole coded input", "Whole set"), ("batch F", "F alone")):
+            chosen = [find(collection, comparison=comparison, field=field, scope=pop, agreement_cohort=cohort) for field, pop in fields]
+            displays = [f"{percent(row['raw_agreement'])} / {fmt(row['kappa'])} ({row['n']})" if row else "—" for row in chosen]
+            entries.append(f"{title} " + ", ".join(displays))
+        lines.append(f"- {comparison}. " + ". ".join(entries) + ".")
+    lines += ["## 5. Second-window coverage", ""]
+    targets = sum(r["target_handles"] for r in coverage.values())
+    target_done = sum(r["target_handles_finished"] for r in coverage.values())
+    exclusions = sum(r["handles_in_register"] - r["target_handles"] for r in coverage.values())
+    no_target = [r["name"] for r in coverage.values() if not r["target_handles"]]
+    rule_only = sum(r["every_target_handle_finished"] == "yes" and r["every_handle_finished"] == "no" for r in coverage.values())
+    w1_posters = [r for r in tables["w1"]["member_table.tsv"] if r["consensus_about"] > 0]
+    missed = sum(coverage[r["bioguide"]]["every_target_handle_finished"] == "no" for r in w1_posters)
+    lines.append(f"Walks finished for {target_done:,}/{targets:,} target handles, with {targets-target_done} unfinished. "
+                 f"The {exclusions} unreachable or rejected register rows have zero saved posts in both windows. "
+                 f"The target rule admits {rule_only} more members than the every-register-row rule, including "
+                 f"{len(no_target)} with no target handle ({', '.join(no_target) or 'none'}), counted with zero recorded posts. "
+                 f"The export holds {sum(r['posts_exported'] for r in coverage.values()):,} posts, with "
+                 f"{sum(r['posts_on_topic'] for r in coverage.values()):,} passing the harvest topic screen. "
+                 f"Second-window analysis uses complete files for coder(s) {', '.join(full_w2.coders).upper()}.")
+    lines += ["", "| Rule | Members | D/R/I | House/Senate | Gift tiers | Any employee gifts |",
+              "|---|---|---|---|---|---|"]
+    for field, label in (("every_target_handle_finished", "Target"), ("every_handle_finished", "Every register row"),
+                         ("official_handle_finished", "Official handles")):
+        parts = []
+        for status in ("covered", "uncovered"):
+            def entry(dimension, category):
+                return find(balance, definition=field, coverage=status, dimension=dimension, category=category)
+            groups = ["/".join(str(entry(dim, c)["members"]) for c in categories) for dim, categories in
+                      (("party", ("D", "R", "I")), ("chamber", ("House", "Senate")), ("gifts_tier", ("0", "1", "2", "3")))]
+            any_gifts = entry("any_employee_gifts", "yes")
+            parts.append([str(entry("all", "all")["members"]), *groups, f"{any_gifts['members']} ({percent(any_gifts['share'])})"])
+        lines.append(f"| {label} | " + " | ".join(f"{left} / {right}" for left, right in zip(*parts)) + " |")
+    uncovered = sum(r["every_target_handle_finished"] == "no" for r in coverage.values())
+    lines += ["", f"Each balance cell gives covered / uncovered. The {uncovered} target-uncovered members accounted for {missed}/{len(w1_posters)} "
+              f"({percent(missed/len(w1_posters) if w1_posters else None)}) first-window subject posters. "
+              f"Among those {uncovered} members, {percent(missed/uncovered if uncovered else None)} had a first-window subject post. "
+              "Official coverage requires two finished passes on every registered official handle. "
+              "The all-member sensitivity zeroes second-window counts for the target-uncovered and retains their first-window records when pooled."]
+    lines += ["## 6. Adjusted models and dollar ranks", ""]
+    for window, data in tables.items():
+        estimates = []
+        for outcome in (outcomes[0], outcomes[1]):
+            models = data["results_models.tsv"]
+            for family, ratio in (("logistic", "OR"), ("count", "RR")):
+                model = find(models, coding=primary_mode[window], coverage_variant=FULL, specification="cards", family=family,
+                             term=PRIMARY_MONEY, outcome=("about" if outcome == "any_about" else "critical_hostile") if family == "count" else outcome)
+                estimates.append(f"{ratio} {fmt(model.get('ratio'))} ({interval(model)})" if model else "unavailable")
+        corr = [find(data["results_corr.tsv"], coding=primary_mode[window], variant=FULL, stratum="all", exposure=PRIMARY_MONEY, outcome=o)
+                for o in ("about", "about_share")]
+        lines.append(f"- {labels[window]}. Subject {' and '.join(estimates[:2])}. Criticism {' and '.join(estimates[2:])}. "
+                     f"Spearman ρ for subject count and subject share {', '.join(fmt(r['rho']) if r else 'unavailable' for r in corr)}.")
+    lines.append("The model terms represent log(1 + employee dollars), adjusted for party, chamber, committee flags and log(1 + all posts). Parentheses are 95% intervals. "
+                 "Tables also include the matched replay and both Nvidia channels.")
+    lines += ["## 7. Nvidia-side mirror", ""]
+    for window, data in tables.items():
+        descriptions = []
+        for field, title in (("anthropic_employee_replay_since_2025", "Anthropic employees"),
+                             ("nvidia_employee_since_2025", "Nvidia employees"),
+                             ("nvidia_lobbyist_since_2025", "Nvidia lobbyists")):
+            mirror = [find(data["results_mirror.tsv"], analysis="odds ratio", coding=primary_mode[window], variant=FULL,
+                           stratum="all", exposure=field + "_any", outcome=o) for o in ("any_about", PRIMARY_CASE, "any_supportive")]
+            descriptions.append(f"{title} subject {estimate(mirror[0])}, criticism {estimate(mirror[1])}, supportive {estimate(mirror[2])}")
+        lines.append(f"- {labels[window]}, since Jan. 1, 2025. " + ". ".join(descriptions) + ".")
+    lines += ["## 8. Sensitivity and alternative outcomes", ""]
+    for window, data in tables.items():
+        rows = data["results_robust.tsv"]
+        estimates = []
+        for prefix, label in (("Exclude pure reposts", "no pure reposts"), ("At most one post", "one per day"),
+                              ("full-committee or related", "no committee leaders")):
+            row = next((r for r in rows if r.get("analysis") == "odds ratio" and r.get("coding") == primary_mode[window]
+                        and r.get("stratum") == "all" and r.get("exposure") == "anthropic_employee_any"
+                        and r.get("outcome") == PRIMARY_CASE and prefix in r["variant"]), None)
+            if row:
+                estimates.append(f"{label} {fmt(row['odds_ratio'])}")
+        leave_one = [r["odds_ratio"] for r in rows if r.get("analysis") == "odds ratio" and r.get("coding") == primary_mode[window]
+                     and r.get("stratum") == "all" and r.get("exposure") == "anthropic_employee_any"
+                     and r.get("outcome") == PRIMARY_CASE and r["variant"].startswith("Exclude #") and r["odds_ratio"] is not None]
+        if leave_one:
+            estimates.append(f"leave out one top poster {fmt(min(leave_one))}–{fmt(max(leave_one))}")
+        admin = odds_row(data, "admin_without_hn", mode=primary_mode[window])
+        if admin:
+            estimates.append(f"administration criticism on posts without Huang/Nvidia criticism {fmt(admin['odds_ratio'])}")
+        if window != "w1":
+            for variant, title in ((STRICT, "every register handle finished"), (OFFICIAL, "official coverage"),
+                                   (ALL_ZERO, "all members with uncovered W2 posts set to zero")):
+                head = [odds_row(data, o, mode=primary_mode[window], variant=variant) for o in outcomes]
+                estimates.append(f"{title}, subject/criticism/conditional " + "/".join(fmt(r['odds_ratio']) if r else "—" for r in head))
+        if estimates:
+            lines.append(f"- {labels[window]}, ORs. " + ". ".join(estimates) + ".")
+    lines += ["## 9. Limits", "",
+              "The first-window study has gaps in account, media and repost capture. " f"The second window ends at {W2_UTC_END.astimezone(CHICAGO).isoformat()}, exclusive. Its incomplete "
+              "walks may select members by prior posting. Coverage measures walk completion. The topic screen, coded selection and blind codes define the measured outcomes.",
+              "The windows differ in duration and event timing. The pooled view combines actual saved counts within members. The top gift decile is calculated within each analysis cohort. Saved repost timing can be inferred from position. "
+              "Gifts and posts are observational records, some gift windows overlap the post dates, and named-lobbyist records end in June 2026. Sparse cells and multiple comparisons limit precision.",
+              "## 10. Rerun the full harvest", "", *rerun_command(args), "",
+              "## 11. Change from the partial second-window analysis", ""]
+    lines += ["", "audit: incomplete second-window account coverage, harvest overlap and independent source verification of posts and contribution records remain open."]
+    report = "\n".join(lines) + "\n"
+    count = len(report.splitlines())
+    if count > 90:
+        raise ValueError(f"Report has {count} lines, over the 90-line limit")
+    path.write_text(report, encoding="utf-8")
 
-    def corr(source_rows, exposure, outcome, stratum="all"):
-        return next(r for r in source_rows if r["coding"] == mode and r["exposure"] == exposure
-                    and r["outcome"] == outcome and r["stratum"] == stratum and "rho" in r)
 
-    fields = ("critical_hostile", "sum_intensity", "max_intensity")
-    for key, title in (("anthropic_employee_all", "Employee gifts"), ("anthropic_pac", "AnthroPAC"),
-                       ("anthropic_lobbyist", "Named Anthropic lobbyists")):
-        a = [corr(corr_rows, key, field) for field in fields]
-        b = [corr(corr_rows, key, field, "coded_about") for field in fields]
-        pairs = lambda rows: ", ".join(f"{fmt(r['rho'])} (p={fmt(r['permutation_p'])})" for r in rows)
-        lines.append(f"- {title}. Across all members, ρ for post count, summed intensity and maximum intensity was "
-                     f"{pairs(a)}. Among {b[0]['n']} members with an about=yes post, the same values were {pairs(b)}.")
-    lines.extend(["", "## 4. Models with party, chamber, committee membership and posting volume", ""])
-    for label, exposure, specification in (
-        ("Frozen cards employee dollars", "anthropic_employee_all", "cards"),
-        ("Replayed Anthropic employee dollars with both Nvidia channels in the model",
-         "anthropic_employee_replay_since_2025", "replay_with_nvidia"),
-    ):
-        pairs = []
-        for family in ("logistic", "count"):
-            r = next(row for row in models if row["coding"] == mode and row["specification"] == specification
-                     and row["term"] == exposure and row["family"] == family)
-            pairs.append(f"{r['ratio_kind']} {fmt(r.get('ratio'))} (95% CI {interval(r)}, {r['method']}"
-                         f"{', ' + r['status'] if r['status'] != 'estimated' else ''})")
-        lines.append(f"- {label}, per unit of log(1 + dollars), yields {' and '.join(pairs)}.")
-    lines.append("These are exploratory adjusted estimates. Bias-reduced fits handle groups that have no events. "
-                 "Sparse data can leave very wide intervals.")
-    lines.extend(["", "## 5. Nvidia mirror on the matched filing basis", ""])
-    for key, label in (("anthropic_employee_replay_since_2025", "Anthropic employees, replay"),
-                       ("nvidia_employee_since_2025", "Nvidia employees, replay"),
-                       ("nvidia_lobbyist_since_2025", "Named Nvidia lobbyists")):
-        both = [next(r for r in mirror if r["analysis"] == "odds ratio" and r["coding"] == mode
-                     and r["stratum"] == "all" and r["exposure"] == key + "_any" and r["outcome"] == outcome)
-                for outcome in ("any_critical_hostile", "any_supportive")]
-        correlation = corr(mirror, key, "critical_hostile")
-        support_corr = corr(mirror, key, "supportive")
-        lines.append(f"- {label}, since Jan. 1, 2025. Critical or hostile {or_phrase(both[0])}, "
-                     f"supportive {or_phrase(both[1])}. Dollar correlations with post counts were ρ={fmt(correlation['rho'])} "
-                     f"and ρ={fmt(support_corr['rho'])}, respectively.")
-    lines.extend(["", "## 6. Sensitivity and administration criticism", ""])
-    variants = [r for r in robust if r["analysis"] == "odds ratio" and r["coding"] == mode
-                and r["stratum"] == "all" and r["exposure"] == "anthropic_employee_any"
-                and r["outcome"] == "any_critical_hostile"]
-    practical = [r for r in variants if r["variant"].startswith(("Exclude pure", "At most one", "Exclude 12"))]
-    for r in practical:
-        label = r["variant"].split(" (")[0]
-        lines.append(f"- {label}. {or_phrase(r)}.")
-    leave_one = [r["odds_ratio"] for r in variants if r["variant"].startswith("Exclude #") and r["odds_ratio"] is not None]
-    if leave_one:
-        lines.append(f"- Dropping each of the top {len(leave_one)} posters in turn put the OR between "
-                     f"{fmt(min(leave_one))} and {fmt(max(leave_one))}.")
-    alternative = " · ".join(f"{k.replace('_', ' ')} OR {fmt(odds_row('anthropic_employee_any', coding=k)['odds_ratio'])}"
-                             for k in active if k != mode)
-    if alternative:
-        lines.append(f"- Coding sensitivity. {alternative}.")
-    admin = odds_row("anthropic_employee_any", "any_admin_critical")
-    admin_only = odds_row("anthropic_employee_any", "admin_without_hn")
-    person = odds_row("anthropic_employee_any", "huang_person_target")
-    lines.append(f"- With the outcome limited to posts targeting Huang personally, {or_phrase(person)}.")
-    lines.append(f"- Administration criticism gives {or_phrase(admin)}. Restricting it to posts without simultaneous "
-                 f"Huang/Nvidia criticism gives {or_phrase(admin_only)}.")
-    lines.append(f"- The saved full rosters name {n_full} chairs and ranking members. The twelve-person sensitivity adds "
-                 "the chairs and ranking members of House Foreign Affairs’ East Asia panel and Senate Banking’s national security panel.")
-    lines.extend(["", "## 7. Coder agreement", ""])
-    if len(active) == 1:
-        lines.append("One coder file was available. Consensus, cross-coder agreement and either-coder estimates are unavailable.")
-    else:
-        chosen = [next(r for r in agreement_rows if r["field"] == field and r["population"].startswith(domain))
-                  for field, domain in (("about", "all"), ("stance_hn", "both"), ("critical_hostile", "all"),
-                                        ("intensity", "both"), ("target", "both"))]
-        labels = {"about": "About", "stance_hn": "Huang/Nvidia stance", "critical_hostile": "Critical or hostile",
-                  "intensity": "Intensity", "target": "Target"}
-        lines.append("Raw agreement and κ by field. " + ". ".join(
-            f"{labels[r['field']]} {percent(r['raw_agreement'])} / {fmt(r['kappa'])} (n={r['n']})" for r in chosen) +
-            ". Intensity κ is quadratic-weighted. Consensus requires both coders for criticism or hostility and uses the "
-            "milder class and lower intensity. The either-coder sensitivity uses the stronger negative class and higher intensity.")
-    lines.extend(["", "## 8. Limits", ""])
-    absent = sum(m["accounts_collected"] == 0 for m in members.values())
-    no_posts = sum(m["posts_all"] == 0 for m in members.values())
-    captured = sum(m["posts_all"] for m in members.values())
-    reposted = sum(m["posts_reposts"] for m in members.values())
-    placed = sum(m["reposts_placed_by_timeline"] for m in members.values())
-    unreachable = sum(m["accounts_unreachable"] for m in members.values())
-    lines.append(f"The {captured:,} saved posts include {reposted:,} reposts. Dated records run {dates[0]} through {dates[1]} (Chicago dates). "
-                 "The original month ends Nov. 26, "
-                 "before Huang’s Dec. 1 interview and the Dec. 3 Senate hearing. The study is unaudited. "
-                 f"The register lists {unreachable} unreachable member-account pairs and no collected account for {absent} members. "
-                 f"The supplied timelines have no saved posts for {no_posts} members.")
-    lines.append(f"The collector placed {placed} reposts in-window by timeline position, although their timestamps refer to the original posts. "
-                 "The daily sensitivity and first and last dates omit these inferred repost days. Other reposts of older posts may have been missed.")
-    lines.append("The baseline came from a topic and keyword screen. About=yes also includes advanced-chip exports to China. "
-                 "The money and posts are observational records. Some money windows extend across or beyond the post dates. "
-                 "The named-lobbyist records end in June 2026. Multiple comparisons and sparse cells limit precision.")
-    if gaps:
-        lines.append("Committee covariates omitted for unavailable saved rosters include " + ", ".join(gaps) + ".")
-    lines.extend(["", "## 9. Rerun", "",
-                  "Use `python3 -I src/analysis/analyze.py --codes-a A.tsv --codes-b B.tsv --key KEY.tsv --posts-all ALL.tsv --out ./analysis`. "
-                  "For another window, append both coders’ TSVs, the matching key with fresh PIDs and the all-posts TSV to their "
-                  "respective arguments. Give `--accounts` the baseline and later registers; use `--coverage` for a complete-coverage sensitivity. The frozen roster and money "
-                  "windows stay anchored to the source files. `src/analysis/verify.py` runs the same command twice and records a byte-comparison receipt.",
-                  "", "audit: incomplete the underlying posts study and joined records have no independent source audit for publication."])
-    if len(lines) > 80:
-        raise ValueError(f"Report has {len(lines)} lines, over the 80-line limit")
-    path.write_text("\n".join(lines)+"\n", encoding="utf-8")
+def rerun_command(args):
+    return ["Run `python3 -I reproduce.py --analysis-only --out reproduced-analysis` from the repository root."]

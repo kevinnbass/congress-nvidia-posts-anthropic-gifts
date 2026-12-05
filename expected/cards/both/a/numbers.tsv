@@ -1,0 +1,281 @@
+id	view	value as printed	raw value	source file	selector or formula
+a1-001	A1	18%	0.1753246753	results_dose.tsv	coding='consensus', variant='full recorded window', tier='0' → share
+a1-002	A1	48%	0.4772727273	results_dose.tsv	coding='consensus', variant='full recorded window', tier='3' → share
+a1-003	A1	$50,000	50000	results_dose.tsv	coding='consensus', variant='full recorded window', tier='3' → dollar amount 1 in definition
+a1-004	A1	0%	0	chart scale	Share-axis tick
+a1-005	A1	20%	0.2	chart scale	Share-axis tick
+a1-006	A1	40%	0.4	chart scale	Share-axis tick
+a1-007	A1	60%	0.6	chart scale	Share-axis tick
+a1-008	A1	80%	0.8	chart scale	Share-axis tick
+a1-009	A1	17.5%	0.1753246753	results_dose.tsv	coding='consensus', variant='full recorded window', tier='0' → share
+a1-010	A1	54	54	results_dose.tsv	coding='consensus', variant='full recorded window', tier='0' → cases
+a1-011	A1	308	308	results_dose.tsv	coding='consensus', variant='full recorded window', tier='0' → n
+a1-012	A1	$0	0	results_dose.tsv	coding='consensus', variant='full recorded window', tier='0' → dollar amount 1 in definition
+a1-013	A1	27.9%	0.2794117647	results_dose.tsv	coding='consensus', variant='full recorded window', tier='1' → share
+a1-014	A1	19	19	results_dose.tsv	coding='consensus', variant='full recorded window', tier='1' → cases
+a1-015	A1	68	68	results_dose.tsv	coding='consensus', variant='full recorded window', tier='1' → n
+a1-016	A1	$10,000	10000	results_dose.tsv	coding='consensus', variant='full recorded window', tier='1' → dollar amount 2 in definition
+a1-017	A1	35.2%	0.3522727273	results_dose.tsv	coding='consensus', variant='full recorded window', tier='2' → share
+a1-018	A1	31	31	results_dose.tsv	coding='consensus', variant='full recorded window', tier='2' → cases
+a1-019	A1	88	88	results_dose.tsv	coding='consensus', variant='full recorded window', tier='2' → n
+a1-020	A1	$10,000	10000	results_dose.tsv	coding='consensus', variant='full recorded window', tier='2' → dollar amount 1 in definition
+a1-021	A1	$50,000	50000	results_dose.tsv	coding='consensus', variant='full recorded window', tier='2' → dollar amount 2 in definition
+a1-022	A1	47.7%	0.4772727273	results_dose.tsv	coding='consensus', variant='full recorded window', tier='3' → share
+a1-023	A1	21	21	results_dose.tsv	coding='consensus', variant='full recorded window', tier='3' → cases
+a1-024	A1	44	44	results_dose.tsv	coding='consensus', variant='full recorded window', tier='3' → n
+a1-025	A1	$50,000	50000	results_dose.tsv	coding='consensus', variant='full recorded window', tier='3' → dollar amount 1 in definition
+a1-026	A1	95%	0.95	results_dose.tsv	coding='consensus', variant='full recorded window', tier='0' → confidence level in method
+a1-027	A1	5.1	5.149348692	results_dose.tsv	coding='consensus', variant='full recorded window', tier='0' → trend_z
+a1-028	A1	< 0.001	2.613925409e-07	results_dose.tsv	coding='consensus', variant='full recorded window', tier='0' → trend_p
+a1-029	A1	B11	B11	Card design	View identifier for the adjusted comparison
+a1-030	A1	1.89	1.888790401109863	results_controls_models.tsv	window='both' and coding='consensus' and outcome='any_critical_hostile' and model='employee_indicators_adjusted' and term='anthropic_any' → odds_ratio
+a1-031	A1	1.08	1.0790600111300943	results_controls_models.tsv	window='both' and coding='consensus' and outcome='any_critical_hostile' and model='employee_indicators_adjusted' and term='anthropic_any' → ci_low
+a1-032	A1	3.31	3.3061452954673967	results_controls_models.tsv	window='both' and coding='consensus' and outcome='any_critical_hostile' and model='employee_indicators_adjusted' and term='anthropic_any' → ci_high
+a1-033	A1	27	27	build arguments	day of --window-start
+a1-034	A1	4	4	build arguments	day of --window-end
+a1-035	A1	2026	2026	build arguments	year of --window-end
+a1-036	A1	508	508	member_table.tsv	Count rows in the selected analysis member table
+a1-037	A1	533	533	analysis-w1/member_table.tsv	Count rows in the full first-window roster
+a1-038	A1	A1	A1	study specification	View identifier
+a1-039	A1	92.6%	0.9260476582	agreement.tsv	field='critical_hostile', population='all selected posts' → raw_agreement
+a1-040	A1	1,217	1217	agreement.tsv	field='critical_hostile', population='all selected posts' → n
+a1-041	A1	27	27	build arguments	day of --window-start
+a1-042	A1	4	4	build arguments	day of --window-end
+a1-043	A1	2026	2026	build arguments	year of --window-end
+a1-044	A1	Dec. 4, 2026	2026-12-04	America/Chicago date / --built-date	Build date on the America/Chicago calendar
+a1-045	A1	508	508	member_table.tsv	Count rows in the selected analysis member table
+a1-046	A1	533	533	analysis-w1/member_table.tsv	Count rows in the full first-window roster
+a2-001	A2	71	71	results_or.tsv	coding='consensus', variant='full recorded window', exposure='anthropic_employee_any', outcome='any_critical_hostile', stratum='all' → exposed_case
+a2-002	A2	200	200	results_or.tsv	coding='consensus', variant='full recorded window', exposure='anthropic_employee_any', outcome='any_critical_hostile', stratum='all' → exposed_case + exposed_noncase
+a2-003	A2	308	308	results_or.tsv	coding='consensus', variant='full recorded window', exposure='anthropic_employee_any', outcome='any_critical_hostile', stratum='all' → unexposed_case + unexposed_noncase
+a2-004	A2	54	54	results_or.tsv	coding='consensus', variant='full recorded window', exposure='anthropic_employee_any', outcome='any_critical_hostile', stratum='all' → unexposed_case
+a2-005	A2	35.5%	0.355	results_or.tsv	coding='consensus', variant='full recorded window', exposure='anthropic_employee_any', outcome='any_critical_hostile', stratum='all' → exposed_case divided by (exposed_case + exposed_noncase)
+a2-006	A2	71	71	results_or.tsv	coding='consensus', variant='full recorded window', exposure='anthropic_employee_any', outcome='any_critical_hostile', stratum='all' → exposed_case
+a2-007	A2	200	200	results_or.tsv	coding='consensus', variant='full recorded window', exposure='anthropic_employee_any', outcome='any_critical_hostile', stratum='all' → exposed_case + exposed_noncase
+a2-008	A2	17.5%	0.1753246753246753246753246753	results_or.tsv	coding='consensus', variant='full recorded window', exposure='anthropic_employee_any', outcome='any_critical_hostile', stratum='all' → unexposed_case divided by (unexposed_case + unexposed_noncase)
+a2-009	A2	54	54	results_or.tsv	coding='consensus', variant='full recorded window', exposure='anthropic_employee_any', outcome='any_critical_hostile', stratum='all' → unexposed_case
+a2-010	A2	308	308	results_or.tsv	coding='consensus', variant='full recorded window', exposure='anthropic_employee_any', outcome='any_critical_hostile', stratum='all' → unexposed_case + unexposed_noncase
+a2-011	A2	B11	B11	Card design	View identifier for the adjusted comparison
+a2-012	A2	1.89	1.888790401109863	results_controls_models.tsv	window='both' and coding='consensus' and outcome='any_critical_hostile' and model='employee_indicators_adjusted' and term='anthropic_any' → odds_ratio
+a2-013	A2	1.08	1.0790600111300943	results_controls_models.tsv	window='both' and coding='consensus' and outcome='any_critical_hostile' and model='employee_indicators_adjusted' and term='anthropic_any' → ci_low
+a2-014	A2	3.31	3.3061452954673967	results_controls_models.tsv	window='both' and coding='consensus' and outcome='any_critical_hostile' and model='employee_indicators_adjusted' and term='anthropic_any' → ci_high
+a2-015	A2	27	27	build arguments	day of --window-start
+a2-016	A2	4	4	build arguments	day of --window-end
+a2-017	A2	2026	2026	build arguments	year of --window-end
+a2-018	A2	508	508	member_table.tsv	Count rows in the selected analysis member table
+a2-019	A2	533	533	analysis-w1/member_table.tsv	Count rows in the full first-window roster
+a2-020	A2	A2	A2	study specification	View identifier
+a2-021	A2	92.6%	0.9260476582	agreement.tsv	field='critical_hostile', population='all selected posts' → raw_agreement
+a2-022	A2	1,217	1217	agreement.tsv	field='critical_hostile', population='all selected posts' → n
+a2-023	A2	27	27	build arguments	day of --window-start
+a2-024	A2	4	4	build arguments	day of --window-end
+a2-025	A2	2026	2026	build arguments	year of --window-end
+a2-026	A2	Dec. 4, 2026	2026-12-04	America/Chicago date / --built-date	Build date on the America/Chicago calendar
+a2-027	A2	508	508	member_table.tsv	Count rows in the selected analysis member table
+a2-028	A2	533	533	analysis-w1/member_table.tsv	Count rows in the full first-window roster
+a3-001	A3	about twice	2.024814814814814814814814815	results_or.tsv	coding='consensus', variant='full recorded window', exposure='anthropic_employee_any', outcome='any_critical_hostile', stratum='all' → exposed case share divided by unexposed case share
+a3-002	A3	35.5%	0.355	results_or.tsv	coding='consensus', variant='full recorded window', exposure='anthropic_employee_any', outcome='any_critical_hostile', stratum='all' → exposed_case divided by (exposed_case + exposed_noncase)
+a3-003	A3	71	71	results_or.tsv	coding='consensus', variant='full recorded window', exposure='anthropic_employee_any', outcome='any_critical_hostile', stratum='all' → exposed_case
+a3-004	A3	200	200	results_or.tsv	coding='consensus', variant='full recorded window', exposure='anthropic_employee_any', outcome='any_critical_hostile', stratum='all' → exposed_case + exposed_noncase
+a3-005	A3	17.5%	0.1753246753246753246753246753	results_or.tsv	coding='consensus', variant='full recorded window', exposure='anthropic_employee_any', outcome='any_critical_hostile', stratum='all' → unexposed_case divided by (unexposed_case + unexposed_noncase)
+a3-006	A3	54	54	results_or.tsv	coding='consensus', variant='full recorded window', exposure='anthropic_employee_any', outcome='any_critical_hostile', stratum='all' → unexposed_case
+a3-007	A3	308	308	results_or.tsv	coding='consensus', variant='full recorded window', exposure='anthropic_employee_any', outcome='any_critical_hostile', stratum='all' → unexposed_case + unexposed_noncase
+a3-008	A3	2.59	2.588860178	results_or.tsv	coding='consensus', variant='full recorded window', exposure='anthropic_employee_any', outcome='any_critical_hostile', stratum='all' → odds_ratio
+a3-009	A3	1.71	1.713829566	results_or.tsv	coding='consensus', variant='full recorded window', exposure='anthropic_employee_any', outcome='any_critical_hostile', stratum='all' → ci_low
+a3-010	A3	3.91	3.910655501	results_or.tsv	coding='consensus', variant='full recorded window', exposure='anthropic_employee_any', outcome='any_critical_hostile', stratum='all' → ci_high
+a3-011	A3	95%	0.95	results_or.tsv	coding='consensus', variant='full recorded window', exposure='anthropic_employee_any', outcome='any_critical_hostile', stratum='all' → confidence level in method
+a3-012	A3	B11	B11	Card design	View identifier for the adjusted comparison
+a3-013	A3	1.89	1.888790401109863	results_controls_models.tsv	window='both' and coding='consensus' and outcome='any_critical_hostile' and model='employee_indicators_adjusted' and term='anthropic_any' → odds_ratio
+a3-014	A3	1.08	1.0790600111300943	results_controls_models.tsv	window='both' and coding='consensus' and outcome='any_critical_hostile' and model='employee_indicators_adjusted' and term='anthropic_any' → ci_low
+a3-015	A3	3.31	3.3061452954673967	results_controls_models.tsv	window='both' and coding='consensus' and outcome='any_critical_hostile' and model='employee_indicators_adjusted' and term='anthropic_any' → ci_high
+a3-016	A3	27	27	build arguments	day of --window-start
+a3-017	A3	4	4	build arguments	day of --window-end
+a3-018	A3	2026	2026	build arguments	year of --window-end
+a3-019	A3	508	508	member_table.tsv	Count rows in the selected analysis member table
+a3-020	A3	533	533	analysis-w1/member_table.tsv	Count rows in the full first-window roster
+a3-021	A3	A3	A3	study specification	View identifier
+a3-022	A3	92.6%	0.9260476582	agreement.tsv	field='critical_hostile', population='all selected posts' → raw_agreement
+a3-023	A3	1,217	1217	agreement.tsv	field='critical_hostile', population='all selected posts' → n
+a3-024	A3	27	27	build arguments	day of --window-start
+a3-025	A3	4	4	build arguments	day of --window-end
+a3-026	A3	2026	2026	build arguments	year of --window-end
+a3-027	A3	Dec. 4, 2026	2026-12-04	America/Chicago date / --built-date	Build date on the America/Chicago calendar
+a3-028	A3	508	508	member_table.tsv	Count rows in the selected analysis member table
+a3-029	A3	533	533	analysis-w1/member_table.tsv	Count rows in the full first-window roster
+a4-001	A4	$50,000	50000	results_dose.tsv	coding='consensus', variant='full recorded window', tier='3' → dollar amount 1 in definition
+a4-002	A4	60%	0.6	member_table.tsv	For party=D and gift tier 3, members with consensus_critical_hostile > 0 divided by all members
+a4-003	A4	38%	0.375	member_table.tsv	For party=R and gift tier 3, members with consensus_critical_hostile > 0 divided by all members
+a4-004	A4	0%	0	chart scale	Share-axis tick
+a4-005	A4	20%	0.2	chart scale	Share-axis tick
+a4-006	A4	40%	0.4	chart scale	Share-axis tick
+a4-007	A4	60%	0.6	chart scale	Share-axis tick
+a4-008	A4	29.0%	0.2903225806451612903225806452	member_table.tsv	For party=D and gift tier 0, members with consensus_critical_hostile > 0 divided by all members
+a4-009	A4	36	36	member_table.tsv	Count members with party=D and gift tier 0 and consensus_critical_hostile > 0
+a4-010	A4	124	124	member_table.tsv	Count members with party=D and gift tier 0
+a4-011	A4	$0	0	results_dose.tsv	coding='consensus', variant='full recorded window', tier='0' → dollar amount 1 in definition
+a4-012	A4	24.4%	0.2439024390243902439024390244	member_table.tsv	For party=D and gift tier 1, members with consensus_critical_hostile > 0 divided by all members
+a4-013	A4	10	10	member_table.tsv	Count members with party=D and gift tier 1 and consensus_critical_hostile > 0
+a4-014	A4	41	41	member_table.tsv	Count members with party=D and gift tier 1
+a4-015	A4	$10,000	10000	results_dose.tsv	coding='consensus', variant='full recorded window', tier='1' → dollar amount 2 in definition
+a4-016	A4	46.6%	0.4655172413793103448275862069	member_table.tsv	For party=D and gift tier 2, members with consensus_critical_hostile > 0 divided by all members
+a4-017	A4	27	27	member_table.tsv	Count members with party=D and gift tier 2 and consensus_critical_hostile > 0
+a4-018	A4	58	58	member_table.tsv	Count members with party=D and gift tier 2
+a4-019	A4	$10,000	10000	results_dose.tsv	coding='consensus', variant='full recorded window', tier='2' → dollar amount 1 in definition
+a4-020	A4	$50,000	50000	results_dose.tsv	coding='consensus', variant='full recorded window', tier='2' → dollar amount 2 in definition
+a4-021	A4	60.0%	0.6	member_table.tsv	For party=D and gift tier 3, members with consensus_critical_hostile > 0 divided by all members
+a4-022	A4	12	12	member_table.tsv	Count members with party=D and gift tier 3 and consensus_critical_hostile > 0
+a4-023	A4	20	20	member_table.tsv	Count members with party=D and gift tier 3
+a4-024	A4	$50,000	50000	results_dose.tsv	coding='consensus', variant='full recorded window', tier='3' → dollar amount 1 in definition
+a4-025	A4	0%	0	chart scale	Share-axis tick
+a4-026	A4	20%	0.2	chart scale	Share-axis tick
+a4-027	A4	40%	0.4	chart scale	Share-axis tick
+a4-028	A4	60%	0.6	chart scale	Share-axis tick
+a4-029	A4	9.8%	0.09836065573770491803278688525	member_table.tsv	For party=R and gift tier 0, members with consensus_critical_hostile > 0 divided by all members
+a4-030	A4	18	18	member_table.tsv	Count members with party=R and gift tier 0 and consensus_critical_hostile > 0
+a4-031	A4	183	183	member_table.tsv	Count members with party=R and gift tier 0
+a4-032	A4	$0	0	results_dose.tsv	coding='consensus', variant='full recorded window', tier='0' → dollar amount 1 in definition
+a4-033	A4	32.0%	0.32	member_table.tsv	For party=R and gift tier 1, members with consensus_critical_hostile > 0 divided by all members
+a4-034	A4	8	8	member_table.tsv	Count members with party=R and gift tier 1 and consensus_critical_hostile > 0
+a4-035	A4	25	25	member_table.tsv	Count members with party=R and gift tier 1
+a4-036	A4	$10,000	10000	results_dose.tsv	coding='consensus', variant='full recorded window', tier='1' → dollar amount 2 in definition
+a4-037	A4	13.3%	0.1333333333333333333333333333	member_table.tsv	For party=R and gift tier 2, members with consensus_critical_hostile > 0 divided by all members
+a4-038	A4	4	4	member_table.tsv	Count members with party=R and gift tier 2 and consensus_critical_hostile > 0
+a4-039	A4	30	30	member_table.tsv	Count members with party=R and gift tier 2
+a4-040	A4	$10,000	10000	results_dose.tsv	coding='consensus', variant='full recorded window', tier='2' → dollar amount 1 in definition
+a4-041	A4	$50,000	50000	results_dose.tsv	coding='consensus', variant='full recorded window', tier='2' → dollar amount 2 in definition
+a4-042	A4	37.5%	0.375	member_table.tsv	For party=R and gift tier 3, members with consensus_critical_hostile > 0 divided by all members
+a4-043	A4	9	9	member_table.tsv	Count members with party=R and gift tier 3 and consensus_critical_hostile > 0
+a4-044	A4	24	24	member_table.tsv	Count members with party=R and gift tier 3
+a4-045	A4	$50,000	50000	results_dose.tsv	coding='consensus', variant='full recorded window', tier='3' → dollar amount 1 in definition
+a4-046	A4	95%	0.95	results_or.tsv	coding='consensus', variant='full recorded window', exposure='anthropic_employee_any', outcome='any_critical_hostile', stratum='D' → confidence level in method
+a4-047	A4	1.71	1.711111111	results_or.tsv	coding='consensus', variant='full recorded window', exposure='anthropic_employee_any', outcome='any_critical_hostile', stratum='D' → odds_ratio
+a4-048	A4	1.00	1.004579228	results_or.tsv	coding='consensus', variant='full recorded window', exposure='anthropic_employee_any', outcome='any_critical_hostile', stratum='D' → ci_low
+a4-049	A4	2.91	2.914554824	results_or.tsv	coding='consensus', variant='full recorded window', exposure='anthropic_employee_any', outcome='any_critical_hostile', stratum='D' → ci_high
+a4-050	A4	3.32	3.318965517	results_or.tsv	coding='consensus', variant='full recorded window', exposure='anthropic_employee_any', outcome='any_critical_hostile', stratum='R' → odds_ratio
+a4-051	A4	1.65	1.653047291	results_or.tsv	coding='consensus', variant='full recorded window', exposure='anthropic_employee_any', outcome='any_critical_hostile', stratum='R' → ci_low
+a4-052	A4	6.66	6.663773121	results_or.tsv	coding='consensus', variant='full recorded window', exposure='anthropic_employee_any', outcome='any_critical_hostile', stratum='R' → ci_high
+a4-053	A4	2.18	2.180644731	results_or.tsv	coding='consensus', variant='full recorded window', exposure='anthropic_employee_any', outcome='any_critical_hostile', stratum='party_MH' → odds_ratio
+a4-054	A4	1.43	1.429341679	results_or.tsv	coding='consensus', variant='full recorded window', exposure='anthropic_employee_any', outcome='any_critical_hostile', stratum='party_MH' → ci_low
+a4-055	A4	3.33	3.326854252	results_or.tsv	coding='consensus', variant='full recorded window', exposure='anthropic_employee_any', outcome='any_critical_hostile', stratum='party_MH' → ci_high
+a4-056	A4	3	3	posted_by_group.tsv	coding='consensus', group='I' → n
+a4-057	A4	27	27	build arguments	day of --window-start
+a4-058	A4	4	4	build arguments	day of --window-end
+a4-059	A4	2026	2026	build arguments	year of --window-end
+a4-060	A4	508	508	member_table.tsv	Count rows in the selected analysis member table
+a4-061	A4	508	508	member_table.tsv	Count rows in the selected analysis member table
+a4-062	A4	533	533	analysis-w1/member_table.tsv	Count rows in the full first-window roster
+a4-063	A4	A4	A4	study specification	View identifier
+a4-064	A4	92.6%	0.9260476582	agreement.tsv	field='critical_hostile', population='all selected posts' → raw_agreement
+a4-065	A4	1,217	1217	agreement.tsv	field='critical_hostile', population='all selected posts' → n
+a4-066	A4	27	27	build arguments	day of --window-start
+a4-067	A4	4	4	build arguments	day of --window-end
+a4-068	A4	2026	2026	build arguments	year of --window-end
+a4-069	A4	Dec. 4, 2026	2026-12-04	America/Chicago date / --built-date	Build date on the America/Chicago calendar
+a4-070	A4	508	508	member_table.tsv	Count rows in the selected analysis member table
+a4-071	A4	533	533	analysis-w1/member_table.tsv	Count rows in the full first-window roster
+a5-001	A5	61%	0.6062992125984251968503937008	results_dose.tsv	Tier 0 n divided by the sum of n across all consensus full-window tiers
+a5-002	A5	18%	0.1753246753	results_dose.tsv	coding='consensus', variant='full recorded window', tier='0' → share
+a5-003	A5	$0	0	results_dose.tsv	coding='consensus', variant='full recorded window', tier='0' → dollar amount 1 in definition
+a5-004	A5	54	54	results_dose.tsv	coding='consensus', variant='full recorded window', tier='0' → cases
+a5-005	A5	308	308	results_dose.tsv	coding='consensus', variant='full recorded window', tier='0' → n
+a5-006	A5	17.5%	0.1753246753	results_dose.tsv	coding='consensus', variant='full recorded window', tier='0' → share
+a5-007	A5	$10,000	10000	results_dose.tsv	coding='consensus', variant='full recorded window', tier='1' → dollar amount 2 in definition
+a5-008	A5	19	19	results_dose.tsv	coding='consensus', variant='full recorded window', tier='1' → cases
+a5-009	A5	68	68	results_dose.tsv	coding='consensus', variant='full recorded window', tier='1' → n
+a5-010	A5	27.9%	0.2794117647	results_dose.tsv	coding='consensus', variant='full recorded window', tier='1' → share
+a5-011	A5	$10,000	10000	results_dose.tsv	coding='consensus', variant='full recorded window', tier='2' → dollar amount 1 in definition
+a5-012	A5	$50,000	50000	results_dose.tsv	coding='consensus', variant='full recorded window', tier='2' → dollar amount 2 in definition
+a5-013	A5	31	31	results_dose.tsv	coding='consensus', variant='full recorded window', tier='2' → cases
+a5-014	A5	88	88	results_dose.tsv	coding='consensus', variant='full recorded window', tier='2' → n
+a5-015	A5	35.2%	0.3522727273	results_dose.tsv	coding='consensus', variant='full recorded window', tier='2' → share
+a5-016	A5	$50,000	50000	results_dose.tsv	coding='consensus', variant='full recorded window', tier='3' → dollar amount 1 in definition
+a5-017	A5	21	21	results_dose.tsv	coding='consensus', variant='full recorded window', tier='3' → cases
+a5-018	A5	44	44	results_dose.tsv	coding='consensus', variant='full recorded window', tier='3' → n
+a5-019	A5	47.7%	0.4772727273	results_dose.tsv	coding='consensus', variant='full recorded window', tier='3' → share
+a5-020	A5	308	308	results_dose.tsv	coding='consensus', variant='full recorded window', tier='0' → n
+a5-021	A5	508	508	posted_by_group.tsv	coding='consensus', group='all' → n
+a5-022	A5	44	44	results_dose.tsv	coding='consensus', variant='full recorded window', tier='3' → n
+a5-023	A5	$50,000	50000	results_dose.tsv	coding='consensus', variant='full recorded window', tier='3' → dollar amount 1 in definition
+a5-024	A5	48%	0.4772727273	results_dose.tsv	coding='consensus', variant='full recorded window', tier='3' → share
+a5-025	A5	27	27	build arguments	day of --window-start
+a5-026	A5	4	4	build arguments	day of --window-end
+a5-027	A5	2026	2026	build arguments	year of --window-end
+a5-028	A5	508	508	member_table.tsv	Count rows in the selected analysis member table
+a5-029	A5	533	533	analysis-w1/member_table.tsv	Count rows in the full first-window roster
+a5-030	A5	A5	A5	study specification	View identifier
+a5-031	A5	92.6%	0.9260476582	agreement.tsv	field='critical_hostile', population='all selected posts' → raw_agreement
+a5-032	A5	1,217	1217	agreement.tsv	field='critical_hostile', population='all selected posts' → n
+a5-033	A5	27	27	build arguments	day of --window-start
+a5-034	A5	4	4	build arguments	day of --window-end
+a5-035	A5	2026	2026	build arguments	year of --window-end
+a5-036	A5	Dec. 4, 2026	2026-12-04	America/Chicago date / --built-date	Build date on the America/Chicago calendar
+a5-037	A5	508	508	member_table.tsv	Count rows in the selected analysis member table
+a5-038	A5	533	533	analysis-w1/member_table.tsv	Count rows in the full first-window roster
+a6-001	A6	200	200	results_or.tsv	coding='consensus', variant='full recorded window', exposure='anthropic_employee_any', outcome='any_critical_hostile', stratum='all' → exposed_case + exposed_noncase
+a6-002	A6	508	508	posted_by_group.tsv	coding='consensus', group='all' → n
+a6-003	A6	39.4%	0.3937007874015748031496062992	member_table.tsv	Members counted, with gifts: group count divided by total
+a6-004	A6	308	308	results_or.tsv	coding='consensus', variant='full recorded window', exposure='anthropic_employee_any', outcome='any_critical_hostile', stratum='all' → unexposed_case + unexposed_noncase
+a6-005	A6	508	508	posted_by_group.tsv	coding='consensus', group='all' → n
+a6-006	A6	60.6%	0.6062992125984251968503937008	member_table.tsv	Members counted, no gifts: group count divided by total
+a6-007	A6	289	289	member_table.tsv	Sum consensus_critical_hostile over members with positive recorded employee gifts
+a6-008	A6	438	438	results_models.tsv	coding='consensus', variant='full recorded window', specification='cards', family='count', term='intercept' → total_critical_hostile_posts
+a6-009	A6	66.0%	0.6598173515981735159817351598	member_table.tsv	Critical posts, with gifts: group count divided by total
+a6-010	A6	149	149	member_table.tsv	Sum consensus_critical_hostile over members without positive recorded employee gifts
+a6-011	A6	438	438	results_models.tsv	coding='consensus', variant='full recorded window', specification='cards', family='count', term='intercept' → total_critical_hostile_posts
+a6-012	A6	34.0%	0.3401826484018264840182648402	member_table.tsv	Critical posts, no gifts: group count divided by total
+a6-013	A6	78	78	member_table.tsv	Sum consensus_hostile over members with positive recorded employee gifts
+a6-014	A6	120	120	member_table.tsv	Total across both gift groups for hostile posts
+a6-015	A6	65.0%	0.65	member_table.tsv	Hostile posts, with gifts: group count divided by total
+a6-016	A6	42	42	member_table.tsv	Sum consensus_hostile over members without positive recorded employee gifts
+a6-017	A6	120	120	member_table.tsv	Total across both gift groups for hostile posts
+a6-018	A6	35.0%	0.35	member_table.tsv	Hostile posts, no gifts: group count divided by total
+a6-019	A6	39%	0.3937007874015748031496062992	member_table.tsv	Members with positive recorded gifts divided by all serving members
+a6-020	A6	66%	0.6598173515981735159817351598	member_table.tsv	Sum consensus_critical_hostile in the gift group divided by the sum across all members
+a6-021	A6	125	125	posted_by_group.tsv	coding='consensus', group='all' → members_with_post
+a6-022	A6	31	31	top_posters.tsv	coding='consensus', ranked_by='critical_hostile', rank='1' → critical_hostile
+a6-023	A6	508	508	member_table.tsv	Count rows in the selected analysis member table
+a6-024	A6	65.2%	0.6516129032258064516129032258	coded_posts.tsv	Keep at most one post per member per Chicago date (highest intensity first); exclude inferred repost days. Divide critical days with gifts by all critical days.
+a6-025	A6	202	202	coded_posts.tsv	Keep at most one post per member per Chicago date (highest intensity first); exclude inferred repost days. Count qualifying days for members with gifts.
+a6-026	A6	310	310	coded_posts.tsv	Keep at most one post per member per Chicago date (highest intensity first); exclude inferred repost days. Count qualifying days for all members.
+a6-027	A6	27	27	build arguments	day of --window-start
+a6-028	A6	4	4	build arguments	day of --window-end
+a6-029	A6	2026	2026	build arguments	year of --window-end
+a6-030	A6	508	508	member_table.tsv	Count rows in the selected analysis member table
+a6-031	A6	533	533	analysis-w1/member_table.tsv	Count rows in the full first-window roster
+a6-032	A6	A6	A6	study specification	View identifier
+a6-033	A6	92.6%	0.9260476582	agreement.tsv	field='critical_hostile', population='all selected posts' → raw_agreement
+a6-034	A6	1,217	1217	agreement.tsv	field='critical_hostile', population='all selected posts' → n
+a6-035	A6	27	27	build arguments	day of --window-start
+a6-036	A6	4	4	build arguments	day of --window-end
+a6-037	A6	2026	2026	build arguments	year of --window-end
+a6-038	A6	Dec. 4, 2026	2026-12-04	America/Chicago date / --built-date	Build date on the America/Chicago calendar
+a6-039	A6	508	508	member_table.tsv	Count rows in the selected analysis member table
+a6-040	A6	533	533	analysis-w1/member_table.tsv	Count rows in the full first-window roster
+a7-001	A7	18.0	17.96753246753246753246753247	results_or.tsv	coding='consensus', variant='full recorded window', exposure='anthropic_employee_any', outcome='any_critical_hostile', stratum='all' → absolute difference between case shares × 100
+a7-002	A7	0%	0	chart scale	Share-axis tick
+a7-003	A7	20%	0.2	chart scale	Share-axis tick
+a7-004	A7	40%	0.4	chart scale	Share-axis tick
+a7-005	A7	17.5%	0.1753246753246753246753246753	results_or.tsv	coding='consensus', variant='full recorded window', exposure='anthropic_employee_any', outcome='any_critical_hostile', stratum='all' → unexposed_case divided by (unexposed_case + unexposed_noncase)
+a7-006	A7	54	54	results_or.tsv	coding='consensus', variant='full recorded window', exposure='anthropic_employee_any', outcome='any_critical_hostile', stratum='all' → unexposed_case
+a7-007	A7	308	308	results_or.tsv	coding='consensus', variant='full recorded window', exposure='anthropic_employee_any', outcome='any_critical_hostile', stratum='all' → unexposed_case + unexposed_noncase
+a7-008	A7	35.5%	0.355	results_or.tsv	coding='consensus', variant='full recorded window', exposure='anthropic_employee_any', outcome='any_critical_hostile', stratum='all' → exposed_case divided by (exposed_case + exposed_noncase)
+a7-009	A7	71	71	results_or.tsv	coding='consensus', variant='full recorded window', exposure='anthropic_employee_any', outcome='any_critical_hostile', stratum='all' → exposed_case
+a7-010	A7	200	200	results_or.tsv	coding='consensus', variant='full recorded window', exposure='anthropic_employee_any', outcome='any_critical_hostile', stratum='all' → exposed_case + exposed_noncase
+a7-011	A7	B11	B11	Card design	View identifier for the adjusted comparison
+a7-012	A7	1.89	1.888790401109863	results_controls_models.tsv	window='both' and coding='consensus' and outcome='any_critical_hostile' and model='employee_indicators_adjusted' and term='anthropic_any' → odds_ratio
+a7-013	A7	1.08	1.0790600111300943	results_controls_models.tsv	window='both' and coding='consensus' and outcome='any_critical_hostile' and model='employee_indicators_adjusted' and term='anthropic_any' → ci_low
+a7-014	A7	3.31	3.3061452954673967	results_controls_models.tsv	window='both' and coding='consensus' and outcome='any_critical_hostile' and model='employee_indicators_adjusted' and term='anthropic_any' → ci_high
+a7-015	A7	27	27	build arguments	day of --window-start
+a7-016	A7	4	4	build arguments	day of --window-end
+a7-017	A7	2026	2026	build arguments	year of --window-end
+a7-018	A7	508	508	member_table.tsv	Count rows in the selected analysis member table
+a7-019	A7	533	533	analysis-w1/member_table.tsv	Count rows in the full first-window roster
+a7-020	A7	A7	A7	study specification	View identifier
+a7-021	A7	92.6%	0.9260476582	agreement.tsv	field='critical_hostile', population='all selected posts' → raw_agreement
+a7-022	A7	1,217	1217	agreement.tsv	field='critical_hostile', population='all selected posts' → n
+a7-023	A7	27	27	build arguments	day of --window-start
+a7-024	A7	4	4	build arguments	day of --window-end
+a7-025	A7	2026	2026	build arguments	year of --window-end
+a7-026	A7	Dec. 4, 2026	2026-12-04	America/Chicago date / --built-date	Build date on the America/Chicago calendar
+a7-027	A7	508	508	member_table.tsv	Count rows in the selected analysis member table
+a7-028	A7	533	533	analysis-w1/member_table.tsv	Count rows in the full first-window roster

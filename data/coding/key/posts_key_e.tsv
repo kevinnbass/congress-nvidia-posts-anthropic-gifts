@@ -1,0 +1,446 @@
+pid	bioguide	name	handle	account_type	date	url	topics	is_repost	self_repost	time_utc
+E0001	S000148	Charles E. Schumer	@SenSchumer	official	2026-11-30	https://x.com/SenSchumer/status/2127513661128233265	nvidia;china	no	no	2026-11-30T21:22:38Z
+E0002	H001098	Abraham J. Hamadeh	@RepAbeHamadeh	official	2026-12-04	https://x.com/RepAbeHamadeh/status/2128933903193059500	nvidia	no	no	2026-12-04T19:26:10Z
+E0003	W000831	James R. Walkinshaw	@Rep_Walkinshaw	official	2026-12-02	https://x.com/Rep_Walkinshaw/status/2128084945092378897	ai;nvidia;china	no	no	2026-12-02T11:12:43Z
+E0004	H001098	Abraham J. Hamadeh	@RepAbeHamadeh	official	2026-11-30	https://x.com/RepAbeHamadeh/status/2127553345087013279	ai;nvidia;china	no	no	2026-12-01T00:00:20Z
+E0005	H001098	Abraham J. Hamadeh	@RepAbeHamadeh	official	2026-11-28	https://x.com/RapidResponse47/status/2126804109239972182	nvidia	yes	no	2026-11-28T22:23:08Z
+E0006	C000537	James E. Clyburn	@RepJamesClyburn	official	2026-11-30	https://x.com/RepJamesClyburn/status/2127552381084729822	ai;nvidia;china	no	no	2026-11-30T23:56:30Z
+E0007	V000138	Eugene Simon Vindman	@RepVindman	official	2026-12-02	https://x.com/RepVindman/status/2128247600977506442	nvidia	no	no	2026-12-02T21:59:03Z
+E0008	R000614	Chip Roy	@chiproytx	personal	2026-12-02	https://x.com/StevenJDuffield/status/2128162635770167577	nvidia	yes	no	2026-12-02T16:21:26Z
+E0009	R000614	Chip Roy	@chiproytx	personal	2026-12-03	https://x.com/billmatt2/status/2128691223791898791	nvidia	yes	no	2026-12-04T03:21:51Z
+E0010	H001098	Abraham J. Hamadeh	@AbrahamHamadeh	personal	2026-12-04	https://x.com/MacyGunnell/status/2128853859011268791	nvidia	yes	no	2026-12-04T14:08:06Z
+E0011	A000382	Angela D. Alsobrooks	@Sen_Alsobrooks	official	2026-12-03	https://x.com/Sen_Alsobrooks/status/2128572945278865492	nvidia	no	no	2026-12-03T19:31:51Z
+E0012	K000389	Ro Khanna	@RoKhanna	personal	2026-12-01	https://x.com/ashleyrgold/status/2127777063792996458	nvidia;china	yes	no	2026-12-01T14:49:18Z
+E0013	H001098	Abraham J. Hamadeh	@RepAbeHamadeh	official	2026-11-30	https://x.com/BryanLeibFL/status/2127404505558069526	nvidia	yes	no	2026-11-30T14:08:54Z
+E0014	H001098	Abraham J. Hamadeh	@RepAbeHamadeh	official	2026-12-04	https://x.com/RapidResponse47/status/2128952026663174265	nvidia	yes	no	2026-12-04T20:38:11Z
+E0015	L000593	Mike Levin	@MikeLevin	personal	2026-11-30	https://x.com/MikeLevin/status/2127528189110956095	nvidia	no	no	2026-11-30T22:20:22Z
+E0016	K000389	Ro Khanna	@RoKhanna	personal	2026-12-01	https://x.com/kaitlancollins/status/2127942785655357721	nvidia	yes	no	2026-12-02T01:47:50Z
+E0017	B001313	Shontel M. Brown	@RepShontelBrown	official	2026-11-27	https://x.com/RepShontelBrown/status/2126336441198510344	nvidia	no	no	2026-11-27T15:24:47Z
+E0018	L000601	Greg Landsman	@GregLandsman	personal	2026-12-03	https://x.com/joshrogin/status/2128512116324028551	nvidia	yes	no	2026-12-03T15:30:09Z
+E0019	L000601	Greg Landsman	@GregLandsman	personal	2026-12-03	https://x.com/GregLandsman/status/2128545096500977804	nvidia	no	no	2026-12-03T17:41:12Z
+E0020	H001058	Bill Huizenga	@RepHuizenga	official	2026-12-03	https://x.com/CNBC/status/2128552766993801334	nvidia;china	yes	no	2026-12-03T18:11:40Z
+E0021	V000128	Chris Van Hollen	@ChrisVanHollen	official	2026-12-03	https://x.com/ChrisVanHollen/status/2128666241279643768	nvidia;china	no	no	2026-12-04T01:42:35Z
+E0022	H001098	Abraham J. Hamadeh	@RepAbeHamadeh	official	2026-12-02	https://x.com/RepAbeHamadeh/status/2128157243195437438	ai;nvidia;china	no	no	2026-12-02T16:00:00Z
+E0023	C001091	Joaquin Castro	@JoaquinCastrotx	official	2026-12-03	https://x.com/CBSNews/status/2128527736440287284	nvidia	yes	no	2026-12-03T16:32:13Z
+E0024	C001056	John Cornyn	@JohnCornyn	official	2026-12-04	https://x.com/BillEvanina/status/2129008968551055571	nvidia;china	yes	no	2026-12-05T00:24:27Z
+E0025	H001098	Abraham J. Hamadeh	@AbrahamHamadeh	personal	2026-12-04	https://x.com/michaelgwaltz/status/2128948855446348112	nvidia	yes	no	2026-12-04T20:25:35Z
+E0026	W000817	Elizabeth Warren	@SenWarren	official	2026-12-03	https://x.com/kylegriffin1/status/2128512152126324762	ai;nvidia;china	yes	no	2026-12-03T15:30:17Z
+E0027	S001230	Suhas Subramanyam	@RepSuhas	official	2026-12-01	https://x.com/RepSuhas/status/2127831166518743304	nvidia	no	no	2026-12-01T18:24:17Z
+E0028	C001072	André Carson	@RepAndreCarson	official	2026-11-30	https://x.com/RepAndreCarson/status/2127470270420324590	nvidia	no	no	2026-11-30T18:30:13Z
+E0029	F000484	Randy Fine	@RepFine	official	2026-12-02	https://x.com/RepFine/status/2128276904755023952	nvidia;china	yes	yes	2026-12-02T23:55:30Z
+E0030	W000831	James R. Walkinshaw	@Rep_Walkinshaw	official	2026-12-01	https://x.com/Rep_Walkinshaw/status/2127782753257332871	nvidia;china	no	no	2026-12-01T15:11:55Z
+E0031	L000601	Greg Landsman	@GregLandsman	personal	2026-12-04	https://x.com/GregLandsman/status/2128886457318420719	nvidia	no	no	2026-12-04T16:17:38Z
+E0032	B001296	Brendan F. Boyle	@RepBrendanBoyle	personal	2026-12-02	https://x.com/DaltonT19134372/status/2128245986992496896	nvidia	yes	no	2026-12-02T21:52:38Z
+E0033	H001098	Abraham J. Hamadeh	@RepAbeHamadeh	official	2026-12-01	https://x.com/RepAbeHamadeh/status/2127825056101552152	nvidia;china	no	no	2026-12-01T18:00:01Z
+E0034	P000613	Jimmy Panetta	@RepJimmyPanetta	official	2026-12-04	https://x.com/RepJimmyPanetta/status/2128886090605957181	nvidia	no	no	2026-12-04T16:16:11Z
+E0035	A000382	Angela D. Alsobrooks	@Sen_Alsobrooks	official	2026-12-03	https://x.com/Sen_Alsobrooks/status/2128556476683718869	ai;nvidia	no	no	2026-12-03T18:26:25Z
+E0036	C001056	John Cornyn	@JohnCornyn	official	2026-12-03	https://x.com/C_C_Krebs/status/2128702149064343853	ai;nvidia;china	yes	no	2026-12-04T04:05:16Z
+E0037	S001224	Keith Self	@RepKeithSelf	official	2026-11-30	https://x.com/RepKeithSelf/status/2127493493467840884	ai;nvidia;china	no	no	2026-11-30T20:02:30Z
+E0038	S001188	Marlin A. Stutzman	@RepStutzman	official	2026-12-03	https://x.com/OANN/status/2128655525185302993	nvidia	yes	no	2026-12-04T01:00:00Z
+E0039	B001298	Don Bacon	@RepDonBacon	official	2026-12-02	https://x.com/mkraju/status/2128303268673523863	nvidia	yes	no	2026-12-03T01:40:15Z
+E0040	B001299	Jim Banks	@Jim_Banks	personal	2026-11-30	https://x.com/Jim_Banks/status/2127572727343071595	ai;nvidia;china	no	no	2026-12-01T01:17:21Z
+E0041	K000389	Ro Khanna	@RoKhanna	personal	2026-11-29	https://x.com/RoKhanna/status/2127082049869840795	ai;nvidia;china	no	no	2026-11-29T16:47:34Z
+E0042	L000601	Greg Landsman	@GregLandsman	personal	2026-12-03	https://x.com/tedlieu/status/2128532039322485028	ai;nvidia	yes	no	2026-12-03T16:49:19Z
+E0043	B001299	Jim Banks	@SenatorBanks	official	2026-11-30	https://x.com/SenMcCormickPA/status/2127472906510745975	ai;nvidia;china	yes	no	2026-11-30T18:40:42Z
+E0044	F000477	Valerie P. Foushee	@FousheeforNC	campaign	2026-12-04	https://x.com/FousheeforNC/status/2128891884424880449	ai;nvidia	no	no	2026-12-04T16:39:12Z
+E0045	B001299	Jim Banks	@SenatorBanks	official	2026-12-03	https://x.com/SenateGOP/status/2128567199405334792	ai;nvidia;china	yes	no	2026-12-03T19:09:01Z
+E0046	K000389	Ro Khanna	@RepRoKhanna	official	2026-12-03	https://x.com/RepRoKhanna/status/2128607400617795928	ai;nvidia;china	no	no	2026-12-03T21:48:46Z
+E0047	M001199	Brian J. Mast	@RepBrianMast	official	2026-11-30	https://x.com/HouseForeignGOP/status/2127468895187689778	nvidia;china	yes	no	2026-11-30T18:24:45Z
+E0048	L000593	Mike Levin	@RepMikeLevin	official	2026-11-30	https://x.com/RepMikeLevin/status/2127428706939646287	nvidia	yes	yes	2026-11-30T15:45:04Z
+E0049	H001098	Abraham J. Hamadeh	@RepAbeHamadeh	official	2026-11-30	https://x.com/RepAbeHamadeh/status/2127568369436225614	nvidia	no	no	2026-12-01T01:00:02Z
+E0050	W000831	James R. Walkinshaw	@Rep_Walkinshaw	official	2026-12-03	https://x.com/Rep_Walkinshaw/status/2128503846301315225	nvidia;china	no	no	2026-12-03T14:57:17Z
+E0051	F000246	Pat Fallon	@RepPatFallon	official	2026-12-03	https://x.com/RepPatFallon/status/2128620293094527439	ai;china	no	no	2026-12-03T22:40:00Z
+E0052	M001184	Thomas Massie	@RepThomasMassie	official	2026-12-03	https://x.com/RepThomasMassie/status/2128553605204451351	ai;nvidia;china	no	no	2026-12-03T18:15:00Z
+E0053	K000391	Raja Krishnamoorthi	@CongressmanRaja	official	2026-11-29	https://x.com/CongressmanRaja/status/2127062050010444226	nvidia	no	no	2026-11-29T15:28:06Z
+E0054	H000273	John W. Hickenlooper	@SenatorHick	official	2026-12-03	https://x.com/SenatorHick/status/2128561208001188064	ai;nvidia	no	no	2026-12-03T18:45:13Z
+E0055	S000148	Charles E. Schumer	@SenSchumer	official	2026-12-03	https://x.com/SenateDems/status/2128598234029314470	nvidia	yes	no	2026-12-03T21:12:21Z
+E0056	S000344	Brad Sherman	@BradSherman	official	2026-12-02	https://x.com/BradSherman/status/2128263479391813741	ai;nvidia	no	no	2026-12-02T23:02:09Z
+E0057	G000583	Josh Gottheimer	@RepJoshG	official	2026-12-03	https://x.com/RepJoshG/status/2128505950076104736	ai;nvidia;china	no	no	2026-12-03T15:05:38Z
+E0058	G000574	Ruben Gallego	@RubenGallego	personal	2026-12-04	https://x.com/RubenGallego/status/2128921587273572571	nvidia	no	no	2026-12-04T18:37:14Z
+E0059	G000574	Ruben Gallego	@RubenGallego	personal	2026-12-03	https://x.com/RubenGallego/status/2128624673969561673	nvidia	no	no	2026-12-03T22:57:24Z
+E0060	R000605	Mike Rounds	@SenatorRounds	official	2026-12-04	https://x.com/SenatorRounds/status/2128933399339360628	nvidia	no	no	2026-12-04T19:24:10Z
+E0061	T000469	Paul Tonko	@PaulTonko	campaign	2026-12-04	https://x.com/PaulTonko/status/2128889569563336837	ai;china	no	no	2026-12-04T16:30:00Z
+E0062	M001241	Dave Min	@CongressMin	official	2026-12-03	https://x.com/CongressMin/status/2128523834772815877	nvidia;china	no	no	2026-12-03T16:16:42Z
+E0063	F000466	Brian K. Fitzpatrick	@RepBrianFitz	official	2026-12-02	https://x.com/RepBrianFitz/status/2128143036890718268	nvidia	no	no	2026-12-02T15:03:33Z
+E0064	B001292	Donald S. Beyer, Jr.	@RepDonBeyer	official	2026-12-03	https://x.com/Scott_Wiener/status/2128573084143853615	ai;nvidia	yes	no	2026-12-03T19:32:24Z
+E0065	F000466	Brian K. Fitzpatrick	@RepBrianFitz	official	2026-11-29	https://x.com/RepBrianFitz/status/2127052582241661079	nvidia	no	no	2026-11-29T14:50:28Z
+E0066	L000593	Mike Levin	@MikeLevin	personal	2026-11-29	https://x.com/MikeLevin/status/2127087867776176399	ai;nvidia;china	yes	yes	2026-11-29T17:10:41Z
+E0067	H000273	John W. Hickenlooper	@SenatorHick	official	2026-12-03	https://x.com/SenatorHick/status/2128495602694525360	ai;nvidia;china	no	no	2026-12-03T14:24:31Z
+E0068	K000394	Andy Kim	@SenatorAndyKim	official	2026-12-04	https://x.com/SenatorAndyKim/status/2128960152699281513	nvidia;china	no	no	2026-12-04T21:10:29Z
+E0069	R000614	Chip Roy	@chiproytx	personal	2026-12-04	https://x.com/brandondarby/status/2128918955029152084	nvidia	yes	no	2026-12-04T18:26:46Z
+E0070	B001299	Jim Banks	@SenatorBanks	official	2026-12-03	https://x.com/twarrighi/status/2128614692516175872	nvidia	yes	no	2026-12-03T22:17:45Z
+E0071	D000626	Warren Davidson	@Rep_Davidson	official	2026-12-01	https://x.com/Rep_Davidson/status/2127794507257184528	nvidia;china	no	no	2026-12-01T15:58:37Z
+E0072	F000466	Brian K. Fitzpatrick	@RepBrianFitz	official	2026-11-29	https://x.com/RepBrianFitz/status/2127148535988498735	nvidia	no	no	2026-11-29T21:11:46Z
+E0073	B001318	Becca Balint	@BeccaBalintVT	personal	2026-12-01	https://x.com/BeccaBalintVT/status/2127821086066622473	nvidia;china	no	no	2026-12-01T17:44:14Z
+E0074	B001299	Jim Banks	@SenatorBanks	official	2026-12-02	https://x.com/SenMcCormickPA/status/2128324022819577880	ai;nvidia;china	yes	no	2026-12-03T03:02:44Z
+E0075	L000593	Mike Levin	@MikeLevin	personal	2026-12-02	https://x.com/MikeLevin/status/2128127560303161485	nvidia;china	no	no	2026-12-02T14:02:03Z
+E0076	K000394	Andy Kim	@SenatorAndyKim	official	2026-12-03	https://x.com/SenatorAndyKim/status/2128549878251049443	nvidia	no	no	2026-12-03T18:00:12Z
+E0077	G000593	Carlos A. Gimenez	@RepCarlos	official	2026-12-04	https://x.com/Varneyco/status/2128913313102799183	nvidia;china	yes	no	2026-12-04T18:04:21Z
+E0078	W000817	Elizabeth Warren	@ewarren	campaign	2026-12-04	https://x.com/ewarren/status/2128877090778878406	nvidia	no	no	2026-12-04T15:40:25Z
+E0079	R000614	Chip Roy	@chiproytx	personal	2026-12-04	https://x.com/RMConservative/status/2128921002902171859	nvidia	yes	no	2026-12-04T18:34:55Z
+E0080	R000614	Chip Roy	@chiproytx	personal	2026-12-03	https://x.com/iaproject/status/2128670695760752871	nvidia	yes	no	2026-12-04T02:00:17Z
+E0081	A000380	Gabe Amo	@RepGabeAmo	official	2026-12-03	https://x.com/RepGabeAmo/status/2128581211580690459	ai;nvidia;china	no	no	2026-12-03T20:04:42Z
+E0082	R000614	Chip Roy	@chiproytx	personal	2026-12-03	https://x.com/jordancooktx/status/2128632972936982776	nvidia	yes	no	2026-12-03T23:30:23Z
+E0083	P000613	Jimmy Panetta	@RepJimmyPanetta	official	2026-12-02	https://x.com/RepJimmyPanetta/status/2128209336493048062	ai;nvidia;china	no	no	2026-12-02T19:27:00Z
+E0084	B001318	Becca Balint	@RepBeccaB	official	2026-12-01	https://x.com/RepBeccaB/status/2127887520306504012	nvidia;china	no	no	2026-12-01T22:08:13Z
+E0085	H001058	Bill Huizenga	@RepHuizenga	official	2026-12-03	https://x.com/jonathanvswan/status/2128527484647800867	nvidia;china	yes	no	2026-12-03T16:31:13Z
+E0086	K000389	Ro Khanna	@RoKhanna	personal	2026-12-01	https://x.com/AC360/status/2127950679272534395	nvidia	yes	no	2026-12-02T02:19:12Z
+E0087	C001056	John Cornyn	@JohnCornyn	official	2026-12-02	https://x.com/SenTomCotton/status/2128267468648939970	nvidia;china	yes	no	2026-12-02T23:18:00Z
+E0088	W000795	Joe Wilson	@RepJoeWilson	official	2026-12-04	https://x.com/RepJoeWilson/status/2128964129738416380	nvidia;china	no	no	2026-12-04T21:26:17Z
+E0089	R000614	Chip Roy	@chiproytx	personal	2026-11-29	https://x.com/kksheld/status/2127260440153518563	nvidia	yes	no	2026-11-30T04:36:26Z
+E0090	K000389	Ro Khanna	@RoKhanna	personal	2026-12-03	https://x.com/RoKhanna/status/2128628644096688617	nvidia;china	no	no	2026-12-03T23:13:11Z
+E0091	B001299	Jim Banks	@SenatorBanks	official	2026-11-30	https://x.com/SenatorBanks/status/2127523247273210353	ai;nvidia;china	no	no	2026-11-30T22:00:44Z
+E0092	H001098	Abraham J. Hamadeh	@RepAbeHamadeh	official	2026-12-04	https://x.com/bstein80/status/2128978576292618300	nvidia	yes	no	2026-12-04T22:23:41Z
+E0093	R000614	Chip Roy	@chiproytx	personal	2026-12-04	https://x.com/JCFletcher12/status/2128911155741765780	nvidia	yes	no	2026-12-04T17:55:47Z
+E0094	H001058	Bill Huizenga	@RepHuizenga	official	2026-12-03	https://x.com/ChinaSelect/status/2128523836572213377	ai;nvidia;china	yes	no	2026-12-03T16:16:43Z
+E0095	A000371	Pete Aguilar	@RepPeteAguilar	official	2026-12-01	https://x.com/RepPeteAguilar/status/2127770286942482505	ai;nvidia	no	no	2026-12-01T14:22:23Z
+E0096	M001239	John J. McGuire III	@RepJohnMcGuire	official	2026-12-01	https://x.com/RepJohnMcGuire/status/2127934245016400282	ai;china	no	no	2026-12-02T01:13:53Z
+E0097	A000380	Gabe Amo	@RepGabeAmo	official	2026-12-02	https://x.com/RepGabeAmo/status/2128339369823961448	ai;nvidia	no	no	2026-12-03T04:03:43Z
+E0098	K000391	Raja Krishnamoorthi	@CongressmanRaja	official	2026-11-30	https://x.com/CongressmanRaja/status/2127477774365368599	nvidia;china	no	no	2026-11-30T19:00:02Z
+E0099	C001056	John Cornyn	@JohnCornyn	official	2026-12-02	https://x.com/JohnCornyn/status/2128086440328503476	ai;nvidia;china	no	no	2026-12-02T11:18:39Z
+E0100	H001098	Abraham J. Hamadeh	@RepAbeHamadeh	official	2026-12-04	https://x.com/RepAbeHamadeh/status/2128968270170746922	nvidia	no	no	2026-12-04T21:42:44Z
+E0101	M001137	Gregory W. Meeks	@RepGregoryMeeks	official	2026-12-02	https://x.com/AC360/status/2128310943415164950	nvidia	yes	no	2026-12-03T02:10:45Z
+E0102	S001184	Tim Scott	@SenatorTimScott	official	2026-12-01	https://x.com/SenatorTimScott/status/2127928773190283280	nvidia;china	no	no	2026-12-02T00:52:09Z
+E0103	R000614	Chip Roy	@chiproytx	personal	2026-12-01	https://x.com/chiproytx/status/2127916269340876997	nvidia	no	no	2026-12-02T00:02:28Z
+E0104	R000605	Mike Rounds	@SenatorRounds	official	2026-12-03	https://x.com/SenatorRounds/status/2128651568853434850	ai;nvidia;china	no	no	2026-12-04T00:44:17Z
+E0105	C001108	James Comer	@RepJamesComer	official	2026-11-29	https://x.com/BigWeekendShow/status/2127222503001018683	nvidia;china	yes	no	2026-11-30T02:05:41Z
+E0106	C001087	"Eric A. ""Rick"" Crawford"	@RepRickCrawford	official	2026-12-02	https://x.com/HouseIntel/status/2128253859340406946	nvidia	yes	no	2026-12-02T22:23:55Z
+E0107	O000176	Johnny Olszewski, Jr.	@RepJohnnyO	official	2026-12-03	https://x.com/SiriusXMProg/status/2128592820902441274	nvidia	yes	no	2026-12-03T20:50:50Z
+E0108	K000389	Ro Khanna	@RoKhanna	personal	2026-12-03	https://x.com/MarioNawfal/status/2128587579767353543	nvidia;china	yes	no	2026-12-03T20:30:00Z
+E0109	M001194	John R. Moolenaar	@RepMoolenaar	official	2026-12-03	https://x.com/RepMoolenaar/status/2128524882472481149	ai;nvidia;china	no	no	2026-12-03T16:20:52Z
+E0110	K000391	Raja Krishnamoorthi	@CongressmanRaja	official	2026-12-02	https://x.com/CongressmanRaja/status/2128256656727248977	nvidia;china	no	no	2026-12-02T22:35:02Z
+E0111	C001088	Christopher A. Coons	@ChrisCoons	official	2026-12-03	https://x.com/ChrisCoons/status/2128514494670196918	ai;nvidia;china	no	no	2026-12-03T15:39:36Z
+E0112	C001088	Christopher A. Coons	@ChrisCoons	official	2026-11-30	https://x.com/ChrisCoons/status/2127417171705831715	nvidia	no	no	2026-11-30T14:59:13Z
+E0113	C001056	John Cornyn	@JohnCornyn	official	2026-12-01	https://x.com/WillHurd/status/2127778249698615501	ai;nvidia;china	yes	no	2026-12-01T14:54:01Z
+E0114	K000389	Ro Khanna	@RoKhanna	personal	2026-12-01	https://x.com/TheFive/status/2127857492994515126	nvidia	yes	no	2026-12-01T20:08:54Z
+E0115	R000579	Patrick Ryan	@PatRyanUC	personal	2026-12-04	https://x.com/PatRyanUC/status/2128865233070666090	nvidia	no	no	2026-12-04T14:53:18Z
+E0116	F000466	Brian K. Fitzpatrick	@RepBrianFitz	official	2026-11-29	https://x.com/RepBrianFitz/status/2127164296182554681	ai;nvidia	no	no	2026-11-29T22:14:23Z
+E0117	B001299	Jim Banks	@SenatorBanks	official	2026-12-01	https://x.com/SenatorBanks/status/2127792735075586087	ai;nvidia	no	no	2026-12-01T15:51:35Z
+E0118	S001188	Marlin A. Stutzman	@RepStutzman	official	2026-12-03	https://x.com/tperkins/status/2128606282361786786	nvidia	yes	no	2026-12-03T21:44:19Z
+E0119	B001318	Becca Balint	@RepBeccaB	official	2026-12-02	https://x.com/RepBeccaB/status/2128171241034903982	nvidia	no	no	2026-12-02T16:55:38Z
+E0120	P000145	Alex Padilla	@SenAlexPadilla	official	2026-11-30	https://x.com/SenAlexPadilla/status/2127523123704614983	nvidia	no	no	2026-11-30T22:00:14Z
+E0121	L000593	Mike Levin	@RepMikeLevin	official	2026-12-03	https://x.com/RepMikeLevin/status/2128666297571639586	ai;nvidia;china	yes	yes	2026-12-04T01:42:48Z
+E0122	M001218	Richard McCormick	@RepMcCormick	official	2026-12-04	https://x.com/RepMcCormick/status/2128942893813608851	ai;nvidia	no	no	2026-12-04T20:01:54Z
+E0123	H001098	Abraham J. Hamadeh	@RepAbeHamadeh	official	2026-12-04	https://x.com/RepAbeHamadeh/status/2128914984314781995	nvidia	no	no	2026-12-04T18:11:00Z
+E0124	R000614	Chip Roy	@chiproytx	personal	2026-12-04	https://x.com/marklevinshow/status/2128947803602792937	nvidia	yes	no	2026-12-04T20:21:24Z
+E0125	T000478	Claudia Tenney	@RepTenney	official	2026-11-29	https://x.com/RepTenney/status/2127104271233724455	ai;nvidia;china	no	no	2026-11-29T18:15:52Z
+E0126	S001211	Greg Stanton	@RepGregStanton	official	2026-11-30	https://x.com/RepGregStanton/status/2127533225450877129	nvidia	no	no	2026-11-30T22:40:23Z
+E0127	S000344	Brad Sherman	@BradSherman	official	2026-12-02	https://x.com/BloombergTV/status/2128256085953810892	nvidia	yes	no	2026-12-02T22:32:46Z
+E0128	P000603	Rand Paul	@RandPaul	personal	2026-12-04	https://x.com/RandPaul/status/2128868173596524916	ai;nvidia;china	no	no	2026-12-04T15:04:59Z
+E0129	P000145	Alex Padilla	@SenAlexPadilla	official	2026-12-03	https://x.com/SenAlexPadilla/status/2128574775689719981	nvidia;china	no	no	2026-12-03T19:39:08Z
+E0130	W000790	Raphael G. Warnock	@ReverendWarnock	personal	2026-12-03	https://x.com/ReverendWarnock/status/2128565288438513994	nvidia	no	no	2026-12-03T19:01:26Z
+E0131	R000614	Chip Roy	@chiproytx	personal	2026-12-03	https://x.com/IamSim44/status/2128610914266132709	nvidia	yes	no	2026-12-03T22:02:44Z
+E0132	G000574	Ruben Gallego	@RubenGallego	personal	2026-12-03	https://x.com/SenRubenGallego/status/2128517150512210372	ai;nvidia;china	yes	yes	2026-12-03T15:50:09Z
+E0133	H001089	Josh Hawley	@HawleyMO	personal	2026-12-04	https://x.com/HawleyMO/status/2128921471338594542	ai;nvidia;china	no	no	2026-12-04T18:36:46Z
+E0134	L000575	James Lankford	@SenatorLankford	official	2026-12-04	https://x.com/SenatorLankford/status/2128893322865356906	ai;nvidia	no	no	2026-12-04T16:44:55Z
+E0135	B001299	Jim Banks	@SenatorBanks	official	2026-12-03	https://x.com/thejohnettecruz/status/2128470063246098471	nvidia	yes	no	2026-12-03T12:43:02Z
+E0136	M001143	Betty McCollum	@BettyMcCollum04	official	2026-12-02	https://x.com/BettyMcCollum04/status/2128262627864224125	nvidia;china	no	no	2026-12-02T22:58:46Z
+E0137	K000391	Raja Krishnamoorthi	@CongressmanRaja	official	2026-11-29	https://x.com/CongressmanRaja/status/2127146845377851487	nvidia;china	yes	yes	2026-11-29T21:05:03Z
+E0138	H001098	Abraham J. Hamadeh	@RepAbeHamadeh	official	2026-12-02	https://x.com/RepAbeHamadeh/status/2128295867576889386	nvidia	no	no	2026-12-03T01:10:51Z
+E0139	C001056	John Cornyn	@JohnCornyn	official	2026-12-04	https://x.com/maggieNYT/status/2128908692112486716	nvidia	yes	no	2026-12-04T17:46:00Z
+E0140	V000128	Chris Van Hollen	@ChrisVanHollen	official	2026-12-03	https://x.com/ChrisVanHollen/status/2128554036614025692	nvidia	no	no	2026-12-03T18:16:43Z
+E0141	M000194	Nancy Mace	@RepNancyMace	official	2026-12-01	https://x.com/RepNancyMace/status/2127734748806094949	nvidia;china	no	no	2026-12-01T12:01:10Z
+E0142	G000598	Robert Garcia	@RepRobertGarcia	official	2026-12-04	https://x.com/RepRobertGarcia/status/2128879229240541638	nvidia	no	no	2026-12-04T15:48:55Z
+E0143	C001088	Christopher A. Coons	@ChrisCoons	official	2026-11-30	https://x.com/ChrisCoons/status/2127537065403527609	nvidia	no	no	2026-11-30T22:55:38Z
+E0144	C001087	"Eric A. ""Rick"" Crawford"	@RepRickCrawford	official	2026-12-02	https://x.com/RepRickCrawford/status/2128255923260985842	nvidia	no	no	2026-12-02T22:32:07Z
+E0145	M001194	John R. Moolenaar	@RepMoolenaar	official	2026-12-04	https://x.com/ChinaSelect/status/2128948706649288869	ai;nvidia;china	yes	no	2026-12-04T20:25:00Z
+E0146	B001299	Jim Banks	@SenatorBanks	official	2026-12-03	https://x.com/EricLDaugh/status/2128546075300503690	nvidia;china	yes	no	2026-12-03T17:45:05Z
+E0147	W000805	Mark R. Warner	@MarkWarner	official	2026-12-03	https://x.com/MarkWarner/status/2128536365725851817	nvidia	no	no	2026-12-03T17:06:30Z
+E0148	D000530	Christopher R. Deluzio	@ChrisForPA	campaign	2026-11-30	https://x.com/ChrisForPA/status/2127409827475509330	nvidia	no	no	2026-11-30T14:30:02Z
+E0149	C001056	John Cornyn	@JohnCornyn	official	2026-12-02	https://x.com/AnthonyAdragna/status/2128278446149136687	nvidia;china	yes	no	2026-12-03T00:01:37Z
+E0150	F000466	Brian K. Fitzpatrick	@RepBrianFitz	official	2026-11-29	https://x.com/RepBrianFitz/status/2127121595655229642	ai;china	no	no	2026-11-29T19:24:43Z
+E0151	M001224	Nathaniel Moran	@RepNateMoran	official	2026-12-02	https://x.com/secureainow/status/2128208521317728725	ai;china	yes	no	2026-12-02T19:23:46Z
+E0152	B001299	Jim Banks	@SenatorBanks	official	2026-12-03	https://x.com/MaxLewisTV/status/2128544847225368586	ai;nvidia;china	yes	no	2026-12-03T17:40:12Z
+E0153	B001318	Becca Balint	@BeccaBalintVT	personal	2026-12-03	https://x.com/BeccaBalintVT/status/2128527336962404378	ai;nvidia;china	no	no	2026-12-03T16:30:37Z
+E0154	C001108	James Comer	@RepJamesComer	official	2026-11-30	https://x.com/RepJamesComer/status/2127506862824153529	nvidia;china	no	no	2026-11-30T20:55:37Z
+E0155	W000805	Mark R. Warner	@MarkWarner	official	2026-12-03	https://x.com/atrupar/status/2128520289629683950	nvidia;china	yes	no	2026-12-03T16:02:37Z
+E0156	L000593	Mike Levin	@MikeLevin	personal	2026-12-03	https://x.com/MikeLevin/status/2128614646571483559	nvidia	no	no	2026-12-03T22:17:34Z
+E0157	B001318	Becca Balint	@RepBeccaB	official	2026-11-30	https://x.com/RepBeccaB/status/2127438825643217341	ai;nvidia;china	no	no	2026-11-30T16:25:16Z
+E0158	J000309	Jonathan L. Jackson	@rep_jackson	official	2026-12-02	https://x.com/rep_jackson/status/2128272666737967217	nvidia	no	no	2026-12-02T23:38:39Z
+E0159	T000193	Bennie G. Thompson	@BennieGThompson	official	2026-12-04	https://x.com/HomelandDems/status/2128970974586433735	ai;nvidia;china	yes	no	2026-12-04T21:53:29Z
+E0160	F000466	Brian K. Fitzpatrick	@RepBrianFitz	official	2026-12-04	https://x.com/RepBrianFitz/status/2128961275002827061	nvidia	no	no	2026-12-04T21:14:56Z
+E0161	S001184	Tim Scott	@SenatorTimScott	official	2026-12-03	https://x.com/SenatorTimScott/status/2128507273605427696	ai;nvidia	no	no	2026-12-03T15:10:54Z
+E0162	R000614	Chip Roy	@chiproytx	personal	2026-12-03	https://x.com/jessemaximus/status/2128606203471122637	nvidia	yes	no	2026-12-03T21:44:01Z
+E0163	L000593	Mike Levin	@RepMikeLevin	official	2026-12-02	https://x.com/RepMikeLevin/status/2128163868405051680	nvidia	yes	yes	2026-12-02T16:26:20Z
+E0164	S000344	Brad Sherman	@BradSherman	official	2026-12-03	https://x.com/BradSherman/status/2128632597529956671	nvidia	no	no	2026-12-03T23:28:53Z
+E0165	M000194	Nancy Mace	@RepNancyMace	official	2026-12-02	https://x.com/RepNancyMace/status/2128093541431718046	nvidia;china	no	no	2026-12-02T11:46:53Z
+E0166	S000344	Brad Sherman	@BradSherman	official	2026-12-02	https://x.com/BradSherman/status/2128184791598010647	ai;nvidia;china	no	no	2026-12-02T17:49:28Z
+E0167	H001098	Abraham J. Hamadeh	@RepAbeHamadeh	official	2026-12-04	https://x.com/WhiteHouse/status/2128908895620096131	nvidia	yes	no	2026-12-04T17:46:48Z
+E0168	L000593	Mike Levin	@RepMikeLevin	official	2026-12-01	https://x.com/RepMikeLevin/status/2127965101735174538	nvidia;china	no	no	2026-12-02T03:16:30Z
+E0169	B001287	Ami Bera	@RepBera	official	2026-11-30	https://x.com/RepBera/status/2127485669253783718	nvidia	no	no	2026-11-30T19:31:24Z
+E0170	B001230	Tammy Baldwin	@SenatorBaldwin	official	2026-12-04	https://x.com/SenatorBaldwin/status/2128957910336106535	nvidia	no	no	2026-12-04T21:01:34Z
+E0171	B001299	Jim Banks	@SenatorBanks	official	2026-12-04	https://x.com/SenatorBanks/status/2128950549584527726	ai;nvidia;china	no	no	2026-12-04T20:32:19Z
+E0172	K000389	Ro Khanna	@RoKhanna	personal	2026-12-04	https://x.com/RoKhanna/status/2128828039991885849	nvidia	no	no	2026-12-04T12:25:31Z
+E0173	P000034	Frank Pallone, Jr.	@FrankPallone	official	2026-12-01	https://x.com/FrankPallone/status/2127800301692359130	ai;nvidia;china	no	no	2026-12-01T16:21:39Z
+E0174	A000382	Angela D. Alsobrooks	@Sen_Alsobrooks	official	2026-12-03	https://x.com/Sen_Alsobrooks/status/2128629883492344190	nvidia;china	no	no	2026-12-03T23:18:06Z
+E0175	D000530	Christopher R. Deluzio	@RepDeluzio	official	2026-12-01	https://x.com/RepDeluzio/status/2127771511247249827	nvidia	no	no	2026-12-01T14:27:15Z
+E0176	H001098	Abraham J. Hamadeh	@RepAbeHamadeh	official	2026-12-02	https://x.com/RepAbeHamadeh/status/2128310753165984068	ai;nvidia	no	no	2026-12-03T02:10:00Z
+E0177	H001085	Chrissy Houlahan	@RepHoulahan	official	2026-12-02	https://x.com/RepHoulahan/status/2128148452131361251	nvidia	no	no	2026-12-02T15:25:04Z
+E0178	A000382	Angela D. Alsobrooks	@Sen_Alsobrooks	official	2026-12-04	https://x.com/Sen_Alsobrooks/status/2128913853882699983	ai;nvidia;china	no	no	2026-12-04T18:06:30Z
+E0179	S001230	Suhas Subramanyam	@RepSuhas	official	2026-11-29	https://x.com/RepSuhas/status/2127218992725344521	nvidia	no	no	2026-11-30T01:51:44Z
+E0180	B001299	Jim Banks	@SenatorBanks	official	2026-12-03	https://x.com/SenatorBanks/status/2128608277684535417	nvidia;china	no	no	2026-12-03T21:52:15Z
+E0181	B001299	Jim Banks	@SenatorBanks	official	2026-12-04	https://x.com/SenatorBanks/status/2128958384900817292	nvidia;china	no	no	2026-12-04T21:03:27Z
+E0182	K000391	Raja Krishnamoorthi	@CongressmanRaja	official	2026-12-02	https://x.com/CongressmanRaja/status/2128219002698666477	nvidia	no	no	2026-12-02T20:05:25Z
+E0183	H001098	Abraham J. Hamadeh	@RepAbeHamadeh	official	2026-12-02	https://x.com/AZGOP/status/2128181606758408594	ai;nvidia;china	yes	no	2026-12-02T17:36:49Z
+E0184	M001204	Daniel Meuser	@RepMeuser	official	2026-12-03	https://x.com/RepMeuser/status/2128473768993394791	nvidia	no	no	2026-12-03T12:57:46Z
+E0185	K000394	Andy Kim	@SenatorAndyKim	official	2026-12-03	https://x.com/SenatorAndyKim/status/2128560245488210249	nvidia;china	no	no	2026-12-03T18:41:23Z
+E0186	W000817	Elizabeth Warren	@SenWarren	official	2026-12-03	https://x.com/SenateDems/status/2128536269454012833	nvidia	yes	no	2026-12-03T17:06:07Z
+E0187	R000614	Chip Roy	@chiproytx	personal	2026-12-03	https://x.com/chiproytx/status/2128605125749137650	nvidia	no	no	2026-12-03T21:39:44Z
+E0188	F000484	Randy Fine	@RepFine	official	2026-12-01	https://x.com/RepFine/status/2127886379455595002	nvidia	no	no	2026-12-01T22:03:41Z
+E0189	E000301	Sarah Elfreth	@RepSarahElfreth	official	2026-12-03	https://x.com/RepSarahElfreth/status/2128533846107001130	nvidia	no	no	2026-12-03T16:56:29Z
+E0190	H000601	Bill Hagerty	@SenatorHagerty	official	2026-12-04	https://x.com/SenatorHagerty/status/2128911946590171405	nvidia	no	no	2026-12-04T17:58:55Z
+E0191	B001292	Donald S. Beyer, Jr.	@RepDonBeyer	official	2026-12-02	https://x.com/MannyRutinel/status/2128235395158622652	ai;nvidia	yes	no	2026-12-02T21:10:33Z
+E0192	B001299	Jim Banks	@SenatorBanks	official	2026-11-30	https://x.com/SenatorBanks/status/2127415147283247154	ai;nvidia;china	no	no	2026-11-30T14:51:11Z
+E0193	L000601	Greg Landsman	@RepGregLandsman	official	2026-12-01	https://x.com/RepGregLandsman/status/2127887771159183570	nvidia;china	no	no	2026-12-01T22:09:13Z
+E0194	C001056	John Cornyn	@JohnCornyn	official	2026-12-04	https://x.com/hughhewitt/status/2128816305272709538	nvidia;china	yes	no	2026-12-04T11:38:53Z
+E0195	W000817	Elizabeth Warren	@SenWarren	official	2026-12-03	https://x.com/atrupar/status/2128508330515574905	nvidia;china	yes	no	2026-12-03T15:15:06Z
+E0196	H001098	Abraham J. Hamadeh	@RepAbeHamadeh	official	2026-12-04	https://x.com/RepAbeHamadeh/status/2128996327615082567	ai;nvidia	no	no	2026-12-04T23:34:13Z
+E0197	R000614	Chip Roy	@chiproytx	personal	2026-11-28	https://x.com/chiproytx/status/2126699773369401828	nvidia	no	no	2026-11-28T15:28:32Z
+E0198	M001199	Brian J. Mast	@RepBrianMast	official	2026-12-01	https://x.com/seanhannity/status/2127964139473502247	ai;nvidia;china	yes	no	2026-12-02T03:12:41Z
+E0199	W000831	James R. Walkinshaw	@Rep_Walkinshaw	official	2026-12-02	https://x.com/Rep_Walkinshaw/status/2128085109853110329	nvidia	no	no	2026-12-02T11:13:22Z
+E0200	F000484	Randy Fine	@RepFine	official	2026-12-02	https://x.com/RepFine/status/2128237033537802289	ai;nvidia;china	yes	yes	2026-12-02T21:17:04Z
+E0201	L000601	Greg Landsman	@GregLandsman	personal	2026-12-03	https://x.com/GregLandsman/status/2128545464869917070	nvidia	no	no	2026-12-03T17:42:39Z
+E0202	T000478	Claudia Tenney	@claudiatenney	personal	2026-12-03	https://x.com/RealEJAntoni/status/2128607231838933014	ai;nvidia	yes	no	2026-12-03T21:48:06Z
+E0203	H001098	Abraham J. Hamadeh	@AbrahamHamadeh	personal	2026-12-04	https://x.com/AbrahamHamadeh/status/2128934380504789247	nvidia	yes	yes	2026-12-04T19:28:04Z
+E0204	I000058	Glenn Ivey	@RepGlennIvey	official	2026-12-03	https://x.com/RepGlennIvey/status/2128667360412254231	ai;nvidia;china	no	no	2026-12-04T01:47:02Z
+E0205	B001299	Jim Banks	@SenatorBanks	official	2026-12-04	https://x.com/SenatorBanks/status/2128977114661827002	ai;nvidia;china	no	no	2026-12-04T22:17:53Z
+E0206	C001056	John Cornyn	@JohnCornyn	official	2026-12-02	https://x.com/BillEvanina/status/2128195439891783717	ai;nvidia;china	yes	no	2026-12-02T18:31:47Z
+E0207	F000484	Randy Fine	@RepFine	official	2026-12-02	https://x.com/tperkins/status/2128241420938932585	nvidia	yes	no	2026-12-02T21:34:30Z
+E0208	W000831	James R. Walkinshaw	@Rep_Walkinshaw	official	2026-12-01	https://x.com/Rep_Walkinshaw/status/2127856552891593210	nvidia	no	no	2026-12-01T20:05:10Z
+E0209	L000601	Greg Landsman	@RepGregLandsman	official	2026-12-02	https://x.com/RepGregLandsman/status/2128299519657820374	nvidia	no	no	2026-12-03T01:25:22Z
+E0210	K000394	Andy Kim	@AndyKimNJ	personal	2026-12-03	https://x.com/AndyKimNJ/status/2128602040591073698	nvidia	no	no	2026-12-03T21:27:28Z
+E0211	S001230	Suhas Subramanyam	@RepSuhas	official	2026-12-03	https://x.com/RepSuhas/status/2128557002137776158	nvidia;china	no	no	2026-12-03T18:28:30Z
+E0212	H001098	Abraham J. Hamadeh	@RepAbeHamadeh	official	2026-12-04	https://x.com/nicksortor/status/2128852967612612643	nvidia;china	yes	no	2026-12-04T14:04:34Z
+E0213	H001098	Abraham J. Hamadeh	@RepAbeHamadeh	official	2026-11-30	https://x.com/RepAbeHamadeh/status/2127492869430636618	ai;nvidia;china	no	no	2026-11-30T20:00:01Z
+E0214	M001143	Betty McCollum	@BettyMcCollum04	official	2026-12-03	https://x.com/BettyMcCollum04/status/2128629136432447501	ai;nvidia;china	no	no	2026-12-03T23:15:08Z
+E0215	V000138	Eugene Simon Vindman	@RepVindman	official	2026-12-04	https://x.com/RepVindman/status/2128879447038107869	nvidia	no	no	2026-12-04T15:49:47Z
+E0216	R000614	Chip Roy	@chiproytx	personal	2026-12-03	https://x.com/timburchett/status/2128590565327446460	nvidia	yes	no	2026-12-03T20:41:52Z
+E0217	R000305	Deborah K. Ross	@DeborahRossNC	personal	2026-11-30	https://x.com/DeborahRossNC/status/2127527028274413642	nvidia	no	no	2026-11-30T22:15:45Z
+E0218	O000176	Johnny Olszewski, Jr.	@RepJohnnyO	official	2026-12-03	https://x.com/RepJohnnyO/status/2128566957347950808	nvidia	no	no	2026-12-03T19:08:04Z
+E0219	T000478	Claudia Tenney	@RepTenney	official	2026-12-01	https://x.com/RepTenney/status/2127888961670389819	ai;nvidia;china	no	no	2026-12-01T22:13:57Z
+E0220	H001098	Abraham J. Hamadeh	@AbrahamHamadeh	personal	2026-12-03	https://x.com/shaunmmaguire/status/2128708977290793058	nvidia	yes	no	2026-12-04T04:32:24Z
+E0221	A000379	Mark Alford	@RepMarkAlford	official	2026-12-02	https://x.com/RepMarkAlford/status/2128199684871291362	ai;nvidia;china	no	no	2026-12-02T18:48:39Z
+E0222	H001098	Abraham J. Hamadeh	@RepAbeHamadeh	official	2026-12-04	https://x.com/WhiteHouse/status/2128951618167009738	nvidia	yes	no	2026-12-04T20:36:34Z
+E0223	K000389	Ro Khanna	@RepRoKhanna	official	2026-12-01	https://x.com/RepRoKhanna/status/2127978483376664739	nvidia	no	no	2026-12-02T04:09:41Z
+E0224	M001137	Gregory W. Meeks	@RepGregoryMeeks	official	2026-12-02	https://x.com/cspan/status/2128330986337218937	nvidia;china	yes	no	2026-12-03T03:30:24Z
+E0225	S001188	Marlin A. Stutzman	@RepStutzman	official	2026-12-03	https://x.com/BlakeBurman/status/2128633868370719026	ai;nvidia;china	yes	no	2026-12-03T23:33:56Z
+E0226	B001299	Jim Banks	@SenatorBanks	official	2026-12-03	https://x.com/FoxNews/status/2128544428478308830	nvidia;china	yes	no	2026-12-03T17:38:32Z
+E0227	K000400	Sydney Kamlager-Dove	@RepKamlagerDove	official	2026-12-03	https://x.com/RepKamlagerDove/status/2128580716355105165	ai;nvidia;china	no	no	2026-12-03T20:02:44Z
+E0228	R000614	Chip Roy	@chiproytx	personal	2026-12-04	https://x.com/tmmdaytontexas/status/2128922468995801375	nvidia	yes	no	2026-12-04T18:40:44Z
+E0229	B001318	Becca Balint	@RepBeccaB	official	2026-12-03	https://x.com/RepBeccaB/status/2128607914491253093	nvidia;china	no	no	2026-12-03T21:50:49Z
+E0230	S001184	Tim Scott	@SenatorTimScott	official	2026-12-03	https://x.com/SenatorTimScott/status/2128506111850643525	ai;china	no	no	2026-12-03T15:06:17Z
+E0231	A000382	Angela D. Alsobrooks	@Sen_Alsobrooks	official	2026-12-03	https://x.com/atrupar/status/2128546065217450291	nvidia	yes	no	2026-12-03T17:45:03Z
+E0232	M001217	Jared Moskowitz	@JaredEMoskowitz	personal	2026-12-02	https://x.com/FoxNews/status/2128175370255859823	ai;nvidia;china	yes	no	2026-12-02T17:12:02Z
+E0233	F000466	Brian K. Fitzpatrick	@RepBrianFitz	official	2026-12-03	https://x.com/RepBrianFitz/status/2128642686777266477	nvidia	no	no	2026-12-04T00:08:59Z
+E0234	M000194	Nancy Mace	@RepNancyMace	official	2026-12-01	https://x.com/RepNancyMace/status/2127758725351932187	nvidia;china	yes	yes	2026-12-01T13:36:26Z
+E0235	H001098	Abraham J. Hamadeh	@RepAbeHamadeh	official	2026-11-30	https://x.com/RealAmVoice/status/2127550745092256042	ai;nvidia;china	yes	no	2026-11-30T23:50:00Z
+E0236	H001098	Abraham J. Hamadeh	@RepAbeHamadeh	official	2026-12-02	https://x.com/RepAbeHamadeh/status/2128340951961927990	ai;nvidia;china	no	no	2026-12-03T04:10:00Z
+E0237	F000469	Russ Fulcher	@RepRussFulcher	official	2026-12-04	https://x.com/RepRussFulcher/status/2128895553539023112	nvidia	no	no	2026-12-04T16:53:47Z
+E0238	T000478	Claudia Tenney	@claudiatenney	personal	2026-11-29	https://x.com/RichSementa/status/2127160572261069210	ai;nvidia;china	yes	no	2026-11-29T21:59:35Z
+E0239	W000817	Elizabeth Warren	@ewarren	campaign	2026-12-03	https://x.com/ewarren/status/2128496414741192997	nvidia	no	no	2026-12-03T14:27:45Z
+E0240	H001098	Abraham J. Hamadeh	@RepAbeHamadeh	official	2026-12-04	https://x.com/NEWSMAX/status/2128904696605909347	nvidia	yes	no	2026-12-04T17:30:07Z
+E0241	B001299	Jim Banks	@SenatorBanks	official	2026-12-04	https://x.com/SenatorBanks/status/2128948536322760786	nvidia	no	no	2026-12-04T20:24:19Z
+E0242	K000391	Raja Krishnamoorthi	@CongressmanRaja	official	2026-12-04	https://x.com/CongressmanRaja/status/2128996180184993887	nvidia;china	yes	yes	2026-12-04T23:33:38Z
+E0243	V000134	Beth Van Duyne	@RepBethVanDuyne	official	2026-11-29	https://x.com/RepBethVanDuyne/status/2127123170188517657	ai;nvidia	no	no	2026-11-29T19:30:58Z
+E0244	R000614	Chip Roy	@chiproytx	personal	2026-12-03	https://x.com/AmyMek/status/2128638065644306572	nvidia	yes	no	2026-12-03T23:50:37Z
+E0245	B001299	Jim Banks	@SenatorBanks	official	2026-12-03	https://x.com/SenatorBanks/status/2128593432985694691	ai;nvidia;china	no	no	2026-12-03T20:53:16Z
+E0246	B001299	Jim Banks	@SenatorBanks	official	2026-12-03	https://x.com/matthewstoller/status/2128542966931186129	nvidia;china	yes	no	2026-12-03T17:32:44Z
+E0247	M000312	James P. McGovern	@RepMcGovern	official	2026-12-03	https://x.com/RepMcGovern/status/2128572217831076342	nvidia	no	no	2026-12-03T19:28:58Z
+E0248	K000391	Raja Krishnamoorthi	@CongressmanRaja	official	2026-12-02	https://x.com/CongressmanRaja/status/2128122014867091552	nvidia;china	no	no	2026-12-02T13:40:01Z
+E0249	H001098	Abraham J. Hamadeh	@RepAbeHamadeh	official	2026-12-04	https://x.com/RepAbeHamadeh/status/2128941355896631595	nvidia	no	no	2026-12-04T19:55:47Z
+E0250	C001088	Christopher A. Coons	@ChrisCoons	official	2026-12-03	https://x.com/ChrisCoons/status/2128589199578206413	ai;nvidia;china	no	no	2026-12-03T20:36:27Z
+E0251	T000469	Paul Tonko	@PaulTonko	campaign	2026-12-04	https://x.com/PaulTonko/status/2128890825124020246	ai;nvidia	no	no	2026-12-04T16:35:00Z
+E0252	B001299	Jim Banks	@SenatorBanks	official	2026-12-03	https://x.com/EricLDaugh/status/2128544766975684818	ai;nvidia;china	yes	no	2026-12-03T17:39:53Z
+E0253	L000606	George Latimer	@RepGLatimer	official	2026-12-03	https://x.com/RepGLatimer/status/2128577221052997706	nvidia	no	no	2026-12-03T19:48:51Z
+E0254	K000400	Sydney Kamlager-Dove	@RepKamlagerDove	official	2026-12-01	https://x.com/RepKamlagerDove/status/2127889516014829765	nvidia	no	no	2026-12-01T22:16:09Z
+E0255	H001098	Abraham J. Hamadeh	@RepAbeHamadeh	official	2026-12-04	https://x.com/WhiteHouse/status/2128919469183696978	nvidia	yes	no	2026-12-04T18:28:49Z
+E0256	B001299	Jim Banks	@SenatorBanks	official	2026-12-03	https://x.com/LibbeyDean_/status/2128543728998756793	ai;nvidia;china	yes	no	2026-12-03T17:35:46Z
+E0257	S001211	Greg Stanton	@RepGregStanton	official	2026-11-30	https://x.com/RepGregStanton/status/2127479653929480470	ai;nvidia;china	no	no	2026-11-30T19:07:30Z
+E0258	B001299	Jim Banks	@SenatorBanks	official	2026-12-03	https://x.com/SenatorBanks/status/2128513824286196018	nvidia;china	no	no	2026-12-03T15:36:56Z
+E0259	H001098	Abraham J. Hamadeh	@AbrahamHamadeh	personal	2026-12-04	https://x.com/AbrahamHamadeh/status/2128840652620238987	nvidia	yes	yes	2026-12-04T13:15:38Z
+E0260	H001098	Abraham J. Hamadeh	@AbrahamHamadeh	personal	2026-12-04	https://x.com/stephanie_murr/status/2128866626892386525	nvidia	yes	no	2026-12-04T14:58:50Z
+E0261	M000194	Nancy Mace	@NancyMace	personal	2026-11-27	https://x.com/NancyMace/status/2126348754496205051	nvidia;china	no	no	2026-11-27T16:13:43Z
+E0262	G000598	Robert Garcia	@RepRobertGarcia	official	2026-12-03	https://x.com/RepRobertGarcia/status/2128601486410035467	nvidia	no	no	2026-12-03T21:25:16Z
+E0263	B001318	Becca Balint	@RepBeccaB	official	2026-11-27	https://x.com/RepBeccaB/status/2126380874916905254	nvidia	no	no	2026-11-27T18:21:21Z
+E0264	C001056	John Cornyn	@JohnCornyn	official	2026-12-04	https://x.com/JacquiHeinrich/status/2128981677590581257	ai;china	yes	no	2026-12-04T22:36:01Z
+E0265	B001318	Becca Balint	@BeccaBalintVT	personal	2026-12-03	https://x.com/BeccaBalintVT/status/2128526598953734329	nvidia	no	no	2026-12-03T16:27:41Z
+E0266	M001238	Sarah McBride	@Rep_McBride	official	2026-12-01	https://x.com/Rep_McBride/status/2127937663621620134	nvidia	no	no	2026-12-02T01:27:28Z
+E0267	M001137	Gregory W. Meeks	@RepGregoryMeeks	official	2026-12-02	https://x.com/HouseForeign/status/2128340648797352366	nvidia	yes	no	2026-12-03T04:08:47Z
+E0268	C001056	John Cornyn	@JohnCornyn	official	2026-12-03	https://x.com/BillEvanina/status/2128533997458473414	ai;nvidia;china	yes	no	2026-12-03T16:57:05Z
+E0269	S000148	Charles E. Schumer	@SenSchumer	official	2026-12-03	https://x.com/SenSchumer/status/2128548716114038921	nvidia;china	no	no	2026-12-03T17:55:35Z
+E0270	M001217	Jared Moskowitz	@JaredEMoskowitz	personal	2026-12-03	https://x.com/JaredEMoskowitz/status/2128541852156789070	nvidia	no	no	2026-12-03T17:28:18Z
+E0271	L000593	Mike Levin	@MikeLevin	personal	2026-11-27	https://x.com/MikeLevin/status/2126484948425060374	ai;nvidia;china	no	no	2026-11-28T01:14:54Z
+E0272	C001088	Christopher A. Coons	@ChrisCoons	official	2026-11-30	https://x.com/ChrisCoons/status/2127537067986915536	nvidia	no	no	2026-11-30T22:55:39Z
+E0273	V000128	Chris Van Hollen	@ChrisVanHollen	official	2026-11-30	https://x.com/ChrisVanHollen/status/2127546734914023491	nvidia;china	no	no	2026-11-30T23:34:04Z
+E0274	C001061	Emanuel Cleaver	@repcleaver	official	2026-12-03	https://x.com/repcleaver/status/2128586380636827778	nvidia	no	no	2026-12-03T20:25:15Z
+E0275	F000484	Randy Fine	@RepFine	official	2026-12-01	https://x.com/RepFine/status/2127856131045458354	ai;nvidia;china	no	no	2026-12-01T20:03:29Z
+E0276	F000484	Randy Fine	@RepFine	official	2026-12-02	https://x.com/OANN/status/2128255434440270094	nvidia	yes	no	2026-12-02T22:30:11Z
+E0277	L000601	Greg Landsman	@GregLandsman	personal	2026-12-02	https://x.com/GregLandsman/status/2128237946868511129	nvidia;china	no	no	2026-12-02T21:20:41Z
+E0278	C001056	John Cornyn	@JohnCornyn	official	2026-11-29	https://x.com/JohnCornyn/status/2127101306594849157	ai;nvidia;china	no	no	2026-11-29T18:04:05Z
+E0279	H001058	Bill Huizenga	@RepHuizenga	official	2026-12-02	https://x.com/HouseForeignGOP/status/2128142371770781933	nvidia;china	yes	no	2026-12-02T15:00:55Z
+E0280	K000394	Andy Kim	@SenatorAndyKim	official	2026-12-03	https://x.com/SenateDems/status/2128597512579596297	nvidia	yes	no	2026-12-03T21:09:29Z
+E0281	W000817	Elizabeth Warren	@SenWarren	official	2026-12-03	https://x.com/ABC/status/2128520964837363936	nvidia	yes	no	2026-12-03T16:05:18Z
+E0282	T000478	Claudia Tenney	@RepTenney	official	2026-12-02	https://x.com/RepTenney/status/2128255828079874444	nvidia;china	no	no	2026-12-02T22:31:45Z
+E0283	H001098	Abraham J. Hamadeh	@RepAbeHamadeh	official	2026-12-04	https://x.com/RapidResponse47/status/2128943596665757966	nvidia	yes	no	2026-12-04T20:04:41Z
+E0284	L000601	Greg Landsman	@GregLandsman	personal	2026-11-29	https://x.com/Olivia_Beavers/status/2127048884203438463	nvidia	yes	no	2026-11-29T14:35:47Z
+E0285	B001299	Jim Banks	@SenatorBanks	official	2026-12-04	https://x.com/NewsHour/status/2128909025681047954	nvidia;china	yes	no	2026-12-04T17:47:19Z
+E0286	L000397	Zoe Lofgren	@RepZoeLofgren	official	2026-12-03	https://x.com/sciencedems/status/2128614432100200843	nvidia	yes	no	2026-12-03T22:16:43Z
+E0287	W000805	Mark R. Warner	@MarkWarner	official	2026-11-30	https://x.com/MarkWarner/status/2127450676234248644	nvidia	no	no	2026-11-30T17:12:21Z
+E0288	G000598	Robert Garcia	@RepRobertGarcia	official	2026-12-02	https://x.com/RepRobertGarcia/status/2128284557392674849	nvidia;china	no	no	2026-12-03T00:25:54Z
+E0289	Q000023	Mike Quigley	@RepMikeQuigley	official	2026-12-03	https://x.com/RepMikeQuigley/status/2128530718355812772	nvidia	no	no	2026-12-03T16:44:04Z
+E0290	T000469	Paul Tonko	@PaulTonko	campaign	2026-12-04	https://x.com/PaulTonko/status/2128888308675592611	ai;nvidia;china	no	no	2026-12-04T16:25:00Z
+E0291	R000614	Chip Roy	@chiproytx	personal	2026-12-04	https://x.com/tedcruz/status/2128881471318274404	nvidia	yes	no	2026-12-04T15:57:50Z
+E0292	A000382	Angela D. Alsobrooks	@Sen_Alsobrooks	official	2026-12-03	https://x.com/atrupar/status/2128544567926395351	nvidia	yes	no	2026-12-03T17:39:06Z
+E0293	T000469	Paul Tonko	@PaulTonko	campaign	2026-12-04	https://x.com/PaulTonko/status/2128882478777614776	ai;nvidia	no	no	2026-12-04T16:01:50Z
+E0294	W000805	Mark R. Warner	@MarkWarner	official	2026-12-03	https://x.com/MarkWarner/status/2128557255830208638	nvidia;china	no	no	2026-12-03T18:29:31Z
+E0295	B001288	Cory A. Booker	@CoryBooker	personal	2026-11-29	https://x.com/CoryBooker/status/2127160677844279558	nvidia	no	no	2026-11-29T22:00:00Z
+E0296	A000380	Gabe Amo	@RepGabeAmo	official	2026-12-01	https://x.com/RepGabeAmo/status/2127942470788874560	nvidia	no	no	2026-12-02T01:46:34Z
+E0297	H001047	James A. Himes	@jahimes	official	2026-11-29	https://x.com/JoeKhalilTV/status/2127052643847602624	china	yes	no	2026-11-29T14:50:43Z
+E0298	M001242	Bernie Moreno	@berniemoreno	official	2026-11-27	https://x.com/berniemoreno/status/2126311140607004913	ai;china	no	no	2026-11-27T13:44:15Z
+E0299	H001098	Abraham J. Hamadeh	@RepAbeHamadeh	official	2026-11-30	https://x.com/RepAbeHamadeh/status/2127545712414179590	nvidia	no	no	2026-11-30T23:30:00Z
+E0300	H001098	Abraham J. Hamadeh	@RepAbeHamadeh	official	2026-12-04	https://x.com/RapidResponse47/status/2128945104492933583	nvidia	yes	no	2026-12-04T20:10:41Z
+E0301	K000389	Ro Khanna	@RoKhanna	personal	2026-12-03	https://x.com/RoKhanna/status/2128614328840700040	ai;nvidia;china	no	no	2026-12-03T22:16:18Z
+E0302	K000389	Ro Khanna	@RoKhanna	personal	2026-12-01	https://x.com/joshrogin/status/2127946049255842160	nvidia	yes	no	2026-12-02T02:00:48Z
+E0303	A000148	Jake Auchincloss	@RepAuchincloss	official	2026-12-02	https://x.com/atrupar/status/2128147712612643076	nvidia	yes	no	2026-12-02T15:22:08Z
+E0304	C001056	John Cornyn	@JohnCornyn	official	2026-12-03	https://x.com/mikepompeo/status/2128633059884896406	nvidia;china	yes	no	2026-12-03T23:30:44Z
+E0305	C001088	Christopher A. Coons	@ChrisCoons	official	2026-12-02	https://x.com/ChrisCoons/status/2128209831618335116	nvidia;china	no	no	2026-12-02T19:28:58Z
+E0306	M001137	Gregory W. Meeks	@RepGregoryMeeks	official	2026-12-02	https://x.com/cspan/status/2128187403957395906	nvidia	yes	no	2026-12-02T17:59:51Z
+E0307	W000817	Elizabeth Warren	@SenWarren	official	2026-12-03	https://x.com/SenWarren/status/2128511336342810883	nvidia	no	no	2026-12-03T15:27:03Z
+E0308	I000058	Glenn Ivey	@RepGlennIvey	official	2026-12-02	https://x.com/RepGlennIvey/status/2128313464154108260	nvidia	no	no	2026-12-03T02:20:46Z
+E0309	K000389	Ro Khanna	@RoKhanna	personal	2026-12-01	https://x.com/Acyn/status/2127949752105099469	nvidia	yes	no	2026-12-02T02:15:30Z
+E0310	M001194	John R. Moolenaar	@RepMoolenaar	official	2026-12-02	https://x.com/SquawkCNBC/status/2128132446105264392	nvidia	yes	no	2026-12-02T14:21:28Z
+E0311	V000131	Marc A. Veasey	@MarcVeasey	personal	2026-12-01	https://x.com/SiegelScribe/status/2127738261955289394	nvidia	yes	no	2026-12-01T12:15:07Z
+E0312	K000400	Sydney Kamlager-Dove	@RepKamlagerDove	official	2026-12-03	https://x.com/RepKamlagerDove/status/2128637785422582103	nvidia	no	no	2026-12-03T23:49:30Z
+E0313	H001098	Abraham J. Hamadeh	@RepAbeHamadeh	official	2026-12-03	https://x.com/WhiteHouse/status/2128531843163316535	nvidia	yes	no	2026-12-03T16:48:32Z
+E0314	P000605	Scott Perry	@RepScottPerry	official	2026-12-01	https://x.com/tperkins/status/2127890974089085193	nvidia	yes	no	2026-12-01T22:21:57Z
+E0315	M000194	Nancy Mace	@NancyMace	personal	2026-12-01	https://x.com/NancyMace/status/2127758942218686966	nvidia	no	no	2026-12-01T13:37:18Z
+E0316	C001088	Christopher A. Coons	@ChrisCoons	official	2026-11-30	https://x.com/ChrisCoons/status/2127446743075717386	ai;nvidia;china	no	no	2026-11-30T16:56:44Z
+E0317	B001299	Jim Banks	@SenatorBanks	official	2026-12-04	https://x.com/nedryun/status/2128863142885376333	nvidia;china	yes	no	2026-12-04T14:45:00Z
+E0318	K000389	Ro Khanna	@RoKhanna	personal	2026-11-29	https://x.com/MeetThePress/status/2127073888982978708	nvidia	yes	no	2026-11-29T16:15:08Z
+E0319	L000593	Mike Levin	@MikeLevin	personal	2026-11-27	https://x.com/MikeLevin/status/2126370726697402836	nvidia	no	no	2026-11-27T17:41:01Z
+E0320	G000598	Robert Garcia	@RepRobertGarcia	official	2026-12-03	https://x.com/RepRobertGarcia/status/2128528182282223985	nvidia	no	no	2026-12-03T16:33:59Z
+E0321	V000135	Derrick Van Orden	@derrickvanorden	personal	2026-12-03	https://x.com/derrickvanorden/status/2128550411359662330	ai;nvidia;china	no	no	2026-12-03T18:02:19Z
+E0322	S001218	Melanie A. Stansbury	@Rep_Stansbury	official	2026-12-03	https://x.com/Rep_Stansbury/status/2128513838249099549	nvidia	no	no	2026-12-03T15:36:59Z
+E0323	O000176	Johnny Olszewski, Jr.	@RepJohnnyO	official	2026-12-01	https://x.com/Reporterroblang/status/2127947861035987300	nvidia;china	yes	no	2026-12-02T02:08:00Z
+E0324	M001194	John R. Moolenaar	@RepMoolenaar	official	2026-12-01	https://x.com/ChinaSelect/status/2127960591616946429	nvidia;china	yes	no	2026-12-02T02:58:35Z
+E0325	S001211	Greg Stanton	@RepGregStanton	official	2026-12-02	https://x.com/RepGregStanton/status/2128198105820430663	nvidia	no	no	2026-12-02T18:42:23Z
+E0326	R000614	Chip Roy	@chiproytx	personal	2026-12-03	https://x.com/jimpfaff/status/2128479282980676069	nvidia	yes	no	2026-12-03T13:19:40Z
+E0327	B001299	Jim Banks	@SenatorBanks	official	2026-12-04	https://x.com/SenatorBanks/status/2128943738462310422	ai;nvidia;china	no	no	2026-12-04T20:05:15Z
+E0328	C001056	John Cornyn	@JohnCornyn	official	2026-12-01	https://x.com/KareemRifai/status/2127755920545296544	ai;nvidia;china	yes	no	2026-12-01T13:25:17Z
+E0329	L000593	Mike Levin	@MikeLevin	personal	2026-12-01	https://x.com/MikeLevin/status/2127744563292852640	ai;nvidia;china	no	no	2026-12-01T12:40:10Z
+E0330	H001098	Abraham J. Hamadeh	@RepAbeHamadeh	official	2026-12-03	https://x.com/RepAbeHamadeh/status/2128549837884862746	nvidia	no	no	2026-12-03T18:00:02Z
+E0331	W000790	Raphael G. Warnock	@ReverendWarnock	personal	2026-12-03	https://x.com/TeamWarnock/status/2128552452831969442	nvidia	yes	no	2026-12-03T18:10:26Z
+E0332	M001194	John R. Moolenaar	@RepMoolenaar	official	2026-12-04	https://x.com/ChinaSelect/status/2129004071717941674	nvidia;china	yes	no	2026-12-05T00:05:00Z
+E0333	W000805	Mark R. Warner	@MarkWarner	official	2026-12-04	https://x.com/MarkWarner/status/2128942473439539641	nvidia	no	no	2026-12-04T20:00:14Z
+E0334	H001058	Bill Huizenga	@RepHuizenga	official	2026-11-30	https://x.com/CNBC/status/2127432398333722785	ai;nvidia;china	yes	no	2026-11-30T15:59:44Z
+E0335	W000790	Raphael G. Warnock	@SenatorWarnock	official	2026-12-03	https://x.com/SenatorWarnock/status/2128547865589153892	nvidia	no	no	2026-12-03T17:52:12Z
+E0336	M001157	Michael T. McCaul	@RepMcCaul	official	2026-11-29	https://x.com/ThisWeekABC/status/2127057004447539672	nvidia	yes	no	2026-11-29T15:08:03Z
+E0337	B001318	Becca Balint	@BeccaBalintVT	personal	2026-11-30	https://x.com/BeccaBalintVT/status/2127425374510346284	nvidia	no	no	2026-11-30T15:31:49Z
+E0338	P000605	Scott Perry	@RepScottPerry	official	2026-12-02	https://x.com/larry_kudlow/status/2128151077015171411	nvidia;china	yes	no	2026-12-02T15:35:30Z
+E0339	B001299	Jim Banks	@SenatorBanks	official	2026-12-03	https://x.com/SenatorBanks/status/2128638390589612359	ai;nvidia;china	no	no	2026-12-03T23:51:55Z
+E0340	B001292	Donald S. Beyer, Jr.	@RepDonBeyer	official	2026-12-02	https://x.com/RepDonBeyer/status/2128231538743448047	ai;nvidia	no	no	2026-12-02T20:55:14Z
+E0341	H001102	Mark Harris	@RepMarkHarrisNC	official	2026-12-02	https://x.com/RepMarkHarrisNC/status/2128144859332538535	ai;nvidia	no	no	2026-12-02T15:10:48Z
+E0342	C001068	Steve Cohen	@RepCohen	official	2026-11-27	https://x.com/RepCohen/status/2126334202446786833	nvidia;china	no	no	2026-11-27T15:15:53Z
+E0343	P000607	Mark Pocan	@MarkPocan	campaign	2026-12-04	https://x.com/MarkPocan/status/2129013446922674440	nvidia	no	no	2026-12-05T00:42:15Z
+E0344	G000574	Ruben Gallego	@RubenGallego	personal	2026-12-03	https://x.com/RubenGallego/status/2128610756866265405	nvidia	no	no	2026-12-03T22:02:06Z
+E0345	W000795	Joe Wilson	@RepJoeWilson	official	2026-12-04	https://x.com/USChamber/status/2128868562487943267	nvidia;china	yes	no	2026-12-04T15:06:32Z
+E0346	T000469	Paul Tonko	@PaulTonko	campaign	2026-12-04	https://x.com/PaulTonko/status/2128887050174615887	nvidia	no	no	2026-12-04T16:20:00Z
+E0347	B001313	Shontel M. Brown	@RepShontelBrown	official	2026-12-02	https://x.com/RepShontelBrown/status/2128252088769515849	ai;nvidia	no	no	2026-12-02T22:16:53Z
+E0348	M001238	Sarah McBride	@Rep_McBride	official	2026-12-01	https://x.com/Rep_McBride/status/2127896860115259588	nvidia	no	no	2026-12-01T22:45:20Z
+E0349	R000614	Chip Roy	@chiproytx	personal	2026-11-30	https://x.com/MarcoHunter1776/status/2127576121977995625	nvidia	yes	no	2026-12-01T01:30:50Z
+E0350	P000608	Scott H. Peters	@RepScottPeters	official	2026-12-04	https://x.com/RepScottPeters/status/2128990803389497532	nvidia	no	no	2026-12-04T23:12:16Z
+E0351	S001224	Keith Self	@RepKeithSelf	official	2026-12-03	https://x.com/RepKeithSelf/status/2128577577019130279	nvidia	no	no	2026-12-03T19:50:16Z
+E0352	R000614	Chip Roy	@chiproytx	personal	2026-11-30	https://x.com/LaurieFLPatriot/status/2127458882822005041	nvidia	yes	no	2026-11-30T17:44:58Z
+E0353	H000273	John W. Hickenlooper	@SenatorHick	official	2026-12-04	https://x.com/SenatorHick/status/2128929794029125983	nvidia;china	no	no	2026-12-04T19:09:51Z
+E0354	C001088	Christopher A. Coons	@ChrisCoons	official	2026-12-03	https://x.com/ChrisCoons/status/2128532232469991865	ai;nvidia;china	no	no	2026-12-03T16:50:05Z
+E0355	B001299	Jim Banks	@SenatorBanks	official	2026-12-03	https://x.com/CurtisHouck/status/2128554632188195284	nvidia;china	yes	no	2026-12-03T18:19:05Z
+E0356	H001085	Chrissy Houlahan	@RepHoulahan	official	2026-12-04	https://x.com/RepHoulahan/status/2128883112297849320	nvidia	no	no	2026-12-04T16:04:21Z
+E0357	W000817	Elizabeth Warren	@SenWarren	official	2026-12-03	https://x.com/SenWarren/status/2128531703618551896	china	no	no	2026-12-03T16:47:59Z
+E0358	K000394	Andy Kim	@SenatorAndyKim	official	2026-12-03	https://x.com/SenatorAndyKim/status/2128688110011609197	nvidia	no	no	2026-12-04T03:09:29Z
+E0359	K000389	Ro Khanna	@RoKhanna	personal	2026-12-01	https://x.com/BulwarkClips/status/2127945767314768238	nvidia	yes	no	2026-12-02T01:59:40Z
+E0360	H001098	Abraham J. Hamadeh	@AbrahamHamadeh	personal	2026-12-01	https://x.com/JustTheNews/status/2127922746558431269	nvidia;china	yes	no	2026-12-02T00:28:12Z
+E0361	A000382	Angela D. Alsobrooks	@Sen_Alsobrooks	official	2026-12-03	https://x.com/Sen_Alsobrooks/status/2128524225870754060	nvidia;china	no	no	2026-12-03T16:18:16Z
+E0362	H000273	John W. Hickenlooper	@SenatorHick	official	2026-12-02	https://x.com/SenatorHick/status/2128133397142749638	ai;nvidia	no	no	2026-12-02T14:25:15Z
+E0363	R000614	Chip Roy	@chiproytx	personal	2026-12-04	https://x.com/sylvanrodriguez/status/2128906356300320985	nvidia	yes	no	2026-12-04T17:36:43Z
+E0364	C001121	Jason Crow	@RepJasonCrow	official	2026-12-04	https://x.com/RepJasonCrow/status/2128898539031757154	nvidia	no	no	2026-12-04T17:05:39Z
+E0365	H001098	Abraham J. Hamadeh	@AbrahamHamadeh	personal	2026-12-04	https://x.com/AbeWarRoom/status/2128945900152295917	nvidia	yes	no	2026-12-04T20:13:51Z
+E0366	L000570	Ben Ray Luján	@SenatorLujan	official	2026-12-04	https://x.com/SenatorLujan/status/2128934365539324094	nvidia	no	no	2026-12-04T19:28:01Z
+E0367	M001157	Michael T. McCaul	@RepMcCaul	official	2026-12-01	https://x.com/TheStoryFNC/status/2127862373465588099	ai;china	yes	no	2026-12-01T20:28:18Z
+E0368	M001194	John R. Moolenaar	@RepMoolenaar	official	2026-12-02	https://x.com/ChinaSelect/status/2128306029331185862	ai;nvidia	yes	no	2026-12-03T01:51:14Z
+E0369	S000148	Charles E. Schumer	@SenSchumer	official	2026-12-03	https://x.com/SenSchumer/status/2128593481039761510	nvidia	no	no	2026-12-03T20:53:27Z
+E0370	L000593	Mike Levin	@MikeLevin	personal	2026-12-04	https://x.com/MikeLevin/status/2128838566318842360	nvidia	no	no	2026-12-04T13:07:20Z
+E0371	S001184	Tim Scott	@SenatorTimScott	official	2026-12-04	https://x.com/SenatorTimScott/status/2128937915162009800	nvidia;china	no	no	2026-12-04T19:42:07Z
+E0372	L000601	Greg Landsman	@GregLandsman	personal	2026-12-03	https://x.com/GregLandsman/status/2128548899279298858	nvidia	no	no	2026-12-03T17:56:18Z
+E0373	M001143	Betty McCollum	@BettyMcCollum04	official	2026-11-30	https://x.com/BettyMcCollum04/status/2127481589630386663	ai;nvidia;china	no	no	2026-11-30T19:15:12Z
+E0374	B001296	Brendan F. Boyle	@CongBoyle	official	2026-11-30	https://x.com/CongBoyle/status/2127531358494826787	ai;nvidia	no	no	2026-11-30T22:32:58Z
+E0375	B001230	Tammy Baldwin	@SenatorBaldwin	official	2026-12-01	https://x.com/SenatorBaldwin/status/2127828488048848925	nvidia	no	no	2026-12-01T18:13:39Z
+E0376	H001098	Abraham J. Hamadeh	@RepAbeHamadeh	official	2026-11-29	https://x.com/RepAbeHamadeh/status/2127147260488335552	nvidia	no	no	2026-11-29T21:06:42Z
+E0377	M001194	John R. Moolenaar	@RepMoolenaar	official	2026-12-04	https://x.com/ChinaSelect/status/2129005329677439458	nvidia	yes	no	2026-12-05T00:10:00Z
+E0378	K000389	Ro Khanna	@RoKhanna	personal	2026-12-03	https://x.com/jonfavs/status/2128544111989035289	nvidia	yes	no	2026-12-03T17:37:17Z
+E0379	C001056	John Cornyn	@JohnCornyn	official	2026-12-02	https://x.com/C_C_Krebs/status/2128262749243204093	ai;nvidia;china	yes	no	2026-12-02T22:59:15Z
+E0380	C001091	Joaquin Castro	@JoaquinCastrotx	official	2026-11-29	https://x.com/JoaquinCastrotx/status/2127114922974761234	nvidia	yes	yes	2026-11-29T18:58:12Z
+E0381	S001211	Greg Stanton	@RepGregStanton	official	2026-11-29	https://x.com/RepGregStanton/status/2127222229843026065	ai;nvidia;china	no	no	2026-11-30T02:04:36Z
+E0382	K000389	Ro Khanna	@RoKhanna	personal	2026-12-01	https://x.com/Acyn/status/2127949395010462090	nvidia	yes	no	2026-12-02T02:14:05Z
+E0383	L000601	Greg Landsman	@GregLandsman	personal	2026-12-03	https://x.com/Acyn/status/2128527304162947282	ai;nvidia;china	yes	no	2026-12-03T16:30:30Z
+E0384	B001299	Jim Banks	@SenatorBanks	official	2026-12-03	https://x.com/kaitlancollins/status/2128547251634962559	nvidia	yes	no	2026-12-03T17:49:45Z
+E0385	G000574	Ruben Gallego	@RubenGallego	personal	2026-12-03	https://x.com/SenRubenGallego/status/2128653987092267255	nvidia	yes	yes	2026-12-04T00:53:53Z
+E0386	G000555	Kirsten E. Gillibrand	@gillibrandny	official	2026-12-03	https://x.com/gillibrandny/status/2128607328471502994	nvidia	no	no	2026-12-03T21:48:29Z
+E0387	M001199	Brian J. Mast	@RepBrianMast	official	2026-12-04	https://x.com/JenningsShow/status/2128930616636776667	nvidia;china	yes	no	2026-12-04T19:13:07Z
+E0388	W000805	Mark R. Warner	@MarkWarner	official	2026-12-03	https://x.com/MarkWarner/status/2128604904935842166	nvidia	no	no	2026-12-03T21:38:51Z
+E0389	L000593	Mike Levin	@MikeLevin	personal	2026-12-03	https://x.com/MikeLevin/status/2128664553697230950	nvidia	yes	yes	2026-12-04T01:35:52Z
+E0390	C001056	John Cornyn	@JohnCornyn	official	2026-12-04	https://x.com/JenGriffinFNC/status/2128932785624867156	ai;nvidia;china	yes	no	2026-12-04T19:21:44Z
+E0391	C001056	John Cornyn	@JohnCornyn	official	2026-12-04	https://x.com/JohnCornyn/status/2128892166684737896	nvidia;china	no	no	2026-12-04T16:40:20Z
+E0392	S000148	Charles E. Schumer	@SenSchumer	official	2026-12-03	https://x.com/SenSchumer/status/2128545175366512957	nvidia;china	no	no	2026-12-03T17:41:30Z
+E0393	B001318	Becca Balint	@RepBeccaB	official	2026-11-27	https://x.com/RepBeccaB/status/2126380854083821939	china	no	no	2026-11-27T18:21:16Z
+E0394	F000454	Bill Foster	@RepBillFoster	official	2026-12-03	https://x.com/RepBillFoster/status/2128576012862513483	ai;nvidia;china	no	no	2026-12-03T19:44:03Z
+E0395	T000468	Dina Titus	@repdinatitus	official	2026-12-03	https://x.com/repdinatitus/status/2128601614500184201	nvidia	no	no	2026-12-03T21:25:47Z
+E0396	F000246	Pat Fallon	@RepPatFallon	official	2026-12-04	https://x.com/RepPatFallon/status/2128919902526542190	ai;china	no	no	2026-12-04T18:30:32Z
+E0397	W000817	Elizabeth Warren	@SenWarren	official	2026-12-03	https://x.com/Acyn/status/2128514006197719080	nvidia;china	yes	no	2026-12-03T15:37:39Z
+E0398	S000148	Charles E. Schumer	@SenSchumer	official	2026-12-03	https://x.com/SenSchumer/status/2128538488341417989	nvidia;china	no	no	2026-12-03T17:14:56Z
+E0399	M001224	Nathaniel Moran	@RepNateMoran	official	2026-11-30	https://x.com/RepNateMoran/status/2127435255183217146	ai;nvidia;china	no	no	2026-11-30T16:11:05Z
+E0400	M001137	Gregory W. Meeks	@RepGregoryMeeks	official	2026-12-02	https://x.com/RepGregoryMeeks/status/2128327869218603029	nvidia	no	no	2026-12-03T03:18:01Z
+E0401	G000574	Ruben Gallego	@RubenGallego	personal	2026-12-03	https://x.com/RubenGallego/status/2128655686339084306	nvidia	no	no	2026-12-04T01:00:38Z
+E0402	L000601	Greg Landsman	@GregLandsman	personal	2026-12-03	https://x.com/GregLandsman/status/2128548173832421752	nvidia	no	no	2026-12-03T17:53:25Z
+E0403	B001326	Janelle S. Bynum	@RepBynum	official	2026-12-03	https://x.com/RepBynum/status/2128634627376009495	nvidia	no	no	2026-12-03T23:36:57Z
+E0404	F000484	Randy Fine	@RepFine	official	2026-12-01	https://x.com/RepFine/status/2127816756299169916	nvidia	no	no	2026-12-01T17:27:02Z
+E0405	G000583	Josh Gottheimer	@RepJoshG	official	2026-12-03	https://x.com/RepJoshG/status/2128580029156053130	nvidia;china	no	no	2026-12-03T20:00:00Z
+E0406	G000574	Ruben Gallego	@RubenGallego	personal	2026-12-03	https://x.com/HQNewsNow/status/2128552070139506756	nvidia;china	yes	no	2026-12-03T18:08:54Z
+E0407	M001218	Richard McCormick	@RepMcCormick	official	2026-12-02	https://x.com/RepMcCormick/status/2128240983678632336	ai;china	no	no	2026-12-02T21:32:45Z
+E0408	C001056	John Cornyn	@JohnCornyn	official	2026-12-04	https://x.com/JohnCornyn/status/2128888730991911333	nvidia	no	no	2026-12-04T16:26:40Z
+E0409	C001088	Christopher A. Coons	@ChrisCoons	official	2026-12-02	https://x.com/atrupar/status/2128143696742777106	ai;nvidia;china	yes	no	2026-12-02T15:06:10Z
+E0410	T000482	Lori Trahan	@RepLoriTrahan	official	2026-12-01	https://x.com/RepLoriTrahan/status/2127800732854456494	ai;nvidia	no	no	2026-12-01T16:23:21Z
+E0411	M001242	Bernie Moreno	@berniemoreno	official	2026-11-29	https://x.com/berniemoreno/status/2127098190977454275	nvidia	no	no	2026-11-29T17:51:42Z
+E0412	B001299	Jim Banks	@SenatorBanks	official	2026-11-30	https://x.com/RogerZakheim/status/2127449143966842936	ai;nvidia;china	yes	no	2026-11-30T17:06:16Z
+E0413	G000583	Josh Gottheimer	@RepJoshG	official	2026-12-02	https://x.com/RepJoshG/status/2128255692998057990	ai;nvidia;china	no	no	2026-12-02T22:31:12Z
+E0414	M001160	Gwen Moore	@RepGwenMoore	official	2026-12-01	https://x.com/RepGwenMoore/status/2127934305200677239	nvidia	no	no	2026-12-02T01:14:08Z
+E0415	H000273	John W. Hickenlooper	@SenatorHick	official	2026-12-04	https://x.com/SenatorHick/status/2128929798303162630	ai;nvidia;china	no	no	2026-12-04T19:09:52Z
+E0416	V000128	Chris Van Hollen	@ChrisVanHollen	official	2026-12-02	https://x.com/ChrisVanHollen/status/2128249076600705496	ai;nvidia	no	no	2026-12-02T22:04:55Z
+E0417	S001184	Tim Scott	@SenatorTimScott	official	2026-12-03	https://x.com/SenatorTimScott/status/2128507742897779140	nvidia;china	no	no	2026-12-03T15:12:46Z
+E0418	G000599	Daniel S. Goldman	@danielsgoldman	personal	2026-12-02	https://x.com/lrozen/status/2128342554228011231	nvidia;china	yes	no	2026-12-03T04:16:22Z
+E0419	W000817	Elizabeth Warren	@SenWarren	official	2026-12-03	https://x.com/SenWarren/status/2128518891148390528	nvidia	no	no	2026-12-03T15:57:04Z
+E0420	H000273	John W. Hickenlooper	@SenatorHick	official	2026-12-03	https://x.com/SenatorHick/status/2128495589583430040	ai;nvidia;china	no	no	2026-12-03T14:24:28Z
+E0421	L000593	Mike Levin	@MikeLevin	personal	2026-11-28	https://x.com/MikeLevin/status/2126882027555168421	ai;nvidia;china	no	no	2026-11-29T03:32:45Z
+E0422	V000138	Eugene Simon Vindman	@RepVindman	official	2026-12-03	https://x.com/RepVindman/status/2128567987963867272	ai;nvidia;china	no	no	2026-12-03T19:12:09Z
+E0423	H001098	Abraham J. Hamadeh	@RepAbeHamadeh	official	2026-11-30	https://x.com/JustTheNews/status/2127544601334714499	nvidia;china	yes	no	2026-11-30T23:25:35Z
+E0424	C001056	John Cornyn	@JohnCornyn	official	2026-12-02	https://x.com/JohnCornyn/status/2128085140760920456	nvidia	no	no	2026-12-02T11:13:30Z
+E0425	W000795	Joe Wilson	@RepJoeWilson	official	2026-12-03	https://x.com/RepJoeWilson/status/2128680573409579355	nvidia;china	no	no	2026-12-04T02:39:32Z
+E0426	W000797	Debbie Wasserman Schultz	@DWStweets	personal	2026-12-03	https://x.com/DWStweets/status/2128611896714580421	ai;nvidia;china	no	no	2026-12-03T22:06:38Z
+E0427	B001298	Don Bacon	@RepDonBacon	official	2026-11-30	https://x.com/RepDonBacon/status/2127391837111341312	ai;nvidia;china	no	no	2026-11-30T13:18:33Z
+E0428	F000484	Randy Fine	@RepFine	official	2026-12-03	https://x.com/RepFine/status/2128670303488278944	nvidia;china	no	no	2026-12-04T01:58:43Z
+E0429	K000394	Andy Kim	@SenatorAndyKim	official	2026-12-03	https://x.com/SenatorAndyKim/status/2128634039036694825	nvidia	no	no	2026-12-03T23:34:37Z
+E0430	K000394	Andy Kim	@SenatorAndyKim	official	2026-12-03	https://x.com/SenatorAndyKim/status/2128570616878113170	nvidia;china	no	no	2026-12-03T19:22:36Z
+E0431	V000136	Gabe Vasquez	@RepGabeVasquez	official	2026-12-04	https://x.com/RepGabeVasquez/status/2128982572558675968	nvidia	no	no	2026-12-04T22:39:34Z
+E0432	G000574	Ruben Gallego	@RubenGallego	personal	2026-12-03	https://x.com/SenRubenGallego/status/2128550941607555388	nvidia;china	yes	yes	2026-12-03T18:04:25Z
+E0433	C001091	Joaquin Castro	@JoaquinCastrotx	official	2026-11-30	https://x.com/lrozen/status/2127471691605667890	nvidia;china	yes	no	2026-11-30T18:35:52Z
+E0434	B001319	Katie Boyd Britt	@KatieBrittforAL	campaign	2026-12-01	https://x.com/1819News/status/2127796112840880215	nvidia;china	yes	no	2026-12-01T16:05:00Z
+E0435	W000817	Elizabeth Warren	@SenWarren	official	2026-12-03	https://x.com/SenWarren/status/2128576788565541138	nvidia;china	no	no	2026-12-03T19:47:08Z
+E0436	K000391	Raja Krishnamoorthi	@CongressmanRaja	official	2026-12-03	https://x.com/CongressmanRaja/status/2128522151237984447	nvidia;china	no	no	2026-12-03T16:10:01Z
+E0437	H001098	Abraham J. Hamadeh	@RepAbeHamadeh	official	2026-12-02	https://x.com/RepAbeHamadeh/status/2128356051426619525	nvidia	no	no	2026-12-03T05:10:00Z
+E0438	H001098	Abraham J. Hamadeh	@RepAbeHamadeh	official	2026-12-04	https://x.com/RapidResponse47/status/2128947895688643029	nvidia	yes	no	2026-12-04T20:21:46Z
+E0439	K000391	Raja Krishnamoorthi	@CongressmanRaja	official	2026-12-03	https://x.com/CongressmanRaja/status/2128616836522754540	nvidia;china	yes	yes	2026-12-03T22:26:16Z
+E0440	C001056	John Cornyn	@JohnCornyn	official	2026-11-28	https://x.com/RushDoshi/status/2126677341606658111	ai;nvidia;china	yes	no	2026-11-28T13:59:24Z
+E0441	C001088	Christopher A. Coons	@ChrisCoons	official	2026-11-28	https://x.com/ChrisCoons/status/2126737789048037615	nvidia	no	no	2026-11-28T17:59:36Z
+E0442	M001206	Joseph D. Morelle	@RepJoeMorelle	official	2026-12-03	https://x.com/RepJoeMorelle/status/2128611327585251609	nvidia	no	no	2026-12-03T22:04:22Z
+E0443	W000830	George Whitesides	@gtwhitesides	personal	2026-12-03	https://x.com/JimVandeHei/status/2128498610547609748	nvidia;china	yes	no	2026-12-03T14:36:29Z
+E0444	K000391	Raja Krishnamoorthi	@CongressmanRaja	official	2026-12-04	https://x.com/CongressmanRaja/status/2128882038375653806	nvidia	no	no	2026-12-04T16:00:05Z
+E0445	G000583	Josh Gottheimer	@RepJoshG	official	2026-11-27	https://x.com/RepJoshG/status/2126405701559881735	ai;nvidia;china	no	no	2026-11-27T20:00:00Z

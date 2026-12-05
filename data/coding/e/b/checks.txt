@@ -1,0 +1,11 @@
+PASS | PID coverage | 445 rows, 445 unique, 0 missing, 0 duplicated, 0 unexpected
+PASS | File order | first codes in reverse input order
+PASS | Allowed values and basis length, first codes | 445 rows
+PASS | NA rule, first codes | columns 3–9 are na for about=no and populated for about=yes
+PASS | Stance and intensity, first codes | no inconsistent values
+PASS | Allowed values and basis length, recode | 40 rows
+PASS | NA rule, recode | columns 3–9 are na for about=no and populated for about=yes
+PASS | Stance and intensity, recode | no inconsistent values
+PASS | Exact basis excerpts | 337/337 (100.00%); exceptions: none
+PASS | Recode coverage | 40 posts in reverse input order
+PASS | Validation controls | detected synthetic PID, value, na, basis, and stance/intensity errors

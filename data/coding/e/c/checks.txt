@@ -1,0 +1,9 @@
+PASS | pid coverage | 445 coded, 445 input, 445 distinct input, missing: none, extra: none, duplicate: none
+PASS | column count | 11 per row; exceptions: none
+PASS | allowed values | exceptions: none
+PASS | about=no fields 3–9 | 105 rows; exceptions: none
+PASS | about=yes exact basis | 340/340 (100.00%); exceptions: none
+PASS | basis present and at most 20 words for about=yes | exceptions: none
+PASS | intensity agrees with stance_hn | exceptions: none
+PASS | recode coverage and values | 40 rows for input positions 203–242
+PASS | validation controls | injected missing PID, duplicate PID, invalid values, inconsistent intensity and missing basis were detected

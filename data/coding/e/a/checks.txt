@@ -1,0 +1,9 @@
+PASS | PID coverage | 445 rows, 445 distinct PIDs, 445 distinct input PIDs; missing 0 []; duplicate 0 []; extra 0 []
+PASS | Input order | 445 rows checked
+PASS | Allowed values | 0 invalid values []
+PASS | Columns 3–9 on about=no | 108 rows checked; 0 exceptions []
+PASS | Exact basis on about=yes | 337/337 (100.00%); exceptions []
+PASS | Basis length | 0 exceptions []
+PASS | Stance and intensity | 337 rows checked; 0 exceptions []
+PASS | Recode | 40 rows; checked order, values, stance and basis
+PASS | Output readback | 445 rows match the saved first-pass codes

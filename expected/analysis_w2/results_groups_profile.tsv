@@ -1,0 +1,381 @@
+window	variant	basis	anthropic_field	nvidia_field	group	members	dimension	category	value	count	share	known_members	rank
+w2	full recorded window	matched_replay_since_2025	anthropic_employee_replay_since_2025	nvidia_employee_since_2025	neither	255	posting	median_all_posts	7				
+w2	full recorded window	matched_replay_since_2025	anthropic_employee_replay_since_2025	nvidia_employee_since_2025	neither	255	posting	mean_all_posts	13.56470588				
+w2	full recorded window	matched_replay_since_2025	anthropic_employee_replay_since_2025	nvidia_employee_since_2025	neither	255	dollars	median_anthropic_employee_dollars	0				
+w2	full recorded window	matched_replay_since_2025	anthropic_employee_replay_since_2025	nvidia_employee_since_2025	neither	255	dollars	median_nvidia_employee_dollars	0				
+w2	full recorded window	matched_replay_since_2025	anthropic_employee_replay_since_2025	nvidia_employee_since_2025	neither	255	party	D		87	0.3411764706		
+w2	full recorded window	matched_replay_since_2025	anthropic_employee_replay_since_2025	nvidia_employee_since_2025	neither	255	party	R		168	0.6588235294		
+w2	full recorded window	matched_replay_since_2025	anthropic_employee_replay_since_2025	nvidia_employee_since_2025	neither	255	party	I		0	0		
+w2	full recorded window	matched_replay_since_2025	anthropic_employee_replay_since_2025	nvidia_employee_since_2025	neither	255	chamber	House		231	0.9058823529		
+w2	full recorded window	matched_replay_since_2025	anthropic_employee_replay_since_2025	nvidia_employee_since_2025	neither	255	chamber	Senate		24	0.09411764706		
+w2	full recorded window	matched_replay_since_2025	anthropic_employee_replay_since_2025	nvidia_employee_since_2025	neither	255	committee	any_of_four		47	0.1843137255		
+w2	full recorded window	matched_replay_since_2025	anthropic_employee_replay_since_2025	nvidia_employee_since_2025	neither	255	committee	house_china		8	0.03137254902	255	
+w2	full recorded window	matched_replay_since_2025	anthropic_employee_replay_since_2025	nvidia_employee_since_2025	neither	255	committee	senate_banking		4	0.01568627451	255	
+w2	full recorded window	matched_replay_since_2025	anthropic_employee_replay_since_2025	nvidia_employee_since_2025	neither	255	committee	house_foreign_affairs		27	0.1058823529	255	
+w2	full recorded window	matched_replay_since_2025	anthropic_employee_replay_since_2025	nvidia_employee_since_2025	neither	255	committee	house_intelligence		11	0.0431372549	255	
+w2	full recorded window	matched_replay_since_2025	anthropic_employee_replay_since_2025	nvidia_employee_since_2025	neither	255	committee	committee_leader		1	0.003921568627	255	
+w2	full recorded window	matched_replay_since_2025	anthropic_employee_replay_since_2025	nvidia_employee_since_2025	neither	255	committee	committee_full_leader		0	0	255	
+w2	full recorded window	matched_replay_since_2025	anthropic_employee_replay_since_2025	nvidia_employee_since_2025	neither	255	state	CA		22	0.0862745098		1
+w2	full recorded window	matched_replay_since_2025	anthropic_employee_replay_since_2025	nvidia_employee_since_2025	neither	255	state	TX		21	0.08235294118		2
+w2	full recorded window	matched_replay_since_2025	anthropic_employee_replay_since_2025	nvidia_employee_since_2025	neither	255	state	FL		16	0.06274509804		3
+w2	full recorded window	matched_replay_since_2025	anthropic_employee_replay_since_2025	nvidia_employee_since_2025	anthropic_only	114	posting	median_all_posts	11				
+w2	full recorded window	matched_replay_since_2025	anthropic_employee_replay_since_2025	nvidia_employee_since_2025	anthropic_only	114	posting	mean_all_posts	18.31578947				
+w2	full recorded window	matched_replay_since_2025	anthropic_employee_replay_since_2025	nvidia_employee_since_2025	anthropic_only	114	dollars	median_anthropic_employee_dollars	32375				
+w2	full recorded window	matched_replay_since_2025	anthropic_employee_replay_since_2025	nvidia_employee_since_2025	anthropic_only	114	dollars	median_nvidia_employee_dollars	0				
+w2	full recorded window	matched_replay_since_2025	anthropic_employee_replay_since_2025	nvidia_employee_since_2025	anthropic_only	114	party	D		50	0.4385964912		
+w2	full recorded window	matched_replay_since_2025	anthropic_employee_replay_since_2025	nvidia_employee_since_2025	anthropic_only	114	party	R		63	0.5526315789		
+w2	full recorded window	matched_replay_since_2025	anthropic_employee_replay_since_2025	nvidia_employee_since_2025	anthropic_only	114	party	I		1	0.008771929825		
+w2	full recorded window	matched_replay_since_2025	anthropic_employee_replay_since_2025	nvidia_employee_since_2025	anthropic_only	114	chamber	House		86	0.7543859649		
+w2	full recorded window	matched_replay_since_2025	anthropic_employee_replay_since_2025	nvidia_employee_since_2025	anthropic_only	114	chamber	Senate		28	0.2456140351		
+w2	full recorded window	matched_replay_since_2025	anthropic_employee_replay_since_2025	nvidia_employee_since_2025	anthropic_only	114	committee	any_of_four		36	0.3157894737		
+w2	full recorded window	matched_replay_since_2025	anthropic_employee_replay_since_2025	nvidia_employee_since_2025	anthropic_only	114	committee	house_china		6	0.05263157895	114	
+w2	full recorded window	matched_replay_since_2025	anthropic_employee_replay_since_2025	nvidia_employee_since_2025	anthropic_only	114	committee	senate_banking		8	0.0701754386	114	
+w2	full recorded window	matched_replay_since_2025	anthropic_employee_replay_since_2025	nvidia_employee_since_2025	anthropic_only	114	committee	house_foreign_affairs		14	0.1228070175	114	
+w2	full recorded window	matched_replay_since_2025	anthropic_employee_replay_since_2025	nvidia_employee_since_2025	anthropic_only	114	committee	house_intelligence		11	0.09649122807	114	
+w2	full recorded window	matched_replay_since_2025	anthropic_employee_replay_since_2025	nvidia_employee_since_2025	anthropic_only	114	committee	committee_leader		5	0.04385964912	114	
+w2	full recorded window	matched_replay_since_2025	anthropic_employee_replay_since_2025	nvidia_employee_since_2025	anthropic_only	114	committee	committee_full_leader		5	0.04385964912	114	
+w2	full recorded window	matched_replay_since_2025	anthropic_employee_replay_since_2025	nvidia_employee_since_2025	anthropic_only	114	state	NY		9	0.07894736842		1
+w2	full recorded window	matched_replay_since_2025	anthropic_employee_replay_since_2025	nvidia_employee_since_2025	anthropic_only	114	state	CA		7	0.06140350877		2
+w2	full recorded window	matched_replay_since_2025	anthropic_employee_replay_since_2025	nvidia_employee_since_2025	anthropic_only	114	state	FL		7	0.06140350877		3
+w2	full recorded window	matched_replay_since_2025	anthropic_employee_replay_since_2025	nvidia_employee_since_2025	nvidia_only	49	posting	median_all_posts	14				
+w2	full recorded window	matched_replay_since_2025	anthropic_employee_replay_since_2025	nvidia_employee_since_2025	nvidia_only	49	posting	mean_all_posts	25.69387755				
+w2	full recorded window	matched_replay_since_2025	anthropic_employee_replay_since_2025	nvidia_employee_since_2025	nvidia_only	49	dollars	median_anthropic_employee_dollars	0				
+w2	full recorded window	matched_replay_since_2025	anthropic_employee_replay_since_2025	nvidia_employee_since_2025	nvidia_only	49	dollars	median_nvidia_employee_dollars	101				
+w2	full recorded window	matched_replay_since_2025	anthropic_employee_replay_since_2025	nvidia_employee_since_2025	nvidia_only	49	party	D		36	0.7346938776		
+w2	full recorded window	matched_replay_since_2025	anthropic_employee_replay_since_2025	nvidia_employee_since_2025	nvidia_only	49	party	R		12	0.2448979592		
+w2	full recorded window	matched_replay_since_2025	anthropic_employee_replay_since_2025	nvidia_employee_since_2025	nvidia_only	49	party	I		1	0.02040816327		
+w2	full recorded window	matched_replay_since_2025	anthropic_employee_replay_since_2025	nvidia_employee_since_2025	nvidia_only	49	chamber	House		40	0.8163265306		
+w2	full recorded window	matched_replay_since_2025	anthropic_employee_replay_since_2025	nvidia_employee_since_2025	nvidia_only	49	chamber	Senate		9	0.1836734694		
+w2	full recorded window	matched_replay_since_2025	anthropic_employee_replay_since_2025	nvidia_employee_since_2025	nvidia_only	49	committee	any_of_four		13	0.2653061224		
+w2	full recorded window	matched_replay_since_2025	anthropic_employee_replay_since_2025	nvidia_employee_since_2025	nvidia_only	49	committee	house_china		3	0.0612244898	49	
+w2	full recorded window	matched_replay_since_2025	anthropic_employee_replay_since_2025	nvidia_employee_since_2025	nvidia_only	49	committee	senate_banking		2	0.04081632653	49	
+w2	full recorded window	matched_replay_since_2025	anthropic_employee_replay_since_2025	nvidia_employee_since_2025	nvidia_only	49	committee	house_foreign_affairs		7	0.1428571429	49	
+w2	full recorded window	matched_replay_since_2025	anthropic_employee_replay_since_2025	nvidia_employee_since_2025	nvidia_only	49	committee	house_intelligence		3	0.0612244898	49	
+w2	full recorded window	matched_replay_since_2025	anthropic_employee_replay_since_2025	nvidia_employee_since_2025	nvidia_only	49	committee	committee_leader		2	0.04081632653	49	
+w2	full recorded window	matched_replay_since_2025	anthropic_employee_replay_since_2025	nvidia_employee_since_2025	nvidia_only	49	committee	committee_full_leader		1	0.02040816327	49	
+w2	full recorded window	matched_replay_since_2025	anthropic_employee_replay_since_2025	nvidia_employee_since_2025	nvidia_only	49	state	CA		7	0.1428571429		1
+w2	full recorded window	matched_replay_since_2025	anthropic_employee_replay_since_2025	nvidia_employee_since_2025	nvidia_only	49	state	TX		6	0.1224489796		2
+w2	full recorded window	matched_replay_since_2025	anthropic_employee_replay_since_2025	nvidia_employee_since_2025	nvidia_only	49	state	OR		4	0.08163265306		3
+w2	full recorded window	matched_replay_since_2025	anthropic_employee_replay_since_2025	nvidia_employee_since_2025	both	90	posting	median_all_posts	15				
+w2	full recorded window	matched_replay_since_2025	anthropic_employee_replay_since_2025	nvidia_employee_since_2025	both	90	posting	mean_all_posts	18.37777778				
+w2	full recorded window	matched_replay_since_2025	anthropic_employee_replay_since_2025	nvidia_employee_since_2025	both	90	dollars	median_anthropic_employee_dollars	18330				
+w2	full recorded window	matched_replay_since_2025	anthropic_employee_replay_since_2025	nvidia_employee_since_2025	both	90	dollars	median_nvidia_employee_dollars	916.35				
+w2	full recorded window	matched_replay_since_2025	anthropic_employee_replay_since_2025	nvidia_employee_since_2025	both	90	party	D		70	0.7777777778		
+w2	full recorded window	matched_replay_since_2025	anthropic_employee_replay_since_2025	nvidia_employee_since_2025	both	90	party	R		19	0.2111111111		
+w2	full recorded window	matched_replay_since_2025	anthropic_employee_replay_since_2025	nvidia_employee_since_2025	both	90	party	I		1	0.01111111111		
+w2	full recorded window	matched_replay_since_2025	anthropic_employee_replay_since_2025	nvidia_employee_since_2025	both	90	chamber	House		61	0.6777777778		
+w2	full recorded window	matched_replay_since_2025	anthropic_employee_replay_since_2025	nvidia_employee_since_2025	both	90	chamber	Senate		29	0.3222222222		
+w2	full recorded window	matched_replay_since_2025	anthropic_employee_replay_since_2025	nvidia_employee_since_2025	both	90	committee	any_of_four		17	0.1888888889		
+w2	full recorded window	matched_replay_since_2025	anthropic_employee_replay_since_2025	nvidia_employee_since_2025	both	90	committee	house_china		7	0.07777777778	90	
+w2	full recorded window	matched_replay_since_2025	anthropic_employee_replay_since_2025	nvidia_employee_since_2025	both	90	committee	senate_banking		8	0.08888888889	90	
+w2	full recorded window	matched_replay_since_2025	anthropic_employee_replay_since_2025	nvidia_employee_since_2025	both	90	committee	house_foreign_affairs		3	0.03333333333	90	
+w2	full recorded window	matched_replay_since_2025	anthropic_employee_replay_since_2025	nvidia_employee_since_2025	both	90	committee	house_intelligence		1	0.01111111111	90	
+w2	full recorded window	matched_replay_since_2025	anthropic_employee_replay_since_2025	nvidia_employee_since_2025	both	90	committee	committee_leader		4	0.04444444444	90	
+w2	full recorded window	matched_replay_since_2025	anthropic_employee_replay_since_2025	nvidia_employee_since_2025	both	90	committee	committee_full_leader		2	0.02222222222	90	
+w2	full recorded window	matched_replay_since_2025	anthropic_employee_replay_since_2025	nvidia_employee_since_2025	both	90	state	CA		14	0.1555555556		1
+w2	full recorded window	matched_replay_since_2025	anthropic_employee_replay_since_2025	nvidia_employee_since_2025	both	90	state	NY		6	0.06666666667		2
+w2	full recorded window	matched_replay_since_2025	anthropic_employee_replay_since_2025	nvidia_employee_since_2025	both	90	state	OH		6	0.06666666667		3
+w2	full recorded window	matched_replay_since_2026	anthropic_employee_replay_since_2026	nvidia_employee_since_2026	neither	279	posting	median_all_posts	9				
+w2	full recorded window	matched_replay_since_2026	anthropic_employee_replay_since_2026	nvidia_employee_since_2026	neither	279	posting	mean_all_posts	15.80645161				
+w2	full recorded window	matched_replay_since_2026	anthropic_employee_replay_since_2026	nvidia_employee_since_2026	neither	279	dollars	median_anthropic_employee_dollars	0				
+w2	full recorded window	matched_replay_since_2026	anthropic_employee_replay_since_2026	nvidia_employee_since_2026	neither	279	dollars	median_nvidia_employee_dollars	0				
+w2	full recorded window	matched_replay_since_2026	anthropic_employee_replay_since_2026	nvidia_employee_since_2026	neither	279	party	D		103	0.3691756272		
+w2	full recorded window	matched_replay_since_2026	anthropic_employee_replay_since_2026	nvidia_employee_since_2026	neither	279	party	R		176	0.6308243728		
+w2	full recorded window	matched_replay_since_2026	anthropic_employee_replay_since_2026	nvidia_employee_since_2026	neither	279	party	I		0	0		
+w2	full recorded window	matched_replay_since_2026	anthropic_employee_replay_since_2026	nvidia_employee_since_2026	neither	279	chamber	House		248	0.8888888889		
+w2	full recorded window	matched_replay_since_2026	anthropic_employee_replay_since_2026	nvidia_employee_since_2026	neither	279	chamber	Senate		31	0.1111111111		
+w2	full recorded window	matched_replay_since_2026	anthropic_employee_replay_since_2026	nvidia_employee_since_2026	neither	279	committee	any_of_four		52	0.1863799283		
+w2	full recorded window	matched_replay_since_2026	anthropic_employee_replay_since_2026	nvidia_employee_since_2026	neither	279	committee	house_china		10	0.03584229391	279	
+w2	full recorded window	matched_replay_since_2026	anthropic_employee_replay_since_2026	nvidia_employee_since_2026	neither	279	committee	senate_banking		5	0.01792114695	279	
+w2	full recorded window	matched_replay_since_2026	anthropic_employee_replay_since_2026	nvidia_employee_since_2026	neither	279	committee	house_foreign_affairs		30	0.1075268817	279	
+w2	full recorded window	matched_replay_since_2026	anthropic_employee_replay_since_2026	nvidia_employee_since_2026	neither	279	committee	house_intelligence		12	0.04301075269	279	
+w2	full recorded window	matched_replay_since_2026	anthropic_employee_replay_since_2026	nvidia_employee_since_2026	neither	279	committee	committee_leader		1	0.003584229391	279	
+w2	full recorded window	matched_replay_since_2026	anthropic_employee_replay_since_2026	nvidia_employee_since_2026	neither	279	committee	committee_full_leader		0	0	279	
+w2	full recorded window	matched_replay_since_2026	anthropic_employee_replay_since_2026	nvidia_employee_since_2026	neither	279	state	CA		24	0.08602150538		1
+w2	full recorded window	matched_replay_since_2026	anthropic_employee_replay_since_2026	nvidia_employee_since_2026	neither	279	state	TX		24	0.08602150538		2
+w2	full recorded window	matched_replay_since_2026	anthropic_employee_replay_since_2026	nvidia_employee_since_2026	neither	279	state	FL		19	0.06810035842		3
+w2	full recorded window	matched_replay_since_2026	anthropic_employee_replay_since_2026	nvidia_employee_since_2026	anthropic_only	127	posting	median_all_posts	12				
+w2	full recorded window	matched_replay_since_2026	anthropic_employee_replay_since_2026	nvidia_employee_since_2026	anthropic_only	127	posting	mean_all_posts	18.24409449				
+w2	full recorded window	matched_replay_since_2026	anthropic_employee_replay_since_2026	nvidia_employee_since_2026	anthropic_only	127	dollars	median_anthropic_employee_dollars	30000				
+w2	full recorded window	matched_replay_since_2026	anthropic_employee_replay_since_2026	nvidia_employee_since_2026	anthropic_only	127	dollars	median_nvidia_employee_dollars	0				
+w2	full recorded window	matched_replay_since_2026	anthropic_employee_replay_since_2026	nvidia_employee_since_2026	anthropic_only	127	party	D		62	0.4881889764		
+w2	full recorded window	matched_replay_since_2026	anthropic_employee_replay_since_2026	nvidia_employee_since_2026	anthropic_only	127	party	R		64	0.5039370079		
+w2	full recorded window	matched_replay_since_2026	anthropic_employee_replay_since_2026	nvidia_employee_since_2026	anthropic_only	127	party	I		1	0.007874015748		
+w2	full recorded window	matched_replay_since_2026	anthropic_employee_replay_since_2026	nvidia_employee_since_2026	anthropic_only	127	chamber	House		94	0.7401574803		
+w2	full recorded window	matched_replay_since_2026	anthropic_employee_replay_since_2026	nvidia_employee_since_2026	anthropic_only	127	chamber	Senate		33	0.2598425197		
+w2	full recorded window	matched_replay_since_2026	anthropic_employee_replay_since_2026	nvidia_employee_since_2026	anthropic_only	127	committee	any_of_four		40	0.3149606299		
+w2	full recorded window	matched_replay_since_2026	anthropic_employee_replay_since_2026	nvidia_employee_since_2026	anthropic_only	127	committee	house_china		8	0.06299212598	127	
+w2	full recorded window	matched_replay_since_2026	anthropic_employee_replay_since_2026	nvidia_employee_since_2026	anthropic_only	127	committee	senate_banking		10	0.07874015748	127	
+w2	full recorded window	matched_replay_since_2026	anthropic_employee_replay_since_2026	nvidia_employee_since_2026	anthropic_only	127	committee	house_foreign_affairs		14	0.1102362205	127	
+w2	full recorded window	matched_replay_since_2026	anthropic_employee_replay_since_2026	nvidia_employee_since_2026	anthropic_only	127	committee	house_intelligence		12	0.09448818898	127	
+w2	full recorded window	matched_replay_since_2026	anthropic_employee_replay_since_2026	nvidia_employee_since_2026	anthropic_only	127	committee	committee_leader		6	0.04724409449	127	
+w2	full recorded window	matched_replay_since_2026	anthropic_employee_replay_since_2026	nvidia_employee_since_2026	anthropic_only	127	committee	committee_full_leader		5	0.03937007874	127	
+w2	full recorded window	matched_replay_since_2026	anthropic_employee_replay_since_2026	nvidia_employee_since_2026	anthropic_only	127	state	CA		10	0.07874015748		1
+w2	full recorded window	matched_replay_since_2026	anthropic_employee_replay_since_2026	nvidia_employee_since_2026	anthropic_only	127	state	FL		8	0.06299212598		2
+w2	full recorded window	matched_replay_since_2026	anthropic_employee_replay_since_2026	nvidia_employee_since_2026	anthropic_only	127	state	NY		7	0.05511811024		3
+w2	full recorded window	matched_replay_since_2026	anthropic_employee_replay_since_2026	nvidia_employee_since_2026	nvidia_only	33	posting	median_all_posts	11				
+w2	full recorded window	matched_replay_since_2026	anthropic_employee_replay_since_2026	nvidia_employee_since_2026	nvidia_only	33	posting	mean_all_posts	13.57575758				
+w2	full recorded window	matched_replay_since_2026	anthropic_employee_replay_since_2026	nvidia_employee_since_2026	nvidia_only	33	dollars	median_anthropic_employee_dollars	0				
+w2	full recorded window	matched_replay_since_2026	anthropic_employee_replay_since_2026	nvidia_employee_since_2026	nvidia_only	33	dollars	median_nvidia_employee_dollars	50.35				
+w2	full recorded window	matched_replay_since_2026	anthropic_employee_replay_since_2026	nvidia_employee_since_2026	nvidia_only	33	party	D		25	0.7575757576		
+w2	full recorded window	matched_replay_since_2026	anthropic_employee_replay_since_2026	nvidia_employee_since_2026	nvidia_only	33	party	R		7	0.2121212121		
+w2	full recorded window	matched_replay_since_2026	anthropic_employee_replay_since_2026	nvidia_employee_since_2026	nvidia_only	33	party	I		1	0.0303030303		
+w2	full recorded window	matched_replay_since_2026	anthropic_employee_replay_since_2026	nvidia_employee_since_2026	nvidia_only	33	chamber	House		28	0.8484848485		
+w2	full recorded window	matched_replay_since_2026	anthropic_employee_replay_since_2026	nvidia_employee_since_2026	nvidia_only	33	chamber	Senate		5	0.1515151515		
+w2	full recorded window	matched_replay_since_2026	anthropic_employee_replay_since_2026	nvidia_employee_since_2026	nvidia_only	33	committee	any_of_four		10	0.303030303		
+w2	full recorded window	matched_replay_since_2026	anthropic_employee_replay_since_2026	nvidia_employee_since_2026	nvidia_only	33	committee	house_china		2	0.06060606061	33	
+w2	full recorded window	matched_replay_since_2026	anthropic_employee_replay_since_2026	nvidia_employee_since_2026	nvidia_only	33	committee	senate_banking		2	0.06060606061	33	
+w2	full recorded window	matched_replay_since_2026	anthropic_employee_replay_since_2026	nvidia_employee_since_2026	nvidia_only	33	committee	house_foreign_affairs		5	0.1515151515	33	
+w2	full recorded window	matched_replay_since_2026	anthropic_employee_replay_since_2026	nvidia_employee_since_2026	nvidia_only	33	committee	house_intelligence		2	0.06060606061	33	
+w2	full recorded window	matched_replay_since_2026	anthropic_employee_replay_since_2026	nvidia_employee_since_2026	nvidia_only	33	committee	committee_leader		2	0.06060606061	33	
+w2	full recorded window	matched_replay_since_2026	anthropic_employee_replay_since_2026	nvidia_employee_since_2026	nvidia_only	33	committee	committee_full_leader		1	0.0303030303	33	
+w2	full recorded window	matched_replay_since_2026	anthropic_employee_replay_since_2026	nvidia_employee_since_2026	nvidia_only	33	state	CA		5	0.1515151515		1
+w2	full recorded window	matched_replay_since_2026	anthropic_employee_replay_since_2026	nvidia_employee_since_2026	nvidia_only	33	state	OR		4	0.1212121212		2
+w2	full recorded window	matched_replay_since_2026	anthropic_employee_replay_since_2026	nvidia_employee_since_2026	nvidia_only	33	state	TX		4	0.1212121212		3
+w2	full recorded window	matched_replay_since_2026	anthropic_employee_replay_since_2026	nvidia_employee_since_2026	both	69	posting	median_all_posts	15				
+w2	full recorded window	matched_replay_since_2026	anthropic_employee_replay_since_2026	nvidia_employee_since_2026	both	69	posting	mean_all_posts	18.62318841				
+w2	full recorded window	matched_replay_since_2026	anthropic_employee_replay_since_2026	nvidia_employee_since_2026	both	69	dollars	median_anthropic_employee_dollars	17500				
+w2	full recorded window	matched_replay_since_2026	anthropic_employee_replay_since_2026	nvidia_employee_since_2026	both	69	dollars	median_nvidia_employee_dollars	1000				
+w2	full recorded window	matched_replay_since_2026	anthropic_employee_replay_since_2026	nvidia_employee_since_2026	both	69	party	D		53	0.768115942		
+w2	full recorded window	matched_replay_since_2026	anthropic_employee_replay_since_2026	nvidia_employee_since_2026	both	69	party	R		15	0.2173913043		
+w2	full recorded window	matched_replay_since_2026	anthropic_employee_replay_since_2026	nvidia_employee_since_2026	both	69	party	I		1	0.01449275362		
+w2	full recorded window	matched_replay_since_2026	anthropic_employee_replay_since_2026	nvidia_employee_since_2026	both	69	chamber	House		48	0.6956521739		
+w2	full recorded window	matched_replay_since_2026	anthropic_employee_replay_since_2026	nvidia_employee_since_2026	both	69	chamber	Senate		21	0.3043478261		
+w2	full recorded window	matched_replay_since_2026	anthropic_employee_replay_since_2026	nvidia_employee_since_2026	both	69	committee	any_of_four		11	0.1594202899		
+w2	full recorded window	matched_replay_since_2026	anthropic_employee_replay_since_2026	nvidia_employee_since_2026	both	69	committee	house_china		4	0.05797101449	69	
+w2	full recorded window	matched_replay_since_2026	anthropic_employee_replay_since_2026	nvidia_employee_since_2026	both	69	committee	senate_banking		5	0.07246376812	69	
+w2	full recorded window	matched_replay_since_2026	anthropic_employee_replay_since_2026	nvidia_employee_since_2026	both	69	committee	house_foreign_affairs		2	0.02898550725	69	
+w2	full recorded window	matched_replay_since_2026	anthropic_employee_replay_since_2026	nvidia_employee_since_2026	both	69	committee	house_intelligence		0	0	69	
+w2	full recorded window	matched_replay_since_2026	anthropic_employee_replay_since_2026	nvidia_employee_since_2026	both	69	committee	committee_leader		3	0.04347826087	69	
+w2	full recorded window	matched_replay_since_2026	anthropic_employee_replay_since_2026	nvidia_employee_since_2026	both	69	committee	committee_full_leader		2	0.02898550725	69	
+w2	full recorded window	matched_replay_since_2026	anthropic_employee_replay_since_2026	nvidia_employee_since_2026	both	69	state	CA		11	0.1594202899		1
+w2	full recorded window	matched_replay_since_2026	anthropic_employee_replay_since_2026	nvidia_employee_since_2026	both	69	state	OH		6	0.08695652174		2
+w2	full recorded window	matched_replay_since_2026	anthropic_employee_replay_since_2026	nvidia_employee_since_2026	both	69	state	NY		5	0.07246376812		3
+w2	full recorded window	matched_replay_all_on_file	anthropic_employee_replay_all	nvidia_employee_all	neither	237	posting	median_all_posts	7				
+w2	full recorded window	matched_replay_all_on_file	anthropic_employee_replay_all	nvidia_employee_all	neither	237	posting	mean_all_posts	13.1814346				
+w2	full recorded window	matched_replay_all_on_file	anthropic_employee_replay_all	nvidia_employee_all	neither	237	dollars	median_anthropic_employee_dollars	0				
+w2	full recorded window	matched_replay_all_on_file	anthropic_employee_replay_all	nvidia_employee_all	neither	237	dollars	median_nvidia_employee_dollars	0				
+w2	full recorded window	matched_replay_all_on_file	anthropic_employee_replay_all	nvidia_employee_all	neither	237	party	D		79	0.3333333333		
+w2	full recorded window	matched_replay_all_on_file	anthropic_employee_replay_all	nvidia_employee_all	neither	237	party	R		158	0.6666666667		
+w2	full recorded window	matched_replay_all_on_file	anthropic_employee_replay_all	nvidia_employee_all	neither	237	party	I		0	0		
+w2	full recorded window	matched_replay_all_on_file	anthropic_employee_replay_all	nvidia_employee_all	neither	237	chamber	House		219	0.9240506329		
+w2	full recorded window	matched_replay_all_on_file	anthropic_employee_replay_all	nvidia_employee_all	neither	237	chamber	Senate		18	0.07594936709		
+w2	full recorded window	matched_replay_all_on_file	anthropic_employee_replay_all	nvidia_employee_all	neither	237	committee	any_of_four		43	0.1814345992		
+w2	full recorded window	matched_replay_all_on_file	anthropic_employee_replay_all	nvidia_employee_all	neither	237	committee	house_china		8	0.03375527426	237	
+w2	full recorded window	matched_replay_all_on_file	anthropic_employee_replay_all	nvidia_employee_all	neither	237	committee	senate_banking		4	0.01687763713	237	
+w2	full recorded window	matched_replay_all_on_file	anthropic_employee_replay_all	nvidia_employee_all	neither	237	committee	house_foreign_affairs		25	0.1054852321	237	
+w2	full recorded window	matched_replay_all_on_file	anthropic_employee_replay_all	nvidia_employee_all	neither	237	committee	house_intelligence		8	0.03375527426	237	
+w2	full recorded window	matched_replay_all_on_file	anthropic_employee_replay_all	nvidia_employee_all	neither	237	committee	committee_leader		1	0.004219409283	237	
+w2	full recorded window	matched_replay_all_on_file	anthropic_employee_replay_all	nvidia_employee_all	neither	237	committee	committee_full_leader		0	0	237	
+w2	full recorded window	matched_replay_all_on_file	anthropic_employee_replay_all	nvidia_employee_all	neither	237	state	CA		21	0.08860759494		1
+w2	full recorded window	matched_replay_all_on_file	anthropic_employee_replay_all	nvidia_employee_all	neither	237	state	TX		18	0.07594936709		2
+w2	full recorded window	matched_replay_all_on_file	anthropic_employee_replay_all	nvidia_employee_all	neither	237	state	FL		15	0.06329113924		3
+w2	full recorded window	matched_replay_all_on_file	anthropic_employee_replay_all	nvidia_employee_all	anthropic_only	106	posting	median_all_posts	11				
+w2	full recorded window	matched_replay_all_on_file	anthropic_employee_replay_all	nvidia_employee_all	anthropic_only	106	posting	mean_all_posts	17.16981132				
+w2	full recorded window	matched_replay_all_on_file	anthropic_employee_replay_all	nvidia_employee_all	anthropic_only	106	dollars	median_anthropic_employee_dollars	34000				
+w2	full recorded window	matched_replay_all_on_file	anthropic_employee_replay_all	nvidia_employee_all	anthropic_only	106	dollars	median_nvidia_employee_dollars	0				
+w2	full recorded window	matched_replay_all_on_file	anthropic_employee_replay_all	nvidia_employee_all	anthropic_only	106	party	D		48	0.4528301887		
+w2	full recorded window	matched_replay_all_on_file	anthropic_employee_replay_all	nvidia_employee_all	anthropic_only	106	party	R		57	0.5377358491		
+w2	full recorded window	matched_replay_all_on_file	anthropic_employee_replay_all	nvidia_employee_all	anthropic_only	106	party	I		1	0.009433962264		
+w2	full recorded window	matched_replay_all_on_file	anthropic_employee_replay_all	nvidia_employee_all	anthropic_only	106	chamber	House		82	0.7735849057		
+w2	full recorded window	matched_replay_all_on_file	anthropic_employee_replay_all	nvidia_employee_all	anthropic_only	106	chamber	Senate		24	0.2264150943		
+w2	full recorded window	matched_replay_all_on_file	anthropic_employee_replay_all	nvidia_employee_all	anthropic_only	106	committee	any_of_four		32	0.3018867925		
+w2	full recorded window	matched_replay_all_on_file	anthropic_employee_replay_all	nvidia_employee_all	anthropic_only	106	committee	house_china		6	0.05660377358	106	
+w2	full recorded window	matched_replay_all_on_file	anthropic_employee_replay_all	nvidia_employee_all	anthropic_only	106	committee	senate_banking		7	0.06603773585	106	
+w2	full recorded window	matched_replay_all_on_file	anthropic_employee_replay_all	nvidia_employee_all	anthropic_only	106	committee	house_foreign_affairs		12	0.1132075472	106	
+w2	full recorded window	matched_replay_all_on_file	anthropic_employee_replay_all	nvidia_employee_all	anthropic_only	106	committee	house_intelligence		10	0.09433962264	106	
+w2	full recorded window	matched_replay_all_on_file	anthropic_employee_replay_all	nvidia_employee_all	anthropic_only	106	committee	committee_leader		5	0.04716981132	106	
+w2	full recorded window	matched_replay_all_on_file	anthropic_employee_replay_all	nvidia_employee_all	anthropic_only	106	committee	committee_full_leader		5	0.04716981132	106	
+w2	full recorded window	matched_replay_all_on_file	anthropic_employee_replay_all	nvidia_employee_all	anthropic_only	106	state	NY		9	0.08490566038		1
+w2	full recorded window	matched_replay_all_on_file	anthropic_employee_replay_all	nvidia_employee_all	anthropic_only	106	state	CA		6	0.05660377358		2
+w2	full recorded window	matched_replay_all_on_file	anthropic_employee_replay_all	nvidia_employee_all	anthropic_only	106	state	TX		6	0.05660377358		3
+w2	full recorded window	matched_replay_all_on_file	anthropic_employee_replay_all	nvidia_employee_all	nvidia_only	66	posting	median_all_posts	11				
+w2	full recorded window	matched_replay_all_on_file	anthropic_employee_replay_all	nvidia_employee_all	nvidia_only	66	posting	mean_all_posts	23.81818182				
+w2	full recorded window	matched_replay_all_on_file	anthropic_employee_replay_all	nvidia_employee_all	nvidia_only	66	dollars	median_anthropic_employee_dollars	0				
+w2	full recorded window	matched_replay_all_on_file	anthropic_employee_replay_all	nvidia_employee_all	nvidia_only	66	dollars	median_nvidia_employee_dollars	250				
+w2	full recorded window	matched_replay_all_on_file	anthropic_employee_replay_all	nvidia_employee_all	nvidia_only	66	party	D		43	0.6515151515		
+w2	full recorded window	matched_replay_all_on_file	anthropic_employee_replay_all	nvidia_employee_all	nvidia_only	66	party	R		22	0.3333333333		
+w2	full recorded window	matched_replay_all_on_file	anthropic_employee_replay_all	nvidia_employee_all	nvidia_only	66	party	I		1	0.01515151515		
+w2	full recorded window	matched_replay_all_on_file	anthropic_employee_replay_all	nvidia_employee_all	nvidia_only	66	chamber	House		51	0.7727272727		
+w2	full recorded window	matched_replay_all_on_file	anthropic_employee_replay_all	nvidia_employee_all	nvidia_only	66	chamber	Senate		15	0.2272727273		
+w2	full recorded window	matched_replay_all_on_file	anthropic_employee_replay_all	nvidia_employee_all	nvidia_only	66	committee	any_of_four		17	0.2575757576		
+w2	full recorded window	matched_replay_all_on_file	anthropic_employee_replay_all	nvidia_employee_all	nvidia_only	66	committee	house_china		3	0.04545454545	66	
+w2	full recorded window	matched_replay_all_on_file	anthropic_employee_replay_all	nvidia_employee_all	nvidia_only	66	committee	senate_banking		2	0.0303030303	66	
+w2	full recorded window	matched_replay_all_on_file	anthropic_employee_replay_all	nvidia_employee_all	nvidia_only	66	committee	house_foreign_affairs		9	0.1363636364	66	
+w2	full recorded window	matched_replay_all_on_file	anthropic_employee_replay_all	nvidia_employee_all	nvidia_only	66	committee	house_intelligence		6	0.09090909091	66	
+w2	full recorded window	matched_replay_all_on_file	anthropic_employee_replay_all	nvidia_employee_all	nvidia_only	66	committee	committee_leader		2	0.0303030303	66	
+w2	full recorded window	matched_replay_all_on_file	anthropic_employee_replay_all	nvidia_employee_all	nvidia_only	66	committee	committee_full_leader		1	0.01515151515	66	
+w2	full recorded window	matched_replay_all_on_file	anthropic_employee_replay_all	nvidia_employee_all	nvidia_only	66	state	TX		9	0.1363636364		1
+w2	full recorded window	matched_replay_all_on_file	anthropic_employee_replay_all	nvidia_employee_all	nvidia_only	66	state	CA		8	0.1212121212		2
+w2	full recorded window	matched_replay_all_on_file	anthropic_employee_replay_all	nvidia_employee_all	nvidia_only	66	state	GA		5	0.07575757576		3
+w2	full recorded window	matched_replay_all_on_file	anthropic_employee_replay_all	nvidia_employee_all	both	99	posting	median_all_posts	15				
+w2	full recorded window	matched_replay_all_on_file	anthropic_employee_replay_all	nvidia_employee_all	both	99	posting	mean_all_posts	19.63636364				
+w2	full recorded window	matched_replay_all_on_file	anthropic_employee_replay_all	nvidia_employee_all	both	99	dollars	median_anthropic_employee_dollars	17000				
+w2	full recorded window	matched_replay_all_on_file	anthropic_employee_replay_all	nvidia_employee_all	both	99	dollars	median_nvidia_employee_dollars	1500				
+w2	full recorded window	matched_replay_all_on_file	anthropic_employee_replay_all	nvidia_employee_all	both	99	party	D		73	0.7373737374		
+w2	full recorded window	matched_replay_all_on_file	anthropic_employee_replay_all	nvidia_employee_all	both	99	party	R		25	0.2525252525		
+w2	full recorded window	matched_replay_all_on_file	anthropic_employee_replay_all	nvidia_employee_all	both	99	party	I		1	0.0101010101		
+w2	full recorded window	matched_replay_all_on_file	anthropic_employee_replay_all	nvidia_employee_all	both	99	chamber	House		66	0.6666666667		
+w2	full recorded window	matched_replay_all_on_file	anthropic_employee_replay_all	nvidia_employee_all	both	99	chamber	Senate		33	0.3333333333		
+w2	full recorded window	matched_replay_all_on_file	anthropic_employee_replay_all	nvidia_employee_all	both	99	committee	any_of_four		21	0.2121212121		
+w2	full recorded window	matched_replay_all_on_file	anthropic_employee_replay_all	nvidia_employee_all	both	99	committee	house_china		7	0.07070707071	99	
+w2	full recorded window	matched_replay_all_on_file	anthropic_employee_replay_all	nvidia_employee_all	both	99	committee	senate_banking		9	0.09090909091	99	
+w2	full recorded window	matched_replay_all_on_file	anthropic_employee_replay_all	nvidia_employee_all	both	99	committee	house_foreign_affairs		5	0.05050505051	99	
+w2	full recorded window	matched_replay_all_on_file	anthropic_employee_replay_all	nvidia_employee_all	both	99	committee	house_intelligence		2	0.0202020202	99	
+w2	full recorded window	matched_replay_all_on_file	anthropic_employee_replay_all	nvidia_employee_all	both	99	committee	committee_leader		4	0.0404040404	99	
+w2	full recorded window	matched_replay_all_on_file	anthropic_employee_replay_all	nvidia_employee_all	both	99	committee	committee_full_leader		2	0.0202020202	99	
+w2	full recorded window	matched_replay_all_on_file	anthropic_employee_replay_all	nvidia_employee_all	both	99	state	CA		15	0.1515151515		1
+w2	full recorded window	matched_replay_all_on_file	anthropic_employee_replay_all	nvidia_employee_all	both	99	state	NY		6	0.06060606061		2
+w2	full recorded window	matched_replay_all_on_file	anthropic_employee_replay_all	nvidia_employee_all	both	99	state	OH		6	0.06060606061		3
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_since_2025	anthropic_employee_all	nvidia_employee_since_2025	neither	255	posting	median_all_posts	7				
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_since_2025	anthropic_employee_all	nvidia_employee_since_2025	neither	255	posting	mean_all_posts	14.22352941				
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_since_2025	anthropic_employee_all	nvidia_employee_since_2025	neither	255	dollars	median_anthropic_employee_dollars	0				
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_since_2025	anthropic_employee_all	nvidia_employee_since_2025	neither	255	dollars	median_nvidia_employee_dollars	0				
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_since_2025	anthropic_employee_all	nvidia_employee_since_2025	neither	255	party	D		86	0.337254902		
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_since_2025	anthropic_employee_all	nvidia_employee_since_2025	neither	255	party	R		169	0.662745098		
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_since_2025	anthropic_employee_all	nvidia_employee_since_2025	neither	255	party	I		0	0		
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_since_2025	anthropic_employee_all	nvidia_employee_since_2025	neither	255	chamber	House		230	0.9019607843		
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_since_2025	anthropic_employee_all	nvidia_employee_since_2025	neither	255	chamber	Senate		25	0.09803921569		
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_since_2025	anthropic_employee_all	nvidia_employee_since_2025	neither	255	committee	any_of_four		47	0.1843137255		
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_since_2025	anthropic_employee_all	nvidia_employee_since_2025	neither	255	committee	house_china		8	0.03137254902	255	
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_since_2025	anthropic_employee_all	nvidia_employee_since_2025	neither	255	committee	senate_banking		4	0.01568627451	255	
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_since_2025	anthropic_employee_all	nvidia_employee_since_2025	neither	255	committee	house_foreign_affairs		27	0.1058823529	255	
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_since_2025	anthropic_employee_all	nvidia_employee_since_2025	neither	255	committee	house_intelligence		11	0.0431372549	255	
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_since_2025	anthropic_employee_all	nvidia_employee_since_2025	neither	255	committee	committee_leader		1	0.003921568627	255	
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_since_2025	anthropic_employee_all	nvidia_employee_since_2025	neither	255	committee	committee_full_leader		0	0	255	
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_since_2025	anthropic_employee_all	nvidia_employee_since_2025	neither	255	state	CA		21	0.08235294118		1
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_since_2025	anthropic_employee_all	nvidia_employee_since_2025	neither	255	state	TX		21	0.08235294118		2
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_since_2025	anthropic_employee_all	nvidia_employee_since_2025	neither	255	state	FL		16	0.06274509804		3
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_since_2025	anthropic_employee_all	nvidia_employee_since_2025	anthropic_only	114	posting	median_all_posts	11				
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_since_2025	anthropic_employee_all	nvidia_employee_since_2025	anthropic_only	114	posting	mean_all_posts	16.84210526				
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_since_2025	anthropic_employee_all	nvidia_employee_since_2025	anthropic_only	114	dollars	median_anthropic_employee_dollars	31000				
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_since_2025	anthropic_employee_all	nvidia_employee_since_2025	anthropic_only	114	dollars	median_nvidia_employee_dollars	0				
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_since_2025	anthropic_employee_all	nvidia_employee_since_2025	anthropic_only	114	party	D		51	0.4473684211		
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_since_2025	anthropic_employee_all	nvidia_employee_since_2025	anthropic_only	114	party	R		62	0.5438596491		
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_since_2025	anthropic_employee_all	nvidia_employee_since_2025	anthropic_only	114	party	I		1	0.008771929825		
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_since_2025	anthropic_employee_all	nvidia_employee_since_2025	anthropic_only	114	chamber	House		87	0.7631578947		
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_since_2025	anthropic_employee_all	nvidia_employee_since_2025	anthropic_only	114	chamber	Senate		27	0.2368421053		
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_since_2025	anthropic_employee_all	nvidia_employee_since_2025	anthropic_only	114	committee	any_of_four		36	0.3157894737		
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_since_2025	anthropic_employee_all	nvidia_employee_since_2025	anthropic_only	114	committee	house_china		6	0.05263157895	114	
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_since_2025	anthropic_employee_all	nvidia_employee_since_2025	anthropic_only	114	committee	senate_banking		8	0.0701754386	114	
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_since_2025	anthropic_employee_all	nvidia_employee_since_2025	anthropic_only	114	committee	house_foreign_affairs		14	0.1228070175	114	
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_since_2025	anthropic_employee_all	nvidia_employee_since_2025	anthropic_only	114	committee	house_intelligence		11	0.09649122807	114	
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_since_2025	anthropic_employee_all	nvidia_employee_since_2025	anthropic_only	114	committee	committee_leader		5	0.04385964912	114	
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_since_2025	anthropic_employee_all	nvidia_employee_since_2025	anthropic_only	114	committee	committee_full_leader		5	0.04385964912	114	
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_since_2025	anthropic_employee_all	nvidia_employee_since_2025	anthropic_only	114	state	NY		9	0.07894736842		1
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_since_2025	anthropic_employee_all	nvidia_employee_since_2025	anthropic_only	114	state	CA		8	0.0701754386		2
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_since_2025	anthropic_employee_all	nvidia_employee_since_2025	anthropic_only	114	state	FL		7	0.06140350877		3
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_since_2025	anthropic_employee_all	nvidia_employee_since_2025	nvidia_only	53	posting	median_all_posts	14				
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_since_2025	anthropic_employee_all	nvidia_employee_since_2025	nvidia_only	53	posting	mean_all_posts	24.73584906				
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_since_2025	anthropic_employee_all	nvidia_employee_since_2025	nvidia_only	53	dollars	median_anthropic_employee_dollars	0				
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_since_2025	anthropic_employee_all	nvidia_employee_since_2025	nvidia_only	53	dollars	median_nvidia_employee_dollars	101				
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_since_2025	anthropic_employee_all	nvidia_employee_since_2025	nvidia_only	53	party	D		38	0.7169811321		
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_since_2025	anthropic_employee_all	nvidia_employee_since_2025	nvidia_only	53	party	R		14	0.2641509434		
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_since_2025	anthropic_employee_all	nvidia_employee_since_2025	nvidia_only	53	party	I		1	0.01886792453		
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_since_2025	anthropic_employee_all	nvidia_employee_since_2025	nvidia_only	53	chamber	House		43	0.8113207547		
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_since_2025	anthropic_employee_all	nvidia_employee_since_2025	nvidia_only	53	chamber	Senate		10	0.1886792453		
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_since_2025	anthropic_employee_all	nvidia_employee_since_2025	nvidia_only	53	committee	any_of_four		14	0.2641509434		
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_since_2025	anthropic_employee_all	nvidia_employee_since_2025	nvidia_only	53	committee	house_china		3	0.05660377358	53	
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_since_2025	anthropic_employee_all	nvidia_employee_since_2025	nvidia_only	53	committee	senate_banking		3	0.05660377358	53	
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_since_2025	anthropic_employee_all	nvidia_employee_since_2025	nvidia_only	53	committee	house_foreign_affairs		7	0.1320754717	53	
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_since_2025	anthropic_employee_all	nvidia_employee_since_2025	nvidia_only	53	committee	house_intelligence		3	0.05660377358	53	
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_since_2025	anthropic_employee_all	nvidia_employee_since_2025	nvidia_only	53	committee	committee_leader		2	0.03773584906	53	
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_since_2025	anthropic_employee_all	nvidia_employee_since_2025	nvidia_only	53	committee	committee_full_leader		1	0.01886792453	53	
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_since_2025	anthropic_employee_all	nvidia_employee_since_2025	nvidia_only	53	state	CA		8	0.1509433962		1
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_since_2025	anthropic_employee_all	nvidia_employee_since_2025	nvidia_only	53	state	TX		6	0.1132075472		2
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_since_2025	anthropic_employee_all	nvidia_employee_since_2025	nvidia_only	53	state	OR		4	0.07547169811		3
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_since_2025	anthropic_employee_all	nvidia_employee_since_2025	both	86	posting	median_all_posts	15				
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_since_2025	anthropic_employee_all	nvidia_employee_since_2025	both	86	posting	mean_all_posts	18.62790698				
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_since_2025	anthropic_employee_all	nvidia_employee_since_2025	both	86	dollars	median_anthropic_employee_dollars	18330				
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_since_2025	anthropic_employee_all	nvidia_employee_since_2025	both	86	dollars	median_nvidia_employee_dollars	1005				
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_since_2025	anthropic_employee_all	nvidia_employee_since_2025	both	86	party	D		68	0.7906976744		
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_since_2025	anthropic_employee_all	nvidia_employee_since_2025	both	86	party	R		17	0.1976744186		
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_since_2025	anthropic_employee_all	nvidia_employee_since_2025	both	86	party	I		1	0.01162790698		
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_since_2025	anthropic_employee_all	nvidia_employee_since_2025	both	86	chamber	House		58	0.6744186047		
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_since_2025	anthropic_employee_all	nvidia_employee_since_2025	both	86	chamber	Senate		28	0.3255813953		
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_since_2025	anthropic_employee_all	nvidia_employee_since_2025	both	86	committee	any_of_four		16	0.1860465116		
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_since_2025	anthropic_employee_all	nvidia_employee_since_2025	both	86	committee	house_china		7	0.08139534884	86	
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_since_2025	anthropic_employee_all	nvidia_employee_since_2025	both	86	committee	senate_banking		7	0.08139534884	86	
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_since_2025	anthropic_employee_all	nvidia_employee_since_2025	both	86	committee	house_foreign_affairs		3	0.03488372093	86	
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_since_2025	anthropic_employee_all	nvidia_employee_since_2025	both	86	committee	house_intelligence		1	0.01162790698	86	
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_since_2025	anthropic_employee_all	nvidia_employee_since_2025	both	86	committee	committee_leader		4	0.04651162791	86	
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_since_2025	anthropic_employee_all	nvidia_employee_since_2025	both	86	committee	committee_full_leader		2	0.02325581395	86	
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_since_2025	anthropic_employee_all	nvidia_employee_since_2025	both	86	state	CA		13	0.1511627907		1
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_since_2025	anthropic_employee_all	nvidia_employee_since_2025	both	86	state	NY		6	0.06976744186		2
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_since_2025	anthropic_employee_all	nvidia_employee_since_2025	both	86	state	OH		5	0.05813953488		3
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_all_on_file	anthropic_employee_all	nvidia_employee_all	neither	239	posting	median_all_posts	8				
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_all_on_file	anthropic_employee_all	nvidia_employee_all	neither	239	posting	mean_all_posts	13.91213389				
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_all_on_file	anthropic_employee_all	nvidia_employee_all	neither	239	dollars	median_anthropic_employee_dollars	0				
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_all_on_file	anthropic_employee_all	nvidia_employee_all	neither	239	dollars	median_nvidia_employee_dollars	0				
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_all_on_file	anthropic_employee_all	nvidia_employee_all	neither	239	party	D		80	0.3347280335		
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_all_on_file	anthropic_employee_all	nvidia_employee_all	neither	239	party	R		159	0.6652719665		
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_all_on_file	anthropic_employee_all	nvidia_employee_all	neither	239	party	I		0	0		
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_all_on_file	anthropic_employee_all	nvidia_employee_all	neither	239	chamber	House		220	0.9205020921		
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_all_on_file	anthropic_employee_all	nvidia_employee_all	neither	239	chamber	Senate		19	0.07949790795		
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_all_on_file	anthropic_employee_all	nvidia_employee_all	neither	239	committee	any_of_four		43	0.179916318		
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_all_on_file	anthropic_employee_all	nvidia_employee_all	neither	239	committee	house_china		8	0.03347280335	239	
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_all_on_file	anthropic_employee_all	nvidia_employee_all	neither	239	committee	senate_banking		4	0.01673640167	239	
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_all_on_file	anthropic_employee_all	nvidia_employee_all	neither	239	committee	house_foreign_affairs		25	0.1046025105	239	
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_all_on_file	anthropic_employee_all	nvidia_employee_all	neither	239	committee	house_intelligence		8	0.03347280335	239	
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_all_on_file	anthropic_employee_all	nvidia_employee_all	neither	239	committee	committee_leader		1	0.004184100418	239	
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_all_on_file	anthropic_employee_all	nvidia_employee_all	neither	239	committee	committee_full_leader		0	0	239	
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_all_on_file	anthropic_employee_all	nvidia_employee_all	neither	239	state	CA		21	0.08786610879		1
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_all_on_file	anthropic_employee_all	nvidia_employee_all	neither	239	state	TX		18	0.07531380753		2
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_all_on_file	anthropic_employee_all	nvidia_employee_all	neither	239	state	FL		15	0.06276150628		3
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_all_on_file	anthropic_employee_all	nvidia_employee_all	anthropic_only	104	posting	median_all_posts	11				
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_all_on_file	anthropic_employee_all	nvidia_employee_all	anthropic_only	104	posting	mean_all_posts	15.56730769				
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_all_on_file	anthropic_employee_all	nvidia_employee_all	anthropic_only	104	dollars	median_anthropic_employee_dollars	32750				
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_all_on_file	anthropic_employee_all	nvidia_employee_all	anthropic_only	104	dollars	median_nvidia_employee_dollars	0				
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_all_on_file	anthropic_employee_all	nvidia_employee_all	anthropic_only	104	party	D		47	0.4519230769		
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_all_on_file	anthropic_employee_all	nvidia_employee_all	anthropic_only	104	party	R		56	0.5384615385		
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_all_on_file	anthropic_employee_all	nvidia_employee_all	anthropic_only	104	party	I		1	0.009615384615		
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_all_on_file	anthropic_employee_all	nvidia_employee_all	anthropic_only	104	chamber	House		81	0.7788461538		
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_all_on_file	anthropic_employee_all	nvidia_employee_all	anthropic_only	104	chamber	Senate		23	0.2211538462		
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_all_on_file	anthropic_employee_all	nvidia_employee_all	anthropic_only	104	committee	any_of_four		32	0.3076923077		
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_all_on_file	anthropic_employee_all	nvidia_employee_all	anthropic_only	104	committee	house_china		6	0.05769230769	104	
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_all_on_file	anthropic_employee_all	nvidia_employee_all	anthropic_only	104	committee	senate_banking		7	0.06730769231	104	
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_all_on_file	anthropic_employee_all	nvidia_employee_all	anthropic_only	104	committee	house_foreign_affairs		12	0.1153846154	104	
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_all_on_file	anthropic_employee_all	nvidia_employee_all	anthropic_only	104	committee	house_intelligence		10	0.09615384615	104	
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_all_on_file	anthropic_employee_all	nvidia_employee_all	anthropic_only	104	committee	committee_leader		5	0.04807692308	104	
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_all_on_file	anthropic_employee_all	nvidia_employee_all	anthropic_only	104	committee	committee_full_leader		5	0.04807692308	104	
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_all_on_file	anthropic_employee_all	nvidia_employee_all	anthropic_only	104	state	NY		9	0.08653846154		1
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_all_on_file	anthropic_employee_all	nvidia_employee_all	anthropic_only	104	state	CA		6	0.05769230769		2
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_all_on_file	anthropic_employee_all	nvidia_employee_all	anthropic_only	104	state	TX		6	0.05769230769		3
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_all_on_file	anthropic_employee_all	nvidia_employee_all	nvidia_only	69	posting	median_all_posts	11				
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_all_on_file	anthropic_employee_all	nvidia_employee_all	nvidia_only	69	posting	mean_all_posts	23.37681159				
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_all_on_file	anthropic_employee_all	nvidia_employee_all	nvidia_only	69	dollars	median_anthropic_employee_dollars	0				
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_all_on_file	anthropic_employee_all	nvidia_employee_all	nvidia_only	69	dollars	median_nvidia_employee_dollars	250				
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_all_on_file	anthropic_employee_all	nvidia_employee_all	nvidia_only	69	party	D		44	0.6376811594		
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_all_on_file	anthropic_employee_all	nvidia_employee_all	nvidia_only	69	party	R		24	0.347826087		
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_all_on_file	anthropic_employee_all	nvidia_employee_all	nvidia_only	69	party	I		1	0.01449275362		
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_all_on_file	anthropic_employee_all	nvidia_employee_all	nvidia_only	69	chamber	House		53	0.768115942		
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_all_on_file	anthropic_employee_all	nvidia_employee_all	nvidia_only	69	chamber	Senate		16	0.231884058		
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_all_on_file	anthropic_employee_all	nvidia_employee_all	nvidia_only	69	committee	any_of_four		18	0.2608695652		
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_all_on_file	anthropic_employee_all	nvidia_employee_all	nvidia_only	69	committee	house_china		3	0.04347826087	69	
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_all_on_file	anthropic_employee_all	nvidia_employee_all	nvidia_only	69	committee	senate_banking		3	0.04347826087	69	
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_all_on_file	anthropic_employee_all	nvidia_employee_all	nvidia_only	69	committee	house_foreign_affairs		9	0.1304347826	69	
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_all_on_file	anthropic_employee_all	nvidia_employee_all	nvidia_only	69	committee	house_intelligence		6	0.08695652174	69	
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_all_on_file	anthropic_employee_all	nvidia_employee_all	nvidia_only	69	committee	committee_leader		2	0.02898550725	69	
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_all_on_file	anthropic_employee_all	nvidia_employee_all	nvidia_only	69	committee	committee_full_leader		1	0.01449275362	69	
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_all_on_file	anthropic_employee_all	nvidia_employee_all	nvidia_only	69	state	TX		9	0.1304347826		1
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_all_on_file	anthropic_employee_all	nvidia_employee_all	nvidia_only	69	state	CA		8	0.115942029		2
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_all_on_file	anthropic_employee_all	nvidia_employee_all	nvidia_only	69	state	GA		5	0.07246376812		3
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_all_on_file	anthropic_employee_all	nvidia_employee_all	both	96	posting	median_all_posts	15				
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_all_on_file	anthropic_employee_all	nvidia_employee_all	both	96	posting	mean_all_posts	19.82291667				
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_all_on_file	anthropic_employee_all	nvidia_employee_all	both	96	dollars	median_anthropic_employee_dollars	14555.555				
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_all_on_file	anthropic_employee_all	nvidia_employee_all	both	96	dollars	median_nvidia_employee_dollars	1505				
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_all_on_file	anthropic_employee_all	nvidia_employee_all	both	96	party	D		72	0.75		
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_all_on_file	anthropic_employee_all	nvidia_employee_all	both	96	party	R		23	0.2395833333		
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_all_on_file	anthropic_employee_all	nvidia_employee_all	both	96	party	I		1	0.01041666667		
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_all_on_file	anthropic_employee_all	nvidia_employee_all	both	96	chamber	House		64	0.6666666667		
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_all_on_file	anthropic_employee_all	nvidia_employee_all	both	96	chamber	Senate		32	0.3333333333		
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_all_on_file	anthropic_employee_all	nvidia_employee_all	both	96	committee	any_of_four		20	0.2083333333		
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_all_on_file	anthropic_employee_all	nvidia_employee_all	both	96	committee	house_china		7	0.07291666667	96	
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_all_on_file	anthropic_employee_all	nvidia_employee_all	both	96	committee	senate_banking		8	0.08333333333	96	
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_all_on_file	anthropic_employee_all	nvidia_employee_all	both	96	committee	house_foreign_affairs		5	0.05208333333	96	
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_all_on_file	anthropic_employee_all	nvidia_employee_all	both	96	committee	house_intelligence		2	0.02083333333	96	
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_all_on_file	anthropic_employee_all	nvidia_employee_all	both	96	committee	committee_leader		4	0.04166666667	96	
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_all_on_file	anthropic_employee_all	nvidia_employee_all	both	96	committee	committee_full_leader		2	0.02083333333	96	
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_all_on_file	anthropic_employee_all	nvidia_employee_all	both	96	state	CA		15	0.15625		1
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_all_on_file	anthropic_employee_all	nvidia_employee_all	both	96	state	NY		6	0.0625		2
+w2	full recorded window	sensitivity_frozen_anthropic_nvidia_all_on_file	anthropic_employee_all	nvidia_employee_all	both	96	state	TX		6	0.0625		3

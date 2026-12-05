@@ -1,0 +1,358 @@
+id	view	value	raw_value	source_file	selector_or_formula
+c1-001	C1	308	308	results_dose.tsv	coding=consensus, variant=full recorded window, tier=0 → n
+c1-002	C1	33	33	results_dose.tsv	coding=consensus, variant=full recorded window, tier=0 → cases
+c1-003	C1	10	10	member_table.tsv	Count consensus_critical_hostile ≥ 1 among the first 25 rows sorted by gifts descending, then name
+c1-004	C1	25	25	Card design	Rank cutoff for the card
+c1-005	C1	25	25	Card design	Rank cutoff for the card
+c1-006	C1	10	10	member_table.tsv	Count consensus_critical_hostile ≥ 1 among the first 25 rows sorted by gifts descending, then name
+c1-007	C1	25	25	Card design	Rank cutoff for the card
+c1-008	C1	50	50	Card design	Rank cutoff for the card
+c1-009	C1	17	17	member_table.tsv	Count consensus_critical_hostile ≥ 1 among the first 50 rows sorted by gifts descending, then name
+c1-010	C1	50	50	Card design	Rank cutoff for the card
+c1-011	C1	100	100	Card design	Rank cutoff for the card
+c1-012	C1	28	28	member_table.tsv	Count consensus_critical_hostile ≥ 1 among the first 100 rows sorted by gifts descending, then name
+c1-013	C1	100	100	Card design	Rank cutoff for the card
+c1-014	C1	50	50	results_or.tsv	coding=consensus, variant=full recorded window, stratum=all, exposure=anthropic_employee_any, outcome=any_critical_hostile → exposed_case
+c1-015	C1	200	200	results_or.tsv	coding=consensus, variant=full recorded window, stratum=all, exposure=anthropic_employee_any, outcome=any_critical_hostile → exposed_case + exposed_noncase
+c1-016	C1	Nov. 27–Dec. 4, 2026	2026-11-27/2026-12-04	build.py arguments	--window-start and --window-end, Chicago dates
+c1-017	C1	93.1%	0.9314285714	agreement.tsv	field=critical_hostile, population=all selected posts → raw_agreement
+c1-018	C1	525	525	agreement.tsv	field=critical_hostile, population=all selected posts → n
+c1-019	C1	Dec. 4, 2026	2026-12-04	TZ=America/Chicago date +%F	Chicago build date, reproducible with --built-date
+c1-020	C1	508	508	member_table.tsv	Count rows in the selected analysis member table
+c1-021	C1	508	508	member_table.tsv	Count rows in the selected analysis member table
+c1-022	C1	533	533	analysis-w1/member_table.tsv	Count rows in the full first-window roster
+c1-023	C1	508	508	member_table.tsv	Count rows in the selected analysis member table
+c1-024	C1	533	533	analysis-w1/member_table.tsv	Count rows in the full first-window roster
+c1-025	C1	1	1	Card design	View identifier assigned in the study specification
+c2-001	C2	25	25	Card design	Up to the first 25 members for the requested ranking
+c2-002	C2	10	10	member_table.tsv	Among the first 25 by employee gifts and name, count consensus_critical_hostile ≥ 1
+c2-003	C2	11%	0.1071428571	results_dose.tsv	coding=consensus, variant=full recorded window, tier=0 → share
+c2-004	C2	15	15	member_table.tsv	Among the first 25 by employee gifts and name, count consensus_critical_hostile = 0
+c2-005	C2	33	33	results_dose.tsv	coding=consensus, variant=full recorded window, tier=0 → cases
+c2-006	C2	308	308	results_dose.tsv	coding=consensus, variant=full recorded window, tier=0 → n
+c2-007	C2	1	1	member_table.tsv	Position of R000618 by dollar total descending, then name
+c2-008	C2	$234,500	234500.00	member_table.tsv	bioguide=R000618 → anthropic_employee_all
+c2-009	C2	6	6	member_table.tsv	bioguide=R000618 → consensus_critical_hostile
+c2-010	C2	2	2	member_table.tsv	Position of O000174 by dollar total descending, then name
+c2-011	C2	$218,639	218639.00	member_table.tsv	bioguide=O000174 → anthropic_employee_all
+c2-012	C2	3	3	member_table.tsv	Position of R000605 by dollar total descending, then name
+c2-013	C2	$161,600	161600.00	member_table.tsv	bioguide=R000605 → anthropic_employee_all
+c2-014	C2	4	4	member_table.tsv	Position of G000558 by dollar total descending, then name
+c2-015	C2	$147,413	147413.22	member_table.tsv	bioguide=G000558 → anthropic_employee_all
+c2-016	C2	5	5	member_table.tsv	Position of W000805 by dollar total descending, then name
+c2-017	C2	$133,000	133000.00	member_table.tsv	bioguide=W000805 → anthropic_employee_all
+c2-018	C2	3	3	member_table.tsv	bioguide=W000805 → consensus_critical_hostile
+c2-019	C2	6	6	member_table.tsv	Position of S001198 by dollar total descending, then name
+c2-020	C2	$127,000	127000.00	member_table.tsv	bioguide=S001198 → anthropic_employee_all
+c2-021	C2	7	7	member_table.tsv	Position of M001244 by dollar total descending, then name
+c2-022	C2	$125,000	125000.00	member_table.tsv	bioguide=M001244 → anthropic_employee_all
+c2-023	C2	8	8	member_table.tsv	Position of W000437 by dollar total descending, then name
+c2-024	C2	$112,000	112000.00	member_table.tsv	bioguide=W000437 → anthropic_employee_all
+c2-025	C2	9	9	member_table.tsv	Position of H001104 by dollar total descending, then name
+c2-026	C2	$108,500	108500.00	member_table.tsv	bioguide=H001104 → anthropic_employee_all
+c2-027	C2	10	10	member_table.tsv	Position of B001277 by dollar total descending, then name
+c2-028	C2	$107,000	107000.00	member_table.tsv	bioguide=B001277 → anthropic_employee_all
+c2-029	C2	1	1	member_table.tsv	bioguide=B001277 → consensus_critical_hostile
+c2-030	C2	11	11	member_table.tsv	Position of C001095 by dollar total descending, then name
+c2-031	C2	$106,000	106000.00	member_table.tsv	bioguide=C001095 → anthropic_employee_all
+c2-032	C2	2	2	member_table.tsv	bioguide=C001095 → consensus_critical_hostile
+c2-033	C2	12	12	member_table.tsv	Position of C001047 by dollar total descending, then name
+c2-034	C2	$104,000	104000.00	member_table.tsv	bioguide=C001047 → anthropic_employee_all
+c2-035	C2	13	13	member_table.tsv	Position of O000019 by dollar total descending, then name
+c2-036	C2	$102,257	102257.18	member_table.tsv	bioguide=O000019 → anthropic_employee_all
+c2-037	C2	14	14	member_table.tsv	Position of S001150 by dollar total descending, then name
+c2-038	C2	$99,500	99500.00	member_table.tsv	bioguide=S001150 → anthropic_employee_all
+c2-039	C2	15	15	member_table.tsv	Position of M001243 by dollar total descending, then name
+c2-040	C2	$91,000	91000.00	member_table.tsv	bioguide=M001243 → anthropic_employee_all
+c2-041	C2	6	6	member_table.tsv	bioguide=M001243 → consensus_critical_hostile
+c2-042	C2	16	16	member_table.tsv	Position of H000273 by dollar total descending, then name
+c2-043	C2	$91,000	91000.00	member_table.tsv	bioguide=H000273 → anthropic_employee_all
+c2-044	C2	2	2	member_table.tsv	bioguide=H000273 → consensus_critical_hostile
+c2-045	C2	17	17	member_table.tsv	Position of L000570 by dollar total descending, then name
+c2-046	C2	$84,500	84500.00	member_table.tsv	bioguide=L000570 → anthropic_employee_all
+c2-047	C2	18	18	member_table.tsv	Position of V000128 by dollar total descending, then name
+c2-048	C2	$84,000	84000.00	member_table.tsv	bioguide=V000128 → anthropic_employee_all
+c2-049	C2	4	4	member_table.tsv	bioguide=V000128 → consensus_critical_hostile
+c2-050	C2	19	19	member_table.tsv	Position of L000582 by dollar total descending, then name
+c2-051	C2	$84,000	84000.00	member_table.tsv	bioguide=L000582 → anthropic_employee_all
+c2-052	C2	20	20	member_table.tsv	Position of S001184 by dollar total descending, then name
+c2-053	C2	$75,000	75000.00	member_table.tsv	bioguide=S001184 → anthropic_employee_all
+c2-054	C2	1	1	member_table.tsv	bioguide=S001184 → consensus_critical_hostile
+c2-055	C2	21	21	member_table.tsv	Position of P000614 by dollar total descending, then name
+c2-056	C2	$70,650	70650.00	member_table.tsv	bioguide=P000614 → anthropic_employee_all
+c2-057	C2	22	22	member_table.tsv	Position of B001319 by dollar total descending, then name
+c2-058	C2	$69,500	69500.00	member_table.tsv	bioguide=B001319 → anthropic_employee_all
+c2-059	C2	5	5	member_table.tsv	bioguide=B001319 → consensus_critical_hostile
+c2-060	C2	23	23	member_table.tsv	Position of P000034 by dollar total descending, then name
+c2-061	C2	$68,300	68300.00	member_table.tsv	bioguide=P000034 → anthropic_employee_all
+c2-062	C2	24	24	member_table.tsv	Position of P000145 by dollar total descending, then name
+c2-063	C2	$67,950	67950.00	member_table.tsv	bioguide=P000145 → anthropic_employee_all
+c2-064	C2	1	1	member_table.tsv	bioguide=P000145 → consensus_critical_hostile
+c2-065	C2	25	25	member_table.tsv	Position of S000510 by dollar total descending, then name
+c2-066	C2	$65,000	65000.00	member_table.tsv	bioguide=S000510 → anthropic_employee_all
+c2-067	C2	Nov. 27–Dec. 4, 2026	2026-11-27/2026-12-04	build.py arguments	--window-start and --window-end, Chicago dates
+c2-068	C2	93.1%	0.9314285714	agreement.tsv	field=critical_hostile, population=all selected posts → raw_agreement
+c2-069	C2	525	525	agreement.tsv	field=critical_hostile, population=all selected posts → n
+c2-070	C2	Dec. 4, 2026	2026-12-04	TZ=America/Chicago date +%F	Chicago build date, reproducible with --built-date
+c2-071	C2	508	508	member_table.tsv	Count rows in the selected analysis member table
+c2-072	C2	508	508	member_table.tsv	Count rows in the selected analysis member table
+c2-073	C2	533	533	analysis-w1/member_table.tsv	Count rows in the full first-window roster
+c2-074	C2	508	508	member_table.tsv	Count rows in the selected analysis member table
+c2-075	C2	533	533	analysis-w1/member_table.tsv	Count rows in the full first-window roster
+c2-076	C2	2	2	Card design	View identifier assigned in the study specification
+c3-001	C3	25	25	Card design	Up to the first 25 members for the requested ranking
+c3-002	C3	17	17	member_table.tsv	Among the first 25 by critical posts, intensity and name, count positive anthropic_employee_all
+c3-003	C3	8	8	member_table.tsv	Among the first 25 by critical posts, intensity and name, count zero anthropic_employee_all
+c3-004	C3	39.4%	0.3937007874015748031496062992	results_or.tsv	coding=consensus, variant=full recorded window, stratum=all, exposure=anthropic_employee_any, outcome=any_critical_hostile → (exposed_case + exposed_noncase) / n
+c3-005	C3	200	200	results_or.tsv	coding=consensus, variant=full recorded window, stratum=all, exposure=anthropic_employee_any, outcome=any_critical_hostile → exposed_case + exposed_noncase
+c3-006	C3	508	508	results_or.tsv	coding=consensus, variant=full recorded window, stratum=all, exposure=anthropic_employee_any, outcome=any_critical_hostile → n
+c3-007	C3	1	1	member_table.tsv	Position of W000817 by post count descending, intensity descending, then name
+c3-008	C3	$0	0.00	top_posters.tsv	coding=consensus, ranked_by=critical_hostile, bioguide=W000817 → anthropic_employee_all
+c3-009	C3	10	10	top_posters.tsv	coding=consensus, ranked_by=critical_hostile, bioguide=W000817 → critical_hostile
+c3-010	C3	2	2	member_table.tsv	Position of C001056 by post count descending, intensity descending, then name
+c3-011	C3	$7,000	7000.00	top_posters.tsv	coding=consensus, ranked_by=critical_hostile, bioguide=C001056 → anthropic_employee_all
+c3-012	C3	8	8	top_posters.tsv	coding=consensus, ranked_by=critical_hostile, bioguide=C001056 → critical_hostile
+c3-013	C3	3	3	member_table.tsv	Position of K000394 by post count descending, intensity descending, then name
+c3-014	C3	$500	500.00	top_posters.tsv	coding=consensus, ranked_by=critical_hostile, bioguide=K000394 → anthropic_employee_all
+c3-015	C3	7	7	top_posters.tsv	coding=consensus, ranked_by=critical_hostile, bioguide=K000394 → critical_hostile
+c3-016	C3	4	4	member_table.tsv	Position of C001113 by post count descending, intensity descending, then name
+c3-017	C3	$10,000	10000.00	top_posters.tsv	coding=consensus, ranked_by=critical_hostile, bioguide=C001113 → anthropic_employee_all
+c3-018	C3	7	7	top_posters.tsv	coding=consensus, ranked_by=critical_hostile, bioguide=C001113 → critical_hostile
+c3-019	C3	5	5	member_table.tsv	Position of A000382 by post count descending, intensity descending, then name
+c3-020	C3	$20	20.00	top_posters.tsv	coding=consensus, ranked_by=critical_hostile, bioguide=A000382 → anthropic_employee_all
+c3-021	C3	7	7	top_posters.tsv	coding=consensus, ranked_by=critical_hostile, bioguide=A000382 → critical_hostile
+c3-022	C3	6	6	member_table.tsv	Position of S000148 by post count descending, intensity descending, then name
+c3-023	C3	$0	0.00	top_posters.tsv	coding=consensus, ranked_by=critical_hostile, bioguide=S000148 → anthropic_employee_all
+c3-024	C3	6	6	top_posters.tsv	coding=consensus, ranked_by=critical_hostile, bioguide=S000148 → critical_hostile
+c3-025	C3	7	7	member_table.tsv	Position of R000618 by post count descending, intensity descending, then name
+c3-026	C3	$234,500	234500.00	top_posters.tsv	coding=consensus, ranked_by=critical_hostile, bioguide=R000618 → anthropic_employee_all
+c3-027	C3	6	6	top_posters.tsv	coding=consensus, ranked_by=critical_hostile, bioguide=R000618 → critical_hostile
+c3-028	C3	8	8	member_table.tsv	Position of K000391 by post count descending, intensity descending, then name
+c3-029	C3	$37,035	37035.00	top_posters.tsv	coding=consensus, ranked_by=critical_hostile, bioguide=K000391 → anthropic_employee_all
+c3-030	C3	6	6	top_posters.tsv	coding=consensus, ranked_by=critical_hostile, bioguide=K000391 → critical_hostile
+c3-031	C3	9	9	member_table.tsv	Position of M001243 by post count descending, intensity descending, then name
+c3-032	C3	$91,000	91000.00	top_posters.tsv	coding=consensus, ranked_by=critical_hostile, bioguide=M001243 → anthropic_employee_all
+c3-033	C3	6	6	top_posters.tsv	coding=consensus, ranked_by=critical_hostile, bioguide=M001243 → critical_hostile
+c3-034	C3	10	10	member_table.tsv	Position of C001088 by post count descending, intensity descending, then name
+c3-035	C3	$33,000	33000.00	top_posters.tsv	coding=consensus, ranked_by=critical_hostile, bioguide=C001088 → anthropic_employee_all
+c3-036	C3	5	5	top_posters.tsv	coding=consensus, ranked_by=critical_hostile, bioguide=C001088 → critical_hostile
+c3-037	C3	11	11	member_table.tsv	Position of K000389 by post count descending, intensity descending, then name
+c3-038	C3	$55,800	55800.00	top_posters.tsv	coding=consensus, ranked_by=critical_hostile, bioguide=K000389 → anthropic_employee_all
+c3-039	C3	5	5	top_posters.tsv	coding=consensus, ranked_by=critical_hostile, bioguide=K000389 → critical_hostile
+c3-040	C3	12	12	member_table.tsv	Position of L000601 by post count descending, intensity descending, then name
+c3-041	C3	$35,611	35611.11	top_posters.tsv	coding=consensus, ranked_by=critical_hostile, bioguide=L000601 → anthropic_employee_all
+c3-042	C3	5	5	top_posters.tsv	coding=consensus, ranked_by=critical_hostile, bioguide=L000601 → critical_hostile
+c3-043	C3	13	13	member_table.tsv	Position of M001194 by post count descending, intensity descending, then name
+c3-044	C3	$31,750	31750.00	top_posters.tsv	coding=consensus, ranked_by=critical_hostile, bioguide=M001194 → anthropic_employee_all
+c3-045	C3	5	5	top_posters.tsv	coding=consensus, ranked_by=critical_hostile, bioguide=M001194 → critical_hostile
+c3-046	C3	14	14	member_table.tsv	Position of B001319 by post count descending, intensity descending, then name
+c3-047	C3	$69,500	69500.00	top_posters.tsv	coding=consensus, ranked_by=critical_hostile, bioguide=B001319 → anthropic_employee_all
+c3-048	C3	5	5	top_posters.tsv	coding=consensus, ranked_by=critical_hostile, bioguide=B001319 → critical_hostile
+c3-049	C3	15	15	member_table.tsv	Position of V000128 by post count descending, intensity descending, then name
+c3-050	C3	$84,000	84000.00	top_posters.tsv	coding=consensus, ranked_by=critical_hostile, bioguide=V000128 → anthropic_employee_all
+c3-051	C3	4	4	top_posters.tsv	coding=consensus, ranked_by=critical_hostile, bioguide=V000128 → critical_hostile
+c3-052	C3	16	16	member_table.tsv	Position of B001303 by post count descending, intensity descending, then name
+c3-053	C3	$12,000	12000.00	top_posters.tsv	coding=consensus, ranked_by=critical_hostile, bioguide=B001303 → anthropic_employee_all
+c3-054	C3	4	4	top_posters.tsv	coding=consensus, ranked_by=critical_hostile, bioguide=B001303 → critical_hostile
+c3-055	C3	17	17	member_table.tsv	Position of L000593 by post count descending, intensity descending, then name
+c3-056	C3	$0	0.00	top_posters.tsv	coding=consensus, ranked_by=critical_hostile, bioguide=L000593 → anthropic_employee_all
+c3-057	C3	4	4	top_posters.tsv	coding=consensus, ranked_by=critical_hostile, bioguide=L000593 → critical_hostile
+c3-058	C3	18	18	member_table.tsv	Position of B001318 by post count descending, intensity descending, then name
+c3-059	C3	$20,500	20500.00	top_posters.tsv	coding=consensus, ranked_by=critical_hostile, bioguide=B001318 → anthropic_employee_all
+c3-060	C3	4	4	top_posters.tsv	coding=consensus, ranked_by=critical_hostile, bioguide=B001318 → critical_hostile
+c3-061	C3	19	19	member_table.tsv	Position of W000790 by post count descending, intensity descending, then name
+c3-062	C3	$40,000	40000.00	top_posters.tsv	coding=consensus, ranked_by=critical_hostile, bioguide=W000790 → anthropic_employee_all
+c3-063	C3	3	3	top_posters.tsv	coding=consensus, ranked_by=critical_hostile, bioguide=W000790 → critical_hostile
+c3-064	C3	20	20	member_table.tsv	Position of M001199 by post count descending, intensity descending, then name
+c3-065	C3	$57,000	57000.00	top_posters.tsv	coding=consensus, ranked_by=critical_hostile, bioguide=M001199 → anthropic_employee_all
+c3-066	C3	3	3	top_posters.tsv	coding=consensus, ranked_by=critical_hostile, bioguide=M001199 → critical_hostile
+c3-067	C3	21	21	member_table.tsv	Position of W000831 by post count descending, intensity descending, then name
+c3-068	C3	$0	0.00	top_posters.tsv	coding=consensus, ranked_by=critical_hostile, bioguide=W000831 → anthropic_employee_all
+c3-069	C3	3	3	top_posters.tsv	coding=consensus, ranked_by=critical_hostile, bioguide=W000831 → critical_hostile
+c3-070	C3	22	22	member_table.tsv	Position of F000484 by post count descending, intensity descending, then name
+c3-071	C3	$0	0.00	top_posters.tsv	coding=consensus, ranked_by=critical_hostile, bioguide=F000484 → anthropic_employee_all
+c3-072	C3	3	3	top_posters.tsv	coding=consensus, ranked_by=critical_hostile, bioguide=F000484 → critical_hostile
+c3-073	C3	23	23	member_table.tsv	Position of M001143 by post count descending, intensity descending, then name
+c3-074	C3	$0	0.00	top_posters.tsv	coding=consensus, ranked_by=critical_hostile, bioguide=M001143 → anthropic_employee_all
+c3-075	C3	3	3	top_posters.tsv	coding=consensus, ranked_by=critical_hostile, bioguide=M001143 → critical_hostile
+c3-076	C3	24	24	member_table.tsv	Position of B001322 by post count descending, intensity descending, then name
+c3-077	C3	$0	0.00	top_posters.tsv	coding=consensus, ranked_by=critical_hostile, bioguide=B001322 → anthropic_employee_all
+c3-078	C3	3	3	top_posters.tsv	coding=consensus, ranked_by=critical_hostile, bioguide=B001322 → critical_hostile
+c3-079	C3	25	25	member_table.tsv	Position of G000598 by post count descending, intensity descending, then name
+c3-080	C3	$0	0.00	top_posters.tsv	coding=consensus, ranked_by=critical_hostile, bioguide=G000598 → anthropic_employee_all
+c3-081	C3	3	3	top_posters.tsv	coding=consensus, ranked_by=critical_hostile, bioguide=G000598 → critical_hostile
+c3-082	C3	Nov. 27–Dec. 4, 2026	2026-11-27/2026-12-04	build.py arguments	--window-start and --window-end, Chicago dates
+c3-083	C3	93.1%	0.9314285714	agreement.tsv	field=critical_hostile, population=all selected posts → raw_agreement
+c3-084	C3	525	525	agreement.tsv	field=critical_hostile, population=all selected posts → n
+c3-085	C3	Dec. 4, 2026	2026-12-04	TZ=America/Chicago date +%F	Chicago build date, reproducible with --built-date
+c3-086	C3	508	508	member_table.tsv	Count rows in the selected analysis member table
+c3-087	C3	508	508	member_table.tsv	Count rows in the selected analysis member table
+c3-088	C3	533	533	analysis-w1/member_table.tsv	Count rows in the full first-window roster
+c3-089	C3	508	508	member_table.tsv	Count rows in the selected analysis member table
+c3-090	C3	533	533	analysis-w1/member_table.tsv	Count rows in the full first-window roster
+c3-091	C3	3	3	Card design	View identifier assigned in the study specification
+c4-001	C4	100	100	Card design	Posts standardised per 100 serving members
+c4-002	C4	69.0	69.00	coded_posts.tsv; member_table.tsv	100 × dated critical posts divided by serving members with gifts
+c4-003	C4	21.1	21.10389610389610389610389610	coded_posts.tsv; member_table.tsv	100 × dated critical posts divided by serving members without gifts
+c4-004	C4	138	138	coded_posts.tsv; member_table.tsv	Count consensus_critical_hostile=yes and repost_time_basis≠position for members with gifts
+c4-005	C4	200	200	results_or.tsv	coding=consensus, variant=full recorded window, stratum=all, exposure=anthropic_employee_any, outcome=any_critical_hostile → exposed_case + exposed_noncase
+c4-006	C4	65	65	coded_posts.tsv; member_table.tsv	Count consensus_critical_hostile=yes and repost_time_basis≠position for members with no gifts
+c4-007	C4	308	308	results_dose.tsv	coding=consensus, variant=full recorded window, tier=0 → n
+c4-008	C4	25	25	coded_posts.tsv	Shared mirrored count-axis tick scaled to the largest daily group count
+c4-009	C4	25	25	coded_posts.tsv	Shared mirrored count-axis tick scaled to the largest daily group count
+c4-010	C4	50	50	coded_posts.tsv	Shared mirrored count-axis tick scaled to the largest daily group count
+c4-011	C4	50	50	coded_posts.tsv	Shared mirrored count-axis tick scaled to the largest daily group count
+c4-012	C4	75	75	coded_posts.tsv	Shared mirrored count-axis tick scaled to the largest daily group count
+c4-013	C4	75	75	coded_posts.tsv	Shared mirrored count-axis tick scaled to the largest daily group count
+c4-014	C4	0	0	Card design	Shared baseline of both count series
+c4-015	C4	Nov. 27	2026-11-27	build.py arguments	First or last date of the requested window
+c4-016	C4	Dec. 1	2026-12-01	coded_posts.tsv	Among the highest daily totals across both groups; ties by earlier date
+c4-017	C4	Dec. 2	2026-12-02	coded_posts.tsv	Among the highest daily totals across both groups; ties by earlier date
+c4-018	C4	Dec. 3	2026-12-03	coded_posts.tsv	Among the highest daily totals across both groups; ties by earlier date
+c4-019	C4	Dec. 4	2026-12-04	coded_posts.tsv	Among the highest daily totals across both groups; ties by earlier date
+c4-020	C4	17	17	coded_posts.tsv	Count consensus_critical_hostile=yes and repost_time_basis≠position on Chicago date 2026-12-01
+c4-021	C4	Dec. 1	2026-12-01	coded_posts.tsv	Chicago date 2026-12-01 among highest daily totals
+c4-022	C4	34	34	coded_posts.tsv	Count consensus_critical_hostile=yes and repost_time_basis≠position on Chicago date 2026-12-02
+c4-023	C4	Dec. 2	2026-12-02	coded_posts.tsv	Chicago date 2026-12-02 among highest daily totals
+c4-024	C4	104	104	coded_posts.tsv	Count consensus_critical_hostile=yes and repost_time_basis≠position on Chicago date 2026-12-03
+c4-025	C4	Dec. 3	2026-12-03	coded_posts.tsv	Chicago date 2026-12-03 among highest daily totals
+c4-026	C4	25	25	coded_posts.tsv	Count consensus_critical_hostile=yes and repost_time_basis≠position on Chicago date 2026-12-04
+c4-027	C4	Dec. 4	2026-12-04	coded_posts.tsv	Chicago date 2026-12-04 among highest daily totals
+c4-028	C4	Dec. 1	2026-12-01	events.tsv; http://chinaselectcommittee.house.gov/media/press-releases/moolenaar-jensen-huang-has-been-very-naive-about-the-challenge-we-face-from-china	date=2026-12-01, label=House interview of Jensen Huang → date
+c4-029	C4	Dec. 2	2026-12-02	events.tsv; http://chinaselectcommittee.house.gov/media/press-releases/moolenaar-nvidia-s-top-lawyer-deepens-national-security-concerns	date=2026-12-02, label=House interview of Nvidia general counsel Tim Teter → date
+c4-030	C4	Dec. 3	2026-12-03	events.tsv; https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls	date=2026-12-03, label=Senate Banking hearing with Jensen Huang → date
+c4-031	C4	0	0	coded_posts.tsv	Count consensus_critical_hostile=yes and repost_time_basis=position
+c4-032	C4	1	1	coded_posts.tsv	Count coded posts with repost_time_basis=position
+c4-033	C4	Nov. 27–Dec. 4, 2026	2026-11-27/2026-12-04	build.py arguments	--window-start and --window-end, Chicago dates
+c4-034	C4	93.1%	0.9314285714	agreement.tsv	field=critical_hostile, population=all selected posts → raw_agreement
+c4-035	C4	525	525	agreement.tsv	field=critical_hostile, population=all selected posts → n
+c4-036	C4	Dec. 4, 2026	2026-12-04	TZ=America/Chicago date +%F	Chicago build date, reproducible with --built-date
+c4-037	C4	508	508	member_table.tsv	Count rows in the selected analysis member table
+c4-038	C4	533	533	analysis-w1/member_table.tsv	Count rows in the full first-window roster
+c4-039	C4	508	508	member_table.tsv	Count rows in the selected analysis member table
+c4-040	C4	533	533	analysis-w1/member_table.tsv	Count rows in the full first-window roster
+c4-041	C4	4	4	Card design	View identifier assigned in the study specification
+c5-001	C5	5	5	member_table.tsv	Smallest tier maximum of consensus_critical_hostile, minus one, after grouping by anthropic_employee_all
+c5-002	C5	1	1	member_table.tsv	Rank by consensus_critical_hostile, then summed intensity, then name
+c5-003	C5	2	2	member_table.tsv	Rank by consensus_critical_hostile, then summed intensity, then name
+c5-004	C5	3	3	member_table.tsv	Rank by consensus_critical_hostile, then summed intensity, then name
+c5-005	C5	4	4	member_table.tsv	Rank by consensus_critical_hostile, then summed intensity, then name
+c5-006	C5	5	5	member_table.tsv	Rank by consensus_critical_hostile, then summed intensity, then name
+c5-007	C5	6	6	member_table.tsv	Rank by consensus_critical_hostile, then summed intensity, then name
+c5-008	C5	7	7	member_table.tsv	Rank by consensus_critical_hostile, then summed intensity, then name
+c5-009	C5	8	8	member_table.tsv	Rank by consensus_critical_hostile, then summed intensity, then name
+c5-010	C5	0	0	Card design	Square-root axis tick chosen for the observed range of consensus_critical_hostile
+c5-011	C5	1	1	member_table.tsv	Square-root axis tick chosen for the observed range of consensus_critical_hostile
+c5-012	C5	4	4	member_table.tsv	Square-root axis tick chosen for the observed range of consensus_critical_hostile
+c5-013	C5	9	9	member_table.tsv	Square-root axis tick chosen for the observed range of consensus_critical_hostile
+c5-014	C5	16	16	member_table.tsv	Square-root axis tick chosen for the observed range of consensus_critical_hostile
+c5-015	C5	14	14	member_table.tsv	Count unnumbered D members in gift tier 0 with 1 critical posts
+c5-016	C5	7	7	member_table.tsv	Count unnumbered R members in gift tier 0 with 1 critical posts
+c5-017	C5	275	275	results_dose.tsv	coding=consensus, variant=full recorded window, tier=0 → n - cases
+c5-018	C5	55	55	results_dose.tsv	coding=consensus, variant=full recorded window, tier=1 → n - cases
+c5-019	C5	67	67	results_dose.tsv	coding=consensus, variant=full recorded window, tier=2 → n - cases
+c5-020	C5	28	28	results_dose.tsv	coding=consensus, variant=full recorded window, tier=3 → n - cases
+c5-021	C5	$0	0	results_dose.tsv	coding=consensus, variant=full recorded window, tier=0 → dollar amount parsed from definition
+c5-022	C5	$10,000	10000	results_dose.tsv	coding=consensus, variant=full recorded window, tier=2 → lower bound parsed from definition
+c5-023	C5	$10,000	10000	results_dose.tsv	coding=consensus, variant=full recorded window, tier=1 → upper bound parsed from definition
+c5-024	C5	$50,000	50000	results_dose.tsv	coding=consensus, variant=full recorded window, tier=3 → lower bound parsed from definition
+c5-025	C5	$50,000	50000	results_dose.tsv	coding=consensus, variant=full recorded window, tier=2 → upper bound parsed from definition
+c5-026	C5	10	10	top_posters.tsv	coding=consensus, ranked_by=critical_hostile, bioguide=W000817 → critical_hostile
+c5-027	C5	$0	0.00	top_posters.tsv	coding=consensus, ranked_by=critical_hostile, bioguide=W000817 → anthropic_employee_all
+c5-028	C5	8	8	top_posters.tsv	coding=consensus, ranked_by=critical_hostile, bioguide=C001056 → critical_hostile
+c5-029	C5	$7,000	7000.00	top_posters.tsv	coding=consensus, ranked_by=critical_hostile, bioguide=C001056 → anthropic_employee_all
+c5-030	C5	7	7	top_posters.tsv	coding=consensus, ranked_by=critical_hostile, bioguide=K000394 → critical_hostile
+c5-031	C5	$500	500.00	top_posters.tsv	coding=consensus, ranked_by=critical_hostile, bioguide=K000394 → anthropic_employee_all
+c5-032	C5	7	7	top_posters.tsv	coding=consensus, ranked_by=critical_hostile, bioguide=C001113 → critical_hostile
+c5-033	C5	$10,000	10000.00	top_posters.tsv	coding=consensus, ranked_by=critical_hostile, bioguide=C001113 → anthropic_employee_all
+c5-034	C5	7	7	top_posters.tsv	coding=consensus, ranked_by=critical_hostile, bioguide=A000382 → critical_hostile
+c5-035	C5	$20	20.00	top_posters.tsv	coding=consensus, ranked_by=critical_hostile, bioguide=A000382 → anthropic_employee_all
+c5-036	C5	6	6	top_posters.tsv	coding=consensus, ranked_by=critical_hostile, bioguide=S000148 → critical_hostile
+c5-037	C5	$0	0.00	top_posters.tsv	coding=consensus, ranked_by=critical_hostile, bioguide=S000148 → anthropic_employee_all
+c5-038	C5	6	6	top_posters.tsv	coding=consensus, ranked_by=critical_hostile, bioguide=R000618 → critical_hostile
+c5-039	C5	$234,500	234500.00	top_posters.tsv	coding=consensus, ranked_by=critical_hostile, bioguide=R000618 → anthropic_employee_all
+c5-040	C5	6	6	top_posters.tsv	coding=consensus, ranked_by=critical_hostile, bioguide=K000391 → critical_hostile
+c5-041	C5	$37,035	37035.00	top_posters.tsv	coding=consensus, ranked_by=critical_hostile, bioguide=K000391 → anthropic_employee_all
+c5-042	C5	425	425	member_table.tsv	Count serving members with consensus_critical_hostile = 0
+c5-043	C5	508	508	results_or.tsv	coding=consensus, variant=full recorded window, stratum=all, exposure=anthropic_employee_any, outcome=any_critical_hostile → n
+c5-044	C5	Nov. 27–Dec. 4, 2026	2026-11-27/2026-12-04	build.py arguments	--window-start and --window-end, Chicago dates
+c5-045	C5	93.1%	0.9314285714	agreement.tsv	field=critical_hostile, population=all selected posts → raw_agreement
+c5-046	C5	525	525	agreement.tsv	field=critical_hostile, population=all selected posts → n
+c5-047	C5	Dec. 4, 2026	2026-12-04	TZ=America/Chicago date +%F	Chicago build date, reproducible with --built-date
+c5-048	C5	508	508	member_table.tsv	Count rows in the selected analysis member table
+c5-049	C5	508	508	member_table.tsv	Count rows in the selected analysis member table
+c5-050	C5	533	533	analysis-w1/member_table.tsv	Count rows in the full first-window roster
+c5-051	C5	508	508	member_table.tsv	Count rows in the selected analysis member table
+c5-052	C5	533	533	analysis-w1/member_table.tsv	Count rows in the full first-window roster
+c5-053	C5	5	5	Card design	View identifier assigned in the study specification
+c6-001	C6	200	200	results_or.tsv	coding=consensus, variant=full recorded window, stratum=all, exposure=anthropic_employee_any, outcome=any_critical_hostile → exposed_case + exposed_noncase
+c6-002	C6	39%	0.3937007874015748031496062992	results_or.tsv	coding=consensus, variant=full recorded window, stratum=all, exposure=anthropic_employee_any, outcome=any_critical_hostile → (exposed_case + exposed_noncase) / n
+c6-003	C6	60%	0.6024096385542168674698795181	results_or.tsv	coding=consensus, variant=full recorded window, stratum=all, exposure=anthropic_employee_any, outcome=any_critical_hostile → exposed_case / (exposed_case + unexposed_case)
+c6-004	C6	0%	0	Card design	Share-axis tick between zero and one
+c6-005	C6	25%	0.25	Card design	Share-axis tick between zero and one
+c6-006	C6	50%	0.5	Card design	Share-axis tick between zero and one
+c6-007	C6	75%	0.75	Card design	Share-axis tick between zero and one
+c6-008	C6	100%	1	Card design	Share-axis tick between zero and one
+c6-009	C6	25	25	Card design	Rank cutoff for the card
+c6-010	C6	4.9%	0.04921259842519685039370078740	member_table.tsv	Rank cutoff 25 divided by all serving members
+c6-011	C6	12.0%	0.1204819277108433734939759036	member_table.tsv	Members with a critical post through rank 25 divided by all who posted
+c6-012	C6	83	83	results_or.tsv	coding=consensus, variant=full recorded window, stratum=all, exposure=anthropic_employee_any, outcome=any_critical_hostile → exposed_case + unexposed_case
+c6-013	C6	25	25	Card design	Rank cutoff for the card
+c6-014	C6	508	508	results_or.tsv	coding=consensus, variant=full recorded window, stratum=all, exposure=anthropic_employee_any, outcome=any_critical_hostile → n
+c6-015	C6	10	10	member_table.tsv	Count consensus_critical_hostile ≥ 1 among the first 25 rows sorted by gifts descending, then name
+c6-016	C6	100	100	Card design	Rank cutoff for the card
+c6-017	C6	19.7%	0.1968503937007874015748031496	member_table.tsv	Rank cutoff 100 divided by all serving members
+c6-018	C6	33.7%	0.3373493975903614457831325301	member_table.tsv	Members with a critical post through rank 100 divided by all who posted
+c6-019	C6	83	83	results_or.tsv	coding=consensus, variant=full recorded window, stratum=all, exposure=anthropic_employee_any, outcome=any_critical_hostile → exposed_case + unexposed_case
+c6-020	C6	100	100	Card design	Rank cutoff for the card
+c6-021	C6	508	508	results_or.tsv	coding=consensus, variant=full recorded window, stratum=all, exposure=anthropic_employee_any, outcome=any_critical_hostile → n
+c6-022	C6	28	28	member_table.tsv	Count consensus_critical_hostile ≥ 1 among the first 100 rows sorted by gifts descending, then name
+c6-023	C6	39.4%	0.3937007874015748031496062992	results_or.tsv	coding=consensus, variant=full recorded window, stratum=all, exposure=anthropic_employee_any, outcome=any_critical_hostile → (exposed_case + exposed_noncase) / n
+c6-024	C6	60.2%	0.6024096385542168674698795181	results_or.tsv	coding=consensus, variant=full recorded window, stratum=all, exposure=anthropic_employee_any, outcome=any_critical_hostile → exposed_case / (exposed_case + unexposed_case)
+c6-025	C6	83	83	results_or.tsv	coding=consensus, variant=full recorded window, stratum=all, exposure=anthropic_employee_any, outcome=any_critical_hostile → exposed_case + unexposed_case
+c6-026	C6	200	200	results_or.tsv	coding=consensus, variant=full recorded window, stratum=all, exposure=anthropic_employee_any, outcome=any_critical_hostile → exposed_case + exposed_noncase
+c6-027	C6	508	508	results_or.tsv	coding=consensus, variant=full recorded window, stratum=all, exposure=anthropic_employee_any, outcome=any_critical_hostile → n
+c6-028	C6	50	50	results_or.tsv	coding=consensus, variant=full recorded window, stratum=all, exposure=anthropic_employee_any, outcome=any_critical_hostile → exposed_case
+c6-029	C6	Nov. 27–Dec. 4, 2026	2026-11-27/2026-12-04	build.py arguments	--window-start and --window-end, Chicago dates
+c6-030	C6	93.1%	0.9314285714	agreement.tsv	field=critical_hostile, population=all selected posts → raw_agreement
+c6-031	C6	525	525	agreement.tsv	field=critical_hostile, population=all selected posts → n
+c6-032	C6	Dec. 4, 2026	2026-12-04	TZ=America/Chicago date +%F	Chicago build date, reproducible with --built-date
+c6-033	C6	508	508	member_table.tsv	Count rows in the selected analysis member table
+c6-034	C6	508	508	member_table.tsv	Count rows in the selected analysis member table
+c6-035	C6	533	533	analysis-w1/member_table.tsv	Count rows in the full first-window roster
+c6-036	C6	508	508	member_table.tsv	Count rows in the selected analysis member table
+c6-037	C6	533	533	analysis-w1/member_table.tsv	Count rows in the full first-window roster
+c6-038	C6	6	6	Card design	View identifier assigned in the study specification
+c7-001	C7	1	1	Card design	First rank in the band
+c7-002	C7	25	25	Card design	Last rank in the band
+c7-003	C7	10	10	member_table.tsv	Ranks 1–25 by employee gifts descending, then name; count consensus_critical_hostile ≥ 1
+c7-004	C7	25	25	member_table.tsv	Ranks 1–25 by employee gifts descending, then name; count members
+c7-005	C7	40%	0.4	member_table.tsv	Ranks 1–25 by employee gifts descending, then name; count who posted divided by group members
+c7-006	C7	26	26	Card design	First rank in the band
+c7-007	C7	50	50	Card design	Last rank in the band
+c7-008	C7	7	7	member_table.tsv	Ranks 26–50 by employee gifts descending, then name; count consensus_critical_hostile ≥ 1
+c7-009	C7	25	25	member_table.tsv	Ranks 26–50 by employee gifts descending, then name; count members
+c7-010	C7	28%	0.28	member_table.tsv	Ranks 26–50 by employee gifts descending, then name; count who posted divided by group members
+c7-011	C7	51	51	Card design	First rank in the band
+c7-012	C7	100	100	Card design	Last rank in the band
+c7-013	C7	11	11	member_table.tsv	Ranks 51–100 by employee gifts descending, then name; count consensus_critical_hostile ≥ 1
+c7-014	C7	50	50	member_table.tsv	Ranks 51–100 by employee gifts descending, then name; count members
+c7-015	C7	22%	0.22	member_table.tsv	Ranks 51–100 by employee gifts descending, then name; count who posted divided by group members
+c7-016	C7	101	101	Card design	First rank in the band
+c7-017	C7	200	200	Card design	Last rank in the band
+c7-018	C7	22	22	member_table.tsv	Ranks 101–200 by employee gifts descending, then name; count consensus_critical_hostile ≥ 1
+c7-019	C7	100	100	member_table.tsv	Ranks 101–200 by employee gifts descending, then name; count members
+c7-020	C7	22%	0.22	member_table.tsv	Ranks 101–200 by employee gifts descending, then name; count who posted divided by group members
+c7-021	C7	308	308	results_dose.tsv	coding=consensus, variant=full recorded window, tier=0 → n
+c7-022	C7	33	33	results_dose.tsv	coding=consensus, variant=full recorded window, tier=0 → cases
+c7-023	C7	11%	0.1071428571	results_dose.tsv	coding=consensus, variant=full recorded window, tier=0 → share
+c7-024	C7	Nov. 27–Dec. 4, 2026	2026-11-27/2026-12-04	build.py arguments	--window-start and --window-end, Chicago dates
+c7-025	C7	93.1%	0.9314285714	agreement.tsv	field=critical_hostile, population=all selected posts → raw_agreement
+c7-026	C7	525	525	agreement.tsv	field=critical_hostile, population=all selected posts → n
+c7-027	C7	Dec. 4, 2026	2026-12-04	TZ=America/Chicago date +%F	Chicago build date, reproducible with --built-date
+c7-028	C7	508	508	member_table.tsv	Count rows in the selected analysis member table
+c7-029	C7	508	508	member_table.tsv	Count rows in the selected analysis member table
+c7-030	C7	533	533	analysis-w1/member_table.tsv	Count rows in the full first-window roster
+c7-031	C7	508	508	member_table.tsv	Count rows in the selected analysis member table
+c7-032	C7	533	533	analysis-w1/member_table.tsv	Count rows in the full first-window roster
+c7-033	C7	7	7	Card design	View identifier assigned in the study specification

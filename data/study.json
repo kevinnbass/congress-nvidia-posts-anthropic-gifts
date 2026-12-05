@@ -7,5 +7,26 @@
   "selection_seed": 20261204,
   "next_window_end": "2026-12-04",
   "population_date": "2026-11-26",
-  "conduit_on_file_through": "2026-11-23"
+  "conduit_on_file_through": "2026-11-23",
+  "next_window_start": "2026-11-27",
+  "next_window_cutoff": "2026-12-04T18:44:10-06:00",
+  "batch_e_seed": 20261205,
+  "batch_f_seed": 20261206,
+  "cards_mode": "three-windows",
+  "harvest_done": "04:13 UTC on Dec. 5, 2026",
+  "batch_sent": "04:14:11 UTC",
+  "coverage_decision": "04:15 UTC",
+  "coverage_analysis": "04:15:58 UTC",
+  "omitted_off_blind_emails": 1,
+  "omitted_off_blind_street_addresses": 2,
+  "card_build_dates": {
+    "w1": "2026-12-04",
+    "w2": "2026-12-04",
+    "both": "2026-12-04"
+  },
+  "card_window_labels": {
+    "w1": null,
+    "w2": null,
+    "both": null
+  }
 }
