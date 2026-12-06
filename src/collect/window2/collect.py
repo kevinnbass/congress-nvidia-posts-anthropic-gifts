@@ -64,7 +64,7 @@ def pace() -> bool:
             return False
         if SERVICE_STOP.wait(wait):
             return False
-        _next_slot = time.monotonic() + 1.0 / RATE_PER_SEC
+        _next_slot = time.monotonic() + 1.0 / RATE_PER_SEC + 0.015
         return True
 
 
@@ -332,7 +332,8 @@ def account_restriction(body):
 
 
 def fetch_one(member: dict, *, with_replies: bool = False, overlap: bool = False,
-              first_page=None, preserve_extension=False) -> dict:
+              first_page=None, preserve_extension=False, page_request=None,
+              prior_empty_first=False, profile_lookup=None) -> dict:
     handle = member["handle"]
     user_id = member["user_id"]
     siblings = {s.lower() for s in member["sibling_handles"]}
@@ -361,7 +362,8 @@ def fetch_one(member: dict, *, with_replies: bool = False, overlap: bool = False
                 "old_reposts_unplaced": len(old_reposts_seen - dated_reposts),
                 "missing_times": len(missing_times),
             }) + "\n")
-        return {"status": status, "reason": reason, "observed_reason": observed_reason}
+        return {"status": status, "reason": reason, "observed_reason": observed_reason,
+                "pages": pages, "matched_pages": actor_pages, "saved": saved}
 
     # Membership and label were settled in the study's register. Use its
     # handle directly, checking attribution in every response as before.
@@ -378,6 +380,8 @@ def fetch_one(member: dict, *, with_replies: bool = False, overlap: bool = False
         if first_page is not None:
             status, data = first_page
             first_page = None
+        elif page_request is not None:
+            status, data = page_request(url)
         else:
             status, data = http_json(url, tries=2 if cursor else 1)
         results = data.get("results") if isinstance(data, dict) else None
@@ -391,7 +395,12 @@ def fetch_one(member: dict, *, with_replies: bool = False, overlap: bool = False
             timeline_key = f"id:{user_id}"
             continue
         if status in (200, 204) and (status == 204 or results == []):
-            status2, data2 = http_json(url)
+            if page_request is None:
+                status2, data2 = http_json(url)
+            elif pages == 0 and prior_empty_first:
+                status2, data2 = status, data
+            else:
+                return finish("failed", "empty_page")
             results2 = data2.get("results") if isinstance(data2, dict) else None
             if status2 == 200 and isinstance(results2, list) and results2:
                 status, data, results = status2, data2, results2
@@ -399,7 +408,7 @@ def fetch_one(member: dict, *, with_replies: bool = False, overlap: bool = False
                 return finish("failed", account_restriction(data2) or f"timeline_{status2}")
             else:
                 if pages == 0:
-                    prof_status, profile = canonical_profile(member)
+                    prof_status, profile = (profile_lookup or canonical_profile)(member)
                     restriction = account_restriction(profile) if prof_status != 200 else ""
                     if restriction or prof_status in (401, 403, 429, "access_check"):
                         return finish("failed", restriction or f"profile_{prof_status}")

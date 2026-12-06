@@ -6,11 +6,11 @@ T000278	Tommy Tuberville	3	2	yes	no	19	0
 B001236	John Boozman	2	2	yes	yes	26	0
 C001095	Tom Cotton	2	2	yes	yes	10	2
 K000377	Mark Kelly	2	2	yes	yes	24	4
-G000574	Ruben Gallego	3	1	no	no	52	15
+G000574	Ruben Gallego	3	2	no	no	52	15
 S001150	Adam B. Schiff	3	2	yes	no	58	4
 P000145	Alex Padilla	2	2	yes	yes	40	2
 H000273	John W. Hickenlooper	2	2	yes	yes	26	10
-B001267	Michael F. Bennet	2	1	no	no	6	0
+B001267	Michael F. Bennet	2	2	yes	yes	6	0
 M001169	Christopher Murphy	2	2	yes	yes	0	0
 B001277	Richard Blumenthal	2	2	yes	yes	18	4
 C001088	Christopher A. Coons	3	3	yes	yes	22	10
@@ -41,7 +41,7 @@ A000382	Angela D. Alsobrooks	3	3	yes	yes	25	7
 V000128	Chris Van Hollen	2	2	yes	yes	18	5
 K000383	Angus S., Jr. King	1	1	yes	yes	0	0
 C001035	Susan M. Collins	1	1	yes	yes	1	0
-S001208	Elissa Slotkin	3	1	no	no	29	5
+S001208	Elissa Slotkin	3	2	no	no	29	5
 P000595	Gary C. Peters	2	2	yes	yes	4	0
 K000367	Amy Klobuchar	2	2	yes	yes	31	0
 S001203	Tina Smith	2	2	yes	yes	16	2
@@ -69,12 +69,12 @@ S000148	Charles E. Schumer	2	2	yes	yes	18	6
 G000555	Kirsten E. Gillibrand	2	2	yes	yes	31	2
 M001242	Bernie Moreno	1	1	yes	yes	21	2
 H001104	Jon Husted	2	2	yes	yes	12	4
-L000575	James Lankford	2	1	no	no	10	1
+L000575	James Lankford	2	2	yes	yes	10	1
 A000383	Alan Armstrong	1	1	yes	yes	29	1
 M001176	Jeff Merkley	2	2	yes	yes	21	0
 W000779	Ron Wyden	3	3	yes	yes	5	0
 M001243	David McCormick	2	2	yes	yes	42	12
-F000479	John Fetterman	3	2	yes	no	1	0
+F000479	John Fetterman	3	3	yes	yes	1	0
 R000122	Jack Reed	1	1	yes	yes	9	3
 W000802	Sheldon Whitehouse	2	2	yes	yes	41	3
 G000608	Darline Graham	1	1	yes	yes	0	0
@@ -85,7 +85,7 @@ H000601	Bill Hagerty	2	2	yes	yes	11	1
 B001243	Marsha Blackburn	3	3	yes	yes	34	2
 C001056	John Cornyn	2	2	yes	yes	106	30
 C001098	Ted Cruz	2	2	yes	yes	89	23
-C001114	John R. Curtis	2	0	no	no	0	0
+C001114	John R. Curtis	2	1	no	no	13	4
 L000577	Mike Lee	3	3	yes	yes	188	5
 W000805	Mark R. Warner	2	2	yes	yes	26	11
 K000384	Tim Kaine	2	2	yes	yes	9	0
@@ -147,7 +147,7 @@ C001112	Salud O. Carbajal	2	2	yes	yes	8	0
 R000599	Raul Ruiz	2	1	yes	no	20	1
 B001285	Julia Brownley	3	2	yes	no	0	0
 W000830	George Whitesides	2	2	yes	yes	30	6
-C001080	Judy Chu	2	1	no	no	44	2
+C001080	Judy Chu	2	2	yes	yes	44	2
 R000620	Luz M. Rivas	2	2	yes	yes	25	2
 F000483	Laura Friedman	3	2	yes	no	24	0
 C001123	Gilbert Ray Cisneros, Jr.	2	1	yes	no	12	0
@@ -162,7 +162,7 @@ T000472	Mark Takano	1	1	yes	yes	1	0
 K000397	Young Kim	2	2	yes	yes	14	0
 C000059	Ken Calvert	2	2	yes	yes	16	1
 G000598	Robert Garcia	3	2	yes	no	19	4
-W000187	Maxine Waters	2	1	yes	no	0	0
+W000187	Maxine Waters	2	2	yes	yes	0	0
 B001300	Nanette Diaz Barragán	2	2	yes	yes	10	1
 T000491	Derek Tran	2	2	yes	yes	7	1
 C001110	J. Luis Correa	1	1	yes	yes	7	0
@@ -173,14 +173,14 @@ P000608	Scott H. Peters	2	2	yes	yes	22	5
 J000305	Sara Jacobs	2	2	yes	yes	18	3
 V000130	Juan Vargas	1	1	yes	yes	4	0
 D000197	Diana DeGette	2	2	yes	yes	3	0
-N000191	Joe Neguse	2	1	no	no	8	1
+N000191	Joe Neguse	2	2	yes	yes	8	1
 H001100	Jeff Hurd	2	2	yes	yes	13	1
 B000825	Lauren Boebert	2	2	yes	yes	29	0
 C001137	Jeff Crank	2	2	yes	yes	0	0
 C001121	Jason Crow	2	2	yes	yes	22	1
 P000620	Brittany Pettersen	2	2	yes	yes	20	1
 E000300	Gabe Evans	2	2	yes	yes	2	1
-L000557	John B. Larson	1	0	no	no	4	0
+L000557	John B. Larson	1	1	yes	yes	4	0
 C001069	Joe Courtney	1	1	yes	yes	7	0
 D000216	Rosa L. DeLauro	2	2	yes	yes	14	0
 H001047	James A. Himes	1	1	yes	yes	3	1
@@ -251,7 +251,7 @@ B001315	Nikki Budzinski	2	2	yes	yes	22	1
 U000040	Lauren Underwood	3	2	yes	no	2	0
 M001211	Mary E. Miller	1	1	yes	yes	15	0
 L000585	Darin LaHood	2	2	yes	yes	5	0
-S001225	Eric Sorensen	2	1	yes	no	17	0
+S001225	Eric Sorensen	2	2	yes	yes	17	0
 M001214	Frank J. Mrvan	1	1	yes	yes	2	1
 Y000067	Rudy Yakym III	1	1	yes	yes	16	2
 S001188	Marlin A. Stutzman	2	2	yes	yes	20	3
@@ -274,14 +274,14 @@ B001282	Andy Barr	2	2	yes	yes	14	0
 S001176	Steve Scalise	1	1	yes	yes	6	1
 C001125	Troy A. Carter	1	1	yes	yes	26	0
 H001077	Clay Higgins	1	1	yes	yes	1	1
-J000299	Mike Johnson	3	1	no	no	6	0
+J000299	Mike Johnson	3	2	no	no	6	0
 L000595	Julia Letlow	2	2	yes	yes	4	0
 F000110	Cleo Fields	1	1	yes	yes	1	0
 N000015	Richard E. Neal	1	1	yes	yes	10	0
 M000312	James P. McGovern	1	1	yes	yes	10	1
 T000482	Lori Trahan	2	2	yes	yes	6	3
 A000148	Jake Auchincloss	2	2	yes	yes	10	3
-C001101	Katherine M. Clark	2	0	no	no	0	0
+C001101	Katherine M. Clark	2	1	no	no	11	2
 M001196	Seth Moulton	3	2	yes	no	2	0
 P000617	Ayanna Pressley	2	2	yes	yes	17	0
 L000562	Stephen F. Lynch	2	2	yes	yes	1	0
@@ -330,7 +330,7 @@ T000193	Bennie G. Thompson	2	2	yes	yes	8	1
 G000591	Michael Guest	2	2	yes	yes	21	0
 E000235	Mike Ezell	2	2	yes	yes	0	0
 Z000018	Ryan K. Zinke	1	1	yes	yes	2	0
-D000634	Troy Downing	4	2	no	no	13	1
+D000634	Troy Downing	4	3	yes	no	13	1
 D000230	Donald G. Davis	2	2	yes	yes	19	1
 R000305	Deborah K. Ross	2	2	yes	yes	23	1
 M001210	Gregory F. Murphy	2	2	yes	yes	1	0
@@ -353,7 +353,7 @@ P000614	Chris Pappas	2	2	yes	yes	15	2
 G000604	Maggie Goodlander	2	2	yes	yes	17	1
 N000188	Donald Norcross	1	1	yes	yes	6	0
 V000133	Jefferson Van Drew	1	1	yes	yes	0	0
-C001136	Herbert C. Conaway, Jr.	2	1	yes	no	4	0
+C001136	Herbert C. Conaway, Jr.	2	2	yes	yes	4	0
 S000522	Christopher H. Smith	1	0	none	no	0	0
 G000583	Josh Gottheimer	3	2	yes	no	33	5
 P000034	Frank Pallone, Jr.	2	2	yes	yes	27	2

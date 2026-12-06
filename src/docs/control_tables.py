@@ -17,7 +17,7 @@ def comparisons(expected, windows, rows, match, make_table, cells, share, estima
     controls = expected / "controls"
     odds = list(rows(controls / "results_controls_or.tsv"))
     models = list(rows(controls / "results_controls_models.tsv"))
-    crude, adjusted, first_cells, first_or, tests, group_models = [], [], [], [], [], []
+    crude, adjusted, first_cells, first_or, tests, group_models, parameter_rows = [], [], [], [], [], [], []
     sparse_notes = set()
     within = dict(coding="consensus", basis="matched_replay_since_2025",
                   variant="full recorded window", stratum="all")
@@ -29,6 +29,9 @@ def comparisons(expected, windows, rows, match, make_table, cells, share, estima
             assert a+b == int(pair[0]["exposed_in_population"]) and Decimal(a)/(a+b) > Decimal(c)/(c+d)
             if name in {"tech_other", "non_tech"}:
                 assert a + b > c + d
+            if name == "nvidia":
+                low, high = (Decimal(pair[1][field]) for field in ("ci_low", "ci_high"))
+                assert (low < 1 < high) if key == "w1" else (low > 1)
             crude.append([window, label, a+b, share(c, c+d),
                           *[f"{'/'.join(map(str, cells(row)))} · {estimate(row)}" for row in pair]])
             if key == "w1":
@@ -42,6 +45,8 @@ def comparisons(expected, windows, rows, match, make_table, cells, share, estima
                               model=model, term=term) for outcome in BOTH_OUTCOMES]
                 adjusted.append([window, title, label, *map(estimate, pair)])
                 if model == INDICATOR:
+                    if name == "anthropic":
+                        parameter_rows.append([window, *(f"{Decimal(r['events_or_nonevents_per_parameter']):.2f}" for r in pair)])
                     if key == "w1" and name != "fundraising":
                         first_or.append([label, *map(estimate, pair)])
                     for r in pair:
@@ -74,6 +79,8 @@ def comparisons(expected, windows, rows, match, make_table, cells, share, estima
              "Criticism cells and OR"], crude),
         control_models_table=make_table(
             ["Window", "Adjusted model", "Term", "Subject posting OR (CI)", "Criticism OR (CI)"], adjusted),
+        events_per_parameter_table=make_table(
+            ["Window", "Subject posting", "Criticism"], parameter_rows),
         level_one_controls=make_table(["Employee gifts", "Subject cells", "Criticism cells"], first_cells),
         level_one_adjusted=make_table(["Gift indicator", "Subject posting OR (CI)", "Criticism OR (CI)"], first_or),
         stratified_with_tests_table=make_table(

@@ -21,12 +21,13 @@
   "omitted_off_blind_street_addresses": 2,
   "card_build_dates": {
     "w1": "2026-12-04",
-    "w2": "2026-12-04",
-    "both": "2026-12-04"
+    "w2": "2026-12-05",
+    "both": "2026-12-05"
   },
   "card_window_labels": {
     "w1": null,
     "w2": null,
     "both": null
-  }
+  },
+  "batch_g_seed": 20261207
 }

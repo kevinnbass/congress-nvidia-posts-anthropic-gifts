@@ -28,7 +28,8 @@ def margins(groups, exposed):
 
 def matches_margins(folder):
     crosstab = [r for r in rows(folder / "results_crosstab.tsv")
-                if r["basis"] == BASIS and r["coding"] == "consensus" and r["stratum"] == "all"]
+                if r["basis"] == BASIS and r["coding"] == "consensus" and r["stratum"] == "all"
+                and r["variant"] == "full recorded window"]
     replay = {r["outcome"]: {} for r in crosstab}
     for r in crosstab:
         group = r["group"]
@@ -68,18 +69,14 @@ def matches_margins(folder):
 
 
 def check_tables(expected, out):
-    differences = []
-    for w in WINDOWS:
-        ref = expected / f"analysis_{w}"
-        actual = out / f"analysis-{w}"
-        for table in ref.glob("*.tsv"):
-            observed = actual / table.name
-            if not observed.is_file() or observed.read_bytes() != table.read_bytes():
-                differences.append(f"{ref.name}/{table.name}")
-    for name in ("coverage_members.tsv", "coverage_balance.tsv"):
-        if (out / name).read_bytes() != (expected / name).read_bytes():
-            differences.append(name)
-    return differences
+    sys.path.insert(0, str(HERE.parents[1]))
+    from reproduce import compare_table
+
+    pairs = [(path, out / f"analysis-{w}" / path.name)
+             for w in WINDOWS for path in (expected / f"analysis_{w}").glob("*.tsv")]
+    pairs.extend((expected / name, out / name) for name in ("coverage_members.tsv", "coverage_balance.tsv"))
+    return [message for pinned, actual in pairs
+            for message in compare_table(pinned, actual, str(pinned.relative_to(expected)), kind="analysis")]
 
 
 def main():
@@ -91,7 +88,7 @@ def main():
     if differences:
         raise SystemExit("Tables differing from the reference: " + ", ".join(differences))
     checks = sum(matches_margins(args.analysis / f"analysis-{w}") for w in WINDOWS)
-    print(f"Analysis tables match byte for byte. {checks} headline four-group margins match.")
+    print(f"Analysis tables match the release comparator. {checks} headline four-group margins match.")
     if (HERE / "verify_joint.py").is_file():
         from verify_joint import verify_census, verify_fixtures, verify_replay_amounts
 

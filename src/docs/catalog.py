@@ -5,12 +5,15 @@ import csv
 import hashlib
 import json
 from pathlib import Path
+from urllib.parse import quote
 
 ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / "data"
 EXPECTED = ROOT / "expected"
 
 INPUTS = {
+    "fit_validation.json": ("Counts from the row-order tests and the comparison with the preceding reference tables.",
+                             "Offline release verification of all fitted count and logistic models."),
     "controls/controls_by_member.tsv": ("One serving member per row, with matched net employee dollars and gift counts and itemized fundraising totals.",
                                       "Control replay using the same filed-report basis for both reference employers and the other employer groups."),
     "controls/employer_patterns.tsv": ("Employer/occupation regexes and filed spelling frequencies.",
@@ -68,25 +71,47 @@ INPUTS = {
     "posts/window1_coverage_snapshot.tsv": ("Historical coverage metadata columns retained in the first-window member table.",
                                            "The frozen coverage snapshot used to preserve the earlier first-window statistical output. It does not filter the first-window cohort."),
     "posts/window2/posts.tsv": ("Second-window topic-screened post rows, in selector input order.",
-                              "Final two-round harvest topic export with the fields used by selection and analysis."),
+                              "Final three-round harvest topic export with the fields used by selection and analysis."),
     "posts/window2/posts_all.tsv": ("All second-window post identities, selectively retained text and original field hashes.",
-                                  "Final two-round harvest all-post export. The same text selection and hashing rule as the first window is applied."),
+                                  "Final three-round harvest all-post export. The same text selection and hashing rule as the first window is applied."),
     "posts/window2/author_quote_text.tsv": ("Collected text of the author-related quote whose text was omitted from the all-posts export.",
                                           "Final hearing-week harvest. The exact UTF-8 text is checked against the original-text hash in the all-posts export."),
     "posts/window2/batch_e_topic_order.tsv": ("Identity and ordering of topic rows in the earlier second-window snapshot.",
                                             "First collection round. The selection tool takes the full post fields for these identities from the final export."),
+    "posts/window2/batch_f_topic_order.tsv": ("Identity and ordering of topic rows before the retry.",
+                                            "Second collection round. The selection tool uses this order to rebuild batch F."),
     "posts/window2/walks.tsv": ("One paired-pass outcome and latest stops per account-register row.",
-                              "Final two-round harvest walk export. Each row records the timeline and reply stops and scan bounds."),
+                              "Final three-round harvest walk export. Each row records the timeline and reply stops and scan bounds."),
     "posts/window2/coverage_members.tsv": ("Harvest member coverage using every register row, plus official-handle status.",
-                                         "Final two-round harvest aggregation by member."),
+                                         "Final three-round harvest aggregation by member."),
     "posts/window2/coverage_target.tsv": ("Frozen analysis coverage by member under the accepted-account rule and the sensitivity rules.",
                                          "Statistical analysis from the final walk ledger. The offline command recalculates this table."),
     "posts/window2/remaining_handles.tsv": ("Target accounts with incomplete walks and their latest stop reasons.",
                                           "Unfinished target subset of the final walk export."),
+    "posts/window2/coverage_alias_ruling.tsv": ("Earlier registered names with evidence of a same-ID companion whose two passes finished.",
+                                              "The published ruling uses saved first-window account identities and later public profile responses. SHA-256 replaces local receipt filenames."),
+    "posts/window2/identity_cases.tsv": ("Identity and route evidence for ambiguous timeline actors.",
+                                       "Public account IDs, recorded response status, screen names and SHA-256 of saved receipts."),
+    "posts/window2/still_failed.tsv": ("Remaining target handles, attempt times and outcomes.",
+                                     "Public account evidence and failure receipts. The alias ruling identifies earlier names with covered companions."),
+    "posts/window2/retry_scope.tsv": ("Handles eligible for the third round and their earlier and latest stops.",
+                                     "Join of the prior release's unfinished handles and the final walk ledger."),
+    "posts/window2/previous_members.tsv": ("Bioguides in the previous release's hearing-week cohort.",
+                                          "Previous released member table projected to its identity column."),
+    "posts/window2/previous_headline.tsv": ("Previous release's hearing-week and pooled headline cells and estimates.",
+                                           "Frozen-employee primary comparisons used to check the sensitivity that holds the earlier cohort fixed."),
+    "posts/window2/partial_window_headline.tsv": ("Headline odds and cells from the partial hearing-week analysis.",
+                                                 "Historical strict-coverage comparison used in the analysis report."),
+    "posts/window2/new_in_retry.tsv": ("Source IDs first exported on the retry, with member, date and topic flag.",
+                                      "Final hearing-week harvest compared with the prior release."),
+    "posts/window2/coding_batch_differences.tsv": ("Any differences between the final selection and the union of the blind batches.",
+                                                   "Whole-window selection by public status URL. A header-only table records an exact partition."),
+    "posts/window2/author_quoted_rows.tsv": ("Collected posts that refer to the study author's X account.",
+                                            "Harvest-side check against the released all-posts files and the blind selection."),
     "posts/window2/overlap_sample.tsv": ("Per-account counts and completion for the seeded overlap rewalk.",
                                        "November overlap comparison of source status IDs against the first-window export."),
     "posts/window2/overlap_differences.tsv": ("Status ID matches and one-sided IDs in the overlap sample.",
-                                            "Final two-round harvest comparison with the first-window snapshot."),
+                                            "Final three-round harvest comparison with the first-window snapshot."),
     "posts/window2/overlap_one_sided.tsv": ("One-sided overlap status IDs where both rewalk passes finished.",
                                           "Subset of the final overlap comparison."),
     "posts/window2/repost_date_bounds.tsv": ("Repost placement bounds from surrounding independently timed own posts.",
@@ -97,8 +122,11 @@ INPUTS = {
                                  "Unchanged selector against the earlier topic snapshot with the documented order and seed."),
     "coding/posts_blind_f.tsv": ("Second-window later blind batch.",
                                  "Unchanged selector applied to additions to the earlier selection."),
+    "coding/posts_blind_g.tsv": ("Second-window retry blind batch.",
+                                 "Unchanged selector applied to new URLs in the final selection."),
     "coding/key/posts_key_e.tsv": ("Analyst identity key for batch E.", "First second-window selection."),
     "coding/key/posts_key_f.tsv": ("Analyst identity key for batch F.", "Second second-window selection."),
+    "coding/key/posts_key_g.tsv": ("Analyst identity key for batch G.", "Third second-window selection."),
     "coding/CODEBOOK.md": ("Frozen instructions, field names and permitted labels.",
                            "Codebook shared by all blind readers before coding."),
     "coding/posts_blind.tsv": ("Shuffled, identity-free input sent to each reader.",
@@ -147,8 +175,10 @@ def describe(path):
                 "recode.tsv": (f"Fresh judgments on blind reader {reader}'s assigned sample.", "The reader's blind recode; header standardized to the codebook if absent."),
                 "checks.txt": (f"Validation receipt for blind reader {reader}.", "The reader's schema, coverage, exact-basis and recode checks."),
                 "report.md": (f"Counts and decision notes from blind reader {reader}, including the recode.",
-                              "The reader's report. Private access attestations were omitted."
-                              + (" Two phrases were reworded to meet the release's wording rules." if reader == "C" else ""))
+                              ("The reader's own coding notes." if key.startswith("coding/g/") else
+                               "The reader's report. Private access attestations were omitted.")
+                              + (" Two phrases were reworded to meet the release's wording rules."
+                                 if reader == "C" and not key.startswith("coding/g/") else ""))
             }[kind]
     elif path.parent.parent == EXPECTED and path.parent.name.startswith("analysis_") and path.name in ANALYSIS:
         source = "Frozen statistical output for the named period."
@@ -161,6 +191,12 @@ def describe(path):
     elif path == EXPECTED / "coverage_balance.tsv":
         return ("Composition of covered and uncovered members under each coverage rule.",
                 "Rebuilt from coverage by member, chamber, party and frozen employee gift exposure.")
+    elif path == EXPECTED / "coverage_counts.tsv":
+        return ("Coverage counts and excluded members for the primary rule and the four named sensitivity variants.",
+                "Member coverage independently recounted from the register, paired walks, alias ruling and previous cohort.")
+    elif path.is_relative_to(EXPECTED / "sensitivity_members"):
+        return ("Member-level figures for one coverage sensitivity in the hearing week or in both windows.",
+                "Rebuilt with the same coding and study definitions using the cohort identified in the filename.")
     elif path.parent == EXPECTED / "controls":
         control_outputs = {
             "results_controls_or.tsv": "Unadjusted odds, contingency cells, intervals and p values for the named exposures.",
@@ -179,7 +215,7 @@ def describe(path):
         return "Binary criticism vote counts for the third-read sensitivity.", "Derived from all three code files in the release. The primary analysis remains A/B."
     elif path == EXPECTED / "author_posts_in_collection.tsv":
         return ("Collected posts that quote or repost the study author's posts, with the recorded post text and each reader's codes where available.",
-                "The all-posts exports, supplemental quote text and three blind selections. The outcome flag tests removing each post on its own in all primary analyses.")
+                "The all-posts exports, supplemental quote text and four blind selections. The outcome flag tests removing each post on its own in all primary analyses.")
     elif path == EXPECTED / "author_posts_sensitivity.tsv":
         return ("Number of changed contingency cells in the headline table and post tallies before and after setting aside all listed posts.",
                 "One row per primary analysis. Collected posts count the full exports. Other tallies use the analysis cohort. Changes subtract the original count from the count after setting aside the posts.")
@@ -229,7 +265,7 @@ def catalog():
     missing_pointer = sum(not any(r[f] for f in ("filing_file", "donor_filing_file", "pack_public_url", "pack_sub_id")) for r in gifts)
     intro = f"""# Data dictionary
 
-These files freeze the first window, the hearing-week window and the pooled analysis. Read TSV and CSV tables using a delimited-file reader with quoting and embedded line breaks enabled. Blank means absent, unavailable or unestimated as defined for the column. Booleans are generally `yes` and `no`. Dollar fields use US dollars unless the label specifies another quantity. Each entry gives the file's SHA-256 and columns in order. The root manifest covers the entire release. [Methods](METHODS.md) · [Agent instructions](AGENTS.md)
+These files freeze the first window, the hearing-week window and the pooled analysis. Read TSV and CSV tables using a delimited-file reader with quoting and embedded line breaks enabled. Blank means absent, unavailable or unestimated as defined for the column. Booleans are generally `yes` and `no`. Dollar fields use US dollars unless the label specifies another quantity. Each entry gives the file's SHA-256 and columns in order. The root manifest covers the entire release. [Methods](METHODS.md) · [Agent instructions](AGENTS.md) · [Next-window plan](PLAN-NEXT-WINDOWS.md)
 
 ## Keys, text and filing fields
 
@@ -257,7 +293,7 @@ The per-member control and fundraising totals are the inputs to the offline mode
         for path in sorted(p for p in base.rglob("*") if p.is_file()):
             rel = path.relative_to(ROOT).as_posix()
             what, provenance = describe(path)
-            sections.append(f"### [{rel}]({rel})\n\n{what} {provenance}\n\n")
+            sections.append(f"### [{rel}]({quote(rel)})\n\n{what} {provenance}\n\n")
             sections.append(f"SHA-256 `{hash_file(path)}`\n\n")
             fields = columns(path)
             if fields:

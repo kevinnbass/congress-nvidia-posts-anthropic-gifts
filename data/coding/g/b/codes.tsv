@@ -1,0 +1,5 @@
+pid	about	names_huang	target	stance_hn	intensity	stance_admin	calls_for	own_words	basis	confidence
+G0004	yes	yes	administration	neutral	0	critical	none	yes	Reinstating Huang delivered Trump a $15 MILLION payday. His decision was solely about enriching himself.	high
+G0003	yes	yes	other	critical	2	neutral	investigation	yes	they have barred the Intelligence Committee from even questioning Jensen Huang.	medium
+G0002	yes	no	administration	neutral	0	neutral	testimony	yes	We need answers on how the Commerce Department handled NVIDIA chip exports	medium
+G0001	yes	yes	huang	critical	1	not_mentioned	other	yes	examine what is motivating industry experts to act and speak as they do—especially after the Jensen Huang debacle.	medium

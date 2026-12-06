@@ -8,7 +8,7 @@ import numpy as np
 
 from analyze import CASES, CELL_FIELDS, FULL, model_design, strata_specs, write_table
 from inputs import COMMITTEES, MODES, cents, require, rows
-from methods import (empty_binary_cell, expected_joint, fit_logistic, logistic_state, mh_fields,
+from methods import (accepts_step, empty_binary_cell, expected_joint, fit_logistic, logistic_coefficient, logistic_state, mh_fields,
                      odds_fields, p_normal, ratio_interval, table, wilson)
 
 PRIMARY = "matched_replay_since_2025"
@@ -136,7 +136,7 @@ def fit_sparse_logistic(design, y):
         fraction = 1.0
         while fraction >= 1 / 65536:
             candidate = beta + fraction * step
-            if logistic_state(design, y, candidate, firth=True)[0] >= value - 1e-12:
+            if accepts_step(value, logistic_state(design, y, candidate, firth=True)[0], len(y)):
                 beta = candidate
                 break
             fraction /= 2
@@ -189,7 +189,7 @@ def logistic_rows(columns, outcome, contrasts=()):
             continue
         beta, cov, log_likelihood = fit
         weight = np.array([weights.get(name, 0) for name in retained]) / scale
-        coefficient = float(weight @ beta)
+        coefficient = logistic_coefficient(beta, weight)
         variance = float(weight @ cov @ weight)
         if variance <= 0 or not math.isfinite(variance):
             yield dict(info, status="nonpositive or nonfinite estimated variance")
@@ -283,13 +283,13 @@ def group_profiles(members, basis, group_codes, dollars):
             yield count_row("state", state, hits, rank=rank)
 
 
-def build_joint(folder, window):
+def cohort_rows(member_table, window, variant):
     members = {}
     active = set(CODINGS)
     metrics = {coding: {CASES[o][0]: [] for o in OUTCOMES} for coding in CODINGS}
     fields = {field for pair in BASIS.values() for field in pair}
     contributions = {name: [] for name in sorted(fields)}
-    for row in rows(folder / "member_table.tsv"):
+    for row in rows(member_table):
         bio = row["bioguide"]
         require(bio not in members, f"Duplicate member {bio}")
         members[bio] = {key: row[key] for key in ("chamber", "party", "state")}
@@ -315,7 +315,7 @@ def build_joint(folder, window):
                   if title not in {"intercept", "anthropic_employee_all"}}
     cross, strat, joint, profiles = [], [], [], []
     for basis, (a_field, n_field) in BASIS.items():
-        basis_key = dict(window=window, variant=FULL, basis=basis, anthropic_field=a_field, nvidia_field=n_field)
+        basis_key = dict(window=window, variant=variant, basis=basis, anthropic_field=a_field, nvidia_field=n_field)
         anthropic, nvidia = dollars[a_field], dollars[n_field]
         groups = (anthropic > 0).astype(int) + 2 * (nvidia > 0)
         profiles.extend(group_profiles(list(members.values()), basis_key, groups, dict(anthropic=anthropic, nvidia=nvidia)))
@@ -344,8 +344,15 @@ def build_joint(folder, window):
                         adjustment = {name: values[eligible] for name, values in covariates.items()}
                         joint.extend(joint_results(key, anthropic[eligible], nvidia[eligible], adjustment, eligible_cases))
 
-    outputs = {"results_crosstab.tsv": cross, "results_stratified.tsv": strat,
-               "results_joint.tsv": joint, "results_groups_profile.tsv": profiles}
+    return {"results_crosstab.tsv": cross, "results_stratified.tsv": strat,
+            "results_joint.tsv": joint, "results_groups_profile.tsv": profiles}
+
+
+def build_joint(folder, window):
+    outputs = cohort_rows(folder / "member_table.tsv", window, FULL)
+    for member_table in sorted((folder.parent / "sensitivity_members" / folder.name).glob("*.tsv")):
+        for filename, records in cohort_rows(member_table, window, member_table.stem).items():
+            outputs[filename].extend(records)
     for filename, records in outputs.items():
         write_table(folder / filename, records)
     return outputs

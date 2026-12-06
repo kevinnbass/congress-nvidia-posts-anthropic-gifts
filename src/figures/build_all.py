@@ -54,10 +54,10 @@ def build_release(analysis, output, built, meta, controls=None):
         start = meta["next_window_start" if window == "w2" else "window_start"]
         end = meta["window_end" if window == "w1" else "next_window_end"]
         labels = meta.get("card_window_labels", {})
-        jobs = build_all(analysis / f"analysis-{window}", target, start, end, built,
+        date_on_cards = date.fromisoformat(meta.get("card_build_dates", {}).get(window, meta["published_build_date"]))
+        jobs = build_all(analysis / f"analysis-{window}", target, start, end, built or date_on_cards,
                          legacy=legacy, roster=analysis / "analysis-w1/member_table.tsv", label=labels.get(window),
                          controls=controls)
-        date_on_cards = date.fromisoformat(meta.get("card_build_dates", {}).get(window, meta["published_build_date"]))
         yield (ROOT / "cards" / suffix, ROOT / "expected/cards" / suffix, target, jobs, date_on_cards)
         for job in jobs:
             all_jobs.append(dict(job, html=(suffix / job["html"]).as_posix(), png=(suffix / job["png"]).as_posix()))

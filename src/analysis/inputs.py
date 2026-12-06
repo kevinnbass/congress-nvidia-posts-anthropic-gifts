@@ -349,7 +349,8 @@ def handle_key(row):
     return row["bioguide"], row["handle"].casefold().lstrip("@")
 
 
-def load_coverage(members, register_path, walks_path, coverage_path, topic_counts, handles, first_handles, checks):
+def load_coverage(members, register_path, walks_path, coverage_path, topic_counts, handles, first_handles, checks,
+                  alias_ruling=None):
     """Rebuild both coverage rules from the register and both-pass receipts."""
     register = indexed((dict(row, handle_key=handle_key(row)) for row in rows(register_path)), "handle_key")
     registered = defaultdict(set)
@@ -406,6 +407,16 @@ def load_coverage(members, register_path, walks_path, coverage_path, topic_count
     replacement = indexed(rows(coverage_path), "bioguide") if coverage_path else None
     if replacement is not None:
         require(replacement.keys() == members.keys(), "Coverage export does not match the serving roster")
+    aliases = defaultdict(set)
+    for row in rows(alias_ruling) if alias_ruling else ():
+        bio = row["bioguide"]
+        alias = row["alias_handle"].casefold().lstrip("@")
+        companion = row["companion_handle"].casefold().lstrip("@")
+        require(alias in targets[bio] - finished[bio] and companion in finished[bio]
+                and alias not in aliases[bio], f"Invalid or repeated ruled alias: {bio}, {alias}")
+        require(register[bio, alias]["user_id"] == row["register_account_id"] and row["register_account_id"],
+                f"Ruled alias ID disagrees with the register: {bio}, {alias}")
+        aliases[bio].add(alias)
     result = {}
     for bio, member in members.items():
         n = len(registered[bio])
@@ -439,6 +450,9 @@ def load_coverage(members, register_path, walks_path, coverage_path, topic_count
         result[bio] = dict(bioguide=bio, name=member["name"], **coverage,
                            target_handles=len(targets[bio]), target_handles_finished=len(targets[bio] & finished[bio]),
                            every_target_handle_finished="no" if failed else "yes", uncovered_reason=reasons)
+        if alias_ruling:
+            result[bio].update(every_target_account_finished="no" if failed - aliases[bio] else "yes",
+                               ruled_aliases=" | ".join(sorted(aliases[bio])))
         observed = {handle.lstrip("@") for handle in handles.get(bio, {})}
         member["accounts_collected"] = max(len(observed | finished[bio]), done)
         member["accounts_unreachable"] = n - done

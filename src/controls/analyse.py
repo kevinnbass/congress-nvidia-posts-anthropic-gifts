@@ -38,10 +38,10 @@ def mask_fields(exposure, outcome):
     return dict(n=sum(cells), exposed_share=rate(a, a+b), unexposed_share=rate(c, c+d), **odds_fields(cells))
 
 
-def cohort(analysis, window, controls):
+def cohort(analysis, window, controls, population):
     members = list(tsv(analysis / f'analysis-{window}' / 'member_table.tsv'))
-    if len(members) != len({r['bioguide'] for r in members}):
-        raise ValueError(f'{window}: repeated Bioguide in the analysis cohort')
+    if len(members) != population or len(members) != len({r['bioguide'] for r in members}):
+        raise ValueError(f'{window}: analysis cohort size or identity does not match coverage')
     for row in members:
         control = controls[row['bioguide']]
         if row['member_key'] != control['member_key']:
@@ -241,7 +241,13 @@ def main():
     baseline = {r["bioguide"] for r in tsv(args.analysis / "analysis-w1/member_table.tsv")}
     if controls.keys() != baseline:
         raise ValueError("controls_by_member.tsv: roster differs from the first-window member table")
-    cohorts = {window: cohort(args.analysis, window, controls) for window in WINDOWS}
+    coverage = list(tsv(args.analysis / "coverage_members.tsv"))
+    if len(coverage) != len(baseline) or {r["bioguide"] for r in coverage} != baseline:
+        raise ValueError("coverage_members.tsv: roster differs from the first-window member table")
+    hearing = sum(r.get("every_target_account_finished", r["every_target_handle_finished"]) == "yes"
+                  for r in coverage)
+    populations = {"w1": len(coverage), "w2": hearing, "both": hearing}
+    cohorts = {window: cohort(args.analysis, window, controls, populations[window]) for window in WINDOWS}
     args.out.mkdir(parents=True, exist_ok=False)
     odds = [row for window, (_, money, _, about, critical) in cohorts.items()
             for row in odds_rows(window, money, about, critical)]

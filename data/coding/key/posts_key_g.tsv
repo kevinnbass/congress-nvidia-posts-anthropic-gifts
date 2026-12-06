@@ -1,0 +1,5 @@
+pid	bioguide	name	handle	account_type	date	url	topics	is_repost	self_repost	time_utc
+G0001	C001114	John R. Curtis	@SenJohnCurtis	official	2026-12-04	https://x.com/SenJohnCurtis/status/2128938848046776546	ai;nvidia	no	no	2026-12-04T19:45:49Z
+G0002	C001114	John R. Curtis	@SenJohnCurtis	official	2026-12-04	https://x.com/SenJohnCurtis/status/2128919547323572577	nvidia;china	no	no	2026-12-04T18:29:08Z
+G0003	C001101	Katherine M. Clark	@WhipKClark	official	2026-12-01	https://x.com/WhipKClark/status/2127757156568961169	nvidia	no	no	2026-12-01T13:30:12Z
+G0004	C001101	Katherine M. Clark	@WhipKClark	official	2026-12-03	https://x.com/WhipKClark/status/2128567891348058517	nvidia	no	no	2026-12-03T19:11:46Z

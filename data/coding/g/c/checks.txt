@@ -1,0 +1,6 @@
+PASS | columns | 11 columns in codebook order
+PASS | pids | 4 PIDs, 0 missing, 0 duplicates, 0 unexpected
+PASS | allowed values | all coded values valid across 4 rows
+PASS | na in columns 3–9 | 0 about=no rows, 4 about=yes rows, all follow the na rule
+PASS | basis | 4 exact source substrings, each at most 20 words, 0 failures
+PASS | intensity | 4 about=yes rows agree with stance_hn

@@ -1,0 +1,9 @@
+{
+  "count_fits": 756,
+  "logistic_fits": 4026,
+  "permutations": 20,
+  "unstable_fits": 0,
+  "relative_tolerance": "1e-6",
+  "expected_cells_changed": 0,
+  "expected_cells_checked": 15148806
+}

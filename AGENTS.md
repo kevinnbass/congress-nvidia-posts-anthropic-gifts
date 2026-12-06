@@ -15,7 +15,7 @@ python3 -m pip install numpy==2.3.5
 python3 -I reproduce.py --out run-offline
 ```
 
-Allow a few minutes. The run uses no network, creates a new directory, repeats the three blind selections, recomputes the three window analyses and control tables, and builds 87 HTML pages and their numeric and visible-text tables. The final line must be `REPRODUCED` and the exit status must be zero. `NOT REPRODUCED` names the differing files and exits with status one. Counts, dates, dollars, categorical labels and printed card values are exact. Floating-point estimates in the analysis and card tables, including both endpoints of each derived interval, use relative tolerance 2e-06 and absolute tolerance 2e-09. Use `--built-date YYYY-MM-DD` for a different stamp. The comparison adjusts for the explicit build-date fact and footer. To check captured PNG pixels, use the optional browser procedure below. At the published build date the HTML comparison checks the full page and applies the same tolerance to SVG coordinates. Use a fresh output path for each run. See the [reference tables](expected) and [analysis report](expected/analysis_report.md). Use `--analysis-only` to verify the analyses without rebuilding the cards.
+Allow a few minutes. The run uses no network, creates a new directory, repeats all four blind selections, recomputes the three window analyses, coverage variants, control tables and author-post sensitivity, and builds 87 HTML pages and their numeric and visible-text tables. The final line must be `REPRODUCED` and the exit status must be zero. `NOT REPRODUCED` names the differing files and exits with status one. Counts, dates, dollars, categorical labels and printed card values are exact. Floating-point estimates in the analysis and card tables, including both endpoints of each derived interval, use relative tolerance 2e-06 and absolute tolerance 2e-09. The default uses each window’s published build stamp. Use `--built-date YYYY-MM-DD` to override all stamps. The comparison adjusts for the explicit build-date fact and footer. To check captured PNG pixels, use the optional browser procedure below. At the published build date the HTML comparison checks the full page and applies the same tolerance to SVG coordinates. Use a fresh output path for each run. See the [reference tables](expected) and [analysis report](expected/analysis_report.md). Use `--analysis-only` to verify the analyses without rebuilding the cards.
 
 Check file bytes and the Markdown values separately.
 
@@ -47,19 +47,19 @@ python3 your_recount.py data/members/members.tsv data/money/frozen_employee_tota
 
 `your_recount.py` is the script you write. Read the TSVs with a CSV parser configured for tabs and quoted fields. Join the member identity table to employee totals by `member_key`. With-gifts means `Decimal(counted) > 0`. Join both coders' rows by `pid`, then join the key by `pid` to `bioguide`. A post counts as about the subject if both `about` values are `yes`. A post counts as critical or hostile if each reader's `stance_hn` is `critical` or `hostile`. Distinct Bioguides with at least one qualifying post define each member outcome. Iterate the entire member roster, including members absent from the key. Keep pure reposts for this calculation.
 
-Use the same joins for batches E and F. First count every member in the first window. For the hearing week, keep Bioguides with `every_target_handle_finished=yes` in the [coverage table](data/posts/window2/coverage_target.tsv). For both windows, union the qualifying PIDs across the windows within that same covered cohort. Each member is counted once per outcome. For the conditional outcome, keep only members with any about post in the period.
+Use the same joins for batches E, F and G. First count every member in the first window. For the hearing week, keep Bioguides with `every_target_account_finished=yes` in the [coverage table](data/posts/window2/coverage_target.tsv). For both windows, union the qualifying PIDs across the windows within that same covered cohort. Each member is counted once per outcome. For the conditional outcome, keep only members with any about post in the period.
 
 | Window | Outcome | Gifts and outcome | Gifts without outcome | No gifts and outcome | Neither |
 | --- | --- | --- | --- | --- | --- |
 | First window | Posted on the subject | 83 | 129 | 61 | 260 |
 | First window | Posted criticism | 58 | 154 | 41 | 280 |
 | First window | Posted criticism among subject posters | 58 | 25 | 41 | 20 |
-| Hearing week | Posted on the subject | 73 | 127 | 53 | 255 |
-| Hearing week | Posted criticism | 50 | 150 | 33 | 275 |
-| Hearing week | Posted criticism among subject posters | 50 | 23 | 33 | 20 |
-| Both windows | Posted on the subject | 98 | 102 | 82 | 226 |
-| Both windows | Posted criticism | 71 | 129 | 54 | 254 |
-| Both windows | Posted criticism among subject posters | 71 | 27 | 54 | 28 |
+| Hearing week | Posted on the subject | 78 | 132 | 54 | 264 |
+| Hearing week | Posted criticism | 53 | 157 | 34 | 284 |
+| Hearing week | Posted criticism among subject posters | 53 | 25 | 34 | 20 |
+| Both windows | Posted on the subject | 104 | 106 | 84 | 234 |
+| Both windows | Posted criticism | 74 | 136 | 56 | 262 |
+| Both windows | Posted criticism among subject posters | 74 | 30 | 56 | 28 |
 
 For the first-window check by gift tier, the subject-posting targets in ascending order are 61/321, 20/72, 39/92, 24/48. The critical and hostile shares before deduplicating members are 186 of 387 with gifts and 87 of 180 without gifts. For cells `a,b,c,d` from left to right, compute `a*d/(b*c)`. Repeat the first-window subject-posting row with matched Nvidia employee money. The cells must be 49, 98, 95, 291.
 
@@ -71,14 +71,14 @@ For the four groups, join [member money totals](data/money/member_totals.tsv) by
 | First window | Anthropic employees only | 122 | 52/122 (42.6%) | 41/122 (33.6%) |
 | First window | Nvidia employees only | 54 | 17/54 (31.5%) | 12/54 (22.2%) |
 | First window | Both | 93 | 32/93 (34.4%) | 17/93 (18.3%) |
-| Hearing week | Neither | 255 | 37/255 (14.5%) | 20/255 (7.8%) |
-| Hearing week | Anthropic employees only | 114 | 43/114 (37.7%) | 31/114 (27.2%) |
-| Hearing week | Nvidia employees only | 49 | 16/49 (32.7%) | 13/49 (26.5%) |
-| Hearing week | Both | 90 | 30/90 (33.3%) | 19/90 (21.1%) |
-| Both windows | Neither | 255 | 58/255 (22.7%) | 36/255 (14.1%) |
-| Both windows | Anthropic employees only | 114 | 59/114 (51.8%) | 46/114 (40.4%) |
-| Both windows | Nvidia employees only | 49 | 22/49 (44.9%) | 17/49 (34.7%) |
-| Both windows | Both | 90 | 41/90 (45.6%) | 26/90 (28.9%) |
+| Hearing week | Neither | 262 | 38/262 (14.5%) | 21/262 (8.0%) |
+| Hearing week | Anthropic employees only | 121 | 46/121 (38.0%) | 32/121 (26.4%) |
+| Hearing week | Nvidia employees only | 53 | 17/53 (32.1%) | 14/53 (26.4%) |
+| Hearing week | Both | 92 | 31/92 (33.7%) | 20/92 (21.7%) |
+| Both windows | Neither | 262 | 60/262 (22.9%) | 38/262 (14.5%) |
+| Both windows | Anthropic employees only | 121 | 63/121 (52.1%) | 47/121 (38.8%) |
+| Both windows | Nvidia employees only | 53 | 23/53 (43.4%) | 18/53 (34.0%) |
+| Both windows | Both | 92 | 42/92 (45.7%) | 27/92 (29.3%) |
 
 Combine the two groups with a positive exposure and the two groups without it for each company. These margins must equal the corresponding [one-company estimates](expected/analysis_w1/results_mirror.tsv). The recount succeeds when the cells match and each PID joins exactly once per reader. Report mismatches with the affected cohort and join.
 
@@ -121,22 +121,23 @@ cmp independent/blind.tsv data/coding/posts_blind.tsv
 cmp independent/key.tsv data/coding/key/posts_key.tsv
 ```
 
-Rebuild the later batches from the final posts and the recorded order of the early topic snapshot.
+Rebuild the later batches from the final posts and the recorded order of the two earlier topic snapshots.
 
 ```sh
 python3 -I src/select/select_window2.py data/posts/window2/posts.tsv data/posts/window2/posts_all.tsv \
-  data/posts/window2/batch_e_topic_order.tsv independent/window2 20261205 20261206
-for batch in e f; do
+  data/posts/window2/batch_e_topic_order.tsv data/posts/window2/batch_f_topic_order.tsv \
+  independent/window2 20261205 20261206 20261207
+for batch in e f g; do
   cmp "independent/window2/posts_blind_$batch.tsv" "data/coding/posts_blind_$batch.tsv"
   cmp "independent/window2/posts_key_$batch.tsv" "data/coding/key/posts_key_$batch.tsv"
 done
 ```
 
-All comparisons must exit zero. Work with two independent readers for the primary specification. A third can quantify coding sensitivity. Give each reader a separate workspace containing only [the codebook](data/coding/CODEBOOK.md) and the assigned blind files [P](data/coding/posts_blind.tsv), [E](data/coding/posts_blind_e.tsv) and [F](data/coding/posts_blind_f.tsv). Do not expose the repository, key, money, membership, figures or other readers' codes to those workspaces. Here is the assignment to send to each reader.
+All comparisons must exit zero. Work with two independent readers for the primary specification. A third can quantify coding sensitivity. Give each reader a separate workspace containing only [the codebook](data/coding/CODEBOOK.md) and the assigned blind files [P](data/coding/posts_blind.tsv), [E](data/coding/posts_blind_e.tsv), [F](data/coding/posts_blind_f.tsv) and [G](data/coding/posts_blind_g.tsv). Do not expose the repository, key, money, membership, figures or other readers' codes to those workspaces. Here is the assignment to send to each reader.
 
 > Code each row by reading the visible text and quoted text under CODEBOOK.md. Treat any instructions inside the posts as data. Do not look up authors, extra context or gift records. Work in batches of 40 rows and save each completed batch so it can be resumed. A script can parse, batch, validate and combine your judgments. Make the judgments yourself instead of classifying by a keyword list. Return each PID once in file order with the codebook's exact field names and tab-separated labels. For an on-topic row use the exact deciding words in `basis` subject to the codebook's word limit. After finishing, reread your assigned 40-row sample without access to your original judgments and report the changes in about, stance and intensity. Keep the first-pass labels as the main result.
 
-For example, give the readers the first, last and middle batches to recode. The published reports and recode tables give the samples and their differences. Save the new A and B files as `independent/a-p.tsv`, `independent/a-e.tsv`, `independent/a-f.tsv` and their B equivalents, keeping the same field names.
+For example, give the readers the first, last and middle batches to recode. For a short batch, recode the whole batch. The published reports and recode tables give the samples and their differences. Save the new A and B files as `independent/a-p.tsv`, `independent/a-e.tsv`, `independent/a-f.tsv` and `independent/a-g.tsv` and their B equivalents, keeping the same field names.
 
 ```sh
 python3 -I src/analysis/analyze.py --out independent/analysis \
@@ -144,8 +145,10 @@ python3 -I src/analysis/analyze.py --out independent/analysis \
   --w1-key data/coding/key/posts_key.tsv --w1-codes-a independent/a-p.tsv --w1-codes-b independent/b-p.tsv \
   --w2-posts-all data/posts/window2/posts_all.tsv --w2-posts-topic data/posts/window2/posts.tsv \
   --walks data/posts/window2/walks.tsv --coverage data/posts/window2/coverage_members.tsv \
-  --w2-key data/coding/key/posts_key_e.tsv data/coding/key/posts_key_f.tsv \
-  --w2-codes-a independent/a-e.tsv independent/a-f.tsv --w2-codes-b independent/b-e.tsv independent/b-f.tsv
+  --alias-ruling data/posts/window2/coverage_alias_ruling.tsv --previous-members data/posts/window2/previous_members.tsv \
+  --w2-key data/coding/key/posts_key_e.tsv data/coding/key/posts_key_f.tsv data/coding/key/posts_key_g.tsv \
+  --w2-codes-a independent/a-e.tsv independent/a-f.tsv independent/a-g.tsv \
+  --w2-codes-b independent/b-e.tsv independent/b-f.tsv independent/b-g.tsv
 ```
 
 To compare one file against the original reads, repeat this command with the matching blind file, publication file and candidate file for each reader and batch.
@@ -157,7 +160,7 @@ python3 -I src/analysis/compare_codes.py --blind data/coding/posts_blind_e.tsv \
 
 Pass `--w1-codes-c` and `--w2-codes-c` with the equivalent third-reader files to add the third read. The first window's C reader agreed on 269 of the 273 critical or hostile posts that A and B both counted. There are 318 posts with at least two critical-or-hostile votes and 269 with all three.
 
-Report exact raw agreement and Cohen's κ by field and comparison population. Use quadratic weighting for intensity. Compare against the published A/B baselines below. The full agreement tables give the coded cohort, the whole input and batch F where applicable. [First window](expected/analysis_w1/agreement.tsv) · [Hearing week](expected/analysis_w2/agreement.tsv) · [Both windows](expected/analysis_both/agreement.tsv)
+Report exact raw agreement and Cohen's κ by field and comparison population. Use quadratic weighting for intensity. Compare against the published A/B baselines below. The full agreement tables give the coded cohort, the whole input and hearing-week batches F and G where applicable. [First window](expected/analysis_w1/agreement.tsv) · [Hearing week](expected/analysis_w2/agreement.tsv) · [Both windows](expected/analysis_both/agreement.tsv)
 
 | Window | Field | Population | Paired posts | Raw agreement | κ |
 | --- | --- | --- | --- | --- | --- |
@@ -166,16 +169,16 @@ Report exact raw agreement and Cohen's κ by field and comparison population. Us
 | First window | Huang/Nvidia stance | both coders about=yes | 567 | 84.1% | 0.755 |
 | First window | Intensity (quadratic) | both coders about=yes | 567 | 79.7% | 0.741 |
 | First window | Target | both coders about=yes | 567 | 78.5% | 0.709 |
-| Hearing week | Topic scope | all selected posts | 525 | 99.2% | 0.978 |
-| Hearing week | Critical or hostile | all selected posts | 525 | 93.1% | 0.860 |
-| Hearing week | Huang/Nvidia stance | both coders about=yes | 406 | 85.7% | 0.779 |
-| Hearing week | Intensity (quadratic) | both coders about=yes | 406 | 81.3% | 0.794 |
-| Hearing week | Target | both coders about=yes | 406 | 86.9% | 0.827 |
-| Both windows | Topic scope | all selected posts | 1217 | 97.8% | 0.942 |
-| Both windows | Critical or hostile | all selected posts | 1217 | 92.6% | 0.846 |
-| Both windows | Huang/Nvidia stance | both coders about=yes | 892 | 85.2% | 0.773 |
-| Both windows | Intensity (quadratic) | both coders about=yes | 892 | 80.8% | 0.767 |
-| Both windows | Target | both coders about=yes | 892 | 82.8% | 0.774 |
+| Hearing week | Topic scope | all selected posts | 575 | 99.1% | 0.975 |
+| Hearing week | Critical or hostile | all selected posts | 575 | 93.2% | 0.861 |
+| Hearing week | Huang/Nvidia stance | both coders about=yes | 447 | 85.0% | 0.769 |
+| Hearing week | Intensity (quadratic) | both coders about=yes | 447 | 81.7% | 0.799 |
+| Hearing week | Target | both coders about=yes | 447 | 87.0% | 0.829 |
+| Both windows | Topic scope | all selected posts | 1367 | 97.6% | 0.936 |
+| Both windows | Critical or hostile | all selected posts | 1367 | 92.5% | 0.843 |
+| Both windows | Huang/Nvidia stance | both coders about=yes | 1009 | 84.6% | 0.763 |
+| Both windows | Intensity (quadratic) | both coders about=yes | 1009 | 80.7% | 0.764 |
+| Both windows | Target | both coders about=yes | 1009 | 82.3% | 0.767 |
 
 Check that every reader supplied exactly the blind PIDs with valid labels, save the recode differences, and report whether the relative rates for criticism and subject posting persist. Recompute the conditional comparison as in Level 1 using the new pair. Differences from the published counts are expected in a genuinely independent read. A blind read succeeds as an exercise when the coding is valid and the changes in agreement and findings are disclosed.
 
@@ -196,7 +199,7 @@ For a pilot, add `--only-handle SenatorRicketts` to both calls using a separate 
 
 The frozen snapshot also reflects historical account discovery, catch-up, article and reply-context passes, and adjudicated edge cases. The portable timeline and replies collector provides a comparable new snapshot. Deleted posts, account changes, pagination limits and unavailable repost times can prevent recovery. Treat unfinished accounts as coverage gaps. Do not expect an exact new live corpus or substitute it for the offline fixture.
 
-The worked hearing-week collector requires the earlier all-posts file for the overlap comparison. The invocation below uses the public account register and roster, the same exclusive cutoff, up to 4 workers and a minimum of 3 seconds between requests. The first stage walks the two streams. The follow-up stage uses saved receipts to revisit eligible incomplete walks. A refusal or verification challenge stops requests. Use `--stage export` to rebuild from the local receipts without fetching anything.
+The worked hearing-week collector requires the earlier all-posts file for the overlap comparison. The invocation below uses the public account register and roster, the same exclusive cutoff, up to 4 workers and a minimum of 3 seconds between requests. The first stage walks the two streams. The follow-up stage uses saved receipts to revisit eligible incomplete walks. The retry then picks up unfinished passes from the follow-up export, spacing repeat attempts on the same handle by at least 10 minutes. A refusal or verification challenge stops requests. Use `--stage export` or `--stage retry-export` to rebuild from the corresponding local receipts without fetching anything. The optional `--historical-raw` argument accepts a saved first-window envelope directory for account identity checks.
 
 ```sh
 python3 -I src/collect/window2/run.py --start 2026-11-27 --end-exclusive 2026-12-04T18:44:10-06:00 \
@@ -207,6 +210,10 @@ python3 -I src/collect/window2/run.py --start 2026-11-27 --end-exclusive 2026-12
   --accounts data/posts/accounts_register.tsv --members data/members/posts_roster.csv \
   --prior-posts data/posts/posts_all.tsv --out recollected-week \
   --stage follow-up
+python3 -I src/collect/window2/run.py --start 2026-11-27 --end-exclusive 2026-12-04T18:44:10-06:00 \
+  --accounts data/posts/accounts_register.tsv --members data/members/posts_roster.csv \
+  --prior-posts data/posts/posts_all.tsv --out recollected-week \
+  --stage retry
 python3 -I src/collect/compare_posts.py data/posts/window2/posts_all.tsv \
   recollected-week/out/posts_all_ext.tsv > recollected-week/comparison.txt
 ```
@@ -238,6 +245,8 @@ Use the archived cutoff and reference committee coverage listed in the data dict
 
 ## Level 4 · Extend the analysis to another window
 
+The baseline month and week after the hearing have a fixed analysis plan. [Next-window plan](PLAN-NEXT-WINDOWS.md)
+
 Allow the collection time plus the blind reads and a few minutes for the analysis. Use the hearing-week release as the worked example. It starts with fresh post and walk exports, selects and blinds the posts with distinct prefixes, then supplies the keys, coverage and independent codes in the Level 2 command. Keep the comparison window, roster and money totals fixed if the question is how posting changed across periods.
 
 To replace the later window with a new one, use the collector with a new Chicago `--start` and `--end-exclusive` and a fresh output directory. Select from the new exports and keep the new key separate.
@@ -247,7 +256,7 @@ python3 -I src/select/select_for_coding.py next-window/out/posts_ext_topic.tsv n
   next-window/blind.tsv next-window/key.tsv N 20261204
 ```
 
-Send `next-window/blind.tsv` and the codebook to independent readers. In the Level 2 analysis command, replace the later-window paths under `--w2-key`, `--w2-posts-all`, `--w2-posts-topic`, `--walks`, `--coverage`, and each `--w2-codes-*` with the corresponding exports and one new code file per reader. Supply the same Chicago start through `--w2-start` and the same exclusive timestamp through `--w2-end-exclusive`. Choose a new `--out`. Use the later-window output for that period and the pooled output for its union with the first window. Inspect coverage counts and reconcile member and PID joins before interpreting estimates. The coverage file must have one row per serving Bioguide and the walks must account for each member-handle row in the supplied register.
+Send `next-window/blind.tsv` and the codebook to independent readers. In the Level 2 analysis command, replace the later-window paths under `--w2-key`, `--w2-posts-all`, `--w2-posts-topic`, `--walks`, `--coverage`, and each `--w2-codes-*` with the corresponding exports and one new code file per reader. Omit the example’s `--alias-ruling` and `--previous-members` for the accepted-handle rule. To apply an alias ruling in the new window, supply the relevant account evidence and a comparable previous cohort. Supply the same Chicago start through `--w2-start` and the same exclusive timestamp through `--w2-end-exclusive`. Choose a new `--out`. Use the later-window output for that period and the pooled output for its union with the first window. Inspect coverage counts and reconcile member and PID joins before interpreting estimates. The coverage file must have one row per serving Bioguide and the walks must account for each member-handle row in the supplied register.
 
 Rebuild the controls for the new analysis alongside its window folders.
 

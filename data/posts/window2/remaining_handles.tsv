@@ -1,31 +1,16 @@
 bioguide	handle	account_type	status	stop_reason	pages	oldest_seen_utc	newest_seen_utc	posts_in_window	utc
-A000381	repyassansari	official	failed	timeline=timeline_404;replies=timeline_404	0			0	2026-12-05T02:51:47Z
-B001267	@SenatorBennet	official	failed	timeline=timeline_500;replies=window_start_reached	2	2026-11-02T23:52:21Z	2026-12-04T23:50:48Z	6	2026-12-05T02:52:42Z
-B001285	JuliaBrownley26	personal	failed	timeline=empty_page;replies=window_start_reached	1	2018-05-04T16:07:07Z	2018-05-04T16:07:07Z	0	2026-12-05T04:07:28Z
-B001299	repjimbanks	official	failed	timeline=timeline_404;replies=timeline_404	0			0	2026-12-05T03:58:59Z
-B001305	reptedbudd	official	failed	timeline=unverified_timeline_identity;replies=unverified_timeline_identity	4			0	2026-12-05T02:50:09Z
-C001067	YvetteClarke	personal	failed	timeline=empty_page;replies=empty_page	0			0	2026-12-05T04:03:18Z
-C001080	@RepJudyChu	official	failed	timeline=timeline_404;replies=window_start_reached	3	2026-11-08T19:25:36Z	2026-12-05T01:10:00Z	21	2026-12-05T03:59:08Z
-C001101	repkclark	official	failed	timeline=timeline_404;replies=timeline_404	0			0	2026-12-05T03:59:23Z
-C001101	@WhipKClark	official	failed	timeline=timeline_404;replies=timeline_404	0			0	2026-12-05T03:10:32Z
-C001114	repjohncurtis	official	failed	timeline=timeline_404;replies=timeline_404	0			0	2026-12-05T03:59:08Z
-C001114	@SenJohnCurtis	official	failed	timeline=timeline_404;replies=timeline_404	0			0	2026-12-05T02:59:11Z
-C001136	herbconaway	personal	failed	timeline=timeline_500;replies=window_start_reached	1	2024-12-25T17:17:18Z	2026-06-26T16:41:17Z	0	2026-12-05T03:43:54Z
-D000616	@DesJarlaisTN04	official	failed	timeline=timeline_404;replies=timeline_404	0			0	2026-12-05T03:58:32Z
-D000634	@RepTroyDowning	official	failed	timeline=timeline_404;replies=window_start_reached	2	2026-11-10T00:41:08Z	2026-12-04T20:20:58Z	11	2026-12-05T03:59:20Z
-E000294	reptomemmer	official	failed	timeline=unverified_timeline_identity;replies=unverified_timeline_identity	4			0	2026-12-05T02:50:14Z
-F000479	@JohnFetterman	personal	failed	timeline=timeline_500;replies=timeline_404	0			0	2026-12-05T03:45:20Z
-G000574	reprubengallego	official	failed	timeline=unverified_timeline_identity;replies=unverified_timeline_identity	4			0	2026-12-05T02:49:23Z
-G000574	@SenRubenGallego	official	failed	timeline=window_start_reached;replies=timeline_404	4	2026-11-10T19:58:31Z	2026-12-04T22:09:34Z	20	2026-12-05T04:01:02Z
-H001068	@JaredHuffman	personal	failed	timeline=timeline_404;replies=timeline_404	0			0	2026-12-05T04:02:20Z
-J000299	repmikejohnson	official	failed	timeline=unverified_timeline_identity;replies=unverified_timeline_identity	4			0	2026-12-05T02:48:35Z
-J000299	@SpeakerJohnson	official	failed	timeline=timeline_404;replies=window_start_reached	2	2026-10-30T20:08:12Z	2026-12-04T01:22:44Z	6	2026-12-05T04:01:24Z
-L000557	@RepJohnLarson	official	failed	timeline=timeline_404;replies=window_start_reached	2	2026-10-08T21:36:12Z	2026-12-04T22:24:24Z	4	2026-12-05T03:58:59Z
-L000575	@SenatorLankford	official	failed	timeline=timeline_404;replies=window_start_reached	3	2026-10-19T19:24:22Z	2026-12-04T16:44:55Z	6	2026-12-05T04:00:05Z
-N000191	@RepJoeNeguse	official	failed	timeline=timeline_404;replies=window_start_reached	2	2026-10-09T13:23:29Z	2026-12-03T21:51:44Z	5	2026-12-05T03:58:47Z
-S001208	repslotkin	official	failed	timeline=unverified_timeline_identity;replies=unverified_timeline_identity	4			0	2026-12-05T02:50:12Z
-S001208	@SenatorSlotkin	official	failed	timeline=timeline_404;replies=window_start_reached	3	2026-11-18T13:02:51Z	2026-12-04T22:12:48Z	21	2026-12-05T03:59:38Z
-S001225	@ERICSORENSEN	personal	failed	timeline=timeline_500;replies=window_start_reached	2	2026-11-01T19:36:20Z	2026-12-04T23:09:58Z	5	2026-12-05T03:42:56Z
-T000250	senjohnthune	official	failed	timeline=unverified_timeline_identity;replies=unverified_timeline_identity	4			0	2026-12-05T03:00:17Z
-W000187	MaxineWaters	campaign	failed	timeline=timeline_500;replies=window_start_reached	1	2020-10-13T19:59:34Z	2022-09-30T17:12:03Z	0	2026-12-05T03:48:27Z
-W000800	peterwelch	official	failed	timeline=timeline_404;replies=timeline_404	0			0	2026-12-05T03:58:47Z
+A000381	repyassansari	official	failed	timeline=empty_page;replies=empty_page	0			0	2026-12-05T20:51:41Z
+B001285	JuliaBrownley26	personal	failed	timeline=timeline_404;replies=window_start_reached	1	2018-05-04T16:07:07Z	2018-05-04T16:07:07Z	0	2026-12-05T20:22:58Z
+B001299	repjimbanks	official	failed	timeline=unverified_timeline_identity;replies=unverified_timeline_identity	4			0	2026-12-05T20:30:34Z
+B001305	reptedbudd	official	failed	timeline=unverified_timeline_identity;replies=unverified_timeline_identity	4			0	2026-12-05T20:31:25Z
+C001067	YvetteClarke	personal	failed	timeline=timeline_500;replies=empty_page	0			0	2026-12-05T20:52:49Z
+C001101	repkclark	official	failed	timeline=unverified_timeline_identity;replies=unverified_timeline_identity	4			0	2026-12-05T20:30:51Z
+C001114	repjohncurtis	official	failed	timeline=unverified_timeline_identity;replies=unverified_timeline_identity	4			0	2026-12-05T20:30:40Z
+D000616	@DesJarlaisTN04	official	failed	timeline=timeline_404;replies=timeline_404	0			0	2026-12-05T20:49:51Z
+E000294	reptomemmer	official	failed	timeline=unverified_timeline_identity;replies=unverified_timeline_identity	4			0	2026-12-05T20:31:31Z
+G000574	reprubengallego	official	failed	timeline=unverified_timeline_identity;replies=empty_page	3			0	2026-12-05T20:31:09Z
+H001068	@JaredHuffman	personal	failed	timeline=timeline_404;replies=timeline_404	0			0	2026-12-05T20:52:33Z
+J000299	repmikejohnson	official	failed	timeline=unverified_timeline_identity;replies=timeline_404	2			0	2026-12-05T20:40:57Z
+S001208	repslotkin	official	failed	timeline=unverified_timeline_identity;replies=unverified_timeline_identity	4			0	2026-12-05T20:31:19Z
+T000250	senjohnthune	official	failed	timeline=account_suspended;replies=unverified_timeline_identity	2			0	2026-12-05T20:01:48Z
+W000800	peterwelch	official	failed	timeline=unverified_timeline_identity;replies=unverified_timeline_identity	4			0	2026-12-05T20:30:26Z

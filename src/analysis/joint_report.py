@@ -1,4 +1,5 @@
-"""Render Round 4 while preserving the Round 3 report's existing text."""
+"""Render the joint analysis of employee gifts from both companies."""
+from analyze import FULL
 from joint import BASIS, EITHER, GROUPS, MODEL_B, MODEL_C, MODEL_D, MODEL_E, OUTCOMES, PRIMARY, PRODUCT
 from presentation import WINDOW_LABELS
 WINDOWS = ("w1", "w2", "both")
@@ -23,7 +24,8 @@ def format_section(tables):
     def index(filename, dimensions, *, basis=PRIMARY):
         return {(window, *(r[name] for name in dimensions)): r
                 for window, table in tables.items() for r in table[filename]
-                if r["basis"] == basis and r.get("coding", "consensus") == "consensus" and r.get("stratum", "all") == "all"}
+                if r["variant"] == FULL and r["basis"] == basis
+                and r.get("coding", "consensus") == "consensus" and r.get("stratum", "all") == "all"}
 
     cross = index("results_crosstab.tsv", ("outcome", "group"))
     strata = index("results_stratified.tsv", ("outcome", "exposure", "other_company_gifts"))
@@ -109,12 +111,5 @@ def format_section(tables):
                + ". ".join(f"{WINDOW_LABELS[window]} " + ", ".join(
                    f"{frozen[window, 'any_critical_hostile', group]['cases']}/{frozen[window, 'any_critical_hostile', group]['members']}"
                    for group in GROUPS) for window in WINDOWS) + ". The tables also pair the frozen Anthropic amount with Nvidia’s all-on-file replay.",
-               "",
-               "### What this does and does not show", "",
-               "In the unadjusted counts, members in both single-company gift groups posted on the subject and posted criticism more often than members with neither, "
-               "so those associations are shared across the two companies’ employee gifts. Members with both had lower criticism shares than the Anthropic-only group in all three windows. "
-               "Their adjusted criticism odds relative to neither were imprecise in all three windows. After adjustment, the Anthropic-only criticism association remained, "
-               "and the Nvidia-only intervals included equal odds. The indicator interaction for criticism persisted across windows, while the log-dollar interaction intervals included equal odds. "
-               "Who enters each gift group and how much of their posting was recorded may account for some of the differences. The observational records leave the remaining differences unexplained.",
                ""]
     return "\n".join(result)

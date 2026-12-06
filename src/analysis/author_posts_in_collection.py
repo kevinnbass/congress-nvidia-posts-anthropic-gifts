@@ -21,7 +21,7 @@ AUTHOR_STATUS = re.compile(
 )
 COLLECTION = {
     "w1": ("posts/posts_all.tsv", ("",)),
-    "w2": ("posts/window2/posts_all.tsv", ("_e", "_f")),
+    "w2": ("posts/window2/posts_all.tsv", ("_e", "_f", "_g")),
 }
 ANALYSES = ("w1", "w2", "both")
 READER_FIELDS = tuple(f"coder_{reader}_{field}" for reader in "abc"

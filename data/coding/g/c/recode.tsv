@@ -1,0 +1,5 @@
+pid	about	names_huang	target	stance_hn	intensity	stance_admin	calls_for	own_words	basis	confidence
+G0003	yes	yes	other	neutral	0	not_mentioned	none	yes	Republicans are using their final days in power trying to obstruct the Nvidia investigation.	medium
+G0004	yes	yes	administration	neutral	0	critical	none	yes	His decision was solely about enriching himself.	high
+G0001	yes	yes	huang	critical	1	not_mentioned	other	yes	especially after the Jensen Huang debacle.	medium
+G0002	yes	no	administration	neutral	0	critical	testimony	yes	Secretary Lutnick should testify before the Commerce Committee.	medium

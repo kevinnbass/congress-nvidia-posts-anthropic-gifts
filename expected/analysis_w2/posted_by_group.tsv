@@ -1,71 +1,71 @@
 coding	group	n	members_with_post	share	definition
-consensus	all	508	83	0.1633858268	All serving members; At least one critical or hostile post about Huang/Nvidia
-consensus	house	418	55	0.1315789474	House; At least one critical or hostile post about Huang/Nvidia
-consensus	senate	90	28	0.3111111111	Senate; At least one critical or hostile post about Huang/Nvidia
-consensus	D	243	55	0.2263374486	Democrats; At least one critical or hostile post about Huang/Nvidia
-consensus	R	262	27	0.1030534351	Republicans; At least one critical or hostile post about Huang/Nvidia
+consensus	all	528	87	0.1647727273	All serving members; At least one critical or hostile post about Huang/Nvidia
+consensus	house	428	55	0.1285046729	House; At least one critical or hostile post about Huang/Nvidia
+consensus	senate	100	32	0.32	Senate; At least one critical or hostile post about Huang/Nvidia
+consensus	D	255	57	0.2235294118	Democrats; At least one critical or hostile post about Huang/Nvidia
+consensus	R	270	29	0.1074074074	Republicans; At least one critical or hostile post about Huang/Nvidia
 consensus	I	3	1	0.3333333333	Independents; At least one critical or hostile post about Huang/Nvidia
 consensus	house_china	24	9	0.375	House Select Committee on the CCP; At least one critical or hostile post about Huang/Nvidia
-consensus	senate_banking	22	17	0.7727272727	Senate Banking; At least one critical or hostile post about Huang/Nvidia
+consensus	senate_banking	24	19	0.7916666667	Senate Banking; At least one critical or hostile post about Huang/Nvidia
 consensus	house_foreign_affairs	51	16	0.3137254902	House Foreign Affairs; At least one critical or hostile post about Huang/Nvidia
 consensus	house_intelligence	26	10	0.3846153846	House Intelligence; At least one critical or hostile post about Huang/Nvidia
-coder_a	all	508	89	0.1751968504	All serving members; At least one critical or hostile post about Huang/Nvidia
-coder_a	house	418	61	0.1459330144	House; At least one critical or hostile post about Huang/Nvidia
-coder_a	senate	90	28	0.3111111111	Senate; At least one critical or hostile post about Huang/Nvidia
-coder_a	D	243	60	0.2469135802	Democrats; At least one critical or hostile post about Huang/Nvidia
-coder_a	R	262	28	0.106870229	Republicans; At least one critical or hostile post about Huang/Nvidia
+coder_a	all	528	93	0.1761363636	All serving members; At least one critical or hostile post about Huang/Nvidia
+coder_a	house	428	61	0.1425233645	House; At least one critical or hostile post about Huang/Nvidia
+coder_a	senate	100	32	0.32	Senate; At least one critical or hostile post about Huang/Nvidia
+coder_a	D	255	62	0.2431372549	Democrats; At least one critical or hostile post about Huang/Nvidia
+coder_a	R	270	30	0.1111111111	Republicans; At least one critical or hostile post about Huang/Nvidia
 coder_a	I	3	1	0.3333333333	Independents; At least one critical or hostile post about Huang/Nvidia
 coder_a	house_china	24	9	0.375	House Select Committee on the CCP; At least one critical or hostile post about Huang/Nvidia
-coder_a	senate_banking	22	17	0.7727272727	Senate Banking; At least one critical or hostile post about Huang/Nvidia
+coder_a	senate_banking	24	19	0.7916666667	Senate Banking; At least one critical or hostile post about Huang/Nvidia
 coder_a	house_foreign_affairs	51	18	0.3529411765	House Foreign Affairs; At least one critical or hostile post about Huang/Nvidia
 coder_a	house_intelligence	26	11	0.4230769231	House Intelligence; At least one critical or hostile post about Huang/Nvidia
-coder_b	all	508	85	0.1673228346	All serving members; At least one critical or hostile post about Huang/Nvidia
-coder_b	house	418	57	0.1363636364	House; At least one critical or hostile post about Huang/Nvidia
-coder_b	senate	90	28	0.3111111111	Senate; At least one critical or hostile post about Huang/Nvidia
-coder_b	D	243	56	0.2304526749	Democrats; At least one critical or hostile post about Huang/Nvidia
-coder_b	R	262	28	0.106870229	Republicans; At least one critical or hostile post about Huang/Nvidia
+coder_b	all	528	90	0.1704545455	All serving members; At least one critical or hostile post about Huang/Nvidia
+coder_b	house	428	58	0.1355140187	House; At least one critical or hostile post about Huang/Nvidia
+coder_b	senate	100	32	0.32	Senate; At least one critical or hostile post about Huang/Nvidia
+coder_b	D	255	59	0.231372549	Democrats; At least one critical or hostile post about Huang/Nvidia
+coder_b	R	270	30	0.1111111111	Republicans; At least one critical or hostile post about Huang/Nvidia
 coder_b	I	3	1	0.3333333333	Independents; At least one critical or hostile post about Huang/Nvidia
 coder_b	house_china	24	9	0.375	House Select Committee on the CCP; At least one critical or hostile post about Huang/Nvidia
-coder_b	senate_banking	22	17	0.7727272727	Senate Banking; At least one critical or hostile post about Huang/Nvidia
+coder_b	senate_banking	24	19	0.7916666667	Senate Banking; At least one critical or hostile post about Huang/Nvidia
 coder_b	house_foreign_affairs	51	16	0.3137254902	House Foreign Affairs; At least one critical or hostile post about Huang/Nvidia
 coder_b	house_intelligence	26	10	0.3846153846	House Intelligence; At least one critical or hostile post about Huang/Nvidia
-either	all	508	91	0.1791338583	All serving members; At least one critical or hostile post about Huang/Nvidia
-either	house	418	63	0.1507177033	House; At least one critical or hostile post about Huang/Nvidia
-either	senate	90	28	0.3111111111	Senate; At least one critical or hostile post about Huang/Nvidia
-either	D	243	61	0.2510288066	Democrats; At least one critical or hostile post about Huang/Nvidia
-either	R	262	29	0.1106870229	Republicans; At least one critical or hostile post about Huang/Nvidia
+either	all	528	96	0.1818181818	All serving members; At least one critical or hostile post about Huang/Nvidia
+either	house	428	64	0.1495327103	House; At least one critical or hostile post about Huang/Nvidia
+either	senate	100	32	0.32	Senate; At least one critical or hostile post about Huang/Nvidia
+either	D	255	64	0.2509803922	Democrats; At least one critical or hostile post about Huang/Nvidia
+either	R	270	31	0.1148148148	Republicans; At least one critical or hostile post about Huang/Nvidia
 either	I	3	1	0.3333333333	Independents; At least one critical or hostile post about Huang/Nvidia
 either	house_china	24	9	0.375	House Select Committee on the CCP; At least one critical or hostile post about Huang/Nvidia
-either	senate_banking	22	17	0.7727272727	Senate Banking; At least one critical or hostile post about Huang/Nvidia
+either	senate_banking	24	19	0.7916666667	Senate Banking; At least one critical or hostile post about Huang/Nvidia
 either	house_foreign_affairs	51	18	0.3529411765	House Foreign Affairs; At least one critical or hostile post about Huang/Nvidia
 either	house_intelligence	26	11	0.4230769231	House Intelligence; At least one critical or hostile post about Huang/Nvidia
-coder_c	all	508	89	0.1751968504	All serving members; At least one critical or hostile post about Huang/Nvidia
-coder_c	house	418	61	0.1459330144	House; At least one critical or hostile post about Huang/Nvidia
-coder_c	senate	90	28	0.3111111111	Senate; At least one critical or hostile post about Huang/Nvidia
-coder_c	D	243	60	0.2469135802	Democrats; At least one critical or hostile post about Huang/Nvidia
-coder_c	R	262	28	0.106870229	Republicans; At least one critical or hostile post about Huang/Nvidia
+coder_c	all	528	93	0.1761363636	All serving members; At least one critical or hostile post about Huang/Nvidia
+coder_c	house	428	61	0.1425233645	House; At least one critical or hostile post about Huang/Nvidia
+coder_c	senate	100	32	0.32	Senate; At least one critical or hostile post about Huang/Nvidia
+coder_c	D	255	62	0.2431372549	Democrats; At least one critical or hostile post about Huang/Nvidia
+coder_c	R	270	30	0.1111111111	Republicans; At least one critical or hostile post about Huang/Nvidia
 coder_c	I	3	1	0.3333333333	Independents; At least one critical or hostile post about Huang/Nvidia
 coder_c	house_china	24	9	0.375	House Select Committee on the CCP; At least one critical or hostile post about Huang/Nvidia
-coder_c	senate_banking	22	17	0.7727272727	Senate Banking; At least one critical or hostile post about Huang/Nvidia
+coder_c	senate_banking	24	19	0.7916666667	Senate Banking; At least one critical or hostile post about Huang/Nvidia
 coder_c	house_foreign_affairs	51	18	0.3529411765	House Foreign Affairs; At least one critical or hostile post about Huang/Nvidia
 coder_c	house_intelligence	26	11	0.4230769231	House Intelligence; At least one critical or hostile post about Huang/Nvidia
-unanimous	all	508	83	0.1633858268	All serving members; At least one critical or hostile post about Huang/Nvidia
-unanimous	house	418	55	0.1315789474	House; At least one critical or hostile post about Huang/Nvidia
-unanimous	senate	90	28	0.3111111111	Senate; At least one critical or hostile post about Huang/Nvidia
-unanimous	D	243	55	0.2263374486	Democrats; At least one critical or hostile post about Huang/Nvidia
-unanimous	R	262	27	0.1030534351	Republicans; At least one critical or hostile post about Huang/Nvidia
+unanimous	all	528	87	0.1647727273	All serving members; At least one critical or hostile post about Huang/Nvidia
+unanimous	house	428	55	0.1285046729	House; At least one critical or hostile post about Huang/Nvidia
+unanimous	senate	100	32	0.32	Senate; At least one critical or hostile post about Huang/Nvidia
+unanimous	D	255	57	0.2235294118	Democrats; At least one critical or hostile post about Huang/Nvidia
+unanimous	R	270	29	0.1074074074	Republicans; At least one critical or hostile post about Huang/Nvidia
 unanimous	I	3	1	0.3333333333	Independents; At least one critical or hostile post about Huang/Nvidia
 unanimous	house_china	24	9	0.375	House Select Committee on the CCP; At least one critical or hostile post about Huang/Nvidia
-unanimous	senate_banking	22	17	0.7727272727	Senate Banking; At least one critical or hostile post about Huang/Nvidia
+unanimous	senate_banking	24	19	0.7916666667	Senate Banking; At least one critical or hostile post about Huang/Nvidia
 unanimous	house_foreign_affairs	51	16	0.3137254902	House Foreign Affairs; At least one critical or hostile post about Huang/Nvidia
 unanimous	house_intelligence	26	10	0.3846153846	House Intelligence; At least one critical or hostile post about Huang/Nvidia
-two_of_three	all	508	89	0.1751968504	All serving members; At least one critical or hostile post about Huang/Nvidia
-two_of_three	house	418	61	0.1459330144	House; At least one critical or hostile post about Huang/Nvidia
-two_of_three	senate	90	28	0.3111111111	Senate; At least one critical or hostile post about Huang/Nvidia
-two_of_three	D	243	60	0.2469135802	Democrats; At least one critical or hostile post about Huang/Nvidia
-two_of_three	R	262	28	0.106870229	Republicans; At least one critical or hostile post about Huang/Nvidia
+two_of_three	all	528	93	0.1761363636	All serving members; At least one critical or hostile post about Huang/Nvidia
+two_of_three	house	428	61	0.1425233645	House; At least one critical or hostile post about Huang/Nvidia
+two_of_three	senate	100	32	0.32	Senate; At least one critical or hostile post about Huang/Nvidia
+two_of_three	D	255	62	0.2431372549	Democrats; At least one critical or hostile post about Huang/Nvidia
+two_of_three	R	270	30	0.1111111111	Republicans; At least one critical or hostile post about Huang/Nvidia
 two_of_three	I	3	1	0.3333333333	Independents; At least one critical or hostile post about Huang/Nvidia
 two_of_three	house_china	24	9	0.375	House Select Committee on the CCP; At least one critical or hostile post about Huang/Nvidia
-two_of_three	senate_banking	22	17	0.7727272727	Senate Banking; At least one critical or hostile post about Huang/Nvidia
+two_of_three	senate_banking	24	19	0.7916666667	Senate Banking; At least one critical or hostile post about Huang/Nvidia
 two_of_three	house_foreign_affairs	51	18	0.3529411765	House Foreign Affairs; At least one critical or hostile post about Huang/Nvidia
 two_of_three	house_intelligence	26	11	0.4230769231	House Intelligence; At least one critical or hostile post about Huang/Nvidia

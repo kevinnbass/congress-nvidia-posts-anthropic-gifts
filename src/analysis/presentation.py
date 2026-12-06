@@ -171,7 +171,7 @@ WINDOW_LABELS = {"w1": "Oct. 27–Nov. 26", "w2": "Nov. 27–Dec. 4", "both": "B
 
 
 def write_report(path, tables, plans, balance, coverage, args, full_w2):
-    from analyze import ALL_ZERO, CELL_FIELDS, FULL, OFFICIAL, PRIMARY_CASE, PRIMARY_MONEY, STRICT
+    from analyze import ALL_ZERO, CELL_FIELDS, FULL, NO_ALIAS, OFFICIAL, PREVIOUS, PRIMARY_CASE, PRIMARY_MONEY, STRICT
 
     def find(collection, **fields):
         return next((row for row in collection if all(row.get(k) == v for k, v in fields.items())), None)
@@ -199,7 +199,10 @@ def write_report(path, tables, plans, balance, coverage, args, full_w2):
               "Exposure uses positive employee gifts in the frozen cards record. "
               + ("The primary coding requires agreement from A and B. " if primary_mode["w2"] == "consensus"
                  else f"The second and pooled tables use {primary_mode['w2'].replace('_', ' ')} because both A and B were unavailable together. ")
-              + "The first window includes all serving members. The second and pooled windows require both passes on every target handle. "
+              + "The first window includes all serving members. "
+              + ("The second and pooled windows require both passes on every accepted account, including completion under a verified companion handle. "
+                 if args.alias_ruling else "The second and pooled windows require both passes on every target handle. ")
+              +
               "Cells show gifts and posted / gifts and no post / no gifts and posted / neither. Each estimate gives the odds ratio, Woolf 95% CI and Fisher p. "
               "The conditional denominator is members with a subject post. A 0.5 correction applies if a cell is zero and both margins vary.", "",
               "| Window | Members | On the subject | Critical or hostile | Critical or hostile among subject posters |",
@@ -246,7 +249,9 @@ def write_report(path, tables, plans, balance, coverage, args, full_w2):
                                f"Criticism {estimate(head[1], True)}. Conditional {estimate(head[2], True)}.")
     lines += ["- First window. " + " ".join(coder_estimates[:2]), "- First window. " + " ".join(coder_estimates[2:])]
     selected_f = sum(pid.startswith("F") for pid in full_w2.key)
-    lines += ["", f"Second-window agreement covers {len(full_w2.key)} coded posts, including {selected_f} in batch F. "
+    selected_g = sum(pid.startswith("G") for pid in full_w2.key)
+    batch_sizes = f"{selected_f} in batch F" + (f" and {selected_g} in batch G" if selected_g else "")
+    lines += ["", f"Second-window agreement covers {len(full_w2.key)} coded posts, including {batch_sizes}. "
               "Raw agreement / κ (n) is ordered by subject, five-class stance, critical/hostile, intensity and target. "
               "Stance, intensity and target require common about=yes. Pairwise intensity uses quadratic weights. "
               "Fleiss κ is nominal, with raw agreement averaged over pairs.", ""]
@@ -256,7 +261,10 @@ def write_report(path, tables, plans, balance, coverage, args, full_w2):
         fields = (("about", "all selected posts"), ("stance_hn", scope), ("critical_hostile", "all selected posts"),
                   ("intensity", scope), ("target", scope))
         entries = []
-        for cohort, title in (("whole coded input", "Whole set"), ("batch F", "F alone")):
+        agreement_groups = [("whole coded input", "Whole set"), ("batch F", "F alone")]
+        if selected_g:
+            agreement_groups.append(("batch G", "G alone"))
+        for cohort, title in agreement_groups:
             chosen = [find(collection, comparison=comparison, field=field, scope=pop, agreement_cohort=cohort) for field, pop in fields]
             displays = [f"{percent(row['raw_agreement'])} / {fmt(row['kappa'])} ({row['n']})" if row else "—" for row in chosen]
             entries.append(f"{title} " + ", ".join(displays))
@@ -266,9 +274,10 @@ def write_report(path, tables, plans, balance, coverage, args, full_w2):
     target_done = sum(r["target_handles_finished"] for r in coverage.values())
     exclusions = sum(r["handles_in_register"] - r["target_handles"] for r in coverage.values())
     no_target = [r["name"] for r in coverage.values() if not r["target_handles"]]
-    rule_only = sum(r["every_target_handle_finished"] == "yes" and r["every_handle_finished"] == "no" for r in coverage.values())
+    rule = "every_target_account_finished" if args.alias_ruling else "every_target_handle_finished"
+    rule_only = sum(r[rule] == "yes" and r["every_handle_finished"] == "no" for r in coverage.values())
     w1_posters = [r for r in tables["w1"]["member_table.tsv"] if r["consensus_about"] > 0]
-    missed = sum(coverage[r["bioguide"]]["every_target_handle_finished"] == "no" for r in w1_posters)
+    missed = sum(coverage[r["bioguide"]][rule] == "no" for r in w1_posters)
     lines.append(f"Walks finished for {target_done:,}/{targets:,} target handles, with {targets-target_done} unfinished. "
                  f"The {exclusions} unreachable or rejected register rows have zero saved posts in both windows. "
                  f"The target rule admits {rule_only} more members than the every-register-row rule, including "
@@ -278,8 +287,13 @@ def write_report(path, tables, plans, balance, coverage, args, full_w2):
                  f"Second-window analysis uses complete files for coder(s) {', '.join(full_w2.coders).upper()}.")
     lines += ["", "| Rule | Members | D/R/I | House/Senate | Gift tiers | Any employee gifts |",
               "|---|---|---|---|---|---|"]
-    for field, label in (("every_target_handle_finished", "Target"), ("every_handle_finished", "Every register row"),
-                         ("official_handle_finished", "Official handles")):
+    rules = [("every_target_handle_finished", "Accepted register handles"), ("every_handle_finished", "Every register row"),
+             ("official_handle_finished", "Official handles")]
+    if args.alias_ruling:
+        rules = [(rule, "Accepted accounts"), *rules, ("previous_release_member", "Previous release cohort")]
+    else:
+        rules[0] = ("every_target_handle_finished", "Target")
+    for field, label in rules:
         parts = []
         for status in ("covered", "uncovered"):
             def entry(dimension, category):
@@ -289,7 +303,7 @@ def write_report(path, tables, plans, balance, coverage, args, full_w2):
             any_gifts = entry("any_employee_gifts", "yes")
             parts.append([str(entry("all", "all")["members"]), *groups, f"{any_gifts['members']} ({percent(any_gifts['share'])})"])
         lines.append(f"| {label} | " + " | ".join(f"{left} / {right}" for left, right in zip(*parts)) + " |")
-    uncovered = sum(r["every_target_handle_finished"] == "no" for r in coverage.values())
+    uncovered = sum(r[rule] == "no" for r in coverage.values())
     lines += ["", f"Each balance cell gives covered / uncovered. The {uncovered} target-uncovered members accounted for {missed}/{len(w1_posters)} "
               f"({percent(missed/len(w1_posters) if w1_posters else None)}) first-window subject posters. "
               f"Among those {uncovered} members, {percent(missed/uncovered if uncovered else None)} had a first-window subject post. "
@@ -340,8 +354,11 @@ def write_report(path, tables, plans, balance, coverage, args, full_w2):
         if admin:
             estimates.append(f"administration criticism on posts without Huang/Nvidia criticism {fmt(admin['odds_ratio'])}")
         if window != "w1":
-            for variant, title in ((STRICT, "every register handle finished"), (OFFICIAL, "official coverage"),
-                                   (ALL_ZERO, "all members with uncovered W2 posts set to zero")):
+            variants = [(STRICT, "every register handle finished"), (OFFICIAL, "official coverage"),
+                        (ALL_ZERO, "all members with uncovered W2 posts set to zero")]
+            if args.alias_ruling:
+                variants.extend((label, label) for label in (NO_ALIAS, PREVIOUS))
+            for variant, title in variants:
                 head = [odds_row(data, o, mode=primary_mode[window], variant=variant) for o in outcomes]
                 estimates.append(f"{title}, subject/criticism/conditional " + "/".join(fmt(r['odds_ratio']) if r else "—" for r in head))
         if estimates:
@@ -351,14 +368,64 @@ def write_report(path, tables, plans, balance, coverage, args, full_w2):
               "walks may select members by prior posting. Coverage measures walk completion. The topic screen, coded selection and blind codes define the measured outcomes.",
               "The windows differ in duration and event timing. The pooled view combines actual saved counts within members. The top gift decile is calculated within each analysis cohort. Saved repost timing can be inferred from position. "
               "Gifts and posts are observational records, some gift windows overlap the post dates, and named-lobbyist records end in June 2026. Sparse cells and multiple comparisons limit precision.",
-              "## 10. Rerun the full harvest", "", *rerun_command(args), "",
-              "## 11. Change from the partial second-window analysis", ""]
-    lines += ["", "audit: incomplete second-window account coverage, harvest overlap and independent source verification of posts and contribution records remain open."]
+              "## 10. Rerun the full harvest", "", *rerun_command(args), ""]
+    if args.alias_ruling and args.w2_start is None and {"a", "b"} <= full_w2.coders.keys():
+        from inputs import POSTS
+        lines += ["## 11. Change from the partial second-window analysis", "",
+                  *compare_partial(tables["w2"], plans["w2"], full_w2,
+                                   POSTS / "window2/partial_window_headline.tsv", outcomes)]
+    lines += ["", "Incomplete account walks, overlap differences and independent source verification of posts and contribution records remain open."]
     report = "\n".join(lines) + "\n"
     count = len(report.splitlines())
     if count > 90:
         raise ValueError(f"Report has {count} lines, over the 90-line limit")
     path.write_text(report, encoding="utf-8")
+
+
+def compare_partial(data, plans, full_window, baseline, outcomes):
+    from analyze import CELL_FIELDS, FULL, PRIMARY_MONEY, STRICT
+    from inputs import NEGATIVE
+    from methods import odds_fields
+
+    if not {"a", "b"} <= full_window.coders.keys():
+        return ["An A/B-consensus comparison with round 2 requires both coders on the same second-window selection."]
+
+    def summarize(records):
+        return " / ".join(fmt(r["odds_ratio"]) for r in records)
+
+    def select_reported(records):
+        matches = {r["outcome"]: r for r in records if r["coding"] == "consensus" and r["variant"] == FULL
+                   and r["stratum"] == "all" and r["exposure"] == "anthropic_employee_any"}
+        return [matches[outcome] for outcome in outcomes]
+
+    subject, critical = set(), set()
+    for pid, post in full_window.key.items():
+        if pid.startswith("E"):
+            a, b = (full_window.coders[c][pid] for c in "ab")
+            if a["about"] == b["about"] == "yes":
+                subject.add(post["bioguide"])
+                if a["stance_hn"] in NEGATIVE and b["stance_hn"] in NEGATIVE:
+                    critical.add(post["bioguide"])
+
+    def e_estimates(members):
+        def counts(eligible, posters):
+            group_cells = [0, 0, 0, 0]
+            for bio in eligible:
+                group_cells[2 * (members[bio][PRIMARY_MONEY] <= 0) + (bio not in posters)] += 1
+            return odds_fields(tuple(group_cells))
+        return [counts(members, subject), counts(members, critical), counts(subject & members.keys(), critical)]
+
+    before = select_reported(rows(baseline))
+    after = select_reported(data["results_or.tsv"])
+    strict_e = e_estimates(plans[STRICT].members)
+    target_e = e_estimates(plans[FULL].members)
+    batches = ", ".join(prefix for prefix in "EFG" if any(pid.startswith(prefix) for pid in full_window.key))
+    steps = (f"Partial-window strict (n={sum(int(before[0][f]) for f in CELL_FIELDS)}) {summarize([{**r, 'odds_ratio': float(r['odds_ratio'])} for r in before])}",
+             f"full walks, strict and E only (n={len(plans[STRICT].members)}) {summarize(strict_e)}",
+             f"accepted accounts with E only (n={len(plans[FULL].members)}) {summarize(target_e)}",
+             f"accepted accounts with {batches if 'G' in batches else batches.replace(', ', ' and ')} {summarize(after)}")
+    return ["ORs for subject / criticism / conditional criticism, in order. " + ". ".join(steps) + ". "
+            "The E-only steps hold coding fixed while changing the walks and the coverage rule. The final step uses the available full-window coding."]
 
 
 def rerun_command(args):

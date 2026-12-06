@@ -68,7 +68,7 @@ def reply_matches(post, pattern):
                 and pattern.search(c.post_text(post) + "\n" + c.quote_of(post)[0]))
 
 
-def parents_and_known(members):
+def parents_and_known(members, *, new_since=None, probe_overlap=True):
     if c.SERVICE_STOP.is_set() or c.time_left() < 3:
         return
     saved = list(saved_posts())
@@ -91,6 +91,8 @@ def parents_and_known(members):
                 by_id[h.KNOWN_ID] = tweet
     counts = Counter()
     for path, env in saved:
+        if new_since is not None and env["fetched_at"] < new_since:
+            continue
         when, _ = window_date(env)
         post = env["post"]
         if not c.in_window(when) or not reply_matches(post, pattern):
@@ -145,7 +147,8 @@ def parents_and_known(members):
                     thread_root_url=chain.get("parent_url") or "")
         c._write_parent_sidecar(path, info)
     c.log(f"PARENTS {dict(counts)}")
-    probe_study_only(saved)
+    if probe_overlap:
+        probe_study_only(saved)
 
 
 def probe_study_only(saved):

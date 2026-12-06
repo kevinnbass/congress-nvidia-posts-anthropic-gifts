@@ -1,0 +1,9 @@
+PASS | columns | eleven columns in codebook order
+PASS | pids | 4 rows, 4 unique, missing=[], duplicate=[], unexpected=[]
+PASS | row order | reverse source order
+PASS | allowed values | all categorical values allowed
+PASS | about=no | 0 rows, columns 3–9 are na for every such row
+PASS | basis | 4 about=yes rows have an exact source substring of at most 20 words
+PASS | intensity | all intensity values agree with stance_hn
+PASS | recode | all seven checks passed
+PASS | validation control | detected missing and duplicate pids, invalid values, missing na, invalid basis, and intensity mismatch

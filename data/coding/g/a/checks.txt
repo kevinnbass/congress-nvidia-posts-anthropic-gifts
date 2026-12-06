@@ -1,0 +1,15 @@
+PASS | first pass eleven columns | codebook order
+PASS | first pass 4 pids | 4 rows, 4 unique pids, missing [], unexpected [], repeated []
+PASS | first pass input order | matches the blind input
+PASS | first pass allowed values | all categorical fields use codebook values
+PASS | first pass na in columns 3–9 | every about=no row has na in columns 3–9 and every about=yes row has values
+PASS | first pass basis | exact source substring of at most 20 words for all 4 about=yes rows
+PASS | first pass intensity and stance | intensity agrees with stance on every about=yes row
+PASS | recode eleven columns | codebook order
+PASS | recode 4 pids | 4 rows, 4 unique pids, missing [], unexpected [], repeated []
+PASS | recode input order | matches the blind input
+PASS | recode allowed values | all categorical fields use codebook values
+PASS | recode na in columns 3–9 | every about=no row has na in columns 3–9 and every about=yes row has values
+PASS | recode basis | exact source substring of at most 20 words for all 4 about=yes rows
+PASS | recode intensity and stance | intensity agrees with stance on every about=yes row
+PASS | validation control | synthetic errors in memory exercise each row check

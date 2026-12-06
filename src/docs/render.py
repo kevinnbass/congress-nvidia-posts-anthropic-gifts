@@ -129,7 +129,7 @@ def cards_info(mode):
 
 def render_cards_index(cards, titles):
     output = ["# Draft cards", "",
-              "**Draft; not independently audited.** The posts collection and the filing and author joins still need independent source audits.", "",
+              "**Draft.** The posts collection and the filing and author joins still need independent source verification.", "",
               "Each entry links to the HTML page and the reference PNG. See the [methods](../METHODS.md) for the contribution basis by view.", ""]
     if len(cards) == 1:
         output += ["These cards are from the first release. See the [current analysis](../README.md) for the corrected comparison and later windows.", ""]
@@ -181,17 +181,47 @@ def coverage_bridge():
         if row["both_passes_done"] == "True":
             overlap[row["comparison"]] += 1
             overlap["rewalk_reposts"] += row["comparison"] == "new_only" and row["note"] == "retweet_timing_unverified"
-    count = sum(row["every_target_handle_finished"] == "yes" for row in coverage)
+    count = sum(row["every_target_account_finished"] == "yes" for row in coverage)
     remaining = sum(1 for _ in rows(WINDOW2 / "remaining_handles.tsv"))
     if remaining + walks["done"] + walks["not_collected"] != walks.total():
         raise ValueError("The walk ledger and remaining-handle file disagree")
+    counts = {r["rule"]: int(r["coverage_table"]) for r in rows(EXPECTED / "coverage_counts.tsv")}
+    assert counts["every_target_account_finished"] == count
+    assert all(n == sum(r[field] == "yes" for r in coverage) for field, n in counts.items())
+    retry = Counter(row["latest_status"] for row in rows(WINDOW2 / "retry_scope.tsv"))
+    assert retry.total() - retry["done"] == remaining
+    previous_points, changed_points = compare_previous_headlines()
     return dict(target_members=count, uncovered_members=len(coverage) - count,
-                strict_members=sum(row["every_handle_finished"] == "yes" for row in coverage),
+                no_alias_members=counts["every_target_handle_finished"],
+                strict_members=counts["every_handle_finished"], previous_members=counts["previous_release_member"],
+                official_members=counts["official_handle_finished"],
+                alias_total=sum(1 for _ in rows(WINDOW2 / "coverage_alias_ruling.tsv")),
+                retry_total=retry.total(), retry_finished=retry["done"],
+                previous_points=previous_points, changed_points=changed_points,
                 zero_targets=sum(row["target_handles"] == "0" for row in coverage),
                 target_handles=walks.total() - walks["not_collected"], outside_handles=walks["not_collected"],
                 finished_handles=walks["done"], unfinished_handles=remaining,
                 overlap_matched=overlap["both"], overlap_old_only=overlap["study_only"],
                 overlap_new_only=overlap["new_only"], overlap_reposts=overlap["rewalk_reposts"])
+
+
+def compare_previous_headlines():
+    baseline = list(rows(WINDOW2 / "previous_headline.tsv"))
+    criteria = dict(CORE, exposure="anthropic_employee_any")
+    criteria["variant"] = "previous release members with updated posts"
+    tables = {window: list(rows(EXPECTED / f"analysis_{window}/results_or.tsv")) for window in ("w2", "both")}
+    checks = []
+    for old in baseline:
+        new = match(tables[old["window"]], **criteria, outcome=old["outcome"])
+        metrics = (*CELLS, "n", "odds_ratio", "ci_low", "ci_high", "fisher_p")
+        checks.extend(Decimal(old[f]) == Decimal(new[f]) for f in metrics)
+        for row in (old, new):
+            assert sum(cells(row)) == int(row["n"])
+        a, b, c, d = cells(old)
+        w, x, y, z = cells(new)
+        checks.extend((a * (w+x) == w * (a+b), c * (y+z) == y * (c+d)))
+    assert {(r["window"], r["outcome"]) for r in baseline} == {(w, o) for w in tables for o in OUTCOMES}
+    return len(checks), checks.count(False)
 
 
 def study_tables():
@@ -210,7 +240,7 @@ def study_tables():
             if outcome == "critical_given_about":
                 assert Decimal(row["ci_low"]) < 1 < Decimal(row["ci_high"])
             else:
-                assert Decimal(a)/(a+b) > Decimal(c)/(c+d)
+                assert Decimal(a)/(a+b) > Decimal(c)/(c+d) and Decimal(row["ci_low"]) > 1
             headline.append([label, title, share(a, a+b), share(c, c+d), f"{a}/{b}/{c}/{d}", estimate(row)])
             headline_cells.append([label, title, a, b, c, d])
             details["conf"] = re.search(r"(\d+)%", row["method"])[1]
@@ -332,19 +362,21 @@ def prepare(meta):
     mix = [match(decomposition, **CORE, group=g) for g in ("gifts", "no_gifts")]
     collector = parse_constants(ROOT / "src/collect/collect.py")
     second_collector = parse_constants(ROOT / "src/collect/window2/collect.py")
+    retry_collector = parse_constants(ROOT / "src/collect/window2/retry_round3.py")
     numeric = parse_constants(ROOT / "src/analysis/methods.py")
     tolerance = parse_constants(ROOT / "src/figures/numeric_compare.py")
     assert meta["selection_seed"] == numeric["SEED"]
     assert all(r["seed"] == str(numeric["SEED"] + int(r["n"])) for r in rows(tables / "results_corr.tsv"))
     third = {r["measure"]: r["count"] for r in rows(EXPECTED / "third_reader.tsv")}
     retained = Counter(r["text_retained"] for r in rows(WINDOW2 / "posts_all.tsv"))
-    batches = [sum(1 for _ in rows(DATA / "coding" / f"posts_blind_{b}.tsv")) for b in "ef"]
+    batches = [sum(1 for _ in rows(DATA / "coding" / f"posts_blind_{b}.tsv")) for b in "efg"]
     bridge = dict(start=start, end=end, next_start=next_start, next_end=next_end,
                   window=format_window(start, end), next_window=format_window(next_start, next_end),
                   second_cutoff=cutoff.strftime("%H:%M:%S"), cutoff_iso=cutoff.isoformat(),
                   members=len(summary), house=by_chamber["House"], senate=by_chamber["Senate"],
                   population_date=meta["population_date"], seed=meta["selection_seed"], prefix=meta["pid_prefix"],
                   e_seed=meta["batch_e_seed"], f_seed=meta["batch_f_seed"], e_count=batches[0], f_count=batches[1],
+                  g_seed=meta["batch_g_seed"], g_count=batches[2],
                   second_selected=sum(batches), second_retained=f'{retained["yes"]:,}',
                   second_emptied=f'{retained["no"]:,}', second_posts=f"{retained.total():,}",
                   second_topics=sum(1 for _ in rows(WINDOW2 / "posts.tsv")),
@@ -359,6 +391,7 @@ def prepare(meta):
                   python_min=REQUIRED_PYTHON, python_used=REFERENCE_PYTHON, numpy_pin=REFERENCE_NUMPY,
                   client=collector["UA"], workers=collector["WORKERS"], req_gap=f'{1/collector["RATE_PER_SEC"]:g}',
                   second_workers=second_collector["WORKERS"], second_gap=f'{1/second_collector["RATE_PER_SEC"]:g}',
+                  retry_minutes=retry_collector["GAP_SECONDS"] // 60,
                   shuffles=f'{numeric["SHUFFLES"]:,}', rel_tol=str(tolerance["REL_TOL"]), abs_tol=str(tolerance["ABS_TOL"]),
                   tier_names=", ".join(tier_names),
                   about_tiers=", ".join(f"{r['cases']}/{r['n']}" for r in tier_rows),
@@ -385,6 +418,29 @@ def prepare(meta):
     grouped = parse_group_counts(ROOT / "src/controls/employer_rules.py", employer_terms)
     bridge.update(grouped)
     bridge.update(coverage_bridge(), **study_tables())
+    bridge["coverage_paragraph"] = (
+        "A member is counted in the hearing week and in both windows when every account the first-window study "
+        "accepted finished both later passes. An earlier registered handle is covered when the same account’s current "
+        "handle is in the register and finished both passes. The identity checks used saved first-window account IDs "
+        f"and public profile responses. The primary rule covers {bridge['target_members']} of {bridge['members']} members. "
+        f"Sensitivity analyses count {bridge['no_alias_members']} under the accepted-handle rule and "
+        f"{bridge['strict_members']} under the every-register-row rule. Keeping the previous release’s "
+        f"{bridge['previous_members']} members with the updated posts changed {bridge['changed_points']} of "
+        f"{bridge['previous_points']} headline values. The coverage tables name the {bridge['uncovered_members']} members "
+        "outside the primary analyses. Their unfinished handles returned HTTP errors or empty pages over three spaced attempts. "
+        "[Alias evidence](data/posts/window2/coverage_alias_ruling.tsv) · "
+        "[Unfinished handles and attempts](data/posts/window2/still_failed.tsv) · "
+        "[Coverage counts](expected/coverage_counts.tsv) · [Sensitivity estimates](expected/analysis_report.md#8-sensitivity-and-alternative-outcomes)"
+    )
+    validation = json.loads((DATA / "fit_validation.json").read_text())
+    bridge.update(dispersion_grid_size=numeric["DISPERSION_GRID_SIZE"],
+                  stable_count_fits=f"{validation['count_fits']:,}",
+                  stable_logistic_fits=f"{validation['logistic_fits']:,}",
+                  fit_permutations=validation["permutations"],
+                  unstable_fits=validation["unstable_fits"],
+                  fit_permutation_tolerance=validation["relative_tolerance"],
+                  expected_cells_changed=f"{validation['expected_cells_changed']:,}",
+                  expected_cells_checked=f"{validation['expected_cells_checked']:,}")
     bridge.update(author_disclosure())
     bridge.update(comparisons(EXPECTED, WINDOWS, rows, match, table, cells, share, estimate))
     bridge.update(commands(bridge))
@@ -399,13 +455,16 @@ def commands(values):
                      "--w1-key data/coding/key/posts_key.tsv --w1-codes-a independent/a-p.tsv --w1-codes-b independent/b-p.tsv",
                      "--w2-posts-all data/posts/window2/posts_all.tsv --w2-posts-topic data/posts/window2/posts.tsv",
                      "--walks data/posts/window2/walks.tsv --coverage data/posts/window2/coverage_members.tsv",
-                     "--w2-key data/coding/key/posts_key_e.tsv data/coding/key/posts_key_f.tsv",
-                     "--w2-codes-a independent/a-e.tsv independent/a-f.tsv --w2-codes-b independent/b-e.tsv independent/b-f.tsv"])
+                     "--alias-ruling data/posts/window2/coverage_alias_ruling.tsv --previous-members data/posts/window2/previous_members.tsv",
+                     "--w2-key data/coding/key/posts_key_e.tsv data/coding/key/posts_key_f.tsv data/coding/key/posts_key_g.tsv",
+                     "--w2-codes-a independent/a-e.tsv independent/a-f.tsv independent/a-g.tsv",
+                     "--w2-codes-b independent/b-e.tsv independent/b-f.tsv independent/b-g.tsv"])
     collect = [f'python3 -I src/collect/window2/run.py --start {values["next_start"]} --end-exclusive {values["cutoff_iso"]}',
                "--accounts data/posts/accounts_register.tsv --members data/members/posts_roster.csv",
                "--prior-posts data/posts/posts_all.tsv --out recollected-week"]
     return dict(independent_analysis_command="```sh\n" + command + "\n```",
-                second_collect_command=joined(collect + ["--stage first"]) + "\n" + joined(collect + ["--stage follow-up"]))
+                second_collect_command="\n".join(joined(collect + [f"--stage {stage}"])
+                                                  for stage in ("first", "follow-up", "retry")))
 
 
 def main():

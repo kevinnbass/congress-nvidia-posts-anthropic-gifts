@@ -18,6 +18,8 @@ import export_round2
 import probe404
 import resume
 import closing_pass
+import retry_round3
+import export_round3
 
 
 def setup(args):
@@ -82,6 +84,10 @@ def run(args):
         if not c.SERVICE_STOP.is_set() and (c.STATE / "walk_plan.tsv").is_file():
             closing_pass.main()
             closing_pass.profile_followup()
+    elif args.stage in {"retry", "retry-export"}:
+        if args.stage == "retry" and not c.SERVICE_STOP.is_set():
+            retry_round3.collect_round()
+        return export_round3.build()
     return export_round2.build(first)
 
 
@@ -96,7 +102,7 @@ if __name__ == "__main__":
     p.add_argument("--historical-raw", type=Path, help="Optional earlier collection's raw envelope directory.")
     p.add_argument("--only-handle", help="Pilot one registered account in a separate output folder.")
     p.add_argument("--max-minutes", type=int, default=360)
-    p.add_argument("--stage", choices=("first", "follow-up", "export"), default="first")
+    p.add_argument("--stage", choices=("first", "follow-up", "export", "retry", "retry-export"), default="first")
     args = p.parse_args()
     try:
         raise SystemExit(run(args))

@@ -2,17 +2,19 @@
 
 **Draft; not independently audited.** The posts collection and the joins between posts, authors and filing records still need independent source audits. See [the disclosure about the author's posts](#the-authors-own-posts).
 
-Members with recorded gifts from Anthropic employees were more likely to post about Nvidia, Jensen Huang or advanced chips for China, and more likely to post criticism of Nvidia or Huang. The pattern appeared in the first month and again in the hearing week. Among members who posted on the subject, the share posting criticism was similar in the two groups. Both independent readers had to agree on the topic and on the critical or hostile classification.
+Members with recorded gifts from Anthropic employees were more likely to post about Nvidia, Jensen Huang or advanced chips for China, and more likely to post criticism of Nvidia or Huang. The pattern appeared in the first month and again in the hearing week. Among members who posted on the subject, the shares posting criticism were similar, and the intervals included equal odds in all three analyses. Both primary readers had to agree on the topic and on the critical or hostile classification.
 
 {{headline_table}}
 
-The first window covers {{window}} and includes {{members}} serving members. The hearing-week window covers {{next_window}} and ends at {{second_cutoff}} America/Chicago, exclusive. The hearing-week and pooled analyses count the {{target_members}} members meeting the second-window coverage rule. These headline rows use the frozen employee gift record. The cells show gifts and outcome, gifts without outcome, no gifts and outcome, and neither. [Methods](METHODS.md) · [Analysis report](expected/analysis_report.md)
+The first window covers {{window}} and includes {{members}} serving members. The hearing-week window covers {{next_window}} and ends at {{second_cutoff}} America/Chicago, exclusive. These headline rows use the frozen employee gift record. The cells show gifts and outcome, gifts without outcome, no gifts and outcome, and neither. [Methods](METHODS.md) · [Analysis report](expected/analysis_report.md)
+
+{{coverage_paragraph}}
 
 ## What other money shows
 
 ### One company or group of employers at a time
 
-In these comparisons, members with employee gifts from each of the four employer groups were more likely to post on the subject. Most members in each window had gifts from each of the two broad control groups, and members with none from those groups posted on the subject at lower rates. A with-gifts versus without-gifts comparison can therefore pick up differences between the people in those groups as well as differences associated with a particular source. Each exposure uses positive net gifts on the matched filing basis from {{mirror_start}}. Odds ratios are followed by {{conf}}% Woolf intervals.
+In these comparisons, members with employee gifts from each of the four employer groups were more likely to post on the subject. Taken one at a time, gifts from Nvidia employees went with criticism in the hearing week and in both windows. The first-month interval for criticism included equal odds. For each of the two broad control groups, most members had employee gifts in every window, and members without those gifts posted on the subject at lower rates. A with-gifts versus without-gifts comparison can therefore pick up differences between the people in those groups as well as differences associated with a particular source. Each exposure uses positive net gifts on the matched filing basis from {{mirror_start}}. Odds ratios are followed by {{conf}}% Woolf intervals.
 
 {{control_crude_table}}
 
@@ -36,14 +38,21 @@ The adjusted indicator model includes employees of Anthropic, Nvidia, {{other_te
 
 {{control_models_table}}
 
-In the adjusted indicator model, Anthropic’s employee-gift intervals were the only employer intervals wholly above equal odds for both outcomes in the first and pooled windows. In the hearing week its estimates were above equal odds with intervals that included equal odds. Nvidia’s estimates were below equal odds in all three windows, with intervals wholly below in the first. The adjusted fundraising intervals all included equal odds. The model flags sparse data with {{control_sparsity}}. It is one specification among many possible. Employer labels are as filed, some gift dates overlap the posting dates, and the comparisons are observational and numerous. A record of money beside a record of posts shows an association, not a reason.
+The table gives the smaller of the event and nonevent counts divided by the number of fitted parameters in the adjusted indicator model.
+
+{{events_per_parameter_table}}
+
+In the adjusted indicator model, Anthropic’s employee-gift intervals were the only employer intervals wholly above equal odds for both outcomes in the first and pooled windows. In the hearing week its estimates were above equal odds with intervals that included equal odds. Nvidia’s estimates were below equal odds in all three analyses. Its intervals were wholly below equal odds in the first month and included equal odds in the hearing week and in both windows. The adjusted fundraising intervals all included equal odds. The model flags sparse data with {{control_sparsity}}. It is one specification among many possible. Employer labels are as filed, some gift dates overlap the posting dates, and the comparisons are observational and numerous. A record of money beside a record of posts shows an association, not a reason.
 
 ## Changes since the first version
 
 - The first release compared the two companies one at a time. In that comparison the Nvidia employee-gift interval was above equal odds for posting on the subject and included equal odds for criticism.
-- Added the hearing week, with completed timeline and replies passes required for every account accepted in the first window. Also added a pooled analysis and kept the stricter every-register-row rule as a sensitivity check.
+- Added the hearing week, initially requiring completed timeline and replies passes for every accepted register handle. Also added a pooled analysis and kept the stricter every-register-row rule as a sensitivity check.
 - Added the four-way split to show the overlap between the employee-gift groups.
 - Added other employers’ employee gifts and fundraising controls, fitted the combined adjusted model and rebuilt the cards for the three windows.
+- Retried {{retry_total}} unfinished handles and finished both passes on {{retry_finished}} of them. Applied the same-account clause to {{alias_total}} earlier handles and raised the hearing-week and pooled coverage from {{previous_members}} to {{target_members}} members. Added {{g_count}} blind-coded posts and rebuilt the hearing-week and pooled cards.
+- The headline Anthropic comparisons, Nvidia’s one-at-a-time comparisons and the four employer indicators in the adjusted indicator model kept the same interval classifications. In the hearing-week adjusted log-dollar model, the interval for Nvidia employee dollars and subject posting went from wholly below equal odds to including equal odds.
+- A step test below floating-point rounding noise made a rebuild on a second computer return a Poisson fallback for one count-model sensitivity fit across both windows, using only reader B and official-handle coverage. The fitter now allows for rounding noise, the search reuses fitted points, and {{expected_cells_changed}} of {{expected_cells_checked}} expected cells changed beyond the comparison rule.
 
 ## The author's own posts
 
@@ -51,9 +60,10 @@ The author, {{author_handle}} on X, posts about the subject, including cards abo
 
 ## What is still open
 
-- The hearing-week collection has {{unfinished_handles}} unfinished target accounts, leaving {{uncovered_members}} members outside the primary hearing-week and pooled analyses. [Unfinished accounts and stop reasons](data/posts/window2/remaining_handles.tsv) · [Member coverage](expected/coverage_members.tsv)
+- The hearing-week collection has {{unfinished_handles}} unfinished target handles, and {{uncovered_members}} members remain outside the hearing-week and pooled primary analyses. [Unfinished accounts and stop reasons](data/posts/window2/remaining_handles.tsv) · [Member coverage](expected/coverage_members.tsv)
 - The overlap rewalk has one-sided status IDs and an unfinished handle. [Overlap check](data/posts/window2/overlap_sample.tsv)
 - An independent source audit of the employer and fundraising rows, posts collection, and author, member and filing joins is still open.
+- Two more windows are planned, a baseline month and the week after the hearing, and the analysis plan was fixed before collection. [Plan for the two windows](PLAN-NEXT-WINDOWS.md)
 
 ## Draft cards
 

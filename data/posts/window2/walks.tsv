@@ -17,7 +17,7 @@ A000380	@gabeamo	personal	done	timeline=window_start_reached;replies=window_star
 A000380	@RepGabeAmo	official	done	timeline=window_start_reached;replies=window_start_reached	4	2026-11-19T20:06:09Z	2026-12-04T20:16:42Z	19	2026-12-05T01:39:14Z
 A000381	RepAnsari		not_collected	study_never_seen	0			0	
 A000381	@RepYassamin	official	done	timeline=window_start_reached;replies=window_start_reached	6	2026-11-15T05:05:25Z	2026-12-04T23:37:07Z	25	2026-12-05T02:05:38Z
-A000381	repyassansari	official	failed	timeline=timeline_404;replies=timeline_404	0			0	2026-12-05T02:51:47Z
+A000381	repyassansari	official	failed	timeline=empty_page;replies=empty_page	0			0	2026-12-05T20:51:41Z
 A000381	@yassaminansari	personal	done	timeline=window_start_reached;replies=window_start_reached	4	2026-11-23T20:59:35Z	2026-12-04T20:36:39Z	31	2026-12-05T03:35:11Z
 A000382	@AlsobrooksForMD	campaign	done	timeline=window_start_reached;replies=window_start_reached	2	2026-11-02T19:26:21Z	2026-12-04T17:47:00Z	5	2026-12-05T01:02:29Z
 A000382	CEXAlsobrooks	personal	done	timeline=window_start_reached;replies=window_start_reached	2	2024-10-30T18:36:29Z	2025-01-13T16:52:43Z	0	2026-12-05T01:04:10Z
@@ -43,7 +43,7 @@ B001260	vern2014	personal	done	timeline=window_start_reached;replies=window_star
 B001260	@VernBuchanan	official	done	timeline=window_start_reached;replies=window_start_reached	4	2026-10-29T17:48:58Z	2026-12-04T18:14:35Z	7	2026-12-05T03:10:14Z
 B001261	@SenJohnBarrasso	official	done	timeline=window_start_reached;replies=window_start_reached	4	2026-11-18T18:43:07Z	2026-12-04T21:23:13Z	15	2026-12-05T02:58:57Z
 B001267	@MichaelBennet	personal	done	timeline=window_start_reached;replies=window_start_reached	2	2026-06-19T16:59:29Z	2026-11-05T20:38:41Z	0	2026-12-05T01:21:27Z
-B001267	@SenatorBennet	official	failed	timeline=timeline_500;replies=window_start_reached	2	2026-11-02T23:52:21Z	2026-12-04T23:50:48Z	6	2026-12-05T02:52:42Z
+B001267	@SenatorBennet	official	done	timeline=window_start_reached;replies=window_start_reached	4	2026-11-02T23:52:21Z	2026-12-05T16:28:20Z	6	2026-12-05T20:11:52Z
 B001277	DickBlumenthal	campaign	done	timeline=window_start_reached;replies=window_start_reached	2	2022-11-02T21:47:03Z	2022-11-09T15:41:00Z	0	2026-12-05T01:05:37Z
 B001277	@SenBlumenthal	official	done	timeline=window_start_reached;replies=window_start_reached	4	2026-11-21T16:25:40Z	2026-12-05T01:42:25Z	18	2026-12-05T04:10:40Z
 B001278	@RepBonamici	official	done	timeline=window_start_reached;replies=window_start_reached	4	2026-11-16T16:00:41Z	2026-12-04T22:57:58Z	14	2026-12-05T01:30:17Z
@@ -51,7 +51,7 @@ B001281	@RepBeatty	official	done	timeline=window_start_reached;replies=window_st
 B001282	@andybarrky	personal	done	timeline=window_start_reached;replies=window_start_reached	4	2026-10-28T15:17:44Z	2026-12-03T18:45:08Z	2	2026-12-05T03:38:15Z
 B001282	@RepAndyBarr	official	done	timeline=window_start_reached;replies=window_start_reached	4	2026-10-13T20:35:31Z	2026-12-04T21:55:31Z	12	2026-12-05T01:28:53Z
 B001285	juliabrownley	personal	done	timeline=window_start_reached;replies=window_start_reached	2	2023-09-05T01:11:07Z	2026-04-11T19:33:25Z	0	2026-12-05T03:46:12Z
-B001285	JuliaBrownley26	personal	failed	timeline=empty_page;replies=window_start_reached	1	2018-05-04T16:07:07Z	2018-05-04T16:07:07Z	0	2026-12-05T04:07:28Z
+B001285	JuliaBrownley26	personal	failed	timeline=timeline_404;replies=window_start_reached	1	2018-05-04T16:07:07Z	2018-05-04T16:07:07Z	0	2026-12-05T20:22:58Z
 B001285	repbrownley	official	done	timeline=window_start_reached;replies=window_start_reached	2	2025-05-21T18:57:52Z	2025-06-05T18:00:56Z	0	2026-12-05T01:30:33Z
 B001287	@AmiBeraMD	campaign	done	timeline=window_start_reached;replies=window_start_reached	2	2026-10-20T20:12:29Z	2026-11-26T17:52:27Z	0	2026-12-05T01:02:34Z
 B001287	@RepBera	official	done	timeline=window_start_reached;replies=window_start_reached	4	2026-10-16T20:47:49Z	2026-12-05T00:33:31Z	6	2026-12-05T01:29:51Z
@@ -66,7 +66,7 @@ B001296	@RepBrendanBoyle	personal	done	timeline=window_start_reached;replies=win
 B001298	@DonJBacon	personal	done	timeline=window_start_reached;replies=window_start_reached	6	2026-11-13T21:09:31Z	2026-12-04T22:35:42Z	39	2026-12-05T01:06:05Z
 B001298	@RepDonBacon	official	done	timeline=window_start_reached;replies=window_start_reached	23	2026-11-12T18:52:01Z	2026-12-05T02:31:05Z	255	2026-12-05T02:49:26Z
 B001299	@Jim_Banks	personal	done	timeline=window_start_reached;replies=window_start_reached	4	2026-10-28T17:57:23Z	2026-12-03T18:19:05Z	11	2026-12-05T01:13:33Z
-B001299	repjimbanks	official	failed	timeline=timeline_404;replies=timeline_404	0			0	2026-12-05T03:58:59Z
+B001299	repjimbanks	official	failed	timeline=unverified_timeline_identity;replies=unverified_timeline_identity	4			0	2026-12-05T20:30:34Z
 B001299	@SenatorBanks	official	done	timeline=window_start_reached;replies=window_start_reached	10	2026-11-19T14:38:01Z	2026-12-04T23:03:12Z	63	2026-12-05T02:44:00Z
 B001300	@Nanette4CA	campaign	done	timeline=window_start_reached;replies=window_start_reached	2	2026-07-14T23:05:42Z	2026-11-19T22:40:17Z	0	2026-12-05T01:22:03Z
 B001300	@RepBarragan	official	done	timeline=window_start_reached;replies=window_start_reached	4	2026-11-05T14:30:00Z	2026-12-05T00:25:00Z	10	2026-12-05T01:29:25Z
@@ -78,7 +78,7 @@ B001303	@LisaBRochester	personal	done	timeline=window_start_reached;replies=wind
 B001303	RepLBR		not_collected	study_rejected	0			0	
 B001303	@SenLBR	official	done	timeline=window_start_reached;replies=window_start_reached	6	2026-11-04T14:38:35Z	2026-12-04T19:49:18Z	21	2026-12-05T03:02:02Z
 B001305	buddforcongress	campaign	done	timeline=timeline_end_profile_zero;replies=timeline_end_profile_zero	0			0	2026-12-05T04:08:41Z
-B001305	reptedbudd	official	failed	timeline=unverified_timeline_identity;replies=unverified_timeline_identity	4			0	2026-12-05T02:50:09Z
+B001305	reptedbudd	official	failed	timeline=unverified_timeline_identity;replies=unverified_timeline_identity	4			0	2026-12-05T20:31:25Z
 B001305	@SenTedBuddNC	official	done	timeline=window_start_reached;replies=window_start_reached	4	2026-11-19T14:40:02Z	2026-12-04T23:02:17Z	14	2026-12-05T04:00:48Z
 B001305	@TedBuddNC	personal	done	timeline=window_start_reached;replies=window_start_reached	2	2024-11-07T21:23:49Z	2026-11-10T21:04:14Z	0	2026-12-05T03:27:35Z
 B001306	@RepBalderson	official	done	timeline=window_start_reached;replies=window_start_reached	4	2026-09-17T17:00:13Z	2026-12-04T22:04:00Z	6	2026-12-05T01:29:27Z
@@ -142,7 +142,7 @@ C001066	@KathyCastorFL	campaign	done	timeline=window_start_reached;replies=windo
 C001066	@USRepKCastor	official	done	timeline=window_start_reached;replies=window_start_reached	4	2026-10-23T18:36:21Z	2026-12-05T00:27:03Z	6	2026-12-05T03:09:32Z
 C001067	@RepYvetteClarke	official	done	timeline=window_start_reached;replies=window_start_reached	4	2026-10-27T00:44:24Z	2026-12-04T23:38:40Z	10	2026-12-05T02:05:45Z
 C001067	@VoteYvette	campaign	done	timeline=window_start_reached;replies=window_start_reached	4	2026-06-20T13:57:51Z	2026-12-04T20:55:52Z	7	2026-12-05T04:02:42Z
-C001067	YvetteClarke	personal	failed	timeline=empty_page;replies=empty_page	0			0	2026-12-05T04:03:18Z
+C001067	YvetteClarke	personal	failed	timeline=timeline_500;replies=empty_page	0			0	2026-12-05T20:52:49Z
 C001068	@RepCohen	official	done	timeline=window_start_reached;replies=window_start_reached	4	2026-09-29T14:59:16Z	2026-11-28T02:51:57Z	2	2026-12-05T00:54:36Z
 C001069	@RepJoeCourtney	official	done	timeline=window_start_reached;replies=window_start_reached	4	2026-11-02T19:03:18Z	2026-12-03T21:51:59Z	7	2026-12-05T01:46:33Z
 C001072	@RepAndreCarson	official	done	timeline=window_start_reached;replies=window_start_reached	4	2026-10-15T14:03:27Z	2026-12-04T21:30:38Z	8	2026-12-05T01:28:50Z
@@ -150,7 +150,7 @@ C001075	BillCassidy	personal	done	timeline=window_start_reached;replies=window_s
 C001075	SenatorCassidy	personal	done	timeline=timeline_end_profile_zero;replies=timeline_end_profile_zero	0			0	2026-12-05T04:08:46Z
 C001075	@SenBillCassidy	official	done	timeline=window_start_reached;replies=window_start_reached	4	2026-11-04T23:05:31Z	2026-12-03T01:28:12Z	9	2026-12-05T02:54:47Z
 C001080	@JudyChuCampaign	campaign	done	timeline=window_start_reached;replies=window_start_reached	6	2026-11-14T02:14:00Z	2026-12-04T23:55:01Z	23	2026-12-05T01:14:32Z
-C001080	@RepJudyChu	official	failed	timeline=timeline_404;replies=window_start_reached	3	2026-11-08T19:25:36Z	2026-12-05T01:10:00Z	21	2026-12-05T03:59:08Z
+C001080	@RepJudyChu	official	done	timeline=window_start_reached;replies=window_start_reached	6	2026-11-08T19:25:36Z	2026-12-05T01:10:00Z	21	2026-12-05T20:11:03Z
 C001087	@RepRickCrawford	official	done	timeline=window_start_reached;replies=window_start_reached	4	2026-10-07T15:18:19Z	2026-12-05T01:21:25Z	2	2026-12-05T02:40:05Z
 C001088	@ChrisCoons	official	done	timeline=window_start_reached;replies=window_start_reached	6	2026-11-09T19:33:02Z	2026-12-04T23:16:58Z	22	2026-12-05T01:04:23Z
 C001088	@ChrisCoonsforDE	campaign	done	timeline=window_start_reached;replies=window_start_reached	2	2026-09-16T00:36:38Z	2026-11-26T15:47:45Z	0	2026-12-05T01:04:25Z
@@ -163,8 +163,8 @@ C001096	kevincramer	personal	done	timeline=window_start_reached;replies=window_s
 C001096	@SenKevinCramer	official	done	timeline=window_start_reached;replies=window_start_reached	6	2026-11-13T21:30:04Z	2026-12-05T03:00:19Z	20	2026-12-05T04:00:12Z
 C001098	@SenTedCruz	official	done	timeline=window_start_reached;replies=window_start_reached	4	2026-11-14T20:24:48Z	2026-12-05T00:54:21Z	12	2026-12-05T03:05:32Z
 C001098	@tedcruz	personal	done	timeline=window_start_reached;replies=window_start_reached	12	2026-11-21T16:06:10Z	2026-12-05T01:15:14Z	88	2026-12-05T04:03:00Z
-C001101	repkclark	official	failed	timeline=timeline_404;replies=timeline_404	0			0	2026-12-05T03:59:23Z
-C001101	@WhipKClark	official	failed	timeline=timeline_404;replies=timeline_404	0			0	2026-12-05T03:10:32Z
+C001101	repkclark	official	failed	timeline=unverified_timeline_identity;replies=unverified_timeline_identity	4			0	2026-12-05T20:30:51Z
+C001101	@WhipKClark	official	done	timeline=window_start_reached;replies=window_start_reached	4	2026-11-09T15:42:30Z	2026-12-05T18:28:28Z	15	2026-12-05T20:32:43Z
 C001103	@RepBuddyCarter	official	done	timeline=window_start_reached;replies=window_start_reached	4	2026-10-28T16:27:00Z	2026-12-04T21:29:18Z	7	2026-12-05T01:30:42Z
 C001108	KYComer		not_collected	study_never_seen	0			0	
 C001108	@RepJamesComer	official	done	timeline=window_start_reached;replies=window_start_reached	4	2026-11-06T20:07:44Z	2026-12-04T23:15:46Z	15	2026-12-05T00:54:59Z
@@ -173,8 +173,8 @@ C001112	@carbajalsalud	campaign	done	timeline=window_start_reached;replies=windo
 C001112	@RepCarbajal	official	done	timeline=window_start_reached;replies=window_start_reached	4	2026-10-20T02:01:36Z	2026-12-05T00:45:13Z	8	2026-12-05T01:30:52Z
 C001113	@CortezMasto	personal	done	timeline=window_start_reached;replies=window_start_reached	4	2026-10-21T17:14:24Z	2026-12-02T23:56:52Z	1	2026-12-05T01:05:16Z
 C001113	@SenCortezMasto	official	done	timeline=window_start_reached;replies=window_start_reached	6	2026-11-15T18:57:43Z	2026-12-04T22:35:13Z	25	2026-12-05T02:57:14Z
-C001114	repjohncurtis	official	failed	timeline=timeline_404;replies=timeline_404	0			0	2026-12-05T03:59:08Z
-C001114	@SenJohnCurtis	official	failed	timeline=timeline_404;replies=timeline_404	0			0	2026-12-05T02:59:11Z
+C001114	repjohncurtis	official	failed	timeline=unverified_timeline_identity;replies=unverified_timeline_identity	4			0	2026-12-05T20:30:40Z
+C001114	@SenJohnCurtis	official	done	timeline=window_start_reached;replies=window_start_reached	4	2026-11-12T19:31:12Z	2026-12-05T05:29:36Z	13	2026-12-05T20:22:10Z
 C001115	@MichaelJCloud	personal	done	timeline=window_start_reached;replies=window_start_reached	2	2026-07-22T22:04:49Z	2026-11-05T01:14:45Z	0	2026-12-05T01:21:19Z
 C001115	RepCloudTX		not_collected	study_never_seen	0			0	
 C001115	@RepMichaelCloud	official	done	timeline=window_start_reached;replies=window_start_reached	4	2026-11-09T21:38:24Z	2026-12-04T20:17:00Z	7	2026-12-05T01:50:05Z
@@ -204,7 +204,7 @@ C001132	@EliCrane_CEO	personal	done	timeline=window_start_reached;replies=window
 C001132	@RepEliCrane	official	done	timeline=window_start_reached;replies=window_start_reached	4	2026-11-19T15:26:14Z	2026-12-04T21:47:51Z	17	2026-12-05T01:38:04Z
 C001133	@JuanCiscomani	personal	done	timeline=window_start_reached;replies=window_start_reached	4	2026-10-28T18:07:04Z	2026-12-05T03:42:25Z	5	2026-12-05T03:46:17Z
 C001133	@RepCiscomani	official	done	timeline=window_start_reached;replies=window_start_reached	4	2026-10-26T13:40:58Z	2026-12-04T23:30:06Z	7	2026-12-05T02:33:40Z
-C001136	herbconaway	personal	failed	timeline=timeline_500;replies=window_start_reached	1	2024-12-25T17:17:18Z	2026-06-26T16:41:17Z	0	2026-12-05T03:43:54Z
+C001136	herbconaway	personal	done	timeline=window_start_reached;replies=window_start_reached	2	2024-12-25T17:17:18Z	2026-06-26T16:41:17Z	0	2026-12-05T20:02:40Z
 C001136	@RepHerbConaway	official	done	timeline=window_start_reached;replies=window_start_reached	4	2026-09-02T15:52:00Z	2026-12-03T18:44:59Z	4	2026-12-05T02:46:59Z
 C001137	@jeffcrank	personal	done	timeline=window_start_reached;replies=window_start_reached	2	2026-10-07T16:33:23Z	2026-11-05T21:01:29Z	0	2026-12-05T03:44:56Z
 C001137	@RepJeffCrank	official	done	timeline=window_start_reached;replies=window_start_reached	2	2026-10-26T16:01:41Z	2026-11-16T15:02:12Z	0	2026-12-05T02:46:45Z
@@ -227,7 +227,7 @@ D000563	@SenatorDurbin	official	done	timeline=window_start_reached;replies=windo
 D000594	@monica4congress	campaign	done	timeline=window_start_reached;replies=window_start_reached	2	2026-10-27T17:44:13Z	2026-11-26T13:31:49Z	0	2026-12-05T04:07:34Z
 D000594	@RepMonicaDLC	official	done	timeline=window_start_reached;replies=window_start_reached	4	2026-09-19T14:00:01Z	2026-12-02T18:33:32Z	1	2026-12-05T02:39:14Z
 D000600	@MarioDB	official	done	timeline=window_start_reached;replies=window_start_reached	6	2026-11-17T16:15:35Z	2026-12-04T17:00:24Z	33	2026-12-05T01:20:27Z
-D000616	@DesJarlaisTN04	official	failed	timeline=timeline_404;replies=timeline_404	0			0	2026-12-05T03:58:32Z
+D000616	@DesJarlaisTN04	official	failed	timeline=timeline_404;replies=timeline_404	0			0	2026-12-05T20:49:51Z
 D000617	@RepDelBene	official	done	timeline=window_start_reached;replies=window_start_reached	4	2026-11-11T22:42:00Z	2026-12-04T23:10:01Z	13	2026-12-05T01:32:25Z
 D000618	@SteveDaines	official	done	timeline=window_start_reached;replies=window_start_reached	4	2026-11-18T22:19:30Z	2026-12-04T16:52:06Z	19	2026-12-05T03:07:53Z
 D000622	@SenDuckworth	official	done	timeline=window_start_reached;replies=window_start_reached	4	2026-11-18T15:15:03Z	2026-12-05T02:50:02Z	14	2026-12-05T02:56:48Z
@@ -247,7 +247,7 @@ D000631	mad4pa		not_collected	study_never_seen	0			0
 D000631	@MadeleineDean	campaign	done	timeline=window_start_reached;replies=window_start_reached	4	2024-11-05T17:32:38Z	2026-12-01T18:08:20Z	1	2026-12-05T01:20:04Z
 D000631	@RepDean	official	done	timeline=window_start_reached;replies=window_start_reached	4	2026-10-15T22:24:37Z	2026-12-04T21:26:54Z	4	2026-12-05T01:32:13Z
 D000634	@DowningForMT	campaign	done	timeline=window_start_reached;replies=window_start_reached	4	2026-06-15T02:42:02Z	2026-12-02T21:59:55Z	2	2026-12-05T04:01:51Z
-D000634	@RepTroyDowning	official	failed	timeline=timeline_404;replies=window_start_reached	2	2026-11-10T00:41:08Z	2026-12-04T20:20:58Z	11	2026-12-05T03:59:20Z
+D000634	@RepTroyDowning	official	done	timeline=window_start_reached;replies=window_start_reached	4	2026-11-10T00:41:08Z	2026-12-04T20:20:58Z	11	2026-12-05T20:11:24Z
 D000634	troydowning	personal	not_collected	study_unreachable	0			0	
 D000634	@TroyDowningMT	personal	done	timeline=window_start_reached;replies=window_start_reached	2	2026-09-11T19:25:10Z	2026-11-11T22:49:38Z	0	2026-12-05T03:30:06Z
 D000635	@doctormaxine	personal	done	timeline=window_start_reached;replies=window_start_reached	2	2026-08-05T01:41:31Z	2026-11-05T18:52:39Z	0	2026-12-05T01:05:44Z
@@ -259,7 +259,7 @@ E000235	@RepEzell	official	done	timeline=window_start_reached;replies=window_sta
 E000246	ChuckEdwards4NC	campaign	done	timeline=window_start_reached;replies=window_start_reached	2	2024-08-25T19:40:25Z	2026-08-02T12:34:50Z	0	2026-12-05T03:40:33Z
 E000246	@RepChuckEdwards	official	done	timeline=window_start_reached;replies=window_start_reached	4	2026-09-03T15:35:33Z	2026-12-02T14:24:38Z	1	2026-12-05T01:31:20Z
 E000294	@GOPMajorityWhip	official	done	timeline=window_start_reached;replies=window_start_reached	6	2026-11-11T13:58:52Z	2026-12-05T00:18:05Z	23	2026-12-05T03:58:48Z
-E000294	reptomemmer	official	failed	timeline=unverified_timeline_identity;replies=unverified_timeline_identity	4			0	2026-12-05T02:50:14Z
+E000294	reptomemmer	official	failed	timeline=unverified_timeline_identity;replies=unverified_timeline_identity	4			0	2026-12-05T20:31:31Z
 E000294	@tomemmer	personal	done	timeline=window_start_reached;replies=window_start_reached	4	2026-11-04T04:57:52Z	2026-12-05T01:30:50Z	3	2026-12-05T03:30:12Z
 E000295	@joniernst	personal	done	timeline=window_start_reached;replies=window_start_reached	2	2025-11-11T22:48:16Z	2026-11-20T17:04:32Z	0	2026-12-05T01:14:08Z
 E000295	@SenJoniErnst	official	done	timeline=window_start_reached;replies=window_start_reached	4	2026-10-12T16:17:33Z	2026-12-04T21:59:38Z	6	2026-12-05T03:00:44Z
@@ -308,7 +308,7 @@ F000477	@ValerieFoushee	official	done	timeline=window_start_reached;replies=wind
 F000478	@RepRussellFry	official	done	timeline=window_start_reached;replies=window_start_reached	4	2026-10-20T19:00:00Z	2026-12-05T00:19:53Z	11	2026-12-05T01:58:16Z
 F000478	@RussellFrySC	personal	done	timeline=window_start_reached;replies=window_start_reached	2	2026-10-28T00:11:15Z	2026-11-26T13:03:03Z	0	2026-12-05T02:06:27Z
 F000479	FettermanLt	personal	done	timeline=window_start_reached;replies=window_start_reached	2	2022-09-30T11:30:05Z	2023-01-03T15:00:37Z	0	2026-12-05T03:42:53Z
-F000479	@JohnFetterman	personal	failed	timeline=timeline_500;replies=timeline_404	0			0	2026-12-05T03:45:20Z
+F000479	@JohnFetterman	personal	done	timeline=window_start_reached;replies=window_start_reached	4	2025-07-31T17:13:05Z	2026-11-03T13:01:19Z	0	2026-12-05T20:33:11Z
 F000479	@SenFettermanPA	official	done	timeline=window_start_reached;replies=window_start_reached	4	2026-09-18T15:18:04Z	2026-12-02T15:51:42Z	2	2026-12-05T02:57:36Z
 F000480	@RepVinceFong	official	done	timeline=window_start_reached;replies=window_start_reached	4	2026-11-14T13:50:11Z	2026-12-04T21:24:09Z	14	2026-12-05T02:42:08Z
 F000481	@repscfigures	official	done	timeline=window_start_reached;replies=window_start_reached	4	2026-09-22T19:17:06Z	2026-12-02T23:15:35Z	2	2026-12-05T02:40:56Z
@@ -337,9 +337,9 @@ G000559	@RepGaramendi	official	done	timeline=window_start_reached;replies=window
 G000565	@DrPaulGosar	personal	done	timeline=window_start_reached;replies=window_start_reached	2	2026-10-12T18:17:21Z	2026-11-05T19:20:21Z	0	2026-12-05T03:42:08Z
 G000565	@RepGosar	official	done	timeline=window_start_reached;replies=window_start_reached	4	2026-11-02T16:40:14Z	2026-12-04T20:29:19Z	8	2026-12-05T01:39:55Z
 G000568	@RepMGriffith	official	done	timeline=window_start_reached;replies=window_start_reached	4	2026-11-02T21:17:48Z	2026-12-04T20:04:20Z	10	2026-12-05T01:50:04Z
-G000574	reprubengallego	official	failed	timeline=unverified_timeline_identity;replies=unverified_timeline_identity	4			0	2026-12-05T02:49:23Z
+G000574	reprubengallego	official	failed	timeline=unverified_timeline_identity;replies=empty_page	3			0	2026-12-05T20:31:09Z
 G000574	@RubenGallego	personal	done	timeline=window_start_reached;replies=window_start_reached	7	2026-11-21T16:51:50Z	2026-12-05T01:32:24Z	42	2026-12-05T03:16:14Z
-G000574	@SenRubenGallego	official	failed	timeline=window_start_reached;replies=timeline_404	4	2026-11-10T19:58:31Z	2026-12-04T22:09:34Z	20	2026-12-05T04:01:02Z
+G000574	@SenRubenGallego	official	done	timeline=window_start_reached;replies=window_start_reached	6	2026-11-10T19:58:31Z	2026-12-04T22:09:34Z	20	2026-12-05T20:12:21Z
 G000576	@RepGrothman	official	done	timeline=window_start_reached;replies=window_start_reached	6	2026-11-17T17:55:27Z	2026-12-04T19:00:01Z	29	2026-12-05T01:40:12Z
 G000581	@RepGonzalez	official	done	timeline=window_start_reached;replies=window_start_reached	4	2026-11-02T20:59:30Z	2026-12-05T00:25:35Z	9	2026-12-05T01:39:39Z
 G000581	@VoteVicente	campaign	done	timeline=window_start_reached;replies=window_start_reached	2	2023-01-16T15:24:27Z	2026-10-31T17:57:19Z	0	2026-12-05T00:56:45Z
@@ -402,7 +402,7 @@ H001066	@RepHorsford	official	done	timeline=window_start_reached;replies=window_
 H001066	@StevenHorsford	personal	done	timeline=window_start_reached;replies=window_start_reached	2	2026-10-28T04:34:55Z	2026-12-05T00:02:03Z	6	2026-12-05T03:25:53Z
 H001067	@RepHudsonNC	personal	done	timeline=window_start_reached;replies=window_start_reached	2	2026-10-26T19:15:00Z	2026-12-03T20:47:32Z	1	2026-12-05T03:50:23Z
 H001067	@RepRichHudson	official	done	timeline=window_start_reached;replies=window_start_reached	4	2026-09-30T12:12:00Z	2026-12-04T17:42:25Z	4	2026-12-05T01:57:31Z
-H001068	@JaredHuffman	personal	failed	timeline=timeline_404;replies=timeline_404	0			0	2026-12-05T04:02:20Z
+H001068	@JaredHuffman	personal	failed	timeline=timeline_404;replies=timeline_404	0			0	2026-12-05T20:52:33Z
 H001068	@RepHuffman	official	done	timeline=window_start_reached;replies=window_start_reached	4	2026-09-25T19:26:15Z	2026-12-03T22:09:33Z	8	2026-12-05T01:40:58Z
 H001072	@RepFrenchHill	official	done	timeline=window_start_reached;replies=window_start_reached	4	2026-11-10T17:23:44Z	2026-12-04T17:29:59Z	15	2026-12-05T01:39:09Z
 H001076	@Maggie_Hassan	personal	done	timeline=window_start_reached;replies=window_start_reached	4	2025-04-18T13:40:58Z	2026-12-02T23:25:21Z	3	2026-12-05T01:20:13Z
@@ -460,8 +460,8 @@ J000295	@RepDaveJoyce	official	done	timeline=window_start_reached;replies=window
 J000298	@PramilaJayapal	personal	done	timeline=window_start_reached;replies=window_start_reached	4	2026-10-03T00:59:07Z	2026-12-02T02:00:34Z	1	2026-12-05T01:22:59Z
 J000298	@RepJayapal	official	done	timeline=window_start_reached;replies=window_start_reached	8	2026-11-20T21:10:00Z	2026-12-05T00:25:43Z	51	2026-12-05T02:37:02Z
 J000299	@MikeJohnson	personal	done	timeline=window_start_reached;replies=window_start_reached	4	2026-11-01T22:41:26Z	2026-12-05T00:55:04Z	2	2026-12-05T03:49:30Z
-J000299	repmikejohnson	official	failed	timeline=unverified_timeline_identity;replies=unverified_timeline_identity	4			0	2026-12-05T02:48:35Z
-J000299	@SpeakerJohnson	official	failed	timeline=timeline_404;replies=window_start_reached	2	2026-10-30T20:08:12Z	2026-12-04T01:22:44Z	6	2026-12-05T04:01:24Z
+J000299	repmikejohnson	official	failed	timeline=unverified_timeline_identity;replies=timeline_404	2			0	2026-12-05T20:40:57Z
+J000299	@SpeakerJohnson	official	done	timeline=window_start_reached;replies=window_start_reached	4	2026-10-30T20:08:12Z	2026-12-04T01:22:44Z	6	2026-12-05T20:12:24Z
 J000301	DustyJohnson	personal	done	timeline=window_start_reached;replies=window_start_reached	2	2026-05-11T15:00:02Z	2026-06-02T14:02:32Z	0	2026-12-05T01:06:18Z
 J000301	@RepDustyJohnson	official	done	timeline=window_start_reached;replies=window_start_reached	2	2026-08-07T23:31:20Z	2026-11-13T17:29:55Z	0	2026-12-05T01:37:29Z
 J000302	johnjoyceforpa	campaign	done	timeline=window_start_reached;replies=window_start_reached	2	2024-10-12T21:00:50Z	2025-03-19T01:05:40Z	0	2026-12-05T01:13:57Z
@@ -527,7 +527,7 @@ K000405	@RepKnott	official	done	timeline=window_start_reached;replies=window_sta
 L000273	@RepTeresaLF	official	done	timeline=window_start_reached;replies=window_start_reached	4	2026-11-02T21:13:05Z	2026-12-04T23:39:09Z	15	2026-12-05T01:59:38Z
 L000397	@RepZoeLofgren	official	done	timeline=window_start_reached;replies=window_start_reached	4	2026-11-09T16:59:23Z	2026-12-04T20:30:49Z	11	2026-12-05T02:42:27Z
 L000491	@RepFrankLucas	official	done	timeline=window_start_reached;replies=window_start_reached	4	2026-06-25T18:50:43Z	2026-12-02T20:10:02Z	4	2026-12-05T02:35:08Z
-L000557	@RepJohnLarson	official	failed	timeline=timeline_404;replies=window_start_reached	2	2026-10-08T21:36:12Z	2026-12-04T22:24:24Z	4	2026-12-05T03:58:59Z
+L000557	@RepJohnLarson	official	done	timeline=window_start_reached;replies=window_start_reached	4	2026-10-08T21:36:12Z	2026-12-04T22:24:24Z	4	2026-12-05T20:10:36Z
 L000560	@larsenrick	campaign	done	timeline=window_start_reached;replies=window_start_reached	2	2026-11-01T18:02:30Z	2026-11-17T17:51:13Z	0	2026-12-05T03:47:11Z
 L000560	repricklarsen	official	done	timeline=window_start_reached;replies=window_start_reached	2	2025-02-07T21:50:54Z	2025-02-18T18:54:17Z	0	2026-12-05T01:57:29Z
 L000562	replynch	campaign	done	timeline=window_start_reached;replies=window_start_reached	2	2018-08-08T22:16:41Z	2020-09-05T01:00:31Z	0	2026-12-05T03:36:35Z
@@ -539,7 +539,7 @@ L000571	CynthiaLummis		not_collected	study_never_seen	0			0
 L000571	@CynthiaMLummis	personal	done	timeline=window_start_reached;replies=window_start_reached	4	2026-09-16T10:14:42Z	2026-12-01T14:14:48Z	2	2026-12-05T03:41:20Z
 L000571	@SenLummis	official	done	timeline=window_start_reached;replies=window_start_reached	4	2026-11-14T14:29:00Z	2026-12-04T15:02:00Z	11	2026-12-05T03:02:05Z
 L000575	@jameslankford	personal	done	timeline=window_start_reached;replies=window_start_reached	4	2026-11-02T16:36:57Z	2026-11-30T14:18:02Z	4	2026-12-05T03:12:05Z
-L000575	@SenatorLankford	official	failed	timeline=timeline_404;replies=window_start_reached	3	2026-10-19T19:24:22Z	2026-12-04T16:44:55Z	6	2026-12-05T04:00:05Z
+L000575	@SenatorLankford	official	done	timeline=window_start_reached;replies=window_start_reached	4	2026-10-19T19:24:22Z	2026-12-04T16:44:55Z	6	2026-12-05T20:11:48Z
 L000577	@BasedMikeLee	personal	done	timeline=window_start_reached;replies=window_start_reached	19	2026-11-24T06:39:41Z	2026-12-05T02:37:07Z	158	2026-12-05T03:14:54Z
 L000577	mikeleeforutah	campaign	done	timeline=window_start_reached;replies=window_start_reached	4	2024-12-18T14:18:56Z	2026-12-04T02:26:33Z	4	2026-12-05T01:21:36Z
 L000577	@SenMikeLee	official	done	timeline=window_start_reached;replies=window_start_reached	6	2026-11-17T16:43:31Z	2026-12-04T21:43:56Z	32	2026-12-05T00:56:29Z
@@ -703,7 +703,7 @@ N000189	@RepNewhouse	official	done	timeline=window_start_reached;replies=window_
 N000190	@RalphNorman	personal	done	timeline=window_start_reached;replies=window_start_reached	2	2026-08-24T16:17:04Z	2026-11-04T17:51:58Z	0	2026-12-05T01:22:52Z
 N000190	@RepRalphNorman	official	done	timeline=window_start_reached;replies=window_start_reached	4	2026-10-16T17:38:23Z	2026-12-04T17:52:09Z	6	2026-12-05T00:55:52Z
 N000191	@JoeNeguse	personal	done	timeline=window_start_reached;replies=window_start_reached	4	2026-11-07T00:48:24Z	2026-12-03T21:01:06Z	6	2026-12-05T03:21:35Z
-N000191	@RepJoeNeguse	official	failed	timeline=timeline_404;replies=window_start_reached	2	2026-10-09T13:23:29Z	2026-12-03T21:51:44Z	5	2026-12-05T03:58:47Z
+N000191	@RepJoeNeguse	official	done	timeline=window_start_reached;replies=window_start_reached	4	2026-10-09T13:23:29Z	2026-12-05T19:20:58Z	5	2026-12-05T20:10:21Z
 N000193	FriendsforZach		not_collected	study_rejected	0			0	
 N000193	@ZachNunn	official	done	timeline=window_start_reached;replies=window_start_reached	4	2026-10-15T18:08:49Z	2026-12-03T20:25:00Z	3	2026-12-05T04:01:30Z
 O000019	@JayObernolte	official	done	timeline=window_start_reached;replies=window_start_reached	4	2026-10-24T23:31:41Z	2026-12-04T15:40:14Z	8	2026-12-05T02:30:01Z
@@ -849,8 +849,8 @@ S001203	@TinaSmithMN	personal	done	timeline=window_start_reached;replies=window_
 S001205	marygayscanlon	personal	done	timeline=window_start_reached;replies=window_start_reached	2	2025-10-08T18:22:37Z	2026-05-19T21:09:16Z	0	2026-12-05T00:54:00Z
 S001205	@RepMGS	official	done	timeline=window_start_reached;replies=window_start_reached	6	2026-11-03T17:34:06Z	2026-12-04T23:29:43Z	18	2026-12-05T02:29:16Z
 S001208	@ElissaSlotkin	personal	done	timeline=window_start_reached;replies=window_start_reached	4	2026-11-13T18:52:45Z	2026-12-03T22:48:20Z	8	2026-12-05T01:11:14Z
-S001208	repslotkin	official	failed	timeline=unverified_timeline_identity;replies=unverified_timeline_identity	4			0	2026-12-05T02:50:12Z
-S001208	@SenatorSlotkin	official	failed	timeline=timeline_404;replies=window_start_reached	3	2026-11-18T13:02:51Z	2026-12-04T22:12:48Z	21	2026-12-05T03:59:38Z
+S001208	repslotkin	official	failed	timeline=unverified_timeline_identity;replies=unverified_timeline_identity	4			0	2026-12-05T20:31:19Z
+S001208	@SenatorSlotkin	official	done	timeline=window_start_reached;replies=window_start_reached	6	2026-11-18T13:02:51Z	2026-12-05T16:30:04Z	21	2026-12-05T20:12:05Z
 S001211	@gregstantonaz	personal	done	timeline=window_start_reached;replies=window_start_reached	2	2026-11-03T17:11:29Z	2026-11-27T01:15:48Z	0	2026-12-05T01:12:14Z
 S001211	@RepGregStanton	official	done	timeline=window_start_reached;replies=window_start_reached	6	2026-11-16T17:53:47Z	2026-12-05T02:27:07Z	25	2026-12-05T02:46:41Z
 S001212	@PeteStauber	campaign	done	timeline=window_start_reached;replies=window_start_reached	6	2026-10-30T21:15:28Z	2026-12-05T01:45:00Z	20	2026-12-05T03:51:18Z
@@ -874,7 +874,7 @@ S001223	@EmiliaSykesOH	campaign	done	timeline=window_start_reached;replies=windo
 S001223	@RepEmiliaSykes	official	done	timeline=window_start_reached;replies=window_start_reached	4	2026-10-27T13:44:58Z	2026-12-04T23:45:00Z	10	2026-12-05T01:38:11Z
 S001224	@RepKeithSelf	official	done	timeline=window_start_reached;replies=window_start_reached	6	2026-11-11T18:30:11Z	2026-12-04T21:00:57Z	25	2026-12-05T01:47:45Z
 S001224	@SelfForCongress	campaign	done	timeline=window_start_reached;replies=window_start_reached	2	2026-10-30T13:34:51Z	2026-11-27T05:38:19Z	0	2026-12-05T03:16:56Z
-S001225	@ERICSORENSEN	personal	failed	timeline=timeline_500;replies=window_start_reached	2	2026-11-01T19:36:20Z	2026-12-04T23:09:58Z	5	2026-12-05T03:42:56Z
+S001225	@ERICSORENSEN	personal	done	timeline=window_start_reached;replies=window_start_reached	4	2026-11-01T13:50:32Z	2026-12-05T16:24:38Z	5	2026-12-05T20:12:55Z
 S001225	@RepEricSorensen	official	done	timeline=window_start_reached;replies=window_start_reached	4	2026-11-10T21:44:15Z	2026-12-04T21:57:30Z	13	2026-12-05T01:38:24Z
 S001226	@AndreaRSalinas	personal	done	timeline=window_start_reached;replies=window_start_reached	2	2026-08-18T16:18:40Z	2026-11-04T06:01:28Z	0	2026-12-05T00:53:35Z
 S001226	@RepSalinas	official	done	timeline=window_start_reached;replies=window_start_reached	6	2026-11-16T19:35:56Z	2026-12-05T00:35:34Z	36	2026-12-05T02:40:38Z
@@ -897,7 +897,7 @@ T000193	@BennieGThompson	official	done	timeline=window_start_reached;replies=win
 T000193	@BGThompsonMS	personal	done	timeline=window_start_reached;replies=window_start_reached	4	2026-08-22T15:04:42Z	2026-12-04T14:52:00Z	2	2026-12-05T03:18:17Z
 T000250	@johnthune	personal	done	timeline=window_start_reached;replies=window_start_reached	4	2026-10-22T21:32:35Z	2026-12-04T18:45:44Z	3	2026-12-05T03:45:53Z
 T000250	@LeaderJohnThune	official	done	timeline=window_start_reached;replies=window_start_reached	4	2026-10-30T23:26:19Z	2026-12-04T20:55:02Z	10	2026-12-05T03:58:24Z
-T000250	senjohnthune	official	failed	timeline=unverified_timeline_identity;replies=unverified_timeline_identity	4			0	2026-12-05T03:00:17Z
+T000250	senjohnthune	official	failed	timeline=account_suspended;replies=unverified_timeline_identity	2			0	2026-12-05T20:01:48Z
 T000278	@CoachForGov	campaign	done	timeline=window_start_reached;replies=window_start_reached	4	2026-10-26T17:42:57Z	2026-12-01T20:54:59Z	2	2026-12-05T01:04:46Z
 T000278	@SenTuberville	official	done	timeline=window_start_reached;replies=window_start_reached	4	2026-11-13T22:40:01Z	2026-12-05T00:14:01Z	17	2026-12-05T04:01:09Z
 T000278	TTuberville		not_collected	study_rejected	0			0	
@@ -954,7 +954,7 @@ V000138	@RepVindman	official	done	timeline=window_start_reached;replies=window_s
 V000138	@YVindman	personal	done	timeline=window_start_reached;replies=window_start_reached	4	2026-10-30T15:44:31Z	2026-12-04T22:56:51Z	7	2026-12-05T03:35:20Z
 V000139	@MattForTN	campaign	done	timeline=window_start_reached;replies=window_start_reached	4	2026-10-31T11:19:00Z	2026-12-03T00:08:27Z	1	2026-12-05T01:21:10Z
 V000139	@repvanepps	official	done	timeline=window_start_reached;replies=window_start_reached	6	2026-11-09T01:15:13Z	2026-12-05T01:05:13Z	20	2026-12-05T02:51:38Z
-W000187	MaxineWaters	campaign	failed	timeline=timeline_500;replies=window_start_reached	1	2020-10-13T19:59:34Z	2022-09-30T17:12:03Z	0	2026-12-05T03:48:27Z
+W000187	MaxineWaters	campaign	done	timeline=window_start_reached;replies=window_start_reached	2	2020-10-07T05:30:42Z	2022-09-30T17:12:03Z	0	2026-12-05T20:03:01Z
 W000187	@RepMaxineWaters	official	done	timeline=window_start_reached;replies=window_start_reached	2	2026-01-08T19:50:33Z	2026-11-14T00:07:49Z	0	2026-12-05T01:49:16Z
 W000437	@SenatorWicker	official	done	timeline=window_start_reached;replies=window_start_reached	4	2026-10-27T01:14:23Z	2026-12-04T14:58:22Z	8	2026-12-05T02:55:02Z
 W000779	@RonWyden	official	done	timeline=window_start_reached;replies=window_start_reached	4	2026-10-23T19:10:50Z	2026-12-04T21:15:35Z	5	2026-12-05T02:06:19Z
@@ -970,7 +970,7 @@ W000795	@TeamJoeWilson	campaign	done	timeline=window_start_reached;replies=windo
 W000797	@DWStweets	personal	done	timeline=window_start_reached;replies=window_start_reached	4	2026-11-05T16:35:44Z	2026-12-04T21:10:23Z	8	2026-12-05T01:06:23Z
 W000797	@RepDWStweets	official	done	timeline=window_start_reached;replies=window_start_reached	4	2026-11-17T22:40:32Z	2026-12-04T21:07:59Z	17	2026-12-05T01:37:46Z
 W000798	@RepWalberg	official	done	timeline=window_start_reached;replies=window_start_reached	4	2026-11-10T20:22:06Z	2026-12-04T22:16:45Z	17	2026-12-05T02:05:20Z
-W000800	peterwelch	official	failed	timeline=timeline_404;replies=timeline_404	0			0	2026-12-05T03:58:47Z
+W000800	peterwelch	official	failed	timeline=unverified_timeline_identity;replies=unverified_timeline_identity	4			0	2026-12-05T20:30:26Z
 W000800	@SenPeterWelch	official	done	timeline=window_start_reached;replies=window_start_reached	4	2026-10-13T20:44:17Z	2026-12-04T21:18:48Z	8	2026-12-05T03:03:19Z
 W000800	@WelchForVT	campaign	done	timeline=window_start_reached;replies=window_start_reached	4	2026-09-11T16:15:42Z	2026-12-04T21:09:00Z	1	2026-12-05T04:03:09Z
 W000802	@SenWhitehouse	official	done	timeline=window_start_reached;replies=window_start_reached	8	2026-11-21T02:00:07Z	2026-12-05T02:04:13Z	52	2026-12-05T04:01:33Z

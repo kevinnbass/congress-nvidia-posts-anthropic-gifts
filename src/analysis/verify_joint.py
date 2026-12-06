@@ -141,12 +141,12 @@ def key_for(row):
     return tuple(row[field] for field in ("basis", "coding", "stratum", "outcome"))
 
 
-def verify_census(folder, window, *, synthetic):
-    cross = list(rows(folder / "results_crosstab.tsv"))
+def verify_census(folder, window, *, synthetic, variant=FULL, member_table=None):
+    cross = [r for r in rows(folder / "results_crosstab.tsv") if r["variant"] == variant]
     active = {r["coding"] for r in cross}
     require(active and active <= set(CODINGS) and (synthetic or active == set(CODINGS)),
             f"{window}: coding grid incomplete")
-    reference = read_member_counts(folder / "member_table.tsv", sorted(active))
+    reference = read_member_counts(member_table or folder / "member_table.tsv", sorted(active))
     keys = {(basis, coding, stratum, outcome) for basis in BASIS for coding in active
             for stratum in ("all", "D", "R", "house", "senate") for outcome in OUTCOMES}
     valid = {(*key, group) for key in keys for group in GROUPS}
@@ -170,14 +170,14 @@ def verify_census(folder, window, *, synthetic):
         and int(r["cases"])+1 != reference[*anchor, True] for r in cross), f"{window}: no positive census control")
 
     strata = {(*key_for(r), r["exposure"], r["other_company_gifts"]): r
-              for r in rows(folder / "results_stratified.tsv")}
+              for r in rows(folder / "results_stratified.tsv") if r["variant"] == variant}
     require(len(strata) == 6 * len(keys), f"{window}: stratified grid incomplete")
     mirror_named = {f"{field}_any": (basis, company)
                     for basis in (PRIMARY, "matched_replay_all_on_file")
                     for field, company in zip(BASIS[basis], ("anthropic", "nvidia"))}
     mirror = {}
     for r in rows(folder / "results_mirror.tsv"):
-        if (r["analysis"] == "odds ratio" and r["variant"] == FULL and r["exposure"] in mirror_named
+        if (r["analysis"] == "odds ratio" and r["variant"] == variant and r["exposure"] in mirror_named
                 and r["coding"] in active and r["stratum"] in ("all", "D", "R", "house", "senate")
                 and r["outcome"] in MIRROR_OUTCOMES):
             basis, exposure = mirror_named[r["exposure"]]
@@ -204,7 +204,9 @@ def verify_census(folder, window, *, synthetic):
     require(mirror_matched == len(mirror) and any(a > 0 and a+1 != cells[0] for cells in mirror.values() for a in cells[:1]),
             f"{window}: Round 3 mirror did not match or did not exercise an exposed case")
 
-    grouped = {(*key_for(r), r["model"]): r for r in rows(folder / "results_joint.tsv") if r["term"] == EITHER}
+    grouped = {(*key_for(r), r["model"]): r for r in rows(folder / "results_joint.tsv")
+               if r["term"] == EITHER and r["variant"] == variant}
+    scope = window if variant == FULL else f"{window} / {variant}"
     for key in keys:
         if key[2] != "all":
             continue
@@ -218,11 +220,11 @@ def verify_census(folder, window, *, synthetic):
                 require(estimate["odds_ratio"] and float(estimate["ci_low"]) <= float(estimate["odds_ratio"]) <= float(estimate["ci_high"]),
                         f"{window}: an informative either-company comparison had no valid estimate for {key}, {model}")
     receipts = [
-        receipt(f"{window} / four groups versus independent member census",
+        receipt(f"{scope} / four groups versus independent member census",
                 f"{len(keys)} cohort/coding/basis/outcome comparisons, each with four cells of members and cases; conditional denominator is subject posters"),
-        receipt(f"{window} / either-company contrast versus independent member census",
+        receipt(f"{scope} / either-company contrast versus independent member census",
                 f"{len(grouped)} crude and adjusted rows carry matching 2×2 cells"),
-        receipt(f"{window} / Round 3 mirror marginals recovered by adding the two exposure strata",
+        receipt(f"{scope} / mirror marginals recovered by adding the two exposure strata",
                 f"{mirror_matched} mirrored 2×2 tables agree exactly; since 2025 and all on file, both companies and all shared outcomes"),
     ]
     if window == "w1" and not synthetic:

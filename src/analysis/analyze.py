@@ -30,6 +30,8 @@ PRIMARY_MONEY = "anthropic_employee_all"
 PRIMARY_CASE = "any_critical_hostile"
 FULL = "full recorded window"
 STRICT = "every register handle finished"
+NO_ALIAS = "accepted register handles without alias clause"
+PREVIOUS = "previous release members with updated posts"
 OFFICIAL = "official handle coverage"
 ALL_ZERO = "all 533; second-window uncovered members counted as not posting"
 COVERAGE_RULES = ("every_target_handle_finished", "every_handle_finished", "official_handle_finished")
@@ -694,19 +696,23 @@ def load_window(base_members, key_paths, all_path, account_paths, codes, checks,
     members = {bio: dict(member) for bio, member in base_members.items()}
     key, accounts, handles, topics = source.load_posts(members, key_paths, [all_path], account_paths, checks,
                                                       topic_path=topic_path, second_window=bool(topic_path))
-    if topic_path and len(key_paths) == 2:
-        batches = [{pid: row for pid, row in key.items() if pid.startswith(prefix)} for prefix in "EF"]
-        source.require(all(batches) and sum(map(len, batches)) == len(key), "Expected disjoint E and F key batches")
+    if topic_path and len(key_paths) in (2, 3):
+        prefixes = "EFG"[:len(key_paths)]
+        batches = [{pid: row for pid, row in key.items() if pid.startswith(prefix)} for prefix in prefixes]
+        source.require(all(batches) and sum(map(len, batches)) == len(key), f"Expected disjoint {'/'.join(prefixes)} key batches")
         coders = {}
         for coder, paths in codes.items():
             if not paths:
                 continue
-            source.require(len(paths) == len(batches), f"Coder {coder.upper()} needs one file per E and F key batch")
-            e_codes, f_codes = (source.load_codes([path], batch) for path, batch in zip(paths, batches))
-            coders[coder] = e_codes | f_codes
-            source.record_check(checks, f"coder {coder.upper()} batch F exact PID coverage",
-                                f_codes.keys() == batches[1].keys(), f"{len(f_codes)} unique F PIDs",
-                                (f_codes.keys() - {next(iter(f_codes))}) != batches[1].keys())
+            source.require(len(paths) == len(batches), f"Coder {coder.upper()} needs one file per key batch")
+            coders[coder] = {}
+            for i, (prefix, path, batch) in enumerate(zip(prefixes, paths, batches)):
+                codes_in_batch = source.load_codes([path], batch)
+                coders[coder].update(codes_in_batch)
+                if i:
+                    source.record_check(checks, f"coder {coder.upper()} batch {prefix} exact PID coverage",
+                                        codes_in_batch.keys() == batch.keys(), f"{len(codes_in_batch)} unique {prefix} PIDs",
+                                        (codes_in_batch.keys() - {next(iter(codes_in_batch))}) != batch.keys())
     else:
         coders = {coder: source.load_codes(paths, key) for coder, paths in codes.items() if paths}
     return Window(members, key, accounts, handles, coders), topics
@@ -756,9 +762,10 @@ def decomposition(mode, variant, dollars, metrics, post_counts, keep, strata):
                        definition=f"{STRATA[stratum]}; {label}; frozen cards employee gifts")
 
 
-def coverage_balance(members, coverage):
+def coverage_balance(members, coverage, alias_ruling=False):
     result = []
-    for field in COVERAGE_RULES:
+    rules = (*COVERAGE_RULES, "every_target_account_finished", "previous_release_member") if alias_ruling else COVERAGE_RULES
+    for field in rules:
         for status in ("covered", "uncovered"):
             mask = ((coverage[bio][field] == "yes") == (status == "covered") for bio in members)
             cohort = [member for member, keep in zip(members.values(), mask) if keep]
@@ -912,6 +919,20 @@ def agreement_tables(coders, extra_cohorts):
     return all_agreement, all_confusion
 
 
+def member_rows(members, summaries, universe, coverage):
+    for bio, member in members.items():
+        row = {field: value for field, value in member.items() if field not in MONEY_FIELDS and field != "anthropic_any_channel"}
+        for modes in (MODES[:4], MODES[4:]):
+            for mode in modes:
+                for metric in METRICS:
+                    row[f"{mode}_{metric}"] = summaries[mode][bio][metric] if mode in summaries else None
+            if modes == MODES[:4]:
+                row.update(money_for_table(member, (*MONEY_FIELDS, "anthropic_any_channel")))
+        row.update({key: coverage[bio][key] for key in source.COVERAGE_FIELDS},
+                   posts_all_w1=universe[bio]["posts_all_w1"], posts_all_w2=coverage[bio]["posts_exported"])
+        yield row
+
+
 def window_analysis(out, windows, universe, roster, coverage, committees, provenance, checks, agreement_cohorts):
     primary_window = windows[FULL]
     primary_members = primary_window.members
@@ -928,6 +949,15 @@ def window_analysis(out, windows, universe, roster, coverage, committees, proven
             if variant == FULL:
                 robustness(products["results_robust.tsv"], context, members, summary,
                            metrics, posts[mode], mode, committees, perms)
+            elif variant in (NO_ALIAS, STRICT, PREVIOUS) and NO_ALIAS in windows:
+                strata = strata_specs(members)
+                products["results_robust.tsv"].extend(dict(analysis="odds ratio", **row) for row in
+                    odds_results(mode, variant, metrics, exposures, descriptions, strata,
+                                 ROBUST_EXPOSURES, (*MAIN_OUTCOMES, *SUBJECT_OUTCOMES), strata["all"]))
+        if variant in (NO_ALIAS, STRICT, PREVIOUS) and NO_ALIAS in windows:
+            sensitivity = out.parent / "sensitivity_members" / out.name
+            sensitivity.mkdir(parents=True, exist_ok=True)
+            write_table(sensitivity / f"{variant}.tsv", list(member_rows(members, summaries, universe, coverage)))
         source.record_check(checks, f"coding coverage and member conservation / {variant}",
                             sum(m["posts_selected"] for m in members.values()) == len(window.key)
                             and all(code.keys() == window.key.keys() for code in window.coders.values())
@@ -944,19 +974,7 @@ def window_analysis(out, windows, universe, roster, coverage, committees, proven
     primary = active[0]
     who, groups, top = rankings(primary_members, primary_summaries, active)
     ag, confusion = agreement_tables(primary_window.coders, agreement_cohorts)
-    output_members = []
-    for bio, member in primary_members.items():
-        row = {field: value for field, value in member.items() if field not in MONEY_FIELDS and field != "anthropic_any_channel"}
-        for mode in MODES[:4]:
-            for metric in METRICS:
-                row[f"{mode}_{metric}"] = primary_summaries[mode][bio][metric] if mode in active else None
-        row.update(money_for_table(member, (*MONEY_FIELDS, "anthropic_any_channel")))
-        for mode in MODES[4:]:
-            for metric in METRICS:
-                row[f"{mode}_{metric}"] = primary_summaries[mode][bio][metric] if mode in active else None
-        row.update({key: coverage[bio][key] for key in source.COVERAGE_FIELDS},
-                   posts_all_w1=universe[bio]["posts_all_w1"], posts_all_w2=coverage[bio]["posts_exported"])
-        output_members.append(row)
+    output_members = list(member_rows(primary_members, primary_summaries, universe, coverage))
     all_odds = products["results_or.tsv"] + products["results_mirror.tsv"] + products["results_robust.tsv"]
     statistical_controls(checks, primary_exposures, primary_metrics, all_odds, len(primary_window.key), False)
     check_conditionals(checks, products["results_or.tsv"] + products["results_robust.tsv"])
@@ -1001,7 +1019,7 @@ def common_inputs():
         "nvidia_lobbyist_gifts.tsv", "windows_all.tsv", "member_totals.tsv")] + [
         source.POSTS / "posts.tsv", source.STUDY / "CODEBOOK.md",
         *(HERE / name for name in ("analyze.py", "inputs.py", "methods.py", "presentation.py", "verify.py",
-                                    "joint.py", "joint_report.py", "verify_joint.py", "four_groups.py")
+                                    "joint.py", "joint_report.py", "verify_joint.py", "coverage_counts.py")
           if (HERE / name).is_file())]
 
 
@@ -1037,28 +1055,31 @@ def run(args):
     common_inputs_list = common_inputs() + [args.accounts]
     w1_inputs = [args.w1_key, args.w1_posts_all, *(p for paths in first_codes.values() if paths for p in paths)]
     w2_inputs = [*args.w2_key, args.w2_posts_all, args.w2_posts_topic, args.walks, args.coverage,
-                 args.f_harvest_key, args.remaining_handles,
+                 args.f_harvest_key, args.g_harvest_key, args.remaining_handles, args.alias_ruling, args.previous_members,
                  *(p for paths in second_codes.values() if paths for p in paths)]
     w1, _ = load_window(base, [args.w1_key], args.w1_posts_all, [args.accounts], first_codes, w1_checks)
     w2, topics = load_window(base, args.w2_key, args.w2_posts_all, [], second_codes, w2_checks,
                              topic_path=args.w2_posts_topic)
     source.require(not w1.key.keys() & w2.key.keys(), "Coding IDs must be unique across windows")
     coverage, finished = source.load_coverage(w2.members, args.accounts, args.walks, args.coverage, topics,
-                                              w2.handles, w1.handles, w2_checks)
-    if args.f_harvest_key:
-        published_f = args.w2_key[-1]
-        digest = input_hash(published_f)
-        expected = {f"F{i:04d}" for i in range(1, 130)}
-        pids = {pid for pid in w2.key if pid.startswith("F")}
-        source.require(digest == input_hash(args.f_harvest_key), "Published batch F key differs from the harvest key")
-        source.record_check(w2_checks, "published F key matches the harvest and expected PID sequence",
-                            pids == expected, f"{len(pids)} F PIDs, SHA-256 {digest}", pids - {"F0001"} != expected)
+                                              w2.handles, w1.handles, w2_checks, args.alias_ruling)
+    for prefix, count, offset, path in (("F", 129, 1, args.f_harvest_key), ("G", 4, 2, args.g_harvest_key)):
+        if path:
+            digest = input_hash(args.w2_key[offset])
+            expected = {f"{prefix}{i:04d}" for i in range(1, count + 1)}
+            pids = {pid for pid in w2.key if pid.startswith(prefix)}
+            source.require(digest == input_hash(path), f"Published batch {prefix} key differs from the harvest key")
+            source.record_check(w2_checks, f"published {prefix} key matches the harvest and expected PID sequence",
+                                pids == expected, f"{len(pids)} {prefix} PIDs, SHA-256 {digest}",
+                                pids - {f"{prefix}0001"} != expected)
     for bio, handles in finished.items():
         w2.accounts[bio].update(f"@{handle}" for handle in handles)
     for bio, member in base.items():
         member["posts_all_w1"] = w1.members[bio]["posts_all"]
     strict = {bio for bio, row in coverage.items() if row["every_handle_finished"] == "yes"}
-    target = {bio for bio, row in coverage.items() if row["every_target_handle_finished"] == "yes"}
+    no_alias = {bio for bio, row in coverage.items() if row["every_target_handle_finished"] == "yes"}
+    target = {bio for bio, row in coverage.items()
+              if row.get("every_target_account_finished", row["every_target_handle_finished"]) == "yes"}
     official = {bio for bio, row in coverage.items() if row["official_handle_finished"] == "yes"}
     source.require(target and strict <= target, "The strict cohort must be a subset of target coverage")
     merged = merge_windows(w1, w2, set(base))
@@ -1070,19 +1091,41 @@ def run(args):
         "both": {FULL: retained_window(merged, target), STRICT: retained_window(merged, strict),
                  OFFICIAL: retained_window(merged, official), ALL_ZERO: merge_windows(w1, w2, target)},
     }
-    balance = coverage_balance(base, coverage)
+    if args.alias_ruling:
+        source.require(args.previous_members is not None, "Expected the previous release's member table")
+        previous = set(source.indexed(source.rows(args.previous_members), "bioguide"))
+        source.require(previous <= no_alias <= target, "Coverage must include the previous release cohort")
+        for name, merged_window in (("w2", w2), ("both", merged)):
+            plans[name].update({NO_ALIAS: retained_window(merged_window, no_alias),
+                                PREVIOUS: retained_window(merged_window, previous)})
+        for bio, row in coverage.items():
+            row["previous_release_member"] = "yes" if bio in previous else "no"
+    balance = coverage_balance(base, coverage, args.alias_ruling is not None)
     write_table(out / "coverage_members.tsv", list(coverage.values()))
     write_table(out / "coverage_balance.tsv", balance)
+    coverage_files = ["coverage_members.tsv", "coverage_balance.tsv"]
+    if args.alias_ruling:
+        from coverage_counts import summarize
+
+        variants = {"every_target_account_finished": FULL, "every_target_handle_finished": NO_ALIAS,
+                    "every_handle_finished": STRICT, "previous_release_member": PREVIOUS,
+                    "official_handle_finished": OFFICIAL}
+        write_table(out / "coverage_counts.tsv", list(summarize(
+            coverage, args.accounts, args.walks, args.alias_ruling, args.previous_members, variants)))
+        coverage_files.append("coverage_counts.tsv")
     common_provenance = manifest_rows(common_inputs_list)
     w1_provenance = manifest_rows(w1_inputs)
     w2_provenance = manifest_rows(w2_inputs)
+    if args.alias_ruling and args.w2_start is None:
+        w2_provenance += manifest_rows([source.POSTS / "window2/partial_window_headline.tsv"])
     legacy_coverage = source.indexed(source.rows(W1_COVERAGE_SNAPSHOT), "bioguide")
     source.require(legacy_coverage.keys() == base.keys(), "Legacy W1 coverage metadata must match the serving roster")
-    batch_f = {coder: {pid: row for pid, row in codes.items() if pid.startswith("F")}
-               for coder, codes in w2.coders.items()}
     agreement_cohorts = {"w1": {}, "w2": {"whole coded input": w2.coders}, "both": {"whole coded input": merged.coders}}
-    if any(batch_f.values()):
-        agreement_cohorts["w2"]["batch F"] = batch_f
+    for prefix in "FG":
+        batch = {coder: {pid: row for pid, row in codes.items() if pid.startswith(prefix)}
+                 for coder, codes in w2.coders.items()}
+        if any(batch.values()):
+            agreement_cohorts["w2"][f"batch {prefix}"] = batch
     results = {}
     checks = []
     for name, plan in plans.items():
@@ -1114,8 +1157,9 @@ def run(args):
         base_report, audit = report_path.read_text().rstrip().rsplit("\n\n", 1)
         report_path.write_text(base_report + "\n\n" + format_section(joint_tables) + "\n\n" + audit + "\n")
     write_checks(out / "check.txt", checks)
-    write_manifest(out, [out / name for name in ("coverage_members.tsv", "coverage_balance.tsv", "REPORT.md", "check.txt")]
-                   + [out / f"analysis-{name}" / "out.sha256" for name in plans])
+    write_manifest(out, [out / name for name in (*coverage_files, "REPORT.md", "check.txt")]
+                   + [out / f"analysis-{name}" / "out.sha256" for name in plans]
+                   + sorted((out / "sensitivity_members").glob("*/*.tsv")))
     return int(any(status != "PASS" or control != "PASS" for status, _, _, control in checks))
 
 
@@ -1149,6 +1193,9 @@ def parse_args(argv=None):
     parser.add_argument("--walks", required=True, type=Path)
     parser.add_argument("--coverage", type=Path)
     parser.add_argument("--f-harvest-key", type=Path)
+    parser.add_argument("--g-harvest-key", type=Path)
+    parser.add_argument("--alias-ruling", type=Path)
+    parser.add_argument("--previous-members", type=Path)
     parser.add_argument("--remaining-handles", type=Path)
     parser.add_argument("--out", required=True, type=Path)
     parser.add_argument("--synthetic", action="store_true")

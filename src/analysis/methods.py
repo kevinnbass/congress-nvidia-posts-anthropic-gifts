@@ -220,27 +220,69 @@ def logistic_state(x, y, beta, firth):
     return ll, x.T @ residual, info
 
 
+FLOAT_EPS = np.finfo(float).eps
+DISPERSION_GRID_SIZE = 12
+
+
+def likelihood_noise(current, proposed, observations):
+    # Allow for both the objective's magnitude and cancellation between sums
+    # over the observations, especially in a small penalized log-likelihood.
+    scale = max(64 * abs(current), 64 * abs(proposed), 8 * observations)
+    return FLOAT_EPS * scale
+
+
+def accepts_step(current, proposed, observations):
+    return math.isfinite(proposed) and proposed >= current - likelihood_noise(current, proposed, observations)
+
+
+def converged_step(beta, step):
+    # Keep the coefficient accuracy target, allowing for representable steps.
+    resolution = 32 * FLOAT_EPS * max(1.0, np.max(abs(beta)))
+    return np.max(abs(step)) < max(1e-8, resolution)
+
+
+def logistic_coefficient(beta, weights):
+    """Evaluate a reported contrast down to the resolution of its terms."""
+    coefficient = float(weights @ beta)
+    resolution = 8 * FLOAT_EPS * max(1.0, float(abs(weights) @ abs(beta)))
+    return 0.0 if abs(coefficient) <= resolution else coefficient
+
+
+def firth_logistic_information(x, y, beta):
+    increment = 1e-4
+    directions = np.eye(len(beta)) * increment
+    hessian = np.column_stack([
+        (logistic_state(x, y, beta - direction, True)[1] -
+         logistic_state(x, y, beta + direction, True)[1])/(2*increment)
+        for direction in directions])
+    return (hessian + hessian.T)/2
+
+
 def fit_logistic(x, y, firth=False):
     beta = np.zeros(x.shape[1])
     for _ in range(180):
         ll, score, info = logistic_state(x, y, beta, firth)
         step = np.linalg.solve(info, score)
-        if np.max(abs(step)) < 1e-8:
+        if converged_step(beta, step):
             if not firth and (np.max(abs(beta)) > 19 or np.linalg.cond(info) > 1e10):
                 raise ArithmeticError("possible separation")
             if firth:
                 # Differentiate the adjusted score for penalized Wald intervals.
-                h = 1e-4
-                basis = np.eye(len(beta)) * h
-                hessian = np.column_stack([
-                    (logistic_state(x, y, beta - v, True)[1] -
-                     logistic_state(x, y, beta + v, True)[1])/(2*h) for v in basis])
-                info = (hessian + hessian.T)/2
+                info = firth_logistic_information(x, y, beta)
+                # Finish with one Newton step on the adjusted score. This
+                # removes residual Fisher-step error from small coefficients.
+                proposal = beta + np.linalg.solve(info, score)
+                proposed_ll = logistic_state(x, y, proposal, True)[0]
+                if accepts_step(ll, proposed_ll, len(y)):
+                    beta, ll = proposal, proposed_ll
+                    info = firth_logistic_information(x, y, beta)
+            # An exact null coefficient can retain a few floating-point bits.
+            beta = np.where(abs(beta) <= 8 * FLOAT_EPS, 0.0, beta)
             return beta, np.linalg.inv(info), ll
         scale = 1.0
         while scale >= 1/65536:
             proposal = beta + scale * step
-            if logistic_state(x, y, proposal, firth)[0] >= ll - 1e-12:
+            if accepts_step(ll, logistic_state(x, y, proposal, firth)[0], len(y)):
                 break
             scale /= 2
         if scale < 1/65536:
@@ -265,26 +307,37 @@ def count_state(x, y, beta, alpha, offsets):
     return ll, x.T @ individual_score, information, individual_score
 
 
+def count_offsets(frequencies, log_factorials, alpha):
+    return math.fsum(freq * math.fsum(math.log1p(alpha*j) for j in range(int(count)))
+                     for count, freq in frequencies) - log_factorials
+
+
+def count_observed_information(x, y, beta, alpha):
+    mu = np.exp(x @ beta)
+    return (x.T * (mu * (1 + alpha*y)/(1 + alpha*mu)**2)) @ x
+
+
 def fit_count(x, y, alpha, beta_start):
     beta = beta_start.copy()
     # Cache factorial terms and count multiplicities for the likelihood.
-    log_factorials = sum(math.lgamma(count + 1)*freq for count, freq in Counter(y).items())
+    frequencies = sorted(Counter(y).items())
+    log_factorials = math.fsum(math.lgamma(count + 1)*freq for count, freq in frequencies)
     if alpha:
-        offsets = sum(freq * sum(math.log1p(alpha*j) for j in range(int(count)))
-                      for count, freq in Counter(y).items()) - log_factorials
+        offsets = count_offsets(frequencies, log_factorials, alpha)
     else:
         offsets = log_factorials
-    for _ in range(125):
+    for iteration in range(125):
         ll, score, info, residual = count_state(x, y, beta, alpha, offsets)
-        step = np.linalg.solve(info, score)
-        if np.max(abs(step)) < 1e-8:
+        # At high dispersion the Fisher step can crawl even for a well-defined
+        # optimum. Use the objective's observed curvature when scoring is slow.
+        curvature = count_observed_information(x, y, beta, alpha) if alpha and iteration >= 40 else info
+        step = np.linalg.solve(curvature, score)
+        if converged_step(beta, step):
             if np.max(abs(beta)) > 24 or np.linalg.cond(info) > 1e10:
                 raise ArithmeticError("possible count separation")
             bread = np.linalg.inv(info)
             if alpha:
-                mu = np.exp(x @ beta)
-                observed = (x.T * (mu * (1 + alpha*y)/(1 + alpha*mu)**2)) @ x
-                cov = np.linalg.inv(observed)
+                cov = np.linalg.inv(count_observed_information(x, y, beta, alpha))
             else:
                 meat = (x.T * (residual**2)) @ x
                 cov = bread @ meat @ bread * (len(y)/(len(y) - len(beta)))
@@ -292,7 +345,7 @@ def fit_count(x, y, alpha, beta_start):
         scale = 1.0
         while scale >= 1/65536:
             proposal = beta + scale*step
-            if count_state(x, y, proposal, alpha, offsets)[0] >= ll - 1e-12:
+            if accepts_step(ll, count_state(x, y, proposal, alpha, offsets)[0], len(y)):
                 break
             scale /= 2
         if scale < 1/65536 or np.max(abs(proposal)) > 30:
@@ -321,7 +374,7 @@ def fit_poisson_firth(x, y):
     for _ in range(160):
         ll, score, inverse, residual = state(beta)
         step = inverse @ score
-        if np.max(abs(step)) < 1e-8:
+        if converged_step(beta, step):
             h = 1e-4
             hessian = np.column_stack([
                 (state(beta - v)[1] - state(beta + v)[1])/(2*h) for v in np.eye(len(beta))*h])
@@ -332,7 +385,7 @@ def fit_poisson_firth(x, y):
         fraction = 1.0
         while fraction >= 1/65536:
             proposal = beta + fraction*step
-            if state(proposal)[0] >= ll - 1e-12:
+            if accepts_step(ll, state(proposal)[0], len(y)):
                 break
             fraction /= 2
         if fraction < 1/65536:
@@ -354,6 +407,81 @@ def empty_binary_cell(x, y, logistic):
     return False
 
 
+def count_likelihood_shift(y, mu, alpha, log_shift, eta_shift, frequencies):
+    """Subtract two NB2 log-likelihoods before summing their contributions."""
+    ratio_shift = math.expm1(log_shift)
+    inverse_alpha = 1 / (alpha * (1 + ratio_shift))
+    scaled = alpha * mu
+    fraction = scaled / (1 + scaled)
+    adjustment = np.log1p(fraction * np.expm1(log_shift + eta_shift))
+    terms = y*eta_shift + inverse_alpha*ratio_shift*np.log1p(scaled) - (y + inverse_alpha)*adjustment
+    offset = math.fsum(freq * math.fsum(math.log1p(ratio_shift * (alpha*j/(1 + alpha*j)))
+                                        for j in range(int(count)))
+                       for count, freq in frequencies)
+    return math.fsum(terms) + offset
+
+
+def dispersion_profile(fit_at, compare_close=None):
+    """Bracket the best grid point, then retain one fitted point per search step."""
+    lower, upper = -10.0, 7.0
+    grid = np.linspace(lower, upper, DISPERSION_GRID_SIZE)
+    points = {}
+
+    def evaluate(point):
+        if point not in points:
+            try:
+                fit = fit_at(point)
+                points[point] = fit if math.isfinite(fit[2]) else None
+            except (ArithmeticError, np.linalg.LinAlgError):
+                points[point] = None
+        return points[point]
+
+    def value(point):
+        fit = evaluate(point)
+        return fit[2] if fit is not None else -math.inf
+
+    def prefer(a, b):
+        left, right = value(a), value(b)
+        if compare_close is not None and math.isfinite(left) and math.isfinite(right) and a != b:
+            if abs(left-right) <= likelihood_noise(left, right, 1):
+                shift = compare_close(a, points[a], b, points[b])
+                return shift < 0 or (shift == 0 and a < b)
+        return left >= right
+
+    index = max(range(len(grid)), key=lambda i: value(grid[i]))
+    best = grid[index]
+    fit = points[best]
+    if fit is None:
+        return None, None, "NB2 profile failed"
+    if best in (lower, upper):
+        return None, None, "NB2 optimum at search boundary"
+
+    lo, hi = grid[index-1], grid[index+1]
+    fraction = (math.sqrt(5) - 1)/2
+    left, right = hi - fraction*(hi-lo), lo + fraction*(hi-lo)
+    left_value, right_value = value(left), value(right)
+    for iteration in range(26):
+        # If both probes fail, keep the side with the best successful point.
+        keep_left = prefer(left, right)
+        if left_value == right_value == -math.inf:
+            keep_left = best <= (left + right)/2
+        if keep_left:
+            hi, right, right_value = right, left, left_value
+            if iteration < 25:
+                left = hi - fraction*(hi-lo)
+                left_value = value(left)
+        else:
+            lo, left, left_value = left, right, right_value
+            if iteration < 25:
+                right = lo + fraction*(hi-lo)
+                right_value = value(right)
+        if left != best and prefer(left, best):
+            best, fit = left, points[left]
+        if right != best and prefer(right, best):
+            best, fit = right, points[right]
+    return best, fit, None
+
+
 def fit_nb_or_poisson(x, y):
     beta = np.zeros(x.shape[1])
     beta[0] = np.log(y.mean())
@@ -363,62 +491,37 @@ def fit_nb_or_poisson(x, y):
         poisson = fit_count(x, y, 0, beta)
     except (ArithmeticError, np.linalg.LinAlgError):
         return fit_poisson_firth(x, y), 0.0, "Bias-reduced Poisson HC1 (count separation)"
-    cache = {}
+    frequencies = sorted(Counter(y).items())
 
     def at(log_alpha):
-        if log_alpha not in cache:
-            cache[log_alpha] = fit_count(x, y, math.exp(log_alpha), poisson[0])
-        return cache[log_alpha][2]
+        return fit_count(x, y, math.exp(log_alpha), poisson[0])
+
+    def compare_close(left, left_fit, right, right_fit):
+        mu = np.exp(x @ left_fit[0])
+        eta_shift = x @ (right_fit[0] - left_fit[0])
+        return count_likelihood_shift(y, mu, math.exp(left), right-left, eta_shift, frequencies)
 
     try:
-        lower, upper = -10.0, 7.0
-        # Inspect a coarse grid, then maximize the profile likelihood locally.
-        grid = np.linspace(lower, upper, 12)
-        # High dispersion can fail numerically while the rest of the grid works.
-        for value in grid:
-            try:
-                at(value)
-            except (ArithmeticError, np.linalg.LinAlgError):
-                continue
-        if not cache:
-            return poisson, 0.0, "Poisson HC1 (NB2 profile failed)"
-        best = max(cache, key=at)
-        if best in (lower, upper):
-            return poisson, 0.0, "Poisson HC1 (NB2 optimum at search boundary)"
-        idx = int(np.argmin(abs(grid - best)))
-        lo, hi = grid[idx-1], grid[idx+1]
-        fraction = (math.sqrt(5) - 1)/2
-        for _ in range(26):
-            mid1, mid2 = hi - fraction*(hi-lo), lo + fraction*(hi-lo)
-            if at(mid1) >= at(mid2):
-                hi = mid2
-            else:
-                lo = mid1
-        best = max(cache, key=at)
-        if cache[best][2] <= poisson[2] + 1e-6:
+        best, fit, fallback = dispersion_profile(at, compare_close)
+        if fallback is not None:
+            return poisson, 0.0, f"Poisson HC1 ({fallback})"
+        beta, cov, ll = fit
+        if ll <= poisson[2] + 1e-6:
             return poisson, 0.0, "Poisson HC1 (NB2 dispersion at zero boundary)"
         # Include joint beta/dispersion curvature using the observed information.
         alpha = math.exp(best)
-        beta, cov, ll = cache[best]
         eta = x @ beta
         mu = np.exp(eta)
         h = 1e-3
 
-        def fixed(log_alpha):
-            v = math.exp(log_alpha)
-            factor = 1 + v*mu
-            score = x.T @ ((y-mu)/factor)
-            factorial = sum(math.lgamma(k+1)*freq for k, freq in Counter(y).items())
-            weight = sum(freq*sum(math.log1p(v*j) for j in range(int(k)))
-                         for k, freq in Counter(y).items()) - factorial
-            log_adjustment = np.log1p(v*mu)
-            value = y @ (eta-log_adjustment) - log_adjustment.sum()/v + weight
-            return value, score
+        def fixed_score(log_alpha):
+            factor = 1 + math.exp(log_alpha)*mu
+            return x.T @ ((y-mu)/factor)
 
-        left_ll, left_score = fixed(best-h)
-        right_ll, right_score = fixed(best+h)
-        cross = (left_score - right_score)/(2*h)
-        dispersion_info = (2*ll - left_ll - right_ll)/h**2
+        cross = (fixed_score(best-h) - fixed_score(best+h))/(2*h)
+        left_shift, right_shift = (count_likelihood_shift(y, mu, alpha, shift, 0, frequencies)
+                                   for shift in (-h, h))
+        dispersion_info = -(left_shift + right_shift)/h**2
         if dispersion_info <= 0:
             return poisson, 0.0, "Poisson HC1 (NB2 dispersion information singular)"
         joint_beta_information = np.linalg.inv(cov) - np.outer(cross, cross)/dispersion_info

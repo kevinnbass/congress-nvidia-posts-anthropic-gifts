@@ -169,6 +169,7 @@ sid	bioguide	handle	account_type	date	url	is_repost	kept_handle	kept_url	text_ma
 2128239051191017841	L000596	@realannapaulina	personal	2026-12-02	https://x.com/RepEricBurlison/status/2128239051191017841	yes	@RepEricBurlison	https://x.com/RepEricBurlison/status/2128239051191017841	True
 2127454009443369407	L000577	@BasedMikeLee	personal	2026-11-30	https://x.com/AlexEpstein/status/2127454009443369407	yes	@RepBrecheen	https://x.com/AlexEpstein/status/2127454009443369407	True
 2127872489682325692	N000190	@RepRalphNorman	official	2026-12-01	https://x.com/RepBrecheen/status/2127872489682325692	yes	@RepBrecheen	https://x.com/RepBrecheen/status/2127872489682325692	True
+2127771739392217279	C001101	@WhipKClark	official	2026-12-01	https://x.com/EqualityCaucus/status/2127771739392217279	yes	@RepBeccaB	https://x.com/EqualityCaucus/status/2127771739392217279	True
 2127771739392217279	P000614	@RepChrisPappas	official	2026-12-01	https://x.com/EqualityCaucus/status/2127771739392217279	yes	@RepBeccaB	https://x.com/EqualityCaucus/status/2127771739392217279	True
 2127771739392217279	T000472	@RepMarkTakano	official	2026-12-01	https://x.com/EqualityCaucus/status/2127771739392217279	yes	@RepBeccaB	https://x.com/EqualityCaucus/status/2127771739392217279	True
 2127791007433433422	B001318	@RepBeccaB	official	2026-12-01	https://x.com/RepCasar/status/2127791007433433422	yes	@RepCasar	https://x.com/RepCasar/status/2127791007433433422	True
@@ -243,6 +244,9 @@ sid	bioguide	handle	account_type	date	url	is_repost	kept_handle	kept_url	text_ma
 2126831741403025449	C001098	@tedcruz	personal	2026-11-28	https://x.com/jaredpolis/status/2126831741403025449	yes	@claudiatenney	https://x.com/jaredpolis/status/2126831741403025449	True
 2128881471318274404	C001098	@tedcruz	personal	2026-12-04	https://x.com/tedcruz/status/2128881471318274404	no	@chiproytx	https://x.com/tedcruz/status/2128881471318274404	True
 2128911155741765780	C001098	@tedcruz	personal	2026-12-04	https://x.com/JCFletcher12/status/2128911155741765780	yes	@chiproytx	https://x.com/JCFletcher12/status/2128911155741765780	True
+2127806438722703565	C001101	@WhipKClark	official	2026-12-01	https://x.com/rosadelauro/status/2127806438722703565	yes	@rosadelauro	https://x.com/rosadelauro/status/2127806438722703565	True
+2128862166153363663	C001101	@WhipKClark	official	2026-12-04	https://x.com/WhipKClark/status/2128862166153363663	no	@RepSalinas	https://x.com/WhipKClark/status/2128862166153363663	True
+2128959233144115692	C001101	@WhipKClark	official	2026-12-04	https://x.com/WhipKClark/status/2128959233144115692	no	@RepMarcyKaptur	https://x.com/WhipKClark/status/2128959233144115692	True
 2128966515248534007	P000603	@SenRandPaul	official	2026-12-04	https://x.com/RepJamesComer/status/2128966515248534007	yes	@RepJamesComer	https://x.com/RepJamesComer/status/2128966515248534007	True
 2128946694905536883	R000614	@chiproytx	personal	2026-12-04	https://x.com/RepMichaelCloud/status/2128946694905536883	yes	@RepMichaelCloud	https://x.com/RepMichaelCloud/status/2128946694905536883	True
 2127898383910387944	C001116	@Rep_Clyde	official	2026-12-01	https://x.com/RepKeithSelf/status/2127898383910387944	yes	@RepKeithSelf	https://x.com/RepKeithSelf/status/2127898383910387944	True

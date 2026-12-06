@@ -16,6 +16,7 @@ EXPECTED = ROOT / "expected"
 CODING = ROOT / "data/coding"
 POSTS = ROOT / "data/posts"
 WINDOW2 = POSTS / "window2"
+SECOND_BATCHES = "efg"
 ANALYSIS = ROOT / "src/analysis"
 FIGURES = ROOT / "src/figures"
 sys.dont_write_bytecode = True
@@ -187,13 +188,15 @@ def selector_args(blind, key):
 def analyzer_args(out):
     args = ["--out", str(out), "--accounts", str(POSTS / "accounts_register.tsv"),
             "--w1-key", str(CODING / "key/posts_key.tsv"), "--w1-posts-all", str(POSTS / "posts_all.tsv"),
-            "--w2-key", *(str(CODING / "key" / f"posts_key_{batch}.tsv") for batch in "ef"),
+            "--w2-key", *(str(CODING / "key" / f"posts_key_{batch}.tsv") for batch in SECOND_BATCHES),
             "--w2-posts-all", str(WINDOW2 / "posts_all.tsv"), "--w2-posts-topic", str(WINDOW2 / "posts.tsv"),
             "--walks", str(WINDOW2 / "walks.tsv"), "--coverage", str(WINDOW2 / "coverage_members.tsv"),
-            "--remaining-handles", str(WINDOW2 / "remaining_handles.tsv")]
+            "--remaining-handles", str(WINDOW2 / "remaining_handles.tsv"),
+            "--alias-ruling", str(WINDOW2 / "coverage_alias_ruling.tsv"),
+            "--previous-members", str(WINDOW2 / "previous_members.tsv")]
     for reader in "abc":
         args += [f"--w1-codes-{reader}", str(CODING / reader / "codes.tsv"),
-                 f"--w2-codes-{reader}", *(str(CODING / batch / reader / "codes.tsv") for batch in "ef")]
+                 f"--w2-codes-{reader}", *(str(CODING / batch / reader / "codes.tsv") for batch in SECOND_BATCHES)]
     return args
 
 
@@ -216,17 +219,17 @@ def reproduce(output, built, analysis_only=False):
     def compare(pinned, observed, *, kind="analysis", expected_date=PUBLISHED_BUILD_DATE):
         label = pinned.relative_to(EXPECTED).as_posix()
         for diff in compare_table(pinned, observed, label, kind=kind,
-                                  built=built, expected_date=expected_date):
+                                  built=built or expected_date, expected_date=expected_date):
             record(diff)
 
     blind, key = (output / name for name in ("posts_blind.tsv", "posts_key.tsv"))
     run_script(ROOT / "src/select/select_for_coding.py", selector_args(blind, key), "first-window selection")
     selection = output / "second-selection"
     run_script(ROOT / "src/select/select_window2.py", [str(WINDOW2 / name) for name in
-               ("posts.tsv", "posts_all.tsv", "batch_e_topic_order.tsv")] + [
-                   str(selection), str(STUDY["batch_e_seed"]), str(STUDY["batch_f_seed"])],
-               "batch_e_topic_order.tsv / second-window selection")
-    for folder, suffix in ((output, ""), (selection, "_e"), (selection, "_f")):
+               ("posts.tsv", "posts_all.tsv", "batch_e_topic_order.tsv", "batch_f_topic_order.tsv")] + [
+                   str(selection), *(str(STUDY[f"batch_{b}_seed"]) for b in SECOND_BATCHES)],
+               "second-window selection")
+    for folder, suffix in ((output, ""), *((selection, f"_{b}") for b in SECOND_BATCHES)):
         for stem, expected_folder in (("blind", CODING), ("key", CODING / "key")):
             name = f"posts_{stem}{suffix}.tsv"
             if (folder / name).read_bytes() != (expected_folder / name).read_bytes():
@@ -259,8 +262,10 @@ def reproduce(output, built, analysis_only=False):
             record(f"{pinned.name}/{name}: unexpected analysis output")
         for name in sorted(expected_names):
             compare(pinned / name, observed / name)
-    for name in ("coverage_members.tsv", "coverage_balance.tsv"):
+    for name in ("coverage_members.tsv", "coverage_balance.tsv", "coverage_counts.tsv"):
         compare(EXPECTED / name, analysis / name)
+    for pinned in sorted((EXPECTED / "sensitivity_members").glob("*/*.tsv")):
+        compare(pinned, analysis / pinned.relative_to(EXPECTED), kind="exact")
     for diff in compare_table(WINDOW2 / "coverage_target.tsv", analysis / "coverage_members.tsv",
                               "data/posts/window2/coverage_target.tsv", kind="analysis"):
         record(diff)
@@ -311,7 +316,7 @@ def reproduce(output, built, analysis_only=False):
         for job in jobs:
             actual = figure_dir / job["html"]
             published = archived / actual.name
-            if built == date_on_cards and published.is_file() and not same_html(published, actual):
+            if (built is None or built == date_on_cards) and published.is_file() and not same_html(published, actual):
                 record(f"{published.relative_to(ROOT)}: HTML differs from the archived page")
     return differences
 
@@ -319,7 +324,8 @@ def reproduce(output, built, analysis_only=False):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--out", type=Path, help="New output directory. Default creates a directory beside this script.")
-    parser.add_argument("--built-date", type=date.fromisoformat, default=PUBLISHED_BUILD_DATE)
+    parser.add_argument("--built-date", type=date.fromisoformat,
+                        help="Override the saved stamp on every card")
     parser.add_argument("--analysis-only", action="store_true", help="Skip card rebuilding and comparison.")
     args = parser.parse_args()
     try:

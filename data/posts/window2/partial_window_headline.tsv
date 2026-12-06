@@ -1,0 +1,4 @@
+coding	variant	stratum	exposure	outcome	exposed_case	exposed_noncase	unexposed_case	unexposed_noncase	odds_ratio
+consensus	full recorded window	all	anthropic_employee_any	any_critical_hostile	20	48	11	87	3.295454545
+consensus	full recorded window	all	anthropic_employee_any	any_about	26	42	18	80	2.751322751
+consensus	full recorded window	all	anthropic_employee_any	critical_given_about	20	6	11	7	2.121212121
