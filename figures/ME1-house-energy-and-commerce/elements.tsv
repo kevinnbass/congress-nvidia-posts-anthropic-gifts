@@ -1,0 +1,192 @@
+element_id	kind	text	record_ids
+F.kicker	kicker	HOUSE ENERGY AND COMMERCE · EVERY MEMBER · GIFTS FROM ANTHROPIC'S EMPLOYEES	F.kicker
+F.headline	headline	30 of the 54 members of House Energy and Commerce received gifts from Anthropic's employees. Across the House: 149 of 431.	F.headline;N_GIFT;N_COUNT;H_GIFT;H_MEMBERS
+F.subtitle	subtitle	Every member as the Clerk of the House's committee page listed them on Dec. 7, 2026, in the page's order, with the gifts each received from people who gave Anthropic as their employer.	F.subtitle
+F.s1_num	strip number	30 of 54	N_GIFT;N_COUNT;PCT;H_GIFT;H_MEMBERS;H_PCT
+F.s1_cap	strip caption	members with a gift (55.6%), against the House's 149 of 431 (34.6%)	N_GIFT;N_COUNT;PCT;H_GIFT;H_MEMBERS;H_PCT
+F.track_house	track label	House	H_PCT
+F.track_comm	track label	this committee	PCT
+F.s2_num	strip number	$1,014,437	USD_ALL;SHARE_DOLLARS;H_USD;SHARE_MEMBERS
+F.s2_cap	strip caption	its members together received. They are 12.5% of the House's members and received 28.0% of the House's total ($3,617,056)	USD_ALL;SHARE_DOLLARS;H_USD;SHARE_MEMBERS
+F.s3_num	strip number	$147,413	LARGEST_USD;LARGEST_NAME;H_RANK1
+F.s3_cap	strip caption	to its chair, Brett Guthrie: the largest figure of any House member	LARGEST_USD;LARGEST_NAME;H_RANK1
+F.rank_line	strip line	Of all 42 full committees of Congress ranked by the gifts their members received, this is row 6, and the only House committee whose members together received more than $1 million.	F.rank_line;ALLC_N;ALLC_RANK;ALLC_HOUSE_OVER_1M
+F.leg_gift	legend	received gifts from Anthropic's employees	F.leg_gift
+F.leg_none	legend	none in the study's count ($0)	F.leg_none
+F.leg_place	legend	House No. 2, No. 5 ...: the member's place among the 14 largest figures of all House members.	F.leg_place;H_CUT
+F.leg_bar	legend	Bar: the member's dollars, one scale for every tile (full width $150,000). Rounded to the dollar.	F.leg_bar;SCALE_MAX
+F.side_maj	side label	MAJORITY (R) · 30 SEATS · 12 WITH A GIFT · TOGETHER $454,928	F.side_maj;N_MAJ;N_GIFT_MAJ;USD_MAJ;PARTY_MAJ
+M01.ps	party-state	R-KY	M01.ps
+M01.title	title	CHAIR	M01.title
+M01.name	name	Brett Guthrie	M01.name
+F.top_mark	mark	LARGEST IN THE HOUSE	F.top_mark;LARGEST_NAME;H_RANK1
+M01.usd	amount	$147,413	M01.usd
+M02.ps	party-state	R-OH	M02.ps
+M02.name	name	Robert E. Latta	M02.name
+M02.usd	amount	$0	M02.usd
+M03.ps	party-state	R-VA	M03.ps
+M03.name	name	H. Morgan Griffith	M03.name
+M03.usd	amount	$3,500	M03.usd
+M04.ps	party-state	R-FL	M04.ps
+M04.name	name	Gus M. Bilirakis	M04.name
+M04.usd	amount	$0	M04.usd
+M05.ps	party-state	R-NC	M05.ps
+M05.name	name	Richard Hudson	M05.name
+M05.usd	amount	$50,000	M05.usd
+M06.ps	party-state	R-GA	M06.ps
+M06.name	name	"Earl L. ""Buddy"" Carter"	M06.name
+M06.usd	amount	$0	M06.usd
+M07.ps	party-state	R-AL	M07.ps
+M07.name	name	Gary J. Palmer	M07.name
+M07.usd	amount	$0	M07.usd
+M08.ps	party-state	R-FL	M08.ps
+M08.title	title	VICE CHAIR	M08.title
+M08.name	name	Neal P. Dunn	M08.name
+M08.usd	amount	$0	M08.usd
+M09.ps	party-state	R-TX	M09.ps
+M09.name	name	Dan Crenshaw	M09.name
+M09.usd	amount	$3,500	M09.usd
+M10.ps	party-state	R-PA	M10.ps
+M10.name	name	John Joyce	M10.name
+M10.usd	amount	$0	M10.usd
+M11.ps	party-state	R-TX	M11.ps
+M11.name	name	Randy K. Weber, Sr.	M11.name
+M11.usd	amount	$0	M11.usd
+M12.ps	party-state	R-GA	M12.ps
+M12.name	name	Rick W. Allen	M12.name
+M12.usd	amount	$0	M12.usd
+M13.ps	party-state	R-OH	M13.ps
+M13.name	name	Troy Balderson	M13.name
+M13.usd	amount	$30,000	M13.usd
+M14.ps	party-state	R-ID	M14.ps
+M14.name	name	Russ Fulcher	M14.name
+M14.usd	amount	$0	M14.usd
+M15.ps	party-state	R-TX	M15.ps
+M15.name	name	August Pfluger	M15.name
+M15.usd	amount	$5,000	M15.usd
+M16.ps	party-state	R-TN	M16.ps
+M16.name	name	Diana Harshbarger	M16.name
+M16.usd	amount	$0	M16.usd
+M17.ps	party-state	R-IA	M17.ps
+M17.name	name	Mariannette Miller-Meeks	M17.name
+M17.usd	amount	$11,000	M17.usd
+M18.ps	party-state	R-FL	M18.ps
+M18.name	name	Kat Cammack	M18.name
+M18.usd	amount	$0	M18.usd
+M19.place	place mark	HOUSE NO. 2	M19.place
+M19.ps	party-state	R-CA	M19.ps
+M19.name	name	Jay Obernolte	M19.name
+M19.usd	amount	$102,257	M19.usd
+M20.ps	party-state	R-MI	M20.ps
+M20.name	name	John James	M20.name
+M20.usd	amount	$0	M20.usd
+M21.ps	party-state	R-OR	M21.ps
+M21.name	name	Cliff Bentz	M21.name
+M21.usd	amount	$0	M21.usd
+M22.ps	party-state	R-IN	M22.ps
+M22.name	name	Erin Houchin	M22.name
+M22.usd	amount	$18,400	M22.usd
+M23.ps	party-state	R-SC	M23.ps
+M23.name	name	Russell Fry	M23.name
+M23.usd	amount	$35,000	M23.usd
+M24.ps	party-state	R-FL	M24.ps
+M24.name	name	Laurel M. Lee	M24.name
+M24.usd	amount	$47,000	M24.usd
+M25.ps	party-state	R-NY	M25.ps
+M25.name	name	Nicholas A. Langworthy	M25.name
+M25.usd	amount	$0	M25.usd
+M26.ps	party-state	R-NJ	M26.ps
+M26.name	name	Thomas H. Kean, Jr.	M26.name
+M26.usd	amount	$1,857	M26.usd
+M27.ps	party-state	R-OH	M27.ps
+M27.name	name	Michael A. Rulli	M27.name
+M27.usd	amount	$0	M27.usd
+M28.ps	party-state	R-CO	M28.ps
+M28.name	name	Gabe Evans	M28.name
+M28.usd	amount	$0	M28.usd
+M29.ps	party-state	R-TX	M29.ps
+M29.name	name	Craig A. Goldman	M29.name
+M29.usd	amount	$0	M29.usd
+M30.ps	party-state	R-ND	M30.ps
+M30.name	name	Julie Fedorchak	M30.name
+M30.usd	amount	$0	M30.usd
+F.side_min	side label	MINORITY (D) · 24 SEATS · 18 WITH A GIFT · TOGETHER $559,509	F.side_min;N_MIN;N_GIFT_MIN;USD_MIN;PARTY_MIN
+M31.place	place mark	HOUSE NO. 5	M31.place
+M31.ps	party-state	D-NJ	M31.ps
+M31.name	name	Frank Pallone, Jr.	M31.name
+M31.usd	amount	$68,300	M31.usd
+M32.ps	party-state	D-CO	M32.ps
+M32.name	name	Diana DeGette	M32.name
+M32.usd	amount	$12,000	M32.usd
+M33.ps	party-state	D-IL	M33.ps
+M33.name	name	Janice D. Schakowsky	M33.name
+M33.usd	amount	$0	M33.usd
+M34.place	place mark	HOUSE NO. 7	M34.place
+M34.ps	party-state	D-CA	M34.ps
+M34.name	name	Doris O. Matsui	M34.name
+M34.usd	amount	$62,000	M34.usd
+M35.ps	party-state	D-FL	M35.ps
+M35.name	name	Kathy Castor	M35.name
+M35.usd	amount	$15,111	M35.usd
+M36.ps	party-state	D-NY	M36.ps
+M36.name	name	Paul Tonko	M36.name
+M36.usd	amount	$5,000	M36.usd
+M37.ps	party-state	D-NY	M37.ps
+M37.name	name	Yvette D. Clarke	M37.name
+M37.usd	amount	$14,000	M37.usd
+M38.ps	party-state	D-CA	M38.ps
+M38.name	name	Raul Ruiz	M38.name
+M38.usd	amount	$0	M38.usd
+M39.ps	party-state	D-CA	M39.ps
+M39.name	name	Scott H. Peters	M39.name
+M39.usd	amount	$4,500	M39.usd
+M40.ps	party-state	D-MI	M40.ps
+M40.name	name	Debbie Dingell	M40.name
+M40.usd	amount	$34,000	M40.usd
+M41.ps	party-state	D-TX	M41.ps
+M41.name	name	Marc A. Veasey	M41.name
+M41.usd	amount	$0	M41.usd
+M42.ps	party-state	D-IL	M42.ps
+M42.name	name	Robin L. Kelly	M42.name
+M42.usd	amount	$0	M42.usd
+M43.ps	party-state	D-CA	M43.ps
+M43.name	name	Nanette Diaz Barragán	M43.name
+M43.usd	amount	$0	M43.usd
+M44.ps	party-state	D-FL	M44.ps
+M44.name	name	Darren Soto	M44.name
+M44.usd	amount	$38,500	M44.usd
+M45.ps	party-state	D-WA	M45.ps
+M45.name	name	Kim Schrier	M45.name
+M45.usd	amount	$34,000	M45.usd
+M46.ps	party-state	D-MA	M46.ps
+M46.name	name	Lori Trahan	M46.name
+M46.usd	amount	$43,500	M46.usd
+M47.ps	party-state	D-TX	M47.ps
+M47.name	name	Lizzie Fletcher	M47.name
+M47.usd	amount	$5,000	M47.usd
+M48.ps	party-state	D-NY	M48.ps
+M48.name	name	Alexandria Ocasio-Cortez	M48.name
+M48.usd	amount	$3,737	M48.usd
+M49.ps	party-state	D-MA	M49.ps
+M49.name	name	Jake Auchincloss	M49.name
+M49.usd	amount	$46,250	M49.usd
+M50.ps	party-state	D-LA	M50.ps
+M50.name	name	Troy A. Carter	M50.name
+M50.usd	amount	$44,500	M50.usd
+M51.ps	party-state	D-NJ	M51.ps
+M51.name	name	Robert Menendez	M51.name
+M51.usd	amount	$0	M51.usd
+M52.ps	party-state	D-CA	M52.ps
+M52.name	name	Kevin Mullin	M52.name
+M52.usd	amount	$39,000	M52.usd
+M53.ps	party-state	D-OH	M53.ps
+M53.name	name	Greg Landsman	M53.name
+M53.usd	amount	$35,611	M53.usd
+M54.place	place mark	HOUSE NO. 12	M54.place
+M54.ps	party-state	D-VA	M54.ps
+M54.name	name	Jennifer L. McClellan	M54.name
+M54.usd	amount	$54,500	M54.usd
+F.foot1	foot	Each figure is the study's count of gifts to that member, whenever given. Every dollar of these 54 members is dated 2025 or later.	F.foot1
+F.foot2	foot	A record of gifts shows who received them, not why.	F.foot2
+F.foot3	foot	A roster shows who sits on a committee.	F.foot3
+F.source	source line	Counted by script from the filings and the chambers' committee pages. Sources: Federal Election Commission filings as counted in the gifts study (github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts); the Clerk of the House's committee page. Built Dec. 8, 2026.	F.source

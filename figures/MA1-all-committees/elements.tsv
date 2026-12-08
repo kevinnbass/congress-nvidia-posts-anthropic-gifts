@@ -1,0 +1,364 @@
+element_id	kind	text	record_ids
+F.kicker	kicker	CONGRESS · EVERY FULL COMMITTEE · GIFTS FROM ANTHROPIC'S EMPLOYEES	F.kicker
+H.headline	headline	On each of 6 committees of Congress, the members together received more than $1 million from Anthropic's employees	H.headline;T.over_1m
+F.subtitle	subtitle	All 42 full committees of the Senate (20) and the House (22), ranked by the gifts their members received from people who gave Anthropic as their employer. 5 of the 6 past $1 million are Senate committees; the other is House Energy and Commerce.	F.subtitle;T.senate_over_1m;T.count.Senate;T.count.House
+F.strip_senate_num	strip number	63 of 100	F.strip_senate_num;CH.Senate.with;CH.Senate.members
+F.strip_senate_cap	strip caption	senators have a gift: the Senate's line	F.strip_senate_cap
+F.strip_house_num	strip number	149 of 431	F.strip_house_num;CH.House.with;CH.House.members
+F.strip_house_cap	strip caption	House members have a gift: the House's line	F.strip_house_cap
+F.strip_above	strip line	Each committee's share is set against its own chamber's line. 9 of the 20 Senate committees and 8 of the 22 House committees are above it.	F.strip_above;T.above.Senate;T.above.House;T.count.Senate;T.count.House
+F.leg_senate	legend	Senate committee	F.leg_senate
+F.leg_house	legend	House committee	F.leg_house
+F.leg_track	legend	dot: the committee's share of members with a gift   tick: its own chamber's line	F.leg_track
+F.leg_scale	legend	One dollar scale for every committee. Bar labels rounded to the dollar.	F.leg_scale
+F.col_dollars	column head	Gifts its members received	F.col_dollars
+F.col_nofm	column head	With a gift	F.col_nofm
+F.col_share	column head	Share, against its chamber's line	F.col_share
+AX.0	axis tick	$0	AX.0
+AX.500000	axis tick	$500,000	AX.500000
+AX.1000000	axis tick	$1,000,000	AX.1000000
+C01.rank	rank	1	C01.rank
+C01.name	committee name	Senate Armed Services	C01.name
+C01.bar	bar	1284003.00	C01.dollars;C01.chamber
+C01.dollars_label	bar label	$1,284,003	C01.dollars_label
+C01.nofm	N of M	19 of 27	C01.nofm;C01.with;C01.members
+C01.dot	share dot	70.4	C01.pct;C01.with;C01.members
+C01.tick	chamber line tick	63.0	C01.line;CH.Senate.pct
+C01.points	points	+7.4 pts	C01.points;C01.pct;C01.line
+C02.rank	rank	2	C02.rank
+C02.name	committee name	Senate Appropriations	C02.name
+C02.bar	bar	1164539.00	C02.dollars;C02.chamber
+C02.dollars_label	bar label	$1,164,539	C02.dollars_label
+C02.nofm	N of M	17 of 29	C02.nofm;C02.with;C02.members
+C02.dot	share dot	58.6	C02.pct;C02.with;C02.members
+C02.tick	chamber line tick	63.0	C02.line;CH.Senate.pct
+C02.points	points	−4.4 pts	C02.points;C02.pct;C02.line
+C03.rank	rank	3	C03.rank
+C03.name	committee name	Senate Banking, Housing, and Urban Affairs	C03.name
+C03.bar	bar	1100940.00	C03.dollars;C03.chamber
+C03.dollars_label	bar label	$1,100,940	C03.dollars_label
+C03.nofm	N of M	17 of 24	C03.nofm;C03.with;C03.members
+C03.dot	share dot	70.8	C03.pct;C03.with;C03.members
+C03.tick	chamber line tick	63.0	C03.line;CH.Senate.pct
+C03.points	points	+7.8 pts	C03.points;C03.pct;C03.line
+C04.rank	rank	4	C04.rank
+C04.name	committee name	Senate Commerce, Science, and Transportation	C04.name
+C04.bar	bar	1067223.00	C04.dollars;C04.chamber
+C04.dollars_label	bar label	$1,067,223	C04.dollars_label
+C04.nofm	N of M	19 of 28	C04.nofm;C04.with;C04.members
+C04.dot	share dot	67.9	C04.pct;C04.with;C04.members
+C04.tick	chamber line tick	63.0	C04.line;CH.Senate.pct
+C04.points	points	+4.9 pts	C04.points;C04.pct;C04.line
+C05.rank	rank	5	C05.rank
+C05.name	committee name	Senate Environment and Public Works	C05.name
+C05.bar	bar	1026940.00	C05.dollars;C05.chamber
+C05.dollars_label	bar label	$1,026,940	C05.dollars_label
+C05.nofm	N of M	14 of 19	C05.nofm;C05.with;C05.members
+C05.dot	share dot	73.7	C05.pct;C05.with;C05.members
+C05.tick	chamber line tick	63.0	C05.line;CH.Senate.pct
+C05.points	points	+10.7 pts	C05.points;C05.pct;C05.line
+C06.rank	rank	6	C06.rank
+C06.name	committee name	House Energy and Commerce	C06.name
+C06.bar	bar	1014436.77	C06.dollars;C06.chamber
+C06.dollars_label	bar label	$1,014,437	C06.dollars_label
+C06.nofm	N of M	30 of 54	C06.nofm;C06.with;C06.members
+C06.dot	share dot	55.6	C06.pct;C06.with;C06.members
+C06.tick	chamber line tick	34.6	C06.line;CH.House.pct
+C06.points	points	+21.0 pts	C06.points;C06.pct;C06.line
+C07.rank	rank	7	C07.rank
+C07.name	committee name	Senate Select Committee on Intelligence *	C07.name;C07.mark
+C07.bar	bar	937899.00	C07.dollars;C07.chamber
+C07.dollars_label	bar label	$937,899	C07.dollars_label
+C07.nofm	N of M	14 of 17	C07.nofm;C07.with;C07.members
+C07.dot	share dot	82.4	C07.pct;C07.with;C07.members
+C07.tick	chamber line tick	63.0	C07.line;CH.Senate.pct
+C07.points	points	+19.4 pts	C07.points;C07.pct;C07.line
+C08.rank	rank	8	C08.rank
+C08.name	committee name	Senate Rules and Administration	C08.name
+C08.bar	bar	789089.00	C08.dollars;C08.chamber
+C08.dollars_label	bar label	$789,089	C08.dollars_label
+C08.nofm	N of M	10 of 17	C08.nofm;C08.with;C08.members
+C08.dot	share dot	58.8	C08.pct;C08.with;C08.members
+C08.tick	chamber line tick	63.0	C08.line;CH.Senate.pct
+C08.points	points	−4.2 pts	C08.points;C08.pct;C08.line
+C09.rank	rank	9	C09.rank
+C09.name	committee name	Senate Budget	C09.name
+C09.bar	bar	775260.00	C09.dollars;C09.chamber
+C09.dollars_label	bar label	$775,260	C09.dollars_label
+C09.nofm	N of M	12 of 21	C09.nofm;C09.with;C09.members
+C09.dot	share dot	57.1	C09.pct;C09.with;C09.members
+C09.tick	chamber line tick	63.0	C09.line;CH.Senate.pct
+C09.points	points	−5.9 pts	C09.points;C09.pct;C09.line
+C10.rank	rank	10	C10.rank
+C10.name	committee name	Senate Health, Education, Labor, and Pensions	C10.name
+C10.bar	bar	712530.00	C10.dollars;C10.chamber
+C10.dollars_label	bar label	$712,530	C10.dollars_label
+C10.nofm	N of M	17 of 23	C10.nofm;C10.with;C10.members
+C10.dot	share dot	73.9	C10.pct;C10.with;C10.members
+C10.tick	chamber line tick	63.0	C10.line;CH.Senate.pct
+C10.points	points	+10.9 pts	C10.points;C10.pct;C10.line
+C11.rank	rank	11	C11.rank
+C11.name	committee name	Senate Judiciary	C11.name
+C11.bar	bar	694423.00	C11.dollars;C11.chamber
+C11.dollars_label	bar label	$694,423	C11.dollars_label
+C11.nofm	N of M	14 of 22	C11.nofm;C11.with;C11.members
+C11.dot	share dot	63.6	C11.pct;C11.with;C11.members
+C11.tick	chamber line tick	63.0	C11.line;CH.Senate.pct
+C11.points	points	+0.6 pts	C11.points;C11.pct;C11.line
+C12.rank	rank	12	C12.rank
+C12.name	committee name	Senate Foreign Relations	C12.name
+C12.bar	bar	665150.00	C12.dollars;C12.chamber
+C12.dollars_label	bar label	$665,150	C12.dollars_label
+C12.nofm	N of M	13 of 22	C12.nofm;C12.with;C12.members
+C12.dot	share dot	59.1	C12.pct;C12.with;C12.members
+C12.tick	chamber line tick	63.0	C12.line;CH.Senate.pct
+C12.points	points	−3.9 pts	C12.points;C12.pct;C12.line
+C13.rank	rank	13	C13.rank
+C13.name	committee name	Senate Small Business and Entrepreneurship	C13.name
+C13.bar	bar	659650.00	C13.dollars;C13.chamber
+C13.dollars_label	bar label	$659,650	C13.dollars_label
+C13.nofm	N of M	11 of 19	C13.nofm;C13.with;C13.members
+C13.dot	share dot	57.9	C13.pct;C13.with;C13.members
+C13.tick	chamber line tick	63.0	C13.line;CH.Senate.pct
+C13.points	points	−5.1 pts	C13.points;C13.pct;C13.line
+C14.rank	rank	14	C14.rank
+C14.name	committee name	Senate Finance	C14.name
+C14.bar	bar	607510.00	C14.dollars;C14.chamber
+C14.dollars_label	bar label	$607,510	C14.dollars_label
+C14.nofm	N of M	16 of 27	C14.nofm;C14.with;C14.members
+C14.dot	share dot	59.3	C14.pct;C14.with;C14.members
+C14.tick	chamber line tick	63.0	C14.line;CH.Senate.pct
+C14.points	points	−3.7 pts	C14.points;C14.pct;C14.line
+C15.rank	rank	15	C15.rank
+C15.name	committee name	Senate Veterans' Affairs	C15.name
+C15.bar	bar	572850.00	C15.dollars;C15.chamber
+C15.dollars_label	bar label	$572,850	C15.dollars_label
+C15.nofm	N of M	14 of 19	C15.nofm;C15.with;C15.members
+C15.dot	share dot	73.7	C15.pct;C15.with;C15.members
+C15.tick	chamber line tick	63.0	C15.line;CH.Senate.pct
+C15.points	points	+10.7 pts	C15.points;C15.pct;C15.line
+C16.rank	rank	16	C16.rank
+C16.name	committee name	House Financial Services	C16.name
+C16.bar	bar	514683.00	C16.dollars;C16.chamber
+C16.dollars_label	bar label	$514,683	C16.dollars_label
+C16.nofm	N of M	19 of 54	C16.nofm;C16.with;C16.members
+C16.dot	share dot	35.2	C16.pct;C16.with;C16.members
+C16.tick	chamber line tick	34.6	C16.line;CH.House.pct
+C16.points	points	+0.6 pts	C16.points;C16.pct;C16.line
+C17.rank	rank	17	C17.rank
+C17.name	committee name	House Armed Services	C17.name
+C17.bar	bar	507628.67	C17.dollars;C17.chamber
+C17.dollars_label	bar label	$507,629	C17.dollars_label
+C17.nofm	N of M	18 of 56	C17.nofm;C17.with;C17.members
+C17.dot	share dot	32.1	C17.pct;C17.with;C17.members
+C17.tick	chamber line tick	34.6	C17.line;CH.House.pct
+C17.points	points	−2.4 pts	C17.points;C17.pct;C17.line
+C18.rank	rank	18	C18.rank
+C18.name	committee name	Senate Agriculture, Nutrition, and Forestry	C18.name
+C18.bar	bar	499570.00	C18.dollars;C18.chamber
+C18.dollars_label	bar label	$499,570	C18.dollars_label
+C18.nofm	N of M	11 of 23	C18.nofm;C18.with;C18.members
+C18.dot	share dot	47.8	C18.pct;C18.with;C18.members
+C18.tick	chamber line tick	63.0	C18.line;CH.Senate.pct
+C18.points	points	−15.2 pts	C18.points;C18.pct;C18.line
+C19.rank	rank	19	C19.rank
+C19.name	committee name	Senate Energy and Natural Resources	C19.name
+C19.bar	bar	495270.00	C19.dollars;C19.chamber
+C19.dollars_label	bar label	$495,270	C19.dollars_label
+C19.nofm	N of M	12 of 20	C19.nofm;C19.with;C19.members
+C19.dot	share dot	60.0	C19.pct;C19.with;C19.members
+C19.tick	chamber line tick	63.0	C19.line;CH.Senate.pct
+C19.points	points	−3.0 pts	C19.points;C19.pct;C19.line
+C20.rank	rank	20	C20.rank
+C20.name	committee name	House Judiciary	C20.name
+C20.bar	bar	455210.99	C20.dollars;C20.chamber
+C20.dollars_label	bar label	$455,211	C20.dollars_label
+C20.nofm	N of M	19 of 44	C20.nofm;C20.with;C20.members
+C20.dot	share dot	43.2	C20.pct;C20.with;C20.members
+C20.tick	chamber line tick	34.6	C20.line;CH.House.pct
+C20.points	points	+8.6 pts	C20.points;C20.pct;C20.line
+C21.rank	rank	21	C21.rank
+C21.name	committee name	House Transportation and Infrastructure	C21.name
+C21.bar	bar	439934.93	C21.dollars;C21.chamber
+C21.dollars_label	bar label	$439,935	C21.dollars_label
+C21.nofm	N of M	21 of 65	C21.nofm;C21.with;C21.members
+C21.dot	share dot	32.3	C21.pct;C21.with;C21.members
+C21.tick	chamber line tick	34.6	C21.line;CH.House.pct
+C21.points	points	−2.3 pts	C21.points;C21.pct;C21.line
+C22.rank	rank	22	C22.rank
+C22.name	committee name	Senate Special Committee on Aging	C22.name
+C22.bar	bar	439180.00	C22.dollars;C22.chamber
+C22.dollars_label	bar label	$439,180	C22.dollars_label
+C22.nofm	N of M	8 of 13	C22.nofm;C22.with;C22.members
+C22.dot	share dot	61.5	C22.pct;C22.with;C22.members
+C22.tick	chamber line tick	63.0	C22.line;CH.Senate.pct
+C22.points	points	−1.5 pts	C22.points;C22.pct;C22.line
+C23.rank	rank	23	C23.rank
+C23.name	committee name	House Foreign Affairs	C23.name
+C23.bar	bar	404500.00	C23.dollars;C23.chamber
+C23.dollars_label	bar label	$404,500	C23.dollars_label
+C23.nofm	N of M	17 of 51	C23.nofm;C23.with;C23.members
+C23.dot	share dot	33.3	C23.pct;C23.with;C23.members
+C23.tick	chamber line tick	34.6	C23.line;CH.House.pct
+C23.points	points	−1.2 pts	C23.points;C23.pct;C23.line
+C24.rank	rank	24	C24.rank
+C24.name	committee name	Senate Indian Affairs	C24.name
+C24.bar	bar	398600.00	C24.dollars;C24.chamber
+C24.dollars_label	bar label	$398,600	C24.dollars_label
+C24.nofm	N of M	6 of 11	C24.nofm;C24.with;C24.members
+C24.dot	share dot	54.5	C24.pct;C24.with;C24.members
+C24.tick	chamber line tick	63.0	C24.line;CH.Senate.pct
+C24.points	points	−8.5 pts	C24.points;C24.pct;C24.line
+C25.rank	rank	25	C25.rank
+C25.name	committee name	House Appropriations	C25.name
+C25.bar	bar	392910.00	C25.dollars;C25.chamber
+C25.dollars_label	bar label	$392,910	C25.dollars_label
+C25.nofm	N of M	20 of 63	C25.nofm;C25.with;C25.members
+C25.dot	share dot	31.7	C25.pct;C25.with;C25.members
+C25.tick	chamber line tick	34.6	C25.line;CH.House.pct
+C25.points	points	−2.8 pts	C25.points;C25.pct;C25.line
+C26.rank	rank	26	C26.rank
+C26.name	committee name	House Science, Space, and Technology	C26.name
+C26.bar	bar	382557.18	C26.dollars;C26.chamber
+C26.dollars_label	bar label	$382,557	C26.dollars_label
+C26.nofm	N of M	17 of 40	C26.nofm;C26.with;C26.members
+C26.dot	share dot	42.5	C26.pct;C26.with;C26.members
+C26.tick	chamber line tick	34.6	C26.line;CH.House.pct
+C26.points	points	+7.9 pts	C26.points;C26.pct;C26.line
+C27.rank	rank	27	C27.rank
+C27.name	committee name	House Select Committee on the Strategic Competition Between the United States and the Chinese Communist Party	C27.name
+C27.bar	bar	329956.93	C27.dollars;C27.chamber
+C27.dollars_label	bar label	$329,957	C27.dollars_label
+C27.nofm	N of M	13 of 24	C27.nofm;C27.with;C27.members
+C27.dot	share dot	54.2	C27.pct;C27.with;C27.members
+C27.tick	chamber line tick	34.6	C27.line;CH.House.pct
+C27.points	points	+19.6 pts	C27.points;C27.pct;C27.line
+C28.rank	rank	28	C28.rank
+C28.name	committee name	Senate Homeland Security and Governmental Affairs	C28.name
+C28.bar	bar	312340.00	C28.dollars;C28.chamber
+C28.dollars_label	bar label	$312,340	C28.dollars_label
+C28.nofm	N of M	8 of 15	C28.nofm;C28.with;C28.members
+C28.dot	share dot	53.3	C28.pct;C28.with;C28.members
+C28.tick	chamber line tick	63.0	C28.line;CH.Senate.pct
+C28.points	points	−9.7 pts	C28.points;C28.pct;C28.line
+C29.rank	rank	29	C29.rank
+C29.name	committee name	House Agriculture	C29.name
+C29.bar	bar	285736.12	C29.dollars;C29.chamber
+C29.dollars_label	bar label	$285,736	C29.dollars_label
+C29.nofm	N of M	15 of 53	C29.nofm;C29.with;C29.members
+C29.dot	share dot	28.3	C29.pct;C29.with;C29.members
+C29.tick	chamber line tick	34.6	C29.line;CH.House.pct
+C29.points	points	−6.3 pts	C29.points;C29.pct;C29.line
+C30.rank	rank	30	C30.rank
+C30.name	committee name	House Permanent Select Committee on Intelligence	C30.name
+C30.bar	bar	261892.14	C30.dollars;C30.chamber
+C30.dollars_label	bar label	$261,892	C30.dollars_label
+C30.nofm	N of M	12 of 25	C30.nofm;C30.with;C30.members
+C30.dot	share dot	48.0	C30.pct;C30.with;C30.members
+C30.tick	chamber line tick	34.6	C30.line;CH.House.pct
+C30.points	points	+13.4 pts	C30.points;C30.pct;C30.line
+C31.rank	rank	31	C31.rank
+C31.name	committee name	House Budget	C31.name
+C31.bar	bar	250707.18	C31.dollars;C31.chamber
+C31.dollars_label	bar label	$250,707	C31.dollars_label
+C31.nofm	N of M	11 of 36	C31.nofm;C31.with;C31.members
+C31.dot	share dot	30.6	C31.pct;C31.with;C31.members
+C31.tick	chamber line tick	34.6	C31.line;CH.House.pct
+C31.points	points	−4.0 pts	C31.points;C31.pct;C31.line
+C32.rank	rank	32	C32.rank
+C32.name	committee name	House Ways and Means	C32.name
+C32.bar	bar	234300.00	C32.dollars;C32.chamber
+C32.dollars_label	bar label	$234,300	C32.dollars_label
+C32.nofm	N of M	10 of 42	C32.nofm;C32.with;C32.members
+C32.dot	share dot	23.8	C32.pct;C32.with;C32.members
+C32.tick	chamber line tick	34.6	C32.line;CH.House.pct
+C32.points	points	−10.8 pts	C32.points;C32.pct;C32.line
+C33.rank	rank	33	C33.rank
+C33.name	committee name	House Natural Resources	C33.name
+C33.bar	bar	223137.00	C33.dollars;C33.chamber
+C33.dollars_label	bar label	$223,137	C33.dollars_label
+C33.nofm	N of M	10 of 43	C33.nofm;C33.with;C33.members
+C33.dot	share dot	23.3	C33.pct;C33.with;C33.members
+C33.tick	chamber line tick	34.6	C33.line;CH.House.pct
+C33.points	points	−11.3 pts	C33.points;C33.pct;C33.line
+C34.rank	rank	34	C34.rank
+C34.name	committee name	Senate Select Committee on Ethics	C34.name
+C34.bar	bar	221500.00	C34.dollars;C34.chamber
+C34.dollars_label	bar label	$221,500	C34.dollars_label
+C34.nofm	N of M	5 of 6	C34.nofm;C34.with;C34.members
+C34.dot	share dot	83.3	C34.pct;C34.with;C34.members
+C34.tick	chamber line tick	63.0	C34.line;CH.Senate.pct
+C34.points	points	+20.3 pts	C34.points;C34.pct;C34.line
+C35.rank	rank	35	C35.rank
+C35.name	committee name	House Oversight and Government Reform	C35.name
+C35.bar	bar	202749.28	C35.dollars;C35.chamber
+C35.dollars_label	bar label	$202,749	C35.dollars_label
+C35.nofm	N of M	14 of 46	C35.nofm;C35.with;C35.members
+C35.dot	share dot	30.4	C35.pct;C35.with;C35.members
+C35.tick	chamber line tick	34.6	C35.line;CH.House.pct
+C35.points	points	−4.1 pts	C35.points;C35.pct;C35.line
+C36.rank	rank	36	C36.rank
+C36.name	committee name	House Veterans' Affairs	C36.name
+C36.bar	bar	183500.00	C36.dollars;C36.chamber
+C36.dollars_label	bar label	$183,500	C36.dollars_label
+C36.nofm	N of M	6 of 23	C36.nofm;C36.with;C36.members
+C36.dot	share dot	26.1	C36.pct;C36.with;C36.members
+C36.tick	chamber line tick	34.6	C36.line;CH.House.pct
+C36.points	points	−8.5 pts	C36.points;C36.pct;C36.line
+C37.rank	rank	37	C37.rank
+C37.name	committee name	House Ethics	C37.name
+C37.bar	bar	175000.00	C37.dollars;C37.chamber
+C37.dollars_label	bar label	$175,000	C37.dollars_label
+C37.nofm	N of M	5 of 10	C37.nofm;C37.with;C37.members
+C37.dot	share dot	50.0	C37.pct;C37.with;C37.members
+C37.tick	chamber line tick	34.6	C37.line;CH.House.pct
+C37.points	points	+15.4 pts	C37.points;C37.pct;C37.line
+C38.rank	rank	38	C38.rank
+C38.name	committee name	House Homeland Security	C38.name
+C38.bar	bar	169112.14	C38.dollars;C38.chamber
+C38.dollars_label	bar label	$169,112	C38.dollars_label
+C38.nofm	N of M	12 of 31	C38.nofm;C38.with;C38.members
+C38.dot	share dot	38.7	C38.pct;C38.with;C38.members
+C38.tick	chamber line tick	34.6	C38.line;CH.House.pct
+C38.points	points	+4.1 pts	C38.points;C38.pct;C38.line
+C39.rank	rank	39	C39.rank
+C39.name	committee name	House Education and Workforce	C39.name
+C39.bar	bar	126907.14	C39.dollars;C39.chamber
+C39.dollars_label	bar label	$126,907	C39.dollars_label
+C39.nofm	N of M	7 of 36	C39.nofm;C39.with;C39.members
+C39.dot	share dot	19.4	C39.pct;C39.with;C39.members
+C39.tick	chamber line tick	34.6	C39.line;CH.House.pct
+C39.points	points	−15.1 pts	C39.points;C39.pct;C39.line
+C40.rank	rank	40	C40.rank
+C40.name	committee name	House Small Business	C40.name
+C40.bar	bar	87525.00	C40.dollars;C40.chamber
+C40.dollars_label	bar label	$87,525	C40.dollars_label
+C40.nofm	N of M	3 of 25	C40.nofm;C40.with;C40.members
+C40.dot	share dot	12.0	C40.pct;C40.with;C40.members
+C40.tick	chamber line tick	34.6	C40.line;CH.House.pct
+C40.points	points	−22.6 pts	C40.points;C40.pct;C40.line
+C41.rank	rank	41	C41.rank
+C41.name	committee name	House Committee on House Administration	C41.name
+C41.bar	bar	62500.00	C41.dollars;C41.chamber
+C41.dollars_label	bar label	$62,500	C41.dollars_label
+C41.nofm	N of M	3 of 12	C41.nofm;C41.with;C41.members
+C41.dot	share dot	25.0	C41.pct;C41.with;C41.members
+C41.tick	chamber line tick	34.6	C41.line;CH.House.pct
+C41.points	points	−9.6 pts	C41.points;C41.pct;C41.line
+C42.rank	rank	42	C42.rank
+C42.name	committee name	House Rules	C42.name
+C42.bar	bar	21900.00	C42.dollars;C42.chamber
+C42.dollars_label	bar label	$21,900	C42.dollars_label
+C42.nofm	N of M	2 of 13	C42.nofm;C42.with;C42.members
+C42.dot	share dot	15.4	C42.pct;C42.with;C42.members
+C42.tick	chamber line tick	34.6	C42.line;CH.House.pct
+C42.points	points	−19.2 pts	C42.points;C42.pct;C42.line
+F.million	axis line label	$1 million	F.million
+F.intel_note	foot note	* Senate Select Committee on Intelligence: its 17 members. 4 ex officio members counted apart (John Thune $108,000, Roger F. Wicker $112,000, Jack Reed $58,500, Charles E. Schumer $0); with them, 17 of 21 and $1,216,399.	F.intel_note
+F.apart_line	foot note	Not ranked: the joint committees (their House sides were not read from a page that prints members with their states) and one select subcommittee the Clerk lists among committees.	F.apart_line
+F.uncounted_line	foot note	Delegates, the resident commissioner, vacant seats and one newly seated member with no figure are in no count. The company's PAC and lobbyists are not in these gifts.	F.uncounted_line
+FOOT.1	foot	A record of gifts shows who received them, not why.	FOOT.1
+FOOT.2	foot	A roster shows who sits on a committee.	FOOT.2
+FOOT.3	foot	Members as each chamber's page listed them on Dec. 7, 2026.	FOOT.3
+FOOT.4	foot	A member who sits on several committees is counted on each, so the committees' dollars cannot be added.	FOOT.4
+F.source	source line	Counted by script from the filings and the chambers' committee pages. Sources: Federal Election Commission filings as counted in the public gifts study; the Clerk of the House's and senate.gov's committee pages. Built Dec. 8, 2026.	F.source

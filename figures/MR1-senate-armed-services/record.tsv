@@ -1,0 +1,210 @@
+id	value	printed	what	source	source_words
+N_MEMBERS	27	27	members counted	SUMMARY SSAS members_counted	27
+N_GIFT	19	19	members with a gift from Anthropic's employees	SUMMARY SSAS with_a_gift	19
+N_10K	16	16	members with $10,000 or more	SUMMARY SSAS with_10000_or_more	16
+SUM	1284003.00	$1,284,003	the members' gifts from Anthropic's employees, together	SUMMARY SSAS dollars	1284003.00
+RANK	1	1	rank by dollars among the ranked full committees	ALLC SSAS rank_by_dollars	1
+N_COMMITTEES	42	42	full committees ranked (rows of gifts_by_committee.tsv)	ALLC	42 rows
+CH_GIFT	63	63	senators with a gift, as listed on the day	CHAMBERS Senate as listed	63
+CH_N	100	100	senators as listed	CHAMBERS Senate as listed	100
+SPLIT	D: 7 of 12, $265,280.00; I: 1 of 1, $5,000.00; R: 11 of 14, $1,013,723.00	D: 7 of 12, $265,280.00; I: 1 of 1, $5,000.00; R: 11 of 14, $1,013,723.00	by party, as summary.tsv gives it	SUMMARY SSAS by_party_with_a_gift_of_members_and_dollars	D: 7 of 12, $265,280.00; I: 1 of 1, $5,000.00; R: 11 of 14, $1,013,723.00
+SPLIT_D	7 of 12; $265,280.00	7 of 12	party D: members with a gift of members; dollars $265,280.00	SUMMARY SSAS by_party_with_a_gift_of_members_and_dollars	D: 7 of 12, $265,280.00
+SPLIT_D_USD	265280.00	$265,280	party D: dollars	SUMMARY SSAS by_party	$265,280.00
+SPLIT_I	1 of 1; $5,000.00	1 of 1	party I: members with a gift of members; dollars $5,000.00	SUMMARY SSAS by_party_with_a_gift_of_members_and_dollars	I: 1 of 1, $5,000.00
+SPLIT_I_USD	5000.00	$5,000	party I: dollars	SUMMARY SSAS by_party	$5,000.00
+SPLIT_R	11 of 14; $1,013,723.00	11 of 14	party R: members with a gift of members; dollars $1,013,723.00	SUMMARY SSAS by_party_with_a_gift_of_members_and_dollars	R: 11 of 14, $1,013,723.00
+SPLIT_R_USD	1013723.00	$1,013,723	party R: dollars	SUMMARY SSAS by_party	$1,013,723.00
+LARGEST	161600.00	$161,600	largest member: Mike Rounds	SUMMARY SSAS largest_member_usd	161600.00
+PCT_2025	99.7	99.7%	share of the dollars dated 2025 or later	SUMMARY SSAS pct_of_dollars_dated_2025_or_later	99.7
+ANY3	23	23	members with any of the three (employees, PAC, lobbyists): notes only, not drawn	SUMMARY SSAS members_with_any_of_the_three	23
+S01_NAME	Wicker, Roger F.	Wicker, Roger F.	seat 1 name as the page prints it	SEATS line 2	Wicker, Roger F.
+S01_PS	R-MS	R-MS	party and state (table columns party, state)	SEATS line 2	party=R; state=MS
+S01_USD	112000.00	$112,000	gifts from Anthropic's employees	SEATS line 2 gifts_from_anthropic_employees_usd	112000.00
+S01_GIFT	yes	yes	with a gift	SEATS line 2 with_a_gift	yes
+S01_SIDE	majority	majority	side	SEATS line 2 side	majority
+S01_TITLE	Chairman	Chairman	title as printed	SEATS line 2 title_as_printed	Chairman
+S01_COUNT	yes	yes	in the count	SEATS line 2 in_the_count	yes
+S02_NAME	Fischer, Deb	Fischer, Deb	seat 2 name as the page prints it	SEATS line 3	Fischer, Deb
+S02_PS	R-NE	R-NE	party and state (table columns party, state)	SEATS line 3	party=R; state=NE
+S02_USD	60000.00	$60,000	gifts from Anthropic's employees	SEATS line 3 gifts_from_anthropic_employees_usd	60000.00
+S02_GIFT	yes	yes	with a gift	SEATS line 3 with_a_gift	yes
+S02_SIDE	majority	majority	side	SEATS line 3 side	majority
+S02_COUNT	yes	yes	in the count	SEATS line 3 in_the_count	yes
+S03_NAME	Cotton, Tom	Cotton, Tom	seat 3 name as the page prints it	SEATS line 4	Cotton, Tom
+S03_PS	R-AR	R-AR	party and state (table columns party, state)	SEATS line 4	party=R; state=AR
+S03_USD	106000.00	$106,000	gifts from Anthropic's employees	SEATS line 4 gifts_from_anthropic_employees_usd	106000.00
+S03_GIFT	yes	yes	with a gift	SEATS line 4 with_a_gift	yes
+S03_SIDE	majority	majority	side	SEATS line 4 side	majority
+S03_COUNT	yes	yes	in the count	SEATS line 4 in_the_count	yes
+S04_NAME	Rounds, Mike	Rounds, Mike	seat 4 name as the page prints it	SEATS line 5	Rounds, Mike
+S04_PS	R-SD	R-SD	party and state (table columns party, state)	SEATS line 5	party=R; state=SD
+S04_USD	161600.00	$161,600	gifts from Anthropic's employees	SEATS line 5 gifts_from_anthropic_employees_usd	161600.00
+S04_GIFT	yes	yes	with a gift	SEATS line 5 with_a_gift	yes
+S04_SIDE	majority	majority	side	SEATS line 5 side	majority
+S04_COUNT	yes	yes	in the count	SEATS line 5 in_the_count	yes
+S05_NAME	Ernst, Joni	Ernst, Joni	seat 5 name as the page prints it	SEATS line 6	Ernst, Joni
+S05_PS	R-IA	R-IA	party and state (table columns party, state)	SEATS line 6	party=R; state=IA
+S05_USD	0.00	$0	gifts from Anthropic's employees	SEATS line 6 gifts_from_anthropic_employees_usd	0.00
+S05_GIFT	no	no	with a gift	SEATS line 6 with_a_gift	no
+S05_SIDE	majority	majority	side	SEATS line 6 side	majority
+S05_COUNT	yes	yes	in the count	SEATS line 6 in_the_count	yes
+S06_NAME	Sullivan, Dan	Sullivan, Dan	seat 6 name as the page prints it	SEATS line 7	Sullivan, Dan
+S06_PS	R-AK	R-AK	party and state (table columns party, state)	SEATS line 7	party=R; state=AK
+S06_USD	127000.00	$127,000	gifts from Anthropic's employees	SEATS line 7 gifts_from_anthropic_employees_usd	127000.00
+S06_GIFT	yes	yes	with a gift	SEATS line 7 with_a_gift	yes
+S06_SIDE	majority	majority	side	SEATS line 7 side	majority
+S06_COUNT	yes	yes	in the count	SEATS line 7 in_the_count	yes
+S07_NAME	Cramer, Kevin	Cramer, Kevin	seat 7 name as the page prints it	SEATS line 8	Cramer, Kevin
+S07_PS	R-ND	R-ND	party and state (table columns party, state)	SEATS line 8	party=R; state=ND
+S07_USD	57000.00	$57,000	gifts from Anthropic's employees	SEATS line 8 gifts_from_anthropic_employees_usd	57000.00
+S07_GIFT	yes	yes	with a gift	SEATS line 8 with_a_gift	yes
+S07_SIDE	majority	majority	side	SEATS line 8 side	majority
+S07_COUNT	yes	yes	in the count	SEATS line 8 in_the_count	yes
+S08_NAME	Scott, Rick	Scott, Rick	seat 8 name as the page prints it	SEATS line 9	Scott, Rick
+S08_PS	R-FL	R-FL	party and state (table columns party, state)	SEATS line 9	party=R; state=FL
+S08_USD	0.00	$0	gifts from Anthropic's employees	SEATS line 9 gifts_from_anthropic_employees_usd	0.00
+S08_GIFT	no	no	with a gift	SEATS line 9 with_a_gift	no
+S08_SIDE	majority	majority	side	SEATS line 9 side	majority
+S08_COUNT	yes	yes	in the count	SEATS line 9 in_the_count	yes
+S09_NAME	Tuberville, Tommy	Tuberville, Tommy	seat 9 name as the page prints it	SEATS line 10	Tuberville, Tommy
+S09_PS	R-AL	R-AL	party and state (table columns party, state)	SEATS line 10	party=R; state=AL
+S09_USD	0.00	$0	gifts from Anthropic's employees	SEATS line 10 gifts_from_anthropic_employees_usd	0.00
+S09_GIFT	no	no	with a gift	SEATS line 10 with_a_gift	no
+S09_SIDE	majority	majority	side	SEATS line 10 side	majority
+S09_COUNT	yes	yes	in the count	SEATS line 10 in_the_count	yes
+S10_NAME	Budd, Ted	Budd, Ted	seat 10 name as the page prints it	SEATS line 11	Budd, Ted
+S10_PS	R-NC	R-NC	party and state (table columns party, state)	SEATS line 11	party=R; state=NC
+S10_USD	86000.00	$86,000	gifts from Anthropic's employees	SEATS line 11 gifts_from_anthropic_employees_usd	86000.00
+S10_GIFT	yes	yes	with a gift	SEATS line 11 with_a_gift	yes
+S10_SIDE	majority	majority	side	SEATS line 11 side	majority
+S10_COUNT	yes	yes	in the count	SEATS line 11 in_the_count	yes
+S11_NAME	Schmitt, Eric	Schmitt, Eric	seat 11 name as the page prints it	SEATS line 12	Schmitt, Eric
+S11_PS	R-MO	R-MO	party and state (table columns party, state)	SEATS line 12	party=R; state=MO
+S11_USD	60123.00	$60,123	gifts from Anthropic's employees	SEATS line 12 gifts_from_anthropic_employees_usd	60123.00
+S11_GIFT	yes	yes	with a gift	SEATS line 12 with_a_gift	yes
+S11_SIDE	majority	majority	side	SEATS line 12 side	majority
+S11_COUNT	yes	yes	in the count	SEATS line 12 in_the_count	yes
+S12_NAME	Banks, Jim	Banks, Jim	seat 12 name as the page prints it	SEATS line 13	Banks, Jim
+S12_PS	R-IN	R-IN	party and state (table columns party, state)	SEATS line 13	party=R; state=IN
+S12_USD	67000.00	$67,000	gifts from Anthropic's employees	SEATS line 13 gifts_from_anthropic_employees_usd	67000.00
+S12_GIFT	yes	yes	with a gift	SEATS line 13 with_a_gift	yes
+S12_SIDE	majority	majority	side	SEATS line 13 side	majority
+S12_COUNT	yes	yes	in the count	SEATS line 13 in_the_count	yes
+S13_NAME	Sheehy, Tim	Sheehy, Tim	seat 13 name as the page prints it	SEATS line 14	Sheehy, Tim
+S13_PS	R-MT	R-MT	party and state (table columns party, state)	SEATS line 14	party=R; state=MT
+S13_USD	52000.00	$52,000	gifts from Anthropic's employees	SEATS line 14 gifts_from_anthropic_employees_usd	52000.00
+S13_GIFT	yes	yes	with a gift	SEATS line 14 with_a_gift	yes
+S13_SIDE	majority	majority	side	SEATS line 14 side	majority
+S13_COUNT	yes	yes	in the count	SEATS line 14 in_the_count	yes
+S14_NAME	Moody, Ashley	Moody, Ashley	seat 14 name as the page prints it	SEATS line 15	Moody, Ashley
+S14_PS	R-FL	R-FL	party and state (table columns party, state)	SEATS line 15	party=R; state=FL
+S14_USD	125000.00	$125,000	gifts from Anthropic's employees	SEATS line 15 gifts_from_anthropic_employees_usd	125000.00
+S14_GIFT	yes	yes	with a gift	SEATS line 15 with_a_gift	yes
+S14_SIDE	majority	majority	side	SEATS line 15 side	majority
+S14_COUNT	yes	yes	in the count	SEATS line 15 in_the_count	yes
+S15_NAME	Reed, Jack	Reed, Jack	seat 15 name as the page prints it	SEATS line 16	Reed, Jack
+S15_PS	D-RI	D-RI	party and state (table columns party, state)	SEATS line 16	party=D; state=RI
+S15_USD	58500.00	$58,500	gifts from Anthropic's employees	SEATS line 16 gifts_from_anthropic_employees_usd	58500.00
+S15_GIFT	yes	yes	with a gift	SEATS line 16 with_a_gift	yes
+S15_SIDE	minority	minority	side	SEATS line 16 side	minority
+S15_TITLE	Ranking Member	Ranking Member	title as printed	SEATS line 16 title_as_printed	Ranking Member
+S15_COUNT	yes	yes	in the count	SEATS line 16 in_the_count	yes
+S16_NAME	Shaheen, Jeanne	Shaheen, Jeanne	seat 16 name as the page prints it	SEATS line 17	Shaheen, Jeanne
+S16_PS	D-NH	D-NH	party and state (table columns party, state)	SEATS line 17	party=D; state=NH
+S16_USD	0.00	$0	gifts from Anthropic's employees	SEATS line 17 gifts_from_anthropic_employees_usd	0.00
+S16_GIFT	no	no	with a gift	SEATS line 17 with_a_gift	no
+S16_SIDE	minority	minority	side	SEATS line 17 side	minority
+S16_COUNT	yes	yes	in the count	SEATS line 17 in_the_count	yes
+S17_NAME	Gillibrand, Kirsten E.	Gillibrand, Kirsten E.	seat 17 name as the page prints it	SEATS line 18	Gillibrand, Kirsten E.
+S17_PS	D-NY	D-NY	party and state (table columns party, state)	SEATS line 18	party=D; state=NY
+S17_USD	55000.00	$55,000	gifts from Anthropic's employees	SEATS line 18 gifts_from_anthropic_employees_usd	55000.00
+S17_GIFT	yes	yes	with a gift	SEATS line 18 with_a_gift	yes
+S17_SIDE	minority	minority	side	SEATS line 18 side	minority
+S17_COUNT	yes	yes	in the count	SEATS line 18 in_the_count	yes
+S18_NAME	Blumenthal, Richard	Blumenthal, Richard	seat 18 name as the page prints it	SEATS line 19	Blumenthal, Richard
+S18_PS	D-CT	D-CT	party and state (table columns party, state)	SEATS line 19	party=D; state=CT
+S18_USD	107000.00	$107,000	gifts from Anthropic's employees	SEATS line 19 gifts_from_anthropic_employees_usd	107000.00
+S18_GIFT	yes	yes	with a gift	SEATS line 19 with_a_gift	yes
+S18_SIDE	minority	minority	side	SEATS line 19 side	minority
+S18_COUNT	yes	yes	in the count	SEATS line 19 in_the_count	yes
+S19_NAME	Hirono, Mazie K.	Hirono, Mazie K.	seat 19 name as the page prints it	SEATS line 20	Hirono, Mazie K.
+S19_PS	D-HI	D-HI	party and state (table columns party, state)	SEATS line 20	party=D; state=HI
+S19_USD	0.00	$0	gifts from Anthropic's employees	SEATS line 20 gifts_from_anthropic_employees_usd	0.00
+S19_GIFT	no	no	with a gift	SEATS line 20 with_a_gift	no
+S19_SIDE	minority	minority	side	SEATS line 20 side	minority
+S19_COUNT	yes	yes	in the count	SEATS line 20 in_the_count	yes
+S20_NAME	Kaine, Tim	Kaine, Tim	seat 20 name as the page prints it	SEATS line 21	Kaine, Tim
+S20_PS	D-VA	D-VA	party and state (table columns party, state)	SEATS line 21	party=D; state=VA
+S20_USD	0.00	$0	gifts from Anthropic's employees	SEATS line 21 gifts_from_anthropic_employees_usd	0.00
+S20_GIFT	no	no	with a gift	SEATS line 21 with_a_gift	no
+S20_SIDE	minority	minority	side	SEATS line 21 side	minority
+S20_COUNT	yes	yes	in the count	SEATS line 21 in_the_count	yes
+S21_NAME	King, Angus S.	King, Angus S.	seat 21 name as the page prints it	SEATS line 22	King, Angus S.
+S21_PS	I-ME	I-ME	party and state (table columns party, state)	SEATS line 22	party=I; state=ME
+S21_USD	5000.00	$5,000	gifts from Anthropic's employees	SEATS line 22 gifts_from_anthropic_employees_usd	5000.00
+S21_GIFT	yes	yes	with a gift	SEATS line 22 with_a_gift	yes
+S21_SIDE	minority	minority	side	SEATS line 22 side	minority
+S21_COUNT	yes	yes	in the count	SEATS line 22 in_the_count	yes / the study's party is I (independent); the chamber's committee list files the seat with the minority and codes it D: print I, and say the page lists the seat on the minority side
+S22_NAME	Warren, Elizabeth	Warren, Elizabeth	seat 22 name as the page prints it	SEATS line 23	Warren, Elizabeth
+S22_PS	D-MA	D-MA	party and state (table columns party, state)	SEATS line 23	party=D; state=MA
+S22_USD	0.00	$0	gifts from Anthropic's employees	SEATS line 23 gifts_from_anthropic_employees_usd	0.00
+S22_GIFT	no	no	with a gift	SEATS line 23 with_a_gift	no
+S22_SIDE	minority	minority	side	SEATS line 23 side	minority
+S22_COUNT	yes	yes	in the count	SEATS line 23 in_the_count	yes
+S23_NAME	Peters, Gary C.	Peters, Gary C.	seat 23 name as the page prints it	SEATS line 24	Peters, Gary C.
+S23_PS	D-MI	D-MI	party and state (table columns party, state)	SEATS line 24	party=D; state=MI
+S23_USD	0.00	$0	gifts from Anthropic's employees	SEATS line 24 gifts_from_anthropic_employees_usd	0.00
+S23_GIFT	no	no	with a gift	SEATS line 24 with_a_gift	no
+S23_SIDE	minority	minority	side	SEATS line 24 side	minority
+S23_COUNT	yes	yes	in the count	SEATS line 24 in_the_count	yes
+S24_NAME	Duckworth, Tammy	Duckworth, Tammy	seat 24 name as the page prints it	SEATS line 25	Duckworth, Tammy
+S24_PS	D-IL	D-IL	party and state (table columns party, state)	SEATS line 25	party=D; state=IL
+S24_USD	5000.00	$5,000	gifts from Anthropic's employees	SEATS line 25 gifts_from_anthropic_employees_usd	5000.00
+S24_GIFT	yes	yes	with a gift	SEATS line 25 with_a_gift	yes
+S24_SIDE	minority	minority	side	SEATS line 25 side	minority
+S24_COUNT	yes	yes	in the count	SEATS line 25 in_the_count	yes
+S25_NAME	Rosen, Jacky	Rosen, Jacky	seat 25 name as the page prints it	SEATS line 26	Rosen, Jacky
+S25_PS	D-NV	D-NV	party and state (table columns party, state)	SEATS line 26	party=D; state=NV
+S25_USD	15600.00	$15,600	gifts from Anthropic's employees	SEATS line 26 gifts_from_anthropic_employees_usd	15600.00
+S25_GIFT	yes	yes	with a gift	SEATS line 26 with_a_gift	yes
+S25_SIDE	minority	minority	side	SEATS line 26 side	minority
+S25_COUNT	yes	yes	in the count	SEATS line 26 in_the_count	yes
+S26_NAME	Kelly, Mark	Kelly, Mark	seat 26 name as the page prints it	SEATS line 27	Kelly, Mark
+S26_PS	D-AZ	D-AZ	party and state (table columns party, state)	SEATS line 27	party=D; state=AZ
+S26_USD	19160.00	$19,160	gifts from Anthropic's employees	SEATS line 27 gifts_from_anthropic_employees_usd	19160.00
+S26_GIFT	yes	yes	with a gift	SEATS line 27 with_a_gift	yes
+S26_SIDE	minority	minority	side	SEATS line 27 side	minority
+S26_COUNT	yes	yes	in the count	SEATS line 27 in_the_count	yes
+S27_NAME	Slotkin, Elissa	Slotkin, Elissa	seat 27 name as the page prints it	SEATS line 28	Slotkin, Elissa
+S27_PS	D-MI	D-MI	party and state (table columns party, state)	SEATS line 28	party=D; state=MI
+S27_USD	5020.00	$5,020	gifts from Anthropic's employees	SEATS line 28 gifts_from_anthropic_employees_usd	5020.00
+S27_GIFT	yes	yes	with a gift	SEATS line 28 with_a_gift	yes
+S27_SIDE	minority	minority	side	SEATS line 28 side	minority
+S27_COUNT	yes	yes	in the count	SEATS line 28 in_the_count	yes
+N_MAJ	14	14	majority seats	SEATS	side
+N_MIN	13	13	minority seats	SEATS	side
+N_ZERO	8	8	members with no gift	SEATS	with_a_gift = no
+N_SEATS	27	27	seat rows on the page	SEATS	rows
+T_KICKER	Senate Armed Services · every member · gifts from Anthropic's employees	template	kicker	WORDING	Gifts from Anthropic's employees
+T_HEADLINE	The {N_MEMBERS} members of Senate Armed Services together received {SUM} from Anthropic's employees, the most of the {N_COMMITTEES} full committees of Congress	template	headline	WORDING; ALLC	the members together received; $1,284,003, the largest of all 42 committees
+T_SUB	Every member as the Senate's page listed them on Dec. 7, 2026, in the page's order, with the gifts each received from people who gave Anthropic as their employer.	template	subtitle	WORDING	as each chamber's page listed them on Dec. 7, 2026; from people who gave Anthropic as their employer
+T_STRIP_SUM	its {N_MEMBERS} members together; first of the {N_COMMITTEES} full committees by dollars	template	strip label	ALLC	rank_by_dollars 1
+T_STRIP_N	{N_GIFT} of {N_MEMBERS}	template	strip number	SUMMARY	with_a_gift; members_counted
+T_STRIP_N_LAB	members with a gift from Anthropic's employees	template	strip label	WORDING	Gifts from Anthropic's employees
+T_STRIP_CH	{CH_GIFT} of {CH_N}	template	strip number	CHAMBERS	Senate as listed
+T_STRIP_CH_LAB	senators with a gift: the Senate's line	template	strip label	WORDING	Senate, as listed on the day: 63 of 100 senators with a gift
+T_PARTY_HEAD	By party, as the study records it	template	label	SUMMARY	by_party_with_a_gift_of_members_and_dollars
+T_PARTY_R	Republicans: {SPLIT_R} with a gift, {SPLIT_R_USD}	template	party line	SUMMARY	R: 11 of 14, $1,013,723.00
+T_PARTY_D	Democrats: {SPLIT_D} with a gift, {SPLIT_D_USD}	template	party line	SUMMARY	D: 7 of 12, $265,280.00
+T_PARTY_I	Independent: {SPLIT_I}, {SPLIT_I_USD} (King, Angus S.; listed on the {S21_SIDE} side)	template	party line	SUMMARY; SEATS line 22 (side; what_must_be_said); PARTIES Senate I; WORDING	"I: 1 of 1, $5,000.00; side minority; fixed words of this figure: ""listed on the minority side"""
+T_SIDE_MAJ	Majority · {N_MAJ} seats	template	side header	SEATS	side = majority
+T_SIDE_MIN	Minority · {N_MIN} seats	template	side header	SEATS	side = minority
+T_ZERO	no gift on file	template	tile label	SEATS	with_a_gift = no
+T_LEG_GIFT	Shaded tile: a gift from Anthropic's employees ({N_GIFT})	template	legend	SUMMARY	with_a_gift
+T_LEG_ZERO	Dashed tile: none on file, $0 ({N_ZERO})	template	legend	SEATS	with_a_gift = no
+T_LEG_BAR	Bars: one scale for every tile; the longest is {LARGEST}. Figures rounded to the dollar.	template	legend	SUMMARY	largest_member_usd
+T_ALLIN	All {N_SEATS} seats the page printed are in the count.	template	note	SEATS	in_the_count = yes on every row
+T_FOOT1	A record of gifts shows who received them, not why.	template	required	WORDING	A record of gifts shows who received them, not why.
+T_FOOT2	A roster shows who sits on a committee.	template	required	WORDING	A roster shows who sits on a committee.
+T_FOOT3	Each member's figure is the study's count for that member, every year it holds ({PCT_2025} of these dollars dated 2025 or later). The company's PAC and lobbyists are not in these figures. A member who sits on several committees is counted on each.	template	foot	WORDING	counted to each member by the study, every year it holds; NOT the company's PAC, not lobbyists; A member who sits on several committees is counted on each.
+T_SOURCE	Counted by script from the filings and the chambers' committee pages. Sources: Federal Election Commission filings as counted in the public gifts study (github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts); senate.gov's committee membership page. Built Dec. 8, 2026.	template	source	WORDING	Counted by script from the filings and the chambers' committee pages.

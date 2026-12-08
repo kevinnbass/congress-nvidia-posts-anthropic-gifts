@@ -1,0 +1,506 @@
+id	kind	value	printed	what	source	source_words
+M01.name	name	Brett Guthrie	Brett Guthrie	name as the page prints it	IF00_house-energy-and-commerce.tsv line 2 (seat 1)	name_as_the_page_prints_it
+M01.ps	party-state	R-KY	R-KY	party and state	IF00_house-energy-and-commerce.tsv line 2 (seat 1)	party; state
+M01.title	title	Chair	Chair	title as printed (empty if none)	IF00_house-energy-and-commerce.tsv line 2 (seat 1)	title_as_printed
+M01.side	side	majority	majority	side of the page	IF00_house-energy-and-commerce.tsv line 2 (seat 1)	side
+M01.count	flag	yes	yes	in the count	IF00_house-energy-and-commerce.tsv line 2 (seat 1)	in_the_count
+M01.usd	amount	147413.22	$147,413	gifts from Anthropic's employees, the study's count for the member	IF00_house-energy-and-commerce.tsv line 2 (seat 1)	gifts_from_anthropic_employees_usd
+M01.gift	flag	yes		with a gift (recomputed: usd > 0)	IF00_house-energy-and-commerce.tsv line 2 (seat 1)	with_a_gift=yes
+M01.what	text			what must be said (seat not in the count)	IF00_house-energy-and-commerce.tsv line 2 (seat 1)	what_must_be_said
+M02.name	name	Robert E. Latta	Robert E. Latta	name as the page prints it	IF00_house-energy-and-commerce.tsv line 3 (seat 2)	name_as_the_page_prints_it
+M02.ps	party-state	R-OH	R-OH	party and state	IF00_house-energy-and-commerce.tsv line 3 (seat 2)	party; state
+M02.title	title			title as printed (empty if none)	IF00_house-energy-and-commerce.tsv line 3 (seat 2)	title_as_printed
+M02.side	side	majority	majority	side of the page	IF00_house-energy-and-commerce.tsv line 3 (seat 2)	side
+M02.count	flag	yes	yes	in the count	IF00_house-energy-and-commerce.tsv line 3 (seat 2)	in_the_count
+M02.usd	amount	0.00	$0	gifts from Anthropic's employees, the study's count for the member	IF00_house-energy-and-commerce.tsv line 3 (seat 2)	gifts_from_anthropic_employees_usd
+M02.gift	flag	no		with a gift (recomputed: usd > 0)	IF00_house-energy-and-commerce.tsv line 3 (seat 2)	with_a_gift=no
+M02.what	text			what must be said (seat not in the count)	IF00_house-energy-and-commerce.tsv line 3 (seat 2)	what_must_be_said
+M03.name	name	H. Morgan Griffith	H. Morgan Griffith	name as the page prints it	IF00_house-energy-and-commerce.tsv line 4 (seat 3)	name_as_the_page_prints_it
+M03.ps	party-state	R-VA	R-VA	party and state	IF00_house-energy-and-commerce.tsv line 4 (seat 3)	party; state
+M03.title	title			title as printed (empty if none)	IF00_house-energy-and-commerce.tsv line 4 (seat 3)	title_as_printed
+M03.side	side	majority	majority	side of the page	IF00_house-energy-and-commerce.tsv line 4 (seat 3)	side
+M03.count	flag	yes	yes	in the count	IF00_house-energy-and-commerce.tsv line 4 (seat 3)	in_the_count
+M03.usd	amount	3500.00	$3,500	gifts from Anthropic's employees, the study's count for the member	IF00_house-energy-and-commerce.tsv line 4 (seat 3)	gifts_from_anthropic_employees_usd
+M03.gift	flag	yes		with a gift (recomputed: usd > 0)	IF00_house-energy-and-commerce.tsv line 4 (seat 3)	with_a_gift=yes
+M03.what	text			what must be said (seat not in the count)	IF00_house-energy-and-commerce.tsv line 4 (seat 3)	what_must_be_said
+M04.name	name	Gus M. Bilirakis	Gus M. Bilirakis	name as the page prints it	IF00_house-energy-and-commerce.tsv line 5 (seat 4)	name_as_the_page_prints_it
+M04.ps	party-state	R-FL	R-FL	party and state	IF00_house-energy-and-commerce.tsv line 5 (seat 4)	party; state
+M04.title	title			title as printed (empty if none)	IF00_house-energy-and-commerce.tsv line 5 (seat 4)	title_as_printed
+M04.side	side	majority	majority	side of the page	IF00_house-energy-and-commerce.tsv line 5 (seat 4)	side
+M04.count	flag	yes	yes	in the count	IF00_house-energy-and-commerce.tsv line 5 (seat 4)	in_the_count
+M04.usd	amount	0.00	$0	gifts from Anthropic's employees, the study's count for the member	IF00_house-energy-and-commerce.tsv line 5 (seat 4)	gifts_from_anthropic_employees_usd
+M04.gift	flag	no		with a gift (recomputed: usd > 0)	IF00_house-energy-and-commerce.tsv line 5 (seat 4)	with_a_gift=no
+M04.what	text			what must be said (seat not in the count)	IF00_house-energy-and-commerce.tsv line 5 (seat 4)	what_must_be_said
+M05.name	name	Richard Hudson	Richard Hudson	name as the page prints it	IF00_house-energy-and-commerce.tsv line 6 (seat 5)	name_as_the_page_prints_it
+M05.ps	party-state	R-NC	R-NC	party and state	IF00_house-energy-and-commerce.tsv line 6 (seat 5)	party; state
+M05.title	title			title as printed (empty if none)	IF00_house-energy-and-commerce.tsv line 6 (seat 5)	title_as_printed
+M05.side	side	majority	majority	side of the page	IF00_house-energy-and-commerce.tsv line 6 (seat 5)	side
+M05.count	flag	yes	yes	in the count	IF00_house-energy-and-commerce.tsv line 6 (seat 5)	in_the_count
+M05.usd	amount	50000.00	$50,000	gifts from Anthropic's employees, the study's count for the member	IF00_house-energy-and-commerce.tsv line 6 (seat 5)	gifts_from_anthropic_employees_usd
+M05.gift	flag	yes		with a gift (recomputed: usd > 0)	IF00_house-energy-and-commerce.tsv line 6 (seat 5)	with_a_gift=yes
+M05.what	text			what must be said (seat not in the count)	IF00_house-energy-and-commerce.tsv line 6 (seat 5)	what_must_be_said
+M06.name	name	"Earl L. ""Buddy"" Carter"	"Earl L. ""Buddy"" Carter"	name as the page prints it	IF00_house-energy-and-commerce.tsv line 7 (seat 6)	name_as_the_page_prints_it
+M06.ps	party-state	R-GA	R-GA	party and state	IF00_house-energy-and-commerce.tsv line 7 (seat 6)	party; state
+M06.title	title			title as printed (empty if none)	IF00_house-energy-and-commerce.tsv line 7 (seat 6)	title_as_printed
+M06.side	side	majority	majority	side of the page	IF00_house-energy-and-commerce.tsv line 7 (seat 6)	side
+M06.count	flag	yes	yes	in the count	IF00_house-energy-and-commerce.tsv line 7 (seat 6)	in_the_count
+M06.usd	amount	0.00	$0	gifts from Anthropic's employees, the study's count for the member	IF00_house-energy-and-commerce.tsv line 7 (seat 6)	gifts_from_anthropic_employees_usd
+M06.gift	flag	no		with a gift (recomputed: usd > 0)	IF00_house-energy-and-commerce.tsv line 7 (seat 6)	with_a_gift=no
+M06.what	text			what must be said (seat not in the count)	IF00_house-energy-and-commerce.tsv line 7 (seat 6)	what_must_be_said
+M07.name	name	Gary J. Palmer	Gary J. Palmer	name as the page prints it	IF00_house-energy-and-commerce.tsv line 8 (seat 7)	name_as_the_page_prints_it
+M07.ps	party-state	R-AL	R-AL	party and state	IF00_house-energy-and-commerce.tsv line 8 (seat 7)	party; state
+M07.title	title			title as printed (empty if none)	IF00_house-energy-and-commerce.tsv line 8 (seat 7)	title_as_printed
+M07.side	side	majority	majority	side of the page	IF00_house-energy-and-commerce.tsv line 8 (seat 7)	side
+M07.count	flag	yes	yes	in the count	IF00_house-energy-and-commerce.tsv line 8 (seat 7)	in_the_count
+M07.usd	amount	0.00	$0	gifts from Anthropic's employees, the study's count for the member	IF00_house-energy-and-commerce.tsv line 8 (seat 7)	gifts_from_anthropic_employees_usd
+M07.gift	flag	no		with a gift (recomputed: usd > 0)	IF00_house-energy-and-commerce.tsv line 8 (seat 7)	with_a_gift=no
+M07.what	text			what must be said (seat not in the count)	IF00_house-energy-and-commerce.tsv line 8 (seat 7)	what_must_be_said
+M08.name	name	Neal P. Dunn	Neal P. Dunn	name as the page prints it	IF00_house-energy-and-commerce.tsv line 9 (seat 8)	name_as_the_page_prints_it
+M08.ps	party-state	R-FL	R-FL	party and state	IF00_house-energy-and-commerce.tsv line 9 (seat 8)	party; state
+M08.title	title	Vice Chair	Vice Chair	title as printed (empty if none)	IF00_house-energy-and-commerce.tsv line 9 (seat 8)	title_as_printed
+M08.side	side	majority	majority	side of the page	IF00_house-energy-and-commerce.tsv line 9 (seat 8)	side
+M08.count	flag	yes	yes	in the count	IF00_house-energy-and-commerce.tsv line 9 (seat 8)	in_the_count
+M08.usd	amount	0.00	$0	gifts from Anthropic's employees, the study's count for the member	IF00_house-energy-and-commerce.tsv line 9 (seat 8)	gifts_from_anthropic_employees_usd
+M08.gift	flag	no		with a gift (recomputed: usd > 0)	IF00_house-energy-and-commerce.tsv line 9 (seat 8)	with_a_gift=no
+M08.what	text			what must be said (seat not in the count)	IF00_house-energy-and-commerce.tsv line 9 (seat 8)	what_must_be_said
+M09.name	name	Dan Crenshaw	Dan Crenshaw	name as the page prints it	IF00_house-energy-and-commerce.tsv line 10 (seat 9)	name_as_the_page_prints_it
+M09.ps	party-state	R-TX	R-TX	party and state	IF00_house-energy-and-commerce.tsv line 10 (seat 9)	party; state
+M09.title	title			title as printed (empty if none)	IF00_house-energy-and-commerce.tsv line 10 (seat 9)	title_as_printed
+M09.side	side	majority	majority	side of the page	IF00_house-energy-and-commerce.tsv line 10 (seat 9)	side
+M09.count	flag	yes	yes	in the count	IF00_house-energy-and-commerce.tsv line 10 (seat 9)	in_the_count
+M09.usd	amount	3500.00	$3,500	gifts from Anthropic's employees, the study's count for the member	IF00_house-energy-and-commerce.tsv line 10 (seat 9)	gifts_from_anthropic_employees_usd
+M09.gift	flag	yes		with a gift (recomputed: usd > 0)	IF00_house-energy-and-commerce.tsv line 10 (seat 9)	with_a_gift=yes
+M09.what	text			what must be said (seat not in the count)	IF00_house-energy-and-commerce.tsv line 10 (seat 9)	what_must_be_said
+M10.name	name	John Joyce	John Joyce	name as the page prints it	IF00_house-energy-and-commerce.tsv line 11 (seat 10)	name_as_the_page_prints_it
+M10.ps	party-state	R-PA	R-PA	party and state	IF00_house-energy-and-commerce.tsv line 11 (seat 10)	party; state
+M10.title	title			title as printed (empty if none)	IF00_house-energy-and-commerce.tsv line 11 (seat 10)	title_as_printed
+M10.side	side	majority	majority	side of the page	IF00_house-energy-and-commerce.tsv line 11 (seat 10)	side
+M10.count	flag	yes	yes	in the count	IF00_house-energy-and-commerce.tsv line 11 (seat 10)	in_the_count
+M10.usd	amount	0.00	$0	gifts from Anthropic's employees, the study's count for the member	IF00_house-energy-and-commerce.tsv line 11 (seat 10)	gifts_from_anthropic_employees_usd
+M10.gift	flag	no		with a gift (recomputed: usd > 0)	IF00_house-energy-and-commerce.tsv line 11 (seat 10)	with_a_gift=no
+M10.what	text			what must be said (seat not in the count)	IF00_house-energy-and-commerce.tsv line 11 (seat 10)	what_must_be_said
+M11.name	name	Randy K. Weber, Sr.	Randy K. Weber, Sr.	name as the page prints it	IF00_house-energy-and-commerce.tsv line 12 (seat 11)	name_as_the_page_prints_it
+M11.ps	party-state	R-TX	R-TX	party and state	IF00_house-energy-and-commerce.tsv line 12 (seat 11)	party; state
+M11.title	title			title as printed (empty if none)	IF00_house-energy-and-commerce.tsv line 12 (seat 11)	title_as_printed
+M11.side	side	majority	majority	side of the page	IF00_house-energy-and-commerce.tsv line 12 (seat 11)	side
+M11.count	flag	yes	yes	in the count	IF00_house-energy-and-commerce.tsv line 12 (seat 11)	in_the_count
+M11.usd	amount	0.00	$0	gifts from Anthropic's employees, the study's count for the member	IF00_house-energy-and-commerce.tsv line 12 (seat 11)	gifts_from_anthropic_employees_usd
+M11.gift	flag	no		with a gift (recomputed: usd > 0)	IF00_house-energy-and-commerce.tsv line 12 (seat 11)	with_a_gift=no
+M11.what	text			what must be said (seat not in the count)	IF00_house-energy-and-commerce.tsv line 12 (seat 11)	what_must_be_said
+M12.name	name	Rick W. Allen	Rick W. Allen	name as the page prints it	IF00_house-energy-and-commerce.tsv line 13 (seat 12)	name_as_the_page_prints_it
+M12.ps	party-state	R-GA	R-GA	party and state	IF00_house-energy-and-commerce.tsv line 13 (seat 12)	party; state
+M12.title	title			title as printed (empty if none)	IF00_house-energy-and-commerce.tsv line 13 (seat 12)	title_as_printed
+M12.side	side	majority	majority	side of the page	IF00_house-energy-and-commerce.tsv line 13 (seat 12)	side
+M12.count	flag	yes	yes	in the count	IF00_house-energy-and-commerce.tsv line 13 (seat 12)	in_the_count
+M12.usd	amount	0.00	$0	gifts from Anthropic's employees, the study's count for the member	IF00_house-energy-and-commerce.tsv line 13 (seat 12)	gifts_from_anthropic_employees_usd
+M12.gift	flag	no		with a gift (recomputed: usd > 0)	IF00_house-energy-and-commerce.tsv line 13 (seat 12)	with_a_gift=no
+M12.what	text			what must be said (seat not in the count)	IF00_house-energy-and-commerce.tsv line 13 (seat 12)	what_must_be_said
+M13.name	name	Troy Balderson	Troy Balderson	name as the page prints it	IF00_house-energy-and-commerce.tsv line 14 (seat 13)	name_as_the_page_prints_it
+M13.ps	party-state	R-OH	R-OH	party and state	IF00_house-energy-and-commerce.tsv line 14 (seat 13)	party; state
+M13.title	title			title as printed (empty if none)	IF00_house-energy-and-commerce.tsv line 14 (seat 13)	title_as_printed
+M13.side	side	majority	majority	side of the page	IF00_house-energy-and-commerce.tsv line 14 (seat 13)	side
+M13.count	flag	yes	yes	in the count	IF00_house-energy-and-commerce.tsv line 14 (seat 13)	in_the_count
+M13.usd	amount	30000.00	$30,000	gifts from Anthropic's employees, the study's count for the member	IF00_house-energy-and-commerce.tsv line 14 (seat 13)	gifts_from_anthropic_employees_usd
+M13.gift	flag	yes		with a gift (recomputed: usd > 0)	IF00_house-energy-and-commerce.tsv line 14 (seat 13)	with_a_gift=yes
+M13.what	text			what must be said (seat not in the count)	IF00_house-energy-and-commerce.tsv line 14 (seat 13)	what_must_be_said
+M14.name	name	Russ Fulcher	Russ Fulcher	name as the page prints it	IF00_house-energy-and-commerce.tsv line 15 (seat 14)	name_as_the_page_prints_it
+M14.ps	party-state	R-ID	R-ID	party and state	IF00_house-energy-and-commerce.tsv line 15 (seat 14)	party; state
+M14.title	title			title as printed (empty if none)	IF00_house-energy-and-commerce.tsv line 15 (seat 14)	title_as_printed
+M14.side	side	majority	majority	side of the page	IF00_house-energy-and-commerce.tsv line 15 (seat 14)	side
+M14.count	flag	yes	yes	in the count	IF00_house-energy-and-commerce.tsv line 15 (seat 14)	in_the_count
+M14.usd	amount	0.00	$0	gifts from Anthropic's employees, the study's count for the member	IF00_house-energy-and-commerce.tsv line 15 (seat 14)	gifts_from_anthropic_employees_usd
+M14.gift	flag	no		with a gift (recomputed: usd > 0)	IF00_house-energy-and-commerce.tsv line 15 (seat 14)	with_a_gift=no
+M14.what	text			what must be said (seat not in the count)	IF00_house-energy-and-commerce.tsv line 15 (seat 14)	what_must_be_said
+M15.name	name	August Pfluger	August Pfluger	name as the page prints it	IF00_house-energy-and-commerce.tsv line 16 (seat 15)	name_as_the_page_prints_it
+M15.ps	party-state	R-TX	R-TX	party and state	IF00_house-energy-and-commerce.tsv line 16 (seat 15)	party; state
+M15.title	title			title as printed (empty if none)	IF00_house-energy-and-commerce.tsv line 16 (seat 15)	title_as_printed
+M15.side	side	majority	majority	side of the page	IF00_house-energy-and-commerce.tsv line 16 (seat 15)	side
+M15.count	flag	yes	yes	in the count	IF00_house-energy-and-commerce.tsv line 16 (seat 15)	in_the_count
+M15.usd	amount	5000.00	$5,000	gifts from Anthropic's employees, the study's count for the member	IF00_house-energy-and-commerce.tsv line 16 (seat 15)	gifts_from_anthropic_employees_usd
+M15.gift	flag	yes		with a gift (recomputed: usd > 0)	IF00_house-energy-and-commerce.tsv line 16 (seat 15)	with_a_gift=yes
+M15.what	text			what must be said (seat not in the count)	IF00_house-energy-and-commerce.tsv line 16 (seat 15)	what_must_be_said
+M16.name	name	Diana Harshbarger	Diana Harshbarger	name as the page prints it	IF00_house-energy-and-commerce.tsv line 17 (seat 16)	name_as_the_page_prints_it
+M16.ps	party-state	R-TN	R-TN	party and state	IF00_house-energy-and-commerce.tsv line 17 (seat 16)	party; state
+M16.title	title			title as printed (empty if none)	IF00_house-energy-and-commerce.tsv line 17 (seat 16)	title_as_printed
+M16.side	side	majority	majority	side of the page	IF00_house-energy-and-commerce.tsv line 17 (seat 16)	side
+M16.count	flag	yes	yes	in the count	IF00_house-energy-and-commerce.tsv line 17 (seat 16)	in_the_count
+M16.usd	amount	0.00	$0	gifts from Anthropic's employees, the study's count for the member	IF00_house-energy-and-commerce.tsv line 17 (seat 16)	gifts_from_anthropic_employees_usd
+M16.gift	flag	no		with a gift (recomputed: usd > 0)	IF00_house-energy-and-commerce.tsv line 17 (seat 16)	with_a_gift=no
+M16.what	text			what must be said (seat not in the count)	IF00_house-energy-and-commerce.tsv line 17 (seat 16)	what_must_be_said
+M17.name	name	Mariannette Miller-Meeks	Mariannette Miller-Meeks	name as the page prints it	IF00_house-energy-and-commerce.tsv line 18 (seat 17)	name_as_the_page_prints_it
+M17.ps	party-state	R-IA	R-IA	party and state	IF00_house-energy-and-commerce.tsv line 18 (seat 17)	party; state
+M17.title	title			title as printed (empty if none)	IF00_house-energy-and-commerce.tsv line 18 (seat 17)	title_as_printed
+M17.side	side	majority	majority	side of the page	IF00_house-energy-and-commerce.tsv line 18 (seat 17)	side
+M17.count	flag	yes	yes	in the count	IF00_house-energy-and-commerce.tsv line 18 (seat 17)	in_the_count
+M17.usd	amount	11000.00	$11,000	gifts from Anthropic's employees, the study's count for the member	IF00_house-energy-and-commerce.tsv line 18 (seat 17)	gifts_from_anthropic_employees_usd
+M17.gift	flag	yes		with a gift (recomputed: usd > 0)	IF00_house-energy-and-commerce.tsv line 18 (seat 17)	with_a_gift=yes
+M17.what	text			what must be said (seat not in the count)	IF00_house-energy-and-commerce.tsv line 18 (seat 17)	what_must_be_said
+M18.name	name	Kat Cammack	Kat Cammack	name as the page prints it	IF00_house-energy-and-commerce.tsv line 19 (seat 18)	name_as_the_page_prints_it
+M18.ps	party-state	R-FL	R-FL	party and state	IF00_house-energy-and-commerce.tsv line 19 (seat 18)	party; state
+M18.title	title			title as printed (empty if none)	IF00_house-energy-and-commerce.tsv line 19 (seat 18)	title_as_printed
+M18.side	side	majority	majority	side of the page	IF00_house-energy-and-commerce.tsv line 19 (seat 18)	side
+M18.count	flag	yes	yes	in the count	IF00_house-energy-and-commerce.tsv line 19 (seat 18)	in_the_count
+M18.usd	amount	0.00	$0	gifts from Anthropic's employees, the study's count for the member	IF00_house-energy-and-commerce.tsv line 19 (seat 18)	gifts_from_anthropic_employees_usd
+M18.gift	flag	no		with a gift (recomputed: usd > 0)	IF00_house-energy-and-commerce.tsv line 19 (seat 18)	with_a_gift=no
+M18.what	text			what must be said (seat not in the count)	IF00_house-energy-and-commerce.tsv line 19 (seat 18)	what_must_be_said
+M19.name	name	Jay Obernolte	Jay Obernolte	name as the page prints it	IF00_house-energy-and-commerce.tsv line 20 (seat 19)	name_as_the_page_prints_it
+M19.ps	party-state	R-CA	R-CA	party and state	IF00_house-energy-and-commerce.tsv line 20 (seat 19)	party; state
+M19.title	title			title as printed (empty if none)	IF00_house-energy-and-commerce.tsv line 20 (seat 19)	title_as_printed
+M19.side	side	majority	majority	side of the page	IF00_house-energy-and-commerce.tsv line 20 (seat 19)	side
+M19.count	flag	yes	yes	in the count	IF00_house-energy-and-commerce.tsv line 20 (seat 19)	in_the_count
+M19.usd	amount	102257.18	$102,257	gifts from Anthropic's employees, the study's count for the member	IF00_house-energy-and-commerce.tsv line 20 (seat 19)	gifts_from_anthropic_employees_usd
+M19.gift	flag	yes		with a gift (recomputed: usd > 0)	IF00_house-energy-and-commerce.tsv line 20 (seat 19)	with_a_gift=yes
+M19.what	text			what must be said (seat not in the count)	IF00_house-energy-and-commerce.tsv line 20 (seat 19)	what_must_be_said
+M20.name	name	John James	John James	name as the page prints it	IF00_house-energy-and-commerce.tsv line 21 (seat 20)	name_as_the_page_prints_it
+M20.ps	party-state	R-MI	R-MI	party and state	IF00_house-energy-and-commerce.tsv line 21 (seat 20)	party; state
+M20.title	title			title as printed (empty if none)	IF00_house-energy-and-commerce.tsv line 21 (seat 20)	title_as_printed
+M20.side	side	majority	majority	side of the page	IF00_house-energy-and-commerce.tsv line 21 (seat 20)	side
+M20.count	flag	yes	yes	in the count	IF00_house-energy-and-commerce.tsv line 21 (seat 20)	in_the_count
+M20.usd	amount	0.00	$0	gifts from Anthropic's employees, the study's count for the member	IF00_house-energy-and-commerce.tsv line 21 (seat 20)	gifts_from_anthropic_employees_usd
+M20.gift	flag	no		with a gift (recomputed: usd > 0)	IF00_house-energy-and-commerce.tsv line 21 (seat 20)	with_a_gift=no
+M20.what	text			what must be said (seat not in the count)	IF00_house-energy-and-commerce.tsv line 21 (seat 20)	what_must_be_said
+M21.name	name	Cliff Bentz	Cliff Bentz	name as the page prints it	IF00_house-energy-and-commerce.tsv line 22 (seat 21)	name_as_the_page_prints_it
+M21.ps	party-state	R-OR	R-OR	party and state	IF00_house-energy-and-commerce.tsv line 22 (seat 21)	party; state
+M21.title	title			title as printed (empty if none)	IF00_house-energy-and-commerce.tsv line 22 (seat 21)	title_as_printed
+M21.side	side	majority	majority	side of the page	IF00_house-energy-and-commerce.tsv line 22 (seat 21)	side
+M21.count	flag	yes	yes	in the count	IF00_house-energy-and-commerce.tsv line 22 (seat 21)	in_the_count
+M21.usd	amount	0.00	$0	gifts from Anthropic's employees, the study's count for the member	IF00_house-energy-and-commerce.tsv line 22 (seat 21)	gifts_from_anthropic_employees_usd
+M21.gift	flag	no		with a gift (recomputed: usd > 0)	IF00_house-energy-and-commerce.tsv line 22 (seat 21)	with_a_gift=no
+M21.what	text			what must be said (seat not in the count)	IF00_house-energy-and-commerce.tsv line 22 (seat 21)	what_must_be_said
+M22.name	name	Erin Houchin	Erin Houchin	name as the page prints it	IF00_house-energy-and-commerce.tsv line 23 (seat 22)	name_as_the_page_prints_it
+M22.ps	party-state	R-IN	R-IN	party and state	IF00_house-energy-and-commerce.tsv line 23 (seat 22)	party; state
+M22.title	title			title as printed (empty if none)	IF00_house-energy-and-commerce.tsv line 23 (seat 22)	title_as_printed
+M22.side	side	majority	majority	side of the page	IF00_house-energy-and-commerce.tsv line 23 (seat 22)	side
+M22.count	flag	yes	yes	in the count	IF00_house-energy-and-commerce.tsv line 23 (seat 22)	in_the_count
+M22.usd	amount	18400.00	$18,400	gifts from Anthropic's employees, the study's count for the member	IF00_house-energy-and-commerce.tsv line 23 (seat 22)	gifts_from_anthropic_employees_usd
+M22.gift	flag	yes		with a gift (recomputed: usd > 0)	IF00_house-energy-and-commerce.tsv line 23 (seat 22)	with_a_gift=yes
+M22.what	text			what must be said (seat not in the count)	IF00_house-energy-and-commerce.tsv line 23 (seat 22)	what_must_be_said
+M23.name	name	Russell Fry	Russell Fry	name as the page prints it	IF00_house-energy-and-commerce.tsv line 24 (seat 23)	name_as_the_page_prints_it
+M23.ps	party-state	R-SC	R-SC	party and state	IF00_house-energy-and-commerce.tsv line 24 (seat 23)	party; state
+M23.title	title			title as printed (empty if none)	IF00_house-energy-and-commerce.tsv line 24 (seat 23)	title_as_printed
+M23.side	side	majority	majority	side of the page	IF00_house-energy-and-commerce.tsv line 24 (seat 23)	side
+M23.count	flag	yes	yes	in the count	IF00_house-energy-and-commerce.tsv line 24 (seat 23)	in_the_count
+M23.usd	amount	35000.00	$35,000	gifts from Anthropic's employees, the study's count for the member	IF00_house-energy-and-commerce.tsv line 24 (seat 23)	gifts_from_anthropic_employees_usd
+M23.gift	flag	yes		with a gift (recomputed: usd > 0)	IF00_house-energy-and-commerce.tsv line 24 (seat 23)	with_a_gift=yes
+M23.what	text			what must be said (seat not in the count)	IF00_house-energy-and-commerce.tsv line 24 (seat 23)	what_must_be_said
+M24.name	name	Laurel M. Lee	Laurel M. Lee	name as the page prints it	IF00_house-energy-and-commerce.tsv line 25 (seat 24)	name_as_the_page_prints_it
+M24.ps	party-state	R-FL	R-FL	party and state	IF00_house-energy-and-commerce.tsv line 25 (seat 24)	party; state
+M24.title	title			title as printed (empty if none)	IF00_house-energy-and-commerce.tsv line 25 (seat 24)	title_as_printed
+M24.side	side	majority	majority	side of the page	IF00_house-energy-and-commerce.tsv line 25 (seat 24)	side
+M24.count	flag	yes	yes	in the count	IF00_house-energy-and-commerce.tsv line 25 (seat 24)	in_the_count
+M24.usd	amount	47000.00	$47,000	gifts from Anthropic's employees, the study's count for the member	IF00_house-energy-and-commerce.tsv line 25 (seat 24)	gifts_from_anthropic_employees_usd
+M24.gift	flag	yes		with a gift (recomputed: usd > 0)	IF00_house-energy-and-commerce.tsv line 25 (seat 24)	with_a_gift=yes
+M24.what	text			what must be said (seat not in the count)	IF00_house-energy-and-commerce.tsv line 25 (seat 24)	what_must_be_said
+M25.name	name	Nicholas A. Langworthy	Nicholas A. Langworthy	name as the page prints it	IF00_house-energy-and-commerce.tsv line 26 (seat 25)	name_as_the_page_prints_it
+M25.ps	party-state	R-NY	R-NY	party and state	IF00_house-energy-and-commerce.tsv line 26 (seat 25)	party; state
+M25.title	title			title as printed (empty if none)	IF00_house-energy-and-commerce.tsv line 26 (seat 25)	title_as_printed
+M25.side	side	majority	majority	side of the page	IF00_house-energy-and-commerce.tsv line 26 (seat 25)	side
+M25.count	flag	yes	yes	in the count	IF00_house-energy-and-commerce.tsv line 26 (seat 25)	in_the_count
+M25.usd	amount	0.00	$0	gifts from Anthropic's employees, the study's count for the member	IF00_house-energy-and-commerce.tsv line 26 (seat 25)	gifts_from_anthropic_employees_usd
+M25.gift	flag	no		with a gift (recomputed: usd > 0)	IF00_house-energy-and-commerce.tsv line 26 (seat 25)	with_a_gift=no
+M25.what	text			what must be said (seat not in the count)	IF00_house-energy-and-commerce.tsv line 26 (seat 25)	what_must_be_said
+M26.name	name	Thomas H. Kean, Jr.	Thomas H. Kean, Jr.	name as the page prints it	IF00_house-energy-and-commerce.tsv line 27 (seat 26)	name_as_the_page_prints_it
+M26.ps	party-state	R-NJ	R-NJ	party and state	IF00_house-energy-and-commerce.tsv line 27 (seat 26)	party; state
+M26.title	title			title as printed (empty if none)	IF00_house-energy-and-commerce.tsv line 27 (seat 26)	title_as_printed
+M26.side	side	majority	majority	side of the page	IF00_house-energy-and-commerce.tsv line 27 (seat 26)	side
+M26.count	flag	yes	yes	in the count	IF00_house-energy-and-commerce.tsv line 27 (seat 26)	in_the_count
+M26.usd	amount	1857.15	$1,857	gifts from Anthropic's employees, the study's count for the member	IF00_house-energy-and-commerce.tsv line 27 (seat 26)	gifts_from_anthropic_employees_usd
+M26.gift	flag	yes		with a gift (recomputed: usd > 0)	IF00_house-energy-and-commerce.tsv line 27 (seat 26)	with_a_gift=yes
+M26.what	text			what must be said (seat not in the count)	IF00_house-energy-and-commerce.tsv line 27 (seat 26)	what_must_be_said
+M27.name	name	Michael A. Rulli	Michael A. Rulli	name as the page prints it	IF00_house-energy-and-commerce.tsv line 28 (seat 27)	name_as_the_page_prints_it
+M27.ps	party-state	R-OH	R-OH	party and state	IF00_house-energy-and-commerce.tsv line 28 (seat 27)	party; state
+M27.title	title			title as printed (empty if none)	IF00_house-energy-and-commerce.tsv line 28 (seat 27)	title_as_printed
+M27.side	side	majority	majority	side of the page	IF00_house-energy-and-commerce.tsv line 28 (seat 27)	side
+M27.count	flag	yes	yes	in the count	IF00_house-energy-and-commerce.tsv line 28 (seat 27)	in_the_count
+M27.usd	amount	0.00	$0	gifts from Anthropic's employees, the study's count for the member	IF00_house-energy-and-commerce.tsv line 28 (seat 27)	gifts_from_anthropic_employees_usd
+M27.gift	flag	no		with a gift (recomputed: usd > 0)	IF00_house-energy-and-commerce.tsv line 28 (seat 27)	with_a_gift=no
+M27.what	text			what must be said (seat not in the count)	IF00_house-energy-and-commerce.tsv line 28 (seat 27)	what_must_be_said
+M28.name	name	Gabe Evans	Gabe Evans	name as the page prints it	IF00_house-energy-and-commerce.tsv line 29 (seat 28)	name_as_the_page_prints_it
+M28.ps	party-state	R-CO	R-CO	party and state	IF00_house-energy-and-commerce.tsv line 29 (seat 28)	party; state
+M28.title	title			title as printed (empty if none)	IF00_house-energy-and-commerce.tsv line 29 (seat 28)	title_as_printed
+M28.side	side	majority	majority	side of the page	IF00_house-energy-and-commerce.tsv line 29 (seat 28)	side
+M28.count	flag	yes	yes	in the count	IF00_house-energy-and-commerce.tsv line 29 (seat 28)	in_the_count
+M28.usd	amount	0.00	$0	gifts from Anthropic's employees, the study's count for the member	IF00_house-energy-and-commerce.tsv line 29 (seat 28)	gifts_from_anthropic_employees_usd
+M28.gift	flag	no		with a gift (recomputed: usd > 0)	IF00_house-energy-and-commerce.tsv line 29 (seat 28)	with_a_gift=no
+M28.what	text			what must be said (seat not in the count)	IF00_house-energy-and-commerce.tsv line 29 (seat 28)	what_must_be_said
+M29.name	name	Craig A. Goldman	Craig A. Goldman	name as the page prints it	IF00_house-energy-and-commerce.tsv line 30 (seat 29)	name_as_the_page_prints_it
+M29.ps	party-state	R-TX	R-TX	party and state	IF00_house-energy-and-commerce.tsv line 30 (seat 29)	party; state
+M29.title	title			title as printed (empty if none)	IF00_house-energy-and-commerce.tsv line 30 (seat 29)	title_as_printed
+M29.side	side	majority	majority	side of the page	IF00_house-energy-and-commerce.tsv line 30 (seat 29)	side
+M29.count	flag	yes	yes	in the count	IF00_house-energy-and-commerce.tsv line 30 (seat 29)	in_the_count
+M29.usd	amount	0.00	$0	gifts from Anthropic's employees, the study's count for the member	IF00_house-energy-and-commerce.tsv line 30 (seat 29)	gifts_from_anthropic_employees_usd
+M29.gift	flag	no		with a gift (recomputed: usd > 0)	IF00_house-energy-and-commerce.tsv line 30 (seat 29)	with_a_gift=no
+M29.what	text			what must be said (seat not in the count)	IF00_house-energy-and-commerce.tsv line 30 (seat 29)	what_must_be_said
+M30.name	name	Julie Fedorchak	Julie Fedorchak	name as the page prints it	IF00_house-energy-and-commerce.tsv line 31 (seat 30)	name_as_the_page_prints_it
+M30.ps	party-state	R-ND	R-ND	party and state	IF00_house-energy-and-commerce.tsv line 31 (seat 30)	party; state
+M30.title	title			title as printed (empty if none)	IF00_house-energy-and-commerce.tsv line 31 (seat 30)	title_as_printed
+M30.side	side	majority	majority	side of the page	IF00_house-energy-and-commerce.tsv line 31 (seat 30)	side
+M30.count	flag	yes	yes	in the count	IF00_house-energy-and-commerce.tsv line 31 (seat 30)	in_the_count
+M30.usd	amount	0.00	$0	gifts from Anthropic's employees, the study's count for the member	IF00_house-energy-and-commerce.tsv line 31 (seat 30)	gifts_from_anthropic_employees_usd
+M30.gift	flag	no		with a gift (recomputed: usd > 0)	IF00_house-energy-and-commerce.tsv line 31 (seat 30)	with_a_gift=no
+M30.what	text			what must be said (seat not in the count)	IF00_house-energy-and-commerce.tsv line 31 (seat 30)	what_must_be_said
+M31.name	name	Frank Pallone, Jr.	Frank Pallone, Jr.	name as the page prints it	IF00_house-energy-and-commerce.tsv line 32 (seat 31)	name_as_the_page_prints_it
+M31.ps	party-state	D-NJ	D-NJ	party and state	IF00_house-energy-and-commerce.tsv line 32 (seat 31)	party; state
+M31.title	title			title as printed (empty if none)	IF00_house-energy-and-commerce.tsv line 32 (seat 31)	title_as_printed
+M31.side	side	minority	minority	side of the page	IF00_house-energy-and-commerce.tsv line 32 (seat 31)	side
+M31.count	flag	yes	yes	in the count	IF00_house-energy-and-commerce.tsv line 32 (seat 31)	in_the_count
+M31.usd	amount	68300.00	$68,300	gifts from Anthropic's employees, the study's count for the member	IF00_house-energy-and-commerce.tsv line 32 (seat 31)	gifts_from_anthropic_employees_usd
+M31.gift	flag	yes		with a gift (recomputed: usd > 0)	IF00_house-energy-and-commerce.tsv line 32 (seat 31)	with_a_gift=yes
+M31.what	text			what must be said (seat not in the count)	IF00_house-energy-and-commerce.tsv line 32 (seat 31)	what_must_be_said
+M32.name	name	Diana DeGette	Diana DeGette	name as the page prints it	IF00_house-energy-and-commerce.tsv line 33 (seat 32)	name_as_the_page_prints_it
+M32.ps	party-state	D-CO	D-CO	party and state	IF00_house-energy-and-commerce.tsv line 33 (seat 32)	party; state
+M32.title	title			title as printed (empty if none)	IF00_house-energy-and-commerce.tsv line 33 (seat 32)	title_as_printed
+M32.side	side	minority	minority	side of the page	IF00_house-energy-and-commerce.tsv line 33 (seat 32)	side
+M32.count	flag	yes	yes	in the count	IF00_house-energy-and-commerce.tsv line 33 (seat 32)	in_the_count
+M32.usd	amount	12000.00	$12,000	gifts from Anthropic's employees, the study's count for the member	IF00_house-energy-and-commerce.tsv line 33 (seat 32)	gifts_from_anthropic_employees_usd
+M32.gift	flag	yes		with a gift (recomputed: usd > 0)	IF00_house-energy-and-commerce.tsv line 33 (seat 32)	with_a_gift=yes
+M32.what	text			what must be said (seat not in the count)	IF00_house-energy-and-commerce.tsv line 33 (seat 32)	what_must_be_said
+M33.name	name	Janice D. Schakowsky	Janice D. Schakowsky	name as the page prints it	IF00_house-energy-and-commerce.tsv line 34 (seat 33)	name_as_the_page_prints_it
+M33.ps	party-state	D-IL	D-IL	party and state	IF00_house-energy-and-commerce.tsv line 34 (seat 33)	party; state
+M33.title	title			title as printed (empty if none)	IF00_house-energy-and-commerce.tsv line 34 (seat 33)	title_as_printed
+M33.side	side	minority	minority	side of the page	IF00_house-energy-and-commerce.tsv line 34 (seat 33)	side
+M33.count	flag	yes	yes	in the count	IF00_house-energy-and-commerce.tsv line 34 (seat 33)	in_the_count
+M33.usd	amount	0.00	$0	gifts from Anthropic's employees, the study's count for the member	IF00_house-energy-and-commerce.tsv line 34 (seat 33)	gifts_from_anthropic_employees_usd
+M33.gift	flag	no		with a gift (recomputed: usd > 0)	IF00_house-energy-and-commerce.tsv line 34 (seat 33)	with_a_gift=no
+M33.what	text			what must be said (seat not in the count)	IF00_house-energy-and-commerce.tsv line 34 (seat 33)	what_must_be_said
+M34.name	name	Doris O. Matsui	Doris O. Matsui	name as the page prints it	IF00_house-energy-and-commerce.tsv line 35 (seat 34)	name_as_the_page_prints_it
+M34.ps	party-state	D-CA	D-CA	party and state	IF00_house-energy-and-commerce.tsv line 35 (seat 34)	party; state
+M34.title	title			title as printed (empty if none)	IF00_house-energy-and-commerce.tsv line 35 (seat 34)	title_as_printed
+M34.side	side	minority	minority	side of the page	IF00_house-energy-and-commerce.tsv line 35 (seat 34)	side
+M34.count	flag	yes	yes	in the count	IF00_house-energy-and-commerce.tsv line 35 (seat 34)	in_the_count
+M34.usd	amount	62000.00	$62,000	gifts from Anthropic's employees, the study's count for the member	IF00_house-energy-and-commerce.tsv line 35 (seat 34)	gifts_from_anthropic_employees_usd
+M34.gift	flag	yes		with a gift (recomputed: usd > 0)	IF00_house-energy-and-commerce.tsv line 35 (seat 34)	with_a_gift=yes
+M34.what	text			what must be said (seat not in the count)	IF00_house-energy-and-commerce.tsv line 35 (seat 34)	what_must_be_said
+M35.name	name	Kathy Castor	Kathy Castor	name as the page prints it	IF00_house-energy-and-commerce.tsv line 36 (seat 35)	name_as_the_page_prints_it
+M35.ps	party-state	D-FL	D-FL	party and state	IF00_house-energy-and-commerce.tsv line 36 (seat 35)	party; state
+M35.title	title			title as printed (empty if none)	IF00_house-energy-and-commerce.tsv line 36 (seat 35)	title_as_printed
+M35.side	side	minority	minority	side of the page	IF00_house-energy-and-commerce.tsv line 36 (seat 35)	side
+M35.count	flag	yes	yes	in the count	IF00_house-energy-and-commerce.tsv line 36 (seat 35)	in_the_count
+M35.usd	amount	15111.11	$15,111	gifts from Anthropic's employees, the study's count for the member	IF00_house-energy-and-commerce.tsv line 36 (seat 35)	gifts_from_anthropic_employees_usd
+M35.gift	flag	yes		with a gift (recomputed: usd > 0)	IF00_house-energy-and-commerce.tsv line 36 (seat 35)	with_a_gift=yes
+M35.what	text			what must be said (seat not in the count)	IF00_house-energy-and-commerce.tsv line 36 (seat 35)	what_must_be_said
+M36.name	name	Paul Tonko	Paul Tonko	name as the page prints it	IF00_house-energy-and-commerce.tsv line 37 (seat 36)	name_as_the_page_prints_it
+M36.ps	party-state	D-NY	D-NY	party and state	IF00_house-energy-and-commerce.tsv line 37 (seat 36)	party; state
+M36.title	title			title as printed (empty if none)	IF00_house-energy-and-commerce.tsv line 37 (seat 36)	title_as_printed
+M36.side	side	minority	minority	side of the page	IF00_house-energy-and-commerce.tsv line 37 (seat 36)	side
+M36.count	flag	yes	yes	in the count	IF00_house-energy-and-commerce.tsv line 37 (seat 36)	in_the_count
+M36.usd	amount	5000.00	$5,000	gifts from Anthropic's employees, the study's count for the member	IF00_house-energy-and-commerce.tsv line 37 (seat 36)	gifts_from_anthropic_employees_usd
+M36.gift	flag	yes		with a gift (recomputed: usd > 0)	IF00_house-energy-and-commerce.tsv line 37 (seat 36)	with_a_gift=yes
+M36.what	text			what must be said (seat not in the count)	IF00_house-energy-and-commerce.tsv line 37 (seat 36)	what_must_be_said
+M37.name	name	Yvette D. Clarke	Yvette D. Clarke	name as the page prints it	IF00_house-energy-and-commerce.tsv line 38 (seat 37)	name_as_the_page_prints_it
+M37.ps	party-state	D-NY	D-NY	party and state	IF00_house-energy-and-commerce.tsv line 38 (seat 37)	party; state
+M37.title	title			title as printed (empty if none)	IF00_house-energy-and-commerce.tsv line 38 (seat 37)	title_as_printed
+M37.side	side	minority	minority	side of the page	IF00_house-energy-and-commerce.tsv line 38 (seat 37)	side
+M37.count	flag	yes	yes	in the count	IF00_house-energy-and-commerce.tsv line 38 (seat 37)	in_the_count
+M37.usd	amount	14000.00	$14,000	gifts from Anthropic's employees, the study's count for the member	IF00_house-energy-and-commerce.tsv line 38 (seat 37)	gifts_from_anthropic_employees_usd
+M37.gift	flag	yes		with a gift (recomputed: usd > 0)	IF00_house-energy-and-commerce.tsv line 38 (seat 37)	with_a_gift=yes
+M37.what	text			what must be said (seat not in the count)	IF00_house-energy-and-commerce.tsv line 38 (seat 37)	what_must_be_said
+M38.name	name	Raul Ruiz	Raul Ruiz	name as the page prints it	IF00_house-energy-and-commerce.tsv line 39 (seat 38)	name_as_the_page_prints_it
+M38.ps	party-state	D-CA	D-CA	party and state	IF00_house-energy-and-commerce.tsv line 39 (seat 38)	party; state
+M38.title	title			title as printed (empty if none)	IF00_house-energy-and-commerce.tsv line 39 (seat 38)	title_as_printed
+M38.side	side	minority	minority	side of the page	IF00_house-energy-and-commerce.tsv line 39 (seat 38)	side
+M38.count	flag	yes	yes	in the count	IF00_house-energy-and-commerce.tsv line 39 (seat 38)	in_the_count
+M38.usd	amount	0.00	$0	gifts from Anthropic's employees, the study's count for the member	IF00_house-energy-and-commerce.tsv line 39 (seat 38)	gifts_from_anthropic_employees_usd
+M38.gift	flag	no		with a gift (recomputed: usd > 0)	IF00_house-energy-and-commerce.tsv line 39 (seat 38)	with_a_gift=no
+M38.what	text			what must be said (seat not in the count)	IF00_house-energy-and-commerce.tsv line 39 (seat 38)	what_must_be_said
+M39.name	name	Scott H. Peters	Scott H. Peters	name as the page prints it	IF00_house-energy-and-commerce.tsv line 40 (seat 39)	name_as_the_page_prints_it
+M39.ps	party-state	D-CA	D-CA	party and state	IF00_house-energy-and-commerce.tsv line 40 (seat 39)	party; state
+M39.title	title			title as printed (empty if none)	IF00_house-energy-and-commerce.tsv line 40 (seat 39)	title_as_printed
+M39.side	side	minority	minority	side of the page	IF00_house-energy-and-commerce.tsv line 40 (seat 39)	side
+M39.count	flag	yes	yes	in the count	IF00_house-energy-and-commerce.tsv line 40 (seat 39)	in_the_count
+M39.usd	amount	4500.00	$4,500	gifts from Anthropic's employees, the study's count for the member	IF00_house-energy-and-commerce.tsv line 40 (seat 39)	gifts_from_anthropic_employees_usd
+M39.gift	flag	yes		with a gift (recomputed: usd > 0)	IF00_house-energy-and-commerce.tsv line 40 (seat 39)	with_a_gift=yes
+M39.what	text			what must be said (seat not in the count)	IF00_house-energy-and-commerce.tsv line 40 (seat 39)	what_must_be_said
+M40.name	name	Debbie Dingell	Debbie Dingell	name as the page prints it	IF00_house-energy-and-commerce.tsv line 41 (seat 40)	name_as_the_page_prints_it
+M40.ps	party-state	D-MI	D-MI	party and state	IF00_house-energy-and-commerce.tsv line 41 (seat 40)	party; state
+M40.title	title			title as printed (empty if none)	IF00_house-energy-and-commerce.tsv line 41 (seat 40)	title_as_printed
+M40.side	side	minority	minority	side of the page	IF00_house-energy-and-commerce.tsv line 41 (seat 40)	side
+M40.count	flag	yes	yes	in the count	IF00_house-energy-and-commerce.tsv line 41 (seat 40)	in_the_count
+M40.usd	amount	34000.00	$34,000	gifts from Anthropic's employees, the study's count for the member	IF00_house-energy-and-commerce.tsv line 41 (seat 40)	gifts_from_anthropic_employees_usd
+M40.gift	flag	yes		with a gift (recomputed: usd > 0)	IF00_house-energy-and-commerce.tsv line 41 (seat 40)	with_a_gift=yes
+M40.what	text			what must be said (seat not in the count)	IF00_house-energy-and-commerce.tsv line 41 (seat 40)	what_must_be_said
+M41.name	name	Marc A. Veasey	Marc A. Veasey	name as the page prints it	IF00_house-energy-and-commerce.tsv line 42 (seat 41)	name_as_the_page_prints_it
+M41.ps	party-state	D-TX	D-TX	party and state	IF00_house-energy-and-commerce.tsv line 42 (seat 41)	party; state
+M41.title	title			title as printed (empty if none)	IF00_house-energy-and-commerce.tsv line 42 (seat 41)	title_as_printed
+M41.side	side	minority	minority	side of the page	IF00_house-energy-and-commerce.tsv line 42 (seat 41)	side
+M41.count	flag	yes	yes	in the count	IF00_house-energy-and-commerce.tsv line 42 (seat 41)	in_the_count
+M41.usd	amount	0.00	$0	gifts from Anthropic's employees, the study's count for the member	IF00_house-energy-and-commerce.tsv line 42 (seat 41)	gifts_from_anthropic_employees_usd
+M41.gift	flag	no		with a gift (recomputed: usd > 0)	IF00_house-energy-and-commerce.tsv line 42 (seat 41)	with_a_gift=no
+M41.what	text			what must be said (seat not in the count)	IF00_house-energy-and-commerce.tsv line 42 (seat 41)	what_must_be_said
+M42.name	name	Robin L. Kelly	Robin L. Kelly	name as the page prints it	IF00_house-energy-and-commerce.tsv line 43 (seat 42)	name_as_the_page_prints_it
+M42.ps	party-state	D-IL	D-IL	party and state	IF00_house-energy-and-commerce.tsv line 43 (seat 42)	party; state
+M42.title	title			title as printed (empty if none)	IF00_house-energy-and-commerce.tsv line 43 (seat 42)	title_as_printed
+M42.side	side	minority	minority	side of the page	IF00_house-energy-and-commerce.tsv line 43 (seat 42)	side
+M42.count	flag	yes	yes	in the count	IF00_house-energy-and-commerce.tsv line 43 (seat 42)	in_the_count
+M42.usd	amount	0.00	$0	gifts from Anthropic's employees, the study's count for the member	IF00_house-energy-and-commerce.tsv line 43 (seat 42)	gifts_from_anthropic_employees_usd
+M42.gift	flag	no		with a gift (recomputed: usd > 0)	IF00_house-energy-and-commerce.tsv line 43 (seat 42)	with_a_gift=no
+M42.what	text			what must be said (seat not in the count)	IF00_house-energy-and-commerce.tsv line 43 (seat 42)	what_must_be_said
+M43.name	name	Nanette Diaz Barragán	Nanette Diaz Barragán	name as the page prints it	IF00_house-energy-and-commerce.tsv line 44 (seat 43)	name_as_the_page_prints_it
+M43.ps	party-state	D-CA	D-CA	party and state	IF00_house-energy-and-commerce.tsv line 44 (seat 43)	party; state
+M43.title	title			title as printed (empty if none)	IF00_house-energy-and-commerce.tsv line 44 (seat 43)	title_as_printed
+M43.side	side	minority	minority	side of the page	IF00_house-energy-and-commerce.tsv line 44 (seat 43)	side
+M43.count	flag	yes	yes	in the count	IF00_house-energy-and-commerce.tsv line 44 (seat 43)	in_the_count
+M43.usd	amount	0.00	$0	gifts from Anthropic's employees, the study's count for the member	IF00_house-energy-and-commerce.tsv line 44 (seat 43)	gifts_from_anthropic_employees_usd
+M43.gift	flag	no		with a gift (recomputed: usd > 0)	IF00_house-energy-and-commerce.tsv line 44 (seat 43)	with_a_gift=no
+M43.what	text			what must be said (seat not in the count)	IF00_house-energy-and-commerce.tsv line 44 (seat 43)	what_must_be_said
+M44.name	name	Darren Soto	Darren Soto	name as the page prints it	IF00_house-energy-and-commerce.tsv line 45 (seat 44)	name_as_the_page_prints_it
+M44.ps	party-state	D-FL	D-FL	party and state	IF00_house-energy-and-commerce.tsv line 45 (seat 44)	party; state
+M44.title	title			title as printed (empty if none)	IF00_house-energy-and-commerce.tsv line 45 (seat 44)	title_as_printed
+M44.side	side	minority	minority	side of the page	IF00_house-energy-and-commerce.tsv line 45 (seat 44)	side
+M44.count	flag	yes	yes	in the count	IF00_house-energy-and-commerce.tsv line 45 (seat 44)	in_the_count
+M44.usd	amount	38500.00	$38,500	gifts from Anthropic's employees, the study's count for the member	IF00_house-energy-and-commerce.tsv line 45 (seat 44)	gifts_from_anthropic_employees_usd
+M44.gift	flag	yes		with a gift (recomputed: usd > 0)	IF00_house-energy-and-commerce.tsv line 45 (seat 44)	with_a_gift=yes
+M44.what	text			what must be said (seat not in the count)	IF00_house-energy-and-commerce.tsv line 45 (seat 44)	what_must_be_said
+M45.name	name	Kim Schrier	Kim Schrier	name as the page prints it	IF00_house-energy-and-commerce.tsv line 46 (seat 45)	name_as_the_page_prints_it
+M45.ps	party-state	D-WA	D-WA	party and state	IF00_house-energy-and-commerce.tsv line 46 (seat 45)	party; state
+M45.title	title			title as printed (empty if none)	IF00_house-energy-and-commerce.tsv line 46 (seat 45)	title_as_printed
+M45.side	side	minority	minority	side of the page	IF00_house-energy-and-commerce.tsv line 46 (seat 45)	side
+M45.count	flag	yes	yes	in the count	IF00_house-energy-and-commerce.tsv line 46 (seat 45)	in_the_count
+M45.usd	amount	34000.00	$34,000	gifts from Anthropic's employees, the study's count for the member	IF00_house-energy-and-commerce.tsv line 46 (seat 45)	gifts_from_anthropic_employees_usd
+M45.gift	flag	yes		with a gift (recomputed: usd > 0)	IF00_house-energy-and-commerce.tsv line 46 (seat 45)	with_a_gift=yes
+M45.what	text			what must be said (seat not in the count)	IF00_house-energy-and-commerce.tsv line 46 (seat 45)	what_must_be_said
+M46.name	name	Lori Trahan	Lori Trahan	name as the page prints it	IF00_house-energy-and-commerce.tsv line 47 (seat 46)	name_as_the_page_prints_it
+M46.ps	party-state	D-MA	D-MA	party and state	IF00_house-energy-and-commerce.tsv line 47 (seat 46)	party; state
+M46.title	title			title as printed (empty if none)	IF00_house-energy-and-commerce.tsv line 47 (seat 46)	title_as_printed
+M46.side	side	minority	minority	side of the page	IF00_house-energy-and-commerce.tsv line 47 (seat 46)	side
+M46.count	flag	yes	yes	in the count	IF00_house-energy-and-commerce.tsv line 47 (seat 46)	in_the_count
+M46.usd	amount	43500.00	$43,500	gifts from Anthropic's employees, the study's count for the member	IF00_house-energy-and-commerce.tsv line 47 (seat 46)	gifts_from_anthropic_employees_usd
+M46.gift	flag	yes		with a gift (recomputed: usd > 0)	IF00_house-energy-and-commerce.tsv line 47 (seat 46)	with_a_gift=yes
+M46.what	text			what must be said (seat not in the count)	IF00_house-energy-and-commerce.tsv line 47 (seat 46)	what_must_be_said
+M47.name	name	Lizzie Fletcher	Lizzie Fletcher	name as the page prints it	IF00_house-energy-and-commerce.tsv line 48 (seat 47)	name_as_the_page_prints_it
+M47.ps	party-state	D-TX	D-TX	party and state	IF00_house-energy-and-commerce.tsv line 48 (seat 47)	party; state
+M47.title	title			title as printed (empty if none)	IF00_house-energy-and-commerce.tsv line 48 (seat 47)	title_as_printed
+M47.side	side	minority	minority	side of the page	IF00_house-energy-and-commerce.tsv line 48 (seat 47)	side
+M47.count	flag	yes	yes	in the count	IF00_house-energy-and-commerce.tsv line 48 (seat 47)	in_the_count
+M47.usd	amount	5000.00	$5,000	gifts from Anthropic's employees, the study's count for the member	IF00_house-energy-and-commerce.tsv line 48 (seat 47)	gifts_from_anthropic_employees_usd
+M47.gift	flag	yes		with a gift (recomputed: usd > 0)	IF00_house-energy-and-commerce.tsv line 48 (seat 47)	with_a_gift=yes
+M47.what	text			what must be said (seat not in the count)	IF00_house-energy-and-commerce.tsv line 48 (seat 47)	what_must_be_said
+M48.name	name	Alexandria Ocasio-Cortez	Alexandria Ocasio-Cortez	name as the page prints it	IF00_house-energy-and-commerce.tsv line 49 (seat 48)	name_as_the_page_prints_it
+M48.ps	party-state	D-NY	D-NY	party and state	IF00_house-energy-and-commerce.tsv line 49 (seat 48)	party; state
+M48.title	title			title as printed (empty if none)	IF00_house-energy-and-commerce.tsv line 49 (seat 48)	title_as_printed
+M48.side	side	minority	minority	side of the page	IF00_house-energy-and-commerce.tsv line 49 (seat 48)	side
+M48.count	flag	yes	yes	in the count	IF00_house-energy-and-commerce.tsv line 49 (seat 48)	in_the_count
+M48.usd	amount	3737.00	$3,737	gifts from Anthropic's employees, the study's count for the member	IF00_house-energy-and-commerce.tsv line 49 (seat 48)	gifts_from_anthropic_employees_usd
+M48.gift	flag	yes		with a gift (recomputed: usd > 0)	IF00_house-energy-and-commerce.tsv line 49 (seat 48)	with_a_gift=yes
+M48.what	text			what must be said (seat not in the count)	IF00_house-energy-and-commerce.tsv line 49 (seat 48)	what_must_be_said
+M49.name	name	Jake Auchincloss	Jake Auchincloss	name as the page prints it	IF00_house-energy-and-commerce.tsv line 50 (seat 49)	name_as_the_page_prints_it
+M49.ps	party-state	D-MA	D-MA	party and state	IF00_house-energy-and-commerce.tsv line 50 (seat 49)	party; state
+M49.title	title			title as printed (empty if none)	IF00_house-energy-and-commerce.tsv line 50 (seat 49)	title_as_printed
+M49.side	side	minority	minority	side of the page	IF00_house-energy-and-commerce.tsv line 50 (seat 49)	side
+M49.count	flag	yes	yes	in the count	IF00_house-energy-and-commerce.tsv line 50 (seat 49)	in_the_count
+M49.usd	amount	46250.00	$46,250	gifts from Anthropic's employees, the study's count for the member	IF00_house-energy-and-commerce.tsv line 50 (seat 49)	gifts_from_anthropic_employees_usd
+M49.gift	flag	yes		with a gift (recomputed: usd > 0)	IF00_house-energy-and-commerce.tsv line 50 (seat 49)	with_a_gift=yes
+M49.what	text			what must be said (seat not in the count)	IF00_house-energy-and-commerce.tsv line 50 (seat 49)	what_must_be_said
+M50.name	name	Troy A. Carter	Troy A. Carter	name as the page prints it	IF00_house-energy-and-commerce.tsv line 51 (seat 50)	name_as_the_page_prints_it
+M50.ps	party-state	D-LA	D-LA	party and state	IF00_house-energy-and-commerce.tsv line 51 (seat 50)	party; state
+M50.title	title			title as printed (empty if none)	IF00_house-energy-and-commerce.tsv line 51 (seat 50)	title_as_printed
+M50.side	side	minority	minority	side of the page	IF00_house-energy-and-commerce.tsv line 51 (seat 50)	side
+M50.count	flag	yes	yes	in the count	IF00_house-energy-and-commerce.tsv line 51 (seat 50)	in_the_count
+M50.usd	amount	44500.00	$44,500	gifts from Anthropic's employees, the study's count for the member	IF00_house-energy-and-commerce.tsv line 51 (seat 50)	gifts_from_anthropic_employees_usd
+M50.gift	flag	yes		with a gift (recomputed: usd > 0)	IF00_house-energy-and-commerce.tsv line 51 (seat 50)	with_a_gift=yes
+M50.what	text			what must be said (seat not in the count)	IF00_house-energy-and-commerce.tsv line 51 (seat 50)	what_must_be_said
+M51.name	name	Robert Menendez	Robert Menendez	name as the page prints it	IF00_house-energy-and-commerce.tsv line 52 (seat 51)	name_as_the_page_prints_it
+M51.ps	party-state	D-NJ	D-NJ	party and state	IF00_house-energy-and-commerce.tsv line 52 (seat 51)	party; state
+M51.title	title			title as printed (empty if none)	IF00_house-energy-and-commerce.tsv line 52 (seat 51)	title_as_printed
+M51.side	side	minority	minority	side of the page	IF00_house-energy-and-commerce.tsv line 52 (seat 51)	side
+M51.count	flag	yes	yes	in the count	IF00_house-energy-and-commerce.tsv line 52 (seat 51)	in_the_count
+M51.usd	amount	0.00	$0	gifts from Anthropic's employees, the study's count for the member	IF00_house-energy-and-commerce.tsv line 52 (seat 51)	gifts_from_anthropic_employees_usd
+M51.gift	flag	no		with a gift (recomputed: usd > 0)	IF00_house-energy-and-commerce.tsv line 52 (seat 51)	with_a_gift=no
+M51.what	text			what must be said (seat not in the count)	IF00_house-energy-and-commerce.tsv line 52 (seat 51)	what_must_be_said
+M52.name	name	Kevin Mullin	Kevin Mullin	name as the page prints it	IF00_house-energy-and-commerce.tsv line 53 (seat 52)	name_as_the_page_prints_it
+M52.ps	party-state	D-CA	D-CA	party and state	IF00_house-energy-and-commerce.tsv line 53 (seat 52)	party; state
+M52.title	title			title as printed (empty if none)	IF00_house-energy-and-commerce.tsv line 53 (seat 52)	title_as_printed
+M52.side	side	minority	minority	side of the page	IF00_house-energy-and-commerce.tsv line 53 (seat 52)	side
+M52.count	flag	yes	yes	in the count	IF00_house-energy-and-commerce.tsv line 53 (seat 52)	in_the_count
+M52.usd	amount	39000.00	$39,000	gifts from Anthropic's employees, the study's count for the member	IF00_house-energy-and-commerce.tsv line 53 (seat 52)	gifts_from_anthropic_employees_usd
+M52.gift	flag	yes		with a gift (recomputed: usd > 0)	IF00_house-energy-and-commerce.tsv line 53 (seat 52)	with_a_gift=yes
+M52.what	text			what must be said (seat not in the count)	IF00_house-energy-and-commerce.tsv line 53 (seat 52)	what_must_be_said
+M53.name	name	Greg Landsman	Greg Landsman	name as the page prints it	IF00_house-energy-and-commerce.tsv line 54 (seat 53)	name_as_the_page_prints_it
+M53.ps	party-state	D-OH	D-OH	party and state	IF00_house-energy-and-commerce.tsv line 54 (seat 53)	party; state
+M53.title	title			title as printed (empty if none)	IF00_house-energy-and-commerce.tsv line 54 (seat 53)	title_as_printed
+M53.side	side	minority	minority	side of the page	IF00_house-energy-and-commerce.tsv line 54 (seat 53)	side
+M53.count	flag	yes	yes	in the count	IF00_house-energy-and-commerce.tsv line 54 (seat 53)	in_the_count
+M53.usd	amount	35611.11	$35,611	gifts from Anthropic's employees, the study's count for the member	IF00_house-energy-and-commerce.tsv line 54 (seat 53)	gifts_from_anthropic_employees_usd
+M53.gift	flag	yes		with a gift (recomputed: usd > 0)	IF00_house-energy-and-commerce.tsv line 54 (seat 53)	with_a_gift=yes
+M53.what	text			what must be said (seat not in the count)	IF00_house-energy-and-commerce.tsv line 54 (seat 53)	what_must_be_said
+M54.name	name	Jennifer L. McClellan	Jennifer L. McClellan	name as the page prints it	IF00_house-energy-and-commerce.tsv line 55 (seat 54)	name_as_the_page_prints_it
+M54.ps	party-state	D-VA	D-VA	party and state	IF00_house-energy-and-commerce.tsv line 55 (seat 54)	party; state
+M54.title	title			title as printed (empty if none)	IF00_house-energy-and-commerce.tsv line 55 (seat 54)	title_as_printed
+M54.side	side	minority	minority	side of the page	IF00_house-energy-and-commerce.tsv line 55 (seat 54)	side
+M54.count	flag	yes	yes	in the count	IF00_house-energy-and-commerce.tsv line 55 (seat 54)	in_the_count
+M54.usd	amount	54500.00	$54,500	gifts from Anthropic's employees, the study's count for the member	IF00_house-energy-and-commerce.tsv line 55 (seat 54)	gifts_from_anthropic_employees_usd
+M54.gift	flag	yes		with a gift (recomputed: usd > 0)	IF00_house-energy-and-commerce.tsv line 55 (seat 54)	with_a_gift=yes
+M54.what	text			what must be said (seat not in the count)	IF00_house-energy-and-commerce.tsv line 55 (seat 54)	what_must_be_said
+N_SEATS	count	54	54	seat rows on the page	IF00_house-energy-and-commerce.tsv, recounted by make_record.py	
+N_COUNT	count	54	54	members in the count	IF00_house-energy-and-commerce.tsv, recounted by make_record.py	
+N_APART	count	0	0	seats not in the count	IF00_house-energy-and-commerce.tsv, recounted by make_record.py	
+N_GIFT	count	30	30	members with a gift from Anthropic's employees	IF00_house-energy-and-commerce.tsv, recounted by make_record.py	
+N_10K	count	22		members with $10,000 or more	IF00_house-energy-and-commerce.tsv, recounted by make_record.py	
+USD_ALL	amount	1014436.77	$1,014,437	the members together received (this committee only)	IF00_house-energy-and-commerce.tsv, recounted by make_record.py	
+PCT	share	55.6	55.6%	share of members with a gift	IF00_house-energy-and-commerce.tsv, recounted by make_record.py	
+N_MAJ	count	30	30	majority seats in the count	IF00_house-energy-and-commerce.tsv, recounted by make_record.py	
+PARTY_MAJ	party	R	R	parties on the majority side	IF00_house-energy-and-commerce.tsv, recounted by make_record.py	
+N_GIFT_MAJ	count	12	12	majority members with a gift	IF00_house-energy-and-commerce.tsv, recounted by make_record.py	
+USD_MAJ	amount	454927.55	$454,928	majority members together received	IF00_house-energy-and-commerce.tsv, recounted by make_record.py	
+N_MIN	count	24	24	minority seats in the count	IF00_house-energy-and-commerce.tsv, recounted by make_record.py	
+PARTY_MIN	party	D	D	parties on the minority side	IF00_house-energy-and-commerce.tsv, recounted by make_record.py	
+N_GIFT_MIN	count	18	18	minority members with a gift	IF00_house-energy-and-commerce.tsv, recounted by make_record.py	
+USD_MIN	amount	559509.22	$559,509	minority members together received	IF00_house-energy-and-commerce.tsv, recounted by make_record.py	
+LARGEST_NAME	name	Brett Guthrie	Brett Guthrie	largest figure on the committee	IF00_house-energy-and-commerce.tsv, recounted by make_record.py	
+LARGEST_USD	amount	147413.22	$147,413	largest figure on the committee	IF00_house-energy-and-commerce.tsv, recounted by make_record.py	
+LARGEST_PCT	share	14.5		largest member share of committee dollars	IF00_house-energy-and-commerce.tsv, recounted by make_record.py	
+TOP3_PCT	share	31.3		three largest share of committee dollars	IF00_house-energy-and-commerce.tsv, recounted by make_record.py	
+SCALE_MAX	scale	150000	$150,000	bar scale: full tile width	build choice (above the largest figure)	
+ALL_2025	flag	yes		every member: dated 2025 or later equals the whole	IF00_house-energy-and-commerce.tsv, recounted by make_record.py	of_it_dated_2025_or_later_usd
+H_MEMBERS	count	431	431	House members as listed	chambers.tsv House row (as the Clerk lists them)	members
+H_GIFT	count	149	149	House members with a gift	chambers.tsv House row	with_any_gift
+H_USD	amount	3617055.98	$3,617,056	House members together received	chambers.tsv House row	dollars
+H_PCT	share	34.6	34.6%	House share with a gift	chambers.tsv House row	
+PTS	points	21.0		points above the House share (exact, then rounded)	IF00_house-energy-and-commerce.tsv and chambers.tsv House row, recounted by make_record.py	
+SHARE_MEMBERS	share	12.5	12.5%	the committee's members as a share of House members as listed	IF00_house-energy-and-commerce.tsv and chambers.tsv House row, recounted by make_record.py	
+SHARE_DOLLARS	share	28.0	28.0%	the committee's members' dollars as a share of the House's	IF00_house-energy-and-commerce.tsv and chambers.tsv House row, recounted by make_record.py	
+H_CUT	count	14	14	largest figures of all House members given a place mark: the most places, up to 15, with no tie at the cut	largest_figures.tsv House rows (place; tied_at_this_place)	place; tied_at_this_place
+H_RANK1	name	Brett Guthrie	Brett Guthrie	first in the House by gifts from Anthropic's employees	largest_figures.tsv House place 1	name_in_the_study
+H_PLACE.1	name	Brett Guthrie	Brett Guthrie	House place 1 by gifts (147413.22)	largest_figures.tsv House place 1	IF00
+H_PLACE.2	name	Jay Obernolte	Jay Obernolte	House place 2 by gifts (102257.18)	largest_figures.tsv House place 2	BU00 IF00 SY00
+H_PLACE.3	name	Ted Lieu	Ted Lieu	House place 3 by gifts (84000.00)	largest_figures.tsv House place 3	FA00 JU00
+H_PLACE.4	name	Chris Pappas	Chris Pappas	House place 4 by gifts (70650.00)	largest_figures.tsv House place 4	PW00 VR00
+H_PLACE.5	name	Frank Pallone, Jr.	Frank Pallone, Jr.	House place 5 by gifts (68300.00)	largest_figures.tsv House place 5	IF00
+H_PLACE.6	name	Adam Smith	Adam Smith	House place 6 by gifts (65000.00)	largest_figures.tsv House place 6	AS00
+H_PLACE.7	name	Doris O. Matsui	Doris O. Matsui	House place 7 by gifts (62000.00)	largest_figures.tsv House place 7	IF00
+H_PLACE.8	name	Nathaniel Moran	Nathaniel Moran	House place 8 by gifts (60500.00)	largest_figures.tsv House place 8	SO00 WM00 ZS00
+H_PLACE.9	name	Michael Lawler	Michael Lawler	House place 9 by gifts (60357.14)	largest_figures.tsv House place 9	BA00 FA00
+H_PLACE.10	name	Brian J. Mast	Brian J. Mast	House place 10 by gifts (57000.00)	largest_figures.tsv House place 10	FA00 PW00
+H_PLACE.11	name	Ro Khanna	Ro Khanna	House place 11 by gifts (55800.00)	largest_figures.tsv House place 11	AS00 GO00 ZS00
+H_PLACE.12	name	Jennifer L. McClellan	Jennifer L. McClellan	House place 12 by gifts (54500.00)	largest_figures.tsv House place 12	IF00
+H_PLACE.13	name	Gregory W. Meeks	Gregory W. Meeks	House place 13 by gifts (53000.00)	largest_figures.tsv House place 13	BA00 FA00
+H_PLACE.14	name	Tom Emmer	Tom Emmer	House place 14 by gifts (50330.58)	largest_figures.tsv House place 14	BA00
+ALLC_RANK	rank	6	6	row of the all-committees ranking (42 committees)	gifts_by_committee.tsv IF00	rank_by_dollars
+ALLC_N	count	42	42	committees ranked	gifts_by_committee.tsv	
+ALLC_HOUSE_OVER_1M	count	1	1	House committees whose members together received more than $1 million: IF00	gifts_by_committee.tsv	
+M01.place	rank	1		place among the House's 14 largest figures (no mark drawn: this tile carries F.top_mark)	largest_figures.tsv House place 1	name_in_the_study; state; gifts 147413.22
+M19.place	rank	2	HOUSE NO. 2	place among the House's 14 largest figures	largest_figures.tsv House place 2	name_in_the_study; state; gifts 102257.18
+M31.place	rank	5	HOUSE NO. 5	place among the House's 14 largest figures	largest_figures.tsv House place 5	name_in_the_study; state; gifts 68300.00
+M34.place	rank	7	HOUSE NO. 7	place among the House's 14 largest figures	largest_figures.tsv House place 7	name_in_the_study; state; gifts 62000.00
+M54.place	rank	12	HOUSE NO. 12	place among the House's 14 largest figures	largest_figures.tsv House place 12	name_in_the_study; state; gifts 54500.00
+F.kicker	drawn text	HOUSE ENERGY AND COMMERCE · EVERY MEMBER · GIFTS FROM ANTHROPIC'S EMPLOYEES	HOUSE ENERGY AND COMMERCE · EVERY MEMBER · GIFTS FROM ANTHROPIC'S EMPLOYEES	text drawn on the figure	make_record.py template from the rows above	
+F.headline	drawn text	30 of the 54 members of House Energy and Commerce received gifts from Anthropic's employees. Across the House: 149 of 431.	30 of the 54 members of House Energy and Commerce received gifts from Anthropic's employees. Across the House: 149 of 431.	text drawn on the figure	make_record.py template from the rows above	
+F.subtitle	drawn text	Every member as the Clerk of the House's committee page listed them on Dec. 7, 2026, in the page's order, with the gifts each received from people who gave Anthropic as their employer.	Every member as the Clerk of the House's committee page listed them on Dec. 7, 2026, in the page's order, with the gifts each received from people who gave Anthropic as their employer.	text drawn on the figure	make_record.py template from the rows above	
+F.s1_num	drawn text	30 of 54	30 of 54	text drawn on the figure	make_record.py template from the rows above	
+F.s1_cap	drawn text	members with a gift (55.6%), against the House's 149 of 431 (34.6%)	members with a gift (55.6%), against the House's 149 of 431 (34.6%)	text drawn on the figure	make_record.py template from the rows above	
+F.s2_num	drawn text	$1,014,437	$1,014,437	text drawn on the figure	make_record.py template from the rows above	
+F.s2_cap	drawn text	its members together received. They are 12.5% of the House's members and received 28.0% of the House's total ($3,617,056)	its members together received. They are 12.5% of the House's members and received 28.0% of the House's total ($3,617,056)	text drawn on the figure	make_record.py template from the rows above	
+F.s3_num	drawn text	$147,413	$147,413	text drawn on the figure	make_record.py template from the rows above	
+F.s3_cap	drawn text	to its chair, Brett Guthrie: the largest figure of any House member	to its chair, Brett Guthrie: the largest figure of any House member	text drawn on the figure	make_record.py template from the rows above	
+F.side_maj	drawn text	MAJORITY (R) · 30 SEATS · 12 WITH A GIFT · TOGETHER $454,928	MAJORITY (R) · 30 SEATS · 12 WITH A GIFT · TOGETHER $454,928	text drawn on the figure	make_record.py template from the rows above	
+F.side_min	drawn text	MINORITY (D) · 24 SEATS · 18 WITH A GIFT · TOGETHER $559,509	MINORITY (D) · 24 SEATS · 18 WITH A GIFT · TOGETHER $559,509	text drawn on the figure	make_record.py template from the rows above	
+F.leg_gift	drawn text	received gifts from Anthropic's employees	received gifts from Anthropic's employees	text drawn on the figure	make_record.py template from the rows above	
+F.leg_none	drawn text	none in the study's count ($0)	none in the study's count ($0)	text drawn on the figure	make_record.py template from the rows above	
+F.leg_bar	drawn text	Bar: the member's dollars, one scale for every tile (full width $150,000). Rounded to the dollar.	Bar: the member's dollars, one scale for every tile (full width $150,000). Rounded to the dollar.	text drawn on the figure	make_record.py template from the rows above	
+F.top_mark	drawn text	LARGEST IN THE HOUSE	LARGEST IN THE HOUSE	text drawn on the figure	make_record.py template from the rows above	
+F.leg_place	drawn text	House No. 2, No. 5 ...: the member's place among the 14 largest figures of all House members.	House No. 2, No. 5 ...: the member's place among the 14 largest figures of all House members.	text drawn on the figure	make_record.py template from the rows above	
+F.rank_line	drawn text	Of all 42 full committees of Congress ranked by the gifts their members received, this is row 6, and the only House committee whose members together received more than $1 million.	Of all 42 full committees of Congress ranked by the gifts their members received, this is row 6, and the only House committee whose members together received more than $1 million.	text drawn on the figure	make_record.py template from the rows above	
+F.foot1	drawn text	Each figure is the study's count of gifts to that member, whenever given. Every dollar of these 54 members is dated 2025 or later.	Each figure is the study's count of gifts to that member, whenever given. Every dollar of these 54 members is dated 2025 or later.	text drawn on the figure	make_record.py template from the rows above	
+F.foot2	drawn text	A record of gifts shows who received them, not why.	A record of gifts shows who received them, not why.	text drawn on the figure	make_record.py template from the rows above	
+F.foot3	drawn text	A roster shows who sits on a committee.	A roster shows who sits on a committee.	text drawn on the figure	make_record.py template from the rows above	
+F.source	drawn text	Counted by script from the filings and the chambers' committee pages. Sources: Federal Election Commission filings as counted in the gifts study (github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts); the Clerk of the House's committee page. Built Dec. 8, 2026.	Counted by script from the filings and the chambers' committee pages. Sources: Federal Election Commission filings as counted in the gifts study (github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts); the Clerk of the House's committee page. Built Dec. 8, 2026.	text drawn on the figure	make_record.py template from the rows above	

@@ -1,0 +1,18 @@
+claim	from	sentence	rests_on_record_ids
+1	short claim	On each of 6 committees of Congress, the members together received more than $1 million in gifts from Anthropic's employees, as each chamber's page listed members on Dec. 7, 2026.	H.headline;T.over_1m;FOOT.3
+2	short claim	5 of the 6 are Senate committees.	T.senate_over_1m;T.over_1m
+3	short claim	Senate Armed Services is first: 19 of 27 members have a gift, $1,284,003.	C01.rank;C01.name;C01.nofm;C01.dollars_label
+4	long text	Every full committee of both chambers is counted: 42 committees, 20 of the Senate and 22 of the House.	T.count.Senate;T.count.House;C42.rank
+5	long text	The members are as each chamber's page listed them on Dec. 7, 2026, matched to the gifts they received from people who gave Anthropic as their employer.	FOOT.3;F.subtitle
+6	long text	Senate Armed Services is the first row: $1,284,003 to its members, and 19 of 27 members have a gift.	C01.rank;C01.name;C01.dollars_label;C01.nofm
+7	long text	The Senate's line is 63 of 100 senators with a gift; Armed Services' share, 70.4%, is 7.4 points above it.	CH.Senate.with;CH.Senate.members;C01.pct;C01.points
+8	long text	41 committees rank below the first.	C41.rank;C42.rank
+9	long text	Rows 2 to 5 are Senate Appropriations ($1,164,539), Senate Banking, Housing, and Urban Affairs ($1,100,940), Senate Commerce, Science, and Transportation ($1,067,223) and Senate Environment and Public Works ($1,026,940); each is past the $1 million line.	C02.rank;C05.rank;C02.name;C02.dollars_label;C03.name;C03.dollars_label;C04.name;C04.dollars_label;C05.name;C05.dollars_label;F.million
+10	long text	Of the first 15 committees by dollars, 14 are Senate committees and one is a House committee.	T.senate_top15;C15.rank
+11	long text	The committees whose members received the most from Anthropic's employees are almost all the Senate's: 5 of the 6 past $1 million and 14 of the first 15.	T.senate_over_1m;T.over_1m;T.senate_top15;C15.rank;F.million
+12	long text	One House committee is among the 6 past $1 million: House Energy and Commerce, row 6 ($1,014,437); 30 of 54 members have a gift.	C06.rank;C06.name;C06.dollars_label;C06.nofm;T.over_1m;F.million
+13	long text	The House's line is 149 of 431 members with a gift; Energy and Commerce's share, 55.6%, is 21.0 points above it.	CH.House.with;CH.House.members;C06.pct;C06.points
+14	long text	Row 27, the House Select Committee on the Strategic Competition Between the United States and the Chinese Communist Party: 13 of 24 members have a gift (54.2%), 19.6 points above the House's line of 34.6%.	C27.rank;C27.name;C27.nofm;C27.pct;C27.points;CH.House.pct
+15	long text	The Senate Select Committee on Intelligence is row 7, $937,899, short of the $1 million line; its share, 82.4%, is 19.4 points above the Senate's line.	C07.rank;C07.name;C07.dollars_label;C07.pct;C07.points;F.million
+16	long text	The House Permanent Select Committee on Intelligence is row 30; its share, 48.0%, is 13.4 points above the House's line.	C30.rank;C30.name;C30.pct;C30.points
+17	long text	The dollars run from $1,284,003 in row 1 to $21,900 in row 42.	C01.rank;C01.dollars_label;C42.rank;C42.dollars_label

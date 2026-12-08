@@ -1,0 +1,2 @@
+# made with Python 3.14.4 and Pillow 12.1.1 built with FreeType 2.14.2, on Linux x86_64
+Pillow==12.1.1

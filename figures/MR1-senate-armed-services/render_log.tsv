@@ -1,0 +1,134 @@
+element_id	kind	text	x	y	extra
+kicker	text	Senate Armed Services · every member · gifts from Anthropic's employees	110	100	lines=1; upper=True
+headline	text	The 27 members of Senate Armed Services together received $1,284,003 from Anthropic's employees, the most of the 42 full committees of Congress	110	216	lines=4; upper=False
+sub	text	Every member as the Senate's page listed them on Dec. 7, 2026, in the page's order, with the gifts each received from people who gave Anthropic as their employer.	110	814	lines=2; upper=False
+strip.sum	text	$1,284,003	110	1070	lines=1; upper=False
+strip.sum.d	text	its 27 members together; first of the 42 full committees by dollars	110	1216	lines=2; upper=False
+strip.n	text	19 of 27	1230	1070	lines=1; upper=False
+strip.n.d	text	members with a gift from Anthropic's employees	1230	1216	lines=2; upper=False
+strip.ch	text	63 of 100	2090	1070	lines=1; upper=False
+strip.ch.d	text	senators with a gift: the Senate's line	2090	1216	lines=2; upper=False
+party.h	text	By party, as the study records it	110	1394	lines=1; upper=True
+party.R	text	Republicans: 11 of 14 with a gift, $1,013,723	110	1456	lines=1; upper=False
+party.D	text	Democrats: 7 of 12 with a gift, $265,280	110	1530	lines=1; upper=False
+party.I	text	Independent: 1 of 1, $5,000 (King, Angus S.; listed on the minority side)	110	1604	lines=1; upper=False
+key.gift	text	Shaded tile: a gift from Anthropic's employees (19)	215	1710	lines=1; upper=False
+key.zero	text	Dashed tile: none on file, $0 (8)	1715	1710	lines=1; upper=False
+key.bar	text	Bars: one scale for every tile; the longest is $161,600. Figures rounded to the dollar.	215	1790	lines=1; upper=False
+side.maj	text	Majority · 14 seats	110	1912	lines=1; upper=True
+S01.o	text	1 · R-MS	140	2024	lines=1; upper=False
+S01.nm	text	Wicker, Roger F.	140	2076	lines=1; upper=False
+S01.tt	text	Chairman	140	2146	lines=1; upper=True
+S01.usd	text	$112,000	140	2250	lines=1; upper=False
+S01.bar	bar	112000.00	140	2348	px=329.208; track_px=475
+S02.o	text	2 · R-NE	701	2024	lines=1; upper=False
+S02.nm	text	Fischer, Deb	701	2076	lines=1; upper=False
+S02.usd	text	$60,000	701	2250	lines=1; upper=False
+S02.bar	bar	60000.00	701	2348	px=176.361; track_px=475
+S03.o	text	3 · R-AR	1262	2024	lines=1; upper=False
+S03.nm	text	Cotton, Tom	1262	2076	lines=1; upper=False
+S03.usd	text	$106,000	1262	2250	lines=1; upper=False
+S03.bar	bar	106000.00	1262	2348	px=311.572; track_px=475
+S04.o	text	4 · R-SD	1823	2024	lines=1; upper=False
+S04.nm	text	Rounds, Mike	1823	2076	lines=1; upper=False
+S04.usd	text	$161,600	1823	2250	lines=1; upper=False
+S04.bar	bar	161600.00	1823	2348	px=475.000; track_px=475
+S05.o	text	5 · R-IA	2384	2024	lines=1; upper=False
+S05.nm	text	Ernst, Joni	2384	2076	lines=1; upper=False
+S05.usd	text	$0	2384	2250	lines=1; upper=False
+S05.zl	text	no gift on file	2384	2330	lines=1; upper=False
+S06.o	text	6 · R-AK	140	2450	lines=1; upper=False
+S06.nm	text	Sullivan, Dan	140	2502	lines=1; upper=False
+S06.usd	text	$127,000	140	2676	lines=1; upper=False
+S06.bar	bar	127000.00	140	2774	px=373.298; track_px=475
+S07.o	text	7 · R-ND	701	2450	lines=1; upper=False
+S07.nm	text	Cramer, Kevin	701	2502	lines=1; upper=False
+S07.usd	text	$57,000	701	2676	lines=1; upper=False
+S07.bar	bar	57000.00	701	2774	px=167.543; track_px=475
+S08.o	text	8 · R-FL	1262	2450	lines=1; upper=False
+S08.nm	text	Scott, Rick	1262	2502	lines=1; upper=False
+S08.usd	text	$0	1262	2676	lines=1; upper=False
+S08.zl	text	no gift on file	1262	2756	lines=1; upper=False
+S09.o	text	9 · R-AL	1823	2450	lines=1; upper=False
+S09.nm	text	Tuberville, Tommy	1823	2502	lines=2; upper=False
+S09.usd	text	$0	1823	2676	lines=1; upper=False
+S09.zl	text	no gift on file	1823	2756	lines=1; upper=False
+S10.o	text	10 · R-NC	2384	2450	lines=1; upper=False
+S10.nm	text	Budd, Ted	2384	2502	lines=1; upper=False
+S10.usd	text	$86,000	2384	2676	lines=1; upper=False
+S10.bar	bar	86000.00	2384	2774	px=252.785; track_px=475
+S11.o	text	11 · R-MO	140	2876	lines=1; upper=False
+S11.nm	text	Schmitt, Eric	140	2928	lines=1; upper=False
+S11.usd	text	$60,123	140	3102	lines=1; upper=False
+S11.bar	bar	60123.00	140	3200	px=176.723; track_px=475
+S12.o	text	12 · R-IN	701	2876	lines=1; upper=False
+S12.nm	text	Banks, Jim	701	2928	lines=1; upper=False
+S12.usd	text	$67,000	701	3102	lines=1; upper=False
+S12.bar	bar	67000.00	701	3200	px=196.937; track_px=475
+S13.o	text	13 · R-MT	1262	2876	lines=1; upper=False
+S13.nm	text	Sheehy, Tim	1262	2928	lines=1; upper=False
+S13.usd	text	$52,000	1262	3102	lines=1; upper=False
+S13.bar	bar	52000.00	1262	3200	px=152.847; track_px=475
+S14.o	text	14 · R-FL	1823	2876	lines=1; upper=False
+S14.nm	text	Moody, Ashley	1823	2928	lines=1; upper=False
+S14.usd	text	$125,000	1823	3102	lines=1; upper=False
+S14.bar	bar	125000.00	1823	3200	px=367.420; track_px=475
+side.min	text	Minority · 13 seats	110	3312	lines=1; upper=True
+S15.o	text	15 · D-RI	140	3424	lines=1; upper=False
+S15.nm	text	Reed, Jack	140	3476	lines=1; upper=False
+S15.tt	text	Ranking Member	140	3546	lines=1; upper=True
+S15.usd	text	$58,500	140	3650	lines=1; upper=False
+S15.bar	bar	58500.00	140	3748	px=171.952; track_px=475
+S16.o	text	16 · D-NH	701	3424	lines=1; upper=False
+S16.nm	text	Shaheen, Jeanne	701	3476	lines=1; upper=False
+S16.usd	text	$0	701	3650	lines=1; upper=False
+S16.zl	text	no gift on file	701	3730	lines=1; upper=False
+S17.o	text	17 · D-NY	1262	3424	lines=1; upper=False
+S17.nm	text	Gillibrand, Kirsten E.	1262	3476	lines=2; upper=False
+S17.usd	text	$55,000	1262	3650	lines=1; upper=False
+S17.bar	bar	55000.00	1262	3748	px=161.665; track_px=475
+S18.o	text	18 · D-CT	1823	3424	lines=1; upper=False
+S18.nm	text	Blumenthal, Richard	1823	3476	lines=2; upper=False
+S18.usd	text	$107,000	1823	3650	lines=1; upper=False
+S18.bar	bar	107000.00	1823	3748	px=314.511; track_px=475
+S19.o	text	19 · D-HI	2384	3424	lines=1; upper=False
+S19.nm	text	Hirono, Mazie K.	2384	3476	lines=1; upper=False
+S19.usd	text	$0	2384	3650	lines=1; upper=False
+S19.zl	text	no gift on file	2384	3730	lines=1; upper=False
+S20.o	text	20 · D-VA	140	3850	lines=1; upper=False
+S20.nm	text	Kaine, Tim	140	3902	lines=1; upper=False
+S20.usd	text	$0	140	4076	lines=1; upper=False
+S20.zl	text	no gift on file	140	4156	lines=1; upper=False
+S21.o	text	21 · I-ME	701	3850	lines=1; upper=False
+S21.nm	text	King, Angus S.	701	3902	lines=1; upper=False
+S21.usd	text	$5,000	701	4076	lines=1; upper=False
+S21.bar	bar	5000.00	701	4174	px=14.697; track_px=475
+S22.o	text	22 · D-MA	1262	3850	lines=1; upper=False
+S22.nm	text	Warren, Elizabeth	1262	3902	lines=1; upper=False
+S22.usd	text	$0	1262	4076	lines=1; upper=False
+S22.zl	text	no gift on file	1262	4156	lines=1; upper=False
+S23.o	text	23 · D-MI	1823	3850	lines=1; upper=False
+S23.nm	text	Peters, Gary C.	1823	3902	lines=1; upper=False
+S23.usd	text	$0	1823	4076	lines=1; upper=False
+S23.zl	text	no gift on file	1823	4156	lines=1; upper=False
+S24.o	text	24 · D-IL	2384	3850	lines=1; upper=False
+S24.nm	text	Duckworth, Tammy	2384	3902	lines=2; upper=False
+S24.usd	text	$5,000	2384	4076	lines=1; upper=False
+S24.bar	bar	5000.00	2384	4174	px=14.697; track_px=475
+S25.o	text	25 · D-NV	140	4276	lines=1; upper=False
+S25.nm	text	Rosen, Jacky	140	4328	lines=1; upper=False
+S25.usd	text	$15,600	140	4502	lines=1; upper=False
+S25.bar	bar	15600.00	140	4600	px=45.854; track_px=475
+S26.o	text	26 · D-AZ	701	4276	lines=1; upper=False
+S26.nm	text	Kelly, Mark	701	4328	lines=1; upper=False
+S26.usd	text	$19,160	701	4502	lines=1; upper=False
+S26.bar	bar	19160.00	701	4600	px=56.318; track_px=475
+S27.o	text	27 · D-MI	1262	4276	lines=1; upper=False
+S27.nm	text	Slotkin, Elissa	1262	4328	lines=1; upper=False
+S27.usd	text	$5,020	1262	4502	lines=1; upper=False
+S27.bar	bar	5020.00	1262	4600	px=14.756; track_px=475
+allin	text	All 27 seats the page printed are in the count.	110	4686	lines=1; upper=False
+foot1	text	A record of gifts shows who received them, not why.	110	4822	lines=1; upper=False
+foot2	text	A roster shows who sits on a committee.	110	4890	lines=1; upper=False
+foot3	text	Each member's figure is the study's count for that member, every year it holds (99.7% of these dollars dated 2025 or later). The company's PAC and lobbyists are not in these figures. A member who sits on several committees is counted on each.	110	4970	lines=2; upper=False
+source	text	Counted by script from the filings and the chambers' committee pages. Sources: Federal Election Commission filings as counted in the public gifts study (github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts); senate.gov's committee membership page. Built Dec. 8, 2026.	110	5110	lines=3; upper=False

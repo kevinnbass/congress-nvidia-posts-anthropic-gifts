@@ -1,0 +1,115 @@
+element_id	kind	text	source
+kicker	kicker	Senate Armed Services · every member · gifts from Anthropic's employees	T_KICKER
+headline	headline	The 27 members of Senate Armed Services together received $1,284,003 from Anthropic's employees, the most of the 42 full committees of Congress	T_HEADLINE <- N_MEMBERS; SUM; N_COMMITTEES
+sub	subtitle	Every member as the Senate's page listed them on Dec. 7, 2026, in the page's order, with the gifts each received from people who gave Anthropic as their employer.	T_SUB
+strip.sum	number	$1,284,003	SUM
+strip.sum.d	label	its 27 members together; first of the 42 full committees by dollars	T_STRIP_SUM <- N_MEMBERS; N_COMMITTEES; RANK
+strip.n	count	19 of 27	T_STRIP_N <- N_GIFT; N_MEMBERS
+strip.n.d	label	members with a gift from Anthropic's employees	T_STRIP_N_LAB
+strip.ch	count	63 of 100	T_STRIP_CH <- CH_GIFT; CH_N
+strip.ch.d	label	senators with a gift: the Senate's line	T_STRIP_CH_LAB
+party.h	label	By party, as the study records it	T_PARTY_HEAD
+party.R	party line	Republicans: 11 of 14 with a gift, $1,013,723	T_PARTY_R <- SPLIT_R; SPLIT_R_USD
+party.D	party line	Democrats: 7 of 12 with a gift, $265,280	T_PARTY_D <- SPLIT_D; SPLIT_D_USD
+party.I	party line	Independent: 1 of 1, $5,000 (King, Angus S.; listed on the minority side)	T_PARTY_I <- SPLIT_I; SPLIT_I_USD
+key.gift	legend	Shaded tile: a gift from Anthropic's employees (19)	T_LEG_GIFT <- N_GIFT
+key.zero	legend	Dashed tile: none on file, $0 (8)	T_LEG_ZERO <- N_ZERO
+key.bar	legend	Bars: one scale for every tile; the longest is $161,600. Figures rounded to the dollar.	T_LEG_BAR <- LARGEST
+side.maj	label	Majority · 14 seats	T_SIDE_MAJ <- N_MAJ
+S01.o	seat	1 · R-MS	S01_PS; table line 2 seat_on_the_page, party, state
+S01.nm	name	Wicker, Roger F.	S01_NAME; table line 2 name_as_the_page_prints_it
+S01.tt	title	Chairman	S01_TITLE; table line 2 title_as_printed
+S01.usd	amount	$112,000	S01_USD; table line 2 gifts_from_anthropic_employees_usd
+S02.o	seat	2 · R-NE	S02_PS; table line 3 seat_on_the_page, party, state
+S02.nm	name	Fischer, Deb	S02_NAME; table line 3 name_as_the_page_prints_it
+S02.usd	amount	$60,000	S02_USD; table line 3 gifts_from_anthropic_employees_usd
+S03.o	seat	3 · R-AR	S03_PS; table line 4 seat_on_the_page, party, state
+S03.nm	name	Cotton, Tom	S03_NAME; table line 4 name_as_the_page_prints_it
+S03.usd	amount	$106,000	S03_USD; table line 4 gifts_from_anthropic_employees_usd
+S04.o	seat	4 · R-SD	S04_PS; table line 5 seat_on_the_page, party, state
+S04.nm	name	Rounds, Mike	S04_NAME; table line 5 name_as_the_page_prints_it
+S04.usd	amount	$161,600	S04_USD; table line 5 gifts_from_anthropic_employees_usd
+S05.o	seat	5 · R-IA	S05_PS; table line 6 seat_on_the_page, party, state
+S05.nm	name	Ernst, Joni	S05_NAME; table line 6 name_as_the_page_prints_it
+S05.usd	amount	$0	S05_USD; table line 6 gifts_from_anthropic_employees_usd
+S05.zl	label	no gift on file	T_ZERO; table line 6 with_a_gift
+S06.o	seat	6 · R-AK	S06_PS; table line 7 seat_on_the_page, party, state
+S06.nm	name	Sullivan, Dan	S06_NAME; table line 7 name_as_the_page_prints_it
+S06.usd	amount	$127,000	S06_USD; table line 7 gifts_from_anthropic_employees_usd
+S07.o	seat	7 · R-ND	S07_PS; table line 8 seat_on_the_page, party, state
+S07.nm	name	Cramer, Kevin	S07_NAME; table line 8 name_as_the_page_prints_it
+S07.usd	amount	$57,000	S07_USD; table line 8 gifts_from_anthropic_employees_usd
+S08.o	seat	8 · R-FL	S08_PS; table line 9 seat_on_the_page, party, state
+S08.nm	name	Scott, Rick	S08_NAME; table line 9 name_as_the_page_prints_it
+S08.usd	amount	$0	S08_USD; table line 9 gifts_from_anthropic_employees_usd
+S08.zl	label	no gift on file	T_ZERO; table line 9 with_a_gift
+S09.o	seat	9 · R-AL	S09_PS; table line 10 seat_on_the_page, party, state
+S09.nm	name	Tuberville, Tommy	S09_NAME; table line 10 name_as_the_page_prints_it
+S09.usd	amount	$0	S09_USD; table line 10 gifts_from_anthropic_employees_usd
+S09.zl	label	no gift on file	T_ZERO; table line 10 with_a_gift
+S10.o	seat	10 · R-NC	S10_PS; table line 11 seat_on_the_page, party, state
+S10.nm	name	Budd, Ted	S10_NAME; table line 11 name_as_the_page_prints_it
+S10.usd	amount	$86,000	S10_USD; table line 11 gifts_from_anthropic_employees_usd
+S11.o	seat	11 · R-MO	S11_PS; table line 12 seat_on_the_page, party, state
+S11.nm	name	Schmitt, Eric	S11_NAME; table line 12 name_as_the_page_prints_it
+S11.usd	amount	$60,123	S11_USD; table line 12 gifts_from_anthropic_employees_usd
+S12.o	seat	12 · R-IN	S12_PS; table line 13 seat_on_the_page, party, state
+S12.nm	name	Banks, Jim	S12_NAME; table line 13 name_as_the_page_prints_it
+S12.usd	amount	$67,000	S12_USD; table line 13 gifts_from_anthropic_employees_usd
+S13.o	seat	13 · R-MT	S13_PS; table line 14 seat_on_the_page, party, state
+S13.nm	name	Sheehy, Tim	S13_NAME; table line 14 name_as_the_page_prints_it
+S13.usd	amount	$52,000	S13_USD; table line 14 gifts_from_anthropic_employees_usd
+S14.o	seat	14 · R-FL	S14_PS; table line 15 seat_on_the_page, party, state
+S14.nm	name	Moody, Ashley	S14_NAME; table line 15 name_as_the_page_prints_it
+S14.usd	amount	$125,000	S14_USD; table line 15 gifts_from_anthropic_employees_usd
+side.min	label	Minority · 13 seats	T_SIDE_MIN <- N_MIN
+S15.o	seat	15 · D-RI	S15_PS; table line 16 seat_on_the_page, party, state
+S15.nm	name	Reed, Jack	S15_NAME; table line 16 name_as_the_page_prints_it
+S15.tt	title	Ranking Member	S15_TITLE; table line 16 title_as_printed
+S15.usd	amount	$58,500	S15_USD; table line 16 gifts_from_anthropic_employees_usd
+S16.o	seat	16 · D-NH	S16_PS; table line 17 seat_on_the_page, party, state
+S16.nm	name	Shaheen, Jeanne	S16_NAME; table line 17 name_as_the_page_prints_it
+S16.usd	amount	$0	S16_USD; table line 17 gifts_from_anthropic_employees_usd
+S16.zl	label	no gift on file	T_ZERO; table line 17 with_a_gift
+S17.o	seat	17 · D-NY	S17_PS; table line 18 seat_on_the_page, party, state
+S17.nm	name	Gillibrand, Kirsten E.	S17_NAME; table line 18 name_as_the_page_prints_it
+S17.usd	amount	$55,000	S17_USD; table line 18 gifts_from_anthropic_employees_usd
+S18.o	seat	18 · D-CT	S18_PS; table line 19 seat_on_the_page, party, state
+S18.nm	name	Blumenthal, Richard	S18_NAME; table line 19 name_as_the_page_prints_it
+S18.usd	amount	$107,000	S18_USD; table line 19 gifts_from_anthropic_employees_usd
+S19.o	seat	19 · D-HI	S19_PS; table line 20 seat_on_the_page, party, state
+S19.nm	name	Hirono, Mazie K.	S19_NAME; table line 20 name_as_the_page_prints_it
+S19.usd	amount	$0	S19_USD; table line 20 gifts_from_anthropic_employees_usd
+S19.zl	label	no gift on file	T_ZERO; table line 20 with_a_gift
+S20.o	seat	20 · D-VA	S20_PS; table line 21 seat_on_the_page, party, state
+S20.nm	name	Kaine, Tim	S20_NAME; table line 21 name_as_the_page_prints_it
+S20.usd	amount	$0	S20_USD; table line 21 gifts_from_anthropic_employees_usd
+S20.zl	label	no gift on file	T_ZERO; table line 21 with_a_gift
+S21.o	seat	21 · I-ME	S21_PS; table line 22 seat_on_the_page, party, state
+S21.nm	name	King, Angus S.	S21_NAME; table line 22 name_as_the_page_prints_it
+S21.usd	amount	$5,000	S21_USD; table line 22 gifts_from_anthropic_employees_usd
+S22.o	seat	22 · D-MA	S22_PS; table line 23 seat_on_the_page, party, state
+S22.nm	name	Warren, Elizabeth	S22_NAME; table line 23 name_as_the_page_prints_it
+S22.usd	amount	$0	S22_USD; table line 23 gifts_from_anthropic_employees_usd
+S22.zl	label	no gift on file	T_ZERO; table line 23 with_a_gift
+S23.o	seat	23 · D-MI	S23_PS; table line 24 seat_on_the_page, party, state
+S23.nm	name	Peters, Gary C.	S23_NAME; table line 24 name_as_the_page_prints_it
+S23.usd	amount	$0	S23_USD; table line 24 gifts_from_anthropic_employees_usd
+S23.zl	label	no gift on file	T_ZERO; table line 24 with_a_gift
+S24.o	seat	24 · D-IL	S24_PS; table line 25 seat_on_the_page, party, state
+S24.nm	name	Duckworth, Tammy	S24_NAME; table line 25 name_as_the_page_prints_it
+S24.usd	amount	$5,000	S24_USD; table line 25 gifts_from_anthropic_employees_usd
+S25.o	seat	25 · D-NV	S25_PS; table line 26 seat_on_the_page, party, state
+S25.nm	name	Rosen, Jacky	S25_NAME; table line 26 name_as_the_page_prints_it
+S25.usd	amount	$15,600	S25_USD; table line 26 gifts_from_anthropic_employees_usd
+S26.o	seat	26 · D-AZ	S26_PS; table line 27 seat_on_the_page, party, state
+S26.nm	name	Kelly, Mark	S26_NAME; table line 27 name_as_the_page_prints_it
+S26.usd	amount	$19,160	S26_USD; table line 27 gifts_from_anthropic_employees_usd
+S27.o	seat	27 · D-MI	S27_PS; table line 28 seat_on_the_page, party, state
+S27.nm	name	Slotkin, Elissa	S27_NAME; table line 28 name_as_the_page_prints_it
+S27.usd	amount	$5,020	S27_USD; table line 28 gifts_from_anthropic_employees_usd
+allin	note	All 27 seats the page printed are in the count.	T_ALLIN <- N_SEATS
+foot1	required	A record of gifts shows who received them, not why.	T_FOOT1
+foot2	required	A roster shows who sits on a committee.	T_FOOT2
+foot3	foot	Each member's figure is the study's count for that member, every year it holds (99.7% of these dollars dated 2025 or later). The company's PAC and lobbyists are not in these figures. A member who sits on several committees is counted on each.	T_FOOT3 <- PCT_2025
+source	source	Counted by script from the filings and the chambers' committee pages. Sources: Federal Election Commission filings as counted in the public gifts study (github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts); senate.gov's committee membership page. Built Dec. 8, 2026.	T_SOURCE

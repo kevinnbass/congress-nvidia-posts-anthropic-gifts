@@ -1,0 +1,16 @@
+n	sentence	rests_on	names
+1	30 of the 54 members of House Energy and Commerce received gifts from Anthropic's employees.	N_GIFT;N_COUNT;F.headline;F.s1_num	
+2	Across the House, 149 of 431 members received gifts from Anthropic's employees.	H_GIFT;H_MEMBERS;F.headline;F.s1_cap	
+3	Its members together received $1,014,437.	USD_ALL;F.s2_num	
+4	Of all 42 full committees of Congress ranked by the gifts their members received, it is row 6.	ALLC_N;ALLC_RANK;F.rank_line	
+5	It is the only House committee whose members together received more than $1 million.	ALLC_HOUSE_OVER_1M;F.rank_line	
+6	Every seat is drawn by name, as the Clerk of the House's committee page listed them on Dec. 7, 2026.	F.subtitle;N_SEATS;N_APART	
+7	Its chair, Brett Guthrie, received $147,413: the largest figure of any House member.	M01.name;M01.title;M01.usd;LARGEST_USD;H_RANK1;F.top_mark;F.s3_cap	Brett Guthrie
+8	Jay Obernolte, on the majority side, holds place 2 among the 14 largest figures of all House members.	M19.name;M19.side;M19.place;F.leg_place	Jay Obernolte
+9	On the minority side, 18 of the 24 members received gifts.	N_GIFT_MIN;N_MIN;F.side_min	
+10	Frank Pallone, Jr. holds the first seat on the minority side and is among the 14 largest figures of all House members.	M31.name;M31.side;M31.place;F.leg_place	Frank Pallone, Jr.
+11	Doris O. Matsui and Jennifer L. McClellan, also on the minority side, are among the 14 largest figures of all House members; Jennifer L. McClellan holds the last seat on the page.	M34.name;M34.place;M54.name;M54.place;N_SEATS	Doris O. Matsui;Jennifer L. McClellan
+12	5 members of the committee are among the 14 largest figures of all House members.	F.top_mark;M19.place;M31.place;M34.place;M54.place;F.leg_place	
+13	On the majority side, 12 of the 30 members received gifts.	N_GIFT_MAJ;N_MAJ;F.side_maj	
+14	Its members are 12.5% of the House's members and received 28.0% of the House's total from Anthropic's employees, $3,617,056.	SHARE_MEMBERS;SHARE_DOLLARS;H_USD;F.s2_cap	
+15	No other House committee's members together received as much as its members.	ALLC_HOUSE_OVER_1M;USD_ALL;record/gifts_by_committee.tsv	

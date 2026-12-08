@@ -1,0 +1,52 @@
+chamber	code	name	kind	joint_pair	page_address	page_source_id	status	read	seats_listed	vacancies	delegates	ex_officio	matched_to_study	not_in_study	note
+House	AG00	Committee on Agriculture	standing		https://clerk.house.gov/committees/AG00	P-house-AG00	200	yes	53	1	0	0	53	0	
+House	AP00	Committee on Appropriations	standing		https://clerk.house.gov/committees/AP00	P-house-AP00	200	yes	63	0	0	0	63	0	
+House	AS00	Committee on Armed Services	standing		https://clerk.house.gov/committees/AS00	P-house-AS00	200	yes	57	0	1	0	56	1	
+House	BA00	Committee on Financial Services	standing		https://clerk.house.gov/committees/BA00	P-house-BA00	200	yes	54	0	0	0	54	0	
+House	BU00	Committee on the Budget	standing		https://clerk.house.gov/committees/BU00	P-house-BU00	200	yes	37	0	1	0	36	1	
+House	EC00	Joint Economic Committee	joint	JSEC	https://www.jec.senate.gov/public/index.cfm/home	P-own-JEC_home	200	yes	10	0	0	0	0	10	House side only (the Senate side is JSEC); House roster from jec.senate.gov (Clerk EC00 page prints no roster); that page prints no state, so its House rows are left unmatched (a name alone is never a match)
+House	ED00	Committee on Education and Workforce	standing		https://clerk.house.gov/committees/ED00	P-house-ED00	200	yes	37	0	1	0	36	1	
+House	FA00	Committee on Foreign Affairs	standing		https://clerk.house.gov/committees/FA00	P-house-FA00	200	yes	53	0	2	0	51	2	
+House	GO00	Committee on Oversight and Government Reform	standing		https://clerk.house.gov/committees/GO00	P-house-GO00	200	yes	47	0	1	0	46	1	
+House	HA00	Committee on House Administration	standing		https://clerk.house.gov/committees/HA00	P-house-HA00	200	yes	12	0	0	0	12	0	
+House	HM00	Committee on Homeland Security	standing		https://clerk.house.gov/committees/HM00	P-house-HM00	200	yes	33	0	1	0	31	2	
+House	IF00	Committee on Energy and Commerce	standing		https://clerk.house.gov/committees/IF00	P-house-IF00	200	yes	54	0	0	0	54	0	
+House	IG00	Permanent Select Committee on Intelligence	select (permanent)		https://clerk.house.gov/committees/IG00	P-house-IG00	200	yes	26	1	1	0	25	1	
+House	II00	Committee on Natural Resources	standing		https://clerk.house.gov/committees/II00	P-house-II00	200	yes	45	0	2	0	43	2	
+House	JU00	Committee on the Judiciary	standing		https://clerk.house.gov/committees/JU00	P-house-JU00	200	yes	44	0	0	0	44	0	
+House	PW00	Committee on Transportation and Infrastructure	standing		https://clerk.house.gov/committees/PW00	P-house-PW00	200	yes	67	0	2	0	65	2	
+House	QJ00	Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021	select subcommittee (listed by the Clerk among committees)		https://clerk.house.gov/committees/QJ00	P-house-QJ00	200	yes	7	1	0	0	7	0	
+House	RU00	Committee on Rules	standing		https://clerk.house.gov/committees/RU00	P-house-RU00	200	yes	13	0	0	0	13	0	
+House	SM00	Committee on Small Business	standing		https://clerk.house.gov/committees/SM00	P-house-SM00	200	yes	27	0	1	0	25	2	
+House	SO00	Committee on Ethics	standing		https://clerk.house.gov/committees/SO00	P-house-SO00	200	yes	10	0	0	0	10	0	
+House	SY00	Committee on Science, Space, and Technology	standing		https://clerk.house.gov/committees/SY00	P-house-SY00	200	yes	40	0	0	0	40	0	
+House	VR00	Committee on Veterans' Affairs	standing		https://clerk.house.gov/committees/VR00	P-house-VR00	200	yes	25	0	2	0	23	2	
+House	WM00	Committee on Ways and Means	standing		https://clerk.house.gov/committees/WM00	P-house-WM00	200	yes	43	2	1	0	42	1	
+House	ZS00	Select Committee on the  Strategic Competition Between the United States and the Chinese Communist Party	select		https://clerk.house.gov/committees/ZS00	P-house-ZS00	200	yes	24	0	0	0	24	0	
+Senate	JSEC	Joint Economic Committee	joint	EC00	https://www.senate.gov/general/committee_membership/committee_memberships_JSEC.htm	P-senate-JSEC	200	yes	10	0	0	0	10	0	Senate side only (the House side is EC00)
+Senate	JSLC	Joint Committee of Congress on the Library	joint	JL00	https://www.senate.gov/general/committee_membership/committee_memberships_JSLC.htm	P-senate-JSLC	200	yes	5	0	0	0	5	0	Senate side only (the House side is JL00)
+Senate	JSPR	Joint Committee on Printing	joint	JP00	https://www.senate.gov/general/committee_membership/committee_memberships_JSPR.htm	P-senate-JSPR	200	yes	5	0	0	0	5	0	Senate side only (the House side is JP00)
+Senate	JSTX	Joint Committee on Taxation	joint	IT00	https://www.senate.gov/general/committee_membership/committee_memberships_JSTX.htm	P-senate-JSTX	200	yes	5	0	0	0	5	0	Senate side only (the House side is IT00)
+Senate	SLET	Select Committee on Ethics	select		https://www.senate.gov/general/committee_membership/committee_memberships_SLET.htm	P-senate-SLET	200	yes	6	0	0	0	6	0	
+Senate	SLIA	Committee on Indian Affairs	permanent committee (senate.gov code prefix SL, like the select committees)		https://www.senate.gov/general/committee_membership/committee_memberships_SLIA.htm	P-senate-SLIA	200	yes	11	0	0	0	10	1	
+Senate	SLIN	Select Committee on Intelligence	select		https://www.senate.gov/general/committee_membership/committee_memberships_SLIN.htm	P-senate-SLIN	200	yes	21	0	0	4	21	0	
+Senate	SPAG	Special Committee on Aging	special		https://www.senate.gov/general/committee_membership/committee_memberships_SPAG.htm	P-senate-SPAG	200	yes	13	0	0	0	13	0	
+Senate	SSAF	Committee on Agriculture, Nutrition, and Forestry	standing		https://www.senate.gov/general/committee_membership/committee_memberships_SSAF.htm	P-senate-SSAF	200	yes	23	0	0	0	23	0	
+Senate	SSAP	Committee on Appropriations	standing		https://www.senate.gov/general/committee_membership/committee_memberships_SSAP.htm	P-senate-SSAP	200	yes	29	0	0	0	29	0	
+Senate	SSAS	Committee on Armed Services	standing		https://www.senate.gov/general/committee_membership/committee_memberships_SSAS.htm	P-senate-SSAS	200	yes	27	0	0	0	27	0	
+Senate	SSBK	Committee on Banking, Housing, and Urban Affairs	standing		https://www.senate.gov/general/committee_membership/committee_memberships_SSBK.htm	P-senate-SSBK	200	yes	24	0	0	0	24	0	
+Senate	SSBU	Committee on the Budget	standing		https://www.senate.gov/general/committee_membership/committee_memberships_SSBU.htm	P-senate-SSBU	200	yes	21	0	0	0	21	0	
+Senate	SSCM	Committee on Commerce, Science, and Transportation	standing		https://www.senate.gov/general/committee_membership/committee_memberships_SSCM.htm	P-senate-SSCM	200	yes	28	0	0	0	28	0	
+Senate	SSEG	Committee on Energy and Natural Resources	standing		https://www.senate.gov/general/committee_membership/committee_memberships_SSEG.htm	P-senate-SSEG	200	yes	20	0	0	0	20	0	
+Senate	SSEV	Committee on Environment and Public Works	standing		https://www.senate.gov/general/committee_membership/committee_memberships_SSEV.htm	P-senate-SSEV	200	yes	19	0	0	0	19	0	
+Senate	SSFI	Committee on Finance	standing		https://www.senate.gov/general/committee_membership/committee_memberships_SSFI.htm	P-senate-SSFI	200	yes	27	0	0	0	27	0	
+Senate	SSFR	Committee on Foreign Relations	standing		https://www.senate.gov/general/committee_membership/committee_memberships_SSFR.htm	P-senate-SSFR	200	yes	22	0	0	0	22	0	
+Senate	SSGA	Committee on Homeland Security and Governmental Affairs	standing		https://www.senate.gov/general/committee_membership/committee_memberships_SSGA.htm	P-senate-SSGA	200	yes	15	0	0	0	15	0	
+Senate	SSHR	Committee on Health, Education, Labor, and Pensions	standing		https://www.senate.gov/general/committee_membership/committee_memberships_SSHR.htm	P-senate-SSHR	200	yes	23	0	0	0	22	1	
+Senate	SSJU	Committee on the Judiciary	standing		https://www.senate.gov/general/committee_membership/committee_memberships_SSJU.htm	P-senate-SSJU	200	yes	22	0	0	0	22	0	
+Senate	SSRA	Committee on Rules and Administration	standing		https://www.senate.gov/general/committee_membership/committee_memberships_SSRA.htm	P-senate-SSRA	200	yes	17	0	0	0	17	0	
+Senate	SSSB	Committee on Small Business and Entrepreneurship	standing		https://www.senate.gov/general/committee_membership/committee_memberships_SSSB.htm	P-senate-SSSB	200	yes	19	0	0	0	19	0	
+Senate	SSVA	Committee on Veterans' Affairs	standing		https://www.senate.gov/general/committee_membership/committee_memberships_SSVA.htm	P-senate-SSVA	200	yes	19	0	0	0	19	0	
+House	IT00	Joint Taxation	joint	JSTX	https://clerk.house.gov/committees/IT00	P-house-IT00	200	no							NOT READ: Clerk page prints no roster (names load by script); no house.gov or senate.gov HTML page with the House members found; jct.gov not read
+House	JL00	Joint Library	joint	JSLC	https://clerk.house.gov/committees/JL00	P-house-JL00	200	no							NOT READ: Clerk page prints no roster; cha.house.gov/about/joint-committees describes the committee but names no members
+House	JP00	Joint Printing	joint	JSPR	https://clerk.house.gov/committees/JP00	P-house-JP00	200	no							NOT READ: Clerk page prints no roster; cha.house.gov/about/joint-committees describes the committee but names no members

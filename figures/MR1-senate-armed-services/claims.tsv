@@ -1,0 +1,14 @@
+n	sentence	rests_on	names
+1	The 27 members of Senate Armed Services, as the Senate's committee page listed them on Dec. 7, 2026, together received $1,284,003 in gifts from Anthropic's employees.	N_MEMBERS;SUM;headline;strip.sum;sub	
+2	That is the most of the 42 full committees of Congress.	RANK;N_COMMITTEES;headline;strip.sum.d	
+3	19 of the 27 members have a gift from Anthropic's employees; across the Senate, 63 of 100 senators do.	N_GIFT;N_MEMBERS;CH_GIFT;CH_N;strip.n;strip.ch	
+4	Each member's figure counts gifts from people who gave Anthropic as their employer; the company's PAC and its lobbyists are not in it.	T_SUB;T_FOOT3;foot3	
+5	The chairman, Wicker, Roger F., received $112,000.	S01_NAME;S01_TITLE;S01_USD;F.title.S01	Wicker, Roger F.
+6	Rounds, Mike, in the fourth seat on the majority side, has the largest figure on the committee: $161,600.	S04_NAME;S04_USD;LARGEST;F.rank1.page_name;F.rank1.usd	Rounds, Mike
+7	Sullivan, Dan, Moody, Ashley and Cotton, Tom each have a figure of $100,000 or more.	F.names_100k;S03_USD	Sullivan, Dan;Moody, Ashley;Cotton, Tom
+8	5 members on the majority side have figures of $100,000 or more.	F.n_100k_majority;F.names_100k	
+9	The ranking member, Reed, Jack, has a gift from Anthropic's employees, and so does Blumenthal, Richard, whose figure is $100,000 or more.	F.title.S15;S15_GIFT;F.names_100k	Reed, Jack;Blumenthal, Richard
+10	Both the chairman and the ranking member have gifts from Anthropic's employees on file.	F.title.S01;F.title.S15	
+11	By the study's party, Democrats: 7 of 12 with a gift, $265,280; independent: 1 of 1, $5,000; Republicans: 11 of 14, $1,013,723.	SPLIT;party.R;party.D;party.I	
+12	6 members have figures of $100,000 or more; together they received $738,600, 57.5% of the members' $1,284,003, and the chairman is one of them.	F.n_100k;F.usd_100k;F.pct_100k;F.names_100k;SUM	
+13	8 of the 27 members have no gift on file.	N_ZERO;key.zero;N_MEMBERS	

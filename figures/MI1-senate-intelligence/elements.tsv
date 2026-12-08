@@ -1,0 +1,115 @@
+element_id	kind	text	record_ids
+kicker	kicker	SENATE INTELLIGENCE · EVERY MEMBER BY NAME	T_KICKER
+headline	headline	14 of the 17 members of the Senate Intelligence Committee received gifts from Anthropic's employees	T_HEADLINE;N_GIFT;N_COUNT
+sub	subtitle	Each tile is one seat on the committee's page, in the page's order, with the gifts the study counts for that member from people who gave Anthropic as their employer, whenever given. One scale for every bar.	T_SUB
+strip.a.v	number	14 of 17	N_GIFT;N_COUNT
+strip.a.d	label	members with a gift	T_TRI_A_D
+strip.b.v	number	63 of 100	CH_GIFT;CH_N
+strip.b.d	label	senators with a gift: the Senate's own line	T_TRI_B_D
+strip.c.v	number	$937,899	USD_TOTAL
+strip.c.d	label	its 17 members together received	T_TRI_C_D;N_COUNT
+party.h	label	By party (the study's party):	T_PARTY_HEAD
+party.v	number	D: 6 of 7, $476,299   ·   I: 1 of 1, $5,000   ·   R: 7 of 9, $456,600	PARTY_SPLIT
+king	note	The study counts Angus S. King as an independent; the committee's page lists him in the minority.	T_KING_NOTE
+side_maj	block head	MAJORITY · 9 REPUBLICANS	T_SIDE_MAJ
+S01.seat	seat	1 · R-AR	S01.party
+S01.given	name	Tom	S01.name
+S01.sur	name	Cotton	S01.name
+S01.title	title	CHAIRMAN	S01.title
+S01.usd	amount	$106,000	S01.usd
+S02.seat	seat	2 · R-ID	S02.party
+S02.given	name	James E.	S02.name
+S02.sur	name	Risch	S02.name
+S02.usd	amount	$63,000	S02.usd
+S03.seat	seat	3 · R-ME	S03.party
+S03.given	name	Susan M.	S03.name
+S03.sur	name	Collins	S03.name
+S03.usd	amount	$0	S03.usd
+S04.seat	seat	4 · R-TX	S04.party
+S04.given	name	John	S04.name
+S04.sur	name	Cornyn	S04.name
+S04.usd	amount	$7,000	S04.usd
+S05.seat	seat	5 · R-KS	S05.party
+S05.given	name	Jerry	S05.name
+S05.sur	name	Moran	S05.name
+S05.usd	amount	$30,000	S05.usd
+S06.seat	seat	6 · R-OK	S06.party
+S06.given	name	James	S06.name
+S06.sur	name	Lankford	S06.name
+S06.usd	amount	$3,000	S06.usd
+S07.seat	seat	7 · R-SD	S07.party
+S07.given	name	Mike	S07.name
+S07.sur	name	Rounds	S07.name
+S07.usd	amount	$161,600	S07.usd
+S08.seat	seat	8 · R-IN	S08.party
+S08.given	name	Todd	S08.name
+S08.sur	name	Young	S08.name
+S08.usd	amount	$0	S08.usd
+S09.seat	seat	9 · R-NC	S09.party
+S09.given	name	Ted	S09.name
+S09.sur	name	Budd	S09.name
+S09.usd	amount	$86,000	S09.usd
+side_min	block head	MINORITY · 8 MEMBERS	T_SIDE_MIN
+S12.seat	seat	12 · D-VA	S12.party
+S12.given	name	Mark R.	S12.name
+S12.sur	name	Warner	S12.name
+S12.title	title	VICE CHAIRMAN	S12.title
+S12.usd	amount	$133,000	S12.usd
+S13.seat	seat	13 · D-OR	S13.party
+S13.given	name	Ron	S13.name
+S13.sur	name	Wyden	S13.name
+S13.usd	amount	$43,000	S13.usd
+S14.seat	seat	14 · D-NM	S14.party
+S14.given	name	Martin	S14.name
+S14.sur	name	Heinrich	S14.name
+S14.usd	amount	$7,500	S14.usd
+S15.seat	seat	15 · I-ME	S15.party
+S15.given	name	Angus S.	S15.name
+S15.sur	name	King	S15.name
+S15.usd	amount	$5,000	S15.usd
+S16.seat	seat	16 · D-CO	S16.party
+S16.given	name	Michael F.	S16.name
+S16.sur	name	Bennet	S16.name
+S16.usd	amount	$0	S16.usd
+S17.seat	seat	17 · D-NY	S17.party
+S17.given	name	Kirsten E.	S17.name
+S17.sur	name	Gillibrand	S17.name
+S17.usd	amount	$55,000	S17.usd
+S18.seat	seat	18 · D-GA	S18.party
+S18.given	name	Jon	S18.name
+S18.sur	name	Ossoff	S18.name
+S18.usd	amount	$218,639	S18.usd
+S19.seat	seat	19 · D-AZ	S19.party
+S19.given	name	Mark	S19.name
+S19.sur	name	Kelly	S19.name
+S19.usd	amount	$19,160	S19.usd
+key	legend	Filled tile: gifts from Anthropic's employees on record. Dashed tile: $0 from them. Bar: the member's dollars on one scale.	T_KEY
+top3	note	Its three largest figures, Jon Ossoff, Mike Rounds, Mark R. Warner, hold 54.7% of its members' dollars.	T_TOP3;TOP3_NAMES;TOP3_PCT
+none	names	No gift: Susan M. Collins, Todd Young, Michael F. Bennet.	T_NONE;NONE_NAMES
+side_apart	block head	EX OFFICIO · COUNTED APART, NOT IN THE 17	T_SIDE_APART;N_COUNT
+apart.must	note (the seat table's column what_must_be_said)	ex officio: counted apart, not in the committee's N of M or its dollars	S10.must;S11.must;S20.must;S21.must
+S10.seat	seat	10 · R-SD	S10.party
+S10.given	name	John	S10.name
+S10.sur	name	Thune	S10.name
+S10.title	title	EX OFFICIO	S10.title
+S10.usd	amount	$108,000	S10.usd
+S11.seat	seat	11 · R-MS	S11.party
+S11.given	name	Roger F.	S11.name
+S11.sur	name	Wicker	S11.name
+S11.title	title	EX OFFICIO	S11.title
+S11.usd	amount	$112,000	S11.usd
+S20.seat	seat	20 · D-RI	S20.party
+S20.given	name	Jack	S20.name
+S20.sur	name	Reed	S20.name
+S20.title	title	EX OFFICIO	S20.title
+S20.usd	amount	$58,500	S20.usd
+S21.seat	seat	21 · D-NY	S21.party
+S21.given	name	Charles E.	S21.name
+S21.sur	name	Schumer	S21.name
+S21.title	title	EX OFFICIO	S21.title
+S21.usd	amount	$0	S21.usd
+foot1	foot	A record of gifts shows who received them, not why.	FOOT_1
+foot2	foot	A roster shows who sits on a committee.	FOOT_2
+foot3	foot	Members as the Senate's page listed them on Dec. 7, 2026.	FOOT_3
+foot4	foot	A member's figure is the study's count for that member, whenever given. The company's PAC and lobbyists are not in these gifts.	FOOT_4
+source	source line	Counted by script from the filings and the chambers' committee pages. Sources: Federal Election Commission filings as counted in the public gifts study (github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts); senate.gov's committee page. Built Dec. 8, 2026.	FOOT_SRC

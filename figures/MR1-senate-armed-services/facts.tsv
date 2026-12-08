@@ -1,0 +1,231 @@
+key	value	how
+N_MEMBERS	27	members counted; SUMMARY SSAS members_counted
+N_GIFT	19	members with a gift from Anthropic's employees; SUMMARY SSAS with_a_gift
+N_10K	16	members with $10,000 or more; SUMMARY SSAS with_10000_or_more
+SUM	$1,284,003	the members' gifts from Anthropic's employees, together; SUMMARY SSAS dollars
+RANK	1	rank by dollars among the ranked full committees; ALLC SSAS rank_by_dollars
+N_COMMITTEES	42	full committees ranked (rows of gifts_by_committee.tsv); ALLC
+CH_GIFT	63	senators with a gift, as listed on the day; CHAMBERS Senate as listed
+CH_N	100	senators as listed; CHAMBERS Senate as listed
+SPLIT	D: 7 of 12, $265,280.00; I: 1 of 1, $5,000.00; R: 11 of 14, $1,013,723.00	by party, as summary.tsv gives it; SUMMARY SSAS by_party_with_a_gift_of_members_and_dollars
+SPLIT_D	7 of 12	party D: members with a gift of members; dollars $265,280.00; SUMMARY SSAS by_party_with_a_gift_of_members_and_dollars
+SPLIT_D_USD	$265,280	party D: dollars; SUMMARY SSAS by_party
+SPLIT_I	1 of 1	party I: members with a gift of members; dollars $5,000.00; SUMMARY SSAS by_party_with_a_gift_of_members_and_dollars
+SPLIT_I_USD	$5,000	party I: dollars; SUMMARY SSAS by_party
+SPLIT_R	11 of 14	party R: members with a gift of members; dollars $1,013,723.00; SUMMARY SSAS by_party_with_a_gift_of_members_and_dollars
+SPLIT_R_USD	$1,013,723	party R: dollars; SUMMARY SSAS by_party
+LARGEST	$161,600	largest member: Mike Rounds; SUMMARY SSAS largest_member_usd
+PCT_2025	99.7%	share of the dollars dated 2025 or later; SUMMARY SSAS pct_of_dollars_dated_2025_or_later
+ANY3	23	members with any of the three (employees, PAC, lobbyists): notes only, not drawn; SUMMARY SSAS members_with_any_of_the_three
+S01_NAME	Wicker, Roger F.	seat 1 name as the page prints it; SEATS line 2
+S01_PS	R-MS	party and state (table columns party, state); SEATS line 2
+S01_USD	$112,000	gifts from Anthropic's employees; SEATS line 2 gifts_from_anthropic_employees_usd
+S01_GIFT	yes	with a gift; SEATS line 2 with_a_gift
+S01_SIDE	majority	side; SEATS line 2 side
+S01_TITLE	Chairman	title as printed; SEATS line 2 title_as_printed
+S01_COUNT	yes	in the count; SEATS line 2 in_the_count
+S02_NAME	Fischer, Deb	seat 2 name as the page prints it; SEATS line 3
+S02_PS	R-NE	party and state (table columns party, state); SEATS line 3
+S02_USD	$60,000	gifts from Anthropic's employees; SEATS line 3 gifts_from_anthropic_employees_usd
+S02_GIFT	yes	with a gift; SEATS line 3 with_a_gift
+S02_SIDE	majority	side; SEATS line 3 side
+S02_COUNT	yes	in the count; SEATS line 3 in_the_count
+S03_NAME	Cotton, Tom	seat 3 name as the page prints it; SEATS line 4
+S03_PS	R-AR	party and state (table columns party, state); SEATS line 4
+S03_USD	$106,000	gifts from Anthropic's employees; SEATS line 4 gifts_from_anthropic_employees_usd
+S03_GIFT	yes	with a gift; SEATS line 4 with_a_gift
+S03_SIDE	majority	side; SEATS line 4 side
+S03_COUNT	yes	in the count; SEATS line 4 in_the_count
+S04_NAME	Rounds, Mike	seat 4 name as the page prints it; SEATS line 5
+S04_PS	R-SD	party and state (table columns party, state); SEATS line 5
+S04_USD	$161,600	gifts from Anthropic's employees; SEATS line 5 gifts_from_anthropic_employees_usd
+S04_GIFT	yes	with a gift; SEATS line 5 with_a_gift
+S04_SIDE	majority	side; SEATS line 5 side
+S04_COUNT	yes	in the count; SEATS line 5 in_the_count
+S05_NAME	Ernst, Joni	seat 5 name as the page prints it; SEATS line 6
+S05_PS	R-IA	party and state (table columns party, state); SEATS line 6
+S05_USD	$0	gifts from Anthropic's employees; SEATS line 6 gifts_from_anthropic_employees_usd
+S05_GIFT	no	with a gift; SEATS line 6 with_a_gift
+S05_SIDE	majority	side; SEATS line 6 side
+S05_COUNT	yes	in the count; SEATS line 6 in_the_count
+S06_NAME	Sullivan, Dan	seat 6 name as the page prints it; SEATS line 7
+S06_PS	R-AK	party and state (table columns party, state); SEATS line 7
+S06_USD	$127,000	gifts from Anthropic's employees; SEATS line 7 gifts_from_anthropic_employees_usd
+S06_GIFT	yes	with a gift; SEATS line 7 with_a_gift
+S06_SIDE	majority	side; SEATS line 7 side
+S06_COUNT	yes	in the count; SEATS line 7 in_the_count
+S07_NAME	Cramer, Kevin	seat 7 name as the page prints it; SEATS line 8
+S07_PS	R-ND	party and state (table columns party, state); SEATS line 8
+S07_USD	$57,000	gifts from Anthropic's employees; SEATS line 8 gifts_from_anthropic_employees_usd
+S07_GIFT	yes	with a gift; SEATS line 8 with_a_gift
+S07_SIDE	majority	side; SEATS line 8 side
+S07_COUNT	yes	in the count; SEATS line 8 in_the_count
+S08_NAME	Scott, Rick	seat 8 name as the page prints it; SEATS line 9
+S08_PS	R-FL	party and state (table columns party, state); SEATS line 9
+S08_USD	$0	gifts from Anthropic's employees; SEATS line 9 gifts_from_anthropic_employees_usd
+S08_GIFT	no	with a gift; SEATS line 9 with_a_gift
+S08_SIDE	majority	side; SEATS line 9 side
+S08_COUNT	yes	in the count; SEATS line 9 in_the_count
+S09_NAME	Tuberville, Tommy	seat 9 name as the page prints it; SEATS line 10
+S09_PS	R-AL	party and state (table columns party, state); SEATS line 10
+S09_USD	$0	gifts from Anthropic's employees; SEATS line 10 gifts_from_anthropic_employees_usd
+S09_GIFT	no	with a gift; SEATS line 10 with_a_gift
+S09_SIDE	majority	side; SEATS line 10 side
+S09_COUNT	yes	in the count; SEATS line 10 in_the_count
+S10_NAME	Budd, Ted	seat 10 name as the page prints it; SEATS line 11
+S10_PS	R-NC	party and state (table columns party, state); SEATS line 11
+S10_USD	$86,000	gifts from Anthropic's employees; SEATS line 11 gifts_from_anthropic_employees_usd
+S10_GIFT	yes	with a gift; SEATS line 11 with_a_gift
+S10_SIDE	majority	side; SEATS line 11 side
+S10_COUNT	yes	in the count; SEATS line 11 in_the_count
+S11_NAME	Schmitt, Eric	seat 11 name as the page prints it; SEATS line 12
+S11_PS	R-MO	party and state (table columns party, state); SEATS line 12
+S11_USD	$60,123	gifts from Anthropic's employees; SEATS line 12 gifts_from_anthropic_employees_usd
+S11_GIFT	yes	with a gift; SEATS line 12 with_a_gift
+S11_SIDE	majority	side; SEATS line 12 side
+S11_COUNT	yes	in the count; SEATS line 12 in_the_count
+S12_NAME	Banks, Jim	seat 12 name as the page prints it; SEATS line 13
+S12_PS	R-IN	party and state (table columns party, state); SEATS line 13
+S12_USD	$67,000	gifts from Anthropic's employees; SEATS line 13 gifts_from_anthropic_employees_usd
+S12_GIFT	yes	with a gift; SEATS line 13 with_a_gift
+S12_SIDE	majority	side; SEATS line 13 side
+S12_COUNT	yes	in the count; SEATS line 13 in_the_count
+S13_NAME	Sheehy, Tim	seat 13 name as the page prints it; SEATS line 14
+S13_PS	R-MT	party and state (table columns party, state); SEATS line 14
+S13_USD	$52,000	gifts from Anthropic's employees; SEATS line 14 gifts_from_anthropic_employees_usd
+S13_GIFT	yes	with a gift; SEATS line 14 with_a_gift
+S13_SIDE	majority	side; SEATS line 14 side
+S13_COUNT	yes	in the count; SEATS line 14 in_the_count
+S14_NAME	Moody, Ashley	seat 14 name as the page prints it; SEATS line 15
+S14_PS	R-FL	party and state (table columns party, state); SEATS line 15
+S14_USD	$125,000	gifts from Anthropic's employees; SEATS line 15 gifts_from_anthropic_employees_usd
+S14_GIFT	yes	with a gift; SEATS line 15 with_a_gift
+S14_SIDE	majority	side; SEATS line 15 side
+S14_COUNT	yes	in the count; SEATS line 15 in_the_count
+S15_NAME	Reed, Jack	seat 15 name as the page prints it; SEATS line 16
+S15_PS	D-RI	party and state (table columns party, state); SEATS line 16
+S15_USD	$58,500	gifts from Anthropic's employees; SEATS line 16 gifts_from_anthropic_employees_usd
+S15_GIFT	yes	with a gift; SEATS line 16 with_a_gift
+S15_SIDE	minority	side; SEATS line 16 side
+S15_TITLE	Ranking Member	title as printed; SEATS line 16 title_as_printed
+S15_COUNT	yes	in the count; SEATS line 16 in_the_count
+S16_NAME	Shaheen, Jeanne	seat 16 name as the page prints it; SEATS line 17
+S16_PS	D-NH	party and state (table columns party, state); SEATS line 17
+S16_USD	$0	gifts from Anthropic's employees; SEATS line 17 gifts_from_anthropic_employees_usd
+S16_GIFT	no	with a gift; SEATS line 17 with_a_gift
+S16_SIDE	minority	side; SEATS line 17 side
+S16_COUNT	yes	in the count; SEATS line 17 in_the_count
+S17_NAME	Gillibrand, Kirsten E.	seat 17 name as the page prints it; SEATS line 18
+S17_PS	D-NY	party and state (table columns party, state); SEATS line 18
+S17_USD	$55,000	gifts from Anthropic's employees; SEATS line 18 gifts_from_anthropic_employees_usd
+S17_GIFT	yes	with a gift; SEATS line 18 with_a_gift
+S17_SIDE	minority	side; SEATS line 18 side
+S17_COUNT	yes	in the count; SEATS line 18 in_the_count
+S18_NAME	Blumenthal, Richard	seat 18 name as the page prints it; SEATS line 19
+S18_PS	D-CT	party and state (table columns party, state); SEATS line 19
+S18_USD	$107,000	gifts from Anthropic's employees; SEATS line 19 gifts_from_anthropic_employees_usd
+S18_GIFT	yes	with a gift; SEATS line 19 with_a_gift
+S18_SIDE	minority	side; SEATS line 19 side
+S18_COUNT	yes	in the count; SEATS line 19 in_the_count
+S19_NAME	Hirono, Mazie K.	seat 19 name as the page prints it; SEATS line 20
+S19_PS	D-HI	party and state (table columns party, state); SEATS line 20
+S19_USD	$0	gifts from Anthropic's employees; SEATS line 20 gifts_from_anthropic_employees_usd
+S19_GIFT	no	with a gift; SEATS line 20 with_a_gift
+S19_SIDE	minority	side; SEATS line 20 side
+S19_COUNT	yes	in the count; SEATS line 20 in_the_count
+S20_NAME	Kaine, Tim	seat 20 name as the page prints it; SEATS line 21
+S20_PS	D-VA	party and state (table columns party, state); SEATS line 21
+S20_USD	$0	gifts from Anthropic's employees; SEATS line 21 gifts_from_anthropic_employees_usd
+S20_GIFT	no	with a gift; SEATS line 21 with_a_gift
+S20_SIDE	minority	side; SEATS line 21 side
+S20_COUNT	yes	in the count; SEATS line 21 in_the_count
+S21_NAME	King, Angus S.	seat 21 name as the page prints it; SEATS line 22
+S21_PS	I-ME	party and state (table columns party, state); SEATS line 22
+S21_USD	$5,000	gifts from Anthropic's employees; SEATS line 22 gifts_from_anthropic_employees_usd
+S21_GIFT	yes	with a gift; SEATS line 22 with_a_gift
+S21_SIDE	minority	side; SEATS line 22 side
+S21_COUNT	yes	in the count; SEATS line 22 in_the_count
+S22_NAME	Warren, Elizabeth	seat 22 name as the page prints it; SEATS line 23
+S22_PS	D-MA	party and state (table columns party, state); SEATS line 23
+S22_USD	$0	gifts from Anthropic's employees; SEATS line 23 gifts_from_anthropic_employees_usd
+S22_GIFT	no	with a gift; SEATS line 23 with_a_gift
+S22_SIDE	minority	side; SEATS line 23 side
+S22_COUNT	yes	in the count; SEATS line 23 in_the_count
+S23_NAME	Peters, Gary C.	seat 23 name as the page prints it; SEATS line 24
+S23_PS	D-MI	party and state (table columns party, state); SEATS line 24
+S23_USD	$0	gifts from Anthropic's employees; SEATS line 24 gifts_from_anthropic_employees_usd
+S23_GIFT	no	with a gift; SEATS line 24 with_a_gift
+S23_SIDE	minority	side; SEATS line 24 side
+S23_COUNT	yes	in the count; SEATS line 24 in_the_count
+S24_NAME	Duckworth, Tammy	seat 24 name as the page prints it; SEATS line 25
+S24_PS	D-IL	party and state (table columns party, state); SEATS line 25
+S24_USD	$5,000	gifts from Anthropic's employees; SEATS line 25 gifts_from_anthropic_employees_usd
+S24_GIFT	yes	with a gift; SEATS line 25 with_a_gift
+S24_SIDE	minority	side; SEATS line 25 side
+S24_COUNT	yes	in the count; SEATS line 25 in_the_count
+S25_NAME	Rosen, Jacky	seat 25 name as the page prints it; SEATS line 26
+S25_PS	D-NV	party and state (table columns party, state); SEATS line 26
+S25_USD	$15,600	gifts from Anthropic's employees; SEATS line 26 gifts_from_anthropic_employees_usd
+S25_GIFT	yes	with a gift; SEATS line 26 with_a_gift
+S25_SIDE	minority	side; SEATS line 26 side
+S25_COUNT	yes	in the count; SEATS line 26 in_the_count
+S26_NAME	Kelly, Mark	seat 26 name as the page prints it; SEATS line 27
+S26_PS	D-AZ	party and state (table columns party, state); SEATS line 27
+S26_USD	$19,160	gifts from Anthropic's employees; SEATS line 27 gifts_from_anthropic_employees_usd
+S26_GIFT	yes	with a gift; SEATS line 27 with_a_gift
+S26_SIDE	minority	side; SEATS line 27 side
+S26_COUNT	yes	in the count; SEATS line 27 in_the_count
+S27_NAME	Slotkin, Elissa	seat 27 name as the page prints it; SEATS line 28
+S27_PS	D-MI	party and state (table columns party, state); SEATS line 28
+S27_USD	$5,020	gifts from Anthropic's employees; SEATS line 28 gifts_from_anthropic_employees_usd
+S27_GIFT	yes	with a gift; SEATS line 28 with_a_gift
+S27_SIDE	minority	side; SEATS line 28 side
+S27_COUNT	yes	in the count; SEATS line 28 in_the_count
+N_MAJ	14	majority seats; SEATS
+N_MIN	13	minority seats; SEATS
+N_ZERO	8	members with no gift; SEATS
+N_SEATS	27	seat rows on the page; SEATS
+T_KICKER	Senate Armed Services · every member · gifts from Anthropic's employees	kicker; WORDING
+T_HEADLINE	The {N_MEMBERS} members of Senate Armed Services together received {SUM} from Anthropic's employees, the most of the {N_COMMITTEES} full committees of Congress	headline; WORDING; ALLC
+T_SUB	Every member as the Senate's page listed them on Dec. 7, 2026, in the page's order, with the gifts each received from people who gave Anthropic as their employer.	subtitle; WORDING
+T_STRIP_SUM	its {N_MEMBERS} members together; first of the {N_COMMITTEES} full committees by dollars	strip label; ALLC
+T_STRIP_N	{N_GIFT} of {N_MEMBERS}	strip number; SUMMARY
+T_STRIP_N_LAB	members with a gift from Anthropic's employees	strip label; WORDING
+T_STRIP_CH	{CH_GIFT} of {CH_N}	strip number; CHAMBERS
+T_STRIP_CH_LAB	senators with a gift: the Senate's line	strip label; WORDING
+T_PARTY_HEAD	By party, as the study records it	label; SUMMARY
+T_PARTY_R	Republicans: {SPLIT_R} with a gift, {SPLIT_R_USD}	party line; SUMMARY
+T_PARTY_D	Democrats: {SPLIT_D} with a gift, {SPLIT_D_USD}	party line; SUMMARY
+T_PARTY_I	Independent: {SPLIT_I}, {SPLIT_I_USD} (King, Angus S.; listed on the {S21_SIDE} side)	party line; SUMMARY; SEATS line 22 (side; what_must_be_said); PARTIES Senate I; WORDING
+T_SIDE_MAJ	Majority · {N_MAJ} seats	side header; SEATS
+T_SIDE_MIN	Minority · {N_MIN} seats	side header; SEATS
+T_ZERO	no gift on file	tile label; SEATS
+T_LEG_GIFT	Shaded tile: a gift from Anthropic's employees ({N_GIFT})	legend; SUMMARY
+T_LEG_ZERO	Dashed tile: none on file, $0 ({N_ZERO})	legend; SEATS
+T_LEG_BAR	Bars: one scale for every tile; the longest is {LARGEST}. Figures rounded to the dollar.	legend; SUMMARY
+T_ALLIN	All {N_SEATS} seats the page printed are in the count.	note; SEATS
+T_FOOT1	A record of gifts shows who received them, not why.	required; WORDING
+T_FOOT2	A roster shows who sits on a committee.	required; WORDING
+T_FOOT3	Each member's figure is the study's count for that member, every year it holds ({PCT_2025} of these dollars dated 2025 or later). The company's PAC and lobbyists are not in these figures. A member who sits on several committees is counted on each.	foot; WORDING
+T_SOURCE	Counted by script from the filings and the chambers' committee pages. Sources: Federal Election Commission filings as counted in the public gifts study (github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts); senate.gov's committee membership page. Built Dec. 8, 2026.	source; WORDING
+F.rank1.name	Mike Rounds	the member with the largest figure; computed from SSAS_senate-armed-services.tsv, the seats in the count
+F.rank1.page_name	Rounds, Mike	the same, as the page prints the name; computed from SSAS_senate-armed-services.tsv, the seats in the count
+F.rank1.usd	$161,600	that figure, rounded half-up to the dollar; computed from SSAS_senate-armed-services.tsv, the seats in the count
+F.rank1.side	majority	that member's side as the page lists it (the seat table's column side); computed from SSAS_senate-armed-services.tsv, the seats in the count
+F.rank2.name	Dan Sullivan	the member with the second-largest figure; computed from SSAS_senate-armed-services.tsv, the seats in the count
+F.rank2.page_name	Sullivan, Dan	the same, as the page prints the name; computed from SSAS_senate-armed-services.tsv, the seats in the count
+F.rank2.usd	$127,000	that figure, rounded half-up to the dollar; computed from SSAS_senate-armed-services.tsv, the seats in the count
+F.rank2.side	majority	that member's side as the page lists it (the seat table's column side); computed from SSAS_senate-armed-services.tsv, the seats in the count
+F.rank3.name	Ashley Moody	the member with the third-largest figure; computed from SSAS_senate-armed-services.tsv, the seats in the count
+F.rank3.page_name	Moody, Ashley	the same, as the page prints the name; computed from SSAS_senate-armed-services.tsv, the seats in the count
+F.rank3.usd	$125,000	that figure, rounded half-up to the dollar; computed from SSAS_senate-armed-services.tsv, the seats in the count
+F.rank3.side	majority	that member's side as the page lists it (the seat table's column side); computed from SSAS_senate-armed-services.tsv, the seats in the count
+F.n_100k	6	members with $100,000 or more (six figures); computed from SSAS_senate-armed-services.tsv, the seats in the count
+F.n_100k_majority	5	members with $100,000 or more on the majority side; computed from SSAS_senate-armed-services.tsv, the seats in the count
+F.n_100k_minority	1	members with $100,000 or more on the minority side; computed from SSAS_senate-armed-services.tsv, the seats in the count
+F.names_100k	Wicker, Roger F.; Cotton, Tom; Rounds, Mike; Sullivan, Dan; Moody, Ashley; Blumenthal, Richard	the members with $100,000 or more, their names as the page prints them, in seat order; computed from SSAS_senate-armed-services.tsv, the seats in the count
+F.usd_100k	$738,600	their figures together; computed from SSAS_senate-armed-services.tsv, the seats in the count
+F.pct_100k	57.5%	their share of the counted members' dollars ($1,284,003); computed from SSAS_senate-armed-services.tsv, the seats in the count
+F.n_zero	8	members in the count with $0; computed from SSAS_senate-armed-services.tsv, the seats in the count
+F.title.S01	Chairman: Wicker, Roger F., $112,000	a title as the page prints it, with that seat's figure; SSAS_senate-armed-services.tsv
+F.title.S15	Ranking Member: Reed, Jack, $58,500	a title as the page prints it, with that seat's figure; SSAS_senate-armed-services.tsv

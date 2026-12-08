@@ -1,0 +1,14 @@
+n	sentence	rests_on	names
+1	14 of the 17 members of the Senate Intelligence Committee received gifts from Anthropic's employees.	N_GIFT;N_COUNT;headline;strip.a.v	
+2	Across the Senate, 63 of 100 senators received gifts from Anthropic's employees.	CH_GIFT;CH_N;strip.b.v	
+3	The committee's members are those the Senate's committee page listed on Dec. 7, 2026, each with the figure the gifts study counts for that member.	FOOT_3;sub	
+4	The committee's 17 members together received $937,899.	USD_TOTAL;N_COUNT;strip.c.v	
+5	Jon Ossoff, Mike Rounds and Mark R. Warner, its three largest figures, received 54.7% of the members' dollars.	TOP3_NAMES;TOP3_PCT;top3	Jon Ossoff;Mike Rounds;Mark R. Warner
+6	Tom Cotton, the chairman, received $106,000.	S01.name;S01.title;S01.usd;F.title.S01	Tom Cotton
+7	Mark R. Warner, the vice chairman, received $133,000.	S12.name;S12.title;S12.usd;F.title.S12	Mark R. Warner
+8	Jon Ossoff's $218,639 is the largest figure on the committee.	F.rank1.name;F.rank1.usd;S18.usd	Jon Ossoff
+9	Mike Rounds, on the majority side, has the second-largest figure on the committee, $161,600.	F.rank2.name;F.rank2.usd;F.rank2.side;S07.usd	Mike Rounds
+10	By the study's party, Democrats: 6 of 7 with a gift, $476,299; independent: 1 of 1, $5,000; Republicans: 7 of 9, $456,600.	PARTY_SPLIT;party.v	
+11	3 of the 17 members have $0 from Anthropic's employees: Susan M. Collins, Todd Young and Michael F. Bennet.	N_NONE;NONE_NAMES;none;N_COUNT;S03.usd	Susan M. Collins;Todd Young;Michael F. Bennet
+12	The 4 ex officio seats are drawn apart and are not in the count of 17.	N_APART;side_apart;apart.must	
+13	Among the ex officio seats, Roger F. Wicker's figure is $112,000 and John Thune's is $108,000.	S11.name;S11.usd;S10.name;S10.usd	Roger F. Wicker;John Thune

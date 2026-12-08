@@ -1,0 +1,22 @@
+seat_on_the_page	side	title_as_printed	name_as_the_page_prints_it	name_in_the_study	party	party_as_printed	state	in_the_count	kind_of_seat	gifts_from_anthropic_employees_usd	with_a_gift	with_10000_or_more	of_it_dated_2025_or_later_usd	anthropic_pac_usd	anthropic_lobbyists_usd	any_of_the_three	bioguide	what_must_be_said
+1	majority	Chairman	Cotton, Tom	Tom Cotton	R	R	AR	yes	member	106000.00	yes	yes	106000.00	2500.00	11500.00	yes	C001095	
+2	majority		Risch, James E.	James E. Risch	R	R	ID	yes	member	63000.00	yes	yes	63000.00	5000.00	1500.00	yes	R000584	
+3	majority		Collins, Susan M.	Susan M. Collins	R	R	ME	yes	member	0.00	no	no	0.00	0.00	8200.00	yes	C001035	
+4	majority		Cornyn, John	John Cornyn	R	R	TX	yes	member	7000.00	yes	no	7000.00	0.00	9000.00	yes	C001056	
+5	majority		Moran, Jerry	Jerry Moran	R	R	KS	yes	member	30000.00	yes	yes	30000.00	0.00	0.00	yes	M000934	
+6	majority		Lankford, James	James Lankford	R	R	OK	yes	member	3000.00	yes	no	3000.00	0.00	2500.00	yes	L000575	
+7	majority		Rounds, Mike	Mike Rounds	R	R	SD	yes	member	161600.00	yes	yes	161600.00	1500.00	4500.00	yes	R000605	
+8	majority		Young, Todd	Todd Young	R	R	IN	yes	member	0.00	no	no	0.00	0.00	4500.00	yes	Y000064	
+9	majority		Budd, Ted	Ted Budd	R	R	NC	yes	member	86000.00	yes	yes	86000.00	2500.00	500.00	yes	B001305	
+10	majority	Ex Officio	Thune, John	John Thune	R	R	SD	no	ex officio	108000.00	yes	yes	108000.00	0.00	2000.00	yes	T000250	ex officio: counted apart, not in the committee's N of M or its dollars
+11	majority	Ex Officio	Wicker, Roger F.	Roger F. Wicker	R	R	MS	no	ex officio	112000.00	yes	yes	112000.00	0.00	1500.00	yes	W000437	ex officio: counted apart, not in the committee's N of M or its dollars
+12	minority	Vice Chairman	Warner, Mark R.	Mark R. Warner	D	D	VA	yes	member	133000.00	yes	yes	133000.00	2500.00	2000.00	yes	W000805	
+13	minority		Wyden, Ron	Ron Wyden	D	D	OR	yes	member	43000.00	yes	yes	43000.00	0.00	0.00	yes	W000779	
+14	minority		Heinrich, Martin	Martin Heinrich	D	D	NM	yes	member	7500.00	yes	no	7500.00	3500.00	4000.00	yes	H001046	
+15	minority		King, Angus S.	Angus S., Jr. King	I	D	ME	yes	member	5000.00	yes	no	5000.00	0.00	1500.00	yes	K000383	the study's party is I (independent); the chamber's committee list files the seat with the minority and codes it D: print I, and say the page lists the seat on the minority side
+16	minority		Bennet, Michael F.	Michael F. Bennet	D	D	CO	yes	member	0.00	no	no	0.00	0.00	0.00	no	B001267	
+17	minority		Gillibrand, Kirsten E.	Kirsten E. Gillibrand	D	D	NY	yes	member	55000.00	yes	yes	55000.00	0.00	0.00	yes	G000555	
+18	minority		Ossoff, Jon	Jon Ossoff	D	D	GA	yes	member	218639.00	yes	yes	218639.00	0.00	0.00	yes	O000174	
+19	minority		Kelly, Mark	Mark Kelly	D	D	AZ	yes	member	19160.00	yes	yes	19160.00	3500.00	2500.00	yes	K000377	
+20	minority	Ex Officio	Reed, Jack	Jack Reed	D	D	RI	no	ex officio	58500.00	yes	yes	58500.00	3500.00	0.00	yes	R000122	ex officio: counted apart, not in the committee's N of M or its dollars
+21	minority	Ex Officio	Schumer, Charles E.	Charles E. Schumer	D	D	NY	no	ex officio	0.00	no	no	0.00	3500.00	0.00	yes	S000148	ex officio: counted apart, not in the committee's N of M or its dollars

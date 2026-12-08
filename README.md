@@ -175,6 +175,18 @@ The author, @kevinnbass on X, posts about the subject, including cards about gif
 
 [All 87 draft cards and their HTML](cards/README.md)
 
+## Figures made for posts
+
+Each folder under `figures/` holds one figure as built, the table of every string and mark drawn on it, the tables behind it, the build scripts and directions to rebuild it. A figure keeps its folder when it is posted. Counted and compared by script; not checked by a person.
+
+| Figure | Folder |
+|---|---|
+| 14 of the 17 members of the Senate Intelligence Committee received gifts from Anthropic's employees | [figures/MI1-senate-intelligence/](figures/MI1-senate-intelligence/) |
+| The 27 members of Senate Armed Services together received $1,284,003 from Anthropic's employees, the most of the 42 full committees of Congress | [figures/MR1-senate-armed-services/](figures/MR1-senate-armed-services/) |
+| 13 of the 24 members of the House China select committee received gifts from Anthropic's employees | [figures/MC1-house-china-select-committee/](figures/MC1-house-china-select-committee/) |
+| 30 of the 54 members of House Energy and Commerce received gifts from Anthropic's employees. Across the House: 149 of 431. | [figures/ME1-house-energy-and-commerce/](figures/ME1-house-energy-and-commerce/) |
+| On each of 6 committees of Congress, the members together received more than $1 million from Anthropic's employees | [figures/MA1-all-committees/](figures/MA1-all-committees/) |
+
 ## Reproduce
 
 With Python 3.11 or later and NumPy 2.3.5, run `python3 reproduce.py` from the repository root. It works offline, writes to a new directory and ends with `REPRODUCED` or `NOT REPRODUCED` with the differences. [Instructions for independent and AI-agent reproduction](AGENTS.md) · [Data dictionary and file hashes](DATA.md) · [License](LICENSE)

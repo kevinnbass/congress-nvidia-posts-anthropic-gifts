@@ -1,0 +1,163 @@
+element_id	call	text	x	y	extra
+kicker	text	SENATE INTELLIGENCE · EVERY MEMBER BY NAME	130	110	
+headline	line	14 of the 17 members of the Senate Intelligence	130	210	
+headline	line	Committee received gifts from Anthropic's employees	130	334	
+sub	line	Each tile is one seat on the committee's page, in the page's order, with the gifts the study counts for that member	130	488	line 1 of 2
+sub	line	from people who gave Anthropic as their employer, whenever given. One scale for every bar.	130	555	line 2 of 2
+strip.a	rule	#C96442	130	673.0	w=873
+strip.a.v	text	14 of 17	130	707	
+strip.a.d	line	members with a gift	130	873	line 1 of 1
+strip.b	rule	#141413	1063	673.0	w=873
+strip.b.v	text	63 of 100	1063	707	
+strip.b.d	line	senators with a gift: the Senate's own line	1063	873	line 1 of 1
+strip.c	rule	#C96442	1996	673.0	w=873
+strip.c.v	text	$937,899	1996	707	
+strip.c.d	line	its 17 members together received	1996	873	line 1 of 1
+party.h	text	By party (the study's party):	130	1013	
+party.v	text	D: 6 of 7, $476,299   ·   I: 1 of 1, $5,000   ·   R: 7 of 9, $456,600	763	1013	
+king	line	The study counts Angus S. King as an independent; the committee's page lists him in the minority.	130	1085	line 1 of 1
+side_maj	text	MAJORITY · 9 REPUBLICANS	130	1174	
+S01	tile	gift	130	1254.4	658x372
+S01.seat	text	1 · R-AR	160	1276	
+S01.given	text	Tom	160	1322	
+S01.sur	text	Cotton	160	1368	
+S01.title	text	CHAIRMAN	160	1438	
+S01.usd	text	$106,000	160	1514	
+S01	bar	106000.00	160	1586.4	len=290;full=598;max=218639.00
+S02	tile	gift	824	1254.4	658x372
+S02.seat	text	2 · R-ID	854	1276	
+S02.given	text	James E.	854	1322	
+S02.sur	text	Risch	854	1368	
+S02.usd	text	$63,000	854	1514	
+S02	bar	63000.00	854	1586.4	len=172;full=598;max=218639.00
+S03	tile	none	1518	1254.4	658x372
+S03.seat	text	3 · R-ME	1548	1276	
+S03.given	text	Susan M.	1548	1322	
+S03.sur	text	Collins	1548	1368	
+S03.usd	text	$0	1548	1514	
+S03	bar	0.00	1548	1586.4	len=0;full=598;max=218639.00
+S04	tile	gift	2212	1254.4	658x372
+S04.seat	text	4 · R-TX	2242	1276	
+S04.given	text	John	2242	1322	
+S04.sur	text	Cornyn	2242	1368	
+S04.usd	text	$7,000	2242	1514	
+S04	bar	7000.00	2242	1586.4	len=19;full=598;max=218639.00
+S05	tile	gift	130	1662.4	658x372
+S05.seat	text	5 · R-KS	160	1684	
+S05.given	text	Jerry	160	1730	
+S05.sur	text	Moran	160	1776	
+S05.usd	text	$30,000	160	1922	
+S05	bar	30000.00	160	1994.4	len=82;full=598;max=218639.00
+S06	tile	gift	824	1662.4	658x372
+S06.seat	text	6 · R-OK	854	1684	
+S06.given	text	James	854	1730	
+S06.sur	text	Lankford	854	1776	
+S06.usd	text	$3,000	854	1922	
+S06	bar	3000.00	854	1994.4	len=8;full=598;max=218639.00
+S07	tile	gift	1518	1662.4	658x372
+S07.seat	text	7 · R-SD	1548	1684	
+S07.given	text	Mike	1548	1730	
+S07.sur	text	Rounds	1548	1776	
+S07.usd	text	$161,600	1548	1922	
+S07	bar	161600.00	1548	1994.4	len=442;full=598;max=218639.00
+S08	tile	none	2212	1662.4	658x372
+S08.seat	text	8 · R-IN	2242	1684	
+S08.given	text	Todd	2242	1730	
+S08.sur	text	Young	2242	1776	
+S08.usd	text	$0	2242	1922	
+S08	bar	0.00	2242	1994.4	len=0;full=598;max=218639.00
+S09	tile	gift	130	2070.4	658x372
+S09.seat	text	9 · R-NC	160	2092	
+S09.given	text	Ted	160	2138	
+S09.sur	text	Budd	160	2184	
+S09.usd	text	$86,000	160	2330	
+S09	bar	86000.00	160	2402.4	len=235;full=598;max=218639.00
+side_min	text	MINORITY · 8 MEMBERS	130	2492	
+S12	tile	gift	130	2572.4	658x372
+S12.seat	text	12 · D-VA	160	2594	
+S12.given	text	Mark R.	160	2640	
+S12.sur	text	Warner	160	2686	
+S12.title	text	VICE CHAIRMAN	160	2756	
+S12.usd	text	$133,000	160	2832	
+S12	bar	133000.00	160	2904.4	len=364;full=598;max=218639.00
+S13	tile	gift	824	2572.4	658x372
+S13.seat	text	13 · D-OR	854	2594	
+S13.given	text	Ron	854	2640	
+S13.sur	text	Wyden	854	2686	
+S13.usd	text	$43,000	854	2832	
+S13	bar	43000.00	854	2904.4	len=118;full=598;max=218639.00
+S14	tile	gift	1518	2572.4	658x372
+S14.seat	text	14 · D-NM	1548	2594	
+S14.given	text	Martin	1548	2640	
+S14.sur	text	Heinrich	1548	2686	
+S14.usd	text	$7,500	1548	2832	
+S14	bar	7500.00	1548	2904.4	len=21;full=598;max=218639.00
+S15	tile	gift	2212	2572.4	658x372
+S15.seat	text	15 · I-ME	2242	2594	
+S15.given	text	Angus S.	2242	2640	
+S15.sur	text	King	2242	2686	
+S15.usd	text	$5,000	2242	2832	
+S15	bar	5000.00	2242	2904.4	len=14;full=598;max=218639.00
+S16	tile	none	130	2980.4	658x372
+S16.seat	text	16 · D-CO	160	3002	
+S16.given	text	Michael F.	160	3048	
+S16.sur	text	Bennet	160	3094	
+S16.usd	text	$0	160	3240	
+S16	bar	0.00	160	3312.4	len=0;full=598;max=218639.00
+S17	tile	gift	824	2980.4	658x372
+S17.seat	text	17 · D-NY	854	3002	
+S17.given	text	Kirsten E.	854	3048	
+S17.sur	text	Gillibrand	854	3094	
+S17.usd	text	$55,000	854	3240	
+S17	bar	55000.00	854	3312.4	len=150;full=598;max=218639.00
+S18	tile	gift	1518	2980.4	658x372
+S18.seat	text	18 · D-GA	1548	3002	
+S18.given	text	Jon	1548	3048	
+S18.sur	text	Ossoff	1548	3094	
+S18.usd	text	$218,639	1548	3240	
+S18	bar	218639.00	1548	3312.4	len=598;full=598;max=218639.00
+S19	tile	gift	2212	2980.4	658x372
+S19.seat	text	19 · D-AZ	2242	3002	
+S19.given	text	Mark	2242	3048	
+S19.sur	text	Kelly	2242	3094	
+S19.usd	text	$19,160	2242	3240	
+S19	bar	19160.00	2242	3312.4	len=52;full=598;max=218639.00
+key	line	Filled tile: gifts from Anthropic's employees on record. Dashed tile: $0 from them. Bar: the member's dollars on one scale.	130	3392	line 1 of 1
+top3	line	Its three largest figures, Jon Ossoff, Mike Rounds, Mark R. Warner, hold 54.7% of its members' dollars.	130	3464	line 1 of 1
+none	line	No gift: Susan M. Collins, Todd Young, Michael F. Bennet.	130	3531	line 1 of 1
+side_apart	text	EX OFFICIO · COUNTED APART, NOT IN THE 17	130	3698	
+apart.must	line	ex officio: counted apart, not in the committee's N of M or its dollars	130	3778	line 1 of 1
+S10	tile	apart	130	3853.4	658x372
+S10.seat	text	10 · R-SD	160	3875	
+S10.given	text	John	160	3921	
+S10.sur	text	Thune	160	3967	
+S10.title	text	EX OFFICIO	160	4037	
+S10.usd	text	$108,000	160	4113	
+S10	bar	108000.00	160	4185.4	len=295;full=598;max=218639.00
+S11	tile	apart	824	3853.4	658x372
+S11.seat	text	11 · R-MS	854	3875	
+S11.given	text	Roger F.	854	3921	
+S11.sur	text	Wicker	854	3967	
+S11.title	text	EX OFFICIO	854	4037	
+S11.usd	text	$112,000	854	4113	
+S11	bar	112000.00	854	4185.4	len=306;full=598;max=218639.00
+S20	tile	apart	1518	3853.4	658x372
+S20.seat	text	20 · D-RI	1548	3875	
+S20.given	text	Jack	1548	3921	
+S20.sur	text	Reed	1548	3967	
+S20.title	text	EX OFFICIO	1548	4037	
+S20.usd	text	$58,500	1548	4113	
+S20	bar	58500.00	1548	4185.4	len=160;full=598;max=218639.00
+S21	tile	apart	2212	3853.4	658x372
+S21.seat	text	21 · D-NY	2242	3875	
+S21.given	text	Charles E.	2242	3921	
+S21.sur	text	Schumer	2242	3967	
+S21.title	text	EX OFFICIO	2242	4037	
+S21.usd	text	$0	2242	4113	
+S21	bar	0.00	2242	4185.4	len=0;full=598;max=218639.00
+foot1	line	A record of gifts shows who received them, not why.	130	4335	line 1 of 1
+foot2	line	A roster shows who sits on a committee.	130	4398	line 1 of 1
+foot3	line	Members as the Senate's page listed them on Dec. 7, 2026.	130	4460	line 1 of 1
+foot4	line	A member's figure is the study's count for that member, whenever given. The company's PAC and lobbyists are not in these gifts.	130	4523	line 1 of 1
+source	line	Counted by script from the filings and the chambers' committee pages. Sources: Federal Election Commission filings as counted in the public gifts study	130	4596	line 1 of 2
+source	line	(github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts); senate.gov's committee page. Built Dec. 8, 2026.	130	4644	line 2 of 2

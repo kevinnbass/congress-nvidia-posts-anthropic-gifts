@@ -1,0 +1,547 @@
+id	value	kind	source_file	source_row	source_column	source_words
+CH.Senate.with	63	chamber line: members with a gift	chambers.tsv	data row 1 (Senate, as listed on senate.gov, read 2026-12-08 (UTC))	with_any_gift	63
+CH.Senate.members	100	chamber line: members	chambers.tsv	data row 1 (Senate)	members	100
+CH.Senate.pct	63.0	chamber line share, recomputed	chambers.tsv	data row 1 (Senate)	with_any_gift/members	63/100
+CH.House.with	149	chamber line: members with a gift	chambers.tsv	data row 2 (House, as the Clerk lists them, read 2026-12-08 (UTC))	with_any_gift	149
+CH.House.members	431	chamber line: members	chambers.tsv	data row 2 (House)	members	431
+CH.House.pct	34.6	chamber line share, recomputed	chambers.tsv	data row 2 (House)	with_any_gift/members	149/431
+C01.rank	1	rank by dollars	gifts_by_committee.tsv	data row 1 (SSAS)	rank_by_dollars	1
+C01.chamber	Senate	chamber	gifts_by_committee.tsv	data row 1 (SSAS)	chamber	Senate
+C01.code	SSAS	committee code	gifts_by_committee.tsv	data row 1 (SSAS)	code	SSAS
+C01.name	Senate Armed Services	committee name by the name rule	gifts_by_committee.tsv	data row 1 (SSAS)	committee_as_printed	Committee on Armed Services
+C01.members	27	members counted	gifts_by_committee.tsv	data row 1 (SSAS)	members_counted	27
+C01.with	19	members with a gift	gifts_by_committee.tsv	data row 1 (SSAS)	with_any_gift	19
+C01.nofm	19 of 27	label: members with a gift of members counted	gifts_by_committee.tsv	data row 1 (SSAS)	with_any_gift; members_counted	19; 27
+C01.dollars	1284003.00	dollars to the committee's members (bar length)	gifts_by_committee.tsv	data row 1 (SSAS)	dollars	1284003.00
+C01.dollars_label	$1,284,003	bar label, rounded to the dollar	gifts_by_committee.tsv	data row 1 (SSAS)	dollars	1284003.00
+C01.pct	70.4	share with a gift, recomputed (dot)	gifts_by_committee.tsv	data row 1 (SSAS)	with_any_gift/members_counted; pct_with_any_gift	19/27; 70.4
+C01.line	63.0	its chamber's line (Senate) (tick)	chambers.tsv	Senate as listed on the day	with_any_gift/members	63/100
+C01.points	+7.4 pts	share minus its chamber's line, points (exact, then rounded)	points_vs_chamber.tsv	data row 1 (SSAS)	points_vs_chamber_exact_then_rounded	7.4 (19/27 - 63/100)
+C02.rank	2	rank by dollars	gifts_by_committee.tsv	data row 2 (SSAP)	rank_by_dollars	2
+C02.chamber	Senate	chamber	gifts_by_committee.tsv	data row 2 (SSAP)	chamber	Senate
+C02.code	SSAP	committee code	gifts_by_committee.tsv	data row 2 (SSAP)	code	SSAP
+C02.name	Senate Appropriations	committee name by the name rule	gifts_by_committee.tsv	data row 2 (SSAP)	committee_as_printed	Committee on Appropriations
+C02.members	29	members counted	gifts_by_committee.tsv	data row 2 (SSAP)	members_counted	29
+C02.with	17	members with a gift	gifts_by_committee.tsv	data row 2 (SSAP)	with_any_gift	17
+C02.nofm	17 of 29	label: members with a gift of members counted	gifts_by_committee.tsv	data row 2 (SSAP)	with_any_gift; members_counted	17; 29
+C02.dollars	1164539.00	dollars to the committee's members (bar length)	gifts_by_committee.tsv	data row 2 (SSAP)	dollars	1164539.00
+C02.dollars_label	$1,164,539	bar label, rounded to the dollar	gifts_by_committee.tsv	data row 2 (SSAP)	dollars	1164539.00
+C02.pct	58.6	share with a gift, recomputed (dot)	gifts_by_committee.tsv	data row 2 (SSAP)	with_any_gift/members_counted; pct_with_any_gift	17/29; 58.6
+C02.line	63.0	its chamber's line (Senate) (tick)	chambers.tsv	Senate as listed on the day	with_any_gift/members	63/100
+C02.points	−4.4 pts	share minus its chamber's line, points (exact, then rounded)	points_vs_chamber.tsv	data row 2 (SSAP)	points_vs_chamber_exact_then_rounded	-4.4 (17/29 - 63/100)
+C03.rank	3	rank by dollars	gifts_by_committee.tsv	data row 3 (SSBK)	rank_by_dollars	3
+C03.chamber	Senate	chamber	gifts_by_committee.tsv	data row 3 (SSBK)	chamber	Senate
+C03.code	SSBK	committee code	gifts_by_committee.tsv	data row 3 (SSBK)	code	SSBK
+C03.name	Senate Banking, Housing, and Urban Affairs	committee name by the name rule	gifts_by_committee.tsv	data row 3 (SSBK)	committee_as_printed	Committee on Banking, Housing, and Urban Affairs
+C03.members	24	members counted	gifts_by_committee.tsv	data row 3 (SSBK)	members_counted	24
+C03.with	17	members with a gift	gifts_by_committee.tsv	data row 3 (SSBK)	with_any_gift	17
+C03.nofm	17 of 24	label: members with a gift of members counted	gifts_by_committee.tsv	data row 3 (SSBK)	with_any_gift; members_counted	17; 24
+C03.dollars	1100940.00	dollars to the committee's members (bar length)	gifts_by_committee.tsv	data row 3 (SSBK)	dollars	1100940.00
+C03.dollars_label	$1,100,940	bar label, rounded to the dollar	gifts_by_committee.tsv	data row 3 (SSBK)	dollars	1100940.00
+C03.pct	70.8	share with a gift, recomputed (dot)	gifts_by_committee.tsv	data row 3 (SSBK)	with_any_gift/members_counted; pct_with_any_gift	17/24; 70.8
+C03.line	63.0	its chamber's line (Senate) (tick)	chambers.tsv	Senate as listed on the day	with_any_gift/members	63/100
+C03.points	+7.8 pts	share minus its chamber's line, points (exact, then rounded)	points_vs_chamber.tsv	data row 3 (SSBK)	points_vs_chamber_exact_then_rounded	7.8 (17/24 - 63/100)
+C04.rank	4	rank by dollars	gifts_by_committee.tsv	data row 4 (SSCM)	rank_by_dollars	4
+C04.chamber	Senate	chamber	gifts_by_committee.tsv	data row 4 (SSCM)	chamber	Senate
+C04.code	SSCM	committee code	gifts_by_committee.tsv	data row 4 (SSCM)	code	SSCM
+C04.name	Senate Commerce, Science, and Transportation	committee name by the name rule	gifts_by_committee.tsv	data row 4 (SSCM)	committee_as_printed	Committee on Commerce, Science, and Transportation
+C04.members	28	members counted	gifts_by_committee.tsv	data row 4 (SSCM)	members_counted	28
+C04.with	19	members with a gift	gifts_by_committee.tsv	data row 4 (SSCM)	with_any_gift	19
+C04.nofm	19 of 28	label: members with a gift of members counted	gifts_by_committee.tsv	data row 4 (SSCM)	with_any_gift; members_counted	19; 28
+C04.dollars	1067223.00	dollars to the committee's members (bar length)	gifts_by_committee.tsv	data row 4 (SSCM)	dollars	1067223.00
+C04.dollars_label	$1,067,223	bar label, rounded to the dollar	gifts_by_committee.tsv	data row 4 (SSCM)	dollars	1067223.00
+C04.pct	67.9	share with a gift, recomputed (dot)	gifts_by_committee.tsv	data row 4 (SSCM)	with_any_gift/members_counted; pct_with_any_gift	19/28; 67.9
+C04.line	63.0	its chamber's line (Senate) (tick)	chambers.tsv	Senate as listed on the day	with_any_gift/members	63/100
+C04.points	+4.9 pts	share minus its chamber's line, points (exact, then rounded)	points_vs_chamber.tsv	data row 4 (SSCM)	points_vs_chamber_exact_then_rounded	4.9 (19/28 - 63/100)
+C05.rank	5	rank by dollars	gifts_by_committee.tsv	data row 5 (SSEV)	rank_by_dollars	5
+C05.chamber	Senate	chamber	gifts_by_committee.tsv	data row 5 (SSEV)	chamber	Senate
+C05.code	SSEV	committee code	gifts_by_committee.tsv	data row 5 (SSEV)	code	SSEV
+C05.name	Senate Environment and Public Works	committee name by the name rule	gifts_by_committee.tsv	data row 5 (SSEV)	committee_as_printed	Committee on Environment and Public Works
+C05.members	19	members counted	gifts_by_committee.tsv	data row 5 (SSEV)	members_counted	19
+C05.with	14	members with a gift	gifts_by_committee.tsv	data row 5 (SSEV)	with_any_gift	14
+C05.nofm	14 of 19	label: members with a gift of members counted	gifts_by_committee.tsv	data row 5 (SSEV)	with_any_gift; members_counted	14; 19
+C05.dollars	1026940.00	dollars to the committee's members (bar length)	gifts_by_committee.tsv	data row 5 (SSEV)	dollars	1026940.00
+C05.dollars_label	$1,026,940	bar label, rounded to the dollar	gifts_by_committee.tsv	data row 5 (SSEV)	dollars	1026940.00
+C05.pct	73.7	share with a gift, recomputed (dot)	gifts_by_committee.tsv	data row 5 (SSEV)	with_any_gift/members_counted; pct_with_any_gift	14/19; 73.7
+C05.line	63.0	its chamber's line (Senate) (tick)	chambers.tsv	Senate as listed on the day	with_any_gift/members	63/100
+C05.points	+10.7 pts	share minus its chamber's line, points (exact, then rounded)	points_vs_chamber.tsv	data row 5 (SSEV)	points_vs_chamber_exact_then_rounded	10.7 (14/19 - 63/100)
+C06.rank	6	rank by dollars	gifts_by_committee.tsv	data row 6 (IF00)	rank_by_dollars	6
+C06.chamber	House	chamber	gifts_by_committee.tsv	data row 6 (IF00)	chamber	House
+C06.code	IF00	committee code	gifts_by_committee.tsv	data row 6 (IF00)	code	IF00
+C06.name	House Energy and Commerce	committee name by the name rule	gifts_by_committee.tsv	data row 6 (IF00)	committee_as_printed	Committee on Energy and Commerce
+C06.members	54	members counted	gifts_by_committee.tsv	data row 6 (IF00)	members_counted	54
+C06.with	30	members with a gift	gifts_by_committee.tsv	data row 6 (IF00)	with_any_gift	30
+C06.nofm	30 of 54	label: members with a gift of members counted	gifts_by_committee.tsv	data row 6 (IF00)	with_any_gift; members_counted	30; 54
+C06.dollars	1014436.77	dollars to the committee's members (bar length)	gifts_by_committee.tsv	data row 6 (IF00)	dollars	1014436.77
+C06.dollars_label	$1,014,437	bar label, rounded to the dollar	gifts_by_committee.tsv	data row 6 (IF00)	dollars	1014436.77
+C06.pct	55.6	share with a gift, recomputed (dot)	gifts_by_committee.tsv	data row 6 (IF00)	with_any_gift/members_counted; pct_with_any_gift	30/54; 55.6
+C06.line	34.6	its chamber's line (House) (tick)	chambers.tsv	House as listed on the day	with_any_gift/members	149/431
+C06.points	+21.0 pts	share minus its chamber's line, points (exact, then rounded)	points_vs_chamber.tsv	data row 6 (IF00)	points_vs_chamber_exact_then_rounded	21.0 (30/54 - 149/431)
+C07.rank	7	rank by dollars	gifts_by_committee.tsv	data row 7 (SLIN)	rank_by_dollars	7
+C07.chamber	Senate	chamber	gifts_by_committee.tsv	data row 7 (SLIN)	chamber	Senate
+C07.code	SLIN	committee code	gifts_by_committee.tsv	data row 7 (SLIN)	code	SLIN
+C07.name	Senate Select Committee on Intelligence	committee name by the name rule	gifts_by_committee.tsv	data row 7 (SLIN)	committee_as_printed	Select Committee on Intelligence
+C07.members	17	members counted	gifts_by_committee.tsv	data row 7 (SLIN)	members_counted	17
+C07.with	14	members with a gift	gifts_by_committee.tsv	data row 7 (SLIN)	with_any_gift	14
+C07.nofm	14 of 17	label: members with a gift of members counted	gifts_by_committee.tsv	data row 7 (SLIN)	with_any_gift; members_counted	14; 17
+C07.dollars	937899.00	dollars to the committee's members (bar length)	gifts_by_committee.tsv	data row 7 (SLIN)	dollars	937899.00
+C07.dollars_label	$937,899	bar label, rounded to the dollar	gifts_by_committee.tsv	data row 7 (SLIN)	dollars	937899.00
+C07.pct	82.4	share with a gift, recomputed (dot)	gifts_by_committee.tsv	data row 7 (SLIN)	with_any_gift/members_counted; pct_with_any_gift	14/17; 82.4
+C07.line	63.0	its chamber's line (Senate) (tick)	chambers.tsv	Senate as listed on the day	with_any_gift/members	63/100
+C07.points	+19.4 pts	share minus its chamber's line, points (exact, then rounded)	points_vs_chamber.tsv	data row 7 (SLIN)	points_vs_chamber_exact_then_rounded	19.4 (14/17 - 63/100)
+C07.mark	*	marker to the foot note on ex officio members	gifts_by_committee.tsv	data row 7 (SLIN)	note	4 ex officio members counted apart (John Thune $108,000, Roger F. Wicker $112,000, Jack Reed $58,500, Charles E. Schumer $0); with them 21 members, 17 with a gift, 13 with $10,000 or more, $1,216,399.00
+C08.rank	8	rank by dollars	gifts_by_committee.tsv	data row 8 (SSRA)	rank_by_dollars	8
+C08.chamber	Senate	chamber	gifts_by_committee.tsv	data row 8 (SSRA)	chamber	Senate
+C08.code	SSRA	committee code	gifts_by_committee.tsv	data row 8 (SSRA)	code	SSRA
+C08.name	Senate Rules and Administration	committee name by the name rule	gifts_by_committee.tsv	data row 8 (SSRA)	committee_as_printed	Committee on Rules and Administration
+C08.members	17	members counted	gifts_by_committee.tsv	data row 8 (SSRA)	members_counted	17
+C08.with	10	members with a gift	gifts_by_committee.tsv	data row 8 (SSRA)	with_any_gift	10
+C08.nofm	10 of 17	label: members with a gift of members counted	gifts_by_committee.tsv	data row 8 (SSRA)	with_any_gift; members_counted	10; 17
+C08.dollars	789089.00	dollars to the committee's members (bar length)	gifts_by_committee.tsv	data row 8 (SSRA)	dollars	789089.00
+C08.dollars_label	$789,089	bar label, rounded to the dollar	gifts_by_committee.tsv	data row 8 (SSRA)	dollars	789089.00
+C08.pct	58.8	share with a gift, recomputed (dot)	gifts_by_committee.tsv	data row 8 (SSRA)	with_any_gift/members_counted; pct_with_any_gift	10/17; 58.8
+C08.line	63.0	its chamber's line (Senate) (tick)	chambers.tsv	Senate as listed on the day	with_any_gift/members	63/100
+C08.points	−4.2 pts	share minus its chamber's line, points (exact, then rounded)	points_vs_chamber.tsv	data row 8 (SSRA)	points_vs_chamber_exact_then_rounded	-4.2 (10/17 - 63/100)
+C09.rank	9	rank by dollars	gifts_by_committee.tsv	data row 9 (SSBU)	rank_by_dollars	9
+C09.chamber	Senate	chamber	gifts_by_committee.tsv	data row 9 (SSBU)	chamber	Senate
+C09.code	SSBU	committee code	gifts_by_committee.tsv	data row 9 (SSBU)	code	SSBU
+C09.name	Senate Budget	committee name by the name rule	gifts_by_committee.tsv	data row 9 (SSBU)	committee_as_printed	Committee on the Budget
+C09.members	21	members counted	gifts_by_committee.tsv	data row 9 (SSBU)	members_counted	21
+C09.with	12	members with a gift	gifts_by_committee.tsv	data row 9 (SSBU)	with_any_gift	12
+C09.nofm	12 of 21	label: members with a gift of members counted	gifts_by_committee.tsv	data row 9 (SSBU)	with_any_gift; members_counted	12; 21
+C09.dollars	775260.00	dollars to the committee's members (bar length)	gifts_by_committee.tsv	data row 9 (SSBU)	dollars	775260.00
+C09.dollars_label	$775,260	bar label, rounded to the dollar	gifts_by_committee.tsv	data row 9 (SSBU)	dollars	775260.00
+C09.pct	57.1	share with a gift, recomputed (dot)	gifts_by_committee.tsv	data row 9 (SSBU)	with_any_gift/members_counted; pct_with_any_gift	12/21; 57.1
+C09.line	63.0	its chamber's line (Senate) (tick)	chambers.tsv	Senate as listed on the day	with_any_gift/members	63/100
+C09.points	−5.9 pts	share minus its chamber's line, points (exact, then rounded)	points_vs_chamber.tsv	data row 9 (SSBU)	points_vs_chamber_exact_then_rounded	-5.9 (12/21 - 63/100)
+C10.rank	10	rank by dollars	gifts_by_committee.tsv	data row 10 (SSHR)	rank_by_dollars	10
+C10.chamber	Senate	chamber	gifts_by_committee.tsv	data row 10 (SSHR)	chamber	Senate
+C10.code	SSHR	committee code	gifts_by_committee.tsv	data row 10 (SSHR)	code	SSHR
+C10.name	Senate Health, Education, Labor, and Pensions	committee name by the name rule	gifts_by_committee.tsv	data row 10 (SSHR)	committee_as_printed	Committee on Health, Education, Labor, and Pensions
+C10.members	23	members counted	gifts_by_committee.tsv	data row 10 (SSHR)	members_counted	23
+C10.with	17	members with a gift	gifts_by_committee.tsv	data row 10 (SSHR)	with_any_gift	17
+C10.nofm	17 of 23	label: members with a gift of members counted	gifts_by_committee.tsv	data row 10 (SSHR)	with_any_gift; members_counted	17; 23
+C10.dollars	712530.00	dollars to the committee's members (bar length)	gifts_by_committee.tsv	data row 10 (SSHR)	dollars	712530.00
+C10.dollars_label	$712,530	bar label, rounded to the dollar	gifts_by_committee.tsv	data row 10 (SSHR)	dollars	712530.00
+C10.pct	73.9	share with a gift, recomputed (dot)	gifts_by_committee.tsv	data row 10 (SSHR)	with_any_gift/members_counted; pct_with_any_gift	17/23; 73.9
+C10.line	63.0	its chamber's line (Senate) (tick)	chambers.tsv	Senate as listed on the day	with_any_gift/members	63/100
+C10.points	+10.9 pts	share minus its chamber's line, points (exact, then rounded)	points_vs_chamber.tsv	data row 10 (SSHR)	points_vs_chamber_exact_then_rounded	10.9 (17/23 - 63/100)
+C11.rank	11	rank by dollars	gifts_by_committee.tsv	data row 11 (SSJU)	rank_by_dollars	11
+C11.chamber	Senate	chamber	gifts_by_committee.tsv	data row 11 (SSJU)	chamber	Senate
+C11.code	SSJU	committee code	gifts_by_committee.tsv	data row 11 (SSJU)	code	SSJU
+C11.name	Senate Judiciary	committee name by the name rule	gifts_by_committee.tsv	data row 11 (SSJU)	committee_as_printed	Committee on the Judiciary
+C11.members	22	members counted	gifts_by_committee.tsv	data row 11 (SSJU)	members_counted	22
+C11.with	14	members with a gift	gifts_by_committee.tsv	data row 11 (SSJU)	with_any_gift	14
+C11.nofm	14 of 22	label: members with a gift of members counted	gifts_by_committee.tsv	data row 11 (SSJU)	with_any_gift; members_counted	14; 22
+C11.dollars	694423.00	dollars to the committee's members (bar length)	gifts_by_committee.tsv	data row 11 (SSJU)	dollars	694423.00
+C11.dollars_label	$694,423	bar label, rounded to the dollar	gifts_by_committee.tsv	data row 11 (SSJU)	dollars	694423.00
+C11.pct	63.6	share with a gift, recomputed (dot)	gifts_by_committee.tsv	data row 11 (SSJU)	with_any_gift/members_counted; pct_with_any_gift	14/22; 63.6
+C11.line	63.0	its chamber's line (Senate) (tick)	chambers.tsv	Senate as listed on the day	with_any_gift/members	63/100
+C11.points	+0.6 pts	share minus its chamber's line, points (exact, then rounded)	points_vs_chamber.tsv	data row 11 (SSJU)	points_vs_chamber_exact_then_rounded	0.6 (14/22 - 63/100)
+C12.rank	12	rank by dollars	gifts_by_committee.tsv	data row 12 (SSFR)	rank_by_dollars	12
+C12.chamber	Senate	chamber	gifts_by_committee.tsv	data row 12 (SSFR)	chamber	Senate
+C12.code	SSFR	committee code	gifts_by_committee.tsv	data row 12 (SSFR)	code	SSFR
+C12.name	Senate Foreign Relations	committee name by the name rule	gifts_by_committee.tsv	data row 12 (SSFR)	committee_as_printed	Committee on Foreign Relations
+C12.members	22	members counted	gifts_by_committee.tsv	data row 12 (SSFR)	members_counted	22
+C12.with	13	members with a gift	gifts_by_committee.tsv	data row 12 (SSFR)	with_any_gift	13
+C12.nofm	13 of 22	label: members with a gift of members counted	gifts_by_committee.tsv	data row 12 (SSFR)	with_any_gift; members_counted	13; 22
+C12.dollars	665150.00	dollars to the committee's members (bar length)	gifts_by_committee.tsv	data row 12 (SSFR)	dollars	665150.00
+C12.dollars_label	$665,150	bar label, rounded to the dollar	gifts_by_committee.tsv	data row 12 (SSFR)	dollars	665150.00
+C12.pct	59.1	share with a gift, recomputed (dot)	gifts_by_committee.tsv	data row 12 (SSFR)	with_any_gift/members_counted; pct_with_any_gift	13/22; 59.1
+C12.line	63.0	its chamber's line (Senate) (tick)	chambers.tsv	Senate as listed on the day	with_any_gift/members	63/100
+C12.points	−3.9 pts	share minus its chamber's line, points (exact, then rounded)	points_vs_chamber.tsv	data row 12 (SSFR)	points_vs_chamber_exact_then_rounded	-3.9 (13/22 - 63/100)
+C13.rank	13	rank by dollars	gifts_by_committee.tsv	data row 13 (SSSB)	rank_by_dollars	13
+C13.chamber	Senate	chamber	gifts_by_committee.tsv	data row 13 (SSSB)	chamber	Senate
+C13.code	SSSB	committee code	gifts_by_committee.tsv	data row 13 (SSSB)	code	SSSB
+C13.name	Senate Small Business and Entrepreneurship	committee name by the name rule	gifts_by_committee.tsv	data row 13 (SSSB)	committee_as_printed	Committee on Small Business and Entrepreneurship
+C13.members	19	members counted	gifts_by_committee.tsv	data row 13 (SSSB)	members_counted	19
+C13.with	11	members with a gift	gifts_by_committee.tsv	data row 13 (SSSB)	with_any_gift	11
+C13.nofm	11 of 19	label: members with a gift of members counted	gifts_by_committee.tsv	data row 13 (SSSB)	with_any_gift; members_counted	11; 19
+C13.dollars	659650.00	dollars to the committee's members (bar length)	gifts_by_committee.tsv	data row 13 (SSSB)	dollars	659650.00
+C13.dollars_label	$659,650	bar label, rounded to the dollar	gifts_by_committee.tsv	data row 13 (SSSB)	dollars	659650.00
+C13.pct	57.9	share with a gift, recomputed (dot)	gifts_by_committee.tsv	data row 13 (SSSB)	with_any_gift/members_counted; pct_with_any_gift	11/19; 57.9
+C13.line	63.0	its chamber's line (Senate) (tick)	chambers.tsv	Senate as listed on the day	with_any_gift/members	63/100
+C13.points	−5.1 pts	share minus its chamber's line, points (exact, then rounded)	points_vs_chamber.tsv	data row 13 (SSSB)	points_vs_chamber_exact_then_rounded	-5.1 (11/19 - 63/100)
+C14.rank	14	rank by dollars	gifts_by_committee.tsv	data row 14 (SSFI)	rank_by_dollars	14
+C14.chamber	Senate	chamber	gifts_by_committee.tsv	data row 14 (SSFI)	chamber	Senate
+C14.code	SSFI	committee code	gifts_by_committee.tsv	data row 14 (SSFI)	code	SSFI
+C14.name	Senate Finance	committee name by the name rule	gifts_by_committee.tsv	data row 14 (SSFI)	committee_as_printed	Committee on Finance
+C14.members	27	members counted	gifts_by_committee.tsv	data row 14 (SSFI)	members_counted	27
+C14.with	16	members with a gift	gifts_by_committee.tsv	data row 14 (SSFI)	with_any_gift	16
+C14.nofm	16 of 27	label: members with a gift of members counted	gifts_by_committee.tsv	data row 14 (SSFI)	with_any_gift; members_counted	16; 27
+C14.dollars	607510.00	dollars to the committee's members (bar length)	gifts_by_committee.tsv	data row 14 (SSFI)	dollars	607510.00
+C14.dollars_label	$607,510	bar label, rounded to the dollar	gifts_by_committee.tsv	data row 14 (SSFI)	dollars	607510.00
+C14.pct	59.3	share with a gift, recomputed (dot)	gifts_by_committee.tsv	data row 14 (SSFI)	with_any_gift/members_counted; pct_with_any_gift	16/27; 59.3
+C14.line	63.0	its chamber's line (Senate) (tick)	chambers.tsv	Senate as listed on the day	with_any_gift/members	63/100
+C14.points	−3.7 pts	share minus its chamber's line, points (exact, then rounded)	points_vs_chamber.tsv	data row 14 (SSFI)	points_vs_chamber_exact_then_rounded	-3.7 (16/27 - 63/100)
+C15.rank	15	rank by dollars	gifts_by_committee.tsv	data row 15 (SSVA)	rank_by_dollars	15
+C15.chamber	Senate	chamber	gifts_by_committee.tsv	data row 15 (SSVA)	chamber	Senate
+C15.code	SSVA	committee code	gifts_by_committee.tsv	data row 15 (SSVA)	code	SSVA
+C15.name	Senate Veterans' Affairs	committee name by the name rule	gifts_by_committee.tsv	data row 15 (SSVA)	committee_as_printed	Committee on Veterans' Affairs
+C15.members	19	members counted	gifts_by_committee.tsv	data row 15 (SSVA)	members_counted	19
+C15.with	14	members with a gift	gifts_by_committee.tsv	data row 15 (SSVA)	with_any_gift	14
+C15.nofm	14 of 19	label: members with a gift of members counted	gifts_by_committee.tsv	data row 15 (SSVA)	with_any_gift; members_counted	14; 19
+C15.dollars	572850.00	dollars to the committee's members (bar length)	gifts_by_committee.tsv	data row 15 (SSVA)	dollars	572850.00
+C15.dollars_label	$572,850	bar label, rounded to the dollar	gifts_by_committee.tsv	data row 15 (SSVA)	dollars	572850.00
+C15.pct	73.7	share with a gift, recomputed (dot)	gifts_by_committee.tsv	data row 15 (SSVA)	with_any_gift/members_counted; pct_with_any_gift	14/19; 73.7
+C15.line	63.0	its chamber's line (Senate) (tick)	chambers.tsv	Senate as listed on the day	with_any_gift/members	63/100
+C15.points	+10.7 pts	share minus its chamber's line, points (exact, then rounded)	points_vs_chamber.tsv	data row 15 (SSVA)	points_vs_chamber_exact_then_rounded	10.7 (14/19 - 63/100)
+C16.rank	16	rank by dollars	gifts_by_committee.tsv	data row 16 (BA00)	rank_by_dollars	16
+C16.chamber	House	chamber	gifts_by_committee.tsv	data row 16 (BA00)	chamber	House
+C16.code	BA00	committee code	gifts_by_committee.tsv	data row 16 (BA00)	code	BA00
+C16.name	House Financial Services	committee name by the name rule	gifts_by_committee.tsv	data row 16 (BA00)	committee_as_printed	Committee on Financial Services
+C16.members	54	members counted	gifts_by_committee.tsv	data row 16 (BA00)	members_counted	54
+C16.with	19	members with a gift	gifts_by_committee.tsv	data row 16 (BA00)	with_any_gift	19
+C16.nofm	19 of 54	label: members with a gift of members counted	gifts_by_committee.tsv	data row 16 (BA00)	with_any_gift; members_counted	19; 54
+C16.dollars	514683.00	dollars to the committee's members (bar length)	gifts_by_committee.tsv	data row 16 (BA00)	dollars	514683.00
+C16.dollars_label	$514,683	bar label, rounded to the dollar	gifts_by_committee.tsv	data row 16 (BA00)	dollars	514683.00
+C16.pct	35.2	share with a gift, recomputed (dot)	gifts_by_committee.tsv	data row 16 (BA00)	with_any_gift/members_counted; pct_with_any_gift	19/54; 35.2
+C16.line	34.6	its chamber's line (House) (tick)	chambers.tsv	House as listed on the day	with_any_gift/members	149/431
+C16.points	+0.6 pts	share minus its chamber's line, points (exact, then rounded)	points_vs_chamber.tsv	data row 16 (BA00)	points_vs_chamber_exact_then_rounded	0.6 (19/54 - 149/431)
+C17.rank	17	rank by dollars	gifts_by_committee.tsv	data row 17 (AS00)	rank_by_dollars	17
+C17.chamber	House	chamber	gifts_by_committee.tsv	data row 17 (AS00)	chamber	House
+C17.code	AS00	committee code	gifts_by_committee.tsv	data row 17 (AS00)	code	AS00
+C17.name	House Armed Services	committee name by the name rule	gifts_by_committee.tsv	data row 17 (AS00)	committee_as_printed	Committee on Armed Services
+C17.members	56	members counted	gifts_by_committee.tsv	data row 17 (AS00)	members_counted	56
+C17.with	18	members with a gift	gifts_by_committee.tsv	data row 17 (AS00)	with_any_gift	18
+C17.nofm	18 of 56	label: members with a gift of members counted	gifts_by_committee.tsv	data row 17 (AS00)	with_any_gift; members_counted	18; 56
+C17.dollars	507628.67	dollars to the committee's members (bar length)	gifts_by_committee.tsv	data row 17 (AS00)	dollars	507628.67
+C17.dollars_label	$507,629	bar label, rounded to the dollar	gifts_by_committee.tsv	data row 17 (AS00)	dollars	507628.67
+C17.pct	32.1	share with a gift, recomputed (dot)	gifts_by_committee.tsv	data row 17 (AS00)	with_any_gift/members_counted; pct_with_any_gift	18/56; 32.1
+C17.line	34.6	its chamber's line (House) (tick)	chambers.tsv	House as listed on the day	with_any_gift/members	149/431
+C17.points	−2.4 pts	share minus its chamber's line, points (exact, then rounded)	points_vs_chamber.tsv	data row 17 (AS00)	points_vs_chamber_exact_then_rounded	-2.4 (18/56 - 149/431)
+C18.rank	18	rank by dollars	gifts_by_committee.tsv	data row 18 (SSAF)	rank_by_dollars	18
+C18.chamber	Senate	chamber	gifts_by_committee.tsv	data row 18 (SSAF)	chamber	Senate
+C18.code	SSAF	committee code	gifts_by_committee.tsv	data row 18 (SSAF)	code	SSAF
+C18.name	Senate Agriculture, Nutrition, and Forestry	committee name by the name rule	gifts_by_committee.tsv	data row 18 (SSAF)	committee_as_printed	Committee on Agriculture, Nutrition, and Forestry
+C18.members	23	members counted	gifts_by_committee.tsv	data row 18 (SSAF)	members_counted	23
+C18.with	11	members with a gift	gifts_by_committee.tsv	data row 18 (SSAF)	with_any_gift	11
+C18.nofm	11 of 23	label: members with a gift of members counted	gifts_by_committee.tsv	data row 18 (SSAF)	with_any_gift; members_counted	11; 23
+C18.dollars	499570.00	dollars to the committee's members (bar length)	gifts_by_committee.tsv	data row 18 (SSAF)	dollars	499570.00
+C18.dollars_label	$499,570	bar label, rounded to the dollar	gifts_by_committee.tsv	data row 18 (SSAF)	dollars	499570.00
+C18.pct	47.8	share with a gift, recomputed (dot)	gifts_by_committee.tsv	data row 18 (SSAF)	with_any_gift/members_counted; pct_with_any_gift	11/23; 47.8
+C18.line	63.0	its chamber's line (Senate) (tick)	chambers.tsv	Senate as listed on the day	with_any_gift/members	63/100
+C18.points	−15.2 pts	share minus its chamber's line, points (exact, then rounded)	points_vs_chamber.tsv	data row 18 (SSAF)	points_vs_chamber_exact_then_rounded	-15.2 (11/23 - 63/100)
+C19.rank	19	rank by dollars	gifts_by_committee.tsv	data row 19 (SSEG)	rank_by_dollars	19
+C19.chamber	Senate	chamber	gifts_by_committee.tsv	data row 19 (SSEG)	chamber	Senate
+C19.code	SSEG	committee code	gifts_by_committee.tsv	data row 19 (SSEG)	code	SSEG
+C19.name	Senate Energy and Natural Resources	committee name by the name rule	gifts_by_committee.tsv	data row 19 (SSEG)	committee_as_printed	Committee on Energy and Natural Resources
+C19.members	20	members counted	gifts_by_committee.tsv	data row 19 (SSEG)	members_counted	20
+C19.with	12	members with a gift	gifts_by_committee.tsv	data row 19 (SSEG)	with_any_gift	12
+C19.nofm	12 of 20	label: members with a gift of members counted	gifts_by_committee.tsv	data row 19 (SSEG)	with_any_gift; members_counted	12; 20
+C19.dollars	495270.00	dollars to the committee's members (bar length)	gifts_by_committee.tsv	data row 19 (SSEG)	dollars	495270.00
+C19.dollars_label	$495,270	bar label, rounded to the dollar	gifts_by_committee.tsv	data row 19 (SSEG)	dollars	495270.00
+C19.pct	60.0	share with a gift, recomputed (dot)	gifts_by_committee.tsv	data row 19 (SSEG)	with_any_gift/members_counted; pct_with_any_gift	12/20; 60.0
+C19.line	63.0	its chamber's line (Senate) (tick)	chambers.tsv	Senate as listed on the day	with_any_gift/members	63/100
+C19.points	−3.0 pts	share minus its chamber's line, points (exact, then rounded)	points_vs_chamber.tsv	data row 19 (SSEG)	points_vs_chamber_exact_then_rounded	-3.0 (12/20 - 63/100)
+C20.rank	20	rank by dollars	gifts_by_committee.tsv	data row 20 (JU00)	rank_by_dollars	20
+C20.chamber	House	chamber	gifts_by_committee.tsv	data row 20 (JU00)	chamber	House
+C20.code	JU00	committee code	gifts_by_committee.tsv	data row 20 (JU00)	code	JU00
+C20.name	House Judiciary	committee name by the name rule	gifts_by_committee.tsv	data row 20 (JU00)	committee_as_printed	Committee on the Judiciary
+C20.members	44	members counted	gifts_by_committee.tsv	data row 20 (JU00)	members_counted	44
+C20.with	19	members with a gift	gifts_by_committee.tsv	data row 20 (JU00)	with_any_gift	19
+C20.nofm	19 of 44	label: members with a gift of members counted	gifts_by_committee.tsv	data row 20 (JU00)	with_any_gift; members_counted	19; 44
+C20.dollars	455210.99	dollars to the committee's members (bar length)	gifts_by_committee.tsv	data row 20 (JU00)	dollars	455210.99
+C20.dollars_label	$455,211	bar label, rounded to the dollar	gifts_by_committee.tsv	data row 20 (JU00)	dollars	455210.99
+C20.pct	43.2	share with a gift, recomputed (dot)	gifts_by_committee.tsv	data row 20 (JU00)	with_any_gift/members_counted; pct_with_any_gift	19/44; 43.2
+C20.line	34.6	its chamber's line (House) (tick)	chambers.tsv	House as listed on the day	with_any_gift/members	149/431
+C20.points	+8.6 pts	share minus its chamber's line, points (exact, then rounded)	points_vs_chamber.tsv	data row 20 (JU00)	points_vs_chamber_exact_then_rounded	8.6 (19/44 - 149/431)
+C21.rank	21	rank by dollars	gifts_by_committee.tsv	data row 21 (PW00)	rank_by_dollars	21
+C21.chamber	House	chamber	gifts_by_committee.tsv	data row 21 (PW00)	chamber	House
+C21.code	PW00	committee code	gifts_by_committee.tsv	data row 21 (PW00)	code	PW00
+C21.name	House Transportation and Infrastructure	committee name by the name rule	gifts_by_committee.tsv	data row 21 (PW00)	committee_as_printed	Committee on Transportation and Infrastructure
+C21.members	65	members counted	gifts_by_committee.tsv	data row 21 (PW00)	members_counted	65
+C21.with	21	members with a gift	gifts_by_committee.tsv	data row 21 (PW00)	with_any_gift	21
+C21.nofm	21 of 65	label: members with a gift of members counted	gifts_by_committee.tsv	data row 21 (PW00)	with_any_gift; members_counted	21; 65
+C21.dollars	439934.93	dollars to the committee's members (bar length)	gifts_by_committee.tsv	data row 21 (PW00)	dollars	439934.93
+C21.dollars_label	$439,935	bar label, rounded to the dollar	gifts_by_committee.tsv	data row 21 (PW00)	dollars	439934.93
+C21.pct	32.3	share with a gift, recomputed (dot)	gifts_by_committee.tsv	data row 21 (PW00)	with_any_gift/members_counted; pct_with_any_gift	21/65; 32.3
+C21.line	34.6	its chamber's line (House) (tick)	chambers.tsv	House as listed on the day	with_any_gift/members	149/431
+C21.points	−2.3 pts	share minus its chamber's line, points (exact, then rounded)	points_vs_chamber.tsv	data row 21 (PW00)	points_vs_chamber_exact_then_rounded	-2.3 (21/65 - 149/431)
+C22.rank	22	rank by dollars	gifts_by_committee.tsv	data row 22 (SPAG)	rank_by_dollars	22
+C22.chamber	Senate	chamber	gifts_by_committee.tsv	data row 22 (SPAG)	chamber	Senate
+C22.code	SPAG	committee code	gifts_by_committee.tsv	data row 22 (SPAG)	code	SPAG
+C22.name	Senate Special Committee on Aging	committee name by the name rule	gifts_by_committee.tsv	data row 22 (SPAG)	committee_as_printed	Special Committee on Aging
+C22.members	13	members counted	gifts_by_committee.tsv	data row 22 (SPAG)	members_counted	13
+C22.with	8	members with a gift	gifts_by_committee.tsv	data row 22 (SPAG)	with_any_gift	8
+C22.nofm	8 of 13	label: members with a gift of members counted	gifts_by_committee.tsv	data row 22 (SPAG)	with_any_gift; members_counted	8; 13
+C22.dollars	439180.00	dollars to the committee's members (bar length)	gifts_by_committee.tsv	data row 22 (SPAG)	dollars	439180.00
+C22.dollars_label	$439,180	bar label, rounded to the dollar	gifts_by_committee.tsv	data row 22 (SPAG)	dollars	439180.00
+C22.pct	61.5	share with a gift, recomputed (dot)	gifts_by_committee.tsv	data row 22 (SPAG)	with_any_gift/members_counted; pct_with_any_gift	8/13; 61.5
+C22.line	63.0	its chamber's line (Senate) (tick)	chambers.tsv	Senate as listed on the day	with_any_gift/members	63/100
+C22.points	−1.5 pts	share minus its chamber's line, points (exact, then rounded)	points_vs_chamber.tsv	data row 22 (SPAG)	points_vs_chamber_exact_then_rounded	-1.5 (8/13 - 63/100)
+C23.rank	23	rank by dollars	gifts_by_committee.tsv	data row 23 (FA00)	rank_by_dollars	23
+C23.chamber	House	chamber	gifts_by_committee.tsv	data row 23 (FA00)	chamber	House
+C23.code	FA00	committee code	gifts_by_committee.tsv	data row 23 (FA00)	code	FA00
+C23.name	House Foreign Affairs	committee name by the name rule	gifts_by_committee.tsv	data row 23 (FA00)	committee_as_printed	Committee on Foreign Affairs
+C23.members	51	members counted	gifts_by_committee.tsv	data row 23 (FA00)	members_counted	51
+C23.with	17	members with a gift	gifts_by_committee.tsv	data row 23 (FA00)	with_any_gift	17
+C23.nofm	17 of 51	label: members with a gift of members counted	gifts_by_committee.tsv	data row 23 (FA00)	with_any_gift; members_counted	17; 51
+C23.dollars	404500.00	dollars to the committee's members (bar length)	gifts_by_committee.tsv	data row 23 (FA00)	dollars	404500.00
+C23.dollars_label	$404,500	bar label, rounded to the dollar	gifts_by_committee.tsv	data row 23 (FA00)	dollars	404500.00
+C23.pct	33.3	share with a gift, recomputed (dot)	gifts_by_committee.tsv	data row 23 (FA00)	with_any_gift/members_counted; pct_with_any_gift	17/51; 33.3
+C23.line	34.6	its chamber's line (House) (tick)	chambers.tsv	House as listed on the day	with_any_gift/members	149/431
+C23.points	−1.2 pts	share minus its chamber's line, points (exact, then rounded)	points_vs_chamber.tsv	data row 23 (FA00)	points_vs_chamber_exact_then_rounded	-1.2 (17/51 - 149/431)
+C24.rank	24	rank by dollars	gifts_by_committee.tsv	data row 24 (SLIA)	rank_by_dollars	24
+C24.chamber	Senate	chamber	gifts_by_committee.tsv	data row 24 (SLIA)	chamber	Senate
+C24.code	SLIA	committee code	gifts_by_committee.tsv	data row 24 (SLIA)	code	SLIA
+C24.name	Senate Indian Affairs	committee name by the name rule	gifts_by_committee.tsv	data row 24 (SLIA)	committee_as_printed	Committee on Indian Affairs
+C24.members	11	members counted	gifts_by_committee.tsv	data row 24 (SLIA)	members_counted	11
+C24.with	6	members with a gift	gifts_by_committee.tsv	data row 24 (SLIA)	with_any_gift	6
+C24.nofm	6 of 11	label: members with a gift of members counted	gifts_by_committee.tsv	data row 24 (SLIA)	with_any_gift; members_counted	6; 11
+C24.dollars	398600.00	dollars to the committee's members (bar length)	gifts_by_committee.tsv	data row 24 (SLIA)	dollars	398600.00
+C24.dollars_label	$398,600	bar label, rounded to the dollar	gifts_by_committee.tsv	data row 24 (SLIA)	dollars	398600.00
+C24.pct	54.5	share with a gift, recomputed (dot)	gifts_by_committee.tsv	data row 24 (SLIA)	with_any_gift/members_counted; pct_with_any_gift	6/11; 54.5
+C24.line	63.0	its chamber's line (Senate) (tick)	chambers.tsv	Senate as listed on the day	with_any_gift/members	63/100
+C24.points	−8.5 pts	share minus its chamber's line, points (exact, then rounded)	points_vs_chamber.tsv	data row 24 (SLIA)	points_vs_chamber_exact_then_rounded	-8.5 (6/11 - 63/100)
+C25.rank	25	rank by dollars	gifts_by_committee.tsv	data row 25 (AP00)	rank_by_dollars	25
+C25.chamber	House	chamber	gifts_by_committee.tsv	data row 25 (AP00)	chamber	House
+C25.code	AP00	committee code	gifts_by_committee.tsv	data row 25 (AP00)	code	AP00
+C25.name	House Appropriations	committee name by the name rule	gifts_by_committee.tsv	data row 25 (AP00)	committee_as_printed	Committee on Appropriations
+C25.members	63	members counted	gifts_by_committee.tsv	data row 25 (AP00)	members_counted	63
+C25.with	20	members with a gift	gifts_by_committee.tsv	data row 25 (AP00)	with_any_gift	20
+C25.nofm	20 of 63	label: members with a gift of members counted	gifts_by_committee.tsv	data row 25 (AP00)	with_any_gift; members_counted	20; 63
+C25.dollars	392910.00	dollars to the committee's members (bar length)	gifts_by_committee.tsv	data row 25 (AP00)	dollars	392910.00
+C25.dollars_label	$392,910	bar label, rounded to the dollar	gifts_by_committee.tsv	data row 25 (AP00)	dollars	392910.00
+C25.pct	31.7	share with a gift, recomputed (dot)	gifts_by_committee.tsv	data row 25 (AP00)	with_any_gift/members_counted; pct_with_any_gift	20/63; 31.7
+C25.line	34.6	its chamber's line (House) (tick)	chambers.tsv	House as listed on the day	with_any_gift/members	149/431
+C25.points	−2.8 pts	share minus its chamber's line, points (exact, then rounded)	points_vs_chamber.tsv	data row 25 (AP00)	points_vs_chamber_exact_then_rounded	-2.8 (20/63 - 149/431)
+C26.rank	26	rank by dollars	gifts_by_committee.tsv	data row 26 (SY00)	rank_by_dollars	26
+C26.chamber	House	chamber	gifts_by_committee.tsv	data row 26 (SY00)	chamber	House
+C26.code	SY00	committee code	gifts_by_committee.tsv	data row 26 (SY00)	code	SY00
+C26.name	House Science, Space, and Technology	committee name by the name rule	gifts_by_committee.tsv	data row 26 (SY00)	committee_as_printed	Committee on Science, Space, and Technology
+C26.members	40	members counted	gifts_by_committee.tsv	data row 26 (SY00)	members_counted	40
+C26.with	17	members with a gift	gifts_by_committee.tsv	data row 26 (SY00)	with_any_gift	17
+C26.nofm	17 of 40	label: members with a gift of members counted	gifts_by_committee.tsv	data row 26 (SY00)	with_any_gift; members_counted	17; 40
+C26.dollars	382557.18	dollars to the committee's members (bar length)	gifts_by_committee.tsv	data row 26 (SY00)	dollars	382557.18
+C26.dollars_label	$382,557	bar label, rounded to the dollar	gifts_by_committee.tsv	data row 26 (SY00)	dollars	382557.18
+C26.pct	42.5	share with a gift, recomputed (dot)	gifts_by_committee.tsv	data row 26 (SY00)	with_any_gift/members_counted; pct_with_any_gift	17/40; 42.5
+C26.line	34.6	its chamber's line (House) (tick)	chambers.tsv	House as listed on the day	with_any_gift/members	149/431
+C26.points	+7.9 pts	share minus its chamber's line, points (exact, then rounded)	points_vs_chamber.tsv	data row 26 (SY00)	points_vs_chamber_exact_then_rounded	7.9 (17/40 - 149/431)
+C27.rank	27	rank by dollars	gifts_by_committee.tsv	data row 27 (ZS00)	rank_by_dollars	27
+C27.chamber	House	chamber	gifts_by_committee.tsv	data row 27 (ZS00)	chamber	House
+C27.code	ZS00	committee code	gifts_by_committee.tsv	data row 27 (ZS00)	code	ZS00
+C27.name	House Select Committee on the Strategic Competition Between the United States and the Chinese Communist Party	committee name by the name rule	gifts_by_committee.tsv	data row 27 (ZS00)	committee_as_printed	Select Committee on the  Strategic Competition Between the United States and the Chinese Communist Party
+C27.members	24	members counted	gifts_by_committee.tsv	data row 27 (ZS00)	members_counted	24
+C27.with	13	members with a gift	gifts_by_committee.tsv	data row 27 (ZS00)	with_any_gift	13
+C27.nofm	13 of 24	label: members with a gift of members counted	gifts_by_committee.tsv	data row 27 (ZS00)	with_any_gift; members_counted	13; 24
+C27.dollars	329956.93	dollars to the committee's members (bar length)	gifts_by_committee.tsv	data row 27 (ZS00)	dollars	329956.93
+C27.dollars_label	$329,957	bar label, rounded to the dollar	gifts_by_committee.tsv	data row 27 (ZS00)	dollars	329956.93
+C27.pct	54.2	share with a gift, recomputed (dot)	gifts_by_committee.tsv	data row 27 (ZS00)	with_any_gift/members_counted; pct_with_any_gift	13/24; 54.2
+C27.line	34.6	its chamber's line (House) (tick)	chambers.tsv	House as listed on the day	with_any_gift/members	149/431
+C27.points	+19.6 pts	share minus its chamber's line, points (exact, then rounded)	points_vs_chamber.tsv	data row 27 (ZS00)	points_vs_chamber_exact_then_rounded	19.6 (13/24 - 149/431)
+C28.rank	28	rank by dollars	gifts_by_committee.tsv	data row 28 (SSGA)	rank_by_dollars	28
+C28.chamber	Senate	chamber	gifts_by_committee.tsv	data row 28 (SSGA)	chamber	Senate
+C28.code	SSGA	committee code	gifts_by_committee.tsv	data row 28 (SSGA)	code	SSGA
+C28.name	Senate Homeland Security and Governmental Affairs	committee name by the name rule	gifts_by_committee.tsv	data row 28 (SSGA)	committee_as_printed	Committee on Homeland Security and Governmental Affairs
+C28.members	15	members counted	gifts_by_committee.tsv	data row 28 (SSGA)	members_counted	15
+C28.with	8	members with a gift	gifts_by_committee.tsv	data row 28 (SSGA)	with_any_gift	8
+C28.nofm	8 of 15	label: members with a gift of members counted	gifts_by_committee.tsv	data row 28 (SSGA)	with_any_gift; members_counted	8; 15
+C28.dollars	312340.00	dollars to the committee's members (bar length)	gifts_by_committee.tsv	data row 28 (SSGA)	dollars	312340.00
+C28.dollars_label	$312,340	bar label, rounded to the dollar	gifts_by_committee.tsv	data row 28 (SSGA)	dollars	312340.00
+C28.pct	53.3	share with a gift, recomputed (dot)	gifts_by_committee.tsv	data row 28 (SSGA)	with_any_gift/members_counted; pct_with_any_gift	8/15; 53.3
+C28.line	63.0	its chamber's line (Senate) (tick)	chambers.tsv	Senate as listed on the day	with_any_gift/members	63/100
+C28.points	−9.7 pts	share minus its chamber's line, points (exact, then rounded)	points_vs_chamber.tsv	data row 28 (SSGA)	points_vs_chamber_exact_then_rounded	-9.7 (8/15 - 63/100)
+C29.rank	29	rank by dollars	gifts_by_committee.tsv	data row 29 (AG00)	rank_by_dollars	29
+C29.chamber	House	chamber	gifts_by_committee.tsv	data row 29 (AG00)	chamber	House
+C29.code	AG00	committee code	gifts_by_committee.tsv	data row 29 (AG00)	code	AG00
+C29.name	House Agriculture	committee name by the name rule	gifts_by_committee.tsv	data row 29 (AG00)	committee_as_printed	Committee on Agriculture
+C29.members	53	members counted	gifts_by_committee.tsv	data row 29 (AG00)	members_counted	53
+C29.with	15	members with a gift	gifts_by_committee.tsv	data row 29 (AG00)	with_any_gift	15
+C29.nofm	15 of 53	label: members with a gift of members counted	gifts_by_committee.tsv	data row 29 (AG00)	with_any_gift; members_counted	15; 53
+C29.dollars	285736.12	dollars to the committee's members (bar length)	gifts_by_committee.tsv	data row 29 (AG00)	dollars	285736.12
+C29.dollars_label	$285,736	bar label, rounded to the dollar	gifts_by_committee.tsv	data row 29 (AG00)	dollars	285736.12
+C29.pct	28.3	share with a gift, recomputed (dot)	gifts_by_committee.tsv	data row 29 (AG00)	with_any_gift/members_counted; pct_with_any_gift	15/53; 28.3
+C29.line	34.6	its chamber's line (House) (tick)	chambers.tsv	House as listed on the day	with_any_gift/members	149/431
+C29.points	−6.3 pts	share minus its chamber's line, points (exact, then rounded)	points_vs_chamber.tsv	data row 29 (AG00)	points_vs_chamber_exact_then_rounded	-6.3 (15/53 - 149/431)
+C30.rank	30	rank by dollars	gifts_by_committee.tsv	data row 30 (IG00)	rank_by_dollars	30
+C30.chamber	House	chamber	gifts_by_committee.tsv	data row 30 (IG00)	chamber	House
+C30.code	IG00	committee code	gifts_by_committee.tsv	data row 30 (IG00)	code	IG00
+C30.name	House Permanent Select Committee on Intelligence	committee name by the name rule	gifts_by_committee.tsv	data row 30 (IG00)	committee_as_printed	Permanent Select Committee on Intelligence
+C30.members	25	members counted	gifts_by_committee.tsv	data row 30 (IG00)	members_counted	25
+C30.with	12	members with a gift	gifts_by_committee.tsv	data row 30 (IG00)	with_any_gift	12
+C30.nofm	12 of 25	label: members with a gift of members counted	gifts_by_committee.tsv	data row 30 (IG00)	with_any_gift; members_counted	12; 25
+C30.dollars	261892.14	dollars to the committee's members (bar length)	gifts_by_committee.tsv	data row 30 (IG00)	dollars	261892.14
+C30.dollars_label	$261,892	bar label, rounded to the dollar	gifts_by_committee.tsv	data row 30 (IG00)	dollars	261892.14
+C30.pct	48.0	share with a gift, recomputed (dot)	gifts_by_committee.tsv	data row 30 (IG00)	with_any_gift/members_counted; pct_with_any_gift	12/25; 48.0
+C30.line	34.6	its chamber's line (House) (tick)	chambers.tsv	House as listed on the day	with_any_gift/members	149/431
+C30.points	+13.4 pts	share minus its chamber's line, points (exact, then rounded)	points_vs_chamber.tsv	data row 30 (IG00)	points_vs_chamber_exact_then_rounded	13.4 (12/25 - 149/431)
+C31.rank	31	rank by dollars	gifts_by_committee.tsv	data row 31 (BU00)	rank_by_dollars	31
+C31.chamber	House	chamber	gifts_by_committee.tsv	data row 31 (BU00)	chamber	House
+C31.code	BU00	committee code	gifts_by_committee.tsv	data row 31 (BU00)	code	BU00
+C31.name	House Budget	committee name by the name rule	gifts_by_committee.tsv	data row 31 (BU00)	committee_as_printed	Committee on the Budget
+C31.members	36	members counted	gifts_by_committee.tsv	data row 31 (BU00)	members_counted	36
+C31.with	11	members with a gift	gifts_by_committee.tsv	data row 31 (BU00)	with_any_gift	11
+C31.nofm	11 of 36	label: members with a gift of members counted	gifts_by_committee.tsv	data row 31 (BU00)	with_any_gift; members_counted	11; 36
+C31.dollars	250707.18	dollars to the committee's members (bar length)	gifts_by_committee.tsv	data row 31 (BU00)	dollars	250707.18
+C31.dollars_label	$250,707	bar label, rounded to the dollar	gifts_by_committee.tsv	data row 31 (BU00)	dollars	250707.18
+C31.pct	30.6	share with a gift, recomputed (dot)	gifts_by_committee.tsv	data row 31 (BU00)	with_any_gift/members_counted; pct_with_any_gift	11/36; 30.6
+C31.line	34.6	its chamber's line (House) (tick)	chambers.tsv	House as listed on the day	with_any_gift/members	149/431
+C31.points	−4.0 pts	share minus its chamber's line, points (exact, then rounded)	points_vs_chamber.tsv	data row 31 (BU00)	points_vs_chamber_exact_then_rounded	-4.0 (11/36 - 149/431)
+C32.rank	32	rank by dollars	gifts_by_committee.tsv	data row 32 (WM00)	rank_by_dollars	32
+C32.chamber	House	chamber	gifts_by_committee.tsv	data row 32 (WM00)	chamber	House
+C32.code	WM00	committee code	gifts_by_committee.tsv	data row 32 (WM00)	code	WM00
+C32.name	House Ways and Means	committee name by the name rule	gifts_by_committee.tsv	data row 32 (WM00)	committee_as_printed	Committee on Ways and Means
+C32.members	42	members counted	gifts_by_committee.tsv	data row 32 (WM00)	members_counted	42
+C32.with	10	members with a gift	gifts_by_committee.tsv	data row 32 (WM00)	with_any_gift	10
+C32.nofm	10 of 42	label: members with a gift of members counted	gifts_by_committee.tsv	data row 32 (WM00)	with_any_gift; members_counted	10; 42
+C32.dollars	234300.00	dollars to the committee's members (bar length)	gifts_by_committee.tsv	data row 32 (WM00)	dollars	234300.00
+C32.dollars_label	$234,300	bar label, rounded to the dollar	gifts_by_committee.tsv	data row 32 (WM00)	dollars	234300.00
+C32.pct	23.8	share with a gift, recomputed (dot)	gifts_by_committee.tsv	data row 32 (WM00)	with_any_gift/members_counted; pct_with_any_gift	10/42; 23.8
+C32.line	34.6	its chamber's line (House) (tick)	chambers.tsv	House as listed on the day	with_any_gift/members	149/431
+C32.points	−10.8 pts	share minus its chamber's line, points (exact, then rounded)	points_vs_chamber.tsv	data row 32 (WM00)	points_vs_chamber_exact_then_rounded	-10.8 (10/42 - 149/431)
+C33.rank	33	rank by dollars	gifts_by_committee.tsv	data row 33 (II00)	rank_by_dollars	33
+C33.chamber	House	chamber	gifts_by_committee.tsv	data row 33 (II00)	chamber	House
+C33.code	II00	committee code	gifts_by_committee.tsv	data row 33 (II00)	code	II00
+C33.name	House Natural Resources	committee name by the name rule	gifts_by_committee.tsv	data row 33 (II00)	committee_as_printed	Committee on Natural Resources
+C33.members	43	members counted	gifts_by_committee.tsv	data row 33 (II00)	members_counted	43
+C33.with	10	members with a gift	gifts_by_committee.tsv	data row 33 (II00)	with_any_gift	10
+C33.nofm	10 of 43	label: members with a gift of members counted	gifts_by_committee.tsv	data row 33 (II00)	with_any_gift; members_counted	10; 43
+C33.dollars	223137.00	dollars to the committee's members (bar length)	gifts_by_committee.tsv	data row 33 (II00)	dollars	223137.00
+C33.dollars_label	$223,137	bar label, rounded to the dollar	gifts_by_committee.tsv	data row 33 (II00)	dollars	223137.00
+C33.pct	23.3	share with a gift, recomputed (dot)	gifts_by_committee.tsv	data row 33 (II00)	with_any_gift/members_counted; pct_with_any_gift	10/43; 23.3
+C33.line	34.6	its chamber's line (House) (tick)	chambers.tsv	House as listed on the day	with_any_gift/members	149/431
+C33.points	−11.3 pts	share minus its chamber's line, points (exact, then rounded)	points_vs_chamber.tsv	data row 33 (II00)	points_vs_chamber_exact_then_rounded	-11.3 (10/43 - 149/431)
+C34.rank	34	rank by dollars	gifts_by_committee.tsv	data row 34 (SLET)	rank_by_dollars	34
+C34.chamber	Senate	chamber	gifts_by_committee.tsv	data row 34 (SLET)	chamber	Senate
+C34.code	SLET	committee code	gifts_by_committee.tsv	data row 34 (SLET)	code	SLET
+C34.name	Senate Select Committee on Ethics	committee name by the name rule	gifts_by_committee.tsv	data row 34 (SLET)	committee_as_printed	Select Committee on Ethics
+C34.members	6	members counted	gifts_by_committee.tsv	data row 34 (SLET)	members_counted	6
+C34.with	5	members with a gift	gifts_by_committee.tsv	data row 34 (SLET)	with_any_gift	5
+C34.nofm	5 of 6	label: members with a gift of members counted	gifts_by_committee.tsv	data row 34 (SLET)	with_any_gift; members_counted	5; 6
+C34.dollars	221500.00	dollars to the committee's members (bar length)	gifts_by_committee.tsv	data row 34 (SLET)	dollars	221500.00
+C34.dollars_label	$221,500	bar label, rounded to the dollar	gifts_by_committee.tsv	data row 34 (SLET)	dollars	221500.00
+C34.pct	83.3	share with a gift, recomputed (dot)	gifts_by_committee.tsv	data row 34 (SLET)	with_any_gift/members_counted; pct_with_any_gift	5/6; 83.3
+C34.line	63.0	its chamber's line (Senate) (tick)	chambers.tsv	Senate as listed on the day	with_any_gift/members	63/100
+C34.points	+20.3 pts	share minus its chamber's line, points (exact, then rounded)	points_vs_chamber.tsv	data row 34 (SLET)	points_vs_chamber_exact_then_rounded	20.3 (5/6 - 63/100)
+C35.rank	35	rank by dollars	gifts_by_committee.tsv	data row 35 (GO00)	rank_by_dollars	35
+C35.chamber	House	chamber	gifts_by_committee.tsv	data row 35 (GO00)	chamber	House
+C35.code	GO00	committee code	gifts_by_committee.tsv	data row 35 (GO00)	code	GO00
+C35.name	House Oversight and Government Reform	committee name by the name rule	gifts_by_committee.tsv	data row 35 (GO00)	committee_as_printed	Committee on Oversight and Government Reform
+C35.members	46	members counted	gifts_by_committee.tsv	data row 35 (GO00)	members_counted	46
+C35.with	14	members with a gift	gifts_by_committee.tsv	data row 35 (GO00)	with_any_gift	14
+C35.nofm	14 of 46	label: members with a gift of members counted	gifts_by_committee.tsv	data row 35 (GO00)	with_any_gift; members_counted	14; 46
+C35.dollars	202749.28	dollars to the committee's members (bar length)	gifts_by_committee.tsv	data row 35 (GO00)	dollars	202749.28
+C35.dollars_label	$202,749	bar label, rounded to the dollar	gifts_by_committee.tsv	data row 35 (GO00)	dollars	202749.28
+C35.pct	30.4	share with a gift, recomputed (dot)	gifts_by_committee.tsv	data row 35 (GO00)	with_any_gift/members_counted; pct_with_any_gift	14/46; 30.4
+C35.line	34.6	its chamber's line (House) (tick)	chambers.tsv	House as listed on the day	with_any_gift/members	149/431
+C35.points	−4.1 pts	share minus its chamber's line, points (exact, then rounded)	points_vs_chamber.tsv	data row 35 (GO00)	points_vs_chamber_exact_then_rounded	-4.1 (14/46 - 149/431)
+C36.rank	36	rank by dollars	gifts_by_committee.tsv	data row 36 (VR00)	rank_by_dollars	36
+C36.chamber	House	chamber	gifts_by_committee.tsv	data row 36 (VR00)	chamber	House
+C36.code	VR00	committee code	gifts_by_committee.tsv	data row 36 (VR00)	code	VR00
+C36.name	House Veterans' Affairs	committee name by the name rule	gifts_by_committee.tsv	data row 36 (VR00)	committee_as_printed	Committee on Veterans' Affairs
+C36.members	23	members counted	gifts_by_committee.tsv	data row 36 (VR00)	members_counted	23
+C36.with	6	members with a gift	gifts_by_committee.tsv	data row 36 (VR00)	with_any_gift	6
+C36.nofm	6 of 23	label: members with a gift of members counted	gifts_by_committee.tsv	data row 36 (VR00)	with_any_gift; members_counted	6; 23
+C36.dollars	183500.00	dollars to the committee's members (bar length)	gifts_by_committee.tsv	data row 36 (VR00)	dollars	183500.00
+C36.dollars_label	$183,500	bar label, rounded to the dollar	gifts_by_committee.tsv	data row 36 (VR00)	dollars	183500.00
+C36.pct	26.1	share with a gift, recomputed (dot)	gifts_by_committee.tsv	data row 36 (VR00)	with_any_gift/members_counted; pct_with_any_gift	6/23; 26.1
+C36.line	34.6	its chamber's line (House) (tick)	chambers.tsv	House as listed on the day	with_any_gift/members	149/431
+C36.points	−8.5 pts	share minus its chamber's line, points (exact, then rounded)	points_vs_chamber.tsv	data row 36 (VR00)	points_vs_chamber_exact_then_rounded	-8.5 (6/23 - 149/431)
+C37.rank	37	rank by dollars	gifts_by_committee.tsv	data row 37 (SO00)	rank_by_dollars	37
+C37.chamber	House	chamber	gifts_by_committee.tsv	data row 37 (SO00)	chamber	House
+C37.code	SO00	committee code	gifts_by_committee.tsv	data row 37 (SO00)	code	SO00
+C37.name	House Ethics	committee name by the name rule	gifts_by_committee.tsv	data row 37 (SO00)	committee_as_printed	Committee on Ethics
+C37.members	10	members counted	gifts_by_committee.tsv	data row 37 (SO00)	members_counted	10
+C37.with	5	members with a gift	gifts_by_committee.tsv	data row 37 (SO00)	with_any_gift	5
+C37.nofm	5 of 10	label: members with a gift of members counted	gifts_by_committee.tsv	data row 37 (SO00)	with_any_gift; members_counted	5; 10
+C37.dollars	175000.00	dollars to the committee's members (bar length)	gifts_by_committee.tsv	data row 37 (SO00)	dollars	175000.00
+C37.dollars_label	$175,000	bar label, rounded to the dollar	gifts_by_committee.tsv	data row 37 (SO00)	dollars	175000.00
+C37.pct	50.0	share with a gift, recomputed (dot)	gifts_by_committee.tsv	data row 37 (SO00)	with_any_gift/members_counted; pct_with_any_gift	5/10; 50.0
+C37.line	34.6	its chamber's line (House) (tick)	chambers.tsv	House as listed on the day	with_any_gift/members	149/431
+C37.points	+15.4 pts	share minus its chamber's line, points (exact, then rounded)	points_vs_chamber.tsv	data row 37 (SO00)	points_vs_chamber_exact_then_rounded	15.4 (5/10 - 149/431)
+C38.rank	38	rank by dollars	gifts_by_committee.tsv	data row 38 (HM00)	rank_by_dollars	38
+C38.chamber	House	chamber	gifts_by_committee.tsv	data row 38 (HM00)	chamber	House
+C38.code	HM00	committee code	gifts_by_committee.tsv	data row 38 (HM00)	code	HM00
+C38.name	House Homeland Security	committee name by the name rule	gifts_by_committee.tsv	data row 38 (HM00)	committee_as_printed	Committee on Homeland Security
+C38.members	31	members counted	gifts_by_committee.tsv	data row 38 (HM00)	members_counted	31
+C38.with	12	members with a gift	gifts_by_committee.tsv	data row 38 (HM00)	with_any_gift	12
+C38.nofm	12 of 31	label: members with a gift of members counted	gifts_by_committee.tsv	data row 38 (HM00)	with_any_gift; members_counted	12; 31
+C38.dollars	169112.14	dollars to the committee's members (bar length)	gifts_by_committee.tsv	data row 38 (HM00)	dollars	169112.14
+C38.dollars_label	$169,112	bar label, rounded to the dollar	gifts_by_committee.tsv	data row 38 (HM00)	dollars	169112.14
+C38.pct	38.7	share with a gift, recomputed (dot)	gifts_by_committee.tsv	data row 38 (HM00)	with_any_gift/members_counted; pct_with_any_gift	12/31; 38.7
+C38.line	34.6	its chamber's line (House) (tick)	chambers.tsv	House as listed on the day	with_any_gift/members	149/431
+C38.points	+4.1 pts	share minus its chamber's line, points (exact, then rounded)	points_vs_chamber.tsv	data row 38 (HM00)	points_vs_chamber_exact_then_rounded	4.1 (12/31 - 149/431)
+C39.rank	39	rank by dollars	gifts_by_committee.tsv	data row 39 (ED00)	rank_by_dollars	39
+C39.chamber	House	chamber	gifts_by_committee.tsv	data row 39 (ED00)	chamber	House
+C39.code	ED00	committee code	gifts_by_committee.tsv	data row 39 (ED00)	code	ED00
+C39.name	House Education and Workforce	committee name by the name rule	gifts_by_committee.tsv	data row 39 (ED00)	committee_as_printed	Committee on Education and Workforce
+C39.members	36	members counted	gifts_by_committee.tsv	data row 39 (ED00)	members_counted	36
+C39.with	7	members with a gift	gifts_by_committee.tsv	data row 39 (ED00)	with_any_gift	7
+C39.nofm	7 of 36	label: members with a gift of members counted	gifts_by_committee.tsv	data row 39 (ED00)	with_any_gift; members_counted	7; 36
+C39.dollars	126907.14	dollars to the committee's members (bar length)	gifts_by_committee.tsv	data row 39 (ED00)	dollars	126907.14
+C39.dollars_label	$126,907	bar label, rounded to the dollar	gifts_by_committee.tsv	data row 39 (ED00)	dollars	126907.14
+C39.pct	19.4	share with a gift, recomputed (dot)	gifts_by_committee.tsv	data row 39 (ED00)	with_any_gift/members_counted; pct_with_any_gift	7/36; 19.4
+C39.line	34.6	its chamber's line (House) (tick)	chambers.tsv	House as listed on the day	with_any_gift/members	149/431
+C39.points	−15.1 pts	share minus its chamber's line, points (exact, then rounded)	points_vs_chamber.tsv	data row 39 (ED00)	points_vs_chamber_exact_then_rounded	-15.1 (7/36 - 149/431)
+C40.rank	40	rank by dollars	gifts_by_committee.tsv	data row 40 (SM00)	rank_by_dollars	40
+C40.chamber	House	chamber	gifts_by_committee.tsv	data row 40 (SM00)	chamber	House
+C40.code	SM00	committee code	gifts_by_committee.tsv	data row 40 (SM00)	code	SM00
+C40.name	House Small Business	committee name by the name rule	gifts_by_committee.tsv	data row 40 (SM00)	committee_as_printed	Committee on Small Business
+C40.members	25	members counted	gifts_by_committee.tsv	data row 40 (SM00)	members_counted	25
+C40.with	3	members with a gift	gifts_by_committee.tsv	data row 40 (SM00)	with_any_gift	3
+C40.nofm	3 of 25	label: members with a gift of members counted	gifts_by_committee.tsv	data row 40 (SM00)	with_any_gift; members_counted	3; 25
+C40.dollars	87525.00	dollars to the committee's members (bar length)	gifts_by_committee.tsv	data row 40 (SM00)	dollars	87525.00
+C40.dollars_label	$87,525	bar label, rounded to the dollar	gifts_by_committee.tsv	data row 40 (SM00)	dollars	87525.00
+C40.pct	12.0	share with a gift, recomputed (dot)	gifts_by_committee.tsv	data row 40 (SM00)	with_any_gift/members_counted; pct_with_any_gift	3/25; 12.0
+C40.line	34.6	its chamber's line (House) (tick)	chambers.tsv	House as listed on the day	with_any_gift/members	149/431
+C40.points	−22.6 pts	share minus its chamber's line, points (exact, then rounded)	points_vs_chamber.tsv	data row 40 (SM00)	points_vs_chamber_exact_then_rounded	-22.6 (3/25 - 149/431)
+C41.rank	41	rank by dollars	gifts_by_committee.tsv	data row 41 (HA00)	rank_by_dollars	41
+C41.chamber	House	chamber	gifts_by_committee.tsv	data row 41 (HA00)	chamber	House
+C41.code	HA00	committee code	gifts_by_committee.tsv	data row 41 (HA00)	code	HA00
+C41.name	House Committee on House Administration	committee name by the name rule	gifts_by_committee.tsv	data row 41 (HA00)	committee_as_printed	Committee on House Administration
+C41.members	12	members counted	gifts_by_committee.tsv	data row 41 (HA00)	members_counted	12
+C41.with	3	members with a gift	gifts_by_committee.tsv	data row 41 (HA00)	with_any_gift	3
+C41.nofm	3 of 12	label: members with a gift of members counted	gifts_by_committee.tsv	data row 41 (HA00)	with_any_gift; members_counted	3; 12
+C41.dollars	62500.00	dollars to the committee's members (bar length)	gifts_by_committee.tsv	data row 41 (HA00)	dollars	62500.00
+C41.dollars_label	$62,500	bar label, rounded to the dollar	gifts_by_committee.tsv	data row 41 (HA00)	dollars	62500.00
+C41.pct	25.0	share with a gift, recomputed (dot)	gifts_by_committee.tsv	data row 41 (HA00)	with_any_gift/members_counted; pct_with_any_gift	3/12; 25.0
+C41.line	34.6	its chamber's line (House) (tick)	chambers.tsv	House as listed on the day	with_any_gift/members	149/431
+C41.points	−9.6 pts	share minus its chamber's line, points (exact, then rounded)	points_vs_chamber.tsv	data row 41 (HA00)	points_vs_chamber_exact_then_rounded	-9.6 (3/12 - 149/431)
+C42.rank	42	rank by dollars	gifts_by_committee.tsv	data row 42 (RU00)	rank_by_dollars	42
+C42.chamber	House	chamber	gifts_by_committee.tsv	data row 42 (RU00)	chamber	House
+C42.code	RU00	committee code	gifts_by_committee.tsv	data row 42 (RU00)	code	RU00
+C42.name	House Rules	committee name by the name rule	gifts_by_committee.tsv	data row 42 (RU00)	committee_as_printed	Committee on Rules
+C42.members	13	members counted	gifts_by_committee.tsv	data row 42 (RU00)	members_counted	13
+C42.with	2	members with a gift	gifts_by_committee.tsv	data row 42 (RU00)	with_any_gift	2
+C42.nofm	2 of 13	label: members with a gift of members counted	gifts_by_committee.tsv	data row 42 (RU00)	with_any_gift; members_counted	2; 13
+C42.dollars	21900.00	dollars to the committee's members (bar length)	gifts_by_committee.tsv	data row 42 (RU00)	dollars	21900.00
+C42.dollars_label	$21,900	bar label, rounded to the dollar	gifts_by_committee.tsv	data row 42 (RU00)	dollars	21900.00
+C42.pct	15.4	share with a gift, recomputed (dot)	gifts_by_committee.tsv	data row 42 (RU00)	with_any_gift/members_counted; pct_with_any_gift	2/13; 15.4
+C42.line	34.6	its chamber's line (House) (tick)	chambers.tsv	House as listed on the day	with_any_gift/members	149/431
+C42.points	−19.2 pts	share minus its chamber's line, points (exact, then rounded)	points_vs_chamber.tsv	data row 42 (RU00)	points_vs_chamber_exact_then_rounded	-19.2 (2/13 - 149/431)
+T.over_1m	6	committees with dollars over 1,000,000	gifts_by_committee.tsv	all 42 rows	dollars > 1000000	SSAS, SSAP, SSBK, SSCM, SSEV, IF00
+T.senate_over_1m	5	of them Senate	gifts_by_committee.tsv	rows over 1,000,000	chamber	5
+T.senate_top15	14	Senate committees among the first 15	gifts_by_committee.tsv	rows 1-15	chamber	14
+T.above.Senate	9	Senate committees above their chamber's share	gifts_by_committee.tsv; chambers.tsv	Senate rows	with_any_gift/members_counted > chamber line	9 of 20
+T.count.Senate	20	Senate committees ranked	gifts_by_committee.tsv	Senate rows	chamber	20
+T.above.House	8	House committees above their chamber's share	gifts_by_committee.tsv; chambers.tsv	House rows	with_any_gift/members_counted > chamber line	8 of 22
+T.count.House	22	House committees ranked	gifts_by_committee.tsv	House rows	chamber	22
+F.kicker	CONGRESS · EVERY FULL COMMITTEE · GIFTS FROM ANTHROPIC'S EMPLOYEES	figure text	build/make_record.py	figure wording	text	wording of the figure
+H.headline	On each of 6 committees of Congress, the members together received more than $1 million from Anthropic's employees	figure text	gifts_by_committee.tsv	all 42 rows	dollars > 1000000	6
+F.subtitle	All 42 full committees of the Senate (20) and the House (22), ranked by the gifts their members received from people who gave Anthropic as their employer. 5 of the 6 past $1 million are Senate committees; the other is House Energy and Commerce.	figure text	gifts_by_committee.tsv	all rows; rows over 1,000,000	chamber; dollars	20; 22; 5; 6; House Energy and Commerce
+F.strip_senate_num	63 of 100	figure text	chambers.tsv	data row 1	with_any_gift; members	63; 100
+F.strip_senate_cap	senators have a gift: the Senate's line	figure text	build/make_record.py	figure wording	text	wording of the figure
+F.strip_house_num	149 of 431	figure text	chambers.tsv	data row 2	with_any_gift; members	149; 431
+F.strip_house_cap	House members have a gift: the House's line	figure text	build/make_record.py	figure wording	text	wording of the figure
+F.strip_above	Each committee's share is set against its own chamber's line. 9 of the 20 Senate committees and 8 of the 22 House committees are above it.	figure text	gifts_by_committee.tsv; chambers.tsv; counting_rules.md	all rows	recomputed	9 of the 20 Senate committees and 8 of the 22 House committees have a larger share of members with a gift than their chamber
+F.leg_senate	Senate committee	figure text	build/make_record.py	figure wording	text	wording of the figure
+F.leg_house	House committee	figure text	build/make_record.py	figure wording	text	wording of the figure
+F.leg_track	dot: the committee's share of members with a gift   tick: its own chamber's line	figure text	build/make_record.py	figure wording	text	wording of the figure
+F.leg_scale	One dollar scale for every committee. Bar labels rounded to the dollar.	figure text	build/make_record.py	figure wording	text	wording of the figure
+F.col_dollars	Gifts its members received	figure text	build/make_record.py	figure wording	text	wording of the figure
+F.col_nofm	With a gift	figure text	build/make_record.py	figure wording	text	wording of the figure
+F.col_share	Share, against its chamber's line	figure text	build/make_record.py	figure wording	text	wording of the figure
+F.million	$1 million	figure text	build/make_record.py	figure wording	text	wording of the figure
+F.intel_note	* Senate Select Committee on Intelligence: its 17 members. 4 ex officio members counted apart (John Thune $108,000, Roger F. Wicker $112,000, Jack Reed $58,500, Charles E. Schumer $0); with them, 17 of 21 and $1,216,399.	figure text	gifts_by_committee.tsv; counting_rules.md	data row 7 (SLIN)	note; members_counted	4 ex officio members counted apart (John Thune $108,000, Roger F. Wicker $112,000, Jack Reed $58,500, Charles E. Schumer $0); with them 21 members, 17 with a gift, 13 with $10,000 or more, $1,216,399.00
+F.apart_line	Not ranked: the joint committees (their House sides were not read from a page that prints members with their states) and one select subcommittee the Clerk lists among committees.	figure text	apart.tsv; counting_rules.md	all 6 rows	why_apart	joint committee: the House side was not read from a page that prints its members with their states | a subcommittee by its printed name | one select subcommittee the Clerk lists among committees
+F.uncounted_line	Delegates, the resident commissioner, vacant seats and one newly seated member with no figure are in no count. The company's PAC and lobbyists are not in these gifts.	figure text	counting_rules.md	rule 3; wording	text	Delegates, the resident commissioner, vacant seats and Mark Tedford are in no count | NOT the company's PAC, not lobbyists
+FOOT.1	A record of gifts shows who received them, not why.	figure text	counting_rules.md	wording	text	A record of gifts shows who received them, not why.
+FOOT.2	A roster shows who sits on a committee.	figure text	counting_rules.md	wording	text	A roster shows who sits on a committee.
+FOOT.3	Members as each chamber's page listed them on Dec. 7, 2026.	figure text	counting_rules.md	dates	text	as each chamber's page listed them on Dec. 7, 2026
+FOOT.4	A member who sits on several committees is counted on each, so the committees' dollars cannot be added.	figure text	counting_rules.md	adding	text	A member who sits on several committees is counted on each, so the committees' dollars cannot be added.
+F.source	Counted by script from the filings and the chambers' committee pages. Sources: Federal Election Commission filings as counted in the public gifts study; the Clerk of the House's and senate.gov's committee pages. Built Dec. 8, 2026.	figure text	counting_rules.md	source line	text	Counted by script from the filings and the chambers' committee pages.
+AX.0	$0	axis tick	build/make_record.py	scale	dollars	0
+AX.500000	$500,000	axis tick	build/make_record.py	scale	dollars	500000
+AX.1000000	$1,000,000	axis tick	build/make_record.py	scale	dollars	1000000
+RULE.name	A name that begins 'Committee on ' loses those words (and a 'the ' right after them) and takes its chamber's name in front, except a name whose remainder would begin with its own chamber's name, which keeps 'Committee on'; every other name is printed whole after its chamber's name; double spaces are made single.	the name rule applied to all 42	build/make_record.py	rule	committee_as_printed	counting_rules.md, names

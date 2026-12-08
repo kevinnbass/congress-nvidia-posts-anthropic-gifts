@@ -1,0 +1,14 @@
+n	sentence	rests_on	names
+1	13 of the 24 members of the House China select committee received gifts from Anthropic's employees.	T.with;T.members;H.headline;F.s1_num	
+2	Across the House, 149 of 431 members received gifts from Anthropic's employees.	CH.with;CH.members;F.s2_num	
+3	At the House's share, 8.3 of the committee's 24 members would have a gift.	T.atshare;T.members;F.s2_cap	
+4	Its 24 members together received $329,957.	T.members;T.dollars_label;F.s3_num	
+5	The committee's full name is the House Select Committee on the Strategic Competition Between the United States and the Chinese Communist Party.	F.subtitle	
+6	Every seat is drawn, in the order the chamber's page printed them on Dec. 7, 2026; no seat is left out of the count.	FOOT.3;T.seats;T.out	
+7	The chairman, John R. Moolenaar, received $31,750.	M01.name;M01.title;M01.label	John R. Moolenaar
+8	Nathaniel Moran of Texas, on the majority side, received $60,500: the largest figure on the committee and the longest bar.	M12.name;M12.ps;M12.side;M12.label;T.largest;T.largest_label;M12.bar	Nathaniel Moran
+9	Ro Khanna of California holds the first seat on the minority side and received $55,800, the second largest figure on the committee.	M14.name;M14.ps;M14.side;M14.label;T.place2	Ro Khanna
+10	Democrats on the committee: 7 of 11 with a gift, together $159,063.	P.D.with;P.D.n;P.D.label;F.s4_d	
+11	Republicans on the committee: 6 of 13 with a gift, together $170,894.	P.R.with;P.R.n;P.R.label;F.s4_r	
+12	The members with nothing on file are drawn by name, with $0, in dashed tiles.	T.none;F.leg_none	
+13	Counting members with a gift against the House's line, the committee stands 19.6 points above the House's share: second among the House's committees, after House Energy and Commerce at 21.0 points.	T.points;PV.place;record/points_vs_chamber.tsv#ZS00;record/points_vs_chamber.tsv#IF00	

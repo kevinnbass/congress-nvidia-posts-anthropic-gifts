@@ -1,0 +1,302 @@
+element_id	kind	text	x0	y0	x1	y1	extra
+F.kicker	text	HOUSE ENERGY AND COMMERCE · EVERY MEMBER · GIFTS FROM ANTHROPIC'S EMPLOYEES	120	110	1944	139	
+F.headline	text	30 of the 54 members of House Energy and Commerce received gifts from Anthropic's employees. Across the House: 149 of 431.	120	228	2359	624	lines=3
+F.subtitle	text	Every member as the Clerk of the House's committee page listed them on Dec. 7, 2026, in the page's order, with the gifts each received from people who gave Anthropic as their employer.	120	648	2864	772	lines=2
+F.s1_num	text	30 of 54	120	887	482	962	
+F.s1_cap	text	members with a gift (55.6%), against the House's 149 of 431 (34.6%)	120	988	886	1092	lines=2
+TRACK.house_tick	mark	34.6	412.716	1132	412.716	1132	x0=120;x1=966
+TRACK.committee_dot	mark	30/54	590.0	1132	590.0	1132	x0=120;x1=966
+F.track_house	text	House	366.09881249999995	1174	459.09881249999995	1196	
+F.track_comm	text	this committee	482.640625	1172	697.640625	1196	
+F.s2_num	text	$1,014,437	1066	888	1552	976	
+F.s2_cap	text	its members together received. They are 12.5% of the House's members and received 28.0% of the House's total ($3,617,056)	1066	988	1913	1144	lines=3
+F.s3_num	text	$147,413	2012	888	2416	976	
+F.s3_cap	text	to its chair, Brett Guthrie: the largest figure of any House member	2012	988	2863	1092	lines=2
+F.rank_line	text	Of all 42 full committees of Congress ranked by the gifts their members received, this is row 6, and the only House committee whose members together received more than $1 million.	120	1232	2802	1344	lines=2
+F.leg_gift	text	received gifts from Anthropic's employees	208	1424	1027	1464	
+F.leg_none	text	none in the study's count ($0)	1195	1422	1777	1464	
+F.leg_place	text	House No. 2, No. 5 ...: the member's place among the 14 largest figures of all House members.	120	1484	1727	1532	lines=1
+F.leg_bar	text	Bar: the member's dollars, one scale for every tile (full width $150,000). Rounded to the dollar.	120	1532	1718	1580	lines=1
+F.side_maj	text	MAJORITY (R) · 30 SEATS · 12 WITH A GIFT · TOGETHER $454,928	120	1635	1283	1672	
+M01.tile	tile	gift	120	1704	447	1980	
+M01.ps	text	R-KY	138	1725	204	1744	
+M01.title	text	CHAIR	218	1726	291	1743	
+M01.name	text	Brett Guthrie	138	1756	356	1797	lines=1
+F.top_mark	text	LARGEST IN THE HOUSE	138	1808	424	1826	
+M01.usd	text	$147,413	138	1870	357	1919	
+M01.bar	bar	147413.22	138	1944	423.982	1960	px=285.9816;full=291
+M02.tile	tile	none	467	1704	794	1980	
+M02.ps	text	R-OH	485	1725	553	1744	
+M02.name	text	Robert E. Latta	485	1756	734	1797	lines=1
+M02.usd	text	$0	485	1870	543	1915	
+M02.bar	bar	0.00	485	1944	485.0	1960	px=0.0000;full=291
+M03.tile	tile	gift	814	1704	1141	1980	
+M03.ps	text	R-VA	832	1725	896	1744	
+M03.name	text	H. Morgan Griffith	832	1756	1009	1838	lines=2
+M03.usd	text	$3,500	832	1870	993	1919	
+M03.bar	bar	3500.00	832	1944	838.79	1960	px=6.7900;full=291
+M04.tile	tile	none	1161	1704	1488	1980	
+M04.ps	text	R-FL	1179	1725	1238	1744	
+M04.name	text	Gus M. Bilirakis	1179	1756	1442	1797	lines=1
+M04.usd	text	$0	1179	1870	1237	1915	
+M04.bar	bar	0.00	1179	1944	1179.0	1960	px=0.0000;full=291
+M05.tile	tile	gift	1508	1704	1835	1980	
+M05.ps	text	R-NC	1526	1725	1594	1744	
+M05.name	text	Richard Hudson	1526	1756	1798	1797	lines=1
+M05.usd	text	$50,000	1526	1870	1716	1919	
+M05.bar	bar	50000.00	1526	1944	1623.0	1960	px=97.0000;full=291
+M06.tile	tile	none	1855	1704	2182	1980	
+M06.ps	text	R-GA	1873	1725	1940	1744	
+M06.name	text	"Earl L. ""Buddy"" Carter"	1873	1756	2135	1838	lines=2
+M06.usd	text	$0	1873	1870	1931	1915	
+M06.bar	bar	0.00	1873	1944	1873.0	1960	px=0.0000;full=291
+M07.tile	tile	none	2202	1704	2529	1980	
+M07.ps	text	R-AL	2220	1725	2282	1744	
+M07.name	text	Gary J. Palmer	2220	1756	2468	1797	lines=1
+M07.usd	text	$0	2220	1870	2278	1915	
+M07.bar	bar	0.00	2220	1944	2220.0	1960	px=0.0000;full=291
+M08.tile	tile	none	2549	1704	2876	1980	
+M08.ps	text	R-FL	2567	1725	2626	1744	
+M08.title	text	VICE CHAIR	2640	1726	2773	1743	
+M08.name	text	Neal P. Dunn	2567	1756	2784	1797	lines=1
+M08.usd	text	$0	2567	1870	2625	1915	
+M08.bar	bar	0.00	2567	1944	2567.0	1960	px=0.0000;full=291
+M09.tile	tile	gift	120	2000	447	2276	
+M09.ps	text	R-TX	138	2021	201	2040	
+M09.name	text	Dan Crenshaw	138	2052	387	2093	lines=1
+M09.usd	text	$3,500	138	2166	299	2215	
+M09.bar	bar	3500.00	138	2240	144.79	2256	px=6.7900;full=291
+M10.tile	tile	none	467	2000	794	2276	
+M10.ps	text	R-PA	485	2021	548	2040	
+M10.name	text	John Joyce	485	2052	682	2093	lines=1
+M10.usd	text	$0	485	2166	543	2211	
+M10.bar	bar	0.00	485	2240	485.0	2256	px=0.0000;full=291
+M11.tile	tile	none	814	2000	1141	2276	
+M11.ps	text	R-TX	832	2021	895	2040	
+M11.name	text	Randy K. Weber, Sr.	832	2052	1115	2134	lines=2
+M11.usd	text	$0	832	2166	890	2211	
+M11.bar	bar	0.00	832	2240	832.0	2256	px=0.0000;full=291
+M12.tile	tile	none	1161	2000	1488	2276	
+M12.ps	text	R-GA	1179	2021	1246	2040	
+M12.name	text	Rick W. Allen	1179	2052	1400	2093	lines=1
+M12.usd	text	$0	1179	2166	1237	2211	
+M12.bar	bar	0.00	1179	2240	1179.0	2256	px=0.0000;full=291
+M13.tile	tile	gift	1508	2000	1835	2276	
+M13.ps	text	R-OH	1526	2021	1594	2040	
+M13.name	text	Troy Balderson	1526	2052	1784	2093	lines=1
+M13.usd	text	$30,000	1526	2166	1716	2215	
+M13.bar	bar	30000.00	1526	2240	1584.2	2256	px=58.2000;full=291
+M14.tile	tile	none	1855	2000	2182	2276	
+M14.ps	text	R-ID	1873	2021	1928	2040	
+M14.name	text	Russ Fulcher	1873	2052	2093	2093	lines=1
+M14.usd	text	$0	1873	2166	1931	2211	
+M14.bar	bar	0.00	1873	2240	1873.0	2256	px=0.0000;full=291
+M15.tile	tile	gift	2202	2000	2529	2276	
+M15.ps	text	R-TX	2220	2021	2283	2040	
+M15.name	text	August Pfluger	2220	2052	2478	2093	lines=1
+M15.usd	text	$5,000	2220	2166	2381	2215	
+M15.bar	bar	5000.00	2220	2240	2229.7	2256	px=9.7000;full=291
+M16.tile	tile	none	2549	2000	2876	2276	
+M16.ps	text	R-TN	2567	2021	2631	2040	
+M16.name	text	Diana Harshbarger	2567	2052	2782	2134	lines=2
+M16.usd	text	$0	2567	2166	2625	2211	
+M16.bar	bar	0.00	2567	2240	2567.0	2256	px=0.0000;full=291
+M17.tile	tile	gift	120	2296	447	2572	
+M17.ps	text	R-IA	138	2317	193	2336	
+M17.name	text	Mariannette Miller-Meeks	138	2348	363	2430	lines=2
+M17.usd	text	$11,000	138	2462	328	2511	
+M17.bar	bar	11000.00	138	2536	159.34	2552	px=21.3400;full=291
+M18.tile	tile	none	467	2296	794	2572	
+M18.ps	text	R-FL	485	2317	544	2336	
+M18.name	text	Kat Cammack	485	2348	723	2389	lines=1
+M18.usd	text	$0	485	2462	543	2507	
+M18.bar	bar	0.00	485	2536	485.0	2552	px=0.0000;full=291
+M19.tile	tile	gift	814	2296	1141	2572	
+M19.ps	text	R-CA	832	2317	899	2336	
+M19.place	text	HOUSE NO. 2	975.625	2318	1122.625	2335	
+M19.name	text	Jay Obernolte	832	2348	1072	2389	lines=1
+M19.usd	text	$102,257	832	2462	1051	2511	
+M19.bar	bar	102257.18	832	2536	1030.379	2552	px=198.3789;full=291
+M20.tile	tile	none	1161	2296	1488	2572	
+M20.ps	text	R-MI	1179	2317	1239	2336	
+M20.name	text	John James	1179	2348	1386	2389	lines=1
+M20.usd	text	$0	1179	2462	1237	2507	
+M20.bar	bar	0.00	1179	2536	1179.0	2552	px=0.0000;full=291
+M21.tile	tile	none	1508	2296	1835	2572	
+M21.ps	text	R-OR	1526	2317	1592	2336	
+M21.name	text	Cliff Bentz	1526	2348	1704	2389	lines=1
+M21.usd	text	$0	1526	2462	1584	2507	
+M21.bar	bar	0.00	1526	2536	1526.0	2552	px=0.0000;full=291
+M22.tile	tile	gift	1855	2296	2182	2572	
+M22.ps	text	R-IN	1873	2317	1929	2336	
+M22.name	text	Erin Houchin	1873	2348	2091	2389	lines=1
+M22.usd	text	$18,400	1873	2462	2063	2511	
+M22.bar	bar	18400.00	1873	2536	1908.696	2552	px=35.6960;full=291
+M23.tile	tile	gift	2202	2296	2529	2572	
+M23.ps	text	R-SC	2220	2317	2285	2336	
+M23.name	text	Russell Fry	2220	2348	2408	2389	lines=1
+M23.usd	text	$35,000	2220	2462	2410	2511	
+M23.bar	bar	35000.00	2220	2536	2287.9	2552	px=67.9000;full=291
+M24.tile	tile	gift	2549	2296	2876	2572	
+M24.ps	text	R-FL	2567	2317	2626	2336	
+M24.name	text	Laurel M. Lee	2567	2348	2794	2389	lines=1
+M24.usd	text	$47,000	2567	2462	2757	2511	
+M24.bar	bar	47000.00	2567	2536	2658.18	2552	px=91.1800;full=291
+M25.tile	tile	none	120	2592	447	2868	
+M25.ps	text	R-NY	138	2613	205	2632	
+M25.name	text	Nicholas A. Langworthy	138	2644	343	2726	lines=2
+M25.usd	text	$0	138	2758	196	2803	
+M25.bar	bar	0.00	138	2832	138.0	2848	px=0.0000;full=291
+M26.tile	tile	gift	467	2592	794	2868	
+M26.ps	text	R-NJ	485	2613	549	2632	
+M26.name	text	Thomas H. Kean, Jr.	485	2644	776	2726	lines=2
+M26.usd	text	$1,857	485	2758	646	2807	
+M26.bar	bar	1857.15	485	2832	488.603	2848	px=3.6029;full=291
+M27.tile	tile	none	814	2592	1141	2868	
+M27.ps	text	R-OH	832	2613	900	2632	
+M27.name	text	Michael A. Rulli	832	2644	1094	2685	lines=1
+M27.usd	text	$0	832	2758	890	2803	
+M27.bar	bar	0.00	832	2832	832.0	2848	px=0.0000;full=291
+M28.tile	tile	none	1161	2592	1488	2868	
+M28.ps	text	R-CO	1179	2613	1247	2632	
+M28.name	text	Gabe Evans	1179	2644	1380	2685	lines=1
+M28.usd	text	$0	1179	2758	1237	2803	
+M28.bar	bar	0.00	1179	2832	1179.0	2848	px=0.0000;full=291
+M29.tile	tile	none	1508	2592	1835	2868	
+M29.ps	text	R-TX	1526	2613	1589	2632	
+M29.name	text	Craig A. Goldman	1526	2644	1679	2726	lines=2
+M29.usd	text	$0	1526	2758	1584	2803	
+M29.bar	bar	0.00	1526	2832	1526.0	2848	px=0.0000;full=291
+M30.tile	tile	none	1855	2592	2182	2868	
+M30.ps	text	R-ND	1873	2613	1941	2632	
+M30.name	text	Julie Fedorchak	1873	2644	2144	2685	lines=1
+M30.usd	text	$0	1873	2758	1931	2803	
+M30.bar	bar	0.00	1873	2832	1873.0	2848	px=0.0000;full=291
+F.side_min	text	MINORITY (D) · 24 SEATS · 18 WITH A GIFT · TOGETHER $559,509	120	2923	1273	2960	
+M31.tile	tile	gift	120	2992	447	3268	
+M31.ps	text	D-NJ	138	3013	204	3032	
+M31.place	text	HOUSE NO. 5	281.796875	3014	428.796875	3031	
+M31.name	text	Frank Pallone, Jr.	138	3044	380	3126	lines=2
+M31.usd	text	$68,300	138	3158	328	3207	
+M31.bar	bar	68300.00	138	3232	270.502	3248	px=132.5020;full=291
+M32.tile	tile	gift	467	2992	794	3268	
+M32.ps	text	D-CO	485	3013	555	3032	
+M32.name	text	Diana DeGette	485	3044	729	3085	lines=1
+M32.usd	text	$12,000	485	3158	675	3207	
+M32.bar	bar	12000.00	485	3232	508.28	3248	px=23.2800;full=291
+M33.tile	tile	none	814	2992	1141	3268	
+M33.ps	text	D-IL	832	3013	885	3032	
+M33.name	text	Janice D. Schakowsky	832	3044	1049	3126	lines=2
+M33.usd	text	$0	832	3158	890	3203	
+M33.bar	bar	0.00	832	3232	832.0	3248	px=0.0000;full=291
+M34.tile	tile	gift	1161	2992	1488	3268	
+M34.ps	text	D-CA	1179	3013	1247	3032	
+M34.place	text	HOUSE NO. 7	1323.734375	3014	1469.734375	3031	
+M34.name	text	Doris O. Matsui	1179	3044	1438	3085	lines=1
+M34.usd	text	$62,000	1179	3158	1369	3207	
+M34.bar	bar	62000.00	1179	3232	1299.28	3248	px=120.2800;full=291
+M35.tile	tile	gift	1508	2992	1835	3268	
+M35.ps	text	D-FL	1526	3013	1587	3032	
+M35.name	text	Kathy Castor	1526	3044	1749	3085	lines=1
+M35.usd	text	$15,111	1526	3158	1716	3207	
+M35.bar	bar	15111.11	1526	3232	1555.316	3248	px=29.3156;full=291
+M36.tile	tile	gift	1855	2992	2182	3268	
+M36.ps	text	D-NY	1873	3013	1942	3032	
+M36.name	text	Paul Tonko	1873	3044	2060	3085	lines=1
+M36.usd	text	$5,000	1873	3158	2034	3207	
+M36.bar	bar	5000.00	1873	3232	1882.7	3248	px=9.7000;full=291
+M37.tile	tile	gift	2202	2992	2529	3268	
+M37.ps	text	D-NY	2220	3013	2289	3032	
+M37.name	text	Yvette D. Clarke	2220	3044	2494	3085	lines=1
+M37.usd	text	$14,000	2220	3158	2410	3207	
+M37.bar	bar	14000.00	2220	3232	2247.16	3248	px=27.1600;full=291
+M38.tile	tile	none	2549	2992	2876	3268	
+M38.ps	text	D-CA	2567	3013	2635	3032	
+M38.name	text	Raul Ruiz	2567	3044	2724	3085	lines=1
+M38.usd	text	$0	2567	3158	2625	3203	
+M38.bar	bar	0.00	2567	3232	2567.0	3248	px=0.0000;full=291
+M39.tile	tile	gift	120	3288	447	3564	
+M39.ps	text	D-CA	138	3309	206	3328	
+M39.name	text	Scott H. Peters	138	3340	392	3381	lines=1
+M39.usd	text	$4,500	138	3454	299	3503	
+M39.bar	bar	4500.00	138	3528	146.73	3544	px=8.7300;full=291
+M40.tile	tile	gift	467	3288	794	3564	
+M40.ps	text	D-MI	485	3309	547	3328	
+M40.name	text	Debbie Dingell	485	3340	732	3381	lines=1
+M40.usd	text	$34,000	485	3454	675	3503	
+M40.bar	bar	34000.00	485	3528	550.96	3544	px=65.9600;full=291
+M41.tile	tile	none	814	3288	1141	3564	
+M41.ps	text	D-TX	832	3309	897	3328	
+M41.name	text	Marc A. Veasey	832	3340	1099	3381	lines=1
+M41.usd	text	$0	832	3454	890	3499	
+M41.bar	bar	0.00	832	3528	832.0	3544	px=0.0000;full=291
+M42.tile	tile	none	1161	3288	1488	3564	
+M42.ps	text	D-IL	1179	3309	1232	3328	
+M42.name	text	Robin L. Kelly	1179	3340	1408	3381	lines=1
+M42.usd	text	$0	1179	3454	1237	3499	
+M42.bar	bar	0.00	1179	3528	1179.0	3544	px=0.0000;full=291
+M43.tile	tile	none	1508	3288	1835	3564	
+M43.ps	text	D-CA	1526	3309	1594	3328	
+M43.name	text	Nanette Diaz Barragán	1526	3340	1745	3422	lines=2
+M43.usd	text	$0	1526	3454	1584	3499	
+M43.bar	bar	0.00	1526	3528	1526.0	3544	px=0.0000;full=291
+M44.tile	tile	gift	1855	3288	2182	3564	
+M44.ps	text	D-FL	1873	3309	1934	3328	
+M44.name	text	Darren Soto	1873	3340	2076	3381	lines=1
+M44.usd	text	$38,500	1873	3454	2063	3503	
+M44.bar	bar	38500.00	1873	3528	1947.69	3544	px=74.6900;full=291
+M45.tile	tile	gift	2202	3288	2529	3564	
+M45.ps	text	D-WA	2220	3309	2294	3328	
+M45.name	text	Kim Schrier	2220	3340	2419	3381	lines=1
+M45.usd	text	$34,000	2220	3454	2410	3503	
+M45.bar	bar	34000.00	2220	3528	2285.96	3544	px=65.9600;full=291
+M46.tile	tile	gift	2549	3288	2876	3564	
+M46.ps	text	D-MA	2567	3309	2641	3328	
+M46.name	text	Lori Trahan	2567	3340	2760	3381	lines=1
+M46.usd	text	$43,500	2567	3454	2757	3503	
+M46.bar	bar	43500.00	2567	3528	2651.39	3544	px=84.3900;full=291
+M47.tile	tile	gift	120	3584	447	3860	
+M47.ps	text	D-TX	138	3605	203	3624	
+M47.name	text	Lizzie Fletcher	138	3636	387	3677	lines=1
+M47.usd	text	$5,000	138	3750	299	3799	
+M47.bar	bar	5000.00	138	3824	147.7	3840	px=9.7000;full=291
+M48.tile	tile	gift	467	3584	794	3860	
+M48.ps	text	D-NY	485	3605	554	3624	
+M48.name	text	Alexandria Ocasio-Cortez	485	3636	735	3718	lines=2
+M48.usd	text	$3,737	485	3750	646	3799	
+M48.bar	bar	3737.00	485	3824	492.25	3840	px=7.2498;full=291
+M49.tile	tile	gift	814	3584	1141	3860	
+M49.ps	text	D-MA	832	3605	906	3624	
+M49.name	text	Jake Auchincloss	832	3636	1044	3718	lines=2
+M49.usd	text	$46,250	832	3750	1022	3799	
+M49.bar	bar	46250.00	832	3824	921.725	3840	px=89.7250;full=291
+M50.tile	tile	gift	1161	3584	1488	3860	
+M50.ps	text	D-LA	1179	3605	1244	3624	
+M50.name	text	Troy A. Carter	1179	3636	1418	3677	lines=1
+M50.usd	text	$44,500	1179	3750	1369	3799	
+M50.bar	bar	44500.00	1179	3824	1265.33	3840	px=86.3300;full=291
+M51.tile	tile	none	1508	3584	1835	3860	
+M51.ps	text	D-NJ	1526	3605	1592	3624	
+M51.name	text	Robert Menendez	1526	3636	1706	3718	lines=2
+M51.usd	text	$0	1526	3750	1584	3795	
+M51.bar	bar	0.00	1526	3824	1526.0	3840	px=0.0000;full=291
+M52.tile	tile	gift	1855	3584	2182	3860	
+M52.ps	text	D-CA	1873	3605	1941	3624	
+M52.name	text	Kevin Mullin	1873	3636	2082	3677	lines=1
+M52.usd	text	$39,000	1873	3750	2063	3799	
+M52.bar	bar	39000.00	1873	3824	1948.66	3840	px=75.6600;full=291
+M53.tile	tile	gift	2202	3584	2529	3860	
+M53.ps	text	D-OH	2220	3605	2290	3624	
+M53.name	text	Greg Landsman	2220	3636	2489	3677	lines=1
+M53.usd	text	$35,611	2220	3750	2410	3799	
+M53.bar	bar	35611.11	2220	3824	2289.086	3840	px=69.0856;full=291
+M54.tile	tile	gift	2549	3584	2876	3860	
+M54.ps	text	D-VA	2567	3605	2633	3624	
+M54.place	text	HOUSE NO. 12	2700.703125	3606	2857.703125	3623	
+M54.name	text	Jennifer L. McClellan	2567	3636	2749	3718	lines=2
+M54.usd	text	$54,500	2567	3750	2757	3799	
+M54.bar	bar	54500.00	2567	3824	2672.73	3840	px=105.7300;full=291
+F.foot1	text	Each figure is the study's count of gifts to that member, whenever given. Every dollar of these 54 members is dated 2025 or later.	120	3950	2441	4002	lines=1
+F.foot2	text	A record of gifts shows who received them, not why.	120	4010	1082	4062	lines=1
+F.foot3	text	A roster shows who sits on a committee.	120	4070	846	4122	lines=1
+F.source	text	Counted by script from the filings and the chambers' committee pages. Sources: Federal Election Commission filings as counted in the gifts study (github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts); the Clerk of the House's committee page. Built Dec. 8, 2026.	120	4146	2458	4238	lines=2

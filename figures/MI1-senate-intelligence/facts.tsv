@@ -1,0 +1,170 @@
+key	value	how
+S01.name	Tom Cotton	name as the page prints it, given name first; SEATS line 2
+S01.party	R-AR	party and state as the table gives them; SEATS line 2
+S01.title	Chairman	title as printed (blank if none); SEATS line 2
+S01.usd	$106,000	gifts from Anthropic's employees (study count, whenever given); SEATS line 2
+S01.count	yes	in the count; SEATS line 2
+S02.name	James E. Risch	name as the page prints it, given name first; SEATS line 3
+S02.party	R-ID	party and state as the table gives them; SEATS line 3
+S02.title		title as printed (blank if none); SEATS line 3
+S02.usd	$63,000	gifts from Anthropic's employees (study count, whenever given); SEATS line 3
+S02.count	yes	in the count; SEATS line 3
+S03.name	Susan M. Collins	name as the page prints it, given name first; SEATS line 4
+S03.party	R-ME	party and state as the table gives them; SEATS line 4
+S03.title		title as printed (blank if none); SEATS line 4
+S03.usd	$0	gifts from Anthropic's employees (study count, whenever given); SEATS line 4
+S03.count	yes	in the count; SEATS line 4
+S04.name	John Cornyn	name as the page prints it, given name first; SEATS line 5
+S04.party	R-TX	party and state as the table gives them; SEATS line 5
+S04.title		title as printed (blank if none); SEATS line 5
+S04.usd	$7,000	gifts from Anthropic's employees (study count, whenever given); SEATS line 5
+S04.count	yes	in the count; SEATS line 5
+S05.name	Jerry Moran	name as the page prints it, given name first; SEATS line 6
+S05.party	R-KS	party and state as the table gives them; SEATS line 6
+S05.title		title as printed (blank if none); SEATS line 6
+S05.usd	$30,000	gifts from Anthropic's employees (study count, whenever given); SEATS line 6
+S05.count	yes	in the count; SEATS line 6
+S06.name	James Lankford	name as the page prints it, given name first; SEATS line 7
+S06.party	R-OK	party and state as the table gives them; SEATS line 7
+S06.title		title as printed (blank if none); SEATS line 7
+S06.usd	$3,000	gifts from Anthropic's employees (study count, whenever given); SEATS line 7
+S06.count	yes	in the count; SEATS line 7
+S07.name	Mike Rounds	name as the page prints it, given name first; SEATS line 8
+S07.party	R-SD	party and state as the table gives them; SEATS line 8
+S07.title		title as printed (blank if none); SEATS line 8
+S07.usd	$161,600	gifts from Anthropic's employees (study count, whenever given); SEATS line 8
+S07.count	yes	in the count; SEATS line 8
+S08.name	Todd Young	name as the page prints it, given name first; SEATS line 9
+S08.party	R-IN	party and state as the table gives them; SEATS line 9
+S08.title		title as printed (blank if none); SEATS line 9
+S08.usd	$0	gifts from Anthropic's employees (study count, whenever given); SEATS line 9
+S08.count	yes	in the count; SEATS line 9
+S09.name	Ted Budd	name as the page prints it, given name first; SEATS line 10
+S09.party	R-NC	party and state as the table gives them; SEATS line 10
+S09.title		title as printed (blank if none); SEATS line 10
+S09.usd	$86,000	gifts from Anthropic's employees (study count, whenever given); SEATS line 10
+S09.count	yes	in the count; SEATS line 10
+S10.name	John Thune	name as the page prints it, given name first; SEATS line 11
+S10.party	R-SD	party and state as the table gives them; SEATS line 11
+S10.title	Ex Officio	title as printed (blank if none); SEATS line 11
+S10.usd	$108,000	gifts from Anthropic's employees (study count, whenever given); SEATS line 11
+S10.count	no	in the count; SEATS line 11
+S10.must	ex officio: counted apart, not in the committee's N of M or its dollars	what_must_be_said; SEATS line 11
+S11.name	Roger F. Wicker	name as the page prints it, given name first; SEATS line 12
+S11.party	R-MS	party and state as the table gives them; SEATS line 12
+S11.title	Ex Officio	title as printed (blank if none); SEATS line 12
+S11.usd	$112,000	gifts from Anthropic's employees (study count, whenever given); SEATS line 12
+S11.count	no	in the count; SEATS line 12
+S11.must	ex officio: counted apart, not in the committee's N of M or its dollars	what_must_be_said; SEATS line 12
+S12.name	Mark R. Warner	name as the page prints it, given name first; SEATS line 13
+S12.party	D-VA	party and state as the table gives them; SEATS line 13
+S12.title	Vice Chairman	title as printed (blank if none); SEATS line 13
+S12.usd	$133,000	gifts from Anthropic's employees (study count, whenever given); SEATS line 13
+S12.count	yes	in the count; SEATS line 13
+S13.name	Ron Wyden	name as the page prints it, given name first; SEATS line 14
+S13.party	D-OR	party and state as the table gives them; SEATS line 14
+S13.title		title as printed (blank if none); SEATS line 14
+S13.usd	$43,000	gifts from Anthropic's employees (study count, whenever given); SEATS line 14
+S13.count	yes	in the count; SEATS line 14
+S14.name	Martin Heinrich	name as the page prints it, given name first; SEATS line 15
+S14.party	D-NM	party and state as the table gives them; SEATS line 15
+S14.title		title as printed (blank if none); SEATS line 15
+S14.usd	$7,500	gifts from Anthropic's employees (study count, whenever given); SEATS line 15
+S14.count	yes	in the count; SEATS line 15
+S15.name	Angus S. King	name as the page prints it, given name first; SEATS line 16
+S15.party	I-ME	party and state as the table gives them; SEATS line 16
+S15.title		title as printed (blank if none); SEATS line 16
+S15.usd	$5,000	gifts from Anthropic's employees (study count, whenever given); SEATS line 16
+S15.count	yes	in the count; SEATS line 16
+S15.must	the study's party is I (independent); the chamber's committee list files the seat with the minority and codes it D: print I, and say the page lists the seat on the minority side	what_must_be_said; SEATS line 16
+S16.name	Michael F. Bennet	name as the page prints it, given name first; SEATS line 17
+S16.party	D-CO	party and state as the table gives them; SEATS line 17
+S16.title		title as printed (blank if none); SEATS line 17
+S16.usd	$0	gifts from Anthropic's employees (study count, whenever given); SEATS line 17
+S16.count	yes	in the count; SEATS line 17
+S17.name	Kirsten E. Gillibrand	name as the page prints it, given name first; SEATS line 18
+S17.party	D-NY	party and state as the table gives them; SEATS line 18
+S17.title		title as printed (blank if none); SEATS line 18
+S17.usd	$55,000	gifts from Anthropic's employees (study count, whenever given); SEATS line 18
+S17.count	yes	in the count; SEATS line 18
+S18.name	Jon Ossoff	name as the page prints it, given name first; SEATS line 19
+S18.party	D-GA	party and state as the table gives them; SEATS line 19
+S18.title		title as printed (blank if none); SEATS line 19
+S18.usd	$218,639	gifts from Anthropic's employees (study count, whenever given); SEATS line 19
+S18.count	yes	in the count; SEATS line 19
+S19.name	Mark Kelly	name as the page prints it, given name first; SEATS line 20
+S19.party	D-AZ	party and state as the table gives them; SEATS line 20
+S19.title		title as printed (blank if none); SEATS line 20
+S19.usd	$19,160	gifts from Anthropic's employees (study count, whenever given); SEATS line 20
+S19.count	yes	in the count; SEATS line 20
+S20.name	Jack Reed	name as the page prints it, given name first; SEATS line 21
+S20.party	D-RI	party and state as the table gives them; SEATS line 21
+S20.title	Ex Officio	title as printed (blank if none); SEATS line 21
+S20.usd	$58,500	gifts from Anthropic's employees (study count, whenever given); SEATS line 21
+S20.count	no	in the count; SEATS line 21
+S20.must	ex officio: counted apart, not in the committee's N of M or its dollars	what_must_be_said; SEATS line 21
+S21.name	Charles E. Schumer	name as the page prints it, given name first; SEATS line 22
+S21.party	D-NY	party and state as the table gives them; SEATS line 22
+S21.title	Ex Officio	title as printed (blank if none); SEATS line 22
+S21.usd	$0	gifts from Anthropic's employees (study count, whenever given); SEATS line 22
+S21.count	no	in the count; SEATS line 22
+S21.must	ex officio: counted apart, not in the committee's N of M or its dollars	what_must_be_said; SEATS line 22
+N_COUNT	17	members in the count; recount of SEATS
+N_GIFT	14	members in the count with a gift; recount of SEATS
+N_NONE	3	members in the count with $0; recount of SEATS
+NONE_NAMES	Susan M. Collins, Todd Young, Michael F. Bennet	members in the count with no gift; recount of SEATS
+USD_TOTAL	$937,899	its counted members together; recount of SEATS
+N_APART	4	ex officio seats counted apart; recount of SEATS
+USD_APART	$278,500	ex officio seats together; recount of SEATS
+CH_GIFT	63	senators with a gift (the Senate line); SUMMARY (row SLIN)
+CH_N	100	senators as listed; SUMMARY (row SLIN)
+PCT_GIFT	82.4%	share of members with a gift; recount
+PCT_CH	63.0%	the Senate share; SUMMARY (row SLIN)
+TOP3_PCT	54.7%	share of its dollars held by its three largest; recount
+TOP3_NAMES	Jon Ossoff, Mike Rounds, Mark R. Warner	its three largest, largest first; recount
+TOP1_PCT	23.3%	largest member share of its dollars; recount
+PARTY_SPLIT	D: 6 of 7, $476,299; I: 1 of 1, $5,000; R: 7 of 9, $456,600	split by party, the study's party; SUMMARY (row SLIN)
+T_KICKER	SENATE INTELLIGENCE · EVERY MEMBER BY NAME	kicker; WORDING
+T_HEADLINE	{N_GIFT} of the {N_COUNT} members of the Senate Intelligence Committee received gifts from Anthropic's employees	headline; WORDING
+T_SUB	Each tile is one seat on the committee's page, in the page's order, with the gifts the study counts for that member from people who gave Anthropic as their employer, whenever given. One scale for every bar.	subtitle; WORDING
+T_SIDE_MAJ	Majority · 9 Republicans	block head; WORDING
+T_SIDE_MIN	Minority · 8 members	block head; WORDING
+T_SIDE_APART	Ex officio · counted apart, not in the {N_COUNT}	block head; WORDING
+T_TRI_A_D	members with a gift	strip; WORDING
+T_TRI_B_D	senators with a gift: the Senate's own line	strip; WORDING
+T_TRI_C_D	its {N_COUNT} members together received	strip; WORDING
+T_PARTY_HEAD	By party (the study's party):	strip; WORDING
+T_KING_NOTE	The study counts Angus S. King as an independent; the committee's page lists him in the minority.	note; WORDING
+T_TOP3	Its three largest figures, {TOP3_NAMES}, hold {TOP3_PCT} of its members' dollars.	note; WORDING
+T_NONE	No gift: {NONE_NAMES}.	note; WORDING
+T_KEY	Filled tile: gifts from Anthropic's employees on record. Dashed tile: $0 from them. Bar: the member's dollars on one scale.	legend; WORDING
+FOOT_1	A record of gifts shows who received them, not why.	foot; WORDING
+FOOT_2	A roster shows who sits on a committee.	foot; WORDING
+FOOT_3	Members as the Senate's page listed them on Dec. 7, 2026.	foot; WORDING
+FOOT_4	A member's figure is the study's count for that member, whenever given. The company's PAC and lobbyists are not in these gifts.	foot; WORDING
+FOOT_SRC	Counted by script from the filings and the chambers' committee pages. Sources: Federal Election Commission filings as counted in the public gifts study (github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts); senate.gov's committee page. Built Dec. 8, 2026.	source line; WORDING
+F.rank1.name	Jon Ossoff	the member with the largest figure; computed from SLIN_senate-intelligence.tsv, the seats in the count
+F.rank1.page_name	Ossoff, Jon	the same, as the page prints the name; computed from SLIN_senate-intelligence.tsv, the seats in the count
+F.rank1.usd	$218,639	that figure, rounded half-up to the dollar; computed from SLIN_senate-intelligence.tsv, the seats in the count
+F.rank1.side	minority	that member's side as the page lists it (the seat table's column side); computed from SLIN_senate-intelligence.tsv, the seats in the count
+F.rank2.name	Mike Rounds	the member with the second-largest figure; computed from SLIN_senate-intelligence.tsv, the seats in the count
+F.rank2.page_name	Rounds, Mike	the same, as the page prints the name; computed from SLIN_senate-intelligence.tsv, the seats in the count
+F.rank2.usd	$161,600	that figure, rounded half-up to the dollar; computed from SLIN_senate-intelligence.tsv, the seats in the count
+F.rank2.side	majority	that member's side as the page lists it (the seat table's column side); computed from SLIN_senate-intelligence.tsv, the seats in the count
+F.rank3.name	Mark R. Warner	the member with the third-largest figure; computed from SLIN_senate-intelligence.tsv, the seats in the count
+F.rank3.page_name	Warner, Mark R.	the same, as the page prints the name; computed from SLIN_senate-intelligence.tsv, the seats in the count
+F.rank3.usd	$133,000	that figure, rounded half-up to the dollar; computed from SLIN_senate-intelligence.tsv, the seats in the count
+F.rank3.side	minority	that member's side as the page lists it (the seat table's column side); computed from SLIN_senate-intelligence.tsv, the seats in the count
+F.n_100k	4	members with $100,000 or more (six figures); computed from SLIN_senate-intelligence.tsv, the seats in the count
+F.n_100k_majority	2	members with $100,000 or more on the majority side; computed from SLIN_senate-intelligence.tsv, the seats in the count
+F.n_100k_minority	2	members with $100,000 or more on the minority side; computed from SLIN_senate-intelligence.tsv, the seats in the count
+F.names_100k	Cotton, Tom; Rounds, Mike; Warner, Mark R.; Ossoff, Jon	the members with $100,000 or more, their names as the page prints them, in seat order; computed from SLIN_senate-intelligence.tsv, the seats in the count
+F.usd_100k	$619,239	their figures together; computed from SLIN_senate-intelligence.tsv, the seats in the count
+F.pct_100k	66.0%	their share of the counted members' dollars ($937,899); computed from SLIN_senate-intelligence.tsv, the seats in the count
+F.n_zero	3	members in the count with $0; computed from SLIN_senate-intelligence.tsv, the seats in the count
+F.title.S01	Chairman: Cotton, Tom, $106,000	a title as the page prints it, with that seat's figure; SLIN_senate-intelligence.tsv
+F.title.S10	Ex Officio: Thune, John, $108,000	a title as the page prints it, with that seat's figure; SLIN_senate-intelligence.tsv
+F.title.S11	Ex Officio: Wicker, Roger F., $112,000	a title as the page prints it, with that seat's figure; SLIN_senate-intelligence.tsv
+F.title.S12	Vice Chairman: Warner, Mark R., $133,000	a title as the page prints it, with that seat's figure; SLIN_senate-intelligence.tsv
+F.title.S20	Ex Officio: Reed, Jack, $58,500	a title as the page prints it, with that seat's figure; SLIN_senate-intelligence.tsv
+F.title.S21	Ex Officio: Schumer, Charles E., $0	a title as the page prints it, with that seat's figure; SLIN_senate-intelligence.tsv

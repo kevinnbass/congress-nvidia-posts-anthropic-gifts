@@ -1,0 +1,145 @@
+element_id	kind	text	x	y	extra
+F.kicker	text	HOUSE · SELECT COMMITTEE ON THE CHINESE COMMUNIST PARTY · EVERY MEMBER BY NAME	110	96	la
+H.headline	text	13 of the 24 members of the House China select committee received gifts from Anthropic's employees	110	218	lines=3
+F.subtitle	text	The House Select Committee on the Strategic Competition Between the United States and the Chinese Communist Party: every member in the order the chamber's page printed them, with the gifts each received from people who gave Anthropic as their employer.	110	638	lines=3
+F.s1_num	text	13 of 24	110	914	la
+F.s1_cap	text	members of the committee have a gift (54.2%)	110	1048	lines=2
+F.s2_num	text	149 of 431	822	914	la
+F.s2_cap	text	House members have a gift (34.6%): the House's line. At that share, 8.3 of the 24 would have one.	822	1048	lines=4
+F.s3_num	text	$329,957	1534	914	la
+F.s3_cap	text	its 24 members together received	1534	1048	lines=1
+F.s4_d	text	Democrats: 7 of 11, $159,063	2246	924	la
+F.s4_r	text	Republicans: 6 of 13, $170,894	2246	984	la
+F.s4_cap	text	by party: members with a gift, and their dollars	2246	1048	lines=2
+F.leg_gift	text	has a gift from Anthropic's employees	198	1332	la
+F.leg_none	text	none on file ($0)	1089	1332	la
+F.leg_scale	text	Bars: one dollar scale for every member. Amounts rounded to the dollar.	110	1396	la
+scale	scale	60500.00	480	0	bar track px for the largest figure
+F.side_maj	text	MAJORITY · 13 REPUBLICANS	110	1470	la
+M01.tile	tile	filled	110	1544	w=532;h=280
+M01.top	text	1 · R-MI	136	1566	la
+M01.name	text	John R. Moolenaar	136	1606	la
+M01.title	text	CHAIRMAN	136	1662	la
+M01.amount	text	$31,750	136	1766	ls
+M01.bar	bar	31750.00	136	1784	len_px=251.90
+M02.tile	tile	filled	672	1544	w=532;h=280
+M02.top	text	2 · R-VA	698	1566	la
+M02.name	text	Robert J. Wittman	698	1606	la
+M02.amount	text	$39,287	698	1766	ls
+M02.bar	bar	39287.00	698	1784	len_px=311.70
+M03.tile	tile	dashed	1234	1544	w=532;h=280
+M03.top	text	3 · R-KY	1260	1566	la
+M03.name	text	Andy Barr	1260	1606	la
+M03.amount	text	$0	1260	1766	ls
+M03.bar	bar	0.00	1260	1784	len_px=0.00
+M04.tile	tile	dashed	1796	1544	w=532;h=280
+M04.top	text	4 · R-WA	1822	1566	la
+M04.name	text	Dan Newhouse	1822	1606	la
+M04.amount	text	$0	1822	1766	ls
+M04.bar	bar	0.00	1822	1784	len_px=0.00
+M05.tile	tile	filled	2358	1544	w=532;h=280
+M05.top	text	5 · R-IL	2384	1566	la
+M05.name	text	Darin LaHood	2384	1606	la
+M05.amount	text	$30,500	2384	1766	ls
+M05.bar	bar	30500.00	2384	1784	len_px=241.98
+M06.tile	tile	dashed	110	1854	w=532;h=280
+M06.top	text	6 · R-FL	136	1876	la
+M06.name	text	Neal P. Dunn	136	1916	la
+M06.amount	text	$0	136	2076	ls
+M06.bar	bar	0.00	136	2094	len_px=0.00
+M07.tile	tile	dashed	672	1854	w=532;h=280
+M07.top	text	7 · R-SD	698	1876	la
+M07.name	text	Dusty Johnson	698	1916	la
+M07.amount	text	$0	698	2076	ls
+M07.bar	bar	0.00	698	2094	len_px=0.00
+M08.tile	tile	filled	1234	1854	w=532;h=280
+M08.top	text	8 · R-IA	1260	1876	la
+M08.name	text	Ashley Hinson	1260	1916	la
+M08.amount	text	$7,000	1260	2076	ls
+M08.bar	bar	7000.00	1260	2094	len_px=55.54
+M09.tile	tile	dashed	1796	1854	w=532;h=280
+M09.top	text	9 · R-FL	1822	1876	la
+M09.name	text	Carlos A. Gimenez	1822	1916	la
+M09.amount	text	$0	1822	2076	ls
+M09.bar	bar	0.00	1822	2094	len_px=0.00
+M10.tile	tile	dashed	2358	1854	w=532;h=280
+M10.top	text	10 · R-FL	2384	1876	la
+M10.name	text	Gus M. Bilirakis	2384	1916	la
+M10.amount	text	$0	2384	2076	ls
+M10.bar	bar	0.00	2384	2094	len_px=0.00
+M11.tile	tile	filled	110	2164	w=532;h=280
+M11.top	text	11 · R-CA	136	2186	la
+M11.name	text	Young Kim	136	2226	la
+M11.amount	text	$1,857	136	2386	ls
+M11.bar	bar	1857.15	136	2404	len_px=14.73
+M12.tile	tile	filled	672	2164	w=532;h=280
+M12.top	text	12 · R-TX	698	2186	la
+M12.name	text	Nathaniel Moran	698	2226	la
+M12.amount	text	$60,500	698	2386	ls
+M12.bar	bar	60500.00	698	2404	len_px=480.00
+M13.tile	tile	dashed	1234	2164	w=532;h=280
+M13.top	text	13 · R-IA	1260	2186	la
+M13.name	text	Zachary Nunn	1260	2226	la
+M13.amount	text	$0	1260	2386	ls
+M13.bar	bar	0.00	1260	2404	len_px=0.00
+F.side_min	text	MINORITY · 11 DEMOCRATS	110	2504	la
+M14.tile	tile	filled	110	2578	w=532;h=280
+M14.top	text	14 · D-CA	136	2600	la
+M14.name	text	Ro Khanna	136	2640	la
+M14.amount	text	$55,800	136	2800	ls
+M14.bar	bar	55800.00	136	2818	len_px=442.71
+M15.tile	tile	filled	672	2578	w=532;h=280
+M15.top	text	15 · D-IL	698	2600	la
+M15.name	text	Raja Krishnamoorthi	698	2640	la
+M15.amount	text	$37,035	698	2800	ls
+M15.bar	bar	37035.00	698	2818	len_px=293.83
+M16.tile	tile	filled	1234	2578	w=532;h=280
+M16.top	text	16 · D-FL	1260	2600	la
+M16.name	text	Kathy Castor	1260	2640	la
+M16.amount	text	$15,111	1260	2800	ls
+M16.bar	bar	15111.11	1260	2818	len_px=119.89
+M17.tile	tile	dashed	1796	2578	w=532;h=280
+M17.top	text	17 · D-IN	1822	2600	la
+M17.name	text	André Carson	1822	2640	la
+M17.amount	text	$0	1822	2800	ls
+M17.bar	bar	0.00	1822	2818	len_px=0.00
+M18.tile	tile	filled	2358	2578	w=532;h=280
+M18.top	text	18 · D-MA	2384	2600	la
+M18.name	text	Seth Moulton	2384	2640	la
+M18.amount	text	$317	2384	2800	ls
+M18.bar	bar	316.67	2384	2818	len_px=2.51
+M19.tile	tile	dashed	110	2888	w=532;h=280
+M19.top	text	19 · D-MI	136	2910	la
+M19.name	text	Haley M. Stevens	136	2950	la
+M19.amount	text	$0	136	3110	ls
+M19.bar	bar	0.00	136	3128	len_px=0.00
+M20.tile	tile	dashed	672	2888	w=532;h=280
+M20.top	text	20 · D-NY	698	2910	la
+M20.name	text	Ritchie Torres	698	2950	la
+M20.amount	text	$0	698	3110	ls
+M20.bar	bar	0.00	698	3128	len_px=0.00
+M21.tile	tile	dashed	1234	2888	w=532;h=280
+M21.top	text	21 · D-OH	1260	2910	la
+M21.name	text	Shontel M. Brown	1260	2950	la
+M21.amount	text	$0	1260	3110	ls
+M21.bar	bar	0.00	1260	3128	len_px=0.00
+M22.tile	tile	filled	1796	2888	w=532;h=280
+M22.top	text	22 · D-AZ	1822	2910	la
+M22.name	text	Greg Stanton	1822	2950	la
+M22.amount	text	$2,500	1822	3110	ls
+M22.bar	bar	2500.00	1822	3128	len_px=19.83
+M23.tile	tile	filled	2358	2888	w=532;h=280
+M23.top	text	23 · D-HI	2384	2910	la
+M23.name	text	Jill N. Tokuda	2384	2950	la
+M23.amount	text	$44,500	2384	3110	ls
+M23.bar	bar	44500.00	2384	3128	len_px=353.06
+M24.tile	tile	filled	110	3198	w=532;h=280
+M24.top	text	24 · D-NY	136	3220	la
+M24.name	text	Thomas R. Suozzi	136	3260	la
+M24.amount	text	$3,800	136	3420	ls
+M24.bar	bar	3800.00	136	3438	len_px=30.15
+F.what	text	Each figure is the gifts study's count for that member: gifts from people who gave Anthropic as their employer, in every year the study holds (99.9% of these dollars are dated 2025 or later). Not the company's PAC, not lobbyists.	110	3574	lines=2
+FOOT.1	text	A record of gifts shows who received them, not why.	110	3686	lines=1
+FOOT.2	text	A roster shows who sits on a committee.	110	3742	lines=1
+FOOT.3	text	Members as the chamber's page listed them on Dec. 7, 2026.	110	3798	lines=1
+F.source	text	Counted by script from the filings and the chambers' committee pages. Sources: Federal Election Commission filings as counted in the public gifts study; the Clerk of the House's committee page. Built Dec. 8, 2026.	110	3868	lines=2

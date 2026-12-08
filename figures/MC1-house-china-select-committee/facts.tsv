@@ -1,0 +1,228 @@
+key	value	how
+M01.seat	1	seat on the page; ZS00_house-china-select.tsv; data row 1 (seat 1, M001194); seat_on_the_page
+M01.side	majority	side as the page orders it; ZS00_house-china-select.tsv; data row 1 (seat 1, M001194); side
+M01.name	John R. Moolenaar	name as the page prints it; ZS00_house-china-select.tsv; data row 1 (seat 1, M001194); name_as_the_page_prints_it
+M01.ps	R-MI	party and state; ZS00_house-china-select.tsv; data row 1 (seat 1, M001194); party; state
+M01.title	Chairman	title as printed; ZS00_house-china-select.tsv; data row 1 (seat 1, M001194); title_as_printed
+M01.in	yes	in the count; ZS00_house-china-select.tsv; data row 1 (seat 1, M001194); in_the_count
+M01.usd	31750.00	gifts from Anthropic's employees (bar length); ZS00_house-china-select.tsv; data row 1 (seat 1, M001194); gifts_from_anthropic_employees_usd
+M01.label	$31,750	tile amount, rounded half-up to the dollar; ZS00_house-china-select.tsv; data row 1 (seat 1, M001194); gifts_from_anthropic_employees_usd
+M01.gift	yes	with a gift (tile filled); ZS00_house-china-select.tsv; data row 1 (seat 1, M001194); gifts_from_anthropic_employees_usd > 0; with_a_gift
+M02.seat	2	seat on the page; ZS00_house-china-select.tsv; data row 2 (seat 2, W000804); seat_on_the_page
+M02.side	majority	side as the page orders it; ZS00_house-china-select.tsv; data row 2 (seat 2, W000804); side
+M02.name	Robert J. Wittman	name as the page prints it; ZS00_house-china-select.tsv; data row 2 (seat 2, W000804); name_as_the_page_prints_it
+M02.ps	R-VA	party and state; ZS00_house-china-select.tsv; data row 2 (seat 2, W000804); party; state
+M02.in	yes	in the count; ZS00_house-china-select.tsv; data row 2 (seat 2, W000804); in_the_count
+M02.usd	39287.00	gifts from Anthropic's employees (bar length); ZS00_house-china-select.tsv; data row 2 (seat 2, W000804); gifts_from_anthropic_employees_usd
+M02.label	$39,287	tile amount, rounded half-up to the dollar; ZS00_house-china-select.tsv; data row 2 (seat 2, W000804); gifts_from_anthropic_employees_usd
+M02.gift	yes	with a gift (tile filled); ZS00_house-china-select.tsv; data row 2 (seat 2, W000804); gifts_from_anthropic_employees_usd > 0; with_a_gift
+M03.seat	3	seat on the page; ZS00_house-china-select.tsv; data row 3 (seat 3, B001282); seat_on_the_page
+M03.side	majority	side as the page orders it; ZS00_house-china-select.tsv; data row 3 (seat 3, B001282); side
+M03.name	Andy Barr	name as the page prints it; ZS00_house-china-select.tsv; data row 3 (seat 3, B001282); name_as_the_page_prints_it
+M03.ps	R-KY	party and state; ZS00_house-china-select.tsv; data row 3 (seat 3, B001282); party; state
+M03.in	yes	in the count; ZS00_house-china-select.tsv; data row 3 (seat 3, B001282); in_the_count
+M03.usd	0.00	gifts from Anthropic's employees (bar length); ZS00_house-china-select.tsv; data row 3 (seat 3, B001282); gifts_from_anthropic_employees_usd
+M03.label	$0	tile amount, rounded half-up to the dollar; ZS00_house-china-select.tsv; data row 3 (seat 3, B001282); gifts_from_anthropic_employees_usd
+M03.gift	no	with a gift (tile filled); ZS00_house-china-select.tsv; data row 3 (seat 3, B001282); gifts_from_anthropic_employees_usd > 0; with_a_gift
+M04.seat	4	seat on the page; ZS00_house-china-select.tsv; data row 4 (seat 4, N000189); seat_on_the_page
+M04.side	majority	side as the page orders it; ZS00_house-china-select.tsv; data row 4 (seat 4, N000189); side
+M04.name	Dan Newhouse	name as the page prints it; ZS00_house-china-select.tsv; data row 4 (seat 4, N000189); name_as_the_page_prints_it
+M04.ps	R-WA	party and state; ZS00_house-china-select.tsv; data row 4 (seat 4, N000189); party; state
+M04.in	yes	in the count; ZS00_house-china-select.tsv; data row 4 (seat 4, N000189); in_the_count
+M04.usd	0.00	gifts from Anthropic's employees (bar length); ZS00_house-china-select.tsv; data row 4 (seat 4, N000189); gifts_from_anthropic_employees_usd
+M04.label	$0	tile amount, rounded half-up to the dollar; ZS00_house-china-select.tsv; data row 4 (seat 4, N000189); gifts_from_anthropic_employees_usd
+M04.gift	no	with a gift (tile filled); ZS00_house-china-select.tsv; data row 4 (seat 4, N000189); gifts_from_anthropic_employees_usd > 0; with_a_gift
+M05.seat	5	seat on the page; ZS00_house-china-select.tsv; data row 5 (seat 5, L000585); seat_on_the_page
+M05.side	majority	side as the page orders it; ZS00_house-china-select.tsv; data row 5 (seat 5, L000585); side
+M05.name	Darin LaHood	name as the page prints it; ZS00_house-china-select.tsv; data row 5 (seat 5, L000585); name_as_the_page_prints_it
+M05.ps	R-IL	party and state; ZS00_house-china-select.tsv; data row 5 (seat 5, L000585); party; state
+M05.in	yes	in the count; ZS00_house-china-select.tsv; data row 5 (seat 5, L000585); in_the_count
+M05.usd	30500.00	gifts from Anthropic's employees (bar length); ZS00_house-china-select.tsv; data row 5 (seat 5, L000585); gifts_from_anthropic_employees_usd
+M05.label	$30,500	tile amount, rounded half-up to the dollar; ZS00_house-china-select.tsv; data row 5 (seat 5, L000585); gifts_from_anthropic_employees_usd
+M05.gift	yes	with a gift (tile filled); ZS00_house-china-select.tsv; data row 5 (seat 5, L000585); gifts_from_anthropic_employees_usd > 0; with_a_gift
+M06.seat	6	seat on the page; ZS00_house-china-select.tsv; data row 6 (seat 6, D000628); seat_on_the_page
+M06.side	majority	side as the page orders it; ZS00_house-china-select.tsv; data row 6 (seat 6, D000628); side
+M06.name	Neal P. Dunn	name as the page prints it; ZS00_house-china-select.tsv; data row 6 (seat 6, D000628); name_as_the_page_prints_it
+M06.ps	R-FL	party and state; ZS00_house-china-select.tsv; data row 6 (seat 6, D000628); party; state
+M06.in	yes	in the count; ZS00_house-china-select.tsv; data row 6 (seat 6, D000628); in_the_count
+M06.usd	0.00	gifts from Anthropic's employees (bar length); ZS00_house-china-select.tsv; data row 6 (seat 6, D000628); gifts_from_anthropic_employees_usd
+M06.label	$0	tile amount, rounded half-up to the dollar; ZS00_house-china-select.tsv; data row 6 (seat 6, D000628); gifts_from_anthropic_employees_usd
+M06.gift	no	with a gift (tile filled); ZS00_house-china-select.tsv; data row 6 (seat 6, D000628); gifts_from_anthropic_employees_usd > 0; with_a_gift
+M07.seat	7	seat on the page; ZS00_house-china-select.tsv; data row 7 (seat 7, J000301); seat_on_the_page
+M07.side	majority	side as the page orders it; ZS00_house-china-select.tsv; data row 7 (seat 7, J000301); side
+M07.name	Dusty Johnson	name as the page prints it; ZS00_house-china-select.tsv; data row 7 (seat 7, J000301); name_as_the_page_prints_it
+M07.ps	R-SD	party and state; ZS00_house-china-select.tsv; data row 7 (seat 7, J000301); party; state
+M07.in	yes	in the count; ZS00_house-china-select.tsv; data row 7 (seat 7, J000301); in_the_count
+M07.usd	0.00	gifts from Anthropic's employees (bar length); ZS00_house-china-select.tsv; data row 7 (seat 7, J000301); gifts_from_anthropic_employees_usd
+M07.label	$0	tile amount, rounded half-up to the dollar; ZS00_house-china-select.tsv; data row 7 (seat 7, J000301); gifts_from_anthropic_employees_usd
+M07.gift	no	with a gift (tile filled); ZS00_house-china-select.tsv; data row 7 (seat 7, J000301); gifts_from_anthropic_employees_usd > 0; with_a_gift
+M08.seat	8	seat on the page; ZS00_house-china-select.tsv; data row 8 (seat 8, H001091); seat_on_the_page
+M08.side	majority	side as the page orders it; ZS00_house-china-select.tsv; data row 8 (seat 8, H001091); side
+M08.name	Ashley Hinson	name as the page prints it; ZS00_house-china-select.tsv; data row 8 (seat 8, H001091); name_as_the_page_prints_it
+M08.ps	R-IA	party and state; ZS00_house-china-select.tsv; data row 8 (seat 8, H001091); party; state
+M08.in	yes	in the count; ZS00_house-china-select.tsv; data row 8 (seat 8, H001091); in_the_count
+M08.usd	7000.00	gifts from Anthropic's employees (bar length); ZS00_house-china-select.tsv; data row 8 (seat 8, H001091); gifts_from_anthropic_employees_usd
+M08.label	$7,000	tile amount, rounded half-up to the dollar; ZS00_house-china-select.tsv; data row 8 (seat 8, H001091); gifts_from_anthropic_employees_usd
+M08.gift	yes	with a gift (tile filled); ZS00_house-china-select.tsv; data row 8 (seat 8, H001091); gifts_from_anthropic_employees_usd > 0; with_a_gift
+M09.seat	9	seat on the page; ZS00_house-china-select.tsv; data row 9 (seat 9, G000593); seat_on_the_page
+M09.side	majority	side as the page orders it; ZS00_house-china-select.tsv; data row 9 (seat 9, G000593); side
+M09.name	Carlos A. Gimenez	name as the page prints it; ZS00_house-china-select.tsv; data row 9 (seat 9, G000593); name_as_the_page_prints_it
+M09.ps	R-FL	party and state; ZS00_house-china-select.tsv; data row 9 (seat 9, G000593); party; state
+M09.in	yes	in the count; ZS00_house-china-select.tsv; data row 9 (seat 9, G000593); in_the_count
+M09.usd	0.00	gifts from Anthropic's employees (bar length); ZS00_house-china-select.tsv; data row 9 (seat 9, G000593); gifts_from_anthropic_employees_usd
+M09.label	$0	tile amount, rounded half-up to the dollar; ZS00_house-china-select.tsv; data row 9 (seat 9, G000593); gifts_from_anthropic_employees_usd
+M09.gift	no	with a gift (tile filled); ZS00_house-china-select.tsv; data row 9 (seat 9, G000593); gifts_from_anthropic_employees_usd > 0; with_a_gift
+M10.seat	10	seat on the page; ZS00_house-china-select.tsv; data row 10 (seat 10, B001257); seat_on_the_page
+M10.side	majority	side as the page orders it; ZS00_house-china-select.tsv; data row 10 (seat 10, B001257); side
+M10.name	Gus M. Bilirakis	name as the page prints it; ZS00_house-china-select.tsv; data row 10 (seat 10, B001257); name_as_the_page_prints_it
+M10.ps	R-FL	party and state; ZS00_house-china-select.tsv; data row 10 (seat 10, B001257); party; state
+M10.in	yes	in the count; ZS00_house-china-select.tsv; data row 10 (seat 10, B001257); in_the_count
+M10.usd	0.00	gifts from Anthropic's employees (bar length); ZS00_house-china-select.tsv; data row 10 (seat 10, B001257); gifts_from_anthropic_employees_usd
+M10.label	$0	tile amount, rounded half-up to the dollar; ZS00_house-china-select.tsv; data row 10 (seat 10, B001257); gifts_from_anthropic_employees_usd
+M10.gift	no	with a gift (tile filled); ZS00_house-china-select.tsv; data row 10 (seat 10, B001257); gifts_from_anthropic_employees_usd > 0; with_a_gift
+M11.seat	11	seat on the page; ZS00_house-china-select.tsv; data row 11 (seat 11, K000397); seat_on_the_page
+M11.side	majority	side as the page orders it; ZS00_house-china-select.tsv; data row 11 (seat 11, K000397); side
+M11.name	Young Kim	name as the page prints it; ZS00_house-china-select.tsv; data row 11 (seat 11, K000397); name_as_the_page_prints_it
+M11.ps	R-CA	party and state; ZS00_house-china-select.tsv; data row 11 (seat 11, K000397); party; state
+M11.in	yes	in the count; ZS00_house-china-select.tsv; data row 11 (seat 11, K000397); in_the_count
+M11.usd	1857.15	gifts from Anthropic's employees (bar length); ZS00_house-china-select.tsv; data row 11 (seat 11, K000397); gifts_from_anthropic_employees_usd
+M11.label	$1,857	tile amount, rounded half-up to the dollar; ZS00_house-china-select.tsv; data row 11 (seat 11, K000397); gifts_from_anthropic_employees_usd
+M11.gift	yes	with a gift (tile filled); ZS00_house-china-select.tsv; data row 11 (seat 11, K000397); gifts_from_anthropic_employees_usd > 0; with_a_gift
+M12.seat	12	seat on the page; ZS00_house-china-select.tsv; data row 12 (seat 12, M001224); seat_on_the_page
+M12.side	majority	side as the page orders it; ZS00_house-china-select.tsv; data row 12 (seat 12, M001224); side
+M12.name	Nathaniel Moran	name as the page prints it; ZS00_house-china-select.tsv; data row 12 (seat 12, M001224); name_as_the_page_prints_it
+M12.ps	R-TX	party and state; ZS00_house-china-select.tsv; data row 12 (seat 12, M001224); party; state
+M12.in	yes	in the count; ZS00_house-china-select.tsv; data row 12 (seat 12, M001224); in_the_count
+M12.usd	60500.00	gifts from Anthropic's employees (bar length); ZS00_house-china-select.tsv; data row 12 (seat 12, M001224); gifts_from_anthropic_employees_usd
+M12.label	$60,500	tile amount, rounded half-up to the dollar; ZS00_house-china-select.tsv; data row 12 (seat 12, M001224); gifts_from_anthropic_employees_usd
+M12.gift	yes	with a gift (tile filled); ZS00_house-china-select.tsv; data row 12 (seat 12, M001224); gifts_from_anthropic_employees_usd > 0; with_a_gift
+M13.seat	13	seat on the page; ZS00_house-china-select.tsv; data row 13 (seat 13, N000193); seat_on_the_page
+M13.side	majority	side as the page orders it; ZS00_house-china-select.tsv; data row 13 (seat 13, N000193); side
+M13.name	Zachary Nunn	name as the page prints it; ZS00_house-china-select.tsv; data row 13 (seat 13, N000193); name_as_the_page_prints_it
+M13.ps	R-IA	party and state; ZS00_house-china-select.tsv; data row 13 (seat 13, N000193); party; state
+M13.in	yes	in the count; ZS00_house-china-select.tsv; data row 13 (seat 13, N000193); in_the_count
+M13.usd	0.00	gifts from Anthropic's employees (bar length); ZS00_house-china-select.tsv; data row 13 (seat 13, N000193); gifts_from_anthropic_employees_usd
+M13.label	$0	tile amount, rounded half-up to the dollar; ZS00_house-china-select.tsv; data row 13 (seat 13, N000193); gifts_from_anthropic_employees_usd
+M13.gift	no	with a gift (tile filled); ZS00_house-china-select.tsv; data row 13 (seat 13, N000193); gifts_from_anthropic_employees_usd > 0; with_a_gift
+M14.seat	14	seat on the page; ZS00_house-china-select.tsv; data row 14 (seat 14, K000389); seat_on_the_page
+M14.side	minority	side as the page orders it; ZS00_house-china-select.tsv; data row 14 (seat 14, K000389); side
+M14.name	Ro Khanna	name as the page prints it; ZS00_house-china-select.tsv; data row 14 (seat 14, K000389); name_as_the_page_prints_it
+M14.ps	D-CA	party and state; ZS00_house-china-select.tsv; data row 14 (seat 14, K000389); party; state
+M14.in	yes	in the count; ZS00_house-china-select.tsv; data row 14 (seat 14, K000389); in_the_count
+M14.usd	55800.00	gifts from Anthropic's employees (bar length); ZS00_house-china-select.tsv; data row 14 (seat 14, K000389); gifts_from_anthropic_employees_usd
+M14.label	$55,800	tile amount, rounded half-up to the dollar; ZS00_house-china-select.tsv; data row 14 (seat 14, K000389); gifts_from_anthropic_employees_usd
+M14.gift	yes	with a gift (tile filled); ZS00_house-china-select.tsv; data row 14 (seat 14, K000389); gifts_from_anthropic_employees_usd > 0; with_a_gift
+M15.seat	15	seat on the page; ZS00_house-china-select.tsv; data row 15 (seat 15, K000391); seat_on_the_page
+M15.side	minority	side as the page orders it; ZS00_house-china-select.tsv; data row 15 (seat 15, K000391); side
+M15.name	Raja Krishnamoorthi	name as the page prints it; ZS00_house-china-select.tsv; data row 15 (seat 15, K000391); name_as_the_page_prints_it
+M15.ps	D-IL	party and state; ZS00_house-china-select.tsv; data row 15 (seat 15, K000391); party; state
+M15.in	yes	in the count; ZS00_house-china-select.tsv; data row 15 (seat 15, K000391); in_the_count
+M15.usd	37035.00	gifts from Anthropic's employees (bar length); ZS00_house-china-select.tsv; data row 15 (seat 15, K000391); gifts_from_anthropic_employees_usd
+M15.label	$37,035	tile amount, rounded half-up to the dollar; ZS00_house-china-select.tsv; data row 15 (seat 15, K000391); gifts_from_anthropic_employees_usd
+M15.gift	yes	with a gift (tile filled); ZS00_house-china-select.tsv; data row 15 (seat 15, K000391); gifts_from_anthropic_employees_usd > 0; with_a_gift
+M16.seat	16	seat on the page; ZS00_house-china-select.tsv; data row 16 (seat 16, C001066); seat_on_the_page
+M16.side	minority	side as the page orders it; ZS00_house-china-select.tsv; data row 16 (seat 16, C001066); side
+M16.name	Kathy Castor	name as the page prints it; ZS00_house-china-select.tsv; data row 16 (seat 16, C001066); name_as_the_page_prints_it
+M16.ps	D-FL	party and state; ZS00_house-china-select.tsv; data row 16 (seat 16, C001066); party; state
+M16.in	yes	in the count; ZS00_house-china-select.tsv; data row 16 (seat 16, C001066); in_the_count
+M16.usd	15111.11	gifts from Anthropic's employees (bar length); ZS00_house-china-select.tsv; data row 16 (seat 16, C001066); gifts_from_anthropic_employees_usd
+M16.label	$15,111	tile amount, rounded half-up to the dollar; ZS00_house-china-select.tsv; data row 16 (seat 16, C001066); gifts_from_anthropic_employees_usd
+M16.gift	yes	with a gift (tile filled); ZS00_house-china-select.tsv; data row 16 (seat 16, C001066); gifts_from_anthropic_employees_usd > 0; with_a_gift
+M17.seat	17	seat on the page; ZS00_house-china-select.tsv; data row 17 (seat 17, C001072); seat_on_the_page
+M17.side	minority	side as the page orders it; ZS00_house-china-select.tsv; data row 17 (seat 17, C001072); side
+M17.name	André Carson	name as the page prints it; ZS00_house-china-select.tsv; data row 17 (seat 17, C001072); name_as_the_page_prints_it
+M17.ps	D-IN	party and state; ZS00_house-china-select.tsv; data row 17 (seat 17, C001072); party; state
+M17.in	yes	in the count; ZS00_house-china-select.tsv; data row 17 (seat 17, C001072); in_the_count
+M17.usd	0.00	gifts from Anthropic's employees (bar length); ZS00_house-china-select.tsv; data row 17 (seat 17, C001072); gifts_from_anthropic_employees_usd
+M17.label	$0	tile amount, rounded half-up to the dollar; ZS00_house-china-select.tsv; data row 17 (seat 17, C001072); gifts_from_anthropic_employees_usd
+M17.gift	no	with a gift (tile filled); ZS00_house-china-select.tsv; data row 17 (seat 17, C001072); gifts_from_anthropic_employees_usd > 0; with_a_gift
+M18.seat	18	seat on the page; ZS00_house-china-select.tsv; data row 18 (seat 18, M001196); seat_on_the_page
+M18.side	minority	side as the page orders it; ZS00_house-china-select.tsv; data row 18 (seat 18, M001196); side
+M18.name	Seth Moulton	name as the page prints it; ZS00_house-china-select.tsv; data row 18 (seat 18, M001196); name_as_the_page_prints_it
+M18.ps	D-MA	party and state; ZS00_house-china-select.tsv; data row 18 (seat 18, M001196); party; state
+M18.in	yes	in the count; ZS00_house-china-select.tsv; data row 18 (seat 18, M001196); in_the_count
+M18.usd	316.67	gifts from Anthropic's employees (bar length); ZS00_house-china-select.tsv; data row 18 (seat 18, M001196); gifts_from_anthropic_employees_usd
+M18.label	$317	tile amount, rounded half-up to the dollar; ZS00_house-china-select.tsv; data row 18 (seat 18, M001196); gifts_from_anthropic_employees_usd
+M18.gift	yes	with a gift (tile filled); ZS00_house-china-select.tsv; data row 18 (seat 18, M001196); gifts_from_anthropic_employees_usd > 0; with_a_gift
+M19.seat	19	seat on the page; ZS00_house-china-select.tsv; data row 19 (seat 19, S001215); seat_on_the_page
+M19.side	minority	side as the page orders it; ZS00_house-china-select.tsv; data row 19 (seat 19, S001215); side
+M19.name	Haley M. Stevens	name as the page prints it; ZS00_house-china-select.tsv; data row 19 (seat 19, S001215); name_as_the_page_prints_it
+M19.ps	D-MI	party and state; ZS00_house-china-select.tsv; data row 19 (seat 19, S001215); party; state
+M19.in	yes	in the count; ZS00_house-china-select.tsv; data row 19 (seat 19, S001215); in_the_count
+M19.usd	0.00	gifts from Anthropic's employees (bar length); ZS00_house-china-select.tsv; data row 19 (seat 19, S001215); gifts_from_anthropic_employees_usd
+M19.label	$0	tile amount, rounded half-up to the dollar; ZS00_house-china-select.tsv; data row 19 (seat 19, S001215); gifts_from_anthropic_employees_usd
+M19.gift	no	with a gift (tile filled); ZS00_house-china-select.tsv; data row 19 (seat 19, S001215); gifts_from_anthropic_employees_usd > 0; with_a_gift
+M20.seat	20	seat on the page; ZS00_house-china-select.tsv; data row 20 (seat 20, T000486); seat_on_the_page
+M20.side	minority	side as the page orders it; ZS00_house-china-select.tsv; data row 20 (seat 20, T000486); side
+M20.name	Ritchie Torres	name as the page prints it; ZS00_house-china-select.tsv; data row 20 (seat 20, T000486); name_as_the_page_prints_it
+M20.ps	D-NY	party and state; ZS00_house-china-select.tsv; data row 20 (seat 20, T000486); party; state
+M20.in	yes	in the count; ZS00_house-china-select.tsv; data row 20 (seat 20, T000486); in_the_count
+M20.usd	0.00	gifts from Anthropic's employees (bar length); ZS00_house-china-select.tsv; data row 20 (seat 20, T000486); gifts_from_anthropic_employees_usd
+M20.label	$0	tile amount, rounded half-up to the dollar; ZS00_house-china-select.tsv; data row 20 (seat 20, T000486); gifts_from_anthropic_employees_usd
+M20.gift	no	with a gift (tile filled); ZS00_house-china-select.tsv; data row 20 (seat 20, T000486); gifts_from_anthropic_employees_usd > 0; with_a_gift
+M21.seat	21	seat on the page; ZS00_house-china-select.tsv; data row 21 (seat 21, B001313); seat_on_the_page
+M21.side	minority	side as the page orders it; ZS00_house-china-select.tsv; data row 21 (seat 21, B001313); side
+M21.name	Shontel M. Brown	name as the page prints it; ZS00_house-china-select.tsv; data row 21 (seat 21, B001313); name_as_the_page_prints_it
+M21.ps	D-OH	party and state; ZS00_house-china-select.tsv; data row 21 (seat 21, B001313); party; state
+M21.in	yes	in the count; ZS00_house-china-select.tsv; data row 21 (seat 21, B001313); in_the_count
+M21.usd	0.00	gifts from Anthropic's employees (bar length); ZS00_house-china-select.tsv; data row 21 (seat 21, B001313); gifts_from_anthropic_employees_usd
+M21.label	$0	tile amount, rounded half-up to the dollar; ZS00_house-china-select.tsv; data row 21 (seat 21, B001313); gifts_from_anthropic_employees_usd
+M21.gift	no	with a gift (tile filled); ZS00_house-china-select.tsv; data row 21 (seat 21, B001313); gifts_from_anthropic_employees_usd > 0; with_a_gift
+M22.seat	22	seat on the page; ZS00_house-china-select.tsv; data row 22 (seat 22, S001211); seat_on_the_page
+M22.side	minority	side as the page orders it; ZS00_house-china-select.tsv; data row 22 (seat 22, S001211); side
+M22.name	Greg Stanton	name as the page prints it; ZS00_house-china-select.tsv; data row 22 (seat 22, S001211); name_as_the_page_prints_it
+M22.ps	D-AZ	party and state; ZS00_house-china-select.tsv; data row 22 (seat 22, S001211); party; state
+M22.in	yes	in the count; ZS00_house-china-select.tsv; data row 22 (seat 22, S001211); in_the_count
+M22.usd	2500.00	gifts from Anthropic's employees (bar length); ZS00_house-china-select.tsv; data row 22 (seat 22, S001211); gifts_from_anthropic_employees_usd
+M22.label	$2,500	tile amount, rounded half-up to the dollar; ZS00_house-china-select.tsv; data row 22 (seat 22, S001211); gifts_from_anthropic_employees_usd
+M22.gift	yes	with a gift (tile filled); ZS00_house-china-select.tsv; data row 22 (seat 22, S001211); gifts_from_anthropic_employees_usd > 0; with_a_gift
+M23.seat	23	seat on the page; ZS00_house-china-select.tsv; data row 23 (seat 23, T000487); seat_on_the_page
+M23.side	minority	side as the page orders it; ZS00_house-china-select.tsv; data row 23 (seat 23, T000487); side
+M23.name	Jill N. Tokuda	name as the page prints it; ZS00_house-china-select.tsv; data row 23 (seat 23, T000487); name_as_the_page_prints_it
+M23.ps	D-HI	party and state; ZS00_house-china-select.tsv; data row 23 (seat 23, T000487); party; state
+M23.in	yes	in the count; ZS00_house-china-select.tsv; data row 23 (seat 23, T000487); in_the_count
+M23.usd	44500.00	gifts from Anthropic's employees (bar length); ZS00_house-china-select.tsv; data row 23 (seat 23, T000487); gifts_from_anthropic_employees_usd
+M23.label	$44,500	tile amount, rounded half-up to the dollar; ZS00_house-china-select.tsv; data row 23 (seat 23, T000487); gifts_from_anthropic_employees_usd
+M23.gift	yes	with a gift (tile filled); ZS00_house-china-select.tsv; data row 23 (seat 23, T000487); gifts_from_anthropic_employees_usd > 0; with_a_gift
+M24.seat	24	seat on the page; ZS00_house-china-select.tsv; data row 24 (seat 24, S001201); seat_on_the_page
+M24.side	minority	side as the page orders it; ZS00_house-china-select.tsv; data row 24 (seat 24, S001201); side
+M24.name	Thomas R. Suozzi	name as the page prints it; ZS00_house-china-select.tsv; data row 24 (seat 24, S001201); name_as_the_page_prints_it
+M24.ps	D-NY	party and state; ZS00_house-china-select.tsv; data row 24 (seat 24, S001201); party; state
+M24.in	yes	in the count; ZS00_house-china-select.tsv; data row 24 (seat 24, S001201); in_the_count
+M24.usd	3800.00	gifts from Anthropic's employees (bar length); ZS00_house-china-select.tsv; data row 24 (seat 24, S001201); gifts_from_anthropic_employees_usd
+M24.label	$3,800	tile amount, rounded half-up to the dollar; ZS00_house-china-select.tsv; data row 24 (seat 24, S001201); gifts_from_anthropic_employees_usd
+M24.gift	yes	with a gift (tile filled); ZS00_house-china-select.tsv; data row 24 (seat 24, S001201); gifts_from_anthropic_employees_usd > 0; with_a_gift
+T.members	24	members in the count; ZS00_house-china-select.tsv; rows with in_the_count = yes; in_the_count
+T.seats	24	seat rows on the page; ZS00_house-china-select.tsv; all rows; seat_on_the_page
+T.out	0	seats not in the count; ZS00_house-china-select.tsv; rows with in_the_count != yes; in_the_count
+T.with	13	members with a gift; ZS00_house-china-select.tsv; rows in the count with gifts > 0; gifts_from_anthropic_employees_usd
+T.none	11	members with no gift; ZS00_house-china-select.tsv; rows in the count with gifts = 0; gifts_from_anthropic_employees_usd
+T.nofm	13 of 24	N of M; ZS00_house-china-select.tsv; rows in the count; gifts_from_anthropic_employees_usd > 0
+T.pct	54.2	share with a gift; ZS00_house-china-select.tsv; rows in the count; with/members
+T.dollars	329956.93	the members together (sum); ZS00_house-china-select.tsv; rows in the count; gifts_from_anthropic_employees_usd (sum)
+T.dollars_label	$329,957	the members together, rounded; ZS00_house-china-select.tsv; rows in the count; gifts_from_anthropic_employees_usd (sum)
+T.late_pct	99.9	share of dollars dated 2025 or later; ZS00_house-china-select.tsv; rows in the count; of_it_dated_2025_or_later_usd / gifts
+T.largest	Nathaniel Moran	largest figure on the committee; ZS00_house-china-select.tsv; max of gifts; name_as_the_page_prints_it
+T.largest_label	$60,500	largest figure, rounded; ZS00_house-china-select.tsv; max of gifts; gifts_from_anthropic_employees_usd
+T.place2	2	place: the second largest figure on the committee; ZS00_house-china-select.tsv; second of gifts; name_as_the_page_prints_it; gifts_from_anthropic_employees_usd
+T.maj_n	13	seats on the majority side; ZS00_house-china-select.tsv; rows with side = majority; side
+T.maj_party	Republican	party of every majority seat; ZS00_house-china-select.tsv; rows with side = majority; party_as_printed
+T.min_n	11	seats on the minority side; ZS00_house-china-select.tsv; rows with side = minority; side
+T.min_party	Democrat	party of every minority seat; ZS00_house-china-select.tsv; rows with side = minority; party_as_printed
+P.D.n	11	Democrats in the count; ZS00_house-china-select.tsv; party = D; party
+P.D.with	7	Democrats with a gift; ZS00_house-china-select.tsv; party = D; gifts > 0
+P.D.usd	159062.78	Democrats' dollars; ZS00_house-china-select.tsv; party = D; gifts (sum)
+P.D.label	$159,063	Democrats' dollars, rounded; ZS00_house-china-select.tsv; party = D; gifts (sum)
+P.R.n	13	Republicans in the count; ZS00_house-china-select.tsv; party = R; party
+P.R.with	6	Republicans with a gift; ZS00_house-china-select.tsv; party = R; gifts > 0
+P.R.usd	170894.15	Republicans' dollars; ZS00_house-china-select.tsv; party = R; gifts (sum)
+P.R.label	$170,894	Republicans' dollars, rounded; ZS00_house-china-select.tsv; party = R; gifts (sum)
+CH.with	149	House members with a gift; summary.tsv; code ZS00; chamber_line
+CH.members	431	House members with a row in the gifts study; summary.tsv; code ZS00; chamber_line
+CH.nofm	149 of 431	the House's line; summary.tsv; code ZS00; chamber_line
+CH.pct	34.6	the House's share; summary.tsv; code ZS00; chamber_line (recomputed)
+T.points	19.6	points above the House's share (exact, then rounded); ZS00_house-china-select.tsv; with/members - House line
+PV.place	2	place among the House's committees by points above the House's share; points_vs_chamber.tsv; chamber = House, by points_vs_chamber_exact_then_rounded; code; points_vs_chamber_exact_then_rounded
+T.atshare	8.3	members with a gift if at the House's share; ZS00_house-china-select.tsv; members x House share
+N.any3	17	members with any of the three channels (notes only); ZS00_house-china-select.tsv; rows in the count; any_of_the_three
+N.any3_house	230 of 431	House line, any of the three (notes only); chamber_lines_three_channels.tsv; House; with_any_of_the_three; members_as_listed

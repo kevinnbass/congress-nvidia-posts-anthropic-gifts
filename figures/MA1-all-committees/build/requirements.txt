@@ -1,0 +1,2 @@
+# Python 3.10 or newer (built with Python 3.14.4)
+pillow==12.3.0

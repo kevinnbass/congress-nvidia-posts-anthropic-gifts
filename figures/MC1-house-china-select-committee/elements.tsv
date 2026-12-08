@@ -1,0 +1,145 @@
+element_id	kind	text	record_ids
+F.kicker	kicker	HOUSE · SELECT COMMITTEE ON THE CHINESE COMMUNIST PARTY · EVERY MEMBER BY NAME	F.kicker
+H.headline	headline	13 of the 24 members of the House China select committee received gifts from Anthropic's employees	H.headline;T.with;T.members
+F.subtitle	subtitle	The House Select Committee on the Strategic Competition Between the United States and the Chinese Communist Party: every member in the order the chamber's page printed them, with the gifts each received from people who gave Anthropic as their employer.	F.subtitle
+F.s1_num	strip number	13 of 24	F.s1_num;T.nofm;T.with;T.members
+F.s1_cap	strip caption	members of the committee have a gift (54.2%)	F.s1_cap;T.pct
+F.s2_num	strip number	149 of 431	F.s2_num;CH.nofm;CH.with;CH.members
+F.s2_cap	strip caption	House members have a gift (34.6%): the House's line. At that share, 8.3 of the 24 would have one.	F.s2_cap;CH.pct;T.atshare;T.members
+F.s3_num	strip number	$329,957	F.s3_num;T.dollars_label;T.dollars
+F.s3_cap	strip caption	its 24 members together received	F.s3_cap;T.members
+F.s4_d	strip party line	Democrats: 7 of 11, $159,063	F.s4_d;P.D.with;P.D.n;P.D.label;P.D.usd
+F.s4_r	strip party line	Republicans: 6 of 13, $170,894	F.s4_r;P.R.with;P.R.n;P.R.label;P.R.usd
+F.s4_cap	strip caption	by party: members with a gift, and their dollars	F.s4_cap
+F.leg_gift	legend	has a gift from Anthropic's employees	F.leg_gift
+F.leg_none	legend	none on file ($0)	F.leg_none
+F.leg_scale	legend	Bars: one dollar scale for every member. Amounts rounded to the dollar.	F.leg_scale
+F.side_maj	side label	MAJORITY · 13 REPUBLICANS	F.side_maj;T.maj_n;T.maj_party
+M01.tile	tile fill	filled	M01.gift
+M01.top	seat, party, state	1 · R-MI	M01.seat;M01.ps
+M01.name	name	John R. Moolenaar	M01.name
+M01.title	title	CHAIRMAN	M01.title
+M01.title_src	title as printed	Chairman	M01.title
+M01.amount	amount	$31,750	M01.label;M01.usd
+M01.bar	bar	31750.00	M01.usd
+M02.tile	tile fill	filled	M02.gift
+M02.top	seat, party, state	2 · R-VA	M02.seat;M02.ps
+M02.name	name	Robert J. Wittman	M02.name
+M02.amount	amount	$39,287	M02.label;M02.usd
+M02.bar	bar	39287.00	M02.usd
+M03.tile	tile fill	dashed	M03.gift
+M03.top	seat, party, state	3 · R-KY	M03.seat;M03.ps
+M03.name	name	Andy Barr	M03.name
+M03.amount	amount	$0	M03.label;M03.usd
+M03.bar	bar	0.00	M03.usd
+M04.tile	tile fill	dashed	M04.gift
+M04.top	seat, party, state	4 · R-WA	M04.seat;M04.ps
+M04.name	name	Dan Newhouse	M04.name
+M04.amount	amount	$0	M04.label;M04.usd
+M04.bar	bar	0.00	M04.usd
+M05.tile	tile fill	filled	M05.gift
+M05.top	seat, party, state	5 · R-IL	M05.seat;M05.ps
+M05.name	name	Darin LaHood	M05.name
+M05.amount	amount	$30,500	M05.label;M05.usd
+M05.bar	bar	30500.00	M05.usd
+M06.tile	tile fill	dashed	M06.gift
+M06.top	seat, party, state	6 · R-FL	M06.seat;M06.ps
+M06.name	name	Neal P. Dunn	M06.name
+M06.amount	amount	$0	M06.label;M06.usd
+M06.bar	bar	0.00	M06.usd
+M07.tile	tile fill	dashed	M07.gift
+M07.top	seat, party, state	7 · R-SD	M07.seat;M07.ps
+M07.name	name	Dusty Johnson	M07.name
+M07.amount	amount	$0	M07.label;M07.usd
+M07.bar	bar	0.00	M07.usd
+M08.tile	tile fill	filled	M08.gift
+M08.top	seat, party, state	8 · R-IA	M08.seat;M08.ps
+M08.name	name	Ashley Hinson	M08.name
+M08.amount	amount	$7,000	M08.label;M08.usd
+M08.bar	bar	7000.00	M08.usd
+M09.tile	tile fill	dashed	M09.gift
+M09.top	seat, party, state	9 · R-FL	M09.seat;M09.ps
+M09.name	name	Carlos A. Gimenez	M09.name
+M09.amount	amount	$0	M09.label;M09.usd
+M09.bar	bar	0.00	M09.usd
+M10.tile	tile fill	dashed	M10.gift
+M10.top	seat, party, state	10 · R-FL	M10.seat;M10.ps
+M10.name	name	Gus M. Bilirakis	M10.name
+M10.amount	amount	$0	M10.label;M10.usd
+M10.bar	bar	0.00	M10.usd
+M11.tile	tile fill	filled	M11.gift
+M11.top	seat, party, state	11 · R-CA	M11.seat;M11.ps
+M11.name	name	Young Kim	M11.name
+M11.amount	amount	$1,857	M11.label;M11.usd
+M11.bar	bar	1857.15	M11.usd
+M12.tile	tile fill	filled	M12.gift
+M12.top	seat, party, state	12 · R-TX	M12.seat;M12.ps
+M12.name	name	Nathaniel Moran	M12.name
+M12.amount	amount	$60,500	M12.label;M12.usd
+M12.bar	bar	60500.00	M12.usd
+M13.tile	tile fill	dashed	M13.gift
+M13.top	seat, party, state	13 · R-IA	M13.seat;M13.ps
+M13.name	name	Zachary Nunn	M13.name
+M13.amount	amount	$0	M13.label;M13.usd
+M13.bar	bar	0.00	M13.usd
+F.side_min	side label	MINORITY · 11 DEMOCRATS	F.side_min;T.min_n;T.min_party
+M14.tile	tile fill	filled	M14.gift
+M14.top	seat, party, state	14 · D-CA	M14.seat;M14.ps
+M14.name	name	Ro Khanna	M14.name
+M14.amount	amount	$55,800	M14.label;M14.usd
+M14.bar	bar	55800.00	M14.usd
+M15.tile	tile fill	filled	M15.gift
+M15.top	seat, party, state	15 · D-IL	M15.seat;M15.ps
+M15.name	name	Raja Krishnamoorthi	M15.name
+M15.amount	amount	$37,035	M15.label;M15.usd
+M15.bar	bar	37035.00	M15.usd
+M16.tile	tile fill	filled	M16.gift
+M16.top	seat, party, state	16 · D-FL	M16.seat;M16.ps
+M16.name	name	Kathy Castor	M16.name
+M16.amount	amount	$15,111	M16.label;M16.usd
+M16.bar	bar	15111.11	M16.usd
+M17.tile	tile fill	dashed	M17.gift
+M17.top	seat, party, state	17 · D-IN	M17.seat;M17.ps
+M17.name	name	André Carson	M17.name
+M17.amount	amount	$0	M17.label;M17.usd
+M17.bar	bar	0.00	M17.usd
+M18.tile	tile fill	filled	M18.gift
+M18.top	seat, party, state	18 · D-MA	M18.seat;M18.ps
+M18.name	name	Seth Moulton	M18.name
+M18.amount	amount	$317	M18.label;M18.usd
+M18.bar	bar	316.67	M18.usd
+M19.tile	tile fill	dashed	M19.gift
+M19.top	seat, party, state	19 · D-MI	M19.seat;M19.ps
+M19.name	name	Haley M. Stevens	M19.name
+M19.amount	amount	$0	M19.label;M19.usd
+M19.bar	bar	0.00	M19.usd
+M20.tile	tile fill	dashed	M20.gift
+M20.top	seat, party, state	20 · D-NY	M20.seat;M20.ps
+M20.name	name	Ritchie Torres	M20.name
+M20.amount	amount	$0	M20.label;M20.usd
+M20.bar	bar	0.00	M20.usd
+M21.tile	tile fill	dashed	M21.gift
+M21.top	seat, party, state	21 · D-OH	M21.seat;M21.ps
+M21.name	name	Shontel M. Brown	M21.name
+M21.amount	amount	$0	M21.label;M21.usd
+M21.bar	bar	0.00	M21.usd
+M22.tile	tile fill	filled	M22.gift
+M22.top	seat, party, state	22 · D-AZ	M22.seat;M22.ps
+M22.name	name	Greg Stanton	M22.name
+M22.amount	amount	$2,500	M22.label;M22.usd
+M22.bar	bar	2500.00	M22.usd
+M23.tile	tile fill	filled	M23.gift
+M23.top	seat, party, state	23 · D-HI	M23.seat;M23.ps
+M23.name	name	Jill N. Tokuda	M23.name
+M23.amount	amount	$44,500	M23.label;M23.usd
+M23.bar	bar	44500.00	M23.usd
+M24.tile	tile fill	filled	M24.gift
+M24.top	seat, party, state	24 · D-NY	M24.seat;M24.ps
+M24.name	name	Thomas R. Suozzi	M24.name
+M24.amount	amount	$3,800	M24.label;M24.usd
+M24.bar	bar	3800.00	M24.usd
+F.what	foot note	Each figure is the gifts study's count for that member: gifts from people who gave Anthropic as their employer, in every year the study holds (99.9% of these dollars are dated 2025 or later). Not the company's PAC, not lobbyists.	F.what;T.late_pct
+FOOT.1	foot (required)	A record of gifts shows who received them, not why.	FOOT.1
+FOOT.2	foot (required)	A roster shows who sits on a committee.	FOOT.2
+FOOT.3	foot (required)	Members as the chamber's page listed them on Dec. 7, 2026.	FOOT.3
+F.source	source line	Counted by script from the filings and the chambers' committee pages. Sources: Federal Election Commission filings as counted in the public gifts study; the Clerk of the House's committee page. Built Dec. 8, 2026.	F.source
