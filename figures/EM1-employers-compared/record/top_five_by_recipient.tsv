@@ -1,0 +1,71 @@
+company	member	party	state	committee_id	kind	recipient_as_the_line_prints_it	gift_lines	net_dollars
+Anthropic	Pete Ricketts	R	NE	C00832949	joint fundraising committee	PETE RICKETTS VICTORY FUND	10	100000.00
+Anthropic	Pete Ricketts	R	NE	C00961375	joint fundraising committee	RICKETTS VICTORY	1	100000.00
+Anthropic	Pete Ricketts	R	NE	C00832501	leadership PAC	AMERICAN EXCELLENCE PAC	4	20000.00
+Anthropic	Pete Ricketts	R	NE	C00832436	campaign committee	PETE RICKETTS FOR SENATE	5	14500.00
+Anthropic	Jon Ossoff	D	GA	C00750919	joint fundraising committee	Ossoff Victory Fund	18	212999.00
+Anthropic	Jon Ossoff	D	GA	C00718866	campaign committee	Jon Ossoff for Senate	7	5940.00
+Anthropic	Ashley Moody	R	FL	C00896332	joint fundraising committee	ASHLEY MOODY VICTORY FUND	8	96000.00
+Anthropic	Ashley Moody	R	FL	C00895763	campaign committee	MOODY FOR FLORIDA	13	47000.00
+Anthropic	Ashley Moody	R	FL	C00896092	leadership PAC	FLORIDA LEADS	6	30000.00
+Anthropic	Mike Rounds	R	SD	C00532465	campaign committee	ROUNDS FOR SENATE	26	85100.00
+Anthropic	Mike Rounds	R	SD	C00915140	joint fundraising committee	ROUNDS VICTORY COMMITTEE	5	41500.00
+Anthropic	Mike Rounds	R	SD	C00571976	leadership PAC	THE PETER NORBECK LEADERSHIP PAC	7	35000.00
+Anthropic	Brett Guthrie	R	KY	C00871152	joint fundraising committee	Guthrie Victory Fund	8	90913.22
+Anthropic	Brett Guthrie	R	KY	C00445023	campaign committee	Guthrie for Congress	11	39000.00
+Anthropic	Brett Guthrie	R	KY	C00483487	leadership PAC	BrettPAC - The Leadership PAC of US Representative Brett Guthrie	5	25000.00
+Google	Jon Ossoff	D	GA	C00718866	campaign committee	Jon Ossoff for Senate	1306	118848.37
+Google	Jon Ossoff	D	GA	C00750919	joint fundraising committee	Ossoff Victory Fund	30	89410.00
+Google	Jon Ossoff	D	GA	C00959718	joint fundraising committee	Ossoff Talarico Victory Fund	14	490.00
+Google	Ro Khanna	D	CA	C00503185	campaign committee	Ro for Congress Inc	249	201581.50
+Google	Sam T. Liccardo	D	CA	C00893230	joint fundraising committee	Liccardo Victory Fund	9	62500.00
+Google	Sam T. Liccardo	D	CA	C00892901	leadership PAC	Innovation for Good PAC	7	30000.00
+Google	Sam T. Liccardo	D	CA	C00858688	campaign committee	Liccardo for Congress	9	11500.00
+Google	Alexandria Ocasio-Cortez	D	NY	C00639591	campaign committee	Alexandria Ocasio-Cortez for Congress	3073	100027.01
+Google	Alexandria Ocasio-Cortez	D	NY	C00692202	leadership PAC	Courage to Change	3	175.00
+Google	Mark R. Warner	D	VA	C00895219	joint fundraising committee	Mark Warner Victory Fund	8	48700.00
+Google	Mark R. Warner	D	VA	C00438713	campaign committee	Friends of Mark Warner	25	47787.50
+Microsoft	Suzan K. DelBene	D	WA	C00833590	joint fundraising committee	DelBene Democratic Majority Fund	10	195000.00
+Microsoft	Suzan K. DelBene	D	WA	C00459099	campaign committee	DelBene for Congress	152	29376.00
+Microsoft	Suzan K. DelBene	D	WA	C00844720	leadership PAC	Democratic Majority Fund	1	100.00
+Microsoft	Jon Ossoff	D	GA	C00718866	campaign committee	Jon Ossoff for Senate	964	45510.26
+Microsoft	Jon Ossoff	D	GA	C00750919	joint fundraising committee	Ossoff Victory Fund	3	15500.00
+Microsoft	Jon Ossoff	D	GA	C00959718	joint fundraising committee	Ossoff Talarico Victory Fund	15	825.00
+Microsoft	Mark R. Warner	D	VA	C00895219	joint fundraising committee	Mark Warner Victory Fund	38	58651.00
+Microsoft	Mark R. Warner	D	VA	C00438713	campaign committee	Friends of Mark Warner	11	910.00
+Microsoft	Adam Smith	D	WA	C00304709	campaign committee	Adam Smith for Congress Committee	46	48217.00
+Microsoft	Adam Smith	D	WA	C00492025	leadership PAC	American Defense and Military PAC (ADAM PAC)	2	6000.00
+Microsoft	Alexandria Ocasio-Cortez	D	NY	C00639591	campaign committee	Alexandria Ocasio-Cortez for Congress	1889	50145.65
+Microsoft	Alexandria Ocasio-Cortez	D	NY	C00692202	leadership PAC	Courage to Change	26	1220.00
+Amazon	Jon Ossoff	D	GA	C00718866	campaign committee	Jon Ossoff for Senate	1671	46511.07
+Amazon	Jon Ossoff	D	GA	C00750919	joint fundraising committee	Ossoff Victory Fund	8	38600.00
+Amazon	Jon Ossoff	D	GA	C00959718	joint fundraising committee	Ossoff Talarico Victory Fund	42	1037.00
+Amazon	Suzan K. DelBene	D	WA	C00833590	joint fundraising committee	DelBene Democratic Majority Fund	7	50000.00
+Amazon	Suzan K. DelBene	D	WA	C00459099	campaign committee	DelBene for Congress	30	18782.00
+Amazon	Suzan K. DelBene	D	WA	C00844720	leadership PAC	Democratic Majority Fund	6	101.50
+Amazon	Alexandria Ocasio-Cortez	D	NY	C00639591	campaign committee	Alexandria Ocasio-Cortez for Congress	2911	51583.27
+Amazon	Alexandria Ocasio-Cortez	D	NY	C00692202	leadership PAC	Courage to Change	87	1512.50
+Amazon	Bernard Sanders	I	VT	C00411330	campaign committee	Friends of Bernie Sanders	1321	39845.38
+Amazon	Bernard Sanders	I	VT	C00406553	leadership PAC	Progressive Voters of America	2	77.00
+Amazon	Bill Hagerty	R	TN	C00788448	joint fundraising committee	Team Hagerty Victory	1	25000.00
+Amazon	Bill Hagerty	R	TN	C00718627	campaign committee	Team Hagerty	65	12641.35
+Meta	Jon Ossoff	D	GA	C00718866	campaign committee	Jon Ossoff for Senate	538	26965.09
+Meta	Jon Ossoff	D	GA	C00750919	joint fundraising committee	Ossoff Victory Fund	11	21850.00
+Meta	Jon Ossoff	D	GA	C00959718	joint fundraising committee	Ossoff Talarico Victory Fund	17	555.00
+Meta	Alexandria Ocasio-Cortez	D	NY	C00639591	campaign committee	Alexandria Ocasio-Cortez for Congress	1188	40465.00
+Meta	Alexandria Ocasio-Cortez	D	NY	C00692202	leadership PAC	Courage to Change	20	215.00
+Meta	Ro Khanna	D	CA	C00503185	campaign committee	Ro for Congress Inc	39	34646.00
+Meta	Sam T. Liccardo	D	CA	C00893230	joint fundraising committee	Liccardo Victory Fund	5	22000.00
+Meta	Sam T. Liccardo	D	CA	C00858688	campaign committee	Liccardo for Congress	2	7000.00
+Meta	Sam T. Liccardo	D	CA	C00892901	leadership PAC	Innovation for Good PAC	1	5000.00
+Meta	Bernard Sanders	I	VT	C00411330	campaign committee	Friends of Bernie Sanders	420	20711.70
+Meta	Bernard Sanders	I	VT	C00406553	leadership PAC	Progressive Voters of America	3	64.00
+Nvidia	Jon Ossoff	D	GA	C00718866	campaign committee	Jon Ossoff for Senate	221	33312.90
+Nvidia	Jon Ossoff	D	GA	C00750919	joint fundraising committee	Ossoff Victory Fund	3	4750.00
+Nvidia	Jon Ossoff	D	GA	C00959718	joint fundraising committee	Ossoff Talarico Victory Fund	2	75.00
+Nvidia	Alexandria Ocasio-Cortez	D	NY	C00639591	campaign committee	Alexandria Ocasio-Cortez for Congress	475	27527.50
+Nvidia	Alexandria Ocasio-Cortez	D	NY	C00692202	leadership PAC	Courage to Change	1	2.50
+Nvidia	Ro Khanna	D	CA	C00503185	campaign committee	Ro for Congress Inc	81	22926.00
+Nvidia	Ilhan Omar	D	MN	C00680934	campaign committee	Ilhan for Congress	51	17144.70
+Nvidia	Bernard Sanders	I	VT	C00411330	campaign committee	Friends of Bernie Sanders	92	15872.00
+Nvidia	Bernard Sanders	I	VT	C00406553	leadership PAC	Progressive Voters of America	1	270.00

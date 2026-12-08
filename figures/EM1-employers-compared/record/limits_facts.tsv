@@ -1,0 +1,131 @@
+id	value	what
+anthropic.dollars	7550361.08	Anthropic: net dollars of the members with gifts (as the pictures count)
+anthropic.gifts	1364	Anthropic: gift lines
+anthropic.kind.campaign_committee.dollars	2614633.84	Anthropic: net dollars on lines to the members' committees of kind: campaign committee
+anthropic.kind.campaign_committee.pct	34.6	that as a share of the company's dollars, per cent
+anthropic.kind.joint_fundraising_committee.dollars	3897393.90	Anthropic: net dollars on lines to the members' committees of kind: joint fundraising committee
+anthropic.kind.joint_fundraising_committee.pct	51.6	that as a share of the company's dollars, per cent
+anthropic.kind.leadership_PAC.dollars	1038333.34	Anthropic: net dollars on lines to the members' committees of kind: leadership PAC
+anthropic.kind.leadership_PAC.pct	13.8	that as a share of the company's dollars, per cent
+anthropic.conduit.gifts	83	Anthropic: gift lines whose basis is a conduit earmark through ActBlue or WinRed
+anthropic.conduit.pct	6.1	that as a share of the company's gift lines, per cent
+google.dollars	2109455.15	Google: net dollars of the members with gifts (as the pictures count)
+google.gifts	11549	Google: gift lines
+google.kind.campaign_committee.dollars	1670988.84	Google: net dollars on lines to the members' committees of kind: campaign committee
+google.kind.campaign_committee.pct	79.2	that as a share of the company's dollars, per cent
+google.kind.joint_fundraising_committee.dollars	343616.31	Google: net dollars on lines to the members' committees of kind: joint fundraising committee
+google.kind.joint_fundraising_committee.pct	16.3	that as a share of the company's dollars, per cent
+google.kind.leadership_PAC.dollars	94850.00	Google: net dollars on lines to the members' committees of kind: leadership PAC
+google.kind.leadership_PAC.pct	4.5	that as a share of the company's dollars, per cent
+google.conduit.gifts	8048	Google: gift lines whose basis is a conduit earmark through ActBlue or WinRed
+google.conduit.pct	69.7	that as a share of the company's gift lines, per cent
+microsoft.dollars	1483601.11	Microsoft: net dollars of the members with gifts (as the pictures count)
+microsoft.gifts	8735	Microsoft: gift lines
+microsoft.kind.campaign_committee.dollars	838188.06	Microsoft: net dollars on lines to the members' committees of kind: campaign committee
+microsoft.kind.campaign_committee.pct	56.5	that as a share of the company's dollars, per cent
+microsoft.kind.joint_fundraising_committee.dollars	563145.95	Microsoft: net dollars on lines to the members' committees of kind: joint fundraising committee
+microsoft.kind.joint_fundraising_committee.pct	38.0	that as a share of the company's dollars, per cent
+microsoft.kind.leadership_PAC.dollars	82267.10	Microsoft: net dollars on lines to the members' committees of kind: leadership PAC
+microsoft.kind.leadership_PAC.pct	5.5	that as a share of the company's dollars, per cent
+microsoft.conduit.gifts	6574	Microsoft: gift lines whose basis is a conduit earmark through ActBlue or WinRed
+microsoft.conduit.pct	75.3	that as a share of the company's gift lines, per cent
+amazon.dollars	869214.92	Amazon: net dollars of the members with gifts (as the pictures count)
+amazon.gifts	18889	Amazon: gift lines
+amazon.kind.campaign_committee.dollars	671696.95	Amazon: net dollars on lines to the members' committees of kind: campaign committee
+amazon.kind.campaign_committee.pct	77.3	that as a share of the company's dollars, per cent
+amazon.kind.joint_fundraising_committee.dollars	179000.88	Amazon: net dollars on lines to the members' committees of kind: joint fundraising committee
+amazon.kind.joint_fundraising_committee.pct	20.6	that as a share of the company's dollars, per cent
+amazon.kind.leadership_PAC.dollars	18517.09	Amazon: net dollars on lines to the members' committees of kind: leadership PAC
+amazon.kind.leadership_PAC.pct	2.1	that as a share of the company's dollars, per cent
+amazon.conduit.gifts	16264	Amazon: gift lines whose basis is a conduit earmark through ActBlue or WinRed
+amazon.conduit.pct	86.1	that as a share of the company's gift lines, per cent
+meta.dollars	636233.34	Meta: net dollars of the members with gifts (as the pictures count)
+meta.gifts	3960	Meta: gift lines
+meta.kind.campaign_committee.dollars	442333.57	Meta: net dollars on lines to the members' committees of kind: campaign committee
+meta.kind.campaign_committee.pct	69.5	that as a share of the company's dollars, per cent
+meta.kind.joint_fundraising_committee.dollars	148514.42	Meta: net dollars on lines to the members' committees of kind: joint fundraising committee
+meta.kind.joint_fundraising_committee.pct	23.3	that as a share of the company's dollars, per cent
+meta.kind.leadership_PAC.dollars	45385.35	Meta: net dollars on lines to the members' committees of kind: leadership PAC
+meta.kind.leadership_PAC.pct	7.1	that as a share of the company's dollars, per cent
+meta.conduit.gifts	2961	Meta: gift lines whose basis is a conduit earmark through ActBlue or WinRed
+meta.conduit.pct	74.8	that as a share of the company's gift lines, per cent
+nvidia.dollars	289483.13	Nvidia: net dollars of the members with gifts (as the pictures count)
+nvidia.gifts	1989	Nvidia: gift lines
+nvidia.kind.campaign_committee.dollars	274094.32	Nvidia: net dollars on lines to the members' committees of kind: campaign committee
+nvidia.kind.campaign_committee.pct	94.7	that as a share of the company's dollars, per cent
+nvidia.kind.joint_fundraising_committee.dollars	14646.36	Nvidia: net dollars on lines to the members' committees of kind: joint fundraising committee
+nvidia.kind.joint_fundraising_committee.pct	5.1	that as a share of the company's dollars, per cent
+nvidia.kind.leadership_PAC.dollars	742.45	Nvidia: net dollars on lines to the members' committees of kind: leadership PAC
+nvidia.kind.leadership_PAC.pct	0.3	that as a share of the company's dollars, per cent
+nvidia.conduit.gifts	1281	Nvidia: gift lines whose basis is a conduit earmark through ActBlue or WinRed
+nvidia.conduit.pct	64.4	that as a share of the company's gift lines, per cent
+anthropic.shared.lines	85	Anthropic: gift lines that are a reported share of a gift to a joint fundraising committee shared by several members
+anthropic.shared.dollars	324000.00	their dollars
+anthropic.shared.gross_gifts	22	the gifts to the shared committees those lines are shares of (giver, committee and the committee's own receipt lines, distinct)
+anthropic.shared.givers	20	the givers of those gifts
+anthropic.shared.committees	4	the shared committees
+anthropic.shared.committee.C00897918	69	share lines of gifts to ONE TEAM SENATE MAJORITY (C00897918)
+anthropic.shared.committee.C00858373	8	share lines of gifts to GROW THE MAJORITY (C00858373)
+anthropic.shared.committee.C00896746	7	share lines of gifts to STRONGEST AMERICA JFC (C00896746)
+anthropic.shared.committee.C00958751	1	share lines of gifts to CAREGIVERS HOUSE VICTORY FUND (C00958751)
+anthropic.shared.at.campaign_committee	51	share lines reported by a committee of kind: campaign committee
+anthropic.shared.at.joint_fundraising_committee	0	share lines reported by a committee of kind: joint fundraising committee
+anthropic.shared.at.leadership_PAC	34	share lines reported by a committee of kind: leadership PAC
+anthropic.shared.3500_or_more	72	share lines of $3,500 or more
+anthropic.shared.smallest	0.01	the smallest share line
+anthropic.top5.1.member_key	ricketts	Anthropic: the member ranked 1 by dollars
+anthropic.top5.1.dollars	234500.00	that member's dollars
+anthropic.top5.1.campaign_committee	14500.00	of them, on lines to the member's committees of kind: campaign committee
+anthropic.top5.1.joint_fundraising_committee	200000.00	of them, on lines to the member's committees of kind: joint fundraising committee
+anthropic.top5.1.leadership_PAC	20000.00	of them, on lines to the member's committees of kind: leadership PAC
+anthropic.top5.1.shared_shares	34000.00	of them, share lines of gifts to shared joint fundraising committees (they stand at the member's campaign committee or leadership PAC)
+anthropic.top5.2.member_key	ossoff	Anthropic: the member ranked 2 by dollars
+anthropic.top5.2.dollars	218939.00	that member's dollars
+anthropic.top5.2.campaign_committee	5940.00	of them, on lines to the member's committees of kind: campaign committee
+anthropic.top5.2.joint_fundraising_committee	212999.00	of them, on lines to the member's committees of kind: joint fundraising committee
+anthropic.top5.2.leadership_PAC	0	of them, on lines to the member's committees of kind: leadership PAC
+anthropic.top5.2.shared_shares	0	of them, share lines of gifts to shared joint fundraising committees (they stand at the member's campaign committee or leadership PAC)
+anthropic.top5.3.member_key	moody	Anthropic: the member ranked 3 by dollars
+anthropic.top5.3.dollars	173000.00	that member's dollars
+anthropic.top5.3.campaign_committee	47000.00	of them, on lines to the member's committees of kind: campaign committee
+anthropic.top5.3.joint_fundraising_committee	96000.00	of them, on lines to the member's committees of kind: joint fundraising committee
+anthropic.top5.3.leadership_PAC	30000.00	of them, on lines to the member's committees of kind: leadership PAC
+anthropic.top5.3.shared_shares	72000.00	of them, share lines of gifts to shared joint fundraising committees (they stand at the member's campaign committee or leadership PAC)
+anthropic.top5.4.member_key	rounds	Anthropic: the member ranked 4 by dollars
+anthropic.top5.4.dollars	161600.00	that member's dollars
+anthropic.top5.4.campaign_committee	85100.00	of them, on lines to the member's committees of kind: campaign committee
+anthropic.top5.4.joint_fundraising_committee	41500.00	of them, on lines to the member's committees of kind: joint fundraising committee
+anthropic.top5.4.leadership_PAC	35000.00	of them, on lines to the member's committees of kind: leadership PAC
+anthropic.top5.4.shared_shares	58500.00	of them, share lines of gifts to shared joint fundraising committees (they stand at the member's campaign committee or leadership PAC)
+anthropic.top5.5.member_key	guthrie	Anthropic: the member ranked 5 by dollars
+anthropic.top5.5.dollars	154913.22	that member's dollars
+anthropic.top5.5.campaign_committee	39000.00	of them, on lines to the member's committees of kind: campaign committee
+anthropic.top5.5.joint_fundraising_committee	90913.22	of them, on lines to the member's committees of kind: joint fundraising committee
+anthropic.top5.5.leadership_PAC	25000.00	of them, on lines to the member's committees of kind: leadership PAC
+anthropic.top5.5.shared_shares	0	of them, share lines of gifts to shared joint fundraising committees (they stand at the member's campaign committee or leadership PAC)
+anthropic.3500_or_more	1206	Anthropic: gift lines of $3,500 or more
+anthropic.over_3500	570	Anthropic: gift lines above $3,500
+anthropic.exactly_3500	636	Anthropic: gift lines of exactly $3,500
+anthropic.3500_or_more.campaign_committee	663	of the gift lines of $3,500 or more, to a committee of kind: campaign committee
+anthropic.over_3500.campaign_committee	49	of the gift lines above $3,500, to a committee of kind: campaign committee
+anthropic.3500_or_more.joint_fundraising_committee	336	of the gift lines of $3,500 or more, to a committee of kind: joint fundraising committee
+anthropic.over_3500.joint_fundraising_committee	319	of the gift lines above $3,500, to a committee of kind: joint fundraising committee
+anthropic.3500_or_more.leadership_PAC	207	of the gift lines of $3,500 or more, to a committee of kind: leadership PAC
+anthropic.over_3500.leadership_PAC	202	of the gift lines above $3,500, to a committee of kind: leadership PAC
+anthropic.over_3500.campaign_committee.exactly_7000	38	of the gift lines above $3,500 to a campaign committee, those of exactly $7,000 (two elections' limits on one line)
+anthropic.3500_or_more.dated_after_2026-11-03	15	gift lines of $3,500 or more dated after the general election of Nov. 3, 2026
+anthropic.main.since_2025.dollars	7125312.98	the study's main count, gifts dated Jan. 1, 2025 or later (column anthropic_employee_since_2025)
+anthropic.main.since_2025.members	208	members with such gifts in the main count
+anthropic.main.last_line_date	2026-10-29	the latest date on a line of the main count (data/money/frozen_employee_gifts.tsv)
+anthropic.matched.later_lines	23	lines of the matched count dated after that day
+anthropic.matched.later_dollars	163100.00	their dollars
+anthropic.matched.last_line_date	2026-11-22	the latest date on a line of the matched count for Anthropic
+first_picture.next_six	google; microsoft; goldman_sachs; amazon; jpmorgan_chase; comcast	the six employers ranked second to seventh by dollars
+first_picture.next_six.exact_sum	7095789.54	their exact sum
+first_picture.next_six.sum_of_rounded_labels	7095789	the six bar labels, each rounded to the dollar, added
+first_picture.next_six.rounded_sum	7095790	the exact sum rounded to the dollar (the headline's figure)
+senate_intelligence.21_seat_rows.anthropic	1240799.00	Senate Intelligence with its four ex officio members (21 seat rows): Anthropic's employees, matched count
+senate_intelligence.21_seat_rows.four_companies	937969.19	the same 21: employees of Google, Microsoft, Amazon and Meta together
+anthropic.giver_key.KRIEGER,MICHEL	3500.00	Anthropic: net dollars of the name key KRIEGER,MICHEL
+anthropic.giver_key.KRIEGER,MIKE	5000.00	Anthropic: net dollars of the name key KRIEGER,MIKE
+anthropic.givers	96	Anthropic: name keys with a net above zero

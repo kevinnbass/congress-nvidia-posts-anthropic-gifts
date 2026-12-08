@@ -1,0 +1,16 @@
+id	what	where	sha256_or_words	read
+T1	a table or page of this repository	data/controls/controls_by_member.tsv	15e4e08b5a717ffd64abda28e2d09a5b6e95735d5f24d1b8cb30f8d16fd50ed5	at the repository's commit 8a3be52b1059
+T2	a table or page of this repository	data/controls/employer_patterns.tsv	54ffdcdccaefa0fe645f3f62f12b08d41603f9078830583cd7bb2242ab964969	at the repository's commit 8a3be52b1059
+T3	a table or page of this repository	data/controls/employee_lines/part-01.tsv	5cb37dabf87fa87a4abc97e7650347c77ccb96681fb683c135084abb3c55dcde	at the repository's commit 8a3be52b1059
+T4	a table or page of this repository	data/controls/employee_lines/part-02.tsv	1bb71b61193417688a6192df4f9f494a2b78c0209d073b0d29c0daae3c89fc59	at the repository's commit 8a3be52b1059
+T5	a table or page of this repository	data/controls/employee_lines/part-03.tsv	08ec68d414fc74bfe10a00f1265366fd51ffda88be88d9354c7eed6702cb55ba	at the repository's commit 8a3be52b1059
+T6	a table or page of this repository	data/controls/employee_lines/part-04.tsv	9f6378aea2a6e2314db4a1fa970e79dc157ea4e27ae83880723d2969651aed37	at the repository's commit 8a3be52b1059
+T7	a table or page of this repository	data/money/by_member_all.tsv	df746b4eee00a7f25a4a4b09844c9efcad051c3872973e51d6f8d2faca5da8b9	at the repository's commit 8a3be52b1059
+T8	a table or page of this repository	data/money/member_totals.tsv	44c6a4770c0eaaf0cebf20e4fa7d7d0665c7f527652ca1ba3a83e1acfe1e82d7	at the repository's commit 8a3be52b1059
+T9	a table or page of this repository	data/committees/MA1-all-committees/seats.tsv	fa6ecc88d33ae9ace6b8251ab80de90808359e5d82c93ed48cd1f11d6f23b456	at the repository's commit 8a3be52b1059
+T10	a table or page of this repository	data/committees/MA1-all-committees/gifts_by_committee.tsv	8d0a6472ba666c53e26e792b3aa4a86f1e35fe1af5cfefa04d3b1c38c141ca6e	at the repository's commit 8a3be52b1059
+T11	a table or page of this repository	data/committees/MA1-all-committees/chamber_changes.tsv	31bfbbfff26097a5e47fb92a3d1ae7b4944a485b6a6bfce9aed454d603c10948	at the repository's commit 8a3be52b1059
+T12	a table or page of this repository	METHODS.md	1e8427f90c0d2258191698b94b69dde068a03a948441c8edd9b270b79c2dadd1	at the repository's commit 8a3be52b1059
+T13	a table or page of this repository	data/controls/reference_committee_coverage.tsv	67b1fbc6bfc1cdd5ced448334e7666f3245dc3c9927b2c9819a86b6b645333d9	at the repository's commit 8a3be52b1059
+T14	a table or page of this repository	data/money/frozen_employee_gifts.tsv	4b8c42a28924a692ee10769dc1851f2083369a5ac38f8b4dc737f970d160a6d7	at the repository's commit 8a3be52b1059
+P1	the Federal Election Commission's page of contribution limits for 2025-2026	https://www.fec.gov/help-candidates-and-committees/candidate-taking-receipts/contribution-limits/	the table's row for an individual, column candidate committee: $3,500 per election	read 2026-12-08 (UTC); the page is not saved in this folder

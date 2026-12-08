@@ -1,0 +1,19 @@
+n	figure	sentence	rests_on
+1	EM1-employers-ranked	People who list Anthropic as their employer gave members of Congress $7,550,361 since the start of 2025.	row1.usd to row7.usd
+2	EM1-employers-ranked	More than the employees of Google, Microsoft, Goldman Sachs, Amazon, JPMorgan Chase and Comcast combined ($7,095,790).	row1.usd to row7.usd
+3	EM2-givers	96 givers account for all $7,550,361 from Anthropic's employees: $78,650 each, on average.	anthropic.givers; anthropic.per_giver; google.givers; google.per_giver; amazon.givers; amazon.per_giver
+4	EM2-givers	Google's 2,520 givers: $837 each. Amazon's 4,131: $210 each.	anthropic.givers; anthropic.per_giver; google.givers; google.per_giver; amazon.givers; amazon.per_giver
+5	EM3-gift-size	1,206 of the 1,364 gifts from Anthropic's employees were $3,500 or more. $3,500 is the most a person may give a candidate per election.	anthropic.count; google.count; google.median; source P1
+6	EM3-gift-size	From Google's employees: 301 of 11,549. Their median gift: $20.	anthropic.count; google.count; google.median; source P1
+7	EM4-party	Anthropic's employees split it down the middle: $3.77 million to Democrats in Congress, $3.77 million to Republicans.	anthropic.dem; anthropic.rep; foot.note1
+8	EM4-party	The employees of Google, Microsoft, Amazon and Meta together gave Republican members $1.11 million.	anthropic.dem; anthropic.rep; foot.note1
+9	EM5-months	In September 2026 alone, Anthropic's employees gave members of Congress $2,332,610.	peak.label; EM1-employers-ranked row2.usd
+10	EM5-months	More than Google's employees gave in all 23 months since the start of 2025: $2,109,455.	peak.label; EM1-employers-ranked row2.usd
+11	EM6-members-by-level	147 members of Congress received $10,000 or more from Anthropic's employees. From Google's: 37.	the cells of the columns $10,000 or more and $50,000 or more
+12	EM6-members-by-level	54 received $50,000 or more. From the other five companies' employees: 6, 5, 3, 0 and 0.	the cells of the columns $10,000 or more and $50,000 or more
+13	EM7-top-five	Four of the five members of Congress who received the most from Anthropic's employees are Republicans.	the party tags of the thirty rows
+14	EM7-top-five	On the other five companies' lists, one of the 25 places is a Republican's.	the party tags of the thirty rows
+15	EM8-committees	On 37 of the 42 full committees of Congress, the members received more from Anthropic's employees than from the employees of Google, Microsoft, Amazon and Meta combined.	row1.anthropic; row1.four; record/data.json, committees
+16	EM8-committees	Senate Armed Services: $1,277,383 against $311,150.	row1.anthropic; row1.four; record/data.json, committees
+17	EM9-anthropic-givers	35 givers account for $7,033,135 of the $7,550,361 from Anthropic's employees. Each gave $50,000 or more.	split.left; largest; record/data.json, companies.anthropic.giver_totals
+18	EM9-anthropic-givers	The ten largest gave $4,136,959.	split.left; largest; record/data.json, companies.anthropic.giver_totals

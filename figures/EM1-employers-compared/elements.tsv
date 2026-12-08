@@ -1,0 +1,457 @@
+figure	element	text
+EM1-employers-ranked	row1.rank	1
+EM1-employers-ranked	row1.name	Anthropic
+EM1-employers-ranked	row1.usd	$7,550,361
+EM1-employers-ranked	row2.rank	2
+EM1-employers-ranked	row2.name	Google
+EM1-employers-ranked	row2.usd	$2,109,455
+EM1-employers-ranked	row3.rank	3
+EM1-employers-ranked	row3.name	Microsoft
+EM1-employers-ranked	row3.usd	$1,483,601
+EM1-employers-ranked	row4.rank	4
+EM1-employers-ranked	row4.name	Goldman Sachs
+EM1-employers-ranked	row4.usd	$954,830
+EM1-employers-ranked	row5.rank	5
+EM1-employers-ranked	row5.name	Amazon
+EM1-employers-ranked	row5.usd	$869,215
+EM1-employers-ranked	row6.rank	6
+EM1-employers-ranked	row6.name	JPMorgan Chase
+EM1-employers-ranked	row6.usd	$866,366
+EM1-employers-ranked	row7.rank	7
+EM1-employers-ranked	row7.name	Comcast
+EM1-employers-ranked	row7.usd	$812,322
+EM1-employers-ranked	row8.rank	8
+EM1-employers-ranked	row8.name	Apple
+EM1-employers-ranked	row8.usd	$744,346
+EM1-employers-ranked	row9.rank	9
+EM1-employers-ranked	row9.name	AT&T
+EM1-employers-ranked	row9.usd	$667,340
+EM1-employers-ranked	row10.rank	10
+EM1-employers-ranked	row10.name	Meta
+EM1-employers-ranked	row10.usd	$636,233
+EM1-employers-ranked	row11.rank	11
+EM1-employers-ranked	row11.name	Lockheed Martin
+EM1-employers-ranked	row11.usd	$416,231
+EM1-employers-ranked	row12.rank	12
+EM1-employers-ranked	row12.name	Boeing
+EM1-employers-ranked	row12.usd	$380,676
+EM1-employers-ranked	row13.rank	13
+EM1-employers-ranked	row13.name	Walmart
+EM1-employers-ranked	row13.usd	$347,920
+EM1-employers-ranked	row14.rank	14
+EM1-employers-ranked	row14.name	OpenAI
+EM1-employers-ranked	row14.usd	$331,851
+EM1-employers-ranked	row15.rank	15
+EM1-employers-ranked	row15.name	Nvidia
+EM1-employers-ranked	row15.usd	$289,483
+EM1-employers-ranked	row16.rank	16
+EM1-employers-ranked	row16.name	Broadcom
+EM1-employers-ranked	row16.usd	$236,492
+EM1-employers-ranked	row17.rank	17
+EM1-employers-ranked	row17.name	Intel
+EM1-employers-ranked	row17.usd	$196,101
+EM1-employers-ranked	row18.rank	18
+EM1-employers-ranked	row18.name	Qualcomm
+EM1-employers-ranked	row18.usd	$190,305
+EM1-employers-ranked	row19.rank	19
+EM1-employers-ranked	row19.name	Pfizer
+EM1-employers-ranked	row19.usd	$141,043
+EM1-employers-ranked	row20.rank	20
+EM1-employers-ranked	row20.name	AMD
+EM1-employers-ranked	row20.usd	$114,223
+EM1-employers-ranked	row21.rank	21
+EM1-employers-ranked	row21.name	Micron
+EM1-employers-ranked	row21.usd	$26,272
+EM1-employers-ranked	foot.why	A record of gifts shows who gave and who received, not why.
+EM1-employers-ranked	foot.basis	Gifts by people who list each company as their employer in federal campaign filings, to the 533 members of Congress serving on Nov. 26, 2026; gifts dated Jan. 1, 2025 or later, in the federal filings the study read through Dec. 3, 2026; any amount counts; refunds are taken off. A gift to a member's campaign committee, joint fundraising committee or leadership PAC counts as a gift to the member. Every company is counted the same way (the study's matched filing count). The companies' PACs and lobbyists are not included.
+EM1-employers-ranked	foot.note1	Bar labels are rounded to the dollar. The study's main count for Anthropic, used in its other figures, gives $7,147,848 to 212 members; this count reads the filings by the one method used for every company and gives $7,550,361 to 215.
+EM1-employers-ranked	foot.sources	Sources: the study's public tables, github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts (federal campaign filings). Made by scripts and AI models; not checked by a person.
+EM1-employers-ranked	sub	Gifts from each company's employees to the 533 members of Congress. The 21 employers the study counts: Anthropic, Nvidia, 11 other technology companies and 8 large companies outside technology.
+EM1-employers-ranked	h1.black	People who list Anthropic as their employer gave members of Congress $7,550,361 since the start of 2025.
+EM1-employers-ranked	h1.red	More than the employees of Google, Microsoft, Goldman Sachs, Amazon, JPMorgan Chase and Comcast combined ($7,095,790).
+EM2-givers	anthropic.name	Anthropic
+EM2-givers	anthropic.givers	96
+EM2-givers	anthropic.per_giver	$78,650
+EM2-givers	anthropic.usd	$7,550,361
+EM2-givers	google.name	Google
+EM2-givers	google.givers	2,520
+EM2-givers	google.per_giver	$837
+EM2-givers	google.usd	$2,109,455
+EM2-givers	microsoft.name	Microsoft
+EM2-givers	microsoft.givers	1,875
+EM2-givers	microsoft.per_giver	$791
+EM2-givers	microsoft.usd	$1,483,601
+EM2-givers	amazon.name	Amazon
+EM2-givers	amazon.givers	4,131
+EM2-givers	amazon.per_giver	$210
+EM2-givers	amazon.usd	$869,215
+EM2-givers	meta.name	Meta
+EM2-givers	meta.givers	1,086
+EM2-givers	meta.per_giver	$586
+EM2-givers	meta.usd	$636,233
+EM2-givers	nvidia.name	Nvidia
+EM2-givers	nvidia.givers	352
+EM2-givers	nvidia.per_giver	$822
+EM2-givers	nvidia.usd	$289,483
+EM2-givers	col1	Employees of
+EM2-givers	col2	Givers
+EM2-givers	col3	Average per giver
+EM2-givers	col4	All gifts
+EM2-givers	foot.why	A record of gifts shows who gave and who received, not why.
+EM2-givers	foot.basis	Gifts by people who list each company as their employer in federal campaign filings, to the 533 members of Congress serving on Nov. 26, 2026; gifts dated Jan. 1, 2025 or later, in the federal filings the study read through Dec. 3, 2026; any amount counts; refunds are taken off. A gift to a member's campaign committee, joint fundraising committee or leadership PAC counts as a gift to the member. Every company is counted the same way (the study's matched filing count). The companies' PACs and lobbyists are not included.
+EM2-givers	foot.note1	A giver is a name as the study keys it (last name and first name, with spelling variants joined); two people with one name would count once. Averages and sums are rounded to the dollar.
+EM2-givers	foot.sources	Sources: the study's public tables, github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts (federal campaign filings). Made by scripts and AI models; not checked by a person.
+EM2-givers	sub	People who gave to a member of Congress and listed the company as their employer, and what each gave on average.
+EM2-givers	h1.black	96 givers account for all $7,550,361 from Anthropic's employees: $78,650 each, on average.
+EM2-givers	h1.red	Google's 2,520 givers: $837 each. Amazon's 4,131: $210 each.
+EM3-gift-size	anthropic.name	Anthropic
+EM3-gift-size	anthropic.share	88.4%
+EM3-gift-size	anthropic.count	1,206 of 1,364 gifts
+EM3-gift-size	anthropic.median	$3,500
+EM3-gift-size	google.name	Google
+EM3-gift-size	google.share	2.6%
+EM3-gift-size	google.count	301 of 11,549 gifts
+EM3-gift-size	google.median	$20
+EM3-gift-size	microsoft.name	Microsoft
+EM3-gift-size	microsoft.share	1.7%
+EM3-gift-size	microsoft.count	145 of 8,735 gifts
+EM3-gift-size	microsoft.median	$20
+EM3-gift-size	amazon.name	Amazon
+EM3-gift-size	amazon.share	0.2%
+EM3-gift-size	amazon.count	44 of 18,889 gifts
+EM3-gift-size	amazon.median	$10
+EM3-gift-size	meta.name	Meta
+EM3-gift-size	meta.share	1.7%
+EM3-gift-size	meta.count	66 of 3,960 gifts
+EM3-gift-size	meta.median	$25
+EM3-gift-size	nvidia.name	Nvidia
+EM3-gift-size	nvidia.share	0.7%
+EM3-gift-size	nvidia.count	14 of 1,989 gifts
+EM3-gift-size	nvidia.median	$25
+EM3-gift-size	legend1	gifts of $3,500 or more
+EM3-gift-size	legend2	smaller gifts
+EM3-gift-size	col1	Employees of
+EM3-gift-size	col2	Share of their gifts at $3,500 or more
+EM3-gift-size	col3	Median gift
+EM3-gift-size	foot.why	A record of gifts shows who gave and who received, not why.
+EM3-gift-size	foot.basis	Gifts by people who list each company as their employer in federal campaign filings, to the 533 members of Congress serving on Nov. 26, 2026; gifts dated Jan. 1, 2025 or later, in the federal filings the study read through Dec. 3, 2026; any amount counts; refunds are taken off. A gift to a member's campaign committee, joint fundraising committee or leadership PAC counts as a gift to the member. Every company is counted the same way (the study's matched filing count). The companies' PACs and lobbyists are not included.
+EM3-gift-size	foot.note1	The limit for 2025–2026, from one person to a candidate's committee, per election: Federal Election Commission. A gift to a joint fundraising committee counts once, at its full amount, and can be larger.
+EM3-gift-size	foot.sources	Sources: the study's public tables, github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts (federal campaign filings). Made by scripts and AI models; not checked by a person.
+EM3-gift-size	sub	Share of each company's employees' gifts to members of Congress that were $3,500 or more, and the median gift.
+EM3-gift-size	h1.black	1,206 of the 1,364 gifts from Anthropic's employees were $3,500 or more. $3,500 is the most a person may give a candidate per election.
+EM3-gift-size	h1.red	From Google's employees: 301 of 11,549. Their median gift: $20.
+EM4-party	anthropic.name	Anthropic
+EM4-party	anthropic.dem	50.0%
+EM4-party	anthropic.rep	49.9%
+EM4-party	anthropic.rep_usd	$3,770,923
+EM4-party	google.name	Google
+EM4-party	google.dem	80.3%
+EM4-party	google.rep	17.0%
+EM4-party	google.rep_usd	$359,284
+EM4-party	microsoft.name	Microsoft
+EM4-party	microsoft.dem	73.0%
+EM4-party	microsoft.rep	25.3%
+EM4-party	microsoft.rep_usd	$374,949
+EM4-party	amazon.name	Amazon
+EM4-party	amazon.dem	70.0%
+EM4-party	amazon.rep	25.4%
+EM4-party	amazon.rep_usd	$221,146
+EM4-party	meta.name	Meta
+EM4-party	meta.dem	72.0%
+EM4-party	meta.rep	24.7%
+EM4-party	meta.rep_usd	$156,967
+EM4-party	nvidia.name	Nvidia
+EM4-party	nvidia.dem	92.2%
+EM4-party	nvidia.rep	2.0%
+EM4-party	nvidia.rep_usd	$5,854
+EM4-party	legend1	to Democrats
+EM4-party	legend2	to independents
+EM4-party	legend3	to Republicans
+EM4-party	col1	Employees of
+EM4-party	col2	Share of their dollars, by party
+EM4-party	col3	To Republicans
+EM4-party	foot.why	A record of gifts shows who gave and who received, not why.
+EM4-party	foot.basis	Gifts by people who list each company as their employer in federal campaign filings, to the 533 members of Congress serving on Nov. 26, 2026; gifts dated Jan. 1, 2025 or later, in the federal filings the study read through Dec. 3, 2026; any amount counts; refunds are taken off. A gift to a member's campaign committee, joint fundraising committee or leadership PAC counts as a gift to the member. Every company is counted the same way (the study's matched filing count). The companies' PACs and lobbyists are not included.
+EM4-party	foot.note1	Exact: Anthropic's employees gave Democrats $3,774,428, Republicans $3,770,923 and independents $5,010. The four companies' employees gave Democrats $3,842,455 and Republicans $1,112,346. Party as the study lists each member.
+EM4-party	foot.sources	Sources: the study's public tables, github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts (federal campaign filings). Made by scripts and AI models; not checked by a person.
+EM4-party	sub	Where each company's employees' dollars went, by the party of the member who received them.
+EM4-party	h1.black	Anthropic's employees split it down the middle: $3.77 million to Democrats in Congress, $3.77 million to Republicans.
+EM4-party	h1.red	The employees of Google, Microsoft, Amazon and Meta together gave Republican members $1.11 million.
+EM5-months	y.0	$0
+EM5-months	y.500000	$0.5M
+EM5-months	y.1000000	$1M
+EM5-months	y.1500000	$1.5M
+EM5-months	y.2000000	$2M
+EM5-months	y.2500000	$2.5M
+EM5-months	x.2025-01	Jan.
+EM5-months	x.year.2025	2025
+EM5-months	x.2025-04	April
+EM5-months	x.2025-07	July
+EM5-months	x.2025-10	Oct.
+EM5-months	x.2026-01	Jan.
+EM5-months	x.year.2026	2026
+EM5-months	x.2026-04	April
+EM5-months	x.2026-07	July
+EM5-months	x.2026-10	Oct.
+EM5-months	peak.label	Sept. 2026: $2,332,610
+EM5-months	peak.sub	from Anthropic's employees, in one month
+EM5-months	legend1	Anthropic's employees
+EM5-months	legend2	employees of Google, Microsoft, Amazon and Meta, together
+EM5-months	foot.why	A record of gifts shows who gave and who received, not why.
+EM5-months	foot.basis	Gifts by people who list each company as their employer in federal campaign filings, to the 533 members of Congress serving on Nov. 26, 2026; gifts dated Jan. 1, 2025 or later, in the federal filings the study read through Dec. 3, 2026; any amount counts; refunds are taken off. A gift to a member's campaign committee, joint fundraising committee or leadership PAC counts as a gift to the member. Every company is counted the same way (the study's matched filing count). The companies' PACs and lobbyists are not included.
+EM5-months	foot.note1	Each gift in the month of its date. The last month is not whole: the latest gift counted is dated Nov. 23, 2026.
+EM5-months	foot.sources	Sources: the study's public tables, github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts (federal campaign filings). Made by scripts and AI models; not checked by a person.
+EM5-months	sub	Gifts by month. 93% of the $7,550,361 from Anthropic's employees is dated 2026.
+EM5-months	h1.black	In September 2026 alone, Anthropic's employees gave members of Congress $2,332,610.
+EM5-months	h1.red	More than Google's employees gave in all 23 months since the start of 2025: $2,109,455.
+EM6-members-by-level	anthropic.members	215
+EM6-members-by-level	anthropic.members_10k	147
+EM6-members-by-level	anthropic.members_50k	54
+EM6-members-by-level	anthropic.members_100k	15
+EM6-members-by-level	anthropic.name	Anthropic
+EM6-members-by-level	google.members	282
+EM6-members-by-level	google.members_10k	37
+EM6-members-by-level	google.members_50k	6
+EM6-members-by-level	google.members_100k	4
+EM6-members-by-level	google.name	Google
+EM6-members-by-level	microsoft.members	259
+EM6-members-by-level	microsoft.members_10k	41
+EM6-members-by-level	microsoft.members_50k	5
+EM6-members-by-level	microsoft.members_100k	1
+EM6-members-by-level	microsoft.name	Microsoft
+EM6-members-by-level	amazon.members	339
+EM6-members-by-level	amazon.members_10k	22
+EM6-members-by-level	amazon.members_50k	3
+EM6-members-by-level	amazon.members_100k	0
+EM6-members-by-level	amazon.name	Amazon
+EM6-members-by-level	meta.members	191
+EM6-members-by-level	meta.members_10k	13
+EM6-members-by-level	meta.members_50k	0
+EM6-members-by-level	meta.members_100k	0
+EM6-members-by-level	meta.name	Meta
+EM6-members-by-level	nvidia.members	147
+EM6-members-by-level	nvidia.members_10k	6
+EM6-members-by-level	nvidia.members_50k	0
+EM6-members-by-level	nvidia.members_100k	0
+EM6-members-by-level	nvidia.name	Nvidia
+EM6-members-by-level	col0	Employees of
+EM6-members-by-level	col.members	Any gift
+EM6-members-by-level	col.members_10k	$10,000 or more
+EM6-members-by-level	col.members_50k	$50,000 or more
+EM6-members-by-level	col.members_100k	$100,000 or more
+EM6-members-by-level	foot.why	A record of gifts shows who gave and who received, not why.
+EM6-members-by-level	foot.basis	Gifts by people who list each company as their employer in federal campaign filings, to the 533 members of Congress serving on Nov. 26, 2026; gifts dated Jan. 1, 2025 or later, in the federal filings the study read through Dec. 3, 2026; any amount counts; refunds are taken off. A gift to a member's campaign committee, joint fundraising committee or leadership PAC counts as a gift to the member. Every company is counted the same way (the study's matched filing count). The companies' PACs and lobbyists are not included.
+EM6-members-by-level	foot.note1	A member's total is the sum of the gifts from that company's employees since Jan. 1, 2025.
+EM6-members-by-level	foot.sources	Sources: the study's public tables, github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts (federal campaign filings). Made by scripts and AI models; not checked by a person.
+EM6-members-by-level	sub	How many of the 533 members received gifts from each company's employees, by the size of the member's total.
+EM6-members-by-level	h1.black	147 members of Congress received $10,000 or more from Anthropic's employees. From Google's: 37.
+EM6-members-by-level	h1.red	54 received $50,000 or more. From the other five companies' employees: 6, 5, 3, 0 and 0.
+EM7-top-five	anthropic.1.party	R
+EM7-top-five	anthropic.1.name	Pete Ricketts
+EM7-top-five	anthropic.1.state	R-NE
+EM7-top-five	anthropic.1.usd	$234,500
+EM7-top-five	anthropic.2.party	D
+EM7-top-five	anthropic.2.name	Jon Ossoff
+EM7-top-five	anthropic.2.state	D-GA
+EM7-top-five	anthropic.2.usd	$218,939
+EM7-top-five	anthropic.3.party	R
+EM7-top-five	anthropic.3.name	Ashley Moody
+EM7-top-five	anthropic.3.state	R-FL
+EM7-top-five	anthropic.3.usd	$173,000
+EM7-top-five	anthropic.4.party	R
+EM7-top-five	anthropic.4.name	Mike Rounds
+EM7-top-five	anthropic.4.state	R-SD
+EM7-top-five	anthropic.4.usd	$161,600
+EM7-top-five	anthropic.5.party	R
+EM7-top-five	anthropic.5.name	Brett Guthrie
+EM7-top-five	anthropic.5.state	R-KY
+EM7-top-five	anthropic.5.usd	$154,913
+EM7-top-five	anthropic.head	Anthropic's employees
+EM7-top-five	google.1.party	D
+EM7-top-five	google.1.name	Jon Ossoff
+EM7-top-five	google.1.state	D-GA
+EM7-top-five	google.1.usd	$208,748
+EM7-top-five	google.2.party	D
+EM7-top-five	google.2.name	Ro Khanna
+EM7-top-five	google.2.state	D-CA
+EM7-top-five	google.2.usd	$201,582
+EM7-top-five	google.3.party	D
+EM7-top-five	google.3.name	Sam T. Liccardo
+EM7-top-five	google.3.state	D-CA
+EM7-top-five	google.3.usd	$104,000
+EM7-top-five	google.4.party	D
+EM7-top-five	google.4.name	Alexandria Ocasio-Cortez
+EM7-top-five	google.4.state	D-NY
+EM7-top-five	google.4.usd	$100,202
+EM7-top-five	google.5.party	D
+EM7-top-five	google.5.name	Mark R. Warner
+EM7-top-five	google.5.state	D-VA
+EM7-top-five	google.5.usd	$96,488
+EM7-top-five	google.head	Google's employees
+EM7-top-five	microsoft.1.party	D
+EM7-top-five	microsoft.1.name	Suzan K. DelBene
+EM7-top-five	microsoft.1.state	D-WA
+EM7-top-five	microsoft.1.usd	$224,476
+EM7-top-five	microsoft.2.party	D
+EM7-top-five	microsoft.2.name	Jon Ossoff
+EM7-top-five	microsoft.2.state	D-GA
+EM7-top-five	microsoft.2.usd	$61,835
+EM7-top-five	microsoft.3.party	D
+EM7-top-five	microsoft.3.name	Mark R. Warner
+EM7-top-five	microsoft.3.state	D-VA
+EM7-top-five	microsoft.3.usd	$59,561
+EM7-top-five	microsoft.4.party	D
+EM7-top-five	microsoft.4.name	Adam Smith
+EM7-top-five	microsoft.4.state	D-WA
+EM7-top-five	microsoft.4.usd	$54,217
+EM7-top-five	microsoft.5.party	D
+EM7-top-five	microsoft.5.name	Alexandria Ocasio-Cortez
+EM7-top-five	microsoft.5.state	D-NY
+EM7-top-five	microsoft.5.usd	$51,366
+EM7-top-five	microsoft.head	Microsoft's employees
+EM7-top-five	amazon.1.party	D
+EM7-top-five	amazon.1.name	Jon Ossoff
+EM7-top-five	amazon.1.state	D-GA
+EM7-top-five	amazon.1.usd	$86,148
+EM7-top-five	amazon.2.party	D
+EM7-top-five	amazon.2.name	Suzan K. DelBene
+EM7-top-five	amazon.2.state	D-WA
+EM7-top-five	amazon.2.usd	$68,884
+EM7-top-five	amazon.3.party	D
+EM7-top-five	amazon.3.name	Alexandria Ocasio-Cortez
+EM7-top-five	amazon.3.state	D-NY
+EM7-top-five	amazon.3.usd	$53,096
+EM7-top-five	amazon.4.party	I
+EM7-top-five	amazon.4.name	Bernard Sanders
+EM7-top-five	amazon.4.state	I-VT
+EM7-top-five	amazon.4.usd	$39,922
+EM7-top-five	amazon.5.party	R
+EM7-top-five	amazon.5.name	Bill Hagerty
+EM7-top-five	amazon.5.state	R-TN
+EM7-top-five	amazon.5.usd	$37,641
+EM7-top-five	amazon.head	Amazon's employees
+EM7-top-five	meta.1.party	D
+EM7-top-five	meta.1.name	Jon Ossoff
+EM7-top-five	meta.1.state	D-GA
+EM7-top-five	meta.1.usd	$49,370
+EM7-top-five	meta.2.party	D
+EM7-top-five	meta.2.name	Alexandria Ocasio-Cortez
+EM7-top-five	meta.2.state	D-NY
+EM7-top-five	meta.2.usd	$40,680
+EM7-top-five	meta.3.party	D
+EM7-top-five	meta.3.name	Ro Khanna
+EM7-top-five	meta.3.state	D-CA
+EM7-top-five	meta.3.usd	$34,646
+EM7-top-five	meta.4.party	D
+EM7-top-five	meta.4.name	Sam T. Liccardo
+EM7-top-five	meta.4.state	D-CA
+EM7-top-five	meta.4.usd	$34,000
+EM7-top-five	meta.5.party	I
+EM7-top-five	meta.5.name	Bernard Sanders
+EM7-top-five	meta.5.state	I-VT
+EM7-top-five	meta.5.usd	$20,776
+EM7-top-five	meta.head	Meta's employees
+EM7-top-five	nvidia.1.party	D
+EM7-top-five	nvidia.1.name	Jon Ossoff
+EM7-top-five	nvidia.1.state	D-GA
+EM7-top-five	nvidia.1.usd	$38,138
+EM7-top-five	nvidia.2.party	D
+EM7-top-five	nvidia.2.name	Alexandria Ocasio-Cortez
+EM7-top-five	nvidia.2.state	D-NY
+EM7-top-five	nvidia.2.usd	$27,530
+EM7-top-five	nvidia.3.party	D
+EM7-top-five	nvidia.3.name	Ro Khanna
+EM7-top-five	nvidia.3.state	D-CA
+EM7-top-five	nvidia.3.usd	$22,926
+EM7-top-five	nvidia.4.party	D
+EM7-top-five	nvidia.4.name	Ilhan Omar
+EM7-top-five	nvidia.4.state	D-MN
+EM7-top-five	nvidia.4.usd	$17,145
+EM7-top-five	nvidia.5.party	I
+EM7-top-five	nvidia.5.name	Bernard Sanders
+EM7-top-five	nvidia.5.state	I-VT
+EM7-top-five	nvidia.5.usd	$16,142
+EM7-top-five	nvidia.head	Nvidia's employees
+EM7-top-five	foot.why	A record of gifts shows who gave and who received, not why.
+EM7-top-five	foot.basis	Gifts by people who list each company as their employer in federal campaign filings, to the 533 members of Congress serving on Nov. 26, 2026; gifts dated Jan. 1, 2025 or later, in the federal filings the study read through Dec. 3, 2026; any amount counts; refunds are taken off. A gift to a member's campaign committee, joint fundraising committee or leadership PAC counts as a gift to the member. Every company is counted the same way (the study's matched filing count). The companies' PACs and lobbyists are not included.
+EM7-top-five	foot.note1	Amounts are rounded to the dollar. D Democrat, R Republican, I independent, as the study lists each member.
+EM7-top-five	foot.sources	Sources: the study's public tables, github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts (federal campaign filings). Made by scripts and AI models; not checked by a person.
+EM7-top-five	sub	The five members who received the most from each company's employees since Jan. 1, 2025.
+EM7-top-five	h1.black	Four of the five members of Congress who received the most from Anthropic's employees are Republicans.
+EM7-top-five	h1.red	On the other five companies' lists, one of the 25 places is a Republican's.
+EM8-committees	row1.name	Senate Armed Services
+EM8-committees	row1.anthropic	$1,277,383
+EM8-committees	row1.four	$311,150
+EM8-committees	row2.name	Senate Appropriations
+EM8-committees	row2.anthropic	$1,165,339
+EM8-committees	row2.four	$781,045
+EM8-committees	row3.name	Senate Banking
+EM8-committees	row3.anthropic	$1,106,200
+EM8-committees	row3.four	$459,281
+EM8-committees	row4.name	Senate Commerce
+EM8-committees	row4.anthropic	$1,100,623
+EM8-committees	row4.four	$341,521
+EM8-committees	row5.name	Senate Environment
+EM8-committees	row5.anthropic	$1,072,520
+EM8-committees	row5.four	$431,404
+EM8-committees	row6.name	House Energy and Commerce
+EM8-committees	row6.anthropic	$1,040,560
+EM8-committees	row6.four	$563,802
+EM8-committees	row7.name	Senate Intelligence
+EM8-committees	row7.anthropic	$962,299
+EM8-committees	row7.four	$897,914
+EM8-committees	row8.name	Senate Budget
+EM8-committees	row8.anthropic	$877,960
+EM8-committees	row8.four	$503,299
+EM8-committees	row9.name	Senate Judiciary
+EM8-committees	row9.anthropic	$800,523
+EM8-committees	row9.four	$235,391
+EM8-committees	row10.name	Senate Rules
+EM8-committees	row10.anthropic	$786,589
+EM8-committees	row10.four	$730,148
+EM8-committees	row11.name	Senate Foreign Relations
+EM8-committees	row11.anthropic	$775,050
+EM8-committees	row11.four	$320,158
+EM8-committees	row12.name	Senate Health, Education, Labor
+EM8-committees	row12.anthropic	$742,510
+EM8-committees	row12.four	$384,552
+EM8-committees	legend1	from Anthropic's employees
+EM8-committees	legend2	from the employees of Google, Microsoft, Amazon and Meta, together
+EM8-committees	col1	Committee
+EM8-committees	col2	Gifts their members received
+EM8-committees	foot.why	A record of gifts shows who gave and who received, not why.
+EM8-committees	foot.basis	Gifts by people who list each company as their employer in federal campaign filings, to the 533 members of Congress serving on Nov. 26, 2026; gifts dated Jan. 1, 2025 or later, in the federal filings the study read through Dec. 3, 2026; any amount counts; refunds are taken off. A gift to a member's campaign committee, joint fundraising committee or leadership PAC counts as a gift to the member. Every company is counted the same way (the study's matched filing count). The companies' PACs and lobbyists are not included.
+EM8-committees	foot.note1	Members as each chamber's page listed them on Dec. 7, 2026. A member who sits on several committees is counted on each, so the committees' dollars cannot be added. Counted on the matched filing count for every company; the all-committees figure of this repository uses the study's main count for Anthropic, which gives $1,284,003 for Senate Armed Services.
+EM8-committees	foot.sources	Sources: the study's public tables, github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts (federal campaign filings). Made by scripts and AI models; not checked by a person.
+EM8-committees	sub	The 12 committees whose members received the most from Anthropic's employees.
+EM8-committees	h1.black	On 37 of the 42 full committees of Congress, the members received more from Anthropic's employees than from the employees of Google, Microsoft, Amazon and Meta combined.
+EM8-committees	h1.red	Senate Armed Services: $1,277,383 against $311,150.
+EM9-anthropic-givers	y.0	$0
+EM9-anthropic-givers	y.200000	$200K
+EM9-anthropic-givers	y.400000	$400K
+EM9-anthropic-givers	y.600000	$600K
+EM9-anthropic-givers	y.800000	$800K
+EM9-anthropic-givers	split.right	the other 61 givers: $517,226
+EM9-anthropic-givers	largest	the largest: $771,123, to 92 members of Congress
+EM9-anthropic-givers	split.left	35 givers of $50,000 or more: $7,033,135
+EM9-anthropic-givers	x.note	each bar is one giver; 96 givers, largest first
+EM9-anthropic-givers	cmp.anthropic.n	35
+EM9-anthropic-givers	cmp.anthropic.name	Anthropic
+EM9-anthropic-givers	cmp.google.n	4
+EM9-anthropic-givers	cmp.google.name	Google
+EM9-anthropic-givers	cmp.microsoft.n	5
+EM9-anthropic-givers	cmp.microsoft.name	Microsoft
+EM9-anthropic-givers	cmp.amazon.n	1
+EM9-anthropic-givers	cmp.amazon.name	Amazon
+EM9-anthropic-givers	cmp.meta.n	2
+EM9-anthropic-givers	cmp.meta.name	Meta
+EM9-anthropic-givers	cmp.nvidia.n	0
+EM9-anthropic-givers	cmp.nvidia.name	Nvidia
+EM9-anthropic-givers	cmp.head	Givers of $50,000 or more to members of Congress, among each company's employees
+EM9-anthropic-givers	foot.why	A record of gifts shows who gave and who received, not why.
+EM9-anthropic-givers	foot.basis	Gifts by people who list each company as their employer in federal campaign filings, to the 533 members of Congress serving on Nov. 26, 2026; gifts dated Jan. 1, 2025 or later, in the federal filings the study read through Dec. 3, 2026; any amount counts; refunds are taken off. A gift to a member's campaign committee, joint fundraising committee or leadership PAC counts as a gift to the member. Every company is counted the same way (the study's matched filing count). The companies' PACs and lobbyists are not included.
+EM9-anthropic-givers	foot.note1	A giver is a name as the study keys it (last name and first name, with spelling variants joined); two people with one name would count once. No giver is named on this figure; the filings name them.
+EM9-anthropic-givers	foot.sources	Sources: the study's public tables, github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts (federal campaign filings). Made by scripts and AI models; not checked by a person.
+EM9-anthropic-givers	sub	What each of the people who list Anthropic as their employer gave to members of Congress since Jan. 1, 2025.
+EM9-anthropic-givers	h1.black	35 givers account for $7,033,135 of the $7,550,361 from Anthropic's employees. Each gave $50,000 or more.
+EM9-anthropic-givers	h1.red	The ten largest gave $4,136,959.
