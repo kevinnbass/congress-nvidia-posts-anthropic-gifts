@@ -1,0 +1,86 @@
+id	kind	value	printed	what	source	source_words
+COT.name	name	Tom Cotton	Tom Cotton	the member's name as drawn (the study's members table)	record/members.tsv	name=Tom Cotton
+COT.party	party	R	R	the member's party letter	record/members.tsv	party=R
+COT.state	state	AR	AR	the member's state	record/members.tsv	state=AR
+COT.committee	committee	Select Committee on Intelligence	Select Committee on Intelligence	the committee as the Senate's page prints its name (record/seats.tsv)	record/members.tsv	committee=Select Committee on Intelligence
+COT.title	title	Chairman	Chairman	his title on it as the Senate's page prints it (record/seats.tsv)	record/members.tsv	title=Chairman
+ANT.amount	amount	106000.00	$106,000	the amount the card draws: the study's column anthropic_employee_replay_since_2025	record/members.tsv	anthropic_employee_replay_since_2025=106000.00
+NV.amount	amount	38.00	$38	the amount the card draws: the study's column nvidia_employee_since_2025	record/members.tsv	nvidia_employee_since_2025=38.00
+COL.anthropic_employee_all	amount	106000.00	$106,000.00	the study's column anthropic_employee_all	record/members.tsv	anthropic_employee_all=106000.00
+COL.anthropic_employee_replay_since_2025	amount	106000.00	$106,000.00	the study's column anthropic_employee_replay_since_2025	record/members.tsv	anthropic_employee_replay_since_2025=106000.00
+COL.nvidia_employee_since_2025	amount	38.00	$38.00	the study's column nvidia_employee_since_2025	record/members.tsv	nvidia_employee_since_2025=38.00
+COL.anthropic_employee_since_2026	amount	97000.00	$97,000.00	the study's column anthropic_employee_since_2026	record/members.tsv	anthropic_employee_since_2026=97000.00
+COL.anthropic_pac_since_2025	amount	2500.00	$2,500.00	the study's column anthropic_pac_since_2025	record/members.tsv	anthropic_pac_since_2025=2500.00
+COL.anthropic_lobbyist_since_2025	amount	11500.00	$11,500.00	the study's column anthropic_lobbyist_since_2025	record/members.tsv	anthropic_lobbyist_since_2025=11500.00
+COL.nvidia_employee_all	amount	83.00	$83.00	the study's column nvidia_employee_all	record/members.tsv	nvidia_employee_all=83.00
+COL.nvidia_lobbyist_since_2025	amount	14500.00	$14,500.00	the study's column nvidia_lobbyist_since_2025	record/members.tsv	nvidia_lobbyist_since_2025=14500.00
+ANT.n	number	18	18	lines of gifts from Anthropic's employees	record/gift_lines.tsv	count of lines with company = anthropic
+ANT.sum	amount	106000.00	$106,000.00	those lines summed	record/gift_lines.tsv	sum of usd over lines with company = anthropic
+ANT.n_2026	number	17	17	of those, lines dated 2026	record/gift_lines.tsv	date 2026-01-01 or later
+ANT.sum_2026	amount	97000.00	$97,000.00	those lines summed	record/gift_lines.tsv	sum of usd over them
+ANT.n_2025	number	18	18	of those, lines dated Jan. 1, 2025 or later	record/gift_lines.tsv	date 2025-01-01 or later
+ANT.first	date	2025-10-25	Oct. 25, 2025	the first date of those lines	record/gift_lines.tsv	least date
+ANT.last	date	2026-10-28	Oct. 28, 2026	the last date of those lines	record/gift_lines.tsv	greatest date
+NV.last	date	2026-01-20	Jan. 20, 2026	the last date of the lines of Nvidia's employees dated Jan. 1, 2025 or later	record/gift_lines.tsv	greatest date
+NV.n	number	2	2	lines of gifts from Nvidia's employees dated Jan. 1, 2025 or later	record/gift_lines.tsv	count of lines with company = nvidia
+NV.sum	amount	38.00	$38.00	those lines summed	record/gift_lines.tsv	sum of usd over lines with company = nvidia
+NV.n_all	number	3	3	lines of gifts from Nvidia's employees in every year the study holds	record/nvidia_employee_lines.tsv	count of lines
+NV.sum_all	amount	83.00	$83.00	those lines summed	record/nvidia_employee_lines.tsv	sum of dollars
+CAMP.n	number	11	11	lines of Anthropic's employees with kind campaign committee	record/gift_lines.tsv	kind = campaign committee
+CAMP.sum	amount	38500.00	$38,500.00	those lines summed	record/gift_lines.tsv	sum of usd
+CAMP.first	date	2026-04-29	April 29, 2026	their first date	record/gift_lines.tsv	least date
+CAMP.last	date	2026-10-28	Oct. 28, 2026	their last date	record/gift_lines.tsv	greatest date
+CAMP.committee	text	C00499988	COTTON FOR SENATE, INC.	the committee of those lines	record/gift_lines.tsv	committee; filing_committee_id
+CAMP.each	amount	3500.0	$3,500.00	the amount of each of those lines, where they are all one amount	record/gift_lines.tsv	distinct usd
+JFC.n	number	7	7	lines of Anthropic's employees with kind joint fundraising committee	record/gift_lines.tsv	kind = joint fundraising committee
+JFC.sum	amount	67500.00	$67,500.00	those lines summed	record/gift_lines.tsv	sum of usd
+JFC.first	date	2025-10-25	Oct. 25, 2025	their first date	record/gift_lines.tsv	least date
+JFC.last	date	2026-09-28	Sept. 28, 2026	their last date	record/gift_lines.tsv	greatest date
+JFC.committee	text	C00774703	COTTON MAJORITY COMMITTEE	the committee of those lines	record/gift_lines.tsv	committee; filing_committee_id
+JFC.givers	number	6	6	givers of those lines (distinct name_as_filed)	record/gift_lines.tsv	distinct name_as_filed
+SH.C00296640.n	number	5	5	memo receipts of REPUBLICAN MAJORITY FUND	record/jfc_shares/shares_cotton.tsv	receiving_committee_id = C00296640
+SH.C00296640.sum	amount	22000.00	$22,000.00	their shares summed	record/jfc_shares/shares_cotton.tsv	sum of share_usd
+SH.C00499988.n	number	6	6	memo receipts of COTTON FOR SENATE, INC.	record/jfc_shares/shares_cotton.tsv	receiving_committee_id = C00499988
+SH.C00499988.sum	amount	21000.00	$21,000.00	their shares summed	record/jfc_shares/shares_cotton.tsv	sum of share_usd
+SH.own	amount	43000.00	$43,000.00	the shares his own committees report, summed	record/jfc_shares/shares_cotton.tsv	sum of share_usd
+SH.not	amount	24500.00	$24,500.00	the gifts to the joint fundraising committee less those shares	record/gift_lines.tsv; record/jfc_shares/shares_cotton.tsv	JFC.sum - SH.own
+INTEL.n	number	17	17	voting members of the Select Committee on Intelligence on the Senate's page	record/seats.tsv	committee_code = SLIN and seat_kind = voting member
+INTEL.with	number	14	14	of those, members whose anthropic_employee_all is above 0	record/seats.tsv; record/member_totals_rows.tsv	anthropic_employee_all > 0
+INTEL.exo	number	4	4	ex officio members of the committee on the page, counted apart	record/seats.tsv	committee_code = SLIN and seat_kind = ex officio
+INTEL.read	date	2026-12-08T02:22:42Z	2026-12-08T02:22:42Z	when the Senate's page of the committee was read	record/seats.tsv	read_utc
+INTEL.sum_all_seats	amount	1216399.00	$1,216,399.00	the members of the Select Committee on Intelligence on the Senate's page, its ex officio members included: anthropic_employee_all summed	record/seats.tsv; record/member_totals_rows.tsv	sum of anthropic_employee_all over the rows with committee_code = SLIN
+INTEL.place_all_seats	number	2	second	the place that sum would take among the full committees of record/gifts_by_committee.tsv by dollars	record/seats.tsv; record/gifts_by_committee.tsv	1 + count of rows with dollars above the sum
+COT.ssas	text	voting member	Committee on Armed Services	his seat on the Committee on Armed Services	record/seats.tsv	seat_kind=voting member
+CMTE.n	number	42	42	full committees in the table	record/gifts_by_committee.tsv	count of rows
+CMTE.1	amount	1284003.00	$1,284,003.00	place 1 by dollars: Committee on Armed Services (Senate, SSAS)	record/gifts_by_committee.tsv	code=SSAS; dollars=1284003.00
+CMTE.2	amount	1164539.00	$1,164,539.00	place 2 by dollars: Committee on Appropriations (Senate, SSAP)	record/gifts_by_committee.tsv	code=SSAP; dollars=1164539.00
+PAC.n	number	1	1	lines of the gifts of Anthropic's PAC to him	record/anthropac_gifts.tsv	count of lines
+PAC.sum	amount	2500.00	$2,500.00	those lines summed	record/anthropac_gifts.tsv	sum of amount
+ALOB.n	number	5	5	lines of the gifts to him of lobbyists named on Anthropic's filings	record/anthropic_lobbyist_gifts.tsv	count of lines
+ALOB.sum	amount	11500.00	$11,500.00	those lines summed	record/anthropic_lobbyist_gifts.tsv	sum of amount_usd
+NLOB.n	number	4	4	lines of the gifts to him of lobbyists named on Nvidia's filings, dated Jan. 1, 2025 or later	record/nvidia_lobbyist_gifts.tsv	count of lines
+NLOB.sum	amount	14500.00	$14,500.00	those lines summed	record/nvidia_lobbyist_gifts.tsv	sum of dollars
+COV.through	date	2026-11-23	2026-11-23	the last day of the reports covered, the same for each of his committees	record/reference_committee_coverage.tsv	coverage_through
+COV.C00499988	text	campaign committee	Cotton for Senate (C00499988)	the kind of Cotton for Senate as that table lists it	record/reference_committee_coverage.tsv	committee_id=C00499988; kind=campaign committee
+COV.C00571018	text	joint fundraising committee	COTTON VICTORY (C00571018)	the kind of COTTON VICTORY as that table lists it	record/reference_committee_coverage.tsv	committee_id=C00571018; kind=joint fundraising committee
+COV.C00774703	text	joint fundraising committee	Cotton Majority Committee (C00774703)	the kind of Cotton Majority Committee as that table lists it	record/reference_committee_coverage.tsv	committee_id=C00774703; kind=joint fundraising committee
+COV.C00296640	text	leadership PAC	Republican Majority Fund (C00296640)	the kind of Republican Majority Fund as that table lists it	record/reference_committee_coverage.tsv	committee_id=C00296640; kind=leadership PAC
+COV.C00764878	text	leadership PAC	Republican Majority Fund - State and Local (C00764878)	the kind of Republican Majority Fund - State and Local as that table lists it	record/reference_committee_coverage.tsv	committee_id=C00764878; kind=leadership PAC
+WIN.through	date	2026-12-03	Dec. 3, 2026	the day through which the second count holds filings on file, the same in each of its rows of employees	record/windows_all_employees.tsv	on_file_through
+TV.words	quotation	a Chinese communist front company	a Chinese communist front company	the quoted words: the last five words of a sentence he said on 60 Minutes	C1 CBS News, the transcript of 60 Minutes of Dec. 6, 2026	He had an affair with a woman who was the CEO of a Chinese communist front company.
+L_SENTENCE	quotation	He had an affair with a woman who was the CEO of a Chinese communist front company.	He had an affair with a woman who was the CEO of a Chinese communist front company.	the whole sentence the quoted words end, quoted in LIMITS.md	C1 CBS News, the transcript of 60 Minutes of Dec. 6, 2026	He had an affair with a woman who was the CEO of a Chinese communist front company.
+TV.of	text	Megaspeed	Megaspeed	the company his quoted words were said of, as the headline and the label under his name name it: a word of his next answer in the transcript (L_NEXT)	C1 CBS News, the transcript of 60 Minutes of Dec. 6, 2026	It was very clear what Megaspeed was doing
+TV.of.label	text	Megaspeed	MEGASPEED	the same name in capitals, as the label under his name draws it	record/fixed_rows.tsv TV.of	TV.of in capitals
+L_NEXT	quotation	Yeah. It was very clear what Megaspeed was doing	Yeah. It was very clear what Megaspeed was doing	his next answer in the transcript, on the line after the interviewer's words that follow the quoted sentence, as far as it is copied	C1 CBS News, the transcript of 60 Minutes of Dec. 6, 2026	Yeah. It was very clear what Megaspeed was doing
+TV.day	date	2026-12-06	Dec. 6	the day of the broadcast	C1 CBS News, the transcript of 60 Minutes of Dec. 6, 2026	December 6, 2026 / 7:37 PM EST
+TV.mon	date	2026-12-06	DEC.	the day of the broadcast: the month as drawn	C1 CBS News, the transcript of 60 Minutes of Dec. 6, 2026	December 6, 2026 / 7:37 PM EST
+TV.dd	date	2026-12-06	6	the day of the broadcast: the day of the month as drawn	C1 CBS News, the transcript of 60 Minutes of Dec. 6, 2026	December 6, 2026 / 7:37 PM EST
+TV.show	text	60 Minutes	60 Minutes	the program	C1 CBS News, the transcript of 60 Minutes of Dec. 6, 2026	60 Minutes Transcript
+T_PERIOD	text	2025-01-01	since Jan. 1, 2025	the period of both amounts on the card: gifts dated Jan. 1, 2025 or later (the study's columns ending _since_2025)	S1 the study's data/money/member_totals.tsv	anthropic_employee_replay_since_2025; nvidia_employee_since_2025
+T_PERIOD_CAP	text	2025-01-01	Since Jan. 1, 2025	the same period, as the headline opens with it	S1 the study's data/money/member_totals.tsv	anthropic_employee_replay_since_2025; nvidia_employee_since_2025
+Q_CAUTION	text	A record of money beside a statement shows an association, not a reason.	A record of money beside a statement shows an association, not a reason.	the foot's first sentence: the caution, typed for this figure	this figure (typed in record/fixed_rows.tsv)	
+T_NOTICE	text	not checked by a person.	not checked by a person.	the foot's notice: this figure's own	this figure (typed in record/fixed_rows.tsv)	
+Q_REPO	text	github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts	github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts	the repository's address	this repository (https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts)	
+T_CBS	text	CBS News, 60 Minutes, Dec. 6, 2026	CBS News, 60 Minutes, Dec. 6, 2026	the source of the quoted words, as the sources line names it	C1 CBS News, the transcript of 60 Minutes of Dec. 6, 2026	December 6, 2026
+L_METHODS_JFC	quotation	Gifts through committees owned by members include campaign committees, member-owned joint fundraisers and leadership PACs.	Gifts through committees owned by members include campaign committees, member-owned joint fundraisers and leadership PACs.	the sentence of the study's METHODS.md on the committees counted, quoted in LIMITS.md	S7 the study's METHODS.md	Gifts through committees owned by members include campaign committees, member-owned joint fundraisers and leadership PACs.
+L_RMF	text	C00296640	Republican Majority Fund (C00296640)	his leadership PAC, as LIMITS.md names it (the kind as the repository's committee table lists it)	S11 the repository's data/controls/reference_committee_coverage.tsv (its rows of this member in record/reference_committee_coverage.tsv)	C00296640 leadership PAC Republican Majority Fund

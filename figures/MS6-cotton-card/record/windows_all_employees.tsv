@@ -1,0 +1,7 @@
+company	channel	window	dollars	gifts	members	givers_or_lobbyists	first_date	last_date	on_file_through	basis	control
+anthropic	employees	since_2026	7041727.73	1214	206	86	2026-01-08	2026-11-22	2026-12-03	same latest-report receipt, earmark, notice and shared-allocation ledger	PARTIAL: symmetric latest-report replay differs from frozen cards
+nvidia	employees	since_2026	168684.10	970	108	219	2026-01-01	2026-11-19	2026-12-03	same latest-report receipt, earmark, notice and shared-allocation ledger	PARTIAL: symmetric latest-report replay differs from frozen cards
+anthropic	employees	since_2025	7550361.08	1364	215	96	2025-01-28	2026-11-22	2026-12-03	same latest-report receipt, earmark, notice and shared-allocation ledger	PARTIAL: symmetric latest-report replay differs from frozen cards
+nvidia	employees	since_2025	289483.13	1989	147	352	2025-01-01	2026-11-19	2026-12-03	same latest-report receipt, earmark, notice and shared-allocation ledger	PARTIAL: symmetric latest-report replay differs from frozen cards
+anthropic	employees	all_on_file	7575961.08	1381	217	101	2022-10-30	2026-11-22	2026-12-03	same latest-report receipt, earmark, notice and shared-allocation ledger plus 2021–24 itemised FEC bulk	PARTIAL: symmetric latest-report replay differs from frozen cards
+nvidia	employees	all_on_file	613140.13	3136	176	429	2021-01-01	2026-11-19	2026-12-03	same latest-report receipt, earmark, notice and shared-allocation ledger plus 2021–24 itemised FEC bulk	PARTIAL: symmetric latest-report replay differs from frozen cards

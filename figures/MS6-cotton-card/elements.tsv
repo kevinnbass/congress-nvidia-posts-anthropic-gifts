@@ -1,0 +1,23 @@
+element_id	kind	text	rests_on	also_rests_on
+h1	headline	"Tom Cotton, R-AR, on 60 Minutes, Dec. 6, of Megaspeed: ""a Chinese communist front company"""	COT.name; COT.party; COT.state; TV.show; TV.day; TV.of; TV.words	L_NEXT
+h2	headline	Since Jan. 1, 2025, people who list Anthropic as their employer gave him $106,000. People who list Nvidia gave him $38.	T_PERIOD_CAP; ANT.amount; NV.amount	
+c1	label	THE BROADCAST		
+c2	label	WHAT HE SAID		
+c3	label	GIFTS FROM EMPLOYEES		
+b1	date	DEC.	TV.mon	
+b2	date	6	TV.dd	
+b3	name	Tom Cotton on 60 Minutes	COT.name; TV.show	
+b4	committee	Select Committee on Intelligence	COT.committee	
+b5	title	Chairman	COT.title	
+r1t	name	Tom Cotton, R-AR	COT.name; COT.party; COT.state	
+r1b	label	SAID OF MEGASPEED	TV.of.label	TV.of; L_NEXT
+r1q	quotation	"""a Chinese communist front company"""	TV.words	
+r1n	amount	$106,000	ANT.amount	
+r1u	label	from Anthropic employees		
+r1p	date	since Jan. 1, 2025	T_PERIOD	
+r2t	label	From Nvidia's employees, the same period		
+r2n	amount	$38	NV.amount	
+r2u	label	from Nvidia employees		
+r2p	date	since Jan. 1, 2025	T_PERIOD	
+foot1	foot	A record of money beside a statement shows an association, not a reason. This card: not checked by a person.	Q_CAUTION; T_NOTICE	
+foot2	sources line	Sources: the study's public tables, github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts (federal campaign filings) · CBS News, 60 Minutes, Dec. 6, 2026	Q_REPO; T_CBS	

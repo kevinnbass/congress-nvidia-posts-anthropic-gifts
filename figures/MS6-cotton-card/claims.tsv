@@ -1,0 +1,8 @@
+n	sentence	rests_on
+1	Tom Cotton, R-AR, on 60 Minutes, Dec. 6, of Megaspeed: "a Chinese communist front company"	COT.name; COT.party; COT.state; TV.show; TV.day; TV.of; TV.words; L_NEXT
+2	Since Jan. 1, 2025, people who list Anthropic as their employer gave him $106,000.	T_PERIOD_CAP; ANT.amount
+3	People who list Nvidia gave him $38.	NV.amount; T_PERIOD
+4	He chairs the Senate Intelligence Committee.	COT.committee; COT.title
+5	14 of its 17 members received gifts from Anthropic's employees.	INTEL.with; INTEL.n; INTEL.read
+6	He also sits on Senate Armed Services.	COT.ssas
+7	Its members received more from Anthropic's employees than the members of any other full committee of Congress.	CMTE.1; CMTE.2; CMTE.n

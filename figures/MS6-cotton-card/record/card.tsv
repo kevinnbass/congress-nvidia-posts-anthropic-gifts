@@ -1,0 +1,26 @@
+element_id	slot	kind	template	also_rests_on
+h1	head_black	headline	[[COT.name]], [[COT.party]]-[[COT.state]], on [[TV.show]], [[TV.day]], of [[TV.of]]: "[[TV.words]]"	L_NEXT
+h2	head_red	headline	[[T_PERIOD_CAP]], people who list Anthropic as their employer gave him [[ANT.amount]]. People who list Nvidia gave him [[NV.amount]].	
+c1	heads.0	label	THE BROADCAST	
+c2	heads.1	label	WHAT HE SAID	
+c3	heads.2	label	GIFTS FROM EMPLOYEES	
+b1	block.mon	date	[[TV.mon]]	
+b2	block.yr	date	[[TV.dd]]	
+b3	block.what	name	[[COT.name]] on [[TV.show]]	
+b4	block.rel	committee	[[COT.committee]]	
+b5	block.rel2	title	[[COT.title]]	
+r1t	row1.title	name	[[COT.name]], [[COT.party]]-[[COT.state]]	
+r1b	row1.by	label	SAID OF [[TV.of.label]]	TV.of; L_NEXT
+r1q	row1.said	quotation	[[TV.words]]	
+r1n	row1.num	amount	[[ANT.amount]]	
+r1s	row1.size	style	big	
+r1u	row1.unit	label	from Anthropic employees	
+r1p	row1.sub	date	[[T_PERIOD]]	
+r2t	row2.title	label	From Nvidia's employees, the same period	
+r2n	row2.num	amount	[[NV.amount]]	
+r2s	row2.size	style	big	
+r2u	row2.unit	label	from Nvidia employees	
+r2p	row2.sub	date	[[T_PERIOD]]	
+foot1	foot.0	foot	[[Q_CAUTION]] This card: [[T_NOTICE]]	
+foot2	foot.1	sources line	Sources: the study's public tables, [[Q_REPO]] (federal campaign filings) · [[T_CBS]]	
+css	css	style	.said{font-size:44px;line-height:1.2;margin-top:14px} .title{font-size:50px} .by{font-size:28px;display:block;margin-bottom:4px} .sub{font-size:23px;font-weight:700;color:#1b211e} .num.big{font-size:92px;letter-spacing:-3px} .row:last-child{border-bottom:none}	

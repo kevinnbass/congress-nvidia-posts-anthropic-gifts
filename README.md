@@ -195,6 +195,7 @@ Each folder under `figures/` holds one figure as built, the table of every strin
 | 17 of the 51 House Foreign Affairs Committee members in the study got $404,500 from Anthropic employees in filings on file as of Nov. 26. The chairman today, Brian Mast, got $57,000. | [figures/MW3-house-foreign-affairs/](figures/MW3-house-foreign-affairs/) |
 | Ted Lieu on Nov. 13: "Alice Huang used Jensen to get advanced AI chips to China. Get it?" | [figures/MS4-lieu-card/](figures/MS4-lieu-card/) |
 | Employees' gifts to members of Congress: Anthropic beside other employers (nine pictures) | [figures/EM1-employers-compared/](figures/EM1-employers-compared/) |
+| Tom Cotton on 60 Minutes, Dec. 6, of Megaspeed: "a Chinese communist front company" | [figures/MS6-cotton-card/](figures/MS6-cotton-card/) |
 
 ## Reproduce
 

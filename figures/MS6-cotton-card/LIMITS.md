@@ -1,0 +1,33 @@
+# Limits: Tom Cotton's words on 60 Minutes of Dec. 6, 2026 beside the gifts from Anthropic's employees and Nvidia's employees
+
+## Sentences that hold for this figure
+
+- A gift here is a campaign contribution itemised in a Federal Election Commission filing whose giver named the company as employer, as the gifts study counts it.
+- The money is gifts from people who named Anthropic or Nvidia as their employer, not from the companies.
+- Both amounts on the card count gifts dated Jan. 1, 2025 or later, on the gifts study's second count, its matched filing replay, like for like: Anthropic's employees $106,000.00 (the column `anthropic_employee_replay_since_2025` of `data/money/member_totals.tsv`) and Nvidia's employees $38.00 (`nvidia_employee_since_2025`).
+- The second count holds filings on file through Dec. 3, 2026 (`data/money/windows_all.tsv`, column `on_file_through`); the latest counted line to him is dated Oct. 28, 2026 from Anthropic's employees and Jan. 20, 2026 from Nvidia's.
+- The study's main count (`anthropic_employee_all`) gives the same $106,000.00, in 18 gifts, the first dated Oct. 25, 2025 and the last Oct. 28, 2026 (the study's lines of `data/money/frozen_employee_gifts.tsv`, in `record/gift_lines.tsv`).
+- The main count over every year the study holds is the amount since Jan. 1, 2025: no gift from Anthropic's employees to him is dated earlier.
+- 17 of the 18 gifts ($97,000.00) are dated 2026.
+- Every gift counted here is dated before the broadcast of Dec. 6, 2026. The card sets the gifts beside the words and states no order or cause between them.
+- Nvidia's employees: $38.00 in 2 gifts dated Jan. 1, 2025 or later, $35.00 on Jan. 7, 2026 and $3.00 on Jan. 20, 2026, both to his campaign committee (`data/money/employee_lines.tsv`, in `record/nvidia_employee_lines.tsv`). Counted over every year in the study, it is $83.00: one more gift, $45.00, dated Oct. 25, 2022. The card's "$38" is true only with its period.
+- Amounts on the card are printed as whole dollars and have no cents; nothing is rounded.
+- Summed by kind of committee (the column `kind` of the study's `data/money/frozen_employee_gifts.tsv`), the 18 gifts from Anthropic's employees give: campaign committee, Cotton for Senate, Inc. (C00499988), 11 gifts, $38,500.00 (each $3,500.00, April 29 to Oct. 28, 2026); joint fundraising committee, Cotton Majority Committee (C00774703), 7 gifts from 6 givers, $67,500.00 (Oct. 25, 2025 to Sept. 28, 2026).
+- The study counts a gift through any of these committees as a gift to the member; its METHODS.md says: "Gifts through committees owned by members include campaign committees, member-owned joint fundraisers and leadership PACs."
+- Of the $67,500.00 given to his joint fundraising committee, Cotton Majority Committee (C00774703), his own committees report $43,000.00 as their shares, in memo receipts of their own filings (`record/jfc_shares/shares_cotton.tsv`): his campaign committee, Cotton for Senate, Inc. (C00499988) $21,000.00 in 6 memo receipts and his leadership PAC, Republican Majority Fund (C00296640) $22,000.00 in 5 memo receipts. The other $24,500.00 is not in his own committees' filings on file. The repository's coverage table ends each of his committees' reports at 2026-11-23 (`data/controls/reference_committee_coverage.tsv`, column `coverage_through`); a later filing can report more shares.
+- The kinds of his gift lines are the study's column `kind`. The repository's `data/controls/reference_committee_coverage.tsv` lists Cotton for Senate (C00499988) as campaign committee, Cotton Majority Committee (C00774703) as joint fundraising committee and Republican Majority Fund (C00296640) as leadership PAC; its rows for him are in `record/` here.
+- Left off the card, dated Jan. 1, 2025 or later: Anthropic's PAC gave him $2,500.00 (1 gift); lobbyists named on Anthropic's filings $11,500.00 (5 gifts); lobbyists named on Nvidia's filings $14,500.00 (4 gifts).
+- The study's table has no column for a PAC of Nvidia; the card does not say whether one gave.
+- The committee is as the Senate's page of its members listed it, read on 2026-12-08 UTC, the evening of Dec. 7, 2026 in Washington (`record/seats.tsv`, from the repository's `data/committees/MA1-all-committees/seats.tsv`): the page prints "Chairman" beside his name. Of its 17 voting members, 14 received gifts from Anthropic's employees in the study's main count; its 4 ex officio members are counted apart, as the repository's table of committees counts them.
+- He sits as a voting member on the Committee on Armed Services. In the repository's table of the 42 full committees of Congress (no joint committee is among them; `data/committees/MA1-all-committees/gifts_by_committee.tsv`, in `record/gifts_by_committee.tsv`), its members received $1,284,003.00 from Anthropic's employees, the first of the 42; the Senate's Committee on Appropriations is second with $1,164,539.00. Four ex officio members of Senate Intelligence are counted apart; with them that committee's members received $1,216,399.00 and it would stand second of the 42, above the Senate's Committee on Appropriations and below Armed Services.
+- `differences_from_the_study.tsv` (written by `build/differences.py`) lists 1 line: Nvidia employees, $38.00 here (`nvidia_employee_since_2025`), $83.00 in the study's `nvidia_employee_all`. The cause is the period: the card counts gifts dated Jan. 1, 2025 or later. For Anthropic's employees the card's amount equals the four columns compared.
+- The quoted words are the last five words of one sentence he said in the broadcast, as CBS's transcript prints it: "He had an affair with a woman who was the CEO of a Chinese communist front company." The words before them are not quoted on the card. The "He" of that sentence is Jensen Huang, Nvidia's chief executive, by the transcript's lines before the sentence.
+- The quoted sentence names no company. In CBS's transcript the interviewer's next words are "A front company." and his answer begins "Yeah. It was very clear what Megaspeed was doing": the card names Megaspeed for that reason. The words were said of Megaspeed, not of Anthropic or Nvidia. They are his words; the card and this folder say nothing of their own about whether the company is what he called it.
+- The saved page of the transcript is not in this folder: `sources.tsv` gives its address, the time it was read and the hash of the saved page.
+
+## What the figure does not show
+
+- Why a giver gave. A record shows dates and amounts, not a motive.
+- Why he said what he said.
+- What he raises in total: the study's tables used here do not give each member's total receipts.
+- Anything about Megaspeed itself.

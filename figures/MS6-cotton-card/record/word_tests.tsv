@@ -1,0 +1,9 @@
+where	test
+limits:The main count over every year	main_count_every_year
+limits:Every gift counted here is dated before the broadcast	every_gift_before_broadcast
+limits:Counted over every year in the study	nvidia_every_year
+limits:The card's "$38" is true only with its period	nvidia_period
+limits:The study counts a gift through any of these committees	kinds_counted
+limits:The study's main count (`anthropic_employee_all`) gives the same	first_and_last
+limits:In the repository's table of the	committee_first_of_all
+claims:Its members received more	committee_first_of_all
