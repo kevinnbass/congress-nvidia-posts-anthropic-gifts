@@ -14,6 +14,7 @@ Further limits:
 - The rosters were read on 2026-12-08 UTC, the evening of Dec. 7, 2026 in Washington.
 - The House's line counts the 431 House members with a row in the gifts study; 432 were seated that day (Mark Tedford, sworn in Nov. 30, 2026, has no row).
 - A gift here is a campaign contribution itemised in a Federal Election Commission filing whose giver named Anthropic as employer, as the gifts study counts it, in every year the study holds.
+- A member's amount from Anthropic's employees includes gifts to the member's campaign committee, to the member's own joint fundraising committees and to the member's leadership PAC, so a search of the campaign committee alone can find less than the figure shows. The study's METHODS.md says: "Gifts through committees owned by members include campaign committees, member-owned joint fundraisers and leadership PACs."
 - Bar labels are rounded to the dollar.
 - A member "with a gift" has a gift of any amount: four members have less than $100 (Daniel S. Goldman $5.00, Bernard Sanders $10.00, Angela D. Alsobrooks $20.00, Dave Min $25.00).
 - The study's figures for 15 members are not whole dollars (from $316.67 to $147,413.22); the committees' sums keep the cents.

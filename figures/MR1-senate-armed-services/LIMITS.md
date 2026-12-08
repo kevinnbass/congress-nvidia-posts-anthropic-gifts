@@ -13,6 +13,7 @@ No person checked anything in this folder.
 ## What the figure's numbers rest on
 - The rosters were read on 2026-12-08 UTC, the evening of Dec. 7, 2026 in Washington.
 - A gift here is a campaign contribution itemised in a Federal Election Commission filing whose giver named Anthropic as employer, as the gifts study counts it, in every year the study holds.
+- A member's amount from Anthropic's employees includes gifts to the member's campaign committee, to the member's own joint fundraising committees and to the member's leadership PAC, so a search of the campaign committee alone can find less than the figure shows. The study's METHODS.md says: "Gifts through committees owned by members include campaign committees, member-owned joint fundraisers and leadership PACs."
 - Tile amounts are rounded to the dollar; a total is rounded from the exact sum, so the tiles can add to a dollar less or more.
   Here every amount is a whole dollar and the tiles add to $1,284,003.
 - Four ex officio members of Senate Intelligence are counted apart; with them that committee's members hold $1,216,399 and it would stand above House Energy and Commerce.

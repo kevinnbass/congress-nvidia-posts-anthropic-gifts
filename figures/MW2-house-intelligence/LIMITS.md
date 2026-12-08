@@ -4,6 +4,7 @@
 
 - The roster was read on 2026-12-07 UTC, Dec. 7, 2026 in Washington.
 - A gift here is a campaign contribution itemised in a Federal Election Commission filing whose giver named Anthropic as employer, as the gifts study counts it, in every year the study holds.
+- A member's amount from Anthropic's employees includes gifts to the member's campaign committee, to the member's own joint fundraising committees and to the member's leadership PAC, so a search of the campaign committee alone can find less than the figure shows. The study's METHODS.md says: "Gifts through committees owned by members include campaign committees, member-owned joint fundraisers and leadership PACs."
 - The badges P and L count two other channels as the gifts study counts them: contributions of Anthropic's PAC (P) and of lobbyists named on Anthropic's lobbying filings (L).
 - Amounts are printed to the cent where they have cents, and as whole dollars where they have none; nothing is rounded.
 - The roster moves when members leave or join: the Clerk's page of Dec. 7, 2026 had 25 Representatives, the delegate Stacey E. Plaskett and one vacancy. The figure's 25 are the Representatives, the members the gifts study covers. The seat is vacant because Jimmy Gomez resigned from the House on Dec. 3, 2026.

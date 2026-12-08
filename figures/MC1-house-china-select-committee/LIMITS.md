@@ -15,6 +15,7 @@ No person has checked any of this.
 - The rosters were read on 2026-12-08 UTC, the evening of Dec. 7, 2026 in Washington.
 - The House's line counts the 431 House members with a row in the gifts study; 432 were seated that day (Mark Tedford, sworn in Nov. 30, 2026, has no row).
 - A gift here is a campaign contribution itemised in a Federal Election Commission filing whose giver named Anthropic as employer, as the gifts study counts it, in every year the study holds.
+- A member's amount from Anthropic's employees includes gifts to the member's campaign committee, to the member's own joint fundraising committees and to the member's leadership PAC, so a search of the campaign committee alone can find less than the figure shows. The study's METHODS.md says: "Gifts through committees owned by members include campaign committees, member-owned joint fundraisers and leadership PACs."
 - Tile amounts are rounded to the dollar; a total is rounded from the exact sum, so the tiles can add to a dollar less or more.
 - The chamber's line includes this committee's own members.
 - The number on a tile is the seat's place in the page's order, counted through both sides, majority first; the Clerk's page numbers each side from 1. The page prints Ro Khanna as 1 under "Democrat"; his tile reads 14.
