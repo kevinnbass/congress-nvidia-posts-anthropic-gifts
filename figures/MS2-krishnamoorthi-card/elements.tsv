@@ -1,0 +1,21 @@
+element_id	kind	text	rests_on	also_rests_on
+h1	headline	"Raja Krishnamoorthi on Nov. 19: ""Jensen Huang should have known better. His conduct was reckless"". People who list Anthropic as their employer gave him $37,035."	RK.name; X1.day; X1.words; RK.amount	
+h2	headline	Huang faces his committee, House Intelligence, behind closed doors on Dec. 10.	EV.committee; EV.closed; EV.day	
+c1	label	THE POST		
+c2	label	WHAT HE POSTED		
+c3	label	FROM ANTHROPIC EMPLOYEES		
+b1	date	NOV.	X1.mon	
+b2	date	19	X1.dd	
+b3	name	Raja Krishnamoorthi on X	RK.name	
+b4	committee	House Intelligence	CMTE	
+b5	label	member		
+r1t	name	Raja Krishnamoorthi	RK.name	
+r1b	label	POSTED		
+r1q	quotation	"""Jensen Huang should have known better. His conduct was reckless"""	X1.words	
+r1n	amount	$37,035	RK.amount	
+r1u	label	from Anthropic employees		
+r2t	label	Huang faces his committee, behind closed doors	EV.closed	
+r2n	date	DEC. 10	EV.caps	
+r2u	committee	House Intelligence	EV.committee	
+foot1	foot	A record of money beside a record of posts shows an association, not a reason. Posts read by AI models; not checked by a person.	Q_CAUTION; T_READERS; T_NOTICE	
+foot2	sources line	Sources: the study's public tables, github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts (federal campaign filings; members' posts on X) · House committee calendar	Q_REPO	

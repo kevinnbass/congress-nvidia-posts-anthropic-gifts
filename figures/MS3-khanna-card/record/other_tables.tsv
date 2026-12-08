@@ -1,0 +1,7 @@
+id	file	key_column	key	column	value	printed	what
+KHA.ma1	data/committees/MA1-all-committees/members.tsv	bioguide	K000389	anthropic_employee_all	55800.00	$55,800.00	Ro Khanna: Anthropic's employees, the study's main count, in the repository's table of every member
+KHA.anthropic_pac	data/money/member_totals.tsv	bioguide	K000389	anthropic_pac	0.00	$0.00	Ro Khanna: anthropic_pac, in the study's money table
+KHA.anthropic_lobbyist	data/money/member_totals.tsv	bioguide	K000389	anthropic_lobbyist	0.00	$0.00	Ro Khanna: anthropic_lobbyist, in the study's money table
+KHA.nvidia_lobbyist_since_2025	data/money/member_totals.tsv	bioguide	K000389	nvidia_lobbyist_since_2025	0.00	$0.00	Ro Khanna: nvidia_lobbyist_since_2025, in the study's money table
+WIN.anthropic	data/money/windows_all.tsv	company,channel,window	anthropic,employees,since_2025	on_file_through	2026-12-03	Dec. 3, 2026	the second count, anthropic's employees since 2025: filings on file through this day
+WIN.nvidia	data/money/windows_all.tsv	company,channel,window	nvidia,employees,since_2025	on_file_through	2026-12-03	Dec. 3, 2026	the second count, nvidia's employees since 2025: filings on file through this day

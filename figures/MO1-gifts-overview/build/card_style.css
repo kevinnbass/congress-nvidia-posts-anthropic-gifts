@@ -1,0 +1,35 @@
+
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1500px;height:1500px;background:#f7f4ee;color:#1b211e;font-family:"Chart Inter";font-variant-numeric:tabular-nums}
+.wrap{width:1500px;height:1500px;padding:40px 56px 24px;display:flex;flex-direction:column}
+h1{font-size:44px;line-height:1.1;font-weight:800;letter-spacing:-1.3px}
+h1 em{font-style:normal;color:#c8321f;display:block;margin-top:10px;text-wrap:balance}
+.legend{display:flex;gap:44px;margin-top:24px;font-size:25px;font-weight:700;align-items:center;color:#1b211e}
+.legend span{display:flex;align-items:center}
+.sw{display:inline-block;width:46px;height:24px;border-radius:0 4px 4px 0;margin-right:12px}
+.sw.dark{background:#3b4340} .sw.red{background:#c8321f}
+.dash{display:inline-block;width:0;height:34px;border-left:3px dashed #3b4340;margin:0 14px 0 2px}
+.cols,.row{display:grid;grid-template-columns:342px minmax(0,1fr) 186px 236px;column-gap:20px}
+.cols{margin-top:20px;font-size:21px;font-weight:800;letter-spacing:1.3px;text-transform:uppercase;align-items:end;line-height:1.22}
+.cols div{padding-bottom:9px;border-bottom:5px solid #1b211e}
+.cols .r{text-align:right}
+.chart{flex:1;min-height:0;position:relative;display:grid;grid-template-rows:1fr auto 1fr 1fr auto 1fr 1fr 1fr 1fr}
+.ghead{font-size:21px;font-weight:800;letter-spacing:2px;color:#5a625e;padding:14px 0 4px;border-bottom:2px solid #d8d2c4;text-transform:uppercase}
+.row{align-items:center;border-bottom:2px solid #d8d2c4;min-height:0}
+.row.all{border-bottom:4px solid #d8d2c4}
+.name{font-size:30px;font-weight:800;letter-spacing:-.6px;line-height:1.06}
+.row.committee .name{padding-left:24px;font-size:27px;letter-spacing:-.5px}
+.plot{position:relative;height:100%}
+.bar{position:absolute;left:0;top:50%;height:44px;margin-top:-22px;border-radius:0 5px 5px 0}
+.bar.dark{background:#3b4340} .bar.red{background:#c8321f}
+.lab{position:absolute;left:0;top:50%;transform:translateY(-50%);white-space:nowrap;color:#1b211e}
+.lab b{display:block;font-size:31px;font-weight:800;letter-spacing:-.6px;line-height:1.05}
+.lab i{display:block;font-style:normal;font-size:22px;color:#5a625e;font-weight:700;margin-top:3px}
+.v{text-align:right;font-size:31px;font-weight:800;letter-spacing:-.6px;white-space:nowrap}
+.ref{position:absolute;width:0;border-left:3px dashed #3b4340;z-index:2}
+footer{padding-top:12px;font-size:20.5px;line-height:1.28;color:#5a625e}
+footer .why{color:#1b211e;font-weight:800;font-size:26px;margin-bottom:4px}
+footer div+div{margin-top:3px}
+footer div{text-wrap:pretty}
+/* This rule keeps the chart's height fixed whatever the length of the foot. */
+footer{min-height:370.078125px}

@@ -1,0 +1,32 @@
+element_id	slot	kind	template	also_rests_on
+h1	head_black	headline	[[KHA.name]] on [[X1.day]]: "[[X1.words]]" Since the start of [[T_SINCE]], Anthropic employees gave him [[KHA.amount]] and Nvidia employees [[KHN.amount]].	
+h2	head_red	headline	On [[P_ABC.day]], ABC's Stephanopoulos said he "[[Q_ABC_KHANNA]]".	
+c1	heads.0	label	THE POST	
+c2	heads.1	label	WHAT HE POSTED	
+c3	heads.2	label	GIFTS SINCE [[T_SINCE.caps]]	
+b1	block.mon	date	[[X1.mon]]	
+b2	block.yr	date	[[X1.dd]]	
+b3	block.what	name	[[KHA.name]] on X	
+b4	block.rel	committee	[[CMTE.a]]	
+b5	block.rel2	committee	[[CMTE.b]]	
+r1t	row1.title	name	[[KHA.name]]	
+r1b	row1.by	label	POSTED	
+r1q	row1.said	quotation	[[X1.words]]	
+r1n	row1.num	amount	[[KHA.amount]]	
+r1s	row1.size	style	big	
+r1u	row1.unit	label	from Anthropic employees	
+r2t	row2.title	name	Also to [[KHN.name]]	
+r2a	row2.gray	label	On the same count	
+r2n	row2.num	amount	[[KHN.amount]]	
+r2s	row2.size	style	big	
+r2u	row2.unit	label	from Nvidia employees	
+r3t	row3.title	label	ABC's Stephanopoulos, [[P_ABC.day]]	
+r3b	row3.by	label	ABC SAID	
+r3q	row3.said	quotation	[[Q_ABC_KHANNA]]	
+r3n	row3.num	date	[[P_ABC.caps]]	
+r3s	row3.size	style	mid	
+r3g	row3.ghost	style	yes	
+r3u	row3.unit	label	ABC This Week	
+foot1	foot.0	foot	[[Q_CAUTION]] [[T_READERS]]; [[T_NOTICE]]	
+foot2	foot.1	sources line	Sources: the study's public tables, [[Q_REPO]] (federal campaign filings, the study's matched count of both companies' employees; members' posts on X) · ABC News	
+css	css	style	.said{font-size:38px;line-height:1.22;margin-top:14px} .title{font-size:50px} .by{font-size:20px}	

@@ -1,0 +1,53 @@
+id	kind	value	printed	what	source	source_words
+MAST.name	name	Brian J. Mast	Brian Mast	the member's name as drawn: the table's name without middle initials	record/members.tsv	name=Brian J. Mast
+MAST.amount	amount	57000.00	$57,000	the member's amount in the study's column anthropic_employee_all	record/members.tsv	anthropic_employee_all=57000.00
+MAST.party	party	R	Republican	the member's party letter in the study's members table	record/members.tsv	party=R
+MAST.state	state	FL	FL	the member's state in the study's members table	record/members.tsv	state=FL
+MAST.committee	committee	House Foreign Affairs	House Foreign Affairs	the committee of the member's row in the study's roster table	record/members.tsv	committee=House Foreign Affairs
+MAST.title	title	Chair	Chair	the member's title on that committee in the study's roster table (empty: none)	record/members.tsv	title=Chair
+MAST.place	number	3	3	the member's place by anthropic_employee_all among the 51 members in the study (0 others at the same amount)	record/members.tsv	1 + count of rows with in_study = yes and anthropic_employee_all above 57000.00
+MAST.most	rank	no		whether the member's anthropic_employee_all is above that of each other member in the study	record/members.tsv	anthropic_employee_all above every other row with in_study = yes
+MAST.critical	number	5	5	the member's posts the study counts as critical of or hostile to Nvidia or Jensen Huang, Oct. 27 to Dec. 4, 2026	record/members.tsv	critical_posts=5
+MEEKS.name	name	Gregory W. Meeks	Gregory Meeks	the member's name as drawn: the table's name without middle initials	record/members.tsv	name=Gregory W. Meeks
+MEEKS.amount	amount	53000.00	$53,000	the member's amount in the study's column anthropic_employee_all	record/members.tsv	anthropic_employee_all=53000.00
+MEEKS.party	party	D	Democrat	the member's party letter in the study's members table	record/members.tsv	party=D
+MEEKS.state	state	NY	NY	the member's state in the study's members table	record/members.tsv	state=NY
+MEEKS.committee	committee	House Foreign Affairs	House Foreign Affairs	the committee of the member's row in the study's roster table	record/members.tsv	committee=House Foreign Affairs
+MEEKS.title	title	Ranking Member	Ranking Member	the member's title on that committee in the study's roster table (empty: none)	record/members.tsv	title=Ranking Member
+MEEKS.place	number	4	4	the member's place by anthropic_employee_all among the 51 members in the study (0 others at the same amount)	record/members.tsv	1 + count of rows with in_study = yes and anthropic_employee_all above 53000.00
+MEEKS.most	rank	no		whether the member's anthropic_employee_all is above that of each other member in the study	record/members.tsv	anthropic_employee_all above every other row with in_study = yes
+MEEKS.critical	number	4	4	the member's posts the study counts as critical of or hostile to Nvidia or Jensen Huang, Oct. 27 to Dec. 4, 2026	record/members.tsv	critical_posts=4
+COM.n_listed	number	53	53	rows of the study's roster for House Foreign Affairs	record/members.tsv	count of rows
+COM.n_study	number	51	51	of those, members in the gifts study	record/members.tsv	count of rows with in_study = yes
+COM.n_outside	number	2	2	rows of the roster with no member in the gifts study	record/members.tsv	count of rows with in_study = no
+COM.n_with	number	17	17	members in the study with anthropic_employee_all above 0	record/members.tsv	count of rows with in_study = yes and anthropic_employee_all > 0
+COM.n_without	number	34	34	members in the study with anthropic_employee_all of 0	record/members.tsv	count of rows with in_study = yes and anthropic_employee_all = 0
+COM.sum	amount	404500.00	$404,500	anthropic_employee_all of the 51 members in the study, summed	record/members.tsv	sum of anthropic_employee_all over rows with in_study = yes
+COM.crit_with	number	9	9	of the 17 with an amount, members with a post counted as critical	record/members.tsv	count of rows with anthropic_employee_all > 0 and critical_posts > 0
+COM.crit_without	number	15	15	of the 34 without, members with a post counted as critical	record/members.tsv	count of rows with in_study = yes, anthropic_employee_all = 0 and critical_posts > 0
+COM.share_with	share	52.9	52.9%	COM.crit_with of COM.n_with, in per cent, to one decimal	COM.crit_with; COM.n_with	100 x 9 / 17
+COM.share_without	share	44.1	44.1%	COM.crit_without of COM.n_without, in per cent, to one decimal	COM.crit_without; COM.n_without	100 x 15 / 34
+COM.gap_points	number	8.8	8.8 points	the two shares apart, in points, from the unrounded shares	COM.crit_with; COM.n_with; COM.crit_without; COM.n_without	100 x 9 / 17 - 100 x 15 / 34
+COM.odds_ratio	number	1.43	1.43	odds ratio of the 2 by 2 table (posted criticism or not, by gift or none)	COM.crit_with; COM.n_with; COM.crit_without; COM.n_without	(9 x 19) / (8 x 15)
+COM.fisher_p	number	0.569	p = 0.569	Fisher's exact test, two-sided, on that table (build/make_record.py, plain Python)	COM.crit_with; COM.n_with; COM.crit_without; COM.n_without	table [[9, 8], [15, 19]]
+Q_CAUTION	quotation	A record of money beside a record of posts shows an association, not a reason.	A record of money beside a record of posts shows an association, not a reason.	the foot's first sentence	S6 the study's README.md	A record of money beside a record of posts shows an association, not a reason.
+T_READERS	text	Posts read by AI models	Posts read by AI models	the foot's words on who read the posts	N1 a written note of the gifts study's author (not public)	Readers are models working blind from a fixed codebook
+T_NOTICE	text	not checked by a person.	not checked by a person.	the foot's last words: this figure's own notice	this figure (typed in record/fixed_rows.tsv)	
+Q_REPO	text	github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts	github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts	the repository's address	this repository (https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts)	
+T_FILED	date	2026-11-26	Nov. 26	the day of the filings on file that the gifts study counts (its main count)	N2 a written note of the gifts study's author on these texts, Dec. 7, 2026 (not public)	The study's gift record is frozen at Nov. 26.
+MAST.title_word	title	Chair	chairman	the member's title as drawn in the headline (the roster table's title: Chair)	S3 the study's committee_rosters.tsv	title=Chair
+MAST.title_head	title	Chair	Chairman	the member's title as drawn over his row (the roster table's title: Chair)	S3 the study's committee_rosters.tsv	title=Chair
+MEEKS.title_next	text	the incoming chair of the House Foreign Affairs Committee	Chairman	the member's title from January as drawn over his row (ABC's words, not the roster table)	"P3 ABC News, ""This Week"" transcript of Dec. 6, 2026"	the incoming chair of the House Foreign Affairs Committee, New York Congressman Gregory Meeks
+Q_ABC_INCOMING	quotation	the incoming chair of the House Foreign Affairs Committee	the incoming chair of the House Foreign Affairs Committee	the words of George Stephanopoulos introducing Gregory Meeks	"P3 ABC News, ""This Week"" transcript of Dec. 6, 2026"	We're joined now by one of the men who's going to be at the center of those decisions, the incoming chair of the House Foreign Affairs Committee, New York Congressman Gregory Meeks
+P_ABC.show	quotation	This Week	This Week	the name of the broadcast	"P3 ABC News, ""This Week"" transcript of Dec. 6, 2026"	"were on ""This Week"" Sunday, December 6"
+Q_TP	quotation	when Democrats take control of Congress on Jan. 3, 2027	when Democrats take control of Congress on Jan. 3, 2027	Tech Policy Press's words on the day the House changes hands	"P4 Tech Policy Press, ""Anticipating the Next Congress's Tech Investigations Agenda"""	A running tracker of the tech and AI investigations lawmakers say they will pursue when Democrats take control of Congress on Jan. 3, 2027.
+Q_TP.short	quotation	Democrats take control	Democrats take control	the same words as drawn, cut	"P4 Tech Policy Press, ""Anticipating the Next Congress's Tech Investigations Agenda"""	when Democrats take control of Congress on Jan. 3, 2027
+EV.day	date	2027-01-03	Jan. 3	the day Democrats take control of Congress	"P4 Tech Policy Press, ""Anticipating the Next Congress's Tech Investigations Agenda"""	when Democrats take control of Congress on Jan. 3, 2027
+EV.mon	date	2027-01-03	JAN.	the day Democrats take control of Congress: the month as drawn	"P4 Tech Policy Press, ""Anticipating the Next Congress's Tech Investigations Agenda"""	when Democrats take control of Congress on Jan. 3, 2027
+EV.dd	date	2027-01-03	3	the day Democrats take control of Congress: the day of the month as drawn	"P4 Tech Policy Press, ""Anticipating the Next Congress's Tech Investigations Agenda"""	when Democrats take control of Congress on Jan. 3, 2027
+P_ABC.day	date	2026-12-06	Dec. 6	the day of the broadcast	"P3 ABC News, ""This Week"" transcript of Dec. 6, 2026"	"were on ""This Week"" Sunday, December 6"
+P_ABC.caps	date	2026-12-06	DEC. 6	the day of the broadcast (capitals)	"P3 ABC News, ""This Week"" transcript of Dec. 6, 2026"	"were on ""This Week"" Sunday, December 6"
+CMTE	committee	House Foreign Affairs	HOUSE FOREIGN AFFAIRS	the committee as drawn in the column head (the roster table's name)	S3 the study's committee_rosters.tsv	committee=House Foreign Affairs
+L_METHODS_JFC	quotation	Gifts through committees owned by members include campaign committees, member-owned joint fundraisers and leadership PACs.	Gifts through committees owned by members include campaign committees, member-owned joint fundraisers and leadership PACs.	the sentence of the study's METHODS.md on the committees counted, quoted in LIMITS.md	S7 the study's METHODS.md	Gifts through committees owned by members include campaign committees, member-owned joint fundraisers and leadership PACs.
+L_TP_PURSUE	quotation	the tech and AI investigations lawmakers say they will pursue	the tech and AI investigations lawmakers say they will pursue	Tech Policy Press's words on what it tracks, quoted in LIMITS.md	"P4 Tech Policy Press, ""Anticipating the Next Congress's Tech Investigations Agenda"""	A running tracker of the tech and AI investigations lawmakers say they will pursue when Democrats take control of Congress on Jan. 3, 2027.
+L_METHODS_DATES	quotation	Receipts dated in the employee extract span 2022-10-30 to 2026-10-29.	Receipts dated in the employee extract span 2022-10-30 to 2026-10-29.	METHODS.md on the days of the employees' receipts, quoted in LIMITS.md	S7 the study's METHODS.md	Receipts dated in the employee extract span 2022-10-30 to 2026-10-29.

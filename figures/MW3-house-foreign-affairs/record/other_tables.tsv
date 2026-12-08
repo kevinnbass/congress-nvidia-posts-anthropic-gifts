@@ -1,0 +1,12 @@
+id	file	key_column	key	column	value	printed	what
+MAST.ma1	data/committees/MA1-all-committees/members.tsv	bioguide	M001199	anthropic_employee_all	57000.00	$57,000.00	Brian Mast: Anthropic's employees, the study's main count, in the repository's table of every member
+MEEKS.ma1	data/committees/MA1-all-committees/members.tsv	bioguide	M001137	anthropic_employee_all	53000.00	$53,000.00	Gregory Meeks: Anthropic's employees, the study's main count, in the repository's table of every member
+MAST.seat_title	data/committees/MA1-all-committees/seats.tsv	committee_code,bioguide_if_the_page_gives_it	FA00,M001199	title_as_printed	Chair	gives Brian J. Mast the title Chair	the title the Clerk's page prints for Brian Mast
+MEEKS.seat_title	data/committees/MA1-all-committees/seats.tsv	committee_code,bioguide_if_the_page_gives_it	FA00,M001137	title_as_printed		prints no title for Gregory W. Meeks	the title the Clerk's page prints for Gregory Meeks (none)
+MAST.seat_read	data/committees/MA1-all-committees/seats.tsv	committee_code,bioguide_if_the_page_gives_it	FA00,M001199	read_utc	2026-12-08T02:21:29Z	2026-12-08T02:21:29Z	the time the Clerk's page of the committee was read
+DEL.R000600.name	data/committees/MA1-all-committees/seats.tsv	committee_code,bioguide_if_the_page_gives_it	FA00,R000600	member_name_as_printed	Aumua Amata Coleman Radewagen	Aumua Amata Coleman Radewagen	a delegate's name as the Clerk's page prints it
+DEL.R000600.state	data/committees/MA1-all-committees/seats.tsv	committee_code,bioguide_if_the_page_gives_it	FA00,R000600	state	AS	(AS, American Samoa)	a delegate's state
+DEL.M001219.name	data/committees/MA1-all-committees/seats.tsv	committee_code,bioguide_if_the_page_gives_it	FA00,M001219	member_name_as_printed	James C. Moylan	James C. Moylan	a delegate's name as the Clerk's page prints it
+DEL.M001219.state	data/committees/MA1-all-committees/seats.tsv	committee_code,bioguide_if_the_page_gives_it	FA00,M001219	state	GU	(GU, Guam)	a delegate's state
+MAST.pac	data/money/member_totals.tsv	bioguide	M001199	anthropic_pac	2500.00	$2,500.00	Mast: Anthropic's PAC, in the study's money table
+MEEKS.pac	data/money/member_totals.tsv	bioguide	M001137	anthropic_pac	2500.00	$2,500.00	Meeks: Anthropic's PAC, in the study's money table

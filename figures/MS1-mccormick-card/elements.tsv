@@ -1,0 +1,21 @@
+element_id	kind	text	rests_on	also_rests_on
+h1	headline	"David McCormick on Nov. 14: ""When Jensen Huang and the Secretary of Commerce come before the committee next week, I will want to know: Were any laws broken?"" People who list Anthropic as their employer gave him $91,000."	MCC.name; X1.day; X1.words; MCC.amount	
+h2	headline	Lutnick faces his committee on Dec. 17.	EV.day	
+c1	label	THE POST		
+c2	label	WHAT HE POSTED		
+c3	label	FROM ANTHROPIC EMPLOYEES		
+b1	date	NOV.	X1.mon	
+b2	date	14	X1.dd	
+b3	name	David McCormick on X	MCC.name	
+b4	committee	Senate Banking	CMTE	
+b5	label	member		
+r1t	name	David McCormick	MCC.name	
+r1b	label	POSTED		
+r1q	quotation	"""When Jensen Huang and the Secretary of Commerce come before the committee next week, I will want to know: Were any laws broken?"""	X1.words	
+r1n	amount	$91,000	MCC.amount	
+r1u	label	from Anthropic employees		
+r2t	label	Lutnick faces his committee		
+r2n	date	DEC. 17	EV.caps	
+r2u	committee	Senate Banking	EV.committee	
+foot1	foot	A record of money beside a record of posts shows an association, not a reason. Posts read by AI models; not checked by a person.	Q_CAUTION; T_READERS; T_NOTICE	
+foot2	sources line	Sources: the study's public tables, github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts (federal campaign filings; members' posts on X) · The Daily Beast	Q_REPO	

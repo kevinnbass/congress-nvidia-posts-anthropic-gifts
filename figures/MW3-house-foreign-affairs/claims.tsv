@@ -1,0 +1,30 @@
+n	sentence	rests_on
+1	17 of the 51 House Foreign Affairs Committee members in the study got $404,500 from Anthropic employees in filings on file as of Nov. 26.	COM.n_with; COM.n_study; COM.sum; T_FILED; CMTE
+2	The chairman today, Brian Mast, got $57,000.	MAST.name; MAST.title_word; MAST.amount
+3	The man who takes the gavel in January, Gregory Meeks, got $53,000.	MEEKS.name; MEEKS.amount; Q_ABC_INCOMING
+4	The House changes hands on Jan. 3, 2027.	EV.day; Q_TP
+5	Democrats take control.	Q_TP.short
+6	A new majority.	Q_TP
+7	A new chairman on the House Foreign Affairs Committee.	Q_ABC_INCOMING
+8	That is the black panel on the left of the card.	b1; b2; b3; b4; b5
+9	The federal campaign filings, member by member, for every member in the study.	COM.n_study; COM.sum
+10	Brian Mast, Republican.	MAST.name; MAST.party
+11	Second row of the card.	r2t
+12	People who list Anthropic as their employer gave him $57,000.	MAST.amount
+13	That is the outgoing chairman.	MAST.title_word; Q_TP
+14	Gregory Meeks, Democrat.	MEEKS.name; MEEKS.party
+15	Third row.	r3t
+16	On ABC's "This Week" on Dec. 6, George Stephanopoulos introduced him as "the incoming chair of the House Foreign Affairs Committee."	P_ABC.show; P_ABC.day; Q_ABC_INCOMING
+17	Anthropic employees gave Meeks $53,000.	MEEKS.name; MEEKS.amount
+18	Different party.	MAST.party; MEEKS.party
+19	Both have gifts from Anthropic's employees on file.	MAST.amount; MEEKS.amount
+20	The first and fourth rows of the card show the whole committee.	r1t; r1n; r4t; r4n; COM.n_study
+21	17 of the 51 House Foreign Affairs Committee members in the study got money from Anthropic employees, in filings on file as of Nov. 26: $404,500 in all.	COM.n_with; COM.n_study; COM.sum; T_FILED; CMTE
+22	The outgoing chairman got Anthropic employee money.	MAST.title_word; MAST.amount; Q_TP
+23	The incoming one got Anthropic employee money too.	Q_ABC_INCOMING; MEEKS.amount
+24	Tech Policy Press is tracking what Democrats plan once they take control.	Q_TP; L_TP_PURSUE
+25	The party changes.	Q_TP
+26	Either way, the man in the chair has Anthropic employee money on file.	MAST.title_word; MAST.amount; Q_ABC_INCOMING; MEEKS.amount
+27	So the gavel passes from one Anthropic employee recipient to another.	MAST.amount; MEEKS.amount; Q_ABC_INCOMING
+28	The code and data are public: github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts	Q_REPO
+29	The row NO GAP, on this committee: 9 of the 17 with Anthropic employee money (52.9%) and 15 of the 34 without (44.1%) posted criticism of Nvidia or Huang, 8.8 points apart; odds ratio 1.43; Fisher's exact test, two-sided, on the 51 members in the study: p = 0.569.	r5n; r5u; r5a; COM.crit_with; COM.n_with; COM.share_with; COM.crit_without; COM.n_without; COM.share_without; COM.gap_points; COM.odds_ratio; COM.fisher_p; COM.n_study

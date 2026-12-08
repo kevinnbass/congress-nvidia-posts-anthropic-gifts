@@ -1,0 +1,4 @@
+n	sentence	rests_on
+1	Raja Krishnamoorthi on Nov. 19: "Jensen Huang should have known better. His conduct was reckless".	RK.name; X1.day; X1.words
+2	People who list Anthropic as their employer gave him $37,035.	RK.amount
+3	Huang faces his committee, House Intelligence, behind closed doors on Dec. 10.	EV.committee; EV.closed; EV.day; EV.witness; CMTE

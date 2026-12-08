@@ -1,0 +1,38 @@
+element_id	slot	kind	template	also_rests_on
+h1	head_black	headline	[[COM.n_with]] of the [[COM.n_study]] House Foreign Affairs Committee members in the study got [[COM.sum]] from Anthropic employees in filings on file as of [[T_FILED]]. The [[MAST.title_word]] today, [[MAST.name]], got [[MAST.amount]].	
+h2	head_red	headline	The man who takes the gavel in January, [[MEEKS.name]], got [[MEEKS.amount]].	
+c1	heads.0	label	THE MOMENT	
+c2	heads.1	committee	[[CMTE]]	
+c3	heads.2	label	FROM ANTHROPIC EMPLOYEES	
+b1	block.mon	date	[[EV.mon]]	
+b2	block.yr	date	[[EV.dd]]	
+b3	block.what	label	The House changes hands	
+b4	block.rel	label	Tech Policy Press:	
+b5	block.rel2	quotation	[[Q_TP.short]]	
+r1t	row1.title	label	Members with Anthropic employee money	
+r1n	row1.num	count	[[COM.n_with]] of [[COM.n_study]]	
+r1s	row1.size	style	big	
+r1u	row1.unit	label	members in the study	
+r2t	row2.title	name	[[MAST.title_head]] today: [[MAST.name]]	
+r2n	row2.num	amount	[[MAST.amount]]	
+r2s	row2.size	style	big	
+r2u	row2.unit	label	from Anthropic employees	
+r3t	row3.title	name	[[MEEKS.title_next]] from January: [[MEEKS.name]]	
+r3b	row3.by	label	ABC, [[P_ABC.caps]]	
+r3q	row3.said	quotation	[[Q_ABC_INCOMING]]	
+r3n	row3.num	amount	[[MEEKS.amount]]	
+r3s	row3.size	style	big	
+r3u	row3.unit	label	from Anthropic employees	
+r4t	row4.title	count	All [[COM.n_study]] members together	
+r4n	row4.num	amount	[[COM.sum]]	
+r4s	row4.size	style	mid	
+r4u	row4.unit	label	from Anthropic employees	
+r5t	row5.title	label	Who posted criticism of Nvidia or Huang	
+r5a	row5.gray	count	[[COM.crit_with]] of the [[COM.n_with]] with Anthropic employee money; [[COM.crit_without]] of the [[COM.n_without]] without	
+r5n	row5.num	label	NO GAP	
+r5s	row5.size	style	mid	
+r5g	row5.ghost	style	yes	
+r5u	row5.unit	label	on this committee	
+foot1	foot.0	foot	[[Q_CAUTION]] [[T_READERS]]; [[T_NOTICE]]	
+foot2	foot.1	sources line	Sources: the study's public tables, [[Q_REPO]] (federal campaign filings on file as of [[T_FILED]]; members' posts on X) · ABC News · Tech Policy Press	
+css	css	style		

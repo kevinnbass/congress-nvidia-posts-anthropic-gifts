@@ -1,0 +1,50 @@
+element	kind	text	record_id
+kicker	title, second line	Each committee beside its chamber: Senate Banking 71% against the Senate's 62%; House Foreign Affairs 33% against the House's 35%.	T_KICKER
+kicker_fig_banking	number in title second line	71%	KPCT_banking
+kicker_fig_senate	number in title second line	62%	KPCT_senate
+kicker_fig_hfa	number in title second line	33%	KPCT_hfa
+kicker_fig_house	number in title second line	35%	KPCT_house
+title	title	People who list Anthropic as their employer have given to 212 of the 533 members of Congress: 62 of 100 senators and 150 of 433 House members, in filings on file as of Nov. 26.	T_TITLE
+legend_1	legend	All of Congress or a whole chamber (dashed: the chamber's share)	T_LEGEND_1
+legend_2	legend	A committee's members	T_LEGEND_2
+col_share	column head	Share with a gift of any amount	T_COL_SHARE
+col_k10	column head	Members with $10,000 or more	T_COL_K10
+col_dollars	column head	Dollars to its members	T_COL_DOLLARS
+name_all	row name	All 533 members of Congress	T_NAME_all
+label_all	bar label	212 of 533 (39.8%)	T_LABEL_all
+k10_all	column value	140	K10_all
+dollars_all	column value	$7,147,847.98	USD_all
+ghead_senate	group head	The Senate	T_GHEAD_SENATE
+name_senate	row name	All senators	T_NAME_senate
+label_senate	bar label	62 of 100 (62.0%)	T_LABEL_senate
+k10_senate	column value	46	K10_senate
+dollars_senate	column value	$3,480,792.00	USD_senate
+note_banking	comparison note	above the Senate's share	T_NOTE_banking
+name_banking	row name	Senate Banking	NAME_banking
+label_banking	bar label	17 of 24 (70.8%)	T_LABEL_banking
+k10_banking	column value	13	K10_banking
+dollars_banking	column value	$1,100,940.00	USD_banking
+ghead_house	group head	The House	T_GHEAD_HOUSE
+name_house	row name	All House members	T_NAME_house
+label_house	bar label	150 of 433 (34.6%)	T_LABEL_house
+k10_house	column value	94	K10_house
+dollars_house	column value	$3,667,055.98	USD_house
+note_intel	comparison note	above the House's share	T_NOTE_intel
+name_intel	row name	House Intelligence	NAME_intel
+label_intel	bar label	12 of 26 (46.2%)	T_LABEL_intel
+k10_intel	column value	7	K10_intel
+dollars_intel	column value	$261,892.14	USD_intel
+note_hfa	comparison note	below the House's share	T_NOTE_hfa
+name_hfa	row name	House Foreign Affairs	NAME_hfa
+label_hfa	bar label	17 of 51 (33.3%)	T_LABEL_hfa
+k10_hfa	column value	9	K10_hfa
+dollars_hfa	column value	$404,500.00	USD_hfa
+note_ccp	comparison note	above the House's share	T_NOTE_ccp
+name_ccp	row name	House Select Committee on the CCP	NAME_ccp
+label_ccp	bar label	13 of 24 (54.2%)	T_LABEL_ccp
+k10_ccp	column value	8	K10_ccp
+dollars_ccp	column value	$329,956.93	USD_ccp
+foot_why	foot	A record of gifts shows who received them, not why.	T_FOOT_WHY
+foot_count	foot	"Gifts by people who list Anthropic as their employer in federal campaign filings (""Anthropic employees""), in filings on file as of Nov. 26; gift lines dated Oct. 30, 2022 to Oct. 29, 2026; any amount counts. The company's PAC and lobbyists are not included. Members: the 533 serving on Nov. 26, 2026 (100 senators, 433 House members); delegates are outside the study. Since Nov. 26 Kevin Hern has moved from the House to the Senate, to the Oklahoma seat Alan Armstrong held (Hern is counted here in the House, Armstrong in the Senate), and Jimmy Gomez of House Intelligence has resigned (Dec. 3)."	T_FOOT_COUNT
+foot_overlap	foot	Dollars are to each line's members, never added across committees: members sit on several (4 are on both House Intelligence and Foreign Affairs, 3 on Intelligence and the CCP committee, 3 on Foreign Affairs and the CCP committee).	T_FOOT_OVERLAP
+foot_source	foot	Sources: the study's public tables, github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts (federal campaign filings on file as of Nov. 26; committee rosters: Senate Banking and the China committee from the committees' own rosters, House Intelligence and House Foreign Affairs from the congress-legislators file). Made by scripts and AI models; not checked by a person.	T_FOOT_SOURCE

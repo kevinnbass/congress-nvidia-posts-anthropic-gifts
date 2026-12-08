@@ -1,0 +1,4 @@
+n	sentence	rests_on
+1	David McCormick on Nov. 14: "When Jensen Huang and the Secretary of Commerce come before the committee next week, I will want to know: Were any laws broken?"	MCC.name; X1.day; X1.words
+2	People who list Anthropic as their employer gave him $91,000.	MCC.amount
+3	Lutnick faces his committee on Dec. 17.	EV.day; EV.committee

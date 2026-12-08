@@ -1,0 +1,27 @@
+element_id	kind	text	rests_on	also_rests_on
+h1	headline	"Ro Khanna on Nov. 24: ""Jensen Huang has become a symbol of elite impunity."" Since the start of 2025, Anthropic employees gave him $52,300 and Nvidia employees $22,926."	KHA.name; X1.day; X1.words; T_SINCE; KHA.amount; KHN.amount	
+h2	headline	"On Dec. 6, ABC's Stephanopoulos said he ""has actually said that Secretary Lutnick should be impeached""."	P_ABC.day; Q_ABC_KHANNA	
+c1	label	THE POST		
+c2	label	WHAT HE POSTED		
+c3	label	GIFTS SINCE JAN. 1, 2025	T_SINCE.caps	
+b1	date	NOV.	X1.mon	
+b2	date	24	X1.dd	
+b3	name	Ro Khanna on X	KHA.name	
+b4	committee	Select Committee	CMTE.a	
+b5	committee	on China	CMTE.b	
+r1t	name	Ro Khanna	KHA.name	
+r1b	label	POSTED		
+r1q	quotation	"""Jensen Huang has become a symbol of elite impunity."""	X1.words	
+r1n	amount	$52,300	KHA.amount	
+r1u	label	from Anthropic employees		
+r2t	name	Also to Ro Khanna	KHN.name	
+r2a	label	On the same count		
+r2n	amount	$22,926	KHN.amount	
+r2u	label	from Nvidia employees		
+r3t	label	ABC's Stephanopoulos, Dec. 6	P_ABC.day	
+r3b	label	ABC SAID		
+r3q	quotation	"""has actually said that Secretary Lutnick should be impeached"""	Q_ABC_KHANNA	
+r3n	date	DEC. 6	P_ABC.caps	
+r3u	label	ABC This Week		
+foot1	foot	A record of money beside a record of posts shows an association, not a reason. Posts read by AI models; not checked by a person.	Q_CAUTION; T_READERS; T_NOTICE	
+foot2	sources line	Sources: the study's public tables, github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts (federal campaign filings, the study's matched count of both companies' employees; members' posts on X) · ABC News	Q_REPO	

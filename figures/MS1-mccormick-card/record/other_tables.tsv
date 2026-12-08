@@ -1,0 +1,10 @@
+id	file	key_column	key	column	value	printed	what
+MCC.ma1	data/committees/MA1-all-committees/members.tsv	bioguide	M001243	anthropic_employee_all	91000.00	$91,000.00	David McCormick: Anthropic's employees, the study's main count, in the repository's table of every member
+MCC.ms5.anthropic_usd	figures/MS5-senate-banking/record/fig_24_senators_anthropic_beside_owners.tsv	senator	David McCormick	anthropic_usd	93000.00	$93,000.00	Anthropic's employees and PAC together, as the Senate Banking entry draws it
+MCC.ms5.anthropic_employees_usd	figures/MS5-senate-banking/record/fig_24_senators_anthropic_beside_owners.tsv	senator	David McCormick	anthropic_employees_usd	91000.00	$91,000.00	Anthropic's employees, in the Senate Banking entry
+MCC.ms5.anthropic_pac_usd	figures/MS5-senate-banking/record/fig_24_senators_anthropic_beside_owners.tsv	senator	David McCormick	anthropic_pac_usd	2000.00	$2,000.00	Anthropic's PAC, in the Senate Banking entry
+MCC.ms5.filings_through	figures/MS5-senate-banking/record/fig_24_senators_anthropic_beside_owners.tsv	senator	David McCormick	filings_through	2026-11-23	Nov. 23, 2026	the filings the Senate Banking entry counts run through this day
+MCC.lobbyist	data/money/member_totals.tsv	bioguide	M001243	anthropic_lobbyist	7500.00	$7,500.00	David McCormick: lobbyists named on Anthropic's filings, in the study's money table
+MCC.anthropic_employee_since_2026	data/money/member_totals.tsv	bioguide	M001243	anthropic_employee_since_2026	91000.00	$91,000.00	David McCormick: anthropic_employee_since_2026, a column the card does not compare
+MCC.anthropic_employee_replay_since_2026	data/money/member_totals.tsv	bioguide	M001243	anthropic_employee_replay_since_2026	91000.00	$91,000.00	David McCormick: anthropic_employee_replay_since_2026, a column the card does not compare
+EV.events	data/figures/events.tsv	label	Senate Banking hearing with Jensen Huang	date	2026-12-03	Dec. 3, 2026	the study's table of events: the day of the Senate Banking hearing with Jensen Huang

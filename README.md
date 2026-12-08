@@ -188,6 +188,11 @@ Each folder under `figures/` holds one figure as built, the table of every strin
 | On each of 6 committees of Congress, the members together received more than $1 million from Anthropic's employees | [figures/MA1-all-committees/](figures/MA1-all-committees/) |
 | 21 of the 24 Senate Banking members received more from the employees and PACs of Anthropic's owners than from Anthropic itself | [figures/MS5-senate-banking/](figures/MS5-senate-banking/) |
 | 14 of the 25 members of the committee that questions Nvidia's chief executive behind closed doors have money from Anthropic's side | [figures/MW2-house-intelligence/](figures/MW2-house-intelligence/) |
+| People who list Anthropic as their employer have given to 212 of the 533 members of Congress: 62 of 100 senators and 150 of 433 House members, in filings on file as of Nov. 26. | [figures/MO1-gifts-overview/](figures/MO1-gifts-overview/) |
+| David McCormick on Nov. 14: "When Jensen Huang and the Secretary of Commerce come before the committee next week, I will want to know: Were any laws broken?" People who list Anthropic as their employer gave him $91,000. | [figures/MS1-mccormick-card/](figures/MS1-mccormick-card/) |
+| Raja Krishnamoorthi on Nov. 19: "Jensen Huang should have known better. His conduct was reckless". People who list Anthropic as their employer gave him $37,035. | [figures/MS2-krishnamoorthi-card/](figures/MS2-krishnamoorthi-card/) |
+| Ro Khanna on Nov. 24: "Jensen Huang has become a symbol of elite impunity." Since the start of 2025, Anthropic employees gave him $52,300 and Nvidia employees $22,926. | [figures/MS3-khanna-card/](figures/MS3-khanna-card/) |
+| 17 of the 51 House Foreign Affairs Committee members in the study got $404,500 from Anthropic employees in filings on file as of Nov. 26. The chairman today, Brian Mast, got $57,000. | [figures/MW3-house-foreign-affairs/](figures/MW3-house-foreign-affairs/) |
 
 ## Reproduce
 

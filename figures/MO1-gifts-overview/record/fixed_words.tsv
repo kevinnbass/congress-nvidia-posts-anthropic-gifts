@@ -1,0 +1,20 @@
+id	text	source
+W_TITLE	People who list Anthropic as their employer have given to {ANY_all} of the {N_all} members of Congress: {ANY_senate} of {N_senate} senators and {ANY_house} of {N_house} House members, in filings on file as of {MONEY_DATE}.	fixed wording of this figure; the counts fill it
+W_KICKER	Each committee beside its chamber: Senate Banking {KPCT_banking} against the Senate's {KPCT_senate}; House Foreign Affairs {KPCT_hfa} against the House's {KPCT_house}.	fixed wording of this figure; the four shares, rounded half up to whole percent, fill it
+W_LEGEND_1	All of Congress or a whole chamber (dashed: the chamber's share)	fixed wording of this figure
+W_LEGEND_2	A committee's members	fixed wording of this figure
+W_COL_SHARE	Share with a gift of any amount	fixed wording of this figure
+W_COL_K10	Members with ${K10_CUT} or more	fixed wording of this figure; the cut fills it
+W_COL_DOLLARS	Dollars to its members	fixed wording of this figure
+W_GHEAD_SENATE	The Senate	fixed wording of this figure
+W_GHEAD_HOUSE	The House	fixed wording of this figure
+W_NAME_ALL	All {N_all} members of Congress	fixed wording of this figure; the count fills it
+W_NAME_SENATE	All senators	fixed wording of this figure
+W_NAME_HOUSE	All House members	fixed wording of this figure
+W_LABEL	{ANY} of {N} ({SHARE})	fixed form of each bar label; the row's counts fill it
+W_NOTE_SENATE	{REL} the Senate's share	fixed wording of this figure; the comparison fills it
+W_NOTE_HOUSE	{REL} the House's share	fixed wording of this figure; the comparison fills it
+W_FOOT_WHY	A record of gifts shows who received them, not why.	fixed wording of this figure
+W_FOOT_COUNT	Gifts by people who list Anthropic as their employer in federal campaign filings ("Anthropic employees"), in filings on file as of {MONEY_DATE}; gift lines dated {GIFT_FROM} to {GIFT_TO}; any amount counts. The company's PAC and lobbyists are not included. Members: the {N_all} serving on {COHORT_DATE} ({N_senate} senators, {N_house} House members); delegates are outside the study. Since {MONEY_DATE} {NM_HERN} has moved from the House to the Senate, to the Oklahoma seat {NM_ARMSTRONG} held (Hern is counted here in the House, Armstrong in the Senate), and {NM_GOMEZ} of House Intelligence has resigned ({GOMEZ_DAY}).	fixed wording of this figure; the dates, counts and names fill it
+W_FOOT_OVERLAP	Dollars are to each line's members, never added across committees: members sit on several ({OV_intel_hfa} are on both House Intelligence and Foreign Affairs, {OV_intel_ccp} on Intelligence and the CCP committee, {OV_hfa_ccp} on Foreign Affairs and the CCP committee).	fixed wording of this figure; the three counts fill it
+W_FOOT_SOURCE	Sources: the study's public tables, github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts (federal campaign filings on file as of Nov. 26; committee rosters: Senate Banking and the China committee from the committees' own rosters, House Intelligence and House Foreign Affairs from the congress-legislators file). Made by scripts and AI models; not checked by a person.	fixed wording of this figure

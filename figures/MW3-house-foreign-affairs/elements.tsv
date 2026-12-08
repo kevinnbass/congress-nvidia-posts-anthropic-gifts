@@ -1,0 +1,31 @@
+element_id	kind	text	rests_on	also_rests_on
+h1	headline	17 of the 51 House Foreign Affairs Committee members in the study got $404,500 from Anthropic employees in filings on file as of Nov. 26. The chairman today, Brian Mast, got $57,000.	COM.n_with; COM.n_study; COM.sum; T_FILED; MAST.title_word; MAST.name; MAST.amount	
+h2	headline	The man who takes the gavel in January, Gregory Meeks, got $53,000.	MEEKS.name; MEEKS.amount	
+c1	label	THE MOMENT		
+c2	committee	HOUSE FOREIGN AFFAIRS	CMTE	
+c3	label	FROM ANTHROPIC EMPLOYEES		
+b1	date	JAN.	EV.mon	
+b2	date	3	EV.dd	
+b3	label	The House changes hands		
+b4	label	Tech Policy Press:		
+b5	quotation	Democrats take control	Q_TP.short	
+r1t	label	Members with Anthropic employee money		
+r1n	count	17 of 51	COM.n_with; COM.n_study	
+r1u	label	members in the study		
+r2t	name	Chairman today: Brian Mast	MAST.title_head; MAST.name	
+r2n	amount	$57,000	MAST.amount	
+r2u	label	from Anthropic employees		
+r3t	name	Chairman from January: Gregory Meeks	MEEKS.title_next; MEEKS.name	
+r3b	label	ABC, DEC. 6	P_ABC.caps	
+r3q	quotation	"""the incoming chair of the House Foreign Affairs Committee"""	Q_ABC_INCOMING	
+r3n	amount	$53,000	MEEKS.amount	
+r3u	label	from Anthropic employees		
+r4t	count	All 51 members together	COM.n_study	
+r4n	amount	$404,500	COM.sum	
+r4u	label	from Anthropic employees		
+r5t	label	Who posted criticism of Nvidia or Huang		
+r5a	count	9 of the 17 with Anthropic employee money; 15 of the 34 without	COM.crit_with; COM.n_with; COM.crit_without; COM.n_without	
+r5n	label	NO GAP		
+r5u	label	on this committee		
+foot1	foot	A record of money beside a record of posts shows an association, not a reason. Posts read by AI models; not checked by a person.	Q_CAUTION; T_READERS; T_NOTICE	
+foot2	sources line	Sources: the study's public tables, github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts (federal campaign filings on file as of Nov. 26; members' posts on X) · ABC News · Tech Policy Press	Q_REPO; T_FILED	

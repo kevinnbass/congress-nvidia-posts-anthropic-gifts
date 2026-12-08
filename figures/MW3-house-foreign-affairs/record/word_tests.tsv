@@ -1,0 +1,7 @@
+where	word	test	arguments
+element:r4t	all	sum_all	
+claim:9	every	sum_all	
+claim:20	first	element_slot	r1t row1.title r4t row4.title
+claim:21	all	sum_all	
+limits:- A gift here is a campaign contribution	every	column_is	anthropic_employee_all
+limits:- `differences_from_the_study.tsv` (writ	largest	largest_difference	M001238

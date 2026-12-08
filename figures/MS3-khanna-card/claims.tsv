@@ -1,0 +1,4 @@
+n	sentence	rests_on
+1	Ro Khanna on Nov. 24: "Jensen Huang has become a symbol of elite impunity."	KHA.name; X1.day; X1.words
+2	Since the start of 2025, Anthropic employees gave him $52,300 and Nvidia employees $22,926.	T_SINCE; KHA.amount; KHN.amount
+3	On Dec. 6, ABC's Stephanopoulos said he "has actually said that Secretary Lutnick should be impeached".	P_ABC.day; Q_ABC_KHANNA; KHA.name
