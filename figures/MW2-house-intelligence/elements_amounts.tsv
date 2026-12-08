@@ -1,0 +1,253 @@
+element_id	kind	text	source	side	seat	member	party	state	title	E	E_usd	P	P_usd	L	L_usd	table_row
+mast	kicker	House Intelligence · Huang hearing, Dec. 10	T_MAST													
+mast_pg	page	2 / 2	page of the set													
+ph_kicker	kicker	The money	A_PH_KICKER													
+headline	headline	Each member's money from Anthropic's side, channel by channel	A_HEADLINE													
+sub	subtitle	The same 25 members in the same seats. E: people who list Anthropic as their employer in federal campaign filings. P: Anthropic's PAC. L: lobbyists named on Anthropic's lobbying filings. Roster: the Clerk of the House, Dec. 7. Money: filings on file as of Nov. 26.	A_SUB <- N_VOTING; Q_ROSTER_SOURCE; Q_MONEY_DATE													
+side_maj	label	Majority · 15 Republicans	T_SIDE_MAJ													
+maj01.o	seat	1 · R-AR	table line 2 seat_on_clerk_page, party, state	majority	1	"Eric A. ""Rick"" Crawford"	R	AR	Chairman	filled	45500.00	filled	1000.00	filled	3500.00	2
+maj01.gv	name	"Eric A. ""Rick"""	table line 2 member (before the last space)	majority	1	"Eric A. ""Rick"" Crawford"	R	AR	Chairman	filled	45500.00	filled	1000.00	filled	3500.00	2
+maj01.nm	name	Crawford	table line 2 member (last word)	majority	1	"Eric A. ""Rick"" Crawford"	R	AR	Chairman	filled	45500.00	filled	1000.00	filled	3500.00	2
+maj01.tt	title	Chairman	table line 2 title	majority	1	"Eric A. ""Rick"" Crawford"	R	AR	Chairman	filled	45500.00	filled	1000.00	filled	3500.00	2
+maj01.E	badge	E	table line 2 E (filled); E_employees_usd 45500.00	majority	1	"Eric A. ""Rick"" Crawford"	R	AR	Chairman	filled	45500.00	filled	1000.00	filled	3500.00	2
+maj01.E$	amount	$45,500	table line 2 E_employees_usd	majority	1	"Eric A. ""Rick"" Crawford"	R	AR	Chairman	filled	45500.00	filled	1000.00	filled	3500.00	2
+maj01.P	badge	P	table line 2 P (filled); P_anthropac_usd 1000.00	majority	1	"Eric A. ""Rick"" Crawford"	R	AR	Chairman	filled	45500.00	filled	1000.00	filled	3500.00	2
+maj01.P$	amount	$1,000	table line 2 P_anthropac_usd	majority	1	"Eric A. ""Rick"" Crawford"	R	AR	Chairman	filled	45500.00	filled	1000.00	filled	3500.00	2
+maj01.L	badge	L	table line 2 L (filled); L_lobbyists_usd 3500.00	majority	1	"Eric A. ""Rick"" Crawford"	R	AR	Chairman	filled	45500.00	filled	1000.00	filled	3500.00	2
+maj01.L$	amount	$3,500	table line 2 L_lobbyists_usd	majority	1	"Eric A. ""Rick"" Crawford"	R	AR	Chairman	filled	45500.00	filled	1000.00	filled	3500.00	2
+maj02.o	seat	2 · R-NY	table line 3 seat_on_clerk_page, party, state	majority	2	Elise M. Stefanik	R	NY		empty	0.00	empty	0.00	empty	0.00	3
+maj02.gv	name	Elise M.	table line 3 member (before the last space)	majority	2	Elise M. Stefanik	R	NY		empty	0.00	empty	0.00	empty	0.00	3
+maj02.nm	name	Stefanik	table line 3 member (last word)	majority	2	Elise M. Stefanik	R	NY		empty	0.00	empty	0.00	empty	0.00	3
+maj02.E	badge	E	table line 3 E (empty); E_employees_usd 0.00	majority	2	Elise M. Stefanik	R	NY		empty	0.00	empty	0.00	empty	0.00	3
+maj02.E$	amount	$0	table line 3 E_employees_usd	majority	2	Elise M. Stefanik	R	NY		empty	0.00	empty	0.00	empty	0.00	3
+maj02.P	badge	P	table line 3 P (empty); P_anthropac_usd 0.00	majority	2	Elise M. Stefanik	R	NY		empty	0.00	empty	0.00	empty	0.00	3
+maj02.P$	amount	$0	table line 3 P_anthropac_usd	majority	2	Elise M. Stefanik	R	NY		empty	0.00	empty	0.00	empty	0.00	3
+maj02.L	badge	L	table line 3 L (empty); L_lobbyists_usd 0.00	majority	2	Elise M. Stefanik	R	NY		empty	0.00	empty	0.00	empty	0.00	3
+maj02.L$	amount	$0	table line 3 L_lobbyists_usd	majority	2	Elise M. Stefanik	R	NY		empty	0.00	empty	0.00	empty	0.00	3
+maj03.o	seat	3 · R-MS	table line 4 seat_on_clerk_page, party, state	majority	3	Trent Kelly	R	MS		empty	0.00	empty	0.00	empty	0.00	4
+maj03.gv	name	Trent	table line 4 member (before the last space)	majority	3	Trent Kelly	R	MS		empty	0.00	empty	0.00	empty	0.00	4
+maj03.nm	name	Kelly	table line 4 member (last word)	majority	3	Trent Kelly	R	MS		empty	0.00	empty	0.00	empty	0.00	4
+maj03.E	badge	E	table line 4 E (empty); E_employees_usd 0.00	majority	3	Trent Kelly	R	MS		empty	0.00	empty	0.00	empty	0.00	4
+maj03.E$	amount	$0	table line 4 E_employees_usd	majority	3	Trent Kelly	R	MS		empty	0.00	empty	0.00	empty	0.00	4
+maj03.P	badge	P	table line 4 P (empty); P_anthropac_usd 0.00	majority	3	Trent Kelly	R	MS		empty	0.00	empty	0.00	empty	0.00	4
+maj03.P$	amount	$0	table line 4 P_anthropac_usd	majority	3	Trent Kelly	R	MS		empty	0.00	empty	0.00	empty	0.00	4
+maj03.L	badge	L	table line 4 L (empty); L_lobbyists_usd 0.00	majority	3	Trent Kelly	R	MS		empty	0.00	empty	0.00	empty	0.00	4
+maj03.L$	amount	$0	table line 4 L_lobbyists_usd	majority	3	Trent Kelly	R	MS		empty	0.00	empty	0.00	empty	0.00	4
+maj04.o	seat	4 · R-IL	table line 5 seat_on_clerk_page, party, state	majority	4	Darin LaHood	R	IL		filled	30500.00	filled	1500.00	filled	9500.00	5
+maj04.gv	name	Darin	table line 5 member (before the last space)	majority	4	Darin LaHood	R	IL		filled	30500.00	filled	1500.00	filled	9500.00	5
+maj04.nm	name	LaHood	table line 5 member (last word)	majority	4	Darin LaHood	R	IL		filled	30500.00	filled	1500.00	filled	9500.00	5
+maj04.E	badge	E	table line 5 E (filled); E_employees_usd 30500.00	majority	4	Darin LaHood	R	IL		filled	30500.00	filled	1500.00	filled	9500.00	5
+maj04.E$	amount	$30,500	table line 5 E_employees_usd	majority	4	Darin LaHood	R	IL		filled	30500.00	filled	1500.00	filled	9500.00	5
+maj04.P	badge	P	table line 5 P (filled); P_anthropac_usd 1500.00	majority	4	Darin LaHood	R	IL		filled	30500.00	filled	1500.00	filled	9500.00	5
+maj04.P$	amount	$1,500	table line 5 P_anthropac_usd	majority	4	Darin LaHood	R	IL		filled	30500.00	filled	1500.00	filled	9500.00	5
+maj04.L	badge	L	table line 5 L (filled); L_lobbyists_usd 9500.00	majority	4	Darin LaHood	R	IL		filled	30500.00	filled	1500.00	filled	9500.00	5
+maj04.L$	amount	$9,500	table line 5 L_lobbyists_usd	majority	4	Darin LaHood	R	IL		filled	30500.00	filled	1500.00	filled	9500.00	5
+maj05.o	seat	5 · R-PA	table line 6 seat_on_clerk_page, party, state	majority	5	Brian K. Fitzpatrick	R	PA		filled	3500.00	empty	0.00	empty	0.00	6
+maj05.gv	name	Brian K.	table line 6 member (before the last space)	majority	5	Brian K. Fitzpatrick	R	PA		filled	3500.00	empty	0.00	empty	0.00	6
+maj05.nm	name	Fitzpatrick	table line 6 member (last word)	majority	5	Brian K. Fitzpatrick	R	PA		filled	3500.00	empty	0.00	empty	0.00	6
+maj05.E	badge	E	table line 6 E (filled); E_employees_usd 3500.00	majority	5	Brian K. Fitzpatrick	R	PA		filled	3500.00	empty	0.00	empty	0.00	6
+maj05.E$	amount	$3,500	table line 6 E_employees_usd	majority	5	Brian K. Fitzpatrick	R	PA		filled	3500.00	empty	0.00	empty	0.00	6
+maj05.P	badge	P	table line 6 P (empty); P_anthropac_usd 0.00	majority	5	Brian K. Fitzpatrick	R	PA		filled	3500.00	empty	0.00	empty	0.00	6
+maj05.P$	amount	$0	table line 6 P_anthropac_usd	majority	5	Brian K. Fitzpatrick	R	PA		filled	3500.00	empty	0.00	empty	0.00	6
+maj05.L	badge	L	table line 6 L (empty); L_lobbyists_usd 0.00	majority	5	Brian K. Fitzpatrick	R	PA		filled	3500.00	empty	0.00	empty	0.00	6
+maj05.L$	amount	$0	table line 6 L_lobbyists_usd	majority	5	Brian K. Fitzpatrick	R	PA		filled	3500.00	empty	0.00	empty	0.00	6
+maj06.o	seat	6 · R-GA	table line 7 seat_on_clerk_page, party, state	majority	6	Austin Scott	R	GA		empty	0.00	empty	0.00	empty	0.00	7
+maj06.gv	name	Austin	table line 7 member (before the last space)	majority	6	Austin Scott	R	GA		empty	0.00	empty	0.00	empty	0.00	7
+maj06.nm	name	Scott	table line 7 member (last word)	majority	6	Austin Scott	R	GA		empty	0.00	empty	0.00	empty	0.00	7
+maj06.E	badge	E	table line 7 E (empty); E_employees_usd 0.00	majority	6	Austin Scott	R	GA		empty	0.00	empty	0.00	empty	0.00	7
+maj06.E$	amount	$0	table line 7 E_employees_usd	majority	6	Austin Scott	R	GA		empty	0.00	empty	0.00	empty	0.00	7
+maj06.P	badge	P	table line 7 P (empty); P_anthropac_usd 0.00	majority	6	Austin Scott	R	GA		empty	0.00	empty	0.00	empty	0.00	7
+maj06.P$	amount	$0	table line 7 P_anthropac_usd	majority	6	Austin Scott	R	GA		empty	0.00	empty	0.00	empty	0.00	7
+maj06.L	badge	L	table line 7 L (empty); L_lobbyists_usd 0.00	majority	6	Austin Scott	R	GA		empty	0.00	empty	0.00	empty	0.00	7
+maj06.L$	amount	$0	table line 7 L_lobbyists_usd	majority	6	Austin Scott	R	GA		empty	0.00	empty	0.00	empty	0.00	7
+maj07.o	seat	7 · R-AR	table line 8 seat_on_clerk_page, party, state	majority	7	J. French Hill	R	AR		filled	34000.00	filled	1500.00	filled	11000.00	8
+maj07.gv	name	J. French	table line 8 member (before the last space)	majority	7	J. French Hill	R	AR		filled	34000.00	filled	1500.00	filled	11000.00	8
+maj07.nm	name	Hill	table line 8 member (last word)	majority	7	J. French Hill	R	AR		filled	34000.00	filled	1500.00	filled	11000.00	8
+maj07.E	badge	E	table line 8 E (filled); E_employees_usd 34000.00	majority	7	J. French Hill	R	AR		filled	34000.00	filled	1500.00	filled	11000.00	8
+maj07.E$	amount	$34,000	table line 8 E_employees_usd	majority	7	J. French Hill	R	AR		filled	34000.00	filled	1500.00	filled	11000.00	8
+maj07.P	badge	P	table line 8 P (filled); P_anthropac_usd 1500.00	majority	7	J. French Hill	R	AR		filled	34000.00	filled	1500.00	filled	11000.00	8
+maj07.P$	amount	$1,500	table line 8 P_anthropac_usd	majority	7	J. French Hill	R	AR		filled	34000.00	filled	1500.00	filled	11000.00	8
+maj07.L	badge	L	table line 8 L (filled); L_lobbyists_usd 11000.00	majority	7	J. French Hill	R	AR		filled	34000.00	filled	1500.00	filled	11000.00	8
+maj07.L$	amount	$11,000	table line 8 L_lobbyists_usd	majority	7	J. French Hill	R	AR		filled	34000.00	filled	1500.00	filled	11000.00	8
+maj08.o	seat	8 · R-TX	table line 9 seat_on_clerk_page, party, state	majority	8	Dan Crenshaw	R	TX		filled	3500.00	empty	0.00	filled	500.00	9
+maj08.gv	name	Dan	table line 9 member (before the last space)	majority	8	Dan Crenshaw	R	TX		filled	3500.00	empty	0.00	filled	500.00	9
+maj08.nm	name	Crenshaw	table line 9 member (last word)	majority	8	Dan Crenshaw	R	TX		filled	3500.00	empty	0.00	filled	500.00	9
+maj08.E	badge	E	table line 9 E (filled); E_employees_usd 3500.00	majority	8	Dan Crenshaw	R	TX		filled	3500.00	empty	0.00	filled	500.00	9
+maj08.E$	amount	$3,500	table line 9 E_employees_usd	majority	8	Dan Crenshaw	R	TX		filled	3500.00	empty	0.00	filled	500.00	9
+maj08.P	badge	P	table line 9 P (empty); P_anthropac_usd 0.00	majority	8	Dan Crenshaw	R	TX		filled	3500.00	empty	0.00	filled	500.00	9
+maj08.P$	amount	$0	table line 9 P_anthropac_usd	majority	8	Dan Crenshaw	R	TX		filled	3500.00	empty	0.00	filled	500.00	9
+maj08.L	badge	L	table line 9 L (filled); L_lobbyists_usd 500.00	majority	8	Dan Crenshaw	R	TX		filled	3500.00	empty	0.00	filled	500.00	9
+maj08.L$	amount	$500	table line 9 L_lobbyists_usd	majority	8	Dan Crenshaw	R	TX		filled	3500.00	empty	0.00	filled	500.00	9
+maj09.o	seat	9 · R-PA	table line 10 seat_on_clerk_page, party, state	majority	9	Scott Perry	R	PA		filled	5357.14	empty	0.00	empty	0.00	10
+maj09.gv	name	Scott	table line 10 member (before the last space)	majority	9	Scott Perry	R	PA		filled	5357.14	empty	0.00	empty	0.00	10
+maj09.nm	name	Perry	table line 10 member (last word)	majority	9	Scott Perry	R	PA		filled	5357.14	empty	0.00	empty	0.00	10
+maj09.E	badge	E	table line 10 E (filled); E_employees_usd 5357.14	majority	9	Scott Perry	R	PA		filled	5357.14	empty	0.00	empty	0.00	10
+maj09.E$	amount	$5,357.14	table line 10 E_employees_usd	majority	9	Scott Perry	R	PA		filled	5357.14	empty	0.00	empty	0.00	10
+maj09.P	badge	P	table line 10 P (empty); P_anthropac_usd 0.00	majority	9	Scott Perry	R	PA		filled	5357.14	empty	0.00	empty	0.00	10
+maj09.P$	amount	$0	table line 10 P_anthropac_usd	majority	9	Scott Perry	R	PA		filled	5357.14	empty	0.00	empty	0.00	10
+maj09.L	badge	L	table line 10 L (empty); L_lobbyists_usd 0.00	majority	9	Scott Perry	R	PA		filled	5357.14	empty	0.00	empty	0.00	10
+maj09.L$	amount	$0	table line 10 L_lobbyists_usd	majority	9	Scott Perry	R	PA		filled	5357.14	empty	0.00	empty	0.00	10
+maj10.o	seat	10 · R-TX	table line 11 seat_on_clerk_page, party, state	majority	10	Ronny Jackson	R	TX		empty	0.00	empty	0.00	empty	0.00	11
+maj10.gv	name	Ronny	table line 11 member (before the last space)	majority	10	Ronny Jackson	R	TX		empty	0.00	empty	0.00	empty	0.00	11
+maj10.nm	name	Jackson	table line 11 member (last word)	majority	10	Ronny Jackson	R	TX		empty	0.00	empty	0.00	empty	0.00	11
+maj10.E	badge	E	table line 11 E (empty); E_employees_usd 0.00	majority	10	Ronny Jackson	R	TX		empty	0.00	empty	0.00	empty	0.00	11
+maj10.E$	amount	$0	table line 11 E_employees_usd	majority	10	Ronny Jackson	R	TX		empty	0.00	empty	0.00	empty	0.00	11
+maj10.P	badge	P	table line 11 P (empty); P_anthropac_usd 0.00	majority	10	Ronny Jackson	R	TX		empty	0.00	empty	0.00	empty	0.00	11
+maj10.P$	amount	$0	table line 11 P_anthropac_usd	majority	10	Ronny Jackson	R	TX		empty	0.00	empty	0.00	empty	0.00	11
+maj10.L	badge	L	table line 11 L (empty); L_lobbyists_usd 0.00	majority	10	Ronny Jackson	R	TX		empty	0.00	empty	0.00	empty	0.00	11
+maj10.L$	amount	$0	table line 11 L_lobbyists_usd	majority	10	Ronny Jackson	R	TX		empty	0.00	empty	0.00	empty	0.00	11
+maj11.o	seat	11 · R-MO	table line 12 seat_on_clerk_page, party, state	majority	11	Ann Wagner	R	MO		empty	0.00	empty	0.00	empty	0.00	12
+maj11.gv	name	Ann	table line 12 member (before the last space)	majority	11	Ann Wagner	R	MO		empty	0.00	empty	0.00	empty	0.00	12
+maj11.nm	name	Wagner	table line 12 member (last word)	majority	11	Ann Wagner	R	MO		empty	0.00	empty	0.00	empty	0.00	12
+maj11.E	badge	E	table line 12 E (empty); E_employees_usd 0.00	majority	11	Ann Wagner	R	MO		empty	0.00	empty	0.00	empty	0.00	12
+maj11.E$	amount	$0	table line 12 E_employees_usd	majority	11	Ann Wagner	R	MO		empty	0.00	empty	0.00	empty	0.00	12
+maj11.P	badge	P	table line 12 P (empty); P_anthropac_usd 0.00	majority	11	Ann Wagner	R	MO		empty	0.00	empty	0.00	empty	0.00	12
+maj11.P$	amount	$0	table line 12 P_anthropac_usd	majority	11	Ann Wagner	R	MO		empty	0.00	empty	0.00	empty	0.00	12
+maj11.L	badge	L	table line 12 L (empty); L_lobbyists_usd 0.00	majority	11	Ann Wagner	R	MO		empty	0.00	empty	0.00	empty	0.00	12
+maj11.L$	amount	$0	table line 12 L_lobbyists_usd	majority	11	Ann Wagner	R	MO		empty	0.00	empty	0.00	empty	0.00	12
+maj12.o	seat	12 · R-VA	table line 13 seat_on_clerk_page, party, state	majority	12	Ben Cline	R	VA		filled	37500.00	empty	0.00	empty	0.00	13
+maj12.gv	name	Ben	table line 13 member (before the last space)	majority	12	Ben Cline	R	VA		filled	37500.00	empty	0.00	empty	0.00	13
+maj12.nm	name	Cline	table line 13 member (last word)	majority	12	Ben Cline	R	VA		filled	37500.00	empty	0.00	empty	0.00	13
+maj12.E	badge	E	table line 13 E (filled); E_employees_usd 37500.00	majority	12	Ben Cline	R	VA		filled	37500.00	empty	0.00	empty	0.00	13
+maj12.E$	amount	$37,500	table line 13 E_employees_usd	majority	12	Ben Cline	R	VA		filled	37500.00	empty	0.00	empty	0.00	13
+maj12.P	badge	P	table line 13 P (empty); P_anthropac_usd 0.00	majority	12	Ben Cline	R	VA		filled	37500.00	empty	0.00	empty	0.00	13
+maj12.P$	amount	$0	table line 13 P_anthropac_usd	majority	12	Ben Cline	R	VA		filled	37500.00	empty	0.00	empty	0.00	13
+maj12.L	badge	L	table line 13 L (empty); L_lobbyists_usd 0.00	majority	12	Ben Cline	R	VA		filled	37500.00	empty	0.00	empty	0.00	13
+maj12.L$	amount	$0	table line 13 L_lobbyists_usd	majority	12	Ben Cline	R	VA		filled	37500.00	empty	0.00	empty	0.00	13
+maj13.o	seat	13 · R-FL	table line 14 seat_on_clerk_page, party, state	majority	13	W. Gregory Steube	R	FL		filled	3500.00	empty	0.00	empty	0.00	14
+maj13.gv	name	W. Gregory	table line 14 member (before the last space)	majority	13	W. Gregory Steube	R	FL		filled	3500.00	empty	0.00	empty	0.00	14
+maj13.nm	name	Steube	table line 14 member (last word)	majority	13	W. Gregory Steube	R	FL		filled	3500.00	empty	0.00	empty	0.00	14
+maj13.E	badge	E	table line 14 E (filled); E_employees_usd 3500.00	majority	13	W. Gregory Steube	R	FL		filled	3500.00	empty	0.00	empty	0.00	14
+maj13.E$	amount	$3,500	table line 14 E_employees_usd	majority	13	W. Gregory Steube	R	FL		filled	3500.00	empty	0.00	empty	0.00	14
+maj13.P	badge	P	table line 14 P (empty); P_anthropac_usd 0.00	majority	13	W. Gregory Steube	R	FL		filled	3500.00	empty	0.00	empty	0.00	14
+maj13.P$	amount	$0	table line 14 P_anthropac_usd	majority	13	W. Gregory Steube	R	FL		filled	3500.00	empty	0.00	empty	0.00	14
+maj13.L	badge	L	table line 14 L (empty); L_lobbyists_usd 0.00	majority	13	W. Gregory Steube	R	FL		filled	3500.00	empty	0.00	empty	0.00	14
+maj13.L$	amount	$0	table line 14 L_lobbyists_usd	majority	13	W. Gregory Steube	R	FL		filled	3500.00	empty	0.00	empty	0.00	14
+maj14.o	seat	14 · R-NY	table line 15 seat_on_clerk_page, party, state	majority	14	Claudia Tenney	R	NY		empty	0.00	empty	0.00	filled	500.00	15
+maj14.gv	name	Claudia	table line 15 member (before the last space)	majority	14	Claudia Tenney	R	NY		empty	0.00	empty	0.00	filled	500.00	15
+maj14.nm	name	Tenney	table line 15 member (last word)	majority	14	Claudia Tenney	R	NY		empty	0.00	empty	0.00	filled	500.00	15
+maj14.E	badge	E	table line 15 E (empty); E_employees_usd 0.00	majority	14	Claudia Tenney	R	NY		empty	0.00	empty	0.00	filled	500.00	15
+maj14.E$	amount	$0	table line 15 E_employees_usd	majority	14	Claudia Tenney	R	NY		empty	0.00	empty	0.00	filled	500.00	15
+maj14.P	badge	P	table line 15 P (empty); P_anthropac_usd 0.00	majority	14	Claudia Tenney	R	NY		empty	0.00	empty	0.00	filled	500.00	15
+maj14.P$	amount	$0	table line 15 P_anthropac_usd	majority	14	Claudia Tenney	R	NY		empty	0.00	empty	0.00	filled	500.00	15
+maj14.L	badge	L	table line 15 L (filled); L_lobbyists_usd 500.00	majority	14	Claudia Tenney	R	NY		empty	0.00	empty	0.00	filled	500.00	15
+maj14.L$	amount	$500	table line 15 L_lobbyists_usd	majority	14	Claudia Tenney	R	NY		empty	0.00	empty	0.00	filled	500.00	15
+maj15.o	seat	15 · R-TX	table line 16 seat_on_clerk_page, party, state	majority	15	Pat Fallon	R	TX		filled	8500.00	empty	0.00	filled	4500.00	16
+maj15.gv	name	Pat	table line 16 member (before the last space)	majority	15	Pat Fallon	R	TX		filled	8500.00	empty	0.00	filled	4500.00	16
+maj15.nm	name	Fallon	table line 16 member (last word)	majority	15	Pat Fallon	R	TX		filled	8500.00	empty	0.00	filled	4500.00	16
+maj15.E	badge	E	table line 16 E (filled); E_employees_usd 8500.00	majority	15	Pat Fallon	R	TX		filled	8500.00	empty	0.00	filled	4500.00	16
+maj15.E$	amount	$8,500	table line 16 E_employees_usd	majority	15	Pat Fallon	R	TX		filled	8500.00	empty	0.00	filled	4500.00	16
+maj15.P	badge	P	table line 16 P (empty); P_anthropac_usd 0.00	majority	15	Pat Fallon	R	TX		filled	8500.00	empty	0.00	filled	4500.00	16
+maj15.P$	amount	$0	table line 16 P_anthropac_usd	majority	15	Pat Fallon	R	TX		filled	8500.00	empty	0.00	filled	4500.00	16
+maj15.L	badge	L	table line 16 L (filled); L_lobbyists_usd 4500.00	majority	15	Pat Fallon	R	TX		filled	8500.00	empty	0.00	filled	4500.00	16
+maj15.L$	amount	$4,500	table line 16 L_lobbyists_usd	majority	15	Pat Fallon	R	TX		filled	8500.00	empty	0.00	filled	4500.00	16
+side_min	label	Minority · 10 Democrats, the delegate and the vacancy	T_SIDE_MIN													
+min01.o	seat	1 · D-CT	table line 17 seat_on_clerk_page, party, state	minority	1	James A. Himes	D	CT	Ranking Member	filled	29000.00	filled	2000.00	empty	0.00	17
+min01.gv	name	James A.	table line 17 member (before the last space)	minority	1	James A. Himes	D	CT	Ranking Member	filled	29000.00	filled	2000.00	empty	0.00	17
+min01.nm	name	Himes	table line 17 member (last word)	minority	1	James A. Himes	D	CT	Ranking Member	filled	29000.00	filled	2000.00	empty	0.00	17
+min01.tt	title	Ranking Member	table line 17 title	minority	1	James A. Himes	D	CT	Ranking Member	filled	29000.00	filled	2000.00	empty	0.00	17
+min01.E	badge	E	table line 17 E (filled); E_employees_usd 29000.00	minority	1	James A. Himes	D	CT	Ranking Member	filled	29000.00	filled	2000.00	empty	0.00	17
+min01.E$	amount	$29,000	table line 17 E_employees_usd	minority	1	James A. Himes	D	CT	Ranking Member	filled	29000.00	filled	2000.00	empty	0.00	17
+min01.P	badge	P	table line 17 P (filled); P_anthropac_usd 2000.00	minority	1	James A. Himes	D	CT	Ranking Member	filled	29000.00	filled	2000.00	empty	0.00	17
+min01.P$	amount	$2,000	table line 17 P_anthropac_usd	minority	1	James A. Himes	D	CT	Ranking Member	filled	29000.00	filled	2000.00	empty	0.00	17
+min01.L	badge	L	table line 17 L (empty); L_lobbyists_usd 0.00	minority	1	James A. Himes	D	CT	Ranking Member	filled	29000.00	filled	2000.00	empty	0.00	17
+min01.L$	amount	$0	table line 17 L_lobbyists_usd	minority	1	James A. Himes	D	CT	Ranking Member	filled	29000.00	filled	2000.00	empty	0.00	17
+min02.o	seat	2 · D-IN	table line 18 seat_on_clerk_page, party, state	minority	2	André Carson	D	IN		empty	0.00	empty	0.00	empty	0.00	18
+min02.gv	name	André	table line 18 member (before the last space)	minority	2	André Carson	D	IN		empty	0.00	empty	0.00	empty	0.00	18
+min02.nm	name	Carson	table line 18 member (last word)	minority	2	André Carson	D	IN		empty	0.00	empty	0.00	empty	0.00	18
+min02.E	badge	E	table line 18 E (empty); E_employees_usd 0.00	minority	2	André Carson	D	IN		empty	0.00	empty	0.00	empty	0.00	18
+min02.E$	amount	$0	table line 18 E_employees_usd	minority	2	André Carson	D	IN		empty	0.00	empty	0.00	empty	0.00	18
+min02.P	badge	P	table line 18 P (empty); P_anthropac_usd 0.00	minority	2	André Carson	D	IN		empty	0.00	empty	0.00	empty	0.00	18
+min02.P$	amount	$0	table line 18 P_anthropac_usd	minority	2	André Carson	D	IN		empty	0.00	empty	0.00	empty	0.00	18
+min02.L	badge	L	table line 18 L (empty); L_lobbyists_usd 0.00	minority	2	André Carson	D	IN		empty	0.00	empty	0.00	empty	0.00	18
+min02.L$	amount	$0	table line 18 L_lobbyists_usd	minority	2	André Carson	D	IN		empty	0.00	empty	0.00	empty	0.00	18
+min03.o	seat	3 · D-TX	table line 19 seat_on_clerk_page, party, state	minority	3	Joaquin Castro	D	TX		empty	0.00	empty	0.00	empty	0.00	19
+min03.gv	name	Joaquin	table line 19 member (before the last space)	minority	3	Joaquin Castro	D	TX		empty	0.00	empty	0.00	empty	0.00	19
+min03.nm	name	Castro	table line 19 member (last word)	minority	3	Joaquin Castro	D	TX		empty	0.00	empty	0.00	empty	0.00	19
+min03.E	badge	E	table line 19 E (empty); E_employees_usd 0.00	minority	3	Joaquin Castro	D	TX		empty	0.00	empty	0.00	empty	0.00	19
+min03.E$	amount	$0	table line 19 E_employees_usd	minority	3	Joaquin Castro	D	TX		empty	0.00	empty	0.00	empty	0.00	19
+min03.P	badge	P	table line 19 P (empty); P_anthropac_usd 0.00	minority	3	Joaquin Castro	D	TX		empty	0.00	empty	0.00	empty	0.00	19
+min03.P$	amount	$0	table line 19 P_anthropac_usd	minority	3	Joaquin Castro	D	TX		empty	0.00	empty	0.00	empty	0.00	19
+min03.L	badge	L	table line 19 L (empty); L_lobbyists_usd 0.00	minority	3	Joaquin Castro	D	TX		empty	0.00	empty	0.00	empty	0.00	19
+min03.L$	amount	$0	table line 19 L_lobbyists_usd	minority	3	Joaquin Castro	D	TX		empty	0.00	empty	0.00	empty	0.00	19
+min04.o	seat	4 · D-IL	table line 20 seat_on_clerk_page, party, state	minority	4	Raja Krishnamoorthi	D	IL		filled	37035.00	empty	0.00	filled	500.00	20
+min04.gv	name	Raja	table line 20 member (before the last space)	minority	4	Raja Krishnamoorthi	D	IL		filled	37035.00	empty	0.00	filled	500.00	20
+min04.nm	name	Krishnamoorthi	table line 20 member (last word)	minority	4	Raja Krishnamoorthi	D	IL		filled	37035.00	empty	0.00	filled	500.00	20
+min04.E	badge	E	table line 20 E (filled); E_employees_usd 37035.00	minority	4	Raja Krishnamoorthi	D	IL		filled	37035.00	empty	0.00	filled	500.00	20
+min04.E$	amount	$37,035	table line 20 E_employees_usd	minority	4	Raja Krishnamoorthi	D	IL		filled	37035.00	empty	0.00	filled	500.00	20
+min04.P	badge	P	table line 20 P (empty); P_anthropac_usd 0.00	minority	4	Raja Krishnamoorthi	D	IL		filled	37035.00	empty	0.00	filled	500.00	20
+min04.P$	amount	$0	table line 20 P_anthropac_usd	minority	4	Raja Krishnamoorthi	D	IL		filled	37035.00	empty	0.00	filled	500.00	20
+min04.L	badge	L	table line 20 L (filled); L_lobbyists_usd 500.00	minority	4	Raja Krishnamoorthi	D	IL		filled	37035.00	empty	0.00	filled	500.00	20
+min04.L$	amount	$500	table line 20 L_lobbyists_usd	minority	4	Raja Krishnamoorthi	D	IL		filled	37035.00	empty	0.00	filled	500.00	20
+min05.o	seat	5 · D-CO	table line 21 seat_on_clerk_page, party, state	minority	5	Jason Crow	D	CO		empty	0.00	empty	0.00	empty	0.00	21
+min05.gv	name	Jason	table line 21 member (before the last space)	minority	5	Jason Crow	D	CO		empty	0.00	empty	0.00	empty	0.00	21
+min05.nm	name	Crow	table line 21 member (last word)	minority	5	Jason Crow	D	CO		empty	0.00	empty	0.00	empty	0.00	21
+min05.E	badge	E	table line 21 E (empty); E_employees_usd 0.00	minority	5	Jason Crow	D	CO		empty	0.00	empty	0.00	empty	0.00	21
+min05.E$	amount	$0	table line 21 E_employees_usd	minority	5	Jason Crow	D	CO		empty	0.00	empty	0.00	empty	0.00	21
+min05.P	badge	P	table line 21 P (empty); P_anthropac_usd 0.00	minority	5	Jason Crow	D	CO		empty	0.00	empty	0.00	empty	0.00	21
+min05.P$	amount	$0	table line 21 P_anthropac_usd	minority	5	Jason Crow	D	CO		empty	0.00	empty	0.00	empty	0.00	21
+min05.L	badge	L	table line 21 L (empty); L_lobbyists_usd 0.00	minority	5	Jason Crow	D	CO		empty	0.00	empty	0.00	empty	0.00	21
+min05.L$	amount	$0	table line 21 L_lobbyists_usd	minority	5	Jason Crow	D	CO		empty	0.00	empty	0.00	empty	0.00	21
+min06.o	seat	6 · D-CA	table line 22 seat_on_clerk_page, party, state	minority	6	Ami Bera	D	CA		empty	0.00	filled	1500.00	filled	1000.00	22
+min06.gv	name	Ami	table line 22 member (before the last space)	minority	6	Ami Bera	D	CA		empty	0.00	filled	1500.00	filled	1000.00	22
+min06.nm	name	Bera	table line 22 member (last word)	minority	6	Ami Bera	D	CA		empty	0.00	filled	1500.00	filled	1000.00	22
+min06.E	badge	E	table line 22 E (empty); E_employees_usd 0.00	minority	6	Ami Bera	D	CA		empty	0.00	filled	1500.00	filled	1000.00	22
+min06.E$	amount	$0	table line 22 E_employees_usd	minority	6	Ami Bera	D	CA		empty	0.00	filled	1500.00	filled	1000.00	22
+min06.P	badge	P	table line 22 P (filled); P_anthropac_usd 1500.00	minority	6	Ami Bera	D	CA		empty	0.00	filled	1500.00	filled	1000.00	22
+min06.P$	amount	$1,500	table line 22 P_anthropac_usd	minority	6	Ami Bera	D	CA		empty	0.00	filled	1500.00	filled	1000.00	22
+min06.L	badge	L	table line 22 L (filled); L_lobbyists_usd 1000.00	minority	6	Ami Bera	D	CA		empty	0.00	filled	1500.00	filled	1000.00	22
+min06.L$	amount	$1,000	table line 22 L_lobbyists_usd	minority	6	Ami Bera	D	CA		empty	0.00	filled	1500.00	filled	1000.00	22
+min07.o	seat	7 · D-VI	table line 23 seat_on_clerk_page, party, state	minority	7	Stacey E. Plaskett	D	VI								23
+min07.gv	name	Stacey E.	table line 23 member (before the last space)	minority	7	Stacey E. Plaskett	D	VI								23
+min07.nm	name	Plaskett	table line 23 member (last word)	minority	7	Stacey E. Plaskett	D	VI								23
+min07.tag	label	Delegate · outside the study	T_DELEGATE_TAG (table line 23 in_study)	minority	7	Stacey E. Plaskett	D	VI								23
+min08.o	seat	8 · D-NJ	table line 24 seat_on_clerk_page, party, state	minority	8	Josh Gottheimer	D	NJ		filled	24000.00	empty	0.00	empty	0.00	24
+min08.gv	name	Josh	table line 24 member (before the last space)	minority	8	Josh Gottheimer	D	NJ		filled	24000.00	empty	0.00	empty	0.00	24
+min08.nm	name	Gottheimer	table line 24 member (last word)	minority	8	Josh Gottheimer	D	NJ		filled	24000.00	empty	0.00	empty	0.00	24
+min08.E	badge	E	table line 24 E (filled); E_employees_usd 24000.00	minority	8	Josh Gottheimer	D	NJ		filled	24000.00	empty	0.00	empty	0.00	24
+min08.E$	amount	$24,000	table line 24 E_employees_usd	minority	8	Josh Gottheimer	D	NJ		filled	24000.00	empty	0.00	empty	0.00	24
+min08.P	badge	P	table line 24 P (empty); P_anthropac_usd 0.00	minority	8	Josh Gottheimer	D	NJ		filled	24000.00	empty	0.00	empty	0.00	24
+min08.P$	amount	$0	table line 24 P_anthropac_usd	minority	8	Josh Gottheimer	D	NJ		filled	24000.00	empty	0.00	empty	0.00	24
+min08.L	badge	L	table line 24 L (empty); L_lobbyists_usd 0.00	minority	8	Josh Gottheimer	D	NJ		filled	24000.00	empty	0.00	empty	0.00	24
+min08.L$	amount	$0	table line 24 L_lobbyists_usd	minority	8	Josh Gottheimer	D	NJ		filled	24000.00	empty	0.00	empty	0.00	24
+min09.o	seat	9 · D-PA	table line 25 seat_on_clerk_page, party, state	minority	9	Chrissy Houlahan	D	PA		empty	0.00	empty	0.00	empty	0.00	25
+min09.gv	name	Chrissy	table line 25 member (before the last space)	minority	9	Chrissy Houlahan	D	PA		empty	0.00	empty	0.00	empty	0.00	25
+min09.nm	name	Houlahan	table line 25 member (last word)	minority	9	Chrissy Houlahan	D	PA		empty	0.00	empty	0.00	empty	0.00	25
+min09.E	badge	E	table line 25 E (empty); E_employees_usd 0.00	minority	9	Chrissy Houlahan	D	PA		empty	0.00	empty	0.00	empty	0.00	25
+min09.E$	amount	$0	table line 25 E_employees_usd	minority	9	Chrissy Houlahan	D	PA		empty	0.00	empty	0.00	empty	0.00	25
+min09.P	badge	P	table line 25 P (empty); P_anthropac_usd 0.00	minority	9	Chrissy Houlahan	D	PA		empty	0.00	empty	0.00	empty	0.00	25
+min09.P$	amount	$0	table line 25 P_anthropac_usd	minority	9	Chrissy Houlahan	D	PA		empty	0.00	empty	0.00	empty	0.00	25
+min09.L	badge	L	table line 25 L (empty); L_lobbyists_usd 0.00	minority	9	Chrissy Houlahan	D	PA		empty	0.00	empty	0.00	empty	0.00	25
+min09.L$	amount	$0	table line 25 L_lobbyists_usd	minority	9	Chrissy Houlahan	D	PA		empty	0.00	empty	0.00	empty	0.00	25
+min10.o	seat	10 · D-IL	table line 26 seat_on_clerk_page, party, state	minority	10	Mike Quigley	D	IL		empty	0.00	empty	0.00	empty	0.00	26
+min10.gv	name	Mike	table line 26 member (before the last space)	minority	10	Mike Quigley	D	IL		empty	0.00	empty	0.00	empty	0.00	26
+min10.nm	name	Quigley	table line 26 member (last word)	minority	10	Mike Quigley	D	IL		empty	0.00	empty	0.00	empty	0.00	26
+min10.E	badge	E	table line 26 E (empty); E_employees_usd 0.00	minority	10	Mike Quigley	D	IL		empty	0.00	empty	0.00	empty	0.00	26
+min10.E$	amount	$0	table line 26 E_employees_usd	minority	10	Mike Quigley	D	IL		empty	0.00	empty	0.00	empty	0.00	26
+min10.P	badge	P	table line 26 P (empty); P_anthropac_usd 0.00	minority	10	Mike Quigley	D	IL		empty	0.00	empty	0.00	empty	0.00	26
+min10.P$	amount	$0	table line 26 P_anthropac_usd	minority	10	Mike Quigley	D	IL		empty	0.00	empty	0.00	empty	0.00	26
+min10.L	badge	L	table line 26 L (empty); L_lobbyists_usd 0.00	minority	10	Mike Quigley	D	IL		empty	0.00	empty	0.00	empty	0.00	26
+min10.L$	amount	$0	table line 26 L_lobbyists_usd	minority	10	Mike Quigley	D	IL		empty	0.00	empty	0.00	empty	0.00	26
+min11.o	seat	11 · D-TN	table line 27 seat_on_clerk_page, party, state	minority	11	Steve Cohen	D	TN		empty	0.00	empty	0.00	empty	0.00	27
+min11.gv	name	Steve	table line 27 member (before the last space)	minority	11	Steve Cohen	D	TN		empty	0.00	empty	0.00	empty	0.00	27
+min11.nm	name	Cohen	table line 27 member (last word)	minority	11	Steve Cohen	D	TN		empty	0.00	empty	0.00	empty	0.00	27
+min11.E	badge	E	table line 27 E (empty); E_employees_usd 0.00	minority	11	Steve Cohen	D	TN		empty	0.00	empty	0.00	empty	0.00	27
+min11.E$	amount	$0	table line 27 E_employees_usd	minority	11	Steve Cohen	D	TN		empty	0.00	empty	0.00	empty	0.00	27
+min11.P	badge	P	table line 27 P (empty); P_anthropac_usd 0.00	minority	11	Steve Cohen	D	TN		empty	0.00	empty	0.00	empty	0.00	27
+min11.P$	amount	$0	table line 27 P_anthropac_usd	minority	11	Steve Cohen	D	TN		empty	0.00	empty	0.00	empty	0.00	27
+min11.L	badge	L	table line 27 L (empty); L_lobbyists_usd 0.00	minority	11	Steve Cohen	D	TN		empty	0.00	empty	0.00	empty	0.00	27
+min11.L$	amount	$0	table line 27 L_lobbyists_usd	minority	11	Steve Cohen	D	TN		empty	0.00	empty	0.00	empty	0.00	27
+min12.o	seat	12	table line 28 seat_on_clerk_page	minority	12	Vacancy (Jimmy Gomez resigned from the House on Dec. 3, 2026, by the Clerk's page)										28
+min12.nm	label	Vacancy	T_VACANCY_NAME	minority	12	Vacancy (Jimmy Gomez resigned from the House on Dec. 3, 2026, by the Clerk's page)										28
+min12.vx	text	Jimmy Gomez resigned from the House on Dec. 3, 2026	VACANCY (table line 28 member)	minority	12	Vacancy (Jimmy Gomez resigned from the House on Dec. 3, 2026, by the Clerk's page)										28
+tri.E.v	number	$261,892.14	E_SUM													
+tri.E.d	label	from people who list Anthropic as their employer	Q_TRI_E													
+tri.E.to	count	to 12 of the 25	T_TRI_TO <- E_N; N_VOTING													
+tri.P.v	number	$7,500	P_SUM													
+tri.P.d	label	from Anthropic's PAC	Q_TRI_P													
+tri.P.to	count	to 5 of the 25	T_TRI_TO <- P_N; N_VOTING													
+tri.L.v	number	$31,000	L_SUM													
+tri.L.d	label	from lobbyists named on its filings	Q_TRI_L													
+tri.L.to	count	to 8 of the 25	T_TRI_TO <- L_N; N_VOTING													
+fair	foot	A person's gift is that person's own money; employer as filed. A record shows dates and amounts, not a motive.	Q_FAIR													
+sources	sources	Sources: the Clerk of the House's committee roster, Dec. 7, 2026; House calendar, event 119632; FEC reports of members' committees and Anthropic's PAC; lobbyists' LD-203 reports; filings on file as of Nov. 26, 2026: github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts. Built Dec. 8, 2026; counted by script, not checked by a person.	T_FOOT_SOURCES <- Q_ROSTER_DAY; Q_MONEY_DATE; Q_REPO; T_BUILT; Q_STUDY_DRAFT													

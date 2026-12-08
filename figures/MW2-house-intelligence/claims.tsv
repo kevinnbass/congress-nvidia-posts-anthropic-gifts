@@ -1,0 +1,9 @@
+n	sentence	rests_on
+1	14 of the 25 members of House Intelligence, the committee that hears Jensen Huang behind closed doors on Dec. 10, have money on file from people who list Anthropic as their employer, its PAC or lobbyists named on its filings (filings on file as of Nov. 26).	N_ANY; N_VOTING; Q_EVENT_WHEN; Q_EVENT_WITNESS; Q_EVENT_TITLE; Q_LEG_E; Q_LEG_P; Q_LEG_L; Q_MONEY_DATE
+2	On Thursday, Jensen Huang goes before the House Intelligence Committee. Behind closed doors.	Q_EVENT_WHEN; Q_EVENT_WITNESS; Q_EVENT_TITLE
+3	Here is what the filings on file as of Nov. 26 show. 14 of the 25 members have money on file from at least one of the three.	Q_MONEY_DATE; N_ANY; N_VOTING; figure:headline
+4	Look at the chairman's seat, top left. Rick Crawford. All three badges filled.	figure:maj01.tt; figure:maj01.gv; figure:maj01.nm; figure:maj01.E; figure:maj01.P; figure:maj01.L
+5	From people who list Anthropic as their employer alone, he received $45,500. The most of any of the 25.	figure_amounts:maj01.E$; figure_amounts:maj01.nm; Q_LEG_E; N_VOTING
+6	Jim Himes, the top Democrat. Anthropic employees gave him $29,000, and Anthropic's PAC gave him $2,000.	figure:min01.gv; figure:min01.nm; figure:min01.tt; figure_amounts:min01.E$; figure_amounts:min01.P$
+7	Two more members have all three badges filled: Darin LaHood and French Hill.	figure:maj04.nm; figure:maj04.E; figure:maj04.P; figure:maj04.L; figure:maj07.gv; figure:maj07.nm; figure:maj07.E; figure:maj07.P; figure:maj07.L
+8	Now add up only the employees' gifts. $261,892.14, to 12 of the 25 members.	E_SUM; E_N; N_VOTING; figure:tri.E.v; figure:tri.E.to
