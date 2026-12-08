@@ -1,0 +1,1 @@
+{"answer": {"api_version": "1.0", "pagination": {"count": 0, "is_count_exact": true, "last_indexes": null, "pages": 0, "per_page": 100}, "results": []}, "asked": "https://api.open.fec.gov/v1/schedules/schedule_a/?committee_id=C00809343&contributor_employer=anthropic&per_page=100&sort=contribution_receipt_date&two_year_transaction_period=2022", "asked_utc": "2026-12-08T11:09:56Z"}

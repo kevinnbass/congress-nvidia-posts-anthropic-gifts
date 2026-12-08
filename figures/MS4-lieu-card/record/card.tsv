@@ -1,0 +1,25 @@
+element_id	slot	kind	template	also_rests_on
+h1	head_black	headline	[[LIEU.name]] on [[X1.day]]: "[[X1.words]]"	
+h2	head_red	headline	People who list Anthropic as their employer gave him [[LIEU.amount]], more than anyone else on the [[CMTE]] Committee.	LIEU.most
+c1	heads.0	label	THE POST	
+c2	heads.1	label	WHAT HE POSTED	
+c3	heads.2	label	FROM ANTHROPIC EMPLOYEES	
+b1	block.mon	date	[[X1.mon]]	
+b2	block.yr	date	[[X1.dd]]	
+b3	block.what	name	[[LIEU.name]] on X	
+b4	block.rel	committee	[[CMTE.a]]	
+b5	block.rel2	committee	[[CMTE.b]]	
+r1t	row1.title	name	[[LIEU.name]]	
+r1b	row1.by	label	POSTED	
+r1q	row1.said	quotation	[[X1.words]]	
+r1n	row1.num	amount	[[LIEU.amount]]	
+r1s	row1.size	style	big	
+r1u	row1.unit	label	from Anthropic employees	
+r2t	row2.title	committee	Rank on [[CMTE]]	
+r2n	row2.num	rank	[[LIEU.most]]	
+r2s	row2.size	style	mid	
+r2g	row2.ghost	style	yes	
+r2u	row2.unit	rank	of anyone on the committee	LIEU.most
+foot1	foot.0	foot	[[Q_CAUTION]] [[T_READERS]]; [[T_NOTICE]]	
+foot2	foot.1	sources line	Sources: the study's public tables, [[Q_REPO]] (federal campaign filings; members' posts on X)	
+css	css	style	.said{font-size:38px;line-height:1.22;margin-top:14px} .title{font-size:50px} .by{font-size:20px}	

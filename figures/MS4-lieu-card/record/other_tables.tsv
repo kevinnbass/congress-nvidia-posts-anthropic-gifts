@@ -1,0 +1,6 @@
+id	file	key_column	key	column	value	printed	what
+LIEU.ma1	data/committees/MA1-all-committees/members.tsv	bioguide	L000582	anthropic_employee_all	84000.00	$84,000.00	Ted Lieu: Anthropic's employees, the study's main count, in the repository's table of every member
+LAWLER.anthropic_employee_since_2026	data/money/member_totals.tsv	bioguide	L000599	anthropic_employee_since_2026	60357.14	$60,357.14	Michael Lawler: anthropic_employee_since_2026, a column the card does not compare
+LAWLER.anthropic_employee_replay_since_2026	data/money/member_totals.tsv	bioguide	L000599	anthropic_employee_replay_since_2026	60357.14	$60,357.14	Michael Lawler: anthropic_employee_replay_since_2026, a column the card does not compare
+LIEU.anthropic_employee_since_2026	data/money/member_totals.tsv	bioguide	L000582	anthropic_employee_since_2026	56000.00	$56,000.00	Ted Lieu: anthropic_employee_since_2026, a column the card does not compare
+LIEU.anthropic_employee_replay_since_2026	data/money/member_totals.tsv	bioguide	L000582	anthropic_employee_replay_since_2026	56000.00	$56,000.00	Ted Lieu: anthropic_employee_replay_since_2026, a column the card does not compare

@@ -193,6 +193,7 @@ Each folder under `figures/` holds one figure as built, the table of every strin
 | Raja Krishnamoorthi on Nov. 19: "Jensen Huang should have known better. His conduct was reckless". People who list Anthropic as their employer gave him $37,035. | [figures/MS2-krishnamoorthi-card/](figures/MS2-krishnamoorthi-card/) |
 | Ro Khanna on Nov. 24: "Jensen Huang has become a symbol of elite impunity." Since the start of 2025, Anthropic employees gave him $52,300 and Nvidia employees $22,926. | [figures/MS3-khanna-card/](figures/MS3-khanna-card/) |
 | 17 of the 51 House Foreign Affairs Committee members in the study got $404,500 from Anthropic employees in filings on file as of Nov. 26. The chairman today, Brian Mast, got $57,000. | [figures/MW3-house-foreign-affairs/](figures/MW3-house-foreign-affairs/) |
+| Ted Lieu on Nov. 13: "Alice Huang used Jensen to get advanced AI chips to China. Get it?" | [figures/MS4-lieu-card/](figures/MS4-lieu-card/) |
 
 ## Reproduce
 

@@ -1,0 +1,21 @@
+element_id	kind	text	rests_on	also_rests_on
+h1	headline	"Ted Lieu on Nov. 13: ""Alice Huang used Jensen to get advanced AI chips to China. Get it?"""	LIEU.name; X1.day; X1.words	
+h2	headline	People who list Anthropic as their employer gave him $84,000, more than anyone else on the House Foreign Affairs Committee.	LIEU.amount; CMTE	LIEU.most
+c1	label	THE POST		
+c2	label	WHAT HE POSTED		
+c3	label	FROM ANTHROPIC EMPLOYEES		
+b1	date	NOV.	X1.mon	
+b2	date	13	X1.dd	
+b3	name	Ted Lieu on X	LIEU.name	
+b4	committee	House Foreign	CMTE.a	
+b5	committee	Affairs	CMTE.b	
+r1t	name	Ted Lieu	LIEU.name	
+r1b	label	POSTED		
+r1q	quotation	"""Alice Huang used Jensen to get advanced AI chips to China. Get it?"""	X1.words	
+r1n	amount	$84,000	LIEU.amount	
+r1u	label	from Anthropic employees		
+r2t	committee	Rank on House Foreign Affairs	CMTE	
+r2n	rank	MOST	LIEU.most	
+r2u	rank	of anyone on the committee		LIEU.most
+foot1	foot	A record of money beside a record of posts shows an association, not a reason. Posts read by AI models; not checked by a person.	Q_CAUTION; T_READERS; T_NOTICE	
+foot2	sources line	Sources: the study's public tables, github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts (federal campaign filings; members' posts on X)	Q_REPO	

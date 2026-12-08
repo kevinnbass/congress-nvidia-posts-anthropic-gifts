@@ -1,0 +1,3 @@
+n	sentence	rests_on
+1	Ted Lieu on Nov. 13: "Alice Huang used Jensen to get advanced AI chips to China. Get it?"	LIEU.name; X1.day; X1.words
+2	People who list Anthropic as their employer gave him $84,000, more than anyone else on the House Foreign Affairs Committee.	LIEU.amount; LIEU.most; COM.n_study; CMTE
