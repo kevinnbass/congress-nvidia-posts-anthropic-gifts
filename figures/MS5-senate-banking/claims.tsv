@@ -1,0 +1,14 @@
+n	sentence	rests_on
+1	21 of the 24 Senate Banking members received more from the employees and PACs of Anthropic's owners than from Anthropic's employees and PAC. To all 24: $3,501,841.11 against $1,129,700.00, in gifts dated Jan. 1, 2025 or later, per FEC filings.	H.headline; T.members_with_more_from_owners_than_from_anthropic; T.members; T.owners_label; T.anthropic_label; REQ.period
+2	Anthropic's employees and PAC gave the committee's members $1,129,700.00.	T.anthropic_label; F.stat_anth_cap
+3	The employees and PACs of Anthropic's owners gave them $3,501,841.11.	T.owners_label; F.stat_owners_cap
+4	That is 3.10 times as much.	F.times; T.owners_times_anthropic
+5	21 of the 24 members received more from the owners' side than from Anthropic itself.	H.headline; T.members_with_more_from_owners_than_from_anthropic; T.members
+6	Top of the list, Mark R. Warner. $861,208 from the owners. $135,600 from Anthropic.	S01.name; S01.owners_label; S01.anthropic_label
+7	Second, Bill Hagerty. $384,262 from the owners. $9,000 from Anthropic.	S02.name; S02.owners_label; S02.anthropic_label
+8	Goldman Sachs, to David McCormick and to Mark R. Warner. Alphabet / Google, to Warner. Capital Group, to Hagerty. Microsoft, to Warner.	P1.text; P2.text; P3.text; P4.text; P5.text
+9	Those are the largest single pairs between one of the owners' organisations and a member, printed under the headline.	F.pairs_head; P1.text; P1.usd_label
+10	Seven of the members have no Anthropic money at all: Ruben Gallego, Thom Tillis, Mike Crapo, Cynthia M. Lummis, Elizabeth Warren, John Kennedy, Tina Smith.	F.zero_line; T.zero_names; T.members_with_no_anthropic_money
+11	Every one of the seven received money from the owners' side.	T.zero_names; S06.name; S06.owners_label; S07.name; S07.owners_label; S17.name; S17.owners_label; S19.name; S19.owners_label; S22.name; S22.owners_label; S23.name; S23.owners_label; S24.name; S24.owners_label
+12	Pete Ricketts, Kevin Cramer and Chris Van Hollen received more from Anthropic than from its owners.	F.flip_line; T.flip_names; S05.owners_label; S05.anthropic_label; S20.owners_label; S20.anthropic_label; S21.owners_label; S21.anthropic_label
+13	Its employees gave the members $12,182.29, and its PAC column is $0.00. Anthropic's employees gave 91.0 times as much.	NV.line2; NV.nvidia_employees_usd_label; NV.nvidia_pac_usd_label; NV.anthropic_employees_times_nvidia_employees

@@ -1,0 +1,187 @@
+element_id	kind	text	x	y	extra
+F.kicker	text	SENATE BANKING · ANTHROPIC AND ITS OWNERS	120	100	
+H.headline	text	21 of the 24 Senate Banking members received more from the employees and PACs of Anthropic's owners than from Anthropic itself	120	230	lines=3
+F.subtitle	text	Gifts reported to the FEC: from Anthropic's employees and PAC, and from the employees and PACs of Anthropic's owners. All 24 members, largest owners' amount first.	120	664	lines=2
+T.owners_label	text	$3,501,841.11	120	872	
+F.stat_owners_cap	text	from the employees and PACs of Anthropic's owners, to the 24	120	1008	lines=2
+T.anthropic_label	text	$1,129,700.00	1066	872	
+F.stat_anth_cap	text	from Anthropic's employees and PAC, to the 24	1066	1008	lines=2
+F.times	text	3.10 times	2012	872	
+F.times_cap	text	the owners' total, against Anthropic's	2012	1008	lines=1
+F.zero_line	text	7 of the 24 have no Anthropic money: Ruben Gallego, Thom Tillis, Mike Crapo, Cynthia M. Lummis, Elizabeth Warren, John Kennedy, Tina Smith.	120	1188	lines=2
+F.flip_line	text	Anthropic's is the larger for 3: Pete Ricketts, Kevin Cramer, Chris Van Hollen.	170	1318	lines=1
+F.pairs_head	text	Largest single pairs, owner to member:	120	1406	
+P1.text	text	Goldman Sachs to David McCormick	120	1470	
+P1.usd_label	text	$137,343.56	868	1470	
+P2.text	text	Goldman Sachs to Mark R. Warner	1530	1470	
+P2.usd_label	text	$119,400.00	2233	1470	
+P3.text	text	Alphabet / Google to Mark R. Warner	120	1532	
+P3.usd_label	text	$113,987.50	870	1532	
+P4.text	text	Capital Group to Bill Hagerty	1530	1532	
+P4.usd_label	text	$105,000.00	2115	1532	
+P5.text	text	Microsoft to Mark R. Warner	120	1594	
+P5.usd_label	text	$74,561.00	700	1594	
+NV.line1	text	NVIDIA is itself on the roster of Anthropic's investors (commitment announced Nov. 18, 2025; Series G, Feb. 12, 2026).	120	1676	lines=1
+NV.line2	text	Its employees gave the 24 $12,182.29; its PAC column is $0.00. Anthropic's employees gave $1,108,700.00, 91.0 times as much.	120	1730	lines=1
+F.leg_owners	text	Employees and PACs of Anthropic's owners	196	1864	
+F.leg_anth	text	Anthropic's employees and PAC	1185	1864	
+F.leg_flip	text	Anthropic's is the larger	1922	1864	
+F.leg_scale	text	One scale for every member. Bar labels rounded to the dollar.	120	1926	
+AX.0	text	$0	1319.6406	1996	
+AX.200000	text	$200,000	1545.7109	1996	
+AX.400000	text	$400,000	1825.1328	1996	
+AX.600000	text	$600,000	2105.5469	1996	
+AX.800000	text	$800,000	2385.5703	1996	
+S01.name	text	Mark R. Warner	120	2056	
+S01.sub	text	D  ·  Securities, Insurance, and Investment ranking member	120	2108	
+S01.owners_bar	bar	861208.00	1340	2062	px=1205.6912
+S01.owners_label	text	$861,208	2561.6912	2056	
+S01.anthropic_bar	bar	135600.00	1340	2100	px=189.8400
+S01.anthropic_label	text	$135,600	1545.84	2094	
+S02.name	text	Bill Hagerty	120	2152	
+S02.sub	text	R  ·  National Security and International Trade and Finance chair	120	2204	
+S02.owners_bar	bar	384261.91	1340	2158	px=537.9667
+S02.owners_label	text	$384,262	1893.9667	2152	
+S02.anthropic_bar	bar	9000.00	1340	2196	px=12.6000
+S02.anthropic_label	text	$9,000	1368.6	2190	
+S03.name	text	David McCormick	120	2248	
+S03.sub	text	R  ·  member	120	2300	
+S03.owners_bar	bar	330148.64	1340	2254	px=462.2081
+S03.owners_label	text	$330,149	1818.2081	2248	
+S03.anthropic_bar	bar	93000.00	1340	2292	px=130.2000
+S03.anthropic_label	text	$93,000	1486.2	2286	
+S04.name	text	Mike Rounds	120	2344	
+S04.sub	text	R  ·  Securities, Insurance, and Investment chair	120	2396	
+S04.owners_bar	bar	297202.40	1340	2350	px=416.0834
+S04.owners_label	text	$297,202	1772.0834	2344	
+S04.anthropic_bar	bar	163100.00	1340	2388	px=228.3400
+S04.anthropic_label	text	$163,100	1584.34	2382	
+S05.name	text	Pete Ricketts	120	2440	
+S05.sub	text	R  ·  member	120	2492	
+S05.owners_bar	bar	190098.07	1340	2446	px=266.1373
+S05.owners_label	text	$190,098	1622.1373	2440	
+S05.anthropic_bar	bar	234500.00	1340	2484	px=328.3000
+S05.anthropic_label	text	$234,500	1684.3	2478	
+S05.flip_mark	mark	triangle	1877.3	2484	
+S06.name	text	Ruben Gallego	120	2536	
+S06.sub	text	D  ·  Digital Assets ranking member	120	2588	
+S06.owners_bar	bar	181715.64	1340	2542	px=254.4019
+S06.owners_label	text	$181,716	1610.4019	2536	
+S06.anthropic_bar	bar	0.00	1340	2580	px=0.0000
+S06.anthropic_label	text	$0	1362	2574	
+S07.name	text	Thom Tillis	120	2632	
+S07.sub	text	R  ·  Financial Institutions and Consumer Protection chair	120	2684	
+S07.owners_bar	bar	153055.17	1340	2638	px=214.2772
+S07.owners_label	text	$153,055	1570.2772	2632	
+S07.anthropic_bar	bar	0.00	1340	2676	px=0.0000
+S07.anthropic_label	text	$0	1362	2670	
+S08.name	text	Jack Reed	120	2728	
+S08.sub	text	D  ·  member	120	2780	
+S08.owners_bar	bar	141300.00	1340	2734	px=197.8200
+S08.owners_label	text	$141,300	1553.82	2728	
+S08.anthropic_bar	bar	62000.00	1340	2772	px=86.8000
+S08.anthropic_label	text	$62,000	1442.8	2766	
+S09.name	text	Tim Scott	120	2824	
+S09.sub	text	R  ·  Banking committee chair	120	2876	
+S09.owners_bar	bar	125062.28	1340	2830	px=175.0872
+S09.owners_label	text	$125,062	1531.0872	2824	
+S09.anthropic_bar	bar	75000.00	1340	2868	px=105.0000
+S09.anthropic_label	text	$75,000	1461.0	2862	
+S10.name	text	Catherine Cortez Masto	120	2920	
+S10.sub	text	D  ·  Financial Institutions and Consumer Protection ranking member	120	2972	
+S10.owners_bar	bar	123016.08	1340	2926	px=172.2225
+S10.owners_label	text	$123,016	1528.2225	2920	
+S10.anthropic_bar	bar	10000.00	1340	2964	px=14.0000
+S10.anthropic_label	text	$10,000	1370.0	2958	
+S11.name	text	Katie Boyd Britt	120	3016	
+S11.sub	text	R  ·  Housing, Transportation, and Community Development chair	120	3068	
+S11.owners_bar	bar	109879.18	1340	3022	px=153.8309
+S11.owners_label	text	$109,879	1509.8309	3016	
+S11.anthropic_bar	bar	75500.00	1340	3060	px=105.7000
+S11.anthropic_label	text	$75,500	1461.7	3054	
+S12.name	text	Angela D. Alsobrooks	120	3112	
+S12.sub	text	D  ·  member	120	3164	
+S12.owners_bar	bar	97945.00	1340	3118	px=137.1230
+S12.owners_label	text	$97,945	1493.123	3112	
+S12.anthropic_bar	bar	36000.00	1340	3156	px=50.4000
+S12.anthropic_label	text	$36,000	1406.4	3150	
+S13.name	text	Jim Banks	120	3208	
+S13.sub	text	R  ·  member	120	3260	
+S13.owners_bar	bar	69940.66	1340	3214	px=97.9169
+S13.owners_label	text	$69,941	1453.9169	3208	
+S13.anthropic_bar	bar	13000.00	1340	3252	px=18.2000
+S13.anthropic_label	text	$13,000	1374.2	3246	
+S14.name	text	Lisa Blunt Rochester	120	3304	
+S14.sub	text	D  ·  member	120	3356	
+S14.owners_bar	bar	68578.36	1340	3310	px=96.0097
+S14.owners_label	text	$68,578	1452.0097	3304	
+S14.anthropic_bar	bar	12000.00	1340	3348	px=16.8000
+S14.anthropic_label	text	$12,000	1372.8	3342	
+S15.name	text	Bernie Moreno	120	3400	
+S15.sub	text	R  ·  member	120	3452	
+S15.owners_bar	bar	66342.70	1340	3406	px=92.8798
+S15.owners_label	text	$66,343	1448.8798	3400	
+S15.anthropic_bar	bar	19500.00	1340	3444	px=27.3000
+S15.anthropic_label	text	$19,500	1383.3	3438	
+S16.name	text	Raphael G. Warnock	120	3496	
+S16.sub	text	D  ·  Economic Policy ranking member	120	3548	
+S16.owners_bar	bar	62345.15	1340	3502	px=87.2832
+S16.owners_label	text	$62,345	1443.2832	3496	
+S16.anthropic_bar	bar	50000.00	1340	3540	px=70.0000
+S16.anthropic_label	text	$50,000	1426.0	3534	
+S17.name	text	Mike Crapo	120	3592	
+S17.sub	text	R  ·  member	120	3644	
+S17.owners_bar	bar	61000.00	1340	3598	px=85.4000
+S17.owners_label	text	$61,000	1441.4	3592	
+S17.anthropic_bar	bar	0.00	1340	3636	px=0.0000
+S17.anthropic_label	text	$0	1362	3630	
+S18.name	text	Andy Kim	120	3688	
+S18.sub	text	D  ·  National Security and International Trade and Finance ranking member	120	3740	
+S18.owners_bar	bar	49252.50	1340	3694	px=68.9535
+S18.owners_label	text	$49,253	1424.9535	3688	
+S18.anthropic_bar	bar	500.00	1340	3732	px=0.7000
+S18.anthropic_label	text	$500	1362	3726	
+S19.name	text	Cynthia M. Lummis	120	3784	
+S19.sub	text	R  ·  Digital Assets chair  ·  filings through Sept. 30, 2026	120	3836	
+S19.owners_bar	bar	37250.00	1340	3790	px=52.1500
+S19.owners_label	text	$37,250	1408.15	3784	
+S19.anthropic_bar	bar	0.00	1340	3828	px=0.0000
+S19.anthropic_label	text	$0	1362	3822	
+S20.name	text	Kevin Cramer	120	3880	
+S20.sub	text	R  ·  member	120	3932	
+S20.owners_bar	bar	36117.31	1340	3886	px=50.5642
+S20.owners_label	text	$36,117	1406.5642	3880	
+S20.anthropic_bar	bar	57000.00	1340	3924	px=79.8000
+S20.anthropic_label	text	$57,000	1435.8	3918	
+S20.flip_mark	mark	triangle	1600.8	3924	
+S21.name	text	Chris Van Hollen	120	3976	
+S21.sub	text	D  ·  member	120	4028	
+S21.owners_bar	bar	30303.86	1340	3982	px=42.4254
+S21.owners_label	text	$30,304	1398.4254	3976	
+S21.anthropic_bar	bar	84000.00	1340	4020	px=117.6000
+S21.anthropic_label	text	$84,000	1473.6	4014	
+S21.flip_mark	mark	triangle	1646.6	4020	
+S22.name	text	Elizabeth Warren	120	4072	
+S22.sub	text	D  ·  Banking committee ranking member	120	4124	
+S22.owners_bar	bar	14777.84	1340	4078	px=20.6890
+S22.owners_label	text	$14,778	1376.689	4072	
+S22.anthropic_bar	bar	0.00	1340	4116	px=0.0000
+S22.anthropic_label	text	$0	1362	4110	
+S23.name	text	John Kennedy	120	4168	
+S23.sub	text	R  ·  Economic Policy chair	120	4220	
+S23.owners_bar	bar	5530.36	1340	4174	px=7.7425
+S23.owners_label	text	$5,530	1363.7425	4168	
+S23.anthropic_bar	bar	0.00	1340	4212	px=0.0000
+S23.anthropic_label	text	$0	1362	4206	
+S24.name	text	Tina Smith	120	4264	
+S24.sub	text	D  ·  Housing, Transportation, and Community Development ranking member	120	4316	
+S24.owners_bar	bar	5510.00	1340	4270	px=7.7140
+S24.owners_label	text	$5,510	1363.714	4264	
+S24.anthropic_bar	bar	0.00	1340	4308	px=0.0000
+S24.anthropic_label	text	$0	1362	4302	
+REQ.period	text	Gifts dated Jan. 1, 2025 or later, in the filings on file (most committees through Nov. 23, 2026).	120	4422	lines=1
+REQ.owners	text	Owners: organisations the public record shows as investors in Anthropic (shares or convertible notes). For most, the record is a dated purchase; that they still hold is not confirmed.	120	4484	lines=2
+REQ.employees	text	Employees' gifts are individuals' gifts. A stake in Anthropic is one of an organisation's interests.	120	4598	lines=1
+REQ.why	text	A record of gifts shows who received them, not why.	120	4660	lines=1
+REQ.roster	text	The 24 members as the committee's page listed them on Dec. 7, 2026.	120	4722	lines=1
+F.source	text	Sources: Federal Election Commission filings; the roster of investors from public announcements and filings. Counted by script from the filings. Built Dec. 8, 2026.	120	4798	lines=1

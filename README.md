@@ -186,6 +186,7 @@ Each folder under `figures/` holds one figure as built, the table of every strin
 | 13 of the 24 members of the House China select committee received gifts from Anthropic's employees | [figures/MC1-house-china-select-committee/](figures/MC1-house-china-select-committee/) |
 | 30 of the 54 members of House Energy and Commerce received gifts from Anthropic's employees. Across the House: 149 of 431. | [figures/ME1-house-energy-and-commerce/](figures/ME1-house-energy-and-commerce/) |
 | On each of 6 committees of Congress, the members together received more than $1 million from Anthropic's employees | [figures/MA1-all-committees/](figures/MA1-all-committees/) |
+| 21 of the 24 Senate Banking members received more from the employees and PACs of Anthropic's owners than from Anthropic itself | [figures/MS5-senate-banking/](figures/MS5-senate-banking/) |
 
 ## Reproduce
 

@@ -1,0 +1,136 @@
+element_id	kind	text	record_ids
+F.kicker	kicker	SENATE BANKING · ANTHROPIC AND ITS OWNERS	F.kicker
+H.headline	headline	21 of the 24 Senate Banking members received more from the employees and PACs of Anthropic's owners than from Anthropic itself	H.headline
+F.subtitle	subtitle	Gifts reported to the FEC: from Anthropic's employees and PAC, and from the employees and PACs of Anthropic's owners. All 24 members, largest owners' amount first.	F.subtitle
+T.owners_label	strip number	$3,501,841.11	T.owners_label
+F.stat_owners_cap	strip caption	from the employees and PACs of Anthropic's owners, to the 24	F.stat_owners_cap
+T.anthropic_label	strip number	$1,129,700.00	T.anthropic_label
+F.stat_anth_cap	strip caption	from Anthropic's employees and PAC, to the 24	F.stat_anth_cap
+F.times	strip number	3.10 times	F.times
+F.times_cap	strip caption	the owners' total, against Anthropic's	F.times_cap
+F.zero_line	strip line	7 of the 24 have no Anthropic money: Ruben Gallego, Thom Tillis, Mike Crapo, Cynthia M. Lummis, Elizabeth Warren, John Kennedy, Tina Smith.	F.zero_line;T.zero_names;T.members_with_no_anthropic_money
+F.flip_line	strip line	Anthropic's is the larger for 3: Pete Ricketts, Kevin Cramer, Chris Van Hollen.	F.flip_line;T.flip_names
+F.pairs_head	strip label	Largest single pairs, owner to member:	F.pairs_head
+P1.text	pair	Goldman Sachs to David McCormick	P1.text;P1.organisation;P1.senator
+P1.usd_label	pair amount	$137,343.56	P1.usd_label;P1.usd
+P2.text	pair	Goldman Sachs to Mark R. Warner	P2.text;P2.organisation;P2.senator
+P2.usd_label	pair amount	$119,400.00	P2.usd_label;P2.usd
+P3.text	pair	Alphabet / Google to Mark R. Warner	P3.text;P3.organisation;P3.senator
+P3.usd_label	pair amount	$113,987.50	P3.usd_label;P3.usd
+P4.text	pair	Capital Group to Bill Hagerty	P4.text;P4.organisation;P4.senator
+P4.usd_label	pair amount	$105,000.00	P4.usd_label;P4.usd
+P5.text	pair	Microsoft to Mark R. Warner	P5.text;P5.organisation;P5.senator
+P5.usd_label	pair amount	$74,561.00	P5.usd_label;P5.usd
+NV.line1	nvidia line	NVIDIA is itself on the roster of Anthropic's investors (commitment announced Nov. 18, 2025; Series G, Feb. 12, 2026).	NV.line1;NV.dates
+NV.line2	nvidia line	Its employees gave the 24 $12,182.29; its PAC column is $0.00. Anthropic's employees gave $1,108,700.00, 91.0 times as much.	NV.line2;NV.nvidia_employees_usd;NV.nvidia_pac_usd;NV.anthropic_employees_usd;NV.anthropic_employees_times_nvidia_employees
+F.leg_owners	legend	Employees and PACs of Anthropic's owners	F.leg_owners
+F.leg_anth	legend	Anthropic's employees and PAC	F.leg_anth
+F.leg_flip	legend	Anthropic's is the larger	F.leg_flip
+F.leg_scale	legend	One scale for every member. Bar labels rounded to the dollar.	F.leg_scale
+AX.0	axis tick	$0	scale
+AX.200000	axis tick	$200,000	scale
+AX.400000	axis tick	$400,000	scale
+AX.600000	axis tick	$600,000	scale
+AX.800000	axis tick	$800,000	scale
+S01.name	senator name	Mark R. Warner	S01.name
+S01.sub	party and role	D  ·  Securities, Insurance, and Investment ranking member	S01.party;S01.role
+S01.owners_label	bar label	$861,208	S01.owners_label;S01.owners_usd
+S01.anthropic_label	bar label	$135,600	S01.anthropic_label;S01.anthropic_usd
+S02.name	senator name	Bill Hagerty	S02.name
+S02.sub	party and role	R  ·  National Security and International Trade and Finance chair	S02.party;S02.role
+S02.owners_label	bar label	$384,262	S02.owners_label;S02.owners_usd
+S02.anthropic_label	bar label	$9,000	S02.anthropic_label;S02.anthropic_usd
+S03.name	senator name	David McCormick	S03.name
+S03.sub	party and role	R  ·  member	S03.party;S03.role
+S03.owners_label	bar label	$330,149	S03.owners_label;S03.owners_usd
+S03.anthropic_label	bar label	$93,000	S03.anthropic_label;S03.anthropic_usd
+S04.name	senator name	Mike Rounds	S04.name
+S04.sub	party and role	R  ·  Securities, Insurance, and Investment chair	S04.party;S04.role
+S04.owners_label	bar label	$297,202	S04.owners_label;S04.owners_usd
+S04.anthropic_label	bar label	$163,100	S04.anthropic_label;S04.anthropic_usd
+S05.name	senator name	Pete Ricketts	S05.name
+S05.sub	party and role	R  ·  member	S05.party;S05.role
+S05.owners_label	bar label	$190,098	S05.owners_label;S05.owners_usd
+S05.anthropic_label	bar label	$234,500	S05.anthropic_label;S05.anthropic_usd
+S06.name	senator name	Ruben Gallego	S06.name
+S06.sub	party and role	D  ·  Digital Assets ranking member	S06.party;S06.role
+S06.owners_label	bar label	$181,716	S06.owners_label;S06.owners_usd
+S06.anthropic_label	bar label	$0	S06.anthropic_label;S06.anthropic_usd
+S07.name	senator name	Thom Tillis	S07.name
+S07.sub	party and role	R  ·  Financial Institutions and Consumer Protection chair	S07.party;S07.role
+S07.owners_label	bar label	$153,055	S07.owners_label;S07.owners_usd
+S07.anthropic_label	bar label	$0	S07.anthropic_label;S07.anthropic_usd
+S08.name	senator name	Jack Reed	S08.name
+S08.sub	party and role	D  ·  member	S08.party;S08.role
+S08.owners_label	bar label	$141,300	S08.owners_label;S08.owners_usd
+S08.anthropic_label	bar label	$62,000	S08.anthropic_label;S08.anthropic_usd
+S09.name	senator name	Tim Scott	S09.name
+S09.sub	party and role	R  ·  Banking committee chair	S09.party;S09.role
+S09.owners_label	bar label	$125,062	S09.owners_label;S09.owners_usd
+S09.anthropic_label	bar label	$75,000	S09.anthropic_label;S09.anthropic_usd
+S10.name	senator name	Catherine Cortez Masto	S10.name
+S10.sub	party and role	D  ·  Financial Institutions and Consumer Protection ranking member	S10.party;S10.role
+S10.owners_label	bar label	$123,016	S10.owners_label;S10.owners_usd
+S10.anthropic_label	bar label	$10,000	S10.anthropic_label;S10.anthropic_usd
+S11.name	senator name	Katie Boyd Britt	S11.name
+S11.sub	party and role	R  ·  Housing, Transportation, and Community Development chair	S11.party;S11.role
+S11.owners_label	bar label	$109,879	S11.owners_label;S11.owners_usd
+S11.anthropic_label	bar label	$75,500	S11.anthropic_label;S11.anthropic_usd
+S12.name	senator name	Angela D. Alsobrooks	S12.name
+S12.sub	party and role	D  ·  member	S12.party;S12.role
+S12.owners_label	bar label	$97,945	S12.owners_label;S12.owners_usd
+S12.anthropic_label	bar label	$36,000	S12.anthropic_label;S12.anthropic_usd
+S13.name	senator name	Jim Banks	S13.name
+S13.sub	party and role	R  ·  member	S13.party;S13.role
+S13.owners_label	bar label	$69,941	S13.owners_label;S13.owners_usd
+S13.anthropic_label	bar label	$13,000	S13.anthropic_label;S13.anthropic_usd
+S14.name	senator name	Lisa Blunt Rochester	S14.name
+S14.sub	party and role	D  ·  member	S14.party;S14.role
+S14.owners_label	bar label	$68,578	S14.owners_label;S14.owners_usd
+S14.anthropic_label	bar label	$12,000	S14.anthropic_label;S14.anthropic_usd
+S15.name	senator name	Bernie Moreno	S15.name
+S15.sub	party and role	R  ·  member	S15.party;S15.role
+S15.owners_label	bar label	$66,343	S15.owners_label;S15.owners_usd
+S15.anthropic_label	bar label	$19,500	S15.anthropic_label;S15.anthropic_usd
+S16.name	senator name	Raphael G. Warnock	S16.name
+S16.sub	party and role	D  ·  Economic Policy ranking member	S16.party;S16.role
+S16.owners_label	bar label	$62,345	S16.owners_label;S16.owners_usd
+S16.anthropic_label	bar label	$50,000	S16.anthropic_label;S16.anthropic_usd
+S17.name	senator name	Mike Crapo	S17.name
+S17.sub	party and role	R  ·  member	S17.party;S17.role
+S17.owners_label	bar label	$61,000	S17.owners_label;S17.owners_usd
+S17.anthropic_label	bar label	$0	S17.anthropic_label;S17.anthropic_usd
+S18.name	senator name	Andy Kim	S18.name
+S18.sub	party and role	D  ·  National Security and International Trade and Finance ranking member	S18.party;S18.role
+S18.owners_label	bar label	$49,253	S18.owners_label;S18.owners_usd
+S18.anthropic_label	bar label	$500	S18.anthropic_label;S18.anthropic_usd
+S19.name	senator name	Cynthia M. Lummis	S19.name
+S19.sub	party and role	R  ·  Digital Assets chair  ·  filings through Sept. 30, 2026	S19.party;S19.role;S19.through_note
+S19.owners_label	bar label	$37,250	S19.owners_label;S19.owners_usd
+S19.anthropic_label	bar label	$0	S19.anthropic_label;S19.anthropic_usd
+S20.name	senator name	Kevin Cramer	S20.name
+S20.sub	party and role	R  ·  member	S20.party;S20.role
+S20.owners_label	bar label	$36,117	S20.owners_label;S20.owners_usd
+S20.anthropic_label	bar label	$57,000	S20.anthropic_label;S20.anthropic_usd
+S21.name	senator name	Chris Van Hollen	S21.name
+S21.sub	party and role	D  ·  member	S21.party;S21.role
+S21.owners_label	bar label	$30,304	S21.owners_label;S21.owners_usd
+S21.anthropic_label	bar label	$84,000	S21.anthropic_label;S21.anthropic_usd
+S22.name	senator name	Elizabeth Warren	S22.name
+S22.sub	party and role	D  ·  Banking committee ranking member	S22.party;S22.role
+S22.owners_label	bar label	$14,778	S22.owners_label;S22.owners_usd
+S22.anthropic_label	bar label	$0	S22.anthropic_label;S22.anthropic_usd
+S23.name	senator name	John Kennedy	S23.name
+S23.sub	party and role	R  ·  Economic Policy chair	S23.party;S23.role
+S23.owners_label	bar label	$5,530	S23.owners_label;S23.owners_usd
+S23.anthropic_label	bar label	$0	S23.anthropic_label;S23.anthropic_usd
+S24.name	senator name	Tina Smith	S24.name
+S24.sub	party and role	D  ·  Housing, Transportation, and Community Development ranking member	S24.party;S24.role
+S24.owners_label	bar label	$5,510	S24.owners_label;S24.owners_usd
+S24.anthropic_label	bar label	$0	S24.anthropic_label;S24.anthropic_usd
+REQ.period	foot	Gifts dated Jan. 1, 2025 or later, in the filings on file (most committees through Nov. 23, 2026).	REQ.period
+REQ.owners	foot	Owners: organisations the public record shows as investors in Anthropic (shares or convertible notes). For most, the record is a dated purchase; that they still hold is not confirmed.	REQ.owners
+REQ.employees	foot	Employees' gifts are individuals' gifts. A stake in Anthropic is one of an organisation's interests.	REQ.employees
+REQ.why	foot	A record of gifts shows who received them, not why.	REQ.why
+REQ.roster	foot	The 24 members as the committee's page listed them on Dec. 7, 2026.	REQ.roster
+F.source	source line	Sources: Federal Election Commission filings; the roster of investors from public announcements and filings. Counted by script from the filings. Built Dec. 8, 2026.	F.source_head;REQ.sources;F.source_tail;F.built

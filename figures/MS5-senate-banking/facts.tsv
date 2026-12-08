@@ -1,0 +1,245 @@
+id	value	kind	source_file	source_row	source_column
+S01.name	Mark R. Warner	senator name	fig_24_senators_anthropic_beside_owners.tsv	data row 1 (Mark R. Warner)	senator
+S01.party	D	party letter	fig_24_senators_anthropic_beside_owners.tsv	data row 1 (Mark R. Warner)	party
+S01.role	Securities, Insurance, and Investment ranking member	role in words (code segments and Ex Officio lists dropped)	fig_24_senators_anthropic_beside_owners.tsv	data row 1 (Mark R. Warner)	banking_role
+S01.anthropic_usd	135600.00	amount drawn: Anthropic's employees and PAC	fig_24_senators_anthropic_beside_owners.tsv	data row 1 (Mark R. Warner)	anthropic_usd
+S01.owners_usd	861208.00	amount drawn: employees and PACs of Anthropic's owners	fig_24_senators_anthropic_beside_owners.tsv	data row 1 (Mark R. Warner)	owners_usd
+S01.anthropic_label	$135,600	bar label, rounded to the dollar	fig_24_senators_anthropic_beside_owners.tsv	data row 1 (Mark R. Warner)	anthropic_usd
+S01.owners_label	$861,208	bar label, rounded to the dollar	fig_24_senators_anthropic_beside_owners.tsv	data row 1 (Mark R. Warner)	owners_usd
+S01.anthropic_larger	0	mark: Anthropic's is the larger	fig_24_senators_anthropic_beside_owners.tsv	data row 1 (Mark R. Warner)	anthropic_usd>owners_usd
+S02.name	Bill Hagerty	senator name	fig_24_senators_anthropic_beside_owners.tsv	data row 2 (Bill Hagerty)	senator
+S02.party	R	party letter	fig_24_senators_anthropic_beside_owners.tsv	data row 2 (Bill Hagerty)	party
+S02.role	National Security and International Trade and Finance chair	role in words: the subcommittee's name as the Senate's saved list gives it, and its position there (Chairman or Ranking) written as chair or ranking member (the table cell holds a code)	SSBK.xml	subcommittee 'Subcommittee on National Security and  International Trade and Finance', member Bill Hagerty	position
+S02.anthropic_usd	9000.00	amount drawn: Anthropic's employees and PAC	fig_24_senators_anthropic_beside_owners.tsv	data row 2 (Bill Hagerty)	anthropic_usd
+S02.owners_usd	384261.91	amount drawn: employees and PACs of Anthropic's owners	fig_24_senators_anthropic_beside_owners.tsv	data row 2 (Bill Hagerty)	owners_usd
+S02.anthropic_label	$9,000	bar label, rounded to the dollar	fig_24_senators_anthropic_beside_owners.tsv	data row 2 (Bill Hagerty)	anthropic_usd
+S02.owners_label	$384,262	bar label, rounded to the dollar	fig_24_senators_anthropic_beside_owners.tsv	data row 2 (Bill Hagerty)	owners_usd
+S02.anthropic_larger	0	mark: Anthropic's is the larger	fig_24_senators_anthropic_beside_owners.tsv	data row 2 (Bill Hagerty)	anthropic_usd>owners_usd
+S03.name	David McCormick	senator name	fig_24_senators_anthropic_beside_owners.tsv	data row 3 (David McCormick)	senator
+S03.party	R	party letter	fig_24_senators_anthropic_beside_owners.tsv	data row 3 (David McCormick)	party
+S03.role	member	role in words (code segments and Ex Officio lists dropped)	fig_24_senators_anthropic_beside_owners.tsv	data row 3 (David McCormick)	banking_role
+S03.anthropic_usd	93000.00	amount drawn: Anthropic's employees and PAC	fig_24_senators_anthropic_beside_owners.tsv	data row 3 (David McCormick)	anthropic_usd
+S03.owners_usd	330148.64	amount drawn: employees and PACs of Anthropic's owners	fig_24_senators_anthropic_beside_owners.tsv	data row 3 (David McCormick)	owners_usd
+S03.anthropic_label	$93,000	bar label, rounded to the dollar	fig_24_senators_anthropic_beside_owners.tsv	data row 3 (David McCormick)	anthropic_usd
+S03.owners_label	$330,149	bar label, rounded to the dollar	fig_24_senators_anthropic_beside_owners.tsv	data row 3 (David McCormick)	owners_usd
+S03.anthropic_larger	0	mark: Anthropic's is the larger	fig_24_senators_anthropic_beside_owners.tsv	data row 3 (David McCormick)	anthropic_usd>owners_usd
+S04.name	Mike Rounds	senator name	fig_24_senators_anthropic_beside_owners.tsv	data row 4 (Mike Rounds)	senator
+S04.party	R	party letter	fig_24_senators_anthropic_beside_owners.tsv	data row 4 (Mike Rounds)	party
+S04.role	Securities, Insurance, and Investment chair	role in words (code segments and Ex Officio lists dropped)	fig_24_senators_anthropic_beside_owners.tsv	data row 4 (Mike Rounds)	banking_role
+S04.anthropic_usd	163100.00	amount drawn: Anthropic's employees and PAC	fig_24_senators_anthropic_beside_owners.tsv	data row 4 (Mike Rounds)	anthropic_usd
+S04.owners_usd	297202.40	amount drawn: employees and PACs of Anthropic's owners	fig_24_senators_anthropic_beside_owners.tsv	data row 4 (Mike Rounds)	owners_usd
+S04.anthropic_label	$163,100	bar label, rounded to the dollar	fig_24_senators_anthropic_beside_owners.tsv	data row 4 (Mike Rounds)	anthropic_usd
+S04.owners_label	$297,202	bar label, rounded to the dollar	fig_24_senators_anthropic_beside_owners.tsv	data row 4 (Mike Rounds)	owners_usd
+S04.anthropic_larger	0	mark: Anthropic's is the larger	fig_24_senators_anthropic_beside_owners.tsv	data row 4 (Mike Rounds)	anthropic_usd>owners_usd
+S05.name	Pete Ricketts	senator name	fig_24_senators_anthropic_beside_owners.tsv	data row 5 (Pete Ricketts)	senator
+S05.party	R	party letter	fig_24_senators_anthropic_beside_owners.tsv	data row 5 (Pete Ricketts)	party
+S05.role	member	role in words (code segments and Ex Officio lists dropped)	fig_24_senators_anthropic_beside_owners.tsv	data row 5 (Pete Ricketts)	banking_role
+S05.anthropic_usd	234500.00	amount drawn: Anthropic's employees and PAC	fig_24_senators_anthropic_beside_owners.tsv	data row 5 (Pete Ricketts)	anthropic_usd
+S05.owners_usd	190098.07	amount drawn: employees and PACs of Anthropic's owners	fig_24_senators_anthropic_beside_owners.tsv	data row 5 (Pete Ricketts)	owners_usd
+S05.anthropic_label	$234,500	bar label, rounded to the dollar	fig_24_senators_anthropic_beside_owners.tsv	data row 5 (Pete Ricketts)	anthropic_usd
+S05.owners_label	$190,098	bar label, rounded to the dollar	fig_24_senators_anthropic_beside_owners.tsv	data row 5 (Pete Ricketts)	owners_usd
+S05.anthropic_larger	1	mark: Anthropic's is the larger	fig_24_senators_anthropic_beside_owners.tsv	data row 5 (Pete Ricketts)	anthropic_usd>owners_usd
+S06.name	Ruben Gallego	senator name	fig_24_senators_anthropic_beside_owners.tsv	data row 6 (Ruben Gallego)	senator
+S06.party	D	party letter	fig_24_senators_anthropic_beside_owners.tsv	data row 6 (Ruben Gallego)	party
+S06.role	Digital Assets ranking member	role in words (code segments and Ex Officio lists dropped)	fig_24_senators_anthropic_beside_owners.tsv	data row 6 (Ruben Gallego)	banking_role
+S06.anthropic_usd	0.00	amount drawn: Anthropic's employees and PAC	fig_24_senators_anthropic_beside_owners.tsv	data row 6 (Ruben Gallego)	anthropic_usd
+S06.owners_usd	181715.64	amount drawn: employees and PACs of Anthropic's owners	fig_24_senators_anthropic_beside_owners.tsv	data row 6 (Ruben Gallego)	owners_usd
+S06.anthropic_label	$0	bar label, rounded to the dollar	fig_24_senators_anthropic_beside_owners.tsv	data row 6 (Ruben Gallego)	anthropic_usd
+S06.owners_label	$181,716	bar label, rounded to the dollar	fig_24_senators_anthropic_beside_owners.tsv	data row 6 (Ruben Gallego)	owners_usd
+S06.anthropic_larger	0	mark: Anthropic's is the larger	fig_24_senators_anthropic_beside_owners.tsv	data row 6 (Ruben Gallego)	anthropic_usd>owners_usd
+S07.name	Thom Tillis	senator name	fig_24_senators_anthropic_beside_owners.tsv	data row 7 (Thom Tillis)	senator
+S07.party	R	party letter	fig_24_senators_anthropic_beside_owners.tsv	data row 7 (Thom Tillis)	party
+S07.role	Financial Institutions and Consumer Protection chair	role in words (code segments and Ex Officio lists dropped)	fig_24_senators_anthropic_beside_owners.tsv	data row 7 (Thom Tillis)	banking_role
+S07.anthropic_usd	0.00	amount drawn: Anthropic's employees and PAC	fig_24_senators_anthropic_beside_owners.tsv	data row 7 (Thom Tillis)	anthropic_usd
+S07.owners_usd	153055.17	amount drawn: employees and PACs of Anthropic's owners	fig_24_senators_anthropic_beside_owners.tsv	data row 7 (Thom Tillis)	owners_usd
+S07.anthropic_label	$0	bar label, rounded to the dollar	fig_24_senators_anthropic_beside_owners.tsv	data row 7 (Thom Tillis)	anthropic_usd
+S07.owners_label	$153,055	bar label, rounded to the dollar	fig_24_senators_anthropic_beside_owners.tsv	data row 7 (Thom Tillis)	owners_usd
+S07.anthropic_larger	0	mark: Anthropic's is the larger	fig_24_senators_anthropic_beside_owners.tsv	data row 7 (Thom Tillis)	anthropic_usd>owners_usd
+S08.name	Jack Reed	senator name	fig_24_senators_anthropic_beside_owners.tsv	data row 8 (Jack Reed)	senator
+S08.party	D	party letter	fig_24_senators_anthropic_beside_owners.tsv	data row 8 (Jack Reed)	party
+S08.role	member	role in words (code segments and Ex Officio lists dropped)	fig_24_senators_anthropic_beside_owners.tsv	data row 8 (Jack Reed)	banking_role
+S08.anthropic_usd	62000.00	amount drawn: Anthropic's employees and PAC	fig_24_senators_anthropic_beside_owners.tsv	data row 8 (Jack Reed)	anthropic_usd
+S08.owners_usd	141300.00	amount drawn: employees and PACs of Anthropic's owners	fig_24_senators_anthropic_beside_owners.tsv	data row 8 (Jack Reed)	owners_usd
+S08.anthropic_label	$62,000	bar label, rounded to the dollar	fig_24_senators_anthropic_beside_owners.tsv	data row 8 (Jack Reed)	anthropic_usd
+S08.owners_label	$141,300	bar label, rounded to the dollar	fig_24_senators_anthropic_beside_owners.tsv	data row 8 (Jack Reed)	owners_usd
+S08.anthropic_larger	0	mark: Anthropic's is the larger	fig_24_senators_anthropic_beside_owners.tsv	data row 8 (Jack Reed)	anthropic_usd>owners_usd
+S09.name	Tim Scott	senator name	fig_24_senators_anthropic_beside_owners.tsv	data row 9 (Tim Scott)	senator
+S09.party	R	party letter	fig_24_senators_anthropic_beside_owners.tsv	data row 9 (Tim Scott)	party
+S09.role	Banking committee chair	role in words (code segments and Ex Officio lists dropped)	fig_24_senators_anthropic_beside_owners.tsv	data row 9 (Tim Scott)	banking_role
+S09.anthropic_usd	75000.00	amount drawn: Anthropic's employees and PAC	fig_24_senators_anthropic_beside_owners.tsv	data row 9 (Tim Scott)	anthropic_usd
+S09.owners_usd	125062.28	amount drawn: employees and PACs of Anthropic's owners	fig_24_senators_anthropic_beside_owners.tsv	data row 9 (Tim Scott)	owners_usd
+S09.anthropic_label	$75,000	bar label, rounded to the dollar	fig_24_senators_anthropic_beside_owners.tsv	data row 9 (Tim Scott)	anthropic_usd
+S09.owners_label	$125,062	bar label, rounded to the dollar	fig_24_senators_anthropic_beside_owners.tsv	data row 9 (Tim Scott)	owners_usd
+S09.anthropic_larger	0	mark: Anthropic's is the larger	fig_24_senators_anthropic_beside_owners.tsv	data row 9 (Tim Scott)	anthropic_usd>owners_usd
+S10.name	Catherine Cortez Masto	senator name	fig_24_senators_anthropic_beside_owners.tsv	data row 10 (Catherine Cortez Masto)	senator
+S10.party	D	party letter	fig_24_senators_anthropic_beside_owners.tsv	data row 10 (Catherine Cortez Masto)	party
+S10.role	Financial Institutions and Consumer Protection ranking member	role in words (code segments and Ex Officio lists dropped)	fig_24_senators_anthropic_beside_owners.tsv	data row 10 (Catherine Cortez Masto)	banking_role
+S10.anthropic_usd	10000.00	amount drawn: Anthropic's employees and PAC	fig_24_senators_anthropic_beside_owners.tsv	data row 10 (Catherine Cortez Masto)	anthropic_usd
+S10.owners_usd	123016.08	amount drawn: employees and PACs of Anthropic's owners	fig_24_senators_anthropic_beside_owners.tsv	data row 10 (Catherine Cortez Masto)	owners_usd
+S10.anthropic_label	$10,000	bar label, rounded to the dollar	fig_24_senators_anthropic_beside_owners.tsv	data row 10 (Catherine Cortez Masto)	anthropic_usd
+S10.owners_label	$123,016	bar label, rounded to the dollar	fig_24_senators_anthropic_beside_owners.tsv	data row 10 (Catherine Cortez Masto)	owners_usd
+S10.anthropic_larger	0	mark: Anthropic's is the larger	fig_24_senators_anthropic_beside_owners.tsv	data row 10 (Catherine Cortez Masto)	anthropic_usd>owners_usd
+S11.name	Katie Boyd Britt	senator name	fig_24_senators_anthropic_beside_owners.tsv	data row 11 (Katie Boyd Britt)	senator
+S11.party	R	party letter	fig_24_senators_anthropic_beside_owners.tsv	data row 11 (Katie Boyd Britt)	party
+S11.role	Housing, Transportation, and Community Development chair	role in words (code segments and Ex Officio lists dropped)	fig_24_senators_anthropic_beside_owners.tsv	data row 11 (Katie Boyd Britt)	banking_role
+S11.anthropic_usd	75500.00	amount drawn: Anthropic's employees and PAC	fig_24_senators_anthropic_beside_owners.tsv	data row 11 (Katie Boyd Britt)	anthropic_usd
+S11.owners_usd	109879.18	amount drawn: employees and PACs of Anthropic's owners	fig_24_senators_anthropic_beside_owners.tsv	data row 11 (Katie Boyd Britt)	owners_usd
+S11.anthropic_label	$75,500	bar label, rounded to the dollar	fig_24_senators_anthropic_beside_owners.tsv	data row 11 (Katie Boyd Britt)	anthropic_usd
+S11.owners_label	$109,879	bar label, rounded to the dollar	fig_24_senators_anthropic_beside_owners.tsv	data row 11 (Katie Boyd Britt)	owners_usd
+S11.anthropic_larger	0	mark: Anthropic's is the larger	fig_24_senators_anthropic_beside_owners.tsv	data row 11 (Katie Boyd Britt)	anthropic_usd>owners_usd
+S12.name	Angela D. Alsobrooks	senator name	fig_24_senators_anthropic_beside_owners.tsv	data row 12 (Angela D. Alsobrooks)	senator
+S12.party	D	party letter	fig_24_senators_anthropic_beside_owners.tsv	data row 12 (Angela D. Alsobrooks)	party
+S12.role	member	role in words (code segments and Ex Officio lists dropped)	fig_24_senators_anthropic_beside_owners.tsv	data row 12 (Angela D. Alsobrooks)	banking_role
+S12.anthropic_usd	36000.00	amount drawn: Anthropic's employees and PAC	fig_24_senators_anthropic_beside_owners.tsv	data row 12 (Angela D. Alsobrooks)	anthropic_usd
+S12.owners_usd	97945.00	amount drawn: employees and PACs of Anthropic's owners	fig_24_senators_anthropic_beside_owners.tsv	data row 12 (Angela D. Alsobrooks)	owners_usd
+S12.anthropic_label	$36,000	bar label, rounded to the dollar	fig_24_senators_anthropic_beside_owners.tsv	data row 12 (Angela D. Alsobrooks)	anthropic_usd
+S12.owners_label	$97,945	bar label, rounded to the dollar	fig_24_senators_anthropic_beside_owners.tsv	data row 12 (Angela D. Alsobrooks)	owners_usd
+S12.anthropic_larger	0	mark: Anthropic's is the larger	fig_24_senators_anthropic_beside_owners.tsv	data row 12 (Angela D. Alsobrooks)	anthropic_usd>owners_usd
+S13.name	Jim Banks	senator name	fig_24_senators_anthropic_beside_owners.tsv	data row 13 (Jim Banks)	senator
+S13.party	R	party letter	fig_24_senators_anthropic_beside_owners.tsv	data row 13 (Jim Banks)	party
+S13.role	member	role in words (code segments and Ex Officio lists dropped)	fig_24_senators_anthropic_beside_owners.tsv	data row 13 (Jim Banks)	banking_role
+S13.anthropic_usd	13000.00	amount drawn: Anthropic's employees and PAC	fig_24_senators_anthropic_beside_owners.tsv	data row 13 (Jim Banks)	anthropic_usd
+S13.owners_usd	69940.66	amount drawn: employees and PACs of Anthropic's owners	fig_24_senators_anthropic_beside_owners.tsv	data row 13 (Jim Banks)	owners_usd
+S13.anthropic_label	$13,000	bar label, rounded to the dollar	fig_24_senators_anthropic_beside_owners.tsv	data row 13 (Jim Banks)	anthropic_usd
+S13.owners_label	$69,941	bar label, rounded to the dollar	fig_24_senators_anthropic_beside_owners.tsv	data row 13 (Jim Banks)	owners_usd
+S13.anthropic_larger	0	mark: Anthropic's is the larger	fig_24_senators_anthropic_beside_owners.tsv	data row 13 (Jim Banks)	anthropic_usd>owners_usd
+S14.name	Lisa Blunt Rochester	senator name	fig_24_senators_anthropic_beside_owners.tsv	data row 14 (Lisa Blunt Rochester)	senator
+S14.party	D	party letter	fig_24_senators_anthropic_beside_owners.tsv	data row 14 (Lisa Blunt Rochester)	party
+S14.role	member	role in words (code segments and Ex Officio lists dropped)	fig_24_senators_anthropic_beside_owners.tsv	data row 14 (Lisa Blunt Rochester)	banking_role
+S14.anthropic_usd	12000.00	amount drawn: Anthropic's employees and PAC	fig_24_senators_anthropic_beside_owners.tsv	data row 14 (Lisa Blunt Rochester)	anthropic_usd
+S14.owners_usd	68578.36	amount drawn: employees and PACs of Anthropic's owners	fig_24_senators_anthropic_beside_owners.tsv	data row 14 (Lisa Blunt Rochester)	owners_usd
+S14.anthropic_label	$12,000	bar label, rounded to the dollar	fig_24_senators_anthropic_beside_owners.tsv	data row 14 (Lisa Blunt Rochester)	anthropic_usd
+S14.owners_label	$68,578	bar label, rounded to the dollar	fig_24_senators_anthropic_beside_owners.tsv	data row 14 (Lisa Blunt Rochester)	owners_usd
+S14.anthropic_larger	0	mark: Anthropic's is the larger	fig_24_senators_anthropic_beside_owners.tsv	data row 14 (Lisa Blunt Rochester)	anthropic_usd>owners_usd
+S15.name	Bernie Moreno	senator name	fig_24_senators_anthropic_beside_owners.tsv	data row 15 (Bernie Moreno)	senator
+S15.party	R	party letter	fig_24_senators_anthropic_beside_owners.tsv	data row 15 (Bernie Moreno)	party
+S15.role	member	role in words (code segments and Ex Officio lists dropped)	fig_24_senators_anthropic_beside_owners.tsv	data row 15 (Bernie Moreno)	banking_role
+S15.anthropic_usd	19500.00	amount drawn: Anthropic's employees and PAC	fig_24_senators_anthropic_beside_owners.tsv	data row 15 (Bernie Moreno)	anthropic_usd
+S15.owners_usd	66342.70	amount drawn: employees and PACs of Anthropic's owners	fig_24_senators_anthropic_beside_owners.tsv	data row 15 (Bernie Moreno)	owners_usd
+S15.anthropic_label	$19,500	bar label, rounded to the dollar	fig_24_senators_anthropic_beside_owners.tsv	data row 15 (Bernie Moreno)	anthropic_usd
+S15.owners_label	$66,343	bar label, rounded to the dollar	fig_24_senators_anthropic_beside_owners.tsv	data row 15 (Bernie Moreno)	owners_usd
+S15.anthropic_larger	0	mark: Anthropic's is the larger	fig_24_senators_anthropic_beside_owners.tsv	data row 15 (Bernie Moreno)	anthropic_usd>owners_usd
+S16.name	Raphael G. Warnock	senator name	fig_24_senators_anthropic_beside_owners.tsv	data row 16 (Raphael G. Warnock)	senator
+S16.party	D	party letter	fig_24_senators_anthropic_beside_owners.tsv	data row 16 (Raphael G. Warnock)	party
+S16.role	Economic Policy ranking member	role in words: the subcommittee's name as the Senate's saved list gives it, and its position there (Chairman or Ranking) written as chair or ranking member (the table cell holds a code)	SSBK.xml	subcommittee 'Subcommittee on Economic Policy', member Raphael G. Warnock	position
+S16.anthropic_usd	50000.00	amount drawn: Anthropic's employees and PAC	fig_24_senators_anthropic_beside_owners.tsv	data row 16 (Raphael G. Warnock)	anthropic_usd
+S16.owners_usd	62345.15	amount drawn: employees and PACs of Anthropic's owners	fig_24_senators_anthropic_beside_owners.tsv	data row 16 (Raphael G. Warnock)	owners_usd
+S16.anthropic_label	$50,000	bar label, rounded to the dollar	fig_24_senators_anthropic_beside_owners.tsv	data row 16 (Raphael G. Warnock)	anthropic_usd
+S16.owners_label	$62,345	bar label, rounded to the dollar	fig_24_senators_anthropic_beside_owners.tsv	data row 16 (Raphael G. Warnock)	owners_usd
+S16.anthropic_larger	0	mark: Anthropic's is the larger	fig_24_senators_anthropic_beside_owners.tsv	data row 16 (Raphael G. Warnock)	anthropic_usd>owners_usd
+S17.name	Mike Crapo	senator name	fig_24_senators_anthropic_beside_owners.tsv	data row 17 (Mike Crapo)	senator
+S17.party	R	party letter	fig_24_senators_anthropic_beside_owners.tsv	data row 17 (Mike Crapo)	party
+S17.role	member	role in words (code segments and Ex Officio lists dropped)	fig_24_senators_anthropic_beside_owners.tsv	data row 17 (Mike Crapo)	banking_role
+S17.anthropic_usd	0.00	amount drawn: Anthropic's employees and PAC	fig_24_senators_anthropic_beside_owners.tsv	data row 17 (Mike Crapo)	anthropic_usd
+S17.owners_usd	61000.00	amount drawn: employees and PACs of Anthropic's owners	fig_24_senators_anthropic_beside_owners.tsv	data row 17 (Mike Crapo)	owners_usd
+S17.anthropic_label	$0	bar label, rounded to the dollar	fig_24_senators_anthropic_beside_owners.tsv	data row 17 (Mike Crapo)	anthropic_usd
+S17.owners_label	$61,000	bar label, rounded to the dollar	fig_24_senators_anthropic_beside_owners.tsv	data row 17 (Mike Crapo)	owners_usd
+S17.anthropic_larger	0	mark: Anthropic's is the larger	fig_24_senators_anthropic_beside_owners.tsv	data row 17 (Mike Crapo)	anthropic_usd>owners_usd
+S18.name	Andy Kim	senator name	fig_24_senators_anthropic_beside_owners.tsv	data row 18 (Andy Kim)	senator
+S18.party	D	party letter	fig_24_senators_anthropic_beside_owners.tsv	data row 18 (Andy Kim)	party
+S18.role	National Security and International Trade and Finance ranking member	role in words: the subcommittee's name as the Senate's saved list gives it, and its position there (Chairman or Ranking) written as chair or ranking member (the table cell holds a code)	SSBK.xml	subcommittee 'Subcommittee on National Security and  International Trade and Finance', member Andy Kim	position
+S18.anthropic_usd	500.00	amount drawn: Anthropic's employees and PAC	fig_24_senators_anthropic_beside_owners.tsv	data row 18 (Andy Kim)	anthropic_usd
+S18.owners_usd	49252.50	amount drawn: employees and PACs of Anthropic's owners	fig_24_senators_anthropic_beside_owners.tsv	data row 18 (Andy Kim)	owners_usd
+S18.anthropic_label	$500	bar label, rounded to the dollar	fig_24_senators_anthropic_beside_owners.tsv	data row 18 (Andy Kim)	anthropic_usd
+S18.owners_label	$49,253	bar label, rounded to the dollar	fig_24_senators_anthropic_beside_owners.tsv	data row 18 (Andy Kim)	owners_usd
+S18.anthropic_larger	0	mark: Anthropic's is the larger	fig_24_senators_anthropic_beside_owners.tsv	data row 18 (Andy Kim)	anthropic_usd>owners_usd
+S19.name	Cynthia M. Lummis	senator name	fig_24_senators_anthropic_beside_owners.tsv	data row 19 (Cynthia M. Lummis)	senator
+S19.party	R	party letter	fig_24_senators_anthropic_beside_owners.tsv	data row 19 (Cynthia M. Lummis)	party
+S19.role	Digital Assets chair	role in words (code segments and Ex Officio lists dropped)	fig_24_senators_anthropic_beside_owners.tsv	data row 19 (Cynthia M. Lummis)	banking_role
+S19.anthropic_usd	0.00	amount drawn: Anthropic's employees and PAC	fig_24_senators_anthropic_beside_owners.tsv	data row 19 (Cynthia M. Lummis)	anthropic_usd
+S19.owners_usd	37250.00	amount drawn: employees and PACs of Anthropic's owners	fig_24_senators_anthropic_beside_owners.tsv	data row 19 (Cynthia M. Lummis)	owners_usd
+S19.anthropic_label	$0	bar label, rounded to the dollar	fig_24_senators_anthropic_beside_owners.tsv	data row 19 (Cynthia M. Lummis)	anthropic_usd
+S19.owners_label	$37,250	bar label, rounded to the dollar	fig_24_senators_anthropic_beside_owners.tsv	data row 19 (Cynthia M. Lummis)	owners_usd
+S19.anthropic_larger	0	mark: Anthropic's is the larger	fig_24_senators_anthropic_beside_owners.tsv	data row 19 (Cynthia M. Lummis)	anthropic_usd>owners_usd
+S20.name	Kevin Cramer	senator name	fig_24_senators_anthropic_beside_owners.tsv	data row 20 (Kevin Cramer)	senator
+S20.party	R	party letter	fig_24_senators_anthropic_beside_owners.tsv	data row 20 (Kevin Cramer)	party
+S20.role	member	role in words (code segments and Ex Officio lists dropped)	fig_24_senators_anthropic_beside_owners.tsv	data row 20 (Kevin Cramer)	banking_role
+S20.anthropic_usd	57000.00	amount drawn: Anthropic's employees and PAC	fig_24_senators_anthropic_beside_owners.tsv	data row 20 (Kevin Cramer)	anthropic_usd
+S20.owners_usd	36117.31	amount drawn: employees and PACs of Anthropic's owners	fig_24_senators_anthropic_beside_owners.tsv	data row 20 (Kevin Cramer)	owners_usd
+S20.anthropic_label	$57,000	bar label, rounded to the dollar	fig_24_senators_anthropic_beside_owners.tsv	data row 20 (Kevin Cramer)	anthropic_usd
+S20.owners_label	$36,117	bar label, rounded to the dollar	fig_24_senators_anthropic_beside_owners.tsv	data row 20 (Kevin Cramer)	owners_usd
+S20.anthropic_larger	1	mark: Anthropic's is the larger	fig_24_senators_anthropic_beside_owners.tsv	data row 20 (Kevin Cramer)	anthropic_usd>owners_usd
+S21.name	Chris Van Hollen	senator name	fig_24_senators_anthropic_beside_owners.tsv	data row 21 (Chris Van Hollen)	senator
+S21.party	D	party letter	fig_24_senators_anthropic_beside_owners.tsv	data row 21 (Chris Van Hollen)	party
+S21.role	member	role in words (code segments and Ex Officio lists dropped)	fig_24_senators_anthropic_beside_owners.tsv	data row 21 (Chris Van Hollen)	banking_role
+S21.anthropic_usd	84000.00	amount drawn: Anthropic's employees and PAC	fig_24_senators_anthropic_beside_owners.tsv	data row 21 (Chris Van Hollen)	anthropic_usd
+S21.owners_usd	30303.86	amount drawn: employees and PACs of Anthropic's owners	fig_24_senators_anthropic_beside_owners.tsv	data row 21 (Chris Van Hollen)	owners_usd
+S21.anthropic_label	$84,000	bar label, rounded to the dollar	fig_24_senators_anthropic_beside_owners.tsv	data row 21 (Chris Van Hollen)	anthropic_usd
+S21.owners_label	$30,304	bar label, rounded to the dollar	fig_24_senators_anthropic_beside_owners.tsv	data row 21 (Chris Van Hollen)	owners_usd
+S21.anthropic_larger	1	mark: Anthropic's is the larger	fig_24_senators_anthropic_beside_owners.tsv	data row 21 (Chris Van Hollen)	anthropic_usd>owners_usd
+S22.name	Elizabeth Warren	senator name	fig_24_senators_anthropic_beside_owners.tsv	data row 22 (Elizabeth Warren)	senator
+S22.party	D	party letter	fig_24_senators_anthropic_beside_owners.tsv	data row 22 (Elizabeth Warren)	party
+S22.role	Banking committee ranking member	role in words (code segments and Ex Officio lists dropped)	fig_24_senators_anthropic_beside_owners.tsv	data row 22 (Elizabeth Warren)	banking_role
+S22.anthropic_usd	0.00	amount drawn: Anthropic's employees and PAC	fig_24_senators_anthropic_beside_owners.tsv	data row 22 (Elizabeth Warren)	anthropic_usd
+S22.owners_usd	14777.84	amount drawn: employees and PACs of Anthropic's owners	fig_24_senators_anthropic_beside_owners.tsv	data row 22 (Elizabeth Warren)	owners_usd
+S22.anthropic_label	$0	bar label, rounded to the dollar	fig_24_senators_anthropic_beside_owners.tsv	data row 22 (Elizabeth Warren)	anthropic_usd
+S22.owners_label	$14,778	bar label, rounded to the dollar	fig_24_senators_anthropic_beside_owners.tsv	data row 22 (Elizabeth Warren)	owners_usd
+S22.anthropic_larger	0	mark: Anthropic's is the larger	fig_24_senators_anthropic_beside_owners.tsv	data row 22 (Elizabeth Warren)	anthropic_usd>owners_usd
+S23.name	John Kennedy	senator name	fig_24_senators_anthropic_beside_owners.tsv	data row 23 (John Kennedy)	senator
+S23.party	R	party letter	fig_24_senators_anthropic_beside_owners.tsv	data row 23 (John Kennedy)	party
+S23.role	Economic Policy chair	role in words: the subcommittee's name as the Senate's saved list gives it, and its position there (Chairman or Ranking) written as chair or ranking member (the table cell holds a code)	SSBK.xml	subcommittee 'Subcommittee on Economic Policy', member John Kennedy	position
+S23.anthropic_usd	0.00	amount drawn: Anthropic's employees and PAC	fig_24_senators_anthropic_beside_owners.tsv	data row 23 (John Kennedy)	anthropic_usd
+S23.owners_usd	5530.36	amount drawn: employees and PACs of Anthropic's owners	fig_24_senators_anthropic_beside_owners.tsv	data row 23 (John Kennedy)	owners_usd
+S23.anthropic_label	$0	bar label, rounded to the dollar	fig_24_senators_anthropic_beside_owners.tsv	data row 23 (John Kennedy)	anthropic_usd
+S23.owners_label	$5,530	bar label, rounded to the dollar	fig_24_senators_anthropic_beside_owners.tsv	data row 23 (John Kennedy)	owners_usd
+S23.anthropic_larger	0	mark: Anthropic's is the larger	fig_24_senators_anthropic_beside_owners.tsv	data row 23 (John Kennedy)	anthropic_usd>owners_usd
+S24.name	Tina Smith	senator name	fig_24_senators_anthropic_beside_owners.tsv	data row 24 (Tina Smith)	senator
+S24.party	D	party letter	fig_24_senators_anthropic_beside_owners.tsv	data row 24 (Tina Smith)	party
+S24.role	Housing, Transportation, and Community Development ranking member	role in words (code segments and Ex Officio lists dropped)	fig_24_senators_anthropic_beside_owners.tsv	data row 24 (Tina Smith)	banking_role
+S24.anthropic_usd	0.00	amount drawn: Anthropic's employees and PAC	fig_24_senators_anthropic_beside_owners.tsv	data row 24 (Tina Smith)	anthropic_usd
+S24.owners_usd	5510.00	amount drawn: employees and PACs of Anthropic's owners	fig_24_senators_anthropic_beside_owners.tsv	data row 24 (Tina Smith)	owners_usd
+S24.anthropic_label	$0	bar label, rounded to the dollar	fig_24_senators_anthropic_beside_owners.tsv	data row 24 (Tina Smith)	anthropic_usd
+S24.owners_label	$5,510	bar label, rounded to the dollar	fig_24_senators_anthropic_beside_owners.tsv	data row 24 (Tina Smith)	owners_usd
+S24.anthropic_larger	0	mark: Anthropic's is the larger	fig_24_senators_anthropic_beside_owners.tsv	data row 24 (Tina Smith)	anthropic_usd>owners_usd
+T.members	24	total recomputed from the 24 rows; equals totals.tsv	totals.tsv	members	value
+T.anthropic_usd	1129700.00	total recomputed from the 24 rows; equals totals.tsv	totals.tsv	anthropic_usd	value
+T.owners_usd	3501841.11	total recomputed from the 24 rows; equals totals.tsv	totals.tsv	owners_usd	value
+T.owners_times_anthropic	3.10	total recomputed from the 24 rows; equals totals.tsv	totals.tsv	owners_times_anthropic	value
+T.members_with_more_from_owners_than_from_anthropic	21	total recomputed from the 24 rows; equals totals.tsv	totals.tsv	members_with_more_from_owners_than_from_anthropic	value
+T.members_with_no_anthropic_money	7	total recomputed from the 24 rows; equals totals.tsv	totals.tsv	members_with_no_anthropic_money	value
+T.anthropic_label	$1,129,700.00	total, printed	totals.tsv	anthropic_usd	value
+T.owners_label	$3,501,841.11	total, printed	totals.tsv	owners_usd	value
+T.zero_names	Ruben Gallego; Thom Tillis; Mike Crapo; Cynthia M. Lummis; Elizabeth Warren; John Kennedy; Tina Smith	members with no Anthropic money (anthropic_usd 0.00), table order	fig_24_senators_anthropic_beside_owners.tsv	rows with anthropic_usd 0.00	senator
+T.flip_names	Pete Ricketts; Kevin Cramer; Chris Van Hollen	members where Anthropic's is the larger, table order	fig_24_senators_anthropic_beside_owners.tsv	rows with anthropic_usd > owners_usd	senator
+T.max_usd	861208.00	largest amount drawn (the axis ends at $900,000, typed in build/build.py)	fig_24_senators_anthropic_beside_owners.tsv	max of both drawn columns	anthropic_usd, owners_usd
+P1.organisation	Goldman Sachs	named pair: organisation	idea_named_pairs.tsv	data row 1	organisation
+P1.senator	David McCormick	named pair: senator	idea_named_pairs.tsv	data row 1	senator
+P1.usd	137343.56	named pair: amount	idea_named_pairs.tsv	data row 1	usd
+P1.usd_label	$137,343.56	named pair: amount, printed	idea_named_pairs.tsv	data row 1	usd
+P2.organisation	Goldman Sachs	named pair: organisation	idea_named_pairs.tsv	data row 2	organisation
+P2.senator	Mark R. Warner	named pair: senator	idea_named_pairs.tsv	data row 2	senator
+P2.usd	119400.00	named pair: amount	idea_named_pairs.tsv	data row 2	usd
+P2.usd_label	$119,400.00	named pair: amount, printed	idea_named_pairs.tsv	data row 2	usd
+P3.organisation	Alphabet / Google	named pair: organisation	idea_named_pairs.tsv	data row 3	organisation
+P3.senator	Mark R. Warner	named pair: senator	idea_named_pairs.tsv	data row 3	senator
+P3.usd	113987.50	named pair: amount	idea_named_pairs.tsv	data row 3	usd
+P3.usd_label	$113,987.50	named pair: amount, printed	idea_named_pairs.tsv	data row 3	usd
+P4.organisation	Capital Group	named pair: organisation	idea_named_pairs.tsv	data row 4	organisation
+P4.senator	Bill Hagerty	named pair: senator	idea_named_pairs.tsv	data row 4	senator
+P4.usd	105000.00	named pair: amount	idea_named_pairs.tsv	data row 4	usd
+P4.usd_label	$105,000.00	named pair: amount, printed	idea_named_pairs.tsv	data row 4	usd
+P5.organisation	Microsoft	named pair: organisation	idea_named_pairs.tsv	data row 5	organisation
+P5.senator	Mark R. Warner	named pair: senator	idea_named_pairs.tsv	data row 5	senator
+P5.usd	74561.00	named pair: amount	idea_named_pairs.tsv	data row 5	usd
+P5.usd_label	$74,561.00	named pair: amount, printed	idea_named_pairs.tsv	data row 5	usd
+NV.nvidia_employees_usd	12182.29	NVIDIA line, from totals.tsv	totals.tsv	nvidia_employees_usd	value
+NV.nvidia_employees_usd_label	$12,182.29	NVIDIA line, printed	totals.tsv	nvidia_employees_usd	value
+NV.nvidia_pac_usd	0.00	NVIDIA line, from totals.tsv	totals.tsv	nvidia_pac_usd	value
+NV.nvidia_pac_usd_label	$0.00	NVIDIA line, printed	totals.tsv	nvidia_pac_usd	value
+NV.anthropic_employees_usd	1108700.00	NVIDIA line, from totals.tsv	totals.tsv	anthropic_employees_usd	value
+NV.anthropic_employees_usd_label	$1,108,700.00	NVIDIA line, printed	totals.tsv	anthropic_employees_usd	value
+NV.anthropic_employees_times_nvidia_employees	91.0	NVIDIA line, from totals.tsv	totals.tsv	anthropic_employees_times_nvidia_employees	value
+NV.dates	commitment announced Nov. 18, 2025; Series G, Feb. 12, 2026	NVIDIA on the roster: dates as the table author's note (N1) gives them	the table author's note (not public)	its NVIDIA line	text
+S19.through_note	filings through Sept. 30, 2026	filings-through date where it differs from the most common	fig_24_senators_anthropic_beside_owners.tsv	data row 19 (Cynthia M. Lummis)	filings_through
+H.headline	21 of the 24 Senate Banking members received more from the employees and PACs of Anthropic's owners than from Anthropic itself	headline, composed	totals.tsv	members_with_more_from_owners_than_from_anthropic; members	value
+F.times	3.10 times	strip: ratio, printed	totals.tsv	owners_times_anthropic	value
+F.zero_line	7 of the 24 have no Anthropic money: Ruben Gallego, Thom Tillis, Mike Crapo, Cynthia M. Lummis, Elizabeth Warren, John Kennedy, Tina Smith.	strip line, composed	fig_24_senators_anthropic_beside_owners.tsv	rows with anthropic_usd 0.00	senator
+F.flip_line	Anthropic's is the larger for 3: Pete Ricketts, Kevin Cramer, Chris Van Hollen.	strip line, composed	fig_24_senators_anthropic_beside_owners.tsv	rows with anthropic_usd > owners_usd	senator
+P1.text	Goldman Sachs to David McCormick	named pair, composed	idea_named_pairs.tsv	data row 1	organisation; senator
+P2.text	Goldman Sachs to Mark R. Warner	named pair, composed	idea_named_pairs.tsv	data row 2	organisation; senator
+P3.text	Alphabet / Google to Mark R. Warner	named pair, composed	idea_named_pairs.tsv	data row 3	organisation; senator
+P4.text	Capital Group to Bill Hagerty	named pair, composed	idea_named_pairs.tsv	data row 4	organisation; senator
+P5.text	Microsoft to Mark R. Warner	named pair, composed	idea_named_pairs.tsv	data row 5	organisation; senator
+NV.line1	NVIDIA is itself on the roster of Anthropic's investors (commitment announced Nov. 18, 2025; Series G, Feb. 12, 2026).	NVIDIA line, copied from the table author's note (N1), with a full stop added	the table author's note (not public)	its NVIDIA line	text
+NV.line2	Its employees gave the 24 $12,182.29; its PAC column is $0.00. Anthropic's employees gave $1,108,700.00, 91.0 times as much.	NVIDIA line, composed from totals.tsv	totals.tsv	nvidia_employees_usd; nvidia_pac_usd; anthropic_employees_usd; anthropic_employees_times_nvidia_employees	value
+F.source_tail	Counted by script from the filings.	source line sentence, copied from the table author's note (N1), as amended 2026-12-08T06:17:06Z	the table author's note (not public)	Amended 2026-12-08T06:17:06Z	text
