@@ -1,0 +1,20 @@
+n	text	sentence	rests_on
+1	short	People who list Anthropic as their employer gave 1,317 gifts to members of Congress.	lines
+2	short	454 of them are dated the same day as another such giver's gift to the same member.	main.count
+3	short	I dealt each month's days out again 1,000 times.	runs
+4	short	The highest count was 286, the average 240.	main.shuffle_max; main.shuffle_mean_whole
+5	long	Gifts from Anthropic's employees land on the same member of Congress on the same day 1.89 times as often as the average shuffle of the days gives.	main.ratio; main.count; main.shuffle_mean
+6	long	98 givers who list Anthropic as their employer gave every gift in the study's main count.	givers; lines
+7	long	454 times.	main.count
+8	long	About a third of the gifts.	SD1:observed_pct.words; SD1:observed_pct; main.count; lines
+9	long	And do it a thousand times over.	SD1:runs.word; runs
+10	long	The highest of them all is 286.	main.shuffle_max
+11	long	Campaign committees, joint fundraisers and leadership PACs each come out well above their own shuffle.	campaign.ratio; joint.ratio; leadership.ratio; campaign.runs_at_or_above; joint.runs_at_or_above; leadership.runs_at_or_above
+12	long	And the last days before an election draw gifts from everyone: two of the six biggest days come from the 48-hour notices filed then, and the biggest of all, seven givers, falls five days before Utah's primary day.	SD1:big.notice_days; SD1:member_days_5plus.word; SD1:big5.date_from; SD1:big6.date_from; SD1:dates.notice_first; SD1:dates.notice_last; SD1:FEC.utah_48h; SD1:Q.methods_notices; SD1:largest_member_day.word; SD1:big1.days_to_primary; SD1:FEC.utah_primary
+13	long	So I took out the lines the record marks as a share of a joint fundraiser's gift, a conduit's report or a 48-hour notice.	SD1:dates.share; SD1:dates.conduit; SD1:dates.notice; SD1:Q.methods_notices; no_shares.lines
+14	long	The count is still 1.99 times its shuffle.	no_shares.ratio; no_shares.count; no_shares.shuffle_mean
+15	long	I took out the six biggest days instead.	SD1:member_days_5plus.word; member_days_5plus
+16	long	Still 1.84 times.	no_big6.ratio; no_big6.count; no_big6.shuffle_mean
+17	long	The grey bar at 1.0 is what the average shuffle of the days gives.	grey.ratio
+18	long	The red bar is the calendar as filed: 1.89.	main.ratio
+19	long	Only the days moved, and the count fell to about half.	SD1:shuffle_over_observed; main.shuffle_mean; main.count

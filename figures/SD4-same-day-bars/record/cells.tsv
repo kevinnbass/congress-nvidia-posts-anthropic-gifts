@@ -1,0 +1,8 @@
+id	value	what
+lines	1317	gift lines in the table
+givers	98	givers by name_on_cards
+members	212	members by member_key
+last_date	2026-10-29	the latest date in the table
+conduit	50	lines from a conduit's report
+member_days_5plus	6	member-days of five or more givers
+runs	1000	shuffled calendars of each bar
