@@ -1,0 +1,59 @@
+element_id	form	role	size_px_on_1500	weight	text	rests_on
+h1	sq	headline	56	bold	Anthropic's own lobbying reports name four bills referred to House Energy and Commerce. The House passed two; none is law.	
+sub.m	sq	sub-head: the measure with M1, M2, M3	24	regular	Its 54 members received 2.24 times the House's dollars a member from Anthropic's employees; 1.63 without its three largest. 30 of its 54 received any such gift; in the House, 149 of 431.	M.n; M.mult; M.m2; M.k3; M.with; H.with; H.n
+sub.b	sq	sub-head: the base rates and the list	24	regular	Of the 34 bills reports filed for Anthropic name by number (2025 to Q3 2026), 12 are House bills; 4 were referred to it, as were 56 of the 175 House bills with AI in the title.	BR.list; LIST.span2; BR.house; BR.ec; BR.aiec; BR.ai
+key.tile	sq	key (beside a tile swatch)	23	regular	gifts to the sponsor from people who list Anthropic as their employer, any year; not to the bill	
+key.red	sq	key (beside a red dot)	23	regular	furthest step	
+hd.tile	sq	column head	23	bold	SPONSOR	
+hd.q	sq	column head (a filled cell: that quarter's report names the bill by number)	23	bold	NAMED IN ANTHROPIC'S OWN REPORTS, 2026	
+hd.q1	sq	quarter head	23	bold	Q1	
+hd.q2	sq	quarter head	23	bold	Q2	
+hd.q3	sq	quarter head	23	bold	Q3	
+hd.count	sq	column head	23	bold	CLIENTS NAMING IT, Dec. 9, 2026	C.day
+hd.INREF	sq	station head (once, over the tracks)	23	bold	REFERRED	
+hd.SUB	sq	station head (once, over the tracks)	23	bold	SUB-COMMITTEE	
+hd.COM	sq	station head (once, over the tracks)	23	bold	COMMITTEE	
+hd.REP	sq	station head (once, over the tracks)	23	bold	REPORTED	
+hd.PASS	sq	station head (once, over the tracks)	23	bold	PASSED THE HOUSE	
+hd.SEN	sq	station head (once, over the tracks)	23	bold	IN THE SENATE	
+hd.SFL	sq	station head (once, over the tracks)	23	bold	SENATE FLOOR	
+t5360.name	sq	sponsor tile: name	23	bold	Erin Houchin, R-IN	B5360.sponsor; B5360.ps
+t5360.usd	sq	sponsor tile: amount	46	bold	$18,400	S5360.usd
+t5360.place	sq	sponsor tile: place	23	regular	No. 78 in the House	S5360.place
+r5360.num	sq	bill number and short title	34	bold	H.R. 5360 · AWARE Act	B5360.num; B5360.short
+s5360.IN	sq	station date (introduced and referred, the same day)	23	regular	Sept. 15, 2025	B5360.st.IN; B5360.st.REF
+s5360.FUR	sq	station date of the furthest step (red)	23	bold	Dec. 11, 2025	B5360.fur
+cnt5360.n	sq	clients' count	34	bold	12	C5360.n
+cnt5360.l	sq	clients' count: the quarters counted	23	regular	2025 Q3 to 2026 Q3	
+st5360	sq	what the record says of the bill now (one line, at most 110 characters)	24	regular	Forwarded by subcommittee to full committee by voice vote. No further action in the record to Dec. 4, 2026.	REC.day
+t7757.name	sq	sponsor tile: name	23	bold	Brett Guthrie, R-KY	B7757.sponsor; B7757.ps
+t7757.usd	sq	sponsor tile: amount	46	bold	$147,413	S7757.usd
+t7757.place	sq	sponsor tile: place	23	regular	first in the House	S7757.place
+r7757.num	sq	bill number and short title	34	bold	H.R. 7757 · KIDS Act	B7757.num; B7757.short
+s7757.IN	sq	station date (introduced and referred, the same day)	23	regular	March 3, 2026	B7757.st.IN; B7757.st.REF
+s7757.FUR	sq	station date of the furthest step (red)	23	bold	July 13, 2026	B7757.fur
+cnt7757.n	sq	clients' count	34	bold	more than 80	C7757.n
+cnt7757.l	sq	clients' count: the quarters counted	23	regular	Q1 to Q3 2026	
+st7757	sq	what the record says of the bill now (one line, at most 110 characters)	24	regular	Passed the House 267 - 117 on June 29, 2026. In the Senate, referred to Commerce, Science, and Transportation.	B7757.vote; B7757.passd; B7757.senc
+t9340.name	sq	sponsor tile: name	23	bold	Gabe Evans, R-CO	B9340.sponsor; B9340.ps
+t9340.usd	sq	sponsor tile: amount	46	bold	$0	S9340.usd
+t9340.place	sq	sponsor tile: place	23	regular	no such gift	
+r9340.num	sq	bill number and short title	34	bold	H.R. 9340 · Ratepayer Protection Act	B9340.num; B9340.short
+s9340.IN	sq	station date (introduced and referred, the same day)	23	regular	June 18, 2026	B9340.st.IN; B9340.st.REF
+s9340.FUR	sq	station date of the furthest step (red)	23	bold	Sept. 28, 2026	B9340.fur
+cnt9340.n	sq	clients' count	34	bold	more than 80	C9340.n
+cnt9340.l	sq	clients' count: the quarters counted	23	regular	Q2 to Q3 2026	
+st9340	sq	what the record says of the bill now (one line, at most 110 characters)	24	regular	Passed the House 417 - 3. Senate: cloture on the motion to proceed not invoked, 57 - 43, Sept. 30, 2026.	B9340.vote; B9340.cl; B9340.cloture_date
+t9925.name	sq	sponsor tile: name	23	bold	Jay Obernolte, R-CA	B9925.sponsor; B9925.ps
+t9925.usd	sq	sponsor tile: amount	46	bold	$102,257	S9925.usd
+t9925.place	sq	sponsor tile: place	23	regular	second in the House	S9925.place
+r9925.num	sq	bill number and short title	34	bold	H.R. 9925 · FRONTIER Act	B9925.num; B9925.short
+s9925.FUR	sq	station date of the furthest step (red)	23	bold	July 23, 2026	B9925.fur
+cnt9925.n	sq	clients' count	34	bold	26	C9925.n
+cnt9925.l	sq	clients' count: the quarters counted	23	regular	Q3 2026	
+st9925	sq	what the record says of the bill now (one line, at most 110 characters)	24	regular	Also referred to Science, Space, and Technology. No further action in the record to Dec. 4, 2026.	B9925.addl; REC.day
+c1	sq	caution	23	bold	A record of gifts shows who gave and who received, not why.	
+c2	sq	caution	23	bold	Naming a bill in a lobbying report is not a position on it.	
+f.roster	sq	foot: the count and the roster (M4)	23	regular	Gifts: the study's main count. House: the Clerk's list of Dec. 7, 2026; a member on several committees counts in each.	ROSTER.day
+f.notice	sq	foot: the standing notice	23	regular	Made by scripts and AI models; not checked by a person.	
+f.src	sq	foot: sources	23	regular	Sources: govinfo.gov bill record to Dec. 4, 2026 · lda.gov · github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts	REC.day

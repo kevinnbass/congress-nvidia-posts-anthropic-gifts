@@ -1,0 +1,91 @@
+n	text	sentence	rests_on	where
+1	picture	Anthropic's own lobbying reports name four bills referred to House Energy and Commerce. The House passed two; none is law.	BR.ec; PASS.n; LAW.n; B7757.st.PASS; B9340.st.PASS; Q1.7757; Q2.7757; Q3.5360; Q3.9340; Q3.9925	elements.tsv h1
+2	picture	Its 54 members received 2.24 times the House's dollars a member from Anthropic's employees; 1.63 without its three largest. 30 of its 54 received any such gift; in the House, 149 of 431.	M.n; M.mult; M.m2; M.k3; M.with; H.with; H.n	elements.tsv sub.m
+3	picture	Of the 34 bills reports filed for Anthropic name by number (2025 to Q3 2026), 12 are House bills; 4 were referred to it, as were 56 of the 175 House bills with AI in the title.	BR.list; LIST.span2; BR.house; BR.ec; BR.aiec; BR.ai	elements.tsv sub.b
+4	picture	Forwarded by subcommittee to full committee by voice vote. No further action in the record to Dec. 4, 2026.	B5360.fwd; REC.day	elements.tsv st5360
+5	picture	Passed the House 267 - 117 on June 29, 2026. In the Senate, referred to Commerce, Science, and Transportation.	B7757.vote; B7757.passd; B7757.senref; B7757.senc	elements.tsv st7757
+6	picture	Passed the House 417 - 3. Senate: cloture on the motion to proceed not invoked, 57 - 43, Sept. 30, 2026.	B9340.vote; B9340.cl; B9340.cloture_date	elements.tsv st9340
+7	picture	Also referred to Science, Space, and Technology. No further action in the record to Dec. 4, 2026.	B9925.addl; B9925.ref; REC.day	elements.tsv st9925
+8	picture	Gifts: the study's main count. House: the Clerk's list of Dec. 7, 2026; a member on several committees counts in each.	ROSTER.day	elements.tsv f.roster
+9	ME1 text	Since the start of 2025 they name 34 bills by number.	BR.list; LIST.span	the text that goes with the ME1 picture (not in this folder), sentence 1
+10	ME1 text	Four of the 34 were referred to Energy and Commerce.	BR.ec; BR.list	the text that goes with the ME1 picture (not in this folder), sentence 2
+11	ME1 text	The other two are Erin Houchin's AWARE Act and Gabe Evans's Ratepayer Protection Act. Houchin received $18,400. Evans received none.	OTHER.n; B5360.short; B5360.sponsor; B9340.short; B9340.sponsor; S5360.usd; S9340.usd	the text that goes with the ME1 picture (not in this folder), sentence 3
+12	ME1 text	Anthropic's own reports name all four.	BR.ec; Q1.7757; Q2.7757; Q3.5360; Q3.9340; Q3.9925	the text that goes with the ME1 picture (not in this folder), sentence 4
+13	ME1 text	This year more than 80 clients' reports name the KIDS Act.	C7757.n; B7757.short	the text that goes with the ME1 picture (not in this folder), sentence 5
+14	ME1 text	26 name the FRONTIER Act.	C9925.n; B9925.short	the text that goes with the ME1 picture (not in this folder), sentence 6
+15	ME1 text	The reports filed for Anthropic name 12 House bills; 4 went to this committee.	BR.house; BR.ec	the text that goes with the ME1 picture (not in this folder), sentence 7
+16	ME1 text	Of the 175 House bills with AI in the title, 56 did.	BR.ai; BR.aiec	the text that goes with the ME1 picture (not in this folder), sentence 8
+17	short text	Anthropic's own lobbying reports name four bills referred to House Energy and Commerce.	BR.ec; Q1.7757; Q2.7757; Q3.5360; Q3.9340; Q3.9925	texts/claim.txt (the text that goes with the picture; not in this folder)
+18	short text	The House passed two; none is law.	PASS.n; LAW.n; B7757.st.PASS; B9340.st.PASS	texts/claim.txt (the text that goes with the picture; not in this folder)
+19	short text	Sponsors' gifts from Anthropic's employees: $18,400, $147,413, no such gift, $102,257.	B5360.sponsor; B7757.sponsor; B9340.sponsor; B9925.sponsor; S5360.usd; S7757.usd; S9340.usd; S9925.usd	texts/claim.txt (the text that goes with the picture; not in this folder)
+20	short text	Of 175 House bills with AI in the title, 56 were referred there.	BR.ai; BR.aiec	texts/claim.txt (the text that goes with the picture; not in this folder)
+21	long text	Anthropic's own lobbying reports name four bills referred to House Energy and Commerce.	BR.ec; Q1.7757; Q2.7757; Q3.5360; Q3.9340; Q3.9925	texts/long_post.txt (the text that goes with the picture; not in this folder)
+22	long text	The House passed two; none is law.	PASS.n; LAW.n; B7757.st.PASS; B9340.st.PASS	texts/long_post.txt (the text that goes with the picture; not in this folder)
+23	long text	It starts with the AWARE Act.	B5360.short	texts/long_post.txt (the text that goes with the picture; not in this folder)
+24	long text	Erin Houchin introduced it.	B5360.sponsor	texts/long_post.txt (the text that goes with the picture; not in this folder)
+25	long text	On Dec. 11, 2025 it was "Forwarded by Subcommittee to Full Committee" by voice vote.	B5360.fwd; B5360.fur	texts/long_post.txt (the text that goes with the picture; not in this folder)
+26	long text	Its own record shows nothing more; its title is also a part of the KIDS Act.	B7757.short; AW.type	texts/long_post.txt (the text that goes with the picture; not in this folder)
+27	long text	Next, the KIDS Act.	B7757.short	texts/long_post.txt (the text that goes with the picture; not in this folder)
+28	long text	Brett Guthrie introduced it.	B7757.sponsor	texts/long_post.txt (the text that goes with the picture; not in this folder)
+29	long text	It passed the House 267 - 117 on June 29.	B7757.vote; B7757.st.PASS	texts/long_post.txt (the text that goes with the picture; not in this folder)
+30	long text	In the Senate it was referred to Commerce, Science, and Transportation.	B7757.senc; B7757.senref	texts/long_post.txt (the text that goes with the picture; not in this folder)
+31	long text	The Ratepayer Protection Act.	B9340.short	texts/long_post.txt (the text that goes with the picture; not in this folder)
+32	long text	Gabe Evans introduced it.	B9340.sponsor	texts/long_post.txt (the text that goes with the picture; not in this folder)
+33	long text	It passed the House.	B9340.st.PASS	texts/long_post.txt (the text that goes with the picture; not in this folder)
+34	long text	On Sept. 30 the Senate voted on cloture on the motion to proceed.	B9340.cl; B9340.cloture_date	texts/long_post.txt (the text that goes with the picture; not in this folder)
+35	long text	Cloture was not invoked.	B9340.cloture	texts/long_post.txt (the text that goes with the picture; not in this folder)
+36	long text	The FRONTIER Act.	B9925.short	texts/long_post.txt (the text that goes with the picture; not in this folder)
+37	long text	Jay Obernolte introduced it.	B9925.sponsor	texts/long_post.txt (the text that goes with the picture; not in this folder)
+38	long text	It was referred on July 23.	B9925.fur	texts/long_post.txt (the text that goes with the picture; not in this folder)
+39	long text	Four bills.	BR.ec	texts/long_post.txt (the text that goes with the picture; not in this folder)
+40	long text	Two were also referred to another committee, and Foreign Affairs was referred four of the named House bills too.	ELSE.n; FA.n; BR.house	texts/long_post.txt (the text that goes with the picture; not in this folder)
+41	long text	Anthropic's own reports name all four.	BR.ec; Q1.7757; Q2.7757; Q3.5360; Q3.9340; Q3.9925	texts/long_post.txt (the text that goes with the picture; not in this folder)
+42	long text	The reports of 12 clients name the AWARE Act.	C5360.n; B5360.short	texts/long_post.txt (the text that goes with the picture; not in this folder)
+43	long text	More than 80 clients' reports name the KIDS Act, and more than 80 the Ratepayer Protection Act.	C7757.n; C9340.n; B7757.short; B9340.short	texts/long_post.txt (the text that goes with the picture; not in this folder)
+44	long text	26 name the FRONTIER Act.	C9925.n; B9925.short	texts/long_post.txt (the text that goes with the picture; not in this folder)
+45	long text	Anthropic is one of each count.	C.ant	texts/long_post.txt (the text that goes with the picture; not in this folder)
+46	long text	By the gifts study's main count, people who list Anthropic as their employer gave Houchin $18,400, Guthrie $147,413 and Obernolte $102,257.	B5360.sponsor; B7757.sponsor; B9340.sponsor; B9925.sponsor; S5360.usd; S7757.usd; S9340.usd; S9925.usd	texts/long_post.txt (the text that goes with the picture; not in this folder)
+47	long text	Guthrie is first in the House.	B7757.sponsor; S7757.place	texts/long_post.txt (the text that goes with the picture; not in this folder)
+48	long text	Obernolte is second.	B9925.sponsor; S9925.place	texts/long_post.txt (the text that goes with the picture; not in this folder)
+49	long text	Houchin is No. 78.	B5360.sponsor; S5360.place	texts/long_post.txt (the text that goes with the picture; not in this folder)
+50	long text	Of the ten largest House figures, 2 sponsor one of the four.	TOP.phrase; TOP.k; H.top10; BR.ec	texts/long_post.txt (the text that goes with the picture; not in this folder)
+51	long text	Evans received no such gift.	B9340.sponsor; S9340.usd	texts/long_post.txt (the text that goes with the picture; not in this folder)
+52	long text	Its 54 members received 2.24 times the House's dollars a member from Anthropic's employees.	M.n; M.mult	texts/long_post.txt (the text that goes with the picture; not in this folder)
+53	long text	Without its three largest, 1.63 times.	M.k3; M.m2	texts/long_post.txt (the text that goes with the picture; not in this folder)
+54	long text	30 of them received any such gift; in the House, 149 of 431.	M.with; H.with; H.n	texts/long_post.txt (the text that goes with the picture; not in this folder)
+55	long text	But mind the base rate: reports filed for Anthropic name 12 House bills, and four were referred to this committee.	BR.house; BR.ec	texts/long_post.txt (the text that goes with the picture; not in this folder)
+56	long text	Of the 175 House bills with AI in the title, 56 were referred there too.	BR.ai; BR.aiec	texts/long_post.txt (the text that goes with the picture; not in this folder)
+57	long text, cut	Anthropic's own lobbying reports name four bills referred to House Energy and Commerce.	BR.ec; Q1.7757; Q2.7757; Q3.5360; Q3.9340; Q3.9925	texts/long_post__cut_to_the_budget.txt (the shorter text that goes with the picture; not in this folder)
+58	long text, cut	The House passed two; none is law.	PASS.n; LAW.n; B7757.st.PASS; B9340.st.PASS	texts/long_post__cut_to_the_budget.txt (the shorter text that goes with the picture; not in this folder)
+59	long text, cut	It starts with the AWARE Act.	B5360.short	texts/long_post__cut_to_the_budget.txt (the shorter text that goes with the picture; not in this folder)
+60	long text, cut	Erin Houchin introduced it.	B5360.sponsor	texts/long_post__cut_to_the_budget.txt (the shorter text that goes with the picture; not in this folder)
+61	long text, cut	It was "Forwarded by Subcommittee to Full Committee" by voice vote.	B5360.fwd	texts/long_post__cut_to_the_budget.txt (the shorter text that goes with the picture; not in this folder)
+62	long text, cut	Its own record shows nothing more; its title is also a part of the KIDS Act.	B7757.short; AW.type	texts/long_post__cut_to_the_budget.txt (the shorter text that goes with the picture; not in this folder)
+63	long text, cut	Next, the KIDS Act.	B7757.short	texts/long_post__cut_to_the_budget.txt (the shorter text that goes with the picture; not in this folder)
+64	long text, cut	Brett Guthrie introduced it.	B7757.sponsor	texts/long_post__cut_to_the_budget.txt (the shorter text that goes with the picture; not in this folder)
+65	long text, cut	It passed the House.	B7757.st.PASS	texts/long_post__cut_to_the_budget.txt (the shorter text that goes with the picture; not in this folder)
+66	long text, cut	In the Senate it was referred to Commerce, Science, and Transportation.	B7757.senc; B7757.senref	texts/long_post__cut_to_the_budget.txt (the shorter text that goes with the picture; not in this folder)
+67	long text, cut	The Ratepayer Protection Act.	B9340.short	texts/long_post__cut_to_the_budget.txt (the shorter text that goes with the picture; not in this folder)
+68	long text, cut	Gabe Evans introduced it.	B9340.sponsor	texts/long_post__cut_to_the_budget.txt (the shorter text that goes with the picture; not in this folder)
+69	long text, cut	It passed the House.	B9340.st.PASS	texts/long_post__cut_to_the_budget.txt (the shorter text that goes with the picture; not in this folder)
+70	long text, cut	The Senate voted on cloture on the motion to proceed.	B9340.cl	texts/long_post__cut_to_the_budget.txt (the shorter text that goes with the picture; not in this folder)
+71	long text, cut	Cloture was not invoked.	B9340.cloture	texts/long_post__cut_to_the_budget.txt (the shorter text that goes with the picture; not in this folder)
+72	long text, cut	The FRONTIER Act.	B9925.short	texts/long_post__cut_to_the_budget.txt (the shorter text that goes with the picture; not in this folder)
+73	long text, cut	Jay Obernolte introduced it.	B9925.sponsor	texts/long_post__cut_to_the_budget.txt (the shorter text that goes with the picture; not in this folder)
+74	long text, cut	It was referred.	B9925.st.REF	texts/long_post__cut_to_the_budget.txt (the shorter text that goes with the picture; not in this folder)
+75	long text, cut	Four bills.	BR.ec	texts/long_post__cut_to_the_budget.txt (the shorter text that goes with the picture; not in this folder)
+76	long text, cut	Two were also referred to another committee, and Foreign Affairs was referred four of the named House bills too.	ELSE.n; FA.n; BR.house	texts/long_post__cut_to_the_budget.txt (the shorter text that goes with the picture; not in this folder)
+77	long text, cut	Anthropic's own reports name all four.	BR.ec; Q1.7757; Q2.7757; Q3.5360; Q3.9340; Q3.9925	texts/long_post__cut_to_the_budget.txt (the shorter text that goes with the picture; not in this folder)
+78	long text, cut	Anthropic is one of each count.	C.ant	texts/long_post__cut_to_the_budget.txt (the shorter text that goes with the picture; not in this folder)
+79	long text, cut	By the gifts study's main count, people who list Anthropic as their employer gave Houchin $18,400, Guthrie $147,413 and Obernolte $102,257.	B5360.sponsor; B7757.sponsor; B9340.sponsor; B9925.sponsor; S5360.usd; S7757.usd; S9340.usd; S9925.usd	texts/long_post__cut_to_the_budget.txt (the shorter text that goes with the picture; not in this folder)
+80	long text, cut	Guthrie is first in the House.	B7757.sponsor; S7757.place	texts/long_post__cut_to_the_budget.txt (the shorter text that goes with the picture; not in this folder)
+81	long text, cut	Obernolte is second.	B9925.sponsor; S9925.place	texts/long_post__cut_to_the_budget.txt (the shorter text that goes with the picture; not in this folder)
+82	long text, cut	Houchin is No. 78.	B5360.sponsor; S5360.place	texts/long_post__cut_to_the_budget.txt (the shorter text that goes with the picture; not in this folder)
+83	long text, cut	Of the ten largest House figures, 2 sponsor one of the four.	TOP.phrase; TOP.k; H.top10; BR.ec	texts/long_post__cut_to_the_budget.txt (the shorter text that goes with the picture; not in this folder)
+84	long text, cut	Evans received no such gift.	B9340.sponsor; S9340.usd	texts/long_post__cut_to_the_budget.txt (the shorter text that goes with the picture; not in this folder)
+85	long text, cut	Its members received 2.24 times the House's dollars a member from Anthropic's employees.	M.mult	texts/long_post__cut_to_the_budget.txt (the shorter text that goes with the picture; not in this folder)
+86	long text, cut	Without its three largest, 1.63 times.	M.k3; M.m2	texts/long_post__cut_to_the_budget.txt (the shorter text that goes with the picture; not in this folder)
+87	long text, cut	30 of them received any such gift; in the House, 149 of 431.	M.with; H.with; H.n	texts/long_post__cut_to_the_budget.txt (the shorter text that goes with the picture; not in this folder)
+88	long text, cut	But mind the base rate: reports filed for Anthropic name 12 House bills, and four were referred to this committee.	BR.house; BR.ec	texts/long_post__cut_to_the_budget.txt (the shorter text that goes with the picture; not in this folder)
+89	long text, cut	Of the 175 House bills with AI in the title, 56 were referred there too.	BR.ai; BR.aiec	texts/long_post__cut_to_the_budget.txt (the shorter text that goes with the picture; not in this folder)
+90	long text, cut	Other clients' reports name all four.	BR.ec; C5360.n; C7757.n; C9340.n; C9925.n	texts/long_post__cut_to_the_budget.txt (the shorter text that goes with the picture; not in this folder)
