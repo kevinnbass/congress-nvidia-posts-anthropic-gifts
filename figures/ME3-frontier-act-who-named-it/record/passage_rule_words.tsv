@@ -1,0 +1,8 @@
+kind	pattern	flags
+ai	\bA\.?I\.?(?![\w])|[Aa]rtificial [Ii]ntelligence|ARTIFICIAL INTELLIGENCE|[Aa]rtiﬁcial [Ii]ntelligence	
+bill	\bAct\b|(?:\bH\.?\s?R\.?|\bS\.)\s?(?:\d+|XX+)\b|\bbills?\b|\bdrafts?\b|\bframeworks?\b|\blegislation\b|\blegislative proposals?\b	i
+subject	\bsafe(?:ty)?\b|\boversight\b|\bfrontier\b|preempt\w*	i
+preempt	preempt\w*	i
+no_legislation	^no specific legislation$|^no bill$	i
+tier2	\blegislation\b|\blegislative\b|\bbills?\b	i
+tie	Great\ American\ AI\ Act	

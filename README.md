@@ -197,6 +197,7 @@ Each folder under `figures/` holds one figure as built, the table of every strin
 | Employees' gifts to members of Congress: Anthropic beside other employers (nine pictures) | [figures/EM1-employers-compared/](figures/EM1-employers-compared/) |
 | Tom Cotton on 60 Minutes, Dec. 6, of Megaspeed: "a Chinese communist front company" | [figures/MS6-cotton-card/](figures/MS6-cotton-card/) |
 | Jay Obernolte's FRONTIER Act would bar new state obligations on AI developers in three areas | [figures/ME2-frontier-act-card/](figures/ME2-frontier-act-card/) |
+| Of the 6 companies the Frontier Model Forum listed as members on Dec. 8, 2026, only Anthropic's lobbying reports name H.R. 9925, the FRONTIER Act, by number. | [figures/ME3-frontier-act-who-named-it/](figures/ME3-frontier-act-who-named-it/) |
 
 ## Reproduce
 

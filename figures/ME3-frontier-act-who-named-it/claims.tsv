@@ -1,0 +1,49 @@
+n	element	sentence	rests_on
+1	h1	Of the 6 companies the Frontier Model Forum listed as members on Dec. 8, 2026, only Anthropic's lobbying reports name H.R. 9925, the FRONTIER Act, by number.	R.A_n; F.read; R.A_naming; ant.names; B.num; B.short
+2	sub.rule	Its membership page, read that day: "The current members of the FMF are Amazon, Anthropic, Google, Meta, Microsoft, and OpenAI."	F.read; F.sentence
+3	u.google	Google's row: the sponsor's press release on the FRONTIER Act says the bill "was developed as part of the broader Great American AI Act framework" (obernolte.house.gov, read Dec. 8, 2026).	B.short; OB.words; OB.site; OB.read
+4	u.forum	The Frontier Model Forum itself: no lobbying filing found under its name, in 2026 or any year (0 filings read).	FF.filings; FF.searches; FF.control
+5	u.period	Third-quarter reports cover July 1 to Sept. 30, 2026. The bill was introduced July 23, 2026. No fourth-quarter filing on file on Dec. 8, 2026 names the bill.	P.period; B.introduced; P.later; P.q4_read
+6	u.all	26 clients in all named the bill by number or title in a third-quarter report; 10 of them are associations by the description or the name their filings print.	N.clients; N.assoc
+7	u.member	Whether those 10 associations count any company above as a member: membership not read.	N.assoc; N.member_read
+8	u.pos	A report need not state a position. Of the 26, 2 say they opposed the bill, 2 say they sought changes or provisions in it, none says it supports it; 22 name it only.	N.clients; N.opposed; N.changes; N.support; N.support_words; N.only
+9	ant.row	Anthropic: Yes: "H.R.9925 - FRONTIER Act"; filings read: 1 in-house · 9 outside firms.	ant.names; ant.inhouse; ant.outside; ant.words
+10	ant.near	Anthropic: Its own report: one of 18 bills named under each of 2 of its 5 issue areas. None of its 9 outside firms' reports names it.	ant.bills_n; ant.acts_naming; ant.acts_inhouse; ant.firms; ant.outside_naming
+11	oai.row	OpenAI: Prints no number. Its own report lists "Secure Frontier AI Act"; filings read: 1 in-house · 3 outside firms.	oai.names; oai.inhouse; oai.outside; oai.like_name
+12	oai.near	OpenAI: Its own report: "...Federal AI safety and oversight frameworks, including the Thune-Klobuchar Artificial Intelligence Research, Innovation, and Accountability Act discussion draft..."	oai.ai_whose; oai.ai_passage
+13	goo.row	Google: Does not name it; filings read: 1 in-house · 19 outside firms.	goo.names; goo.inhouse; goo.outside
+14	goo.near	Google: Its own report: "...H.R. XX - Great American AI Act..."	goo.ai_whose; goo.ai_passage
+15	goo.near2	Google: An outside firm, RYAN COSTELLO STRATEGIES: "Advocate for Artificial Intelligence preemption..."	goo.ai2_whose; goo.ai2_passage
+16	msf.row	Microsoft: Does not name it; filings read: 1 in-house · 20 outside (19 firms).	msf.names; msf.inhouse; msf.outside; msf.firms
+17	msf.near	Microsoft: An outside firm, TRACTION STRATEGIC: "...General legislative proposals related to Artificial Intelligence / Artificial Intelligence safety..."	msf.ai_whose; msf.ai_passage
+18	met.row	Meta: Does not name it; filings read: 1 in-house · 22 outside firms.	met.names; met.inhouse; met.outside
+19	met.near	Meta: An outside firm, MCGINLEY LLC: "No specific legislation; discussions related to Artificial Intelligence (AI) and uniform AI federal policy and state AI law preemption issues..."	met.ai_whose; met.ai_passage
+20	amz.row	Amazon: Does not name it; filings read: 1 in-house · 22 outside firms.	amz.names; amz.inhouse; amz.outside
+21	amz.near	Amazon: Its own report: "...Issues related to artificial intelligence safety and research and development, including the CREATE AI Act (H.R. 2385)..."	amz.ai_whose; amz.ai_passage
+22	short text	Of the six member companies the Frontier Model Forum listed on Dec. 8, 2026, only Anthropic's third-quarter lobbying reports name H.R. 9925 by number.	R.A_n_words; F.read; F.sentence; R.A_naming; ant.names; ant.short; B.num; P.period
+23	short text	An outside firm filing for Google prints "Advocate for Artificial Intelligence preemption".	goo.short; goo.ai2_passage; goo.ai2_whose; goo.outside
+24	long text	Of the six companies the Frontier Model Forum lists as members, only Anthropic's lobbying reports name H.R. 9925, the FRONTIER Act, by number.	R.A_n_words; F.sentence; R.A_naming; ant.names; ant.short; B.num; B.short
+25	long text	I went looking after the FRONTIER Act card.	B.short
+26	long text	Anthropic's own report names the bill.	ant.short; ant.names; ant.words
+27	long text	26 clients in all named the bill by number or title in a third-quarter report.	N.clients; P.period
+28	long text	I looked at the six in the Frontier Model Forum.	R.A_n_words; F.sentence
+29	long text	The Forum's own membership page names the six: Amazon, Anthropic, Google, Meta, Microsoft and OpenAI.	F.sentence; F.members; R.A_n_words
+30	long text	So I read every third-quarter filing of all six.	R.A_n_words; P.period
+31	long text	It starts with Anthropic.	ant.short
+32	long text	Its own report lists "H.R.9925 - FRONTIER Act" among 18 bills it names by number.	ant.words; ant.bills_n
+33	long text	Then OpenAI.	oai.short
+34	long text	Its own report lists a "Secure Frontier AI Act".	oai.like_name
+35	long text	No number.	oai.names; oai.acts_naming
+36	long text	Close to the FRONTIER Act, not the same.	B.short; oai.like_name
+37	long text	Which bill it means, the report does not say.	oai.like_name; oai.names; oai.acts_naming; LNB.bill; LNB.title
+38	long text	Now Google.	goo.short
+39	long text	Its own report lists "H.R. XX - Great American AI Act".	goo.ai_passage; goo.ai_whose
+40	long text	The FRONTIER Act's sponsor says on his site that his bill was developed as part of that framework.	B.short; OB.words; OB.site
+41	long text	And an outside firm filing for Google, Ryan Costello Strategies, wrote: "Advocate for Artificial Intelligence preemption".	goo.short; goo.ai2_passage; goo.ai2_whose; goo.outside
+42	long text	An outside firm filing for Meta, McGinley LLC, wrote: "No specific legislation; discussions related to Artificial Intelligence (AI) and uniform AI federal policy and state AI law preemption issues".	met.short; met.ai_passage; met.ai_whose; met.outside
+43	long text	Microsoft's and Amazon's rows are on the card too, word for word.	msf.short; amz.short; msf.ai_passage; amz.ai_passage
+44	long text	Of the six, one company prints this bill's number.	R.A_n_words; R.A_naming; ant.names
+45	long text	The others' filings print words on AI safety, frameworks and preemption.	oai.ai_passage; goo.ai2_passage; msf.ai_passage; met.ai_passage; amz.ai_passage
+46	long text	Whether any of those words means this bill, the filings do not say.	oai.names; goo.names; msf.names; met.names; amz.names; oai.ai_passage; goo.ai_passage; goo.ai2_passage; msf.ai_passage; met.ai_passage; amz.ai_passage
+47	long text	Every one of those words is on the card, quoted from the filings.	ant.words; oai.like_name; goo.ai_passage; goo.ai2_passage; met.ai_passage
+48	long text	The lobbying law asks reports for bill numbers "to the maximum extent practicable".	LAW.words; LAW.clause

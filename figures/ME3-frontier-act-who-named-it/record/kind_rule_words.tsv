@@ -1,0 +1,7 @@
+order	kind	pattern
+1	builds AI models	\bbuilds?\b.*\b(AI|artificial intelligence)\b.*\b(systems|models)\b|\bdevelop\w*\b.*\b(AI|artificial intelligence) models\b
+2	cloud or chips	\bcloud\b|\bsemiconductor|\bchips?\b
+3	other technology company	\bsoftware\b|\bnetwork security\b|\bcybersecurity\b|\btechnology company\b
+4	advocacy, policy or other nonprofit group	\badvoca\w*|\b501\(c\)|\bnon-?profit\b|\bnonpartisan\b|\bcoalition building\b
+5	trade or professional association	\bassociation\b|\bcoalition\b|\bcouncil\b
+6	university	\buniversity\b|\bcollege\b

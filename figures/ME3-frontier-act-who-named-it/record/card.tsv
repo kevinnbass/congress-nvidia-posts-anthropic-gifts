@@ -1,0 +1,49 @@
+element_id	block	kind	size_px_on_1500	drawn	rule_A	frame	rests_on
+h1	top	top line (rule A)	46	yes	yes	Of the [[R.A_n]] companies the Frontier Model Forum listed as members on [[F.read]], only [[ant.short]]'s lobbying reports name [[B.num]], the [[B.short]], by number.	R.A_n; F.read; R.A_naming; ant.names; B.num; B.short
+sub.rule	top	the list's rule	26	yes	yes	Its membership page, read that day: "[[F.sentence]]"	F.read; F.sentence
+head.co	heads	column head	23	yes	yes	COMPANY	
+head.bill	heads	column head	23	yes	yes	NAMES THE BILL?	
+head.read	heads	column head	23	yes	yes	FILINGS READ, LISTS TAKEN [[L.taken_caps]]	L.taken
+head.ai	heads	column head	23	yes	yes	NEAREST WORDS IN THEIR REPORTS, WORD FOR WORD	
+ant.name	rows	company	30	yes	yes	[[ant.short]]	ant.short
+ant.bill	rows	names the bill	26	yes	yes	Yes: "[[ant.words]]"	ant.names; ant.words
+ant.ai	rows	where	23	yes	yes	Its own report: one of [[ant.bills_n]] bills named under each of [[ant.acts_naming]] of its [[ant.acts_inhouse]] issue areas. None of its [[ant.firms]] outside firms' reports names it.	ant.bills_n; ant.acts_naming; ant.acts_inhouse; ant.firms; ant.outside_naming
+ant.read	rows	filings read	23	yes	yes	[[ant.inhouse]] in-house · [[ant.outside_words]]	ant.inhouse; ant.outside
+ant.filer	rows	client name as filed	23	yes	yes	as filed: [[ant.filer]]	ant.filer
+oai.name	rows	company	30	yes	yes	[[oai.short]]	oai.short
+oai.bill	rows	names the bill	26	yes	yes	Prints no number. Its own report lists "[[oai.like_name]]".	oai.names; oai.like_name
+oai.ai	rows	nearest words	23	yes	yes	[[oai.ai_whose]]: "[[oai.ai_passage]]"	oai.ai_whose; oai.ai_passage
+oai.read	rows	filings read	23	yes	yes	[[oai.inhouse]] in-house · [[oai.outside_words]]	oai.inhouse; oai.outside
+oai.filer	rows	client name as filed	23	yes	yes	as filed: [[oai.filer]]	oai.filer
+goo.name	rows	company	30	yes	yes	[[goo.short]]	goo.short
+goo.bill	rows	names the bill	26	yes	yes	Does not name it	goo.names
+goo.ai	rows	nearest words	23	yes	yes	[[goo.ai_whose]]: "[[goo.ai_passage]]"	goo.ai_whose; goo.ai_passage
+goo.ai2	rows	nearest words, the added line	23	yes	yes	[[goo.ai2_whose]]: "[[goo.ai2_passage]]"	goo.ai2_whose; goo.ai2_passage
+goo.read	rows	filings read	23	yes	yes	[[goo.inhouse]] in-house · [[goo.outside_words]]	goo.inhouse; goo.outside
+goo.filer	rows	client name as filed	23	yes	yes	as filed: [[goo.filer]]	goo.filer
+msf.name	rows	company	30	yes	yes	[[msf.short]]	msf.short
+msf.bill	rows	names the bill	26	yes	yes	Does not name it	msf.names
+msf.ai	rows	nearest words	23	yes	yes	[[msf.ai_whose]]: "[[msf.ai_passage]]"	msf.ai_whose; msf.ai_passage
+msf.read	rows	filings read	23	yes	yes	[[msf.inhouse]] in-house · [[msf.outside]] outside ([[msf.firms]] firms)	msf.inhouse; msf.outside; msf.firms
+msf.filer	rows	client name as filed	23	yes	yes	as filed: [[msf.filer]]	msf.filer
+met.name	rows	company	30	yes	yes	[[met.short]]	met.short
+met.bill	rows	names the bill	26	yes	yes	Does not name it	met.names
+met.ai	rows	nearest words	23	yes	yes	[[met.ai_whose]]: "[[met.ai_passage]]"	met.ai_whose; met.ai_passage
+met.read	rows	filings read	23	yes	yes	[[met.inhouse]] in-house · [[met.outside_words]]	met.inhouse; met.outside
+met.filer	rows	client name as filed	23	yes	yes	as filed: [[met.filer]]	met.filer
+amz.name	rows	company	30	yes	yes	[[amz.short]]	amz.short
+amz.bill	rows	names the bill	26	yes	yes	Does not name it	amz.names
+amz.ai	rows	nearest words	23	yes	yes	[[amz.ai_whose]]: "[[amz.ai_passage]]"	amz.ai_whose; amz.ai_passage
+amz.read	rows	filings read	23	yes	yes	[[amz.inhouse]] in-house · [[amz.outside_words]]	amz.inhouse; amz.outside
+amz.filer	rows	client name as filed	23	yes	yes	as filed: [[amz.filer]]	amz.filer
+u.google	under	the sponsor's words beside Google's row	23	yes	yes	Google's row: the sponsor's press release on the [[B.short]] says the bill "[[OB.words]]" ([[OB.site]], read [[OB.read]]).	B.short; OB.words; OB.site; OB.read
+u.forum	under	the Forum itself	23	yes	yes	The Frontier Model Forum itself: no lobbying filing found under its name, in 2026 or any year ([[FF.filings]] filings read).	FF.filings; FF.searches; FF.control
+u.period	under	period	23	yes	yes	Third-quarter reports cover [[P.period]]. The bill was introduced [[B.introduced]]. [[P.later]] on [[P.q4_read]] names the bill.	P.period; B.introduced; P.later; P.q4_read
+u.all	under	all clients	23	yes	yes	[[N.clients]] clients in all named the bill by number or title in a third-quarter report; [[N.assoc]] of them are associations by the description or the name their filings print.	N.clients; N.assoc
+u.member	under	membership	23	yes	yes	Whether those [[N.assoc]] associations count any company above as a member: membership not read.	N.assoc; N.member_read
+u.general	under	caution	23	yes	yes	A report that does not name a bill may still cover it under general words.	
+u.assoc	under	caution	23	yes	yes	A company may also lobby through an association.	
+u.pos	under	positions	23	yes	yes	A report need not state a position. Of the [[N.clients]], [[N.opposed]] say they opposed the bill, [[N.changes]] say they sought changes or provisions in it, [[N.support_words]] says it supports it; [[N.only]] name it only.	N.clients; N.opposed; N.changes; N.support; N.support_words; N.only
+foot1	foot	foot	24	yes	yes	[[Q_LOBBY]]	Q_LOBBY
+foot2	foot	foot	23	yes	yes	[[Q_MADE]]	Q_MADE
+foot3	foot	sources line	23	yes	yes	Sources: lobbying reports (lda.gov) · the Frontier Model Forum's membership page · [[Q_REPO]]	Q_REPO

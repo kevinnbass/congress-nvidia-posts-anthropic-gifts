@@ -1,0 +1,16 @@
+search	what_it_asks_for	api_count	records_held	unique_filings	pages	sources	first_page_read_utc
+s9925	{'filing_year': '2026', 'filing_specific_lobbying_issues': '9925', 'page_size': '25'}	18	18	18	1	P011	2026-12-09T00:21:59Z
+s_hr9925_dots	{'filing_year': '2026', 'filing_specific_lobbying_issues': '\'H.R.9925\'', 'page_size': '25'}	11	11	9	1	P012	2026-12-09T00:22:12Z
+s_hr9925_nodots	{'filing_year': '2026', 'filing_specific_lobbying_issues': 'HR9925', 'page_size': '25'}	0	0	0	1	P013	2026-12-09T00:22:17Z
+s_frontier_act_upper	{'filing_year': '2026', 'filing_specific_lobbying_issues': '\'FRONTIER Act\'', 'page_size': '25'}	22	22	20	1	P014	2026-12-09T00:22:22Z
+s_frontier_act_lower	{'filing_year': '2026', 'filing_specific_lobbying_issues': '\'frontier act\'', 'page_size': '25'}	22	22	20	1	P015	2026-12-09T00:22:26Z
+s_official_title	{'filing_year': '2026', 'filing_specific_lobbying_issues': '\'Frontier Risk Oversight, National Transparency, Independent Evaluation, and Reporting Act\'', 'page_size': '25'}	3	3	3	1	P016	2026-12-09T00:22:31Z
+s_fronteir	{'filing_year': '2026', 'filing_specific_lobbying_issues': 'FRONTEIR', 'page_size': '25'}	3	3	3	1	P017	2026-12-09T00:22:35Z
+s_frontier_word	{'filing_year': '2026', 'filing_specific_lobbying_issues': 'frontier', 'page_size': '25'}	76	76	64	4	P018 P019 P020 P021	2026-12-09T00:22:40Z
+s_frontier_word_first_quarter	{'filing_year': '2026', 'filing_period': 'first_quarter', 'filing_specific_lobbying_issues': 'frontier', 'page_size': '25'}	3	3	3	1	P022	2026-12-09T00:23:24Z
+s_frontier_word_second_quarter	{'filing_year': '2026', 'filing_period': 'second_quarter', 'filing_specific_lobbying_issues': 'frontier', 'page_size': '25'}	20	20	14	1	P023	2026-12-09T00:23:29Z
+s_frontier_word_fourth_quarter	{'filing_year': '2026', 'filing_period': 'fourth_quarter', 'filing_specific_lobbying_issues': 'frontier', 'page_size': '25'}	2	2	2	1	P024	2026-12-09T00:23:34Z
+s_frontier_word_mid_year	{'filing_year': '2026', 'filing_period': 'mid_year', 'filing_specific_lobbying_issues': 'frontier', 'page_size': '25'}	0	0	0	1	P025	2026-12-09T00:23:38Z
+s_frontier_word_year_end	{'filing_year': '2026', 'filing_period': 'year_end', 'filing_specific_lobbying_issues': 'frontier', 'page_size': '25'}	0	0	0	1	P026	2026-12-09T00:23:43Z
+s_frontier_word_third_quarter_asc	{'filing_year': '2026', 'filing_period': 'third_quarter', 'filing_specific_lobbying_issues': 'frontier', 'ordering': 'dt_posted', 'page_size': '25'}	51	51	45	3	P027 P028 P029	2026-12-09T00:23:47Z
+s_frontier_word_third_quarter_desc	{'filing_year': '2026', 'filing_period': 'third_quarter', 'filing_specific_lobbying_issues': 'frontier', 'ordering': '-dt_posted', 'page_size': '25'}	51	51	45	3	P030 P031 P032	2026-12-09T00:24:01Z

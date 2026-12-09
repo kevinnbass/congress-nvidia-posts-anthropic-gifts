@@ -1,0 +1,3 @@
+client	client_id	filing_uuid	where	words_as_filed	number_printed	counted_in_the_26	why	note	source
+OPENAI OPCO, LLC	57805	81e83fa3-9a11-4cbd-be37-3032cb4696f4	81e83fa3-9a11-4cbd-be37-3032cb4696f4 issue area 1 (in-house)	Secure Frontier AI Act	no	no	a like name with no number; not counted	what the report names is not established; see record/like_name_searches.tsv	P002
+PUBLIC KNOWLEDGE	185295	1a1df71a-c08a-4e7f-8fe8-c6fa90f6c53f	1a1df71a-c08a-4e7f-8fe8-c6fa90f6c53f issue area 2 (in-house)	Discussed Frontier AI Act with Rep. Trahan	no	no	a like name with no number; not counted	the bill record lists Rep. Trahan, Lori [D-MA-3] as an original cosponsor of H.R. 9925 (cosponsored 2026-07-23); the report prints no number	P020

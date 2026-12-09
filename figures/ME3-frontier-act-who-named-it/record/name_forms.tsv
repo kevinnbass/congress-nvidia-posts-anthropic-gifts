@@ -1,0 +1,111 @@
+company	form	filings_searched	activities_searched	activities_with_the_form
+Anthropic	H.R. 9925	10	20	0
+Anthropic	H.R.9925	10	20	2
+Anthropic	HR 9925	10	20	0
+Anthropic	HR9925	10	20	0
+Anthropic	9925 (any form)	10	20	2
+Anthropic	FRONTIER Act	10	20	2
+Anthropic	FRONTEIR	10	20	0
+Anthropic	Frontier Risk Oversight	10	20	0
+Anthropic	H.R. 9924	10	20	0
+Anthropic	9924	10	20	0
+OpenAI	H.R. 9925	4	10	0
+OpenAI	H.R.9925	4	10	0
+OpenAI	HR 9925	4	10	0
+OpenAI	HR9925	4	10	0
+OpenAI	9925 (any form)	4	10	0
+OpenAI	FRONTIER Act	4	10	0
+OpenAI	FRONTEIR	4	10	0
+OpenAI	Frontier Risk Oversight	4	10	0
+OpenAI	H.R. 9924	4	10	0
+OpenAI	9924	4	10	0
+Google (and Alphabet)	H.R. 9925	20	72	0
+Google (and Alphabet)	H.R.9925	20	72	0
+Google (and Alphabet)	HR 9925	20	72	0
+Google (and Alphabet)	HR9925	20	72	0
+Google (and Alphabet)	9925 (any form)	20	72	0
+Google (and Alphabet)	FRONTIER Act	20	72	0
+Google (and Alphabet)	FRONTEIR	20	72	0
+Google (and Alphabet)	Frontier Risk Oversight	20	72	0
+Google (and Alphabet)	H.R. 9924	20	72	0
+Google (and Alphabet)	9924	20	72	0
+Microsoft	H.R. 9925	21	63	0
+Microsoft	H.R.9925	21	63	0
+Microsoft	HR 9925	21	63	0
+Microsoft	HR9925	21	63	0
+Microsoft	9925 (any form)	21	63	0
+Microsoft	FRONTIER Act	21	63	0
+Microsoft	FRONTEIR	21	63	0
+Microsoft	Frontier Risk Oversight	21	63	0
+Microsoft	H.R. 9924	21	63	0
+Microsoft	9924	21	63	0
+Meta	H.R. 9925	23	62	0
+Meta	H.R.9925	23	62	0
+Meta	HR 9925	23	62	0
+Meta	HR9925	23	62	0
+Meta	9925 (any form)	23	62	0
+Meta	FRONTIER Act	23	62	0
+Meta	FRONTEIR	23	62	0
+Meta	Frontier Risk Oversight	23	62	0
+Meta	H.R. 9924	23	62	0
+Meta	9924	23	62	0
+Amazon	H.R. 9925	23	73	0
+Amazon	H.R.9925	23	73	0
+Amazon	HR 9925	23	73	0
+Amazon	HR9925	23	73	0
+Amazon	9925 (any form)	23	73	0
+Amazon	FRONTIER Act	23	73	0
+Amazon	FRONTEIR	23	73	0
+Amazon	Frontier Risk Oversight	23	73	0
+Amazon	H.R. 9924	23	73	0
+Amazon	9924	23	73	0
+Apple	H.R. 9925	14	50	0
+Apple	H.R.9925	14	50	0
+Apple	HR 9925	14	50	0
+Apple	HR9925	14	50	0
+Apple	9925 (any form)	14	50	0
+Apple	FRONTIER Act	14	50	0
+Apple	FRONTEIR	14	50	0
+Apple	Frontier Risk Oversight	14	50	0
+Apple	H.R. 9924	14	50	0
+Apple	9924	14	50	0
+IBM	H.R. 9925	6	11	0
+IBM	H.R.9925	6	11	0
+IBM	HR 9925	6	11	0
+IBM	HR9925	6	11	0
+IBM	9925 (any form)	6	11	0
+IBM	FRONTIER Act	6	11	0
+IBM	FRONTEIR	6	11	0
+IBM	Frontier Risk Oversight	6	11	0
+IBM	H.R. 9924	6	11	0
+IBM	9924	6	11	0
+xAI	H.R. 9925	0	0	0
+xAI	H.R.9925	0	0	0
+xAI	HR 9925	0	0	0
+xAI	HR9925	0	0	0
+xAI	9925 (any form)	0	0	0
+xAI	FRONTIER Act	0	0	0
+xAI	FRONTEIR	0	0	0
+xAI	Frontier Risk Oversight	0	0	0
+xAI	H.R. 9924	0	0	0
+xAI	9924	0	0	0
+X Corp.	H.R. 9925	2	4	0
+X Corp.	H.R.9925	2	4	0
+X Corp.	HR 9925	2	4	0
+X Corp.	HR9925	2	4	0
+X Corp.	9925 (any form)	2	4	0
+X Corp.	FRONTIER Act	2	4	0
+X Corp.	FRONTEIR	2	4	0
+X Corp.	Frontier Risk Oversight	2	4	0
+X Corp.	H.R. 9924	2	4	0
+X Corp.	9924	2	4	0
+every client of 2026 the bill searches returned	H.R. 9925	68	335	15
+every client of 2026 the bill searches returned	H.R.9925	68	335	11
+every client of 2026 the bill searches returned	HR 9925	68	335	3
+every client of 2026 the bill searches returned	HR9925	68	335	0
+every client of 2026 the bill searches returned	9925 (any form)	68	335	29
+every client of 2026 the bill searches returned	FRONTIER Act	68	335	23
+every client of 2026 the bill searches returned	FRONTEIR	68	335	3
+every client of 2026 the bill searches returned	Frontier Risk Oversight	68	335	6
+every client of 2026 the bill searches returned	H.R. 9924	68	335	1
+every client of 2026 the bill searches returned	9924	68	335	1

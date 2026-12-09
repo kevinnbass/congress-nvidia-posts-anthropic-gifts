@@ -1,0 +1,8 @@
+where	searched_n	words	found	which	source
+the bill record: title and official title of 20371 bills of the 119th Congress (newest introduced 2026-12-04)	20371	secure frontier	0	none	B4
+the same bill record		frontier ai act	0	none	B4
+the same bill record (the control)		FRONTIER Act	1	HR 9925	B4
+the text of H.R. 9925 as introduced		Secure Frontier	0		B1
+the text of H.R. 9925 as introduced (the control)		FRONTIER Act	1		B1
+every 2026 filing the bill searches returned (68 filings)		Secure Frontier AI Act	2	OPENAI OPCO, LLC	P pages of record/bill_searches.tsv
+every third-quarter filing read for the six companies		Secure Frontier AI Act	2	OpenAI	P pages of record/company_filings.tsv

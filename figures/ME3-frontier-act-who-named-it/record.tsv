@@ -1,0 +1,210 @@
+id	kind	value	printed	what	source	source_words
+B.num	text	H.R. 9925	H.R. 9925	the bill's number	B1 the bill as introduced (govinfo.gov)	H. R. 9925
+B.short	text	FRONTIER Act	FRONTIER Act	the bill's short title	B1 the bill as introduced (govinfo.gov)	the ``FRONTIER Act''
+B.short_long	quotation	Frontier Risk Oversight, National Transparency, Independent Evaluation, and Reporting Act	Frontier Risk Oversight, National Transparency, Independent Evaluation, and Reporting Act	the long form of the short title, as Sec. 1 gives it	B1 the bill as introduced (govinfo.gov)	Frontier Risk Oversight, National Transparency, Independent Evaluation, and Reporting Act
+B.introduced	date	2026-07-23	July 23, 2026	the day the bill was introduced	B2 the bill record (govinfo.gov bulk data, BILLSTATUS)	introducedDate=2026-07-23
+F.sentence	quotation	The current members of the FMF are Amazon, Anthropic, Google, Meta, Microsoft, and OpenAI.	The current members of the FMF are Amazon, Anthropic, Google, Meta, Microsoft, and OpenAI.	the Frontier Model Forum's own sentence naming its members	F1 the Forum's membership page	The current members of the FMF are Amazon, Anthropic, Google, Meta, Microsoft, and OpenAI.
+F.members	text	Amazon; Anthropic; Google; Meta; Microsoft; OpenAI	Amazon, Anthropic, Google, Meta, Microsoft, OpenAI	its members, in the order the sentence gives them	F1 the Forum's membership page	The current members of the FMF are Amazon, Anthropic, Google, Meta, Microsoft, and OpenAI.
+F.read	date	2026-12-09T00:49:41Z	Dec. 8, 2026	the time the page was read (UTC); Dec. 8, 2026, 7:49 PM in Washington, 6:49 PM Central	F1 the Forum's membership page	fetched 2026-12-09T00:49:41Z
+RB.list	text	Anthropic; OpenAI; Google (and Alphabet); Microsoft; Meta; Amazon; Apple; IBM; xAI; X Corp.	Anthropic, OpenAI, Google and Alphabet, Microsoft, Meta, Amazon, Apple, IBM, xAI and X Corp.	the ten large technology companies named before the search	K1 the list of ten, written down before the first search	Anthropic, OpenAI, Google (and Alphabet), Microsoft, Meta, Amazon, Apple, IBM, xAI, X Corp.
+RB.fixed	date	2026-12-09T00:20:56Z	Dec. 8, 2026	the time the list of ten was written down (UTC); Dec. 8, 2026, 6:20 PM Central	K1 the list of ten, written down before the first search	2026-12-09T00:20:56Z
+RB.first_search	date	2026-12-09T00:21:59Z	Dec. 8, 2026	the time of the first search of the filings (UTC)	P-pages: the first search page in sources.tsv	fetched 2026-12-09T00:21:59Z
+OB.words	quotation	was developed as part of the broader Great American AI Act framework	was developed as part of the broader Great American AI Act framework	the sponsor's press release on the bill: the words on the framework	O1 the sponsor's press release on the bill	The bipartisan legislation, which was developed as part of the broader Great American AI Act framework, establishes a national, risk-based framework governing the development and deployment of the most advanced artificial intelligence models.
+OB.sentence	quotation	The bipartisan legislation, which was developed as part of the broader Great American AI Act framework, establishes a national, risk-based framework governing the development and deployment of the most advanced artificial intelligence models.	The bipartisan legislation, which was developed as part of the broader Great American AI Act framework, establishes a national, risk-based framework governing the development and deployment of the most advanced artificial intelligence models.	the sponsor's press release on the bill: the sentence whole	O1 the sponsor's press release on the bill	The bipartisan legislation, which was developed as part of the broader Great American AI Act framework, establishes a national, risk-based framework governing the development and deployment of the most advanced artificial intelligence models.
+OB.site	text	obernolte.house.gov	obernolte.house.gov	the site of the sponsor's press release	O1 the sponsor's press release on the bill	obernolte.house.gov
+OB.read	date	2026-12-08T23:18:37Z	Dec. 8, 2026	the time the page was read (UTC); Dec. 8, 2026, 5:18 PM Central	O1 the sponsor's press release on the bill	fetched 2026-12-08T23:18:37Z
+P.period	text	July 1 - Sep 30	July 1 to Sept. 30, 2026	the third quarter, as the filing records print it	the filing records (sources.tsv, P pages)	3rd Quarter (July 1 - Sep 30)
+P.later	text	none of 2	No fourth-quarter filing on file	fourth-quarter filings (Oct. 1 to Dec. 31, 2026) the fourth-quarter search for the word frontier holds: 2 on file (a termination posted Nov. 13, 2026 and a report posted Dec. 4, 2026); neither names the bill	record/bill_searches.tsv (the fourth-quarter search, P024) and record/fourth_quarter_filings.tsv	api_count 2; no fourth-quarter row in record/bill_search_hits.tsv
+P.q4_read	date	2026-12-09T00:23:34Z	Dec. 8, 2026	the time the fourth-quarter search page was read (UTC); Dec. 8, 2026, 7:23 PM in Washington	record/bill_searches.tsv (the fourth-quarter search, P024)	first_page_read_utc 2026-12-09T00:23:34Z
+LAW.section	text	2 U.S.C. 1604(b)(2)(A)	2 U.S.C. 1604(b)(2)(A)	the lobbying law: the section that says what a quarterly report gives	L1 the lobbying law, 2 U.S.C. 1604(b)(2)(A) (law.cornell.edu)	(b) Contents of report ... (2) ... (A)
+LAW.clause	quotation	a list of the specific issues upon which a lobbyist employed by the registrant engaged in lobbying activities, including, to the maximum extent practicable, a list of bill numbers and references to specific executive branch actions	a list of the specific issues upon which a lobbyist employed by the registrant engaged in lobbying activities, including, to the maximum extent practicable, a list of bill numbers and references to specific executive branch actions	the lobbying law: what a quarterly report gives for each general issue area, 2 U.S.C. 1604(b)(2)(A), the clause whole	L1 the lobbying law, 2 U.S.C. 1604(b)(2)(A) (law.cornell.edu)	a list of the specific issues upon which a lobbyist employed by the registrant engaged in lobbying activities, including, to the maximum extent practicable, a list of bill numbers and references to specific executive branch actions
+LAW.words	quotation	to the maximum extent practicable	to the maximum extent practicable	the lobbying law: the words that bound the list of bill numbers, 2 U.S.C. 1604(b)(2)(A)	L1 the lobbying law, 2 U.S.C. 1604(b)(2)(A) (law.cornell.edu)	a list of the specific issues upon which a lobbyist employed by the registrant engaged in lobbying activities, including, to the maximum extent practicable, a list of bill numbers and references to specific executive branch actions
+LAW.due	quotation	No later than 20 days after the end of the quarterly period beginning on the first day of January, April, July, and October of each year	No later than 20 days after the end of the quarterly period beginning on the first day of January, April, July, and October of each year	the lobbying law: when each quarterly report is filed, 2 U.S.C. 1604(a)	L1 the lobbying law, 2 U.S.C. 1604(a) (law.cornell.edu)	No later than 20 days after the end of the quarterly period beginning on the first day of January, April, July, and October of each year
+Q_LOBBY	text	Naming a bill in a lobbying report is not a position on it.	Naming a bill in a lobbying report is not a position on it.	the foot's first sentence	this figure (typed here)	
+Q_MADE	text	Made by scripts and AI models; not checked by a person.	Made by scripts and AI models; not checked by a person.	the foot's standing notice	this figure (typed here)	
+Q_REPO	text	github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts	github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts	the repository's address	this repository	
+R.A_n	number	6	6	companies rule A gives (the Forum's members)	record/companies.tsv	rule_A_forum_member = yes
+R.A_n_words	number	6	six	the same, in words	record/companies.tsv	rule_A_forum_member = yes
+R.A_naming	number	1	1	of them, companies whose third-quarter filings name the bill	record/companies.tsv	names_the_bill = yes
+R.B_n	number	10	10	companies rule B gives (the ten named before the search)	record/companies.tsv	rule_B_fixed_list = yes
+R.B_n_words	number	10	ten	the same, in words	record/companies.tsv	rule_B_fixed_list = yes
+R.B_naming	number	1	1	of them, companies whose third-quarter filings name the bill	record/companies.tsv	names_the_bill = yes
+R.B_nofiling	number	1	1	of them, companies with no third-quarter filing found	record/companies.tsv	names_the_bill = no third-quarter filing found
+L.taken	date	2026-12-09T00:26:54Z to 2026-12-09T00:28:21Z	Dec. 8, 2026	the times the lists of the companies' filings were taken (UTC); the day in Washington	record/companies.tsv	filing_list_taken_utc
+L.taken_caps	date	2026-12-09T00:26:54Z to 2026-12-09T00:28:21Z	DEC. 8, 2026	the same day, in capitals for a column head	record/companies.tsv	filing_list_taken_utc
+ant.short	name	Anthropic	Anthropic	the company, as the card names it	record/companies.tsv	Anthropic
+ant.names	text	yes	yes	whether its third-quarter 2026 filings name the bill	record/companies.tsv	names_the_bill
+ant.filings	number	10	10	its third-quarter 2026 filings read	record/company_filings.tsv	rows of the company
+ant.inhouse	number	1	1	of them, filed by the company itself (in-house)	record/company_filings.tsv	in_house_or_outside = in-house
+ant.outside	number	9	9	of them, filed by outside firms registered for it	record/company_filings.tsv	in_house_or_outside = outside firm
+ant.firms	number	9	9	the outside firms those filings come from (different registrants)	record/companies.tsv	outside_firms_n
+ant.outside_naming	number	0	0	issue areas of its outside firms' filings that carry 9925 or "FRONTIER Act"	record/company_filings.tsv	acts_with, outside firm
+ant.outside_words	number	9	9 outside firms	the same, with its noun	record/company_filings.tsv	in_house_or_outside = outside firm
+ant.filer	name	ANTHROPIC	ANTHROPIC	the client name its own report prints	record/company_filings.tsv	client, in-house
+ant.acts	number	20	20	issue areas (activities) read in those filings	record/company_filings.tsv	activities
+ant.acts_inhouse	number	5	5	issue areas of its own (in-house) third-quarter report	record/company_filings.tsv	activities, in-house
+ant.acts_naming	number	2	2	issue areas of its filings whose text carries 9925 in any form	record/name_forms.tsv	form = 9925 (any form)
+ant.words	quotation	H.R.9925 - FRONTIER Act	H.R.9925 - FRONTIER Act	the words as filed	record/companies.tsv	H.R.9925 - FRONTIER Act
+oai.short	name	OpenAI	OpenAI	the company, as the card names it	record/companies.tsv	OpenAI
+oai.names	text	no	no	whether its third-quarter 2026 filings name the bill	record/companies.tsv	names_the_bill
+oai.filings	number	4	4	its third-quarter 2026 filings read	record/company_filings.tsv	rows of the company
+oai.inhouse	number	1	1	of them, filed by the company itself (in-house)	record/company_filings.tsv	in_house_or_outside = in-house
+oai.outside	number	3	3	of them, filed by outside firms registered for it	record/company_filings.tsv	in_house_or_outside = outside firm
+oai.firms	number	3	3	the outside firms those filings come from (different registrants)	record/companies.tsv	outside_firms_n
+oai.like_name	quotation	Secure Frontier AI Act	Secure Frontier AI Act	a like name, with no number, in its own report (81e83fa3-9a11-4cbd-be37-3032cb4696f4 issue area 1 (in-house))	record/like_names.tsv	Secure Frontier AI Act
+oai.outside_naming	number	0	0	issue areas of its outside firms' filings that carry 9925 or "FRONTIER Act"	record/company_filings.tsv	acts_with, outside firm
+oai.outside_words	number	3	3 outside firms	the same, with its noun	record/company_filings.tsv	in_house_or_outside = outside firm
+oai.filer	name	OPENAI OPCO, LLC	OPENAI OPCO, LLC	the client name its own report prints	record/company_filings.tsv	client, in-house
+oai.acts	number	10	10	issue areas (activities) read in those filings	record/company_filings.tsv	activities
+oai.acts_inhouse	number	3	3	issue areas of its own (in-house) third-quarter report	record/company_filings.tsv	activities, in-house
+oai.acts_naming	number	0	0	issue areas of its filings whose text carries 9925 in any form	record/name_forms.tsv	form = 9925 (any form)
+oai.ai_passage	quotation	...Federal AI safety and oversight frameworks, including the Thune-Klobuchar Artificial Intelligence Research, Innovation, and Accountability Act discussion draft...	...Federal AI safety and oversight frameworks, including the Thune-Klobuchar Artificial Intelligence Research, Innovation, and Accountability Act discussion draft...	the passage the rule of record/ai_candidates.tsv gives, tier 1 (item 2 of 6 of the issue area, whole; filing 81e83fa3-9a11-4cbd-be37-3032cb4696f4, issue area 1)	record/ai_passages.tsv	...Federal AI safety and oversight frameworks, including the Thune-Klobuchar Artificial Intelligence Research, Innovation, and Accountability Act discussion draft...
+oai.ai_whose	name	Its own report	Its own report	whose report the passage is in: its own, or the outside firm named as its filing prints it	record/ai_passages.tsv	OPENAI OPCO, LLC
+goo.short	name	Google	Google	the company, as the card names it	record/companies.tsv	Google (and Alphabet)
+goo.names	text	no	no	whether its third-quarter 2026 filings name the bill	record/companies.tsv	names_the_bill
+goo.filings	number	20	20	its third-quarter 2026 filings read	record/company_filings.tsv	rows of the company
+goo.inhouse	number	1	1	of them, filed by the company itself (in-house)	record/company_filings.tsv	in_house_or_outside = in-house
+goo.outside	number	19	19	of them, filed by outside firms registered for it	record/company_filings.tsv	in_house_or_outside = outside firm
+goo.firms	number	19	19	the outside firms those filings come from (different registrants)	record/companies.tsv	outside_firms_n
+goo.outside_naming	number	0	0	issue areas of its outside firms' filings that carry 9925 or "FRONTIER Act"	record/company_filings.tsv	acts_with, outside firm
+goo.outside_words	number	19	19 outside firms	the same, with its noun	record/company_filings.tsv	in_house_or_outside = outside firm
+goo.filer	name	GOOGLE CLIENT SERVICES LLC	GOOGLE CLIENT SERVICES LLC	the client name its own report prints	record/company_filings.tsv	client, in-house
+goo.acts	number	72	72	issue areas (activities) read in those filings	record/company_filings.tsv	activities
+goo.acts_inhouse	number	19	19	issue areas of its own (in-house) third-quarter report	record/company_filings.tsv	activities, in-house
+goo.acts_naming	number	0	0	issue areas of its filings whose text carries 9925 in any form	record/name_forms.tsv	form = 9925 (any form)
+goo.ai_passage	quotation	...H.R. XX - Great American AI Act...	...H.R. XX - Great American AI Act...	the passage the rule of record/ai_candidates.tsv gives, tier 1 (item 20 of 25 of the issue area, whole; filing 08837d92-519d-4607-b01a-9186702f755c, issue area 11)	record/ai_passages.tsv	...H.R. XX - Great American AI Act...
+goo.ai_whose	name	Its own report	Its own report	whose report the passage is in: its own, or the outside firm named as its filing prints it	record/ai_passages.tsv	GOOGLE CLIENT SERVICES LLC
+goo.ai2_passage	quotation	Advocate for Artificial Intelligence preemption...	Advocate for Artificial Intelligence preemption...	the passage the added line of the rule gives (an outside firm's item on preemption, drawn after the first), tier 1 (item 1 of 5 of the issue area, whole; filing dbe5b9f7-5200-4ea8-b2bc-7411f6645d37, issue area 1)	record/ai_passages.tsv	Advocate for Artificial Intelligence preemption...
+goo.ai2_whose	name	An outside firm, RYAN COSTELLO STRATEGIES	An outside firm, RYAN COSTELLO STRATEGIES	whose report the second passage is in: the outside firm named as its filing prints it	record/ai_passages.tsv	RYAN COSTELLO STRATEGIES
+msf.short	name	Microsoft	Microsoft	the company, as the card names it	record/companies.tsv	Microsoft
+msf.names	text	no	no	whether its third-quarter 2026 filings name the bill	record/companies.tsv	names_the_bill
+msf.filings	number	21	21	its third-quarter 2026 filings read	record/company_filings.tsv	rows of the company
+msf.inhouse	number	1	1	of them, filed by the company itself (in-house)	record/company_filings.tsv	in_house_or_outside = in-house
+msf.outside	number	20	20	of them, filed by outside firms registered for it	record/company_filings.tsv	in_house_or_outside = outside firm
+msf.firms	number	19	19	the outside firms those filings come from (different registrants)	record/companies.tsv	outside_firms_n
+msf.outside_naming	number	0	0	issue areas of its outside firms' filings that carry 9925 or "FRONTIER Act"	record/company_filings.tsv	acts_with, outside firm
+msf.outside_words	number	20	20 outside firms	the same, with its noun	record/company_filings.tsv	in_house_or_outside = outside firm
+msf.filer	name	MICROSOFT CORPORATION	MICROSOFT CORPORATION	the client name its own report prints	record/company_filings.tsv	client, in-house
+msf.acts	number	63	63	issue areas (activities) read in those filings	record/company_filings.tsv	activities
+msf.acts_inhouse	number	13	13	issue areas of its own (in-house) third-quarter report	record/company_filings.tsv	activities, in-house
+msf.acts_naming	number	0	0	issue areas of its filings whose text carries 9925 in any form	record/name_forms.tsv	form = 9925 (any form)
+msf.ai_passage	quotation	...General legislative proposals related to Artificial Intelligence / Artificial Intelligence safety...	...General legislative proposals related to Artificial Intelligence / Artificial Intelligence safety...	the passage the rule of record/ai_candidates.tsv gives, tier 1 (item 3 of 4 of the issue area, whole; filing c673d99a-4331-4702-8118-00118af7001c, issue area 1)	record/ai_passages.tsv	...General legislative proposals related to Artificial Intelligence / Artificial Intelligence safety...
+msf.ai_whose	name	An outside firm, TRACTION STRATEGIC	An outside firm, TRACTION STRATEGIC	whose report the passage is in: its own, or the outside firm named as its filing prints it	record/ai_passages.tsv	TRACTION STRATEGIC
+met.short	name	Meta	Meta	the company, as the card names it	record/companies.tsv	Meta
+met.names	text	no	no	whether its third-quarter 2026 filings name the bill	record/companies.tsv	names_the_bill
+met.filings	number	23	23	its third-quarter 2026 filings read	record/company_filings.tsv	rows of the company
+met.inhouse	number	1	1	of them, filed by the company itself (in-house)	record/company_filings.tsv	in_house_or_outside = in-house
+met.outside	number	22	22	of them, filed by outside firms registered for it	record/company_filings.tsv	in_house_or_outside = outside firm
+met.firms	number	22	22	the outside firms those filings come from (different registrants)	record/companies.tsv	outside_firms_n
+met.outside_naming	number	0	0	issue areas of its outside firms' filings that carry 9925 or "FRONTIER Act"	record/company_filings.tsv	acts_with, outside firm
+met.outside_words	number	22	22 outside firms	the same, with its noun	record/company_filings.tsv	in_house_or_outside = outside firm
+met.filer	name	META PLATFORMS, INC. AND VARIOUS SUBSIDIARIES	META PLATFORMS, INC. AND VARIOUS SUBSIDIARIES	the client name its own report prints	record/company_filings.tsv	client, in-house
+met.acts	number	62	62	issue areas (activities) read in those filings	record/company_filings.tsv	activities
+met.acts_inhouse	number	10	10	issue areas of its own (in-house) third-quarter report	record/company_filings.tsv	activities, in-house
+met.acts_naming	number	0	0	issue areas of its filings whose text carries 9925 in any form	record/name_forms.tsv	form = 9925 (any form)
+met.ai_passage	quotation	No specific legislation; discussions related to Artificial Intelligence (AI) and uniform AI federal policy and state AI law preemption issues...	No specific legislation; discussions related to Artificial Intelligence (AI) and uniform AI federal policy and state AI law preemption issues...	the passage the rule of record/ai_candidates.tsv gives, tier 1 (items 1-2 of 3 of the issue area, whole; filing 1489b8ba-a657-46c3-91f4-ad9ae8b10d3d, issue area 2)	record/ai_passages.tsv	No specific legislation; discussions related to Artificial Intelligence (AI) and uniform AI federal policy and state AI law preemption issues...
+met.ai_whose	name	An outside firm, MCGINLEY LLC	An outside firm, MCGINLEY LLC	whose report the passage is in: its own, or the outside firm named as its filing prints it	record/ai_passages.tsv	MCGINLEY LLC
+amz.short	name	Amazon	Amazon	the company, as the card names it	record/companies.tsv	Amazon
+amz.names	text	no	no	whether its third-quarter 2026 filings name the bill	record/companies.tsv	names_the_bill
+amz.filings	number	23	23	its third-quarter 2026 filings read	record/company_filings.tsv	rows of the company
+amz.inhouse	number	1	1	of them, filed by the company itself (in-house)	record/company_filings.tsv	in_house_or_outside = in-house
+amz.outside	number	22	22	of them, filed by outside firms registered for it	record/company_filings.tsv	in_house_or_outside = outside firm
+amz.firms	number	22	22	the outside firms those filings come from (different registrants)	record/companies.tsv	outside_firms_n
+amz.outside_naming	number	0	0	issue areas of its outside firms' filings that carry 9925 or "FRONTIER Act"	record/company_filings.tsv	acts_with, outside firm
+amz.outside_words	number	22	22 outside firms	the same, with its noun	record/company_filings.tsv	in_house_or_outside = outside firm
+amz.filer	name	AMAZON.COM SERVICES LLC	AMAZON.COM SERVICES LLC	the client name its own report prints	record/company_filings.tsv	client, in-house
+amz.acts	number	73	73	issue areas (activities) read in those filings	record/company_filings.tsv	activities
+amz.acts_inhouse	number	23	23	issue areas of its own (in-house) third-quarter report	record/company_filings.tsv	activities, in-house
+amz.acts_naming	number	0	0	issue areas of its filings whose text carries 9925 in any form	record/name_forms.tsv	form = 9925 (any form)
+amz.ai_passage	quotation	...Issues related to artificial intelligence safety and research and development, including the CREATE AI Act (H.R. 2385)...	...Issues related to artificial intelligence safety and research and development, including the CREATE AI Act (H.R. 2385)...	the passage the rule of record/ai_candidates.tsv gives, tier 1 (item 2 of 3 of the issue area, whole; filing f57759bc-7305-428e-83b4-7c4ce6195bbf, issue area 6)	record/ai_passages.tsv	...Issues related to artificial intelligence safety and research and development, including the CREATE AI Act (H.R. 2385)...
+amz.ai_whose	name	Its own report	Its own report	whose report the passage is in: its own, or the outside firm named as its filing prints it	record/ai_passages.tsv	AMAZON.COM SERVICES LLC
+apl.short	name	Apple	Apple	the company, as the card names it	record/companies.tsv	Apple
+apl.names	text	no	no	whether its third-quarter 2026 filings name the bill	record/companies.tsv	names_the_bill
+apl.filings	number	14	14	its third-quarter 2026 filings read	record/company_filings.tsv	rows of the company
+apl.inhouse	number	1	1	of them, filed by the company itself (in-house)	record/company_filings.tsv	in_house_or_outside = in-house
+apl.outside	number	13	13	of them, filed by outside firms registered for it	record/company_filings.tsv	in_house_or_outside = outside firm
+apl.firms	number	12	12	the outside firms those filings come from (different registrants)	record/companies.tsv	outside_firms_n
+apl.outside_naming	number	0	0	issue areas of its outside firms' filings that carry 9925 or "FRONTIER Act"	record/company_filings.tsv	acts_with, outside firm
+apl.outside_words	number	13	13 outside firms	the same, with its noun	record/company_filings.tsv	in_house_or_outside = outside firm
+apl.filer	name	APPLE INC	APPLE INC	the client name its own report prints	record/company_filings.tsv	client, in-house
+apl.acts	number	50	50	issue areas (activities) read in those filings	record/company_filings.tsv	activities
+apl.acts_inhouse	number	13	13	issue areas of its own (in-house) third-quarter report	record/company_filings.tsv	activities, in-house
+apl.acts_naming	number	0	0	issue areas of its filings whose text carries 9925 in any form	record/name_forms.tsv	form = 9925 (any form)
+ibm.short	name	IBM	IBM	the company, as the card names it	record/companies.tsv	IBM
+ibm.names	text	no	no	whether its third-quarter 2026 filings name the bill	record/companies.tsv	names_the_bill
+ibm.filings	number	6	6	its third-quarter 2026 filings read	record/company_filings.tsv	rows of the company
+ibm.inhouse	number	1	1	of them, filed by the company itself (in-house)	record/company_filings.tsv	in_house_or_outside = in-house
+ibm.outside	number	5	5	of them, filed by outside firms registered for it	record/company_filings.tsv	in_house_or_outside = outside firm
+ibm.firms	number	5	5	the outside firms those filings come from (different registrants)	record/companies.tsv	outside_firms_n
+ibm.outside_naming	number	0	0	issue areas of its outside firms' filings that carry 9925 or "FRONTIER Act"	record/company_filings.tsv	acts_with, outside firm
+ibm.outside_words	number	5	5 outside firms	the same, with its noun	record/company_filings.tsv	in_house_or_outside = outside firm
+ibm.filer	name	INTERNATIONAL BUSINESS MACHINES CORPORATION (IBM)	INTERNATIONAL BUSINESS MACHINES CORPORATION (IBM)	the client name its own report prints	record/company_filings.tsv	client, in-house
+ibm.acts	number	11	11	issue areas (activities) read in those filings	record/company_filings.tsv	activities
+ibm.acts_inhouse	number	5	5	issue areas of its own (in-house) third-quarter report	record/company_filings.tsv	activities, in-house
+ibm.acts_naming	number	0	0	issue areas of its filings whose text carries 9925 in any form	record/name_forms.tsv	form = 9925 (any form)
+xai.short	name	xAI	xAI	the company, as the card names it	record/companies.tsv	xAI
+xai.names	text	no third-quarter filing found	no third-quarter filing found	whether its third-quarter 2026 filings name the bill	record/companies.tsv	names_the_bill
+xai.filings	number	0	0	its third-quarter 2026 filings read	record/company_filings.tsv	rows of the company
+xai.inhouse	number	0	0	of them, filed by the company itself (in-house)	record/company_filings.tsv	in_house_or_outside = in-house
+xai.outside	number	0	0	of them, filed by outside firms registered for it	record/company_filings.tsv	in_house_or_outside = outside firm
+xai.firms	number	0	0	the outside firms those filings come from (different registrants)	record/companies.tsv	outside_firms_n
+xai.outside_naming	number	0	0	issue areas of its outside firms' filings that carry 9925 or "FRONTIER Act"	record/company_filings.tsv	acts_with, outside firm
+xai.outside_words	number	0	0 outside firms	the same, with its noun	record/company_filings.tsv	in_house_or_outside = outside firm
+xai.acts	number	0	0	issue areas (activities) read in those filings	record/company_filings.tsv	activities
+xai.acts_inhouse	number	0	0	issue areas of its own (in-house) third-quarter report	record/company_filings.tsv	activities, in-house
+xai.acts_naming	number	0	0	issue areas of its filings whose text carries 9925 in any form	record/name_forms.tsv	form = 9925 (any form)
+xco.short	name	X Corp.	X Corp.	the company, as the card names it	record/companies.tsv	X Corp.
+xco.names	text	no	no	whether its third-quarter 2026 filings name the bill	record/companies.tsv	names_the_bill
+xco.filings	number	2	2	its third-quarter 2026 filings read	record/company_filings.tsv	rows of the company
+xco.inhouse	number	1	1	of them, filed by the company itself (in-house)	record/company_filings.tsv	in_house_or_outside = in-house
+xco.outside	number	1	1	of them, filed by outside firms registered for it	record/company_filings.tsv	in_house_or_outside = outside firm
+xco.firms	number	1	1	the outside firms those filings come from (different registrants)	record/companies.tsv	outside_firms_n
+xco.outside_naming	number	0	0	issue areas of its outside firms' filings that carry 9925 or "FRONTIER Act"	record/company_filings.tsv	acts_with, outside firm
+xco.outside_words	number	1	1 outside firm	the same, with its noun	record/company_filings.tsv	in_house_or_outside = outside firm
+xco.filer	name	X CORP. (FORMERLY TWITTER, INC.)	X CORP. (FORMERLY TWITTER, INC.)	the client name its own report prints	record/company_filings.tsv	client, in-house
+xco.acts	number	4	4	issue areas (activities) read in those filings	record/company_filings.tsv	activities
+xco.acts_inhouse	number	0	0	issue areas of its own (in-house) third-quarter report	record/company_filings.tsv	activities, in-house
+xco.acts_naming	number	0	0	issue areas of its filings whose text carries 9925 in any form	record/name_forms.tsv	form = 9925 (any form)
+oai.ai_n	number	10	10	issue areas of its filings that name artificial intelligence or AI	record/ai_words.tsv	rows of the company
+goo.ai_n	number	17	17	issue areas of its filings that name artificial intelligence or AI	record/ai_words.tsv	rows of the company
+msf.ai_n	number	30	30	issue areas of its filings that name artificial intelligence or AI	record/ai_words.tsv	rows of the company
+met.ai_n	number	14	14	issue areas of its filings that name artificial intelligence or AI	record/ai_words.tsv	rows of the company
+amz.ai_n	number	10	10	issue areas of its filings that name artificial intelligence or AI	record/ai_words.tsv	rows of the company
+apl.ai_n	number	4	4	issue areas of its filings that name artificial intelligence or AI	record/ai_words.tsv	rows of the company
+ibm.ai_n	number	3	3	issue areas of its filings that name artificial intelligence or AI	record/ai_words.tsv	rows of the company
+xco.ai_n	number	2	2	issue areas of its filings that name artificial intelligence or AI	record/ai_words.tsv	rows of the company
+N.clients	number	26	26	clients with a third-quarter 2026 report that names the bill	record/clients_naming.tsv	rows
+N.acts	number	28	28	issue areas of those reports that name the bill	record/clients_naming.tsv	activities_naming_the_bill
+N.assoc	number	10	10	of the clients, associations by the description or the name their filings print	record/clients_naming.tsv	association = yes
+N.assoc_desc	number	4	4	of them, by the description	record/clients_naming.tsv	association = yes, by its description
+N.assoc_name	number	6	6	of them, by the printed name (no description printed)	record/clients_naming.tsv	association = yes, by its printed name
+N.unclear	number	6	6	of the clients, those whose filings print no description and whose name holds none of the words	record/clients_naming.tsv	association = unclear
+N.member_read	number	0	0	associations whose membership was read	record/associations.tsv	result
+N.desc	number	14	14	of the clients, those whose filings print a description of the client	record/descriptions.tsv	rows
+N.desc_reg	number	13	13	of them, descriptions read in a registration	record/descriptions.tsv	printed_where
+A.aiic_affiliated	number	8	8	organizations AI INTEGRATORS COUNCIL's registration lists as affiliated	record/associations.tsv	affiliated_organizations_listed
+FF.filings	number	0	0	filings of the Frontier Model Forum, as client or registrant, in the searches of its own name	record/forum_filings.tsv	filings_of_the_forum
+FF.searches	number	4	4	searches of its own name	record/forum_filings.tsv	rows but the control
+FF.control	number	42	42	the control: filings a client-name search for "frontier" in 2026 returns	record/forum_filings.tsv	records_held
+N.bill_searches	number	15	15	searches of the 2026 filings for the bill's own words	record/bill_searches.tsv	rows
+A.bsa_status	number	403	403	the status BUSINESS SOFTWARE ALLIANCE's home page answered with	record/associations.tsv	home_status
+N.posted_first	date	2026-10-13	Oct. 13, 2026	the first day one of those reports was posted	record/clients_naming.tsv	dt_posted
+N.posted_last	date	2026-10-23	Oct. 23, 2026	the last day one of those reports was posted	record/clients_naming.tsv	dt_posted
+N.opposed	number	2	2	reports whose words as filed say opposed or in opposition	record/positions.tsv	what_the_words_do = opposed
+N.opposed_words	number	2	two	the same, in words	record/positions.tsv	what_the_words_do = opposed
+N.opposed_words_cap	number	2	Two	the same, in words, at the start of a sentence	record/positions.tsv	what_the_words_do = opposed
+N.changes	number	2	2	reports whose words as filed say they sought changes or provisions in the bill	record/positions.tsv	what_the_words_do = sought changes or provisions
+N.support	number	0	0	reports whose words on the bill say support	record/clients_naming.tsv	position_words
+N.support_words	number	0	none	the same, in words	record/clients_naming.tsv	position_words
+N.only	number	22	22	reports that name the bill only, with no words on it	record/clients_naming.tsv	position_words = names the bill only
+ant.bills_n	number	18	18	bills named by number (H.R. or S. and a number) under each issue area of its own report that names H.R. 9925	record/anthropic_bills.tsv	bills_by_number
+LS.bills	number	20371	20371	bills whose title and official title were searched for the like name	record/like_name_searches.tsv	searched_n
+LS.found	number	0	0	of them, bills whose titles hold "secure frontier"	record/like_name_searches.tsv	found
+LNB.bill	text	S. 5061	S. 5061	a bill of a like name in the bill record	record/like_named_bill.tsv	bill
+LNB.title	quotation	Secure A.I. Development Act of 2026	Secure A.I. Development Act of 2026	its title as the bill record prints it	record/like_named_bill.tsv	Secure A.I. Development Act of 2026
+LNB.sponsor	name	Sen. Warner, Mark R. [D-VA]	Sen. Warner, Mark R. [D-VA]	its sponsor as the bill record prints the name	record/like_named_bill.tsv	sponsor_as_printed
+LNB.introduced	date	2026-07-21	July 21, 2026	the day it was introduced, as the bill record gives it	record/like_named_bill.tsv	introduced
+LNB.ant_words	quotation	S.5061 - Secure A.I. Development Act of 2026; provisions related to Artificial Intelligence	S.5061 - Secure A.I. Development Act of 2026; provisions related to Artificial Intelligence	Anthropic's own third-quarter report: its words on the bill, as filed	record/like_named_bill.tsv	S.5061 - Secure A.I. Development Act of 2026; provisions related to Artificial Intelligence
+LNB.ant_areas	number	3	3	issue areas of Anthropic's own third-quarter report that name it	record/like_named_bill.tsv	anthropic_issue_areas_naming_it
+LNB.ant_areas_of	number	5	5	issue areas of that report	record/like_named_bill.tsv	anthropic_issue_areas_of_the_report
+N.like	number	2	2	reports with a like name of the bill and no number, not counted	record/like_names.tsv	rows
