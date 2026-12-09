@@ -1,0 +1,38 @@
+element_id	part	size_px_on_1500	drawn	text	rests_on
+h1	headline	54	yes	Tom Cotton sponsors 3 of the 34 bills that lobbying reports filed for Anthropic name by number.	COT.name; COT.bills; LIST.n
+sub	sub-head	27	yes	Of the Senate's 10 largest figures, 4 sponsor a bill on the list; his is 11th. Of the 13 senators who sponsor one, 12 received a gift from people who list Anthropic as their employer and 1 none. Of the 44 sponsors of Senate bills with AI in the title in the study, 33 received such a gift. So did 63 of 100 senators.	D1.S.sponsor; COT.place; D2.S.n; D2.S.with; D2.S.none; COT.fig; C.ai.S.sponsors; C.ai.S.with; SEN.with; SEN.n
+col.bill	head of the bills	23	yes	HIS THREE BILLS ON THE LIST	COT.bills
+r1.num	bill row 1	32	yes	S. 1705	r1.bill
+r1.title	bill row 1	28	yes	Chip Security Act	r1.title
+r1.st0.d	bill row 1	24	yes	May 8, 2025	r1.st0.date
+r1.st0.w	bill row 1	24	yes	introduced	r1.st0.date
+r1.st1.d	bill row 1	24	yes	May 8, 2025	r1.st1.date
+r1.st1.w	bill row 1	24	yes	referred to Senate Banking	r1.st1.date
+r1.named	bill row 1	24	yes	Named by number: Anthropic's own reports, 2026 Q2 and Q3; reports filed for Anthropic by Fierce Government Relations (Q2, Q3) and Aquia Group (Q3)	N.s1705
+r2.num	bill row 2	32	yes	S. 3741	r2.bill
+r2.title	bill row 2	28	yes	Biosecurity Modernization and Innovation Act of 2026	r2.title
+r2.st0.d	bill row 2	24	yes	Jan. 29, 2026	r2.st0.date
+r2.st0.w	bill row 2	24	yes	introduced	r2.st0.date
+r2.st1.d	bill row 2	24	yes	Jan. 29, 2026	r2.st1.date
+r2.st1.w	bill row 2	24	yes	referred to Senate Commerce	r2.st1.date
+r2.st2.d	bill row 2	24	yes	Nov. 20, 2026	r2.st2.date
+r2.st2.w	bill row 2	24	yes	reported; on the calendar	r2.st2.date
+r2.named	bill row 2	24	yes	Named by number: Anthropic's own report, 2026 Q3	N.s3741
+r3.num	bill row 3	32	yes	S. 4615	r3.bill
+r3.title	bill row 3	28	yes	Intelligence Authorization Act for Fiscal Year 2027	r3.title
+r3.st0.d	bill row 3	24	yes	May 20, 2026	r3.st0.date
+r3.st0.w	bill row 3	24	yes	reported by Senate Intelligence, an original measure	r3.st0.date
+r3.st1.d	bill row 3	24	yes	Aug. 5, 2026	r3.st1.date
+r3.st1.w	bill row 3	24	yes	written report filed	r3.st1.date
+r3.named	bill row 3	24	yes	Named by number: Anthropic's own report, 2026 Q2	N.s4615
+clients	the line under the bills	25	yes	35 lobbying clients' reports name S. 1705 by number, Anthropic among them; clients were not counted for the other two bills.	S1705.client_names; S1705.anthropic_among
+side.head	the tile	24	yes	GIFTS TO THE SPONSOR	COT.fig
+side.fig	the tile	92	yes	$106,000	COT.fig
+side.place	the tile	36	yes	11th of 100 senators	COT.place; SEN.n
+side.who	the tile	28	yes	from people who list Anthropic as their employer, any year	COT.fig
+side.key	the tile	30	yes	The gifts went to the member, not to a bill.	
+F.c1	foot	23	yes	A record of gifts shows who gave and who received, not why.	
+F.c2	foot	23	yes	Naming a bill in a lobbying report is not a position on it.	
+F.roster	foot	23	yes	Members: the Senate's own list of Dec. 7, 2026 (63 of 100 with a gift). Gifts: the study's main count, any year.	SEN.with; SEN.n
+F.notice	foot	23	yes	Made by scripts and AI models; not checked by a person.	
+F.sources	foot	23	yes	Sources: lda.gov · govinfo.gov, bills to Dec. 4, 2026 · github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts	B1; L1; G1

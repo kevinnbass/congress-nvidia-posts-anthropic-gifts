@@ -1,0 +1,101 @@
+bioguide	name	party	state	anthropic_employee_all	place
+R000618	Pete Ricketts	R	NE	234500.00	1
+O000174	Jon Ossoff	D	GA	218639.00	2
+R000605	Mike Rounds	R	SD	161600.00	3
+W000805	Mark R. Warner	D	VA	133000.00	4
+S001198	Dan Sullivan	R	AK	127000.00	5
+M001244	Ashley Moody	R	FL	125000.00	6
+W000437	Roger F. Wicker	R	MS	112000.00	7
+H001104	Jon Husted	R	OH	108500.00	8
+T000250	John Thune	R	SD	108000.00	9
+B001277	Richard Blumenthal	D	CT	107000.00	10
+C001095	Tom Cotton	R	AR	106000.00	11
+C001047	Shelley Moore Capito	R	WV	104000.00	12
+S001150	Adam B. Schiff	D	CA	99500.00	13
+H000273	John W. Hickenlooper	D	CO	91000.00	14
+M001243	David McCormick	R	PA	91000.00	14
+B001305	Ted Budd	R	NC	86000.00	16
+L000570	Ben Ray Luján	D	NM	84500.00	17
+V000128	Chris Van Hollen	D	MD	84000.00	18
+S001184	Tim Scott	R	SC	75000.00	19
+B001319	Katie Boyd Britt	R	AL	69500.00	20
+P000145	Alex Padilla	D	CA	67950.00	21
+B001299	Jim Banks	R	IN	67000.00	22
+H001076	Margaret Wood Hassan	D	NH	64500.00	23
+R000584	James E. Risch	R	ID	63000.00	24
+S001194	Brian Schatz	D	HI	62500.00	25
+S001227	Eric Schmitt	R	MO	60123.00	26
+F000463	Deb Fischer	R	NE	60000.00	27
+R000122	Jack Reed	D	RI	58500.00	28
+C001096	Kevin Cramer	R	ND	57000.00	29
+G000555	Kirsten E. Gillibrand	D	NY	55000.00	30
+S001232	Tim Sheehy	R	MT	52000.00	31
+H001082	Kevin Hern	R	OK	50000.00	32
+M001111	Patty Murray	D	WA	49500.00	33
+G000608	Darline Graham	R	SC	47800.00	34
+B001288	Cory A. Booker	D	NJ	43550.00	35
+W000779	Ron Wyden	D	OR	43000.00	36
+W000790	Raphael G. Warnock	D	GA	40000.00	37
+M000133	Edward J. Markey	D	MA	37500.00	38
+C001088	Christopher A. Coons	D	DE	33000.00	39
+M000934	Jerry Moran	R	KS	30000.00	40
+K000377	Mark Kelly	D	AZ	19160.00	41
+R000608	Jacky Rosen	D	NV	15600.00	42
+M001198	Roger Marshall	R	KS	14000.00	43
+B001303	Lisa Blunt Rochester	D	DE	12000.00	44
+C001098	Ted Cruz	R	TX	12000.00	44
+C001113	Catherine Cortez Masto	D	NV	10000.00	46
+G000386	Chuck Grassley	R	IA	10000.00	46
+B001230	Tammy Baldwin	D	WI	7500.00	48
+H001046	Martin Heinrich	D	NM	7500.00	48
+B001261	John Barrasso	R	WY	7000.00	50
+C001056	John Cornyn	R	TX	7000.00	50
+H000601	Bill Hagerty	R	TN	7000.00	50
+H001089	Josh Hawley	R	MO	7000.00	50
+S001208	Elissa Slotkin	D	MI	5020.00	54
+D000622	Tammy Duckworth	D	IL	5000.00	55
+K000383	Angus S., Jr. King	I	ME	5000.00	55
+W000800	Peter Welch	D	VT	5000.00	55
+C001075	Bill Cassidy	R	LA	3500.00	58
+L000575	James Lankford	R	OK	3000.00	59
+K000394	Andy Kim	D	NJ	500.00	60
+G000574	Ruben Gallego	D	AZ	320.00	61
+A000382	Angela D. Alsobrooks	D	MD	20.00	62
+S000033	Bernard Sanders	I	VT	10.00	63
+B001236	John Boozman	R	AR	0.00	64
+B001243	Marsha Blackburn	R	TN	0.00	64
+B001267	Michael F. Bennet	D	CO	0.00	64
+C000127	Maria Cantwell	D	WA	0.00	64
+C000880	Mike Crapo	R	ID	0.00	64
+C001035	Susan M. Collins	R	ME	0.00	64
+C001114	John R. Curtis	R	UT	0.00	64
+D000563	Richard J. Durbin	D	IL	0.00	64
+D000618	Steve Daines	R	MT	0.00	64
+E000295	Joni Ernst	R	IA	0.00	64
+F000479	John Fetterman	D	PA	0.00	64
+H001042	Mazie K. Hirono	D	HI	0.00	64
+H001061	John Hoeven	R	ND	0.00	64
+H001079	Cindy Hyde-Smith	R	MS	0.00	64
+J000293	Ron Johnson	R	WI	0.00	64
+J000312	James C. Justice	R	WV	0.00	64
+K000367	Amy Klobuchar	D	MN	0.00	64
+K000384	Tim Kaine	D	VA	0.00	64
+K000393	John Kennedy	R	LA	0.00	64
+L000571	Cynthia M. Lummis	R	WY	0.00	64
+L000577	Mike Lee	R	UT	0.00	64
+M000355	Mitch McConnell	R	KY	0.00	64
+M001153	Lisa Murkowski	R	AK	0.00	64
+M001169	Christopher Murphy	D	CT	0.00	64
+M001176	Jeff Merkley	D	OR	0.00	64
+M001242	Bernie Moreno	R	OH	0.00	64
+P000595	Gary C. Peters	D	MI	0.00	64
+P000603	Rand Paul	R	KY	0.00	64
+S000148	Charles E. Schumer	D	NY	0.00	64
+S001181	Jeanne Shaheen	D	NH	0.00	64
+S001203	Tina Smith	D	MN	0.00	64
+S001217	Rick Scott	R	FL	0.00	64
+T000278	Tommy Tuberville	R	AL	0.00	64
+T000476	Thom Tillis	R	NC	0.00	64
+W000802	Sheldon Whitehouse	D	RI	0.00	64
+W000817	Elizabeth Warren	D	MA	0.00	64
+Y000064	Todd Young	R	IN	0.00	64

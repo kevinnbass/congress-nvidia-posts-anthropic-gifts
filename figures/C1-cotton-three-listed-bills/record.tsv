@@ -1,0 +1,76 @@
+id	value	what	source
+COT.name	Tom Cotton	the sponsor of the three bills (senator, R-AR)	B1 sponsor; record/senators_dec7.tsv
+COT.fig	106000.00	his gifts from people who list Anthropic as their employer, the study's main count over every year of the study (drawn: $106,000)	record/senators_dec7.tsv, column anthropic_employee_all (G1)
+COT.place	11	his place among the senators of Dec. 7, 2026 by that amount (drawn: 11th)	record/senators_dec7.tsv, counted
+SEN.n	100	senators on the Senate's own list of Dec. 7, 2026	record/senators_dec7.tsv, counted (G2, G3)
+SEN.with	63	of them with any such gift (amount above zero)	record/senators_dec7.tsv, counted
+SEN.above	107000.00	the figure of the senator 10th by that amount (Richard Blumenthal)	record/senators_dec7.tsv
+SEN.below	104000.00	the figure of the senator 12th by that amount (Shelley Moore Capito)	record/senators_dec7.tsv
+LIST.n	34	bills of the 119th Congress named by number in lobbying reports filed for Anthropic, first quarter 2025 to third quarter 2026	record/bills_named_34.tsv, counted (L1 to L5 and the other reports it lists)
+COT.bills	3	of them, bills whose sponsor is Tom Cotton: S. 1705, S. 3741, S. 4615	record/bills_named_34.tsv, counted
+D1.S.sponsor	4	of the Senate's 10 largest figures, senators who sponsor a bill of the 34 (Pete Ricketts, Mark R. Warner, Roger F. Wicker, Jon Husted)	record/senators_dec7.tsv and record/bills_named_34.tsv, counted
+D1.S.not	6	of the same 10, senators who sponsor none of the 34	the same, counted
+D1.n	10	the Senate's largest figures counted (no tie at the tenth place)	record/senators_dec7.tsv
+D2.S.n	13	senators who sponsor a Senate bill of the 34	record/bills_named_34.tsv, counted
+D2.S.with	12	of them with any such gift	record/senators_dec7.tsv, counted
+D2.S.none	1	of them with none ($0)	record/senators_dec7.tsv, counted
+C.ai.n	290	measures of the 119th Congress with AI in the title, bills and resolutions (the rule in LIMITS.md point 2: the letters AI standing for artificial intelligence; H.R. 8048 and S. 4179, titled AI/AN CAPTA, left out)	B1, B2, B3, B4, B5, counted
+C.ai.S.sponsors	44	sponsors of the Senate ones among them who have a row in the study	record/ai_titled_senate_sponsors.tsv, counted
+C.ai.S.with	33	of them with any such gift	record/ai_titled_senate_sponsors.tsv, counted
+r1.bill	S. 1705	row 1	B1
+r1.title	Chip Security Act	S. 1705's display title	B1
+r1.st0.date	2025-05-08	S. 1705 introduced in the Senate (drawn: May 8, 2025)	record/bill_actions.tsv
+r1.st1.date	2025-05-08	S. 1705 read twice and referred to the Committee on Banking, Housing, and Urban Affairs; the last action in the bill record read Dec. 8, 2026	record/bill_actions.tsv
+r2.bill	S. 3741	row 2	B1
+r2.title	Biosecurity Modernization and Innovation Act of 2026	S. 3741's display title	B1
+r2.st0.date	2026-01-29	S. 3741 introduced in the Senate (drawn: Jan. 29, 2026)	record/bill_actions.tsv
+r2.st1.date	2026-01-29	S. 3741 read twice and referred to the Committee on Commerce, Science, and Transportation	record/bill_actions.tsv
+r2.st2.date	2026-11-20	S. 3741 reported by Senator Cruz with an amendment in the nature of a substitute, without written report; placed on the calendar, No. 728 (drawn: Nov. 20, 2026)	record/bill_actions.tsv
+r3.bill	S. 4615	row 3	B1
+r3.title	Intelligence Authorization Act for Fiscal Year 2027	S. 4615's display title	B1
+r3.st0.date	2026-05-20	S. 4615, an original measure reported to the Senate by Senator Cotton from the Select Committee on Intelligence, without written report; placed on the calendar, No. 420 (drawn: May 20, 2026)	record/bill_actions.tsv
+r3.st1.date	2026-08-05	S. 4615: written report No. 119-133 filed by Senator Cotton (drawn: Aug. 5, 2026)	record/bill_actions.tsv
+N.s1705	in-house 2026 Q2 (L1), 2026 Q3 (L2); AQUIA GROUP INC. 2026 Q3 (L3); FIERCE GOVERNMENT RELATIONS 2026 Q2 (L4), 2026 Q3 (L5)	the reports filed for Anthropic that name S. 1705 by number	record/namings_by_number.tsv (L1, L2, L3, L4, L5)
+N.s3741	in-house 2026 Q3 (L2)	the reports filed for Anthropic that name S. 3741 by number	record/namings_by_number.tsv (L2)
+N.s4615	in-house 2026 Q2 (L1)	the reports filed for Anthropic that name S. 4615 by number	record/namings_by_number.tsv (L1)
+S1705.client_names	35	lobbying clients whose reports name S. 1705 by number, second quarter 2025 to third quarter 2026, each counted once by the client rule (LIMITS.md point 3: letter case, punctuation, any part in brackets and a company ending at the end set aside)	record/s1705_client_names.tsv, counted (C1)
+S1705.clients	46	the lobbying database's client ids among them (a client engaged through several filers has one id for each)	record/s1705_clients.tsv, counted (C1)
+S1705.reports	165	the reports that name it by number	record/s1705_clients.tsv, summed (C1)
+S1705.anthropic_among	yes	Anthropic is among the 35, by its own reports (second and third quarters of 2026) and by the reports filed for it by Aquia Group Inc. (third quarter) and Fierce Government Relations (second and third quarters)	record/s1705_client_names.tsv
+C.day	2026-12-09	the day of the search of the lobbying database (UTC)	C1
+COT.chair	Chairman, Select Committee on Intelligence	his seat as the Senate's committee page prints it (read Dec. 8, 2026)	G4
+B.read_to	2026-12-04	the newest action in the bill record as read (drawn: Dec. 4, 2026): the House bills file (B4); the Senate bills file's is 2026-12-03 (B1)	B4; B1
+ROSTER.day	2026-12-07	the day of the Senate's own list (drawn: Dec. 7, 2026)	G2
+S1705.names_filed	38	distinct client names as filed among the 46 client ids	record/s1705_clients.tsv, counted (C1)
+S1705.by_rule	35	the same names by the client rule (equals S1705.client_names)	record/s1705_clients.tsv, counted (C1)
+S1705.by_two_steps	35	the clients by the two steps of the client rule (the fold, and the joins by reading: none on this list)	record/s1705_names_counted_as.tsv, counted (C1)
+S1705.near_pairs	3	near pairs the client rule leaves apart: ARM INC and ARM HOLDINGS PLC; ORACLE CORPORATION and ORACLE AMERICA, INC.; TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY (TSMC) and TSMC ARIZONA	record/s1705_client_name_pairs.tsv
+S1705.if_one	32	the clients by the rule if each near pair is one organisation	record/s1705_client_name_pairs.tsv, counted
+S3741.search	11	activities a search for S. 3741 in the filings of 2026 returned (8 reports of 4 clients; hits not read)	C2
+S4615.search	69	activities a search for S. 4615 in the filings of 2026 returned (hits not read)	C2
+LIST.S	22	Senate bills among the 34	record/bills_named_34.tsv, counted
+LIST.H	12	House bills among the 34	record/bills_named_34.tsv, counted
+SEN.with_none_listed	51	senators of Dec. 7, 2026 with any such gift who sponsor none of the 34	record/senators_dec7.tsv and record/bills_named_34.tsv, counted
+C.ai.S.n	115	Senate measures with AI in the title	record/ai_titled_senate_sponsors.tsv, counted (B1, B2, B3)
+C.ai.S.bills	110	of them bills	record/ai_titled_senate_sponsors.tsv, counted
+C.ai.S.res	5	of them resolutions	record/ai_titled_senate_sponsors.tsv, counted
+C.ai.S.res_only	2	of the 44 sponsors, those there by a resolution alone (James Lankford, Ruben Gallego)	record/ai_titled_senate_sponsors.tsv, counted
+C.ai.S.bills.sponsors	42	sponsors of Senate bills with AI in the title, bills alone, in the study	record/ai_titled_senate_sponsors.tsv, counted
+C.ai.S.bills.with	31	of them with any such gift	record/ai_titled_senate_sponsors.tsv, counted
+COT.lines	18	his gift lines in the study's main count	record/cotton_gift_lines.tsv, counted (G6)
+COT.cc.n	11	of them to his campaign committee, Cotton for Senate, Inc.	record/cotton_gift_lines.tsv, counted (G6)
+COT.cc.usd	38500.00	their sum	record/cotton_gift_lines.tsv, summed (G6)
+COT.jfc.n	7	of them to the joint fundraising committee, Cotton Majority Committee	record/cotton_gift_lines.tsv, counted (G6)
+COT.jfc.usd	67500.00	their sum	record/cotton_gift_lines.tsv, summed (G6)
+COT.other_kinds	0	his lines of another kind (a leadership PAC among them)	record/cotton_gift_lines.tsv, counted (G6)
+COT.share.cfs	21000.00	shares of the joint committee's gifts that Cotton for Senate reports in memo receipts	record/cotton_jfc_shares.tsv, summed (G7)
+COT.share.rmf	22000.00	shares that his leadership PAC, Republican Majority Fund, reports in memo receipts	record/cotton_jfc_shares.tsv, summed (G7)
+COT.share.total	43000.00	the two together	record/cotton_jfc_shares.tsv, summed (G7)
+COT.share.not_on_file	24500.00	of the joint committee's gifts, what is not in their filings on file	COT.jfc.usd less COT.share.total
+COT.pac	2500.00	Anthropic's PAC to him (not in the tile)	record/cotton_member_totals_row.tsv, column anthropic_pac (G1)
+COT.lobbyist	11500.00	lobbyists named on Anthropic's filings to him (not in the tile)	record/cotton_member_totals_row.tsv, column anthropic_lobbyist (G1)
+COT.lines.on_drawn_day	1	his gift lines dated on one of the five days drawn	record/cotton_gift_lines.tsv and the r1 to r3 step days, counted
+COT.lines.on_drawn_day.which	2026-05-20 3500.00 campaign committee	that line: its day, amount and kind (the day the bill record gives for the reporting of S. 4615)	record/cotton_gift_lines.tsv
+COT.drawn_days_without	4	days drawn that carry no gift line	record/cotton_gift_lines.tsv, counted
+COT.drawn_days	5	distinct days drawn	record.tsv r1 to r3 step days
+METHODS.committees	Gifts through committees owned by members include campaign committees, member-owned joint fundraisers and leadership PACs.	the study's rule for committees owned by members	G5

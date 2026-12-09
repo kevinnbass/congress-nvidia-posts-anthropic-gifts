@@ -1,0 +1,46 @@
+n	text	sentence	rests_on
+1	CLAIM	Tom Cotton sponsors 3 of the 34 bills that lobbying reports filed for Anthropic name by number.	COT.name; COT.bills; LIST.n
+2	CLAIM	People who list Anthropic as their employer gave him $106,000, 11th of 100 senators.	COT.fig; COT.place; SEN.n
+3	CLAIM	Of the 13 senators who sponsor one of the 34, 12 received such a gift.	D2.S.n; LIST.n; D2.S.with
+4	CLAIM	So did 63 of 100 senators.	SEN.with; SEN.n
+5	LONG	Tom Cotton sponsors 3 of the 34 bills that lobbying reports filed for Anthropic name by number.	COT.name; COT.bills; LIST.n
+6	LONG	Senator, you wrote that China will "use our best technology to get ahead".	X1 (post of Dec. 2, 2026, https://x.com/SenTomCotton/status/2128267468648939970, first words "Getting China hooked on our chips")
+7	LONG	So I went to the record.	-
+8	LONG	Your bills, and the AI company's lobbying reports.	COT.bills; N.s1705; N.s3741; N.s4615
+9	LONG	It starts with your Chip Security Act, S. 1705.	r1.bill; r1.title
+10	LONG	You introduced it, and it went to Senate Banking the same day.	r1.st0.date; r1.st1.date
+11	LONG	The bill record shows no later step.	r1.st1.date; B.read_to; B1
+12	LONG	Anthropic's own lobbying reports name it by number.	N.s1705; L1; L2
+13	LONG	So do reports filed for Anthropic by two outside firms.	N.s1705; L3; L4; L5
+14	LONG	That is your chip bill, named in Anthropic's lobbying reports.	N.s1705; r1.title
+15	LONG	And Anthropic has company there.	S1705.client_names; S1705.anthropic_among
+16	LONG	Thirty-five lobbying clients' reports name it by number, Anthropic's among them.	S1705.client_names; S1705.anthropic_among; r1.bill; C1
+17	LONG	Among them: Intel Corporation and Taiwan Semiconductor Manufacturing Company (TSMC).	S1705.client_names (names as filed: INTEL CORPORATION | TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY (TSMC)); C1
+18	LONG	But that isn't all.	-
+19	LONG	Your biosecurity bill, S. 3741, went to Senate Commerce, which reported it.	r2.bill; r2.title; r2.st1.date; r2.st2.date
+20	LONG	Anthropic's own third-quarter report names it.	N.s3741; L2
+21	LONG	And the Intelligence Authorization Act, S. 4615.	r3.bill; r3.title
+22	LONG	Your committee reported it under your name, as chairman.	r3.st0.date; COT.chair
+23	LONG	Anthropic's own second-quarter report names it.	N.s4615; L1
+24	LONG	Three bills.	COT.bills
+25	LONG	All three are yours.	COT.bills; COT.name
+26	LONG	Now look at the money.	-
+27	LONG	People who list Anthropic as their employer gave you $106,000, counting every year of the study.	COT.fig
+28	LONG	That puts you 11th of 100 senators.	COT.place; SEN.n
+29	LONG	The gifts went to you, not to a bill.	COT.fig
+30	LONG	These reports name the bills.	N.s1705; N.s3741; N.s4615
+31	LONG	They do not say for or against.	L1; L2; L3; L4; L5
+32	LONG	So count it both ways.	-
+33	LONG	Of the ten senators with the largest such figures, four sponsor a listed bill.	D1.n; D1.S.sponsor
+34	LONG	Six do not.	D1.S.not
+35	LONG	You come next.	COT.place; D1.n
+36	LONG	Of the thirteen senators who sponsor one, twelve received such a gift.	D2.S.n; D2.S.with
+37	LONG	One received none.	D2.S.none
+38	LONG	Across the whole Senate, 63 of 100 received one.	SEN.with; SEN.n
+39	LONG	Of the forty-four sponsors of Senate bills with AI in the title in the study, thirty-three did.	C.ai.S.sponsors; C.ai.S.with
+40	LONG	The money reaches most of the Senate.	SEN.with; SEN.n
+41	LONG	It reaches almost every senator who sponsors a bill on that list.	D2.S.n; D2.S.with
+42	LONG	You can check every row yourself.	-
+43	LONG	Senator, three of your bills sit in an AI company's lobbying reports.	COT.bills; N.s1705; N.s3741; N.s4615
+44	LONG	Why?	-
+45	LONG	The data: github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts	G1

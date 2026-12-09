@@ -1,0 +1,11 @@
+quotation	source_id	source_address	place_in_the_source	printed_in
+use our best technology to get ahead	X1	https://x.com/SenTomCotton/status/2128267468648939970	the post's second paragraph (apostrophes of the post not in this piece)	claims.tsv
+S.4615 - Intelligence Authorization Act for Fiscal Year 2027; provisions related to Artificial Intelligence	L1	https://lda.gov/filings/public/filing/812e5787-90df-48ef-a801-500468d63047/print/	activities 1 (CPI), 2 (SCI) and 3 (DEF), legislation named	LIMITS.md; record/namings_by_number.tsv
+S.1705 - Chip Security Act; provisions related to Artificial Intelligence	L1	https://lda.gov/filings/public/filing/812e5787-90df-48ef-a801-500468d63047/print/	activities 1 (CPI), 2 (SCI) and 3 (DEF), legislation named	LIMITS.md; record/namings_by_number.tsv
+S.1705 - Chip Security Act; provisions related to Artificial Intelligence	L2	https://lda.gov/filings/public/filing/d0b9f104-2212-4fcc-8304-5c978c366768/print/	activities 1 (CPI), 2 (SCI) and 3 (DEF), legislation named	LIMITS.md; record/namings_by_number.tsv
+S.3741 - Biosecurity Modernization and Innovation Act of 2026; provisions related to Artificial Intelligence	L2	https://lda.gov/filings/public/filing/d0b9f104-2212-4fcc-8304-5c978c366768/print/	activities 1 (CPI) and 2 (SCI), legislation named	LIMITS.md; record/namings_by_number.tsv
+The Chip Security Act, H.R. 3447 / S. 1705	L3	https://lda.gov/filings/public/filing/7c921e66-2c9a-4838-afc6-82fc4633c673/print/	activity 1 (SCI)	LIMITS.md; record/namings_by_number.tsv
+S.1705/H.R.3447 - Chip Security Act	L4	https://lda.gov/filings/public/filing/9389667a-a5ea-4572-bf77-a71207627990/print/	activity 1 (CPI)	LIMITS.md; record/namings_by_number.tsv
+S.1705/H.R.3447 - Chip Security Act.	L5	https://lda.gov/filings/public/filing/2cc797fa-e091-4272-96a3-bc0f11dc1c3e/print/	activity 1 (CPI)	LIMITS.md; record/namings_by_number.tsv
+Getting China hooked on our chips	X1	https://x.com/SenTomCotton/status/2128267468648939970	the post's first words	sources.tsv; claims.tsv
+Gifts through committees owned by members include campaign committees, member-owned joint fundraisers and leadership PACs.	G5	https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/716a06a792b3c0a23964742f62ce17b5a5ab9775/METHODS.md	the section "Matched filing replay", its second sentence	LIMITS.md
