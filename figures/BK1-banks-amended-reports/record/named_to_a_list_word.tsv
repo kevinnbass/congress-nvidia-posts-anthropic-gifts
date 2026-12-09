@@ -1,0 +1,36 @@
+# Lines first filed with another named employer (rule A2) or with Anthropic (rule A1) whose employer cell in the newest amendment, read as rule A2
+# reads it, is a word of the list of rule A2 or is empty. A line is its first-filed report and transaction id, among the reports compared for the
+# base rate (LIMITS.md, point 16); a line not in the newest amendment is not counted here. OTHER SOFTWARE is every committee report whose newest
+# amendment names any software but CAMPAIGN MANAGER 360 in its header, or none. The rows of a group by cell, then its total (ALL).
+# Lines beginning with # are this note; the header is the first line that does not. Made by build/count_filings.py.
+software_named_by_the_newest_amendment	cell_in_the_newest_amendment_as_rule_A2_reads_it	lines_first_filed_with_another_named_employer	of_them_at_the_two_banks_committees	lines_first_filed_with_anthropic	committees
+CAMPAIGN MANAGER 360	RETIRED	120	0	0	13
+CAMPAIGN MANAGER 360	NA	45	0	0	1
+CAMPAIGN MANAGER 360	SELF-EMPLOYED	44	0	0	5
+CAMPAIGN MANAGER 360	SELF	29	0	0	9
+CAMPAIGN MANAGER 360	SELF EMPLOYED	19	0	0	4
+CAMPAIGN MANAGER 360	NONE	7	0	0	3
+CAMPAIGN MANAGER 360	HOMEMAKER	5	0	0	2
+CAMPAIGN MANAGER 360	(empty)	1	0	0	1
+CAMPAIGN MANAGER 360	ALL	270	0	0	18
+OTHER SOFTWARE	NOT EMPLOYED	2457	0	0	46
+OTHER SOFTWARE	SELF EMPLOYED	549	0	0	31
+OTHER SOFTWARE	N/A	364	0	0	8
+OTHER SOFTWARE	SELF-EMPLOYED	315	0	0	18
+OTHER SOFTWARE	RETIRED	120	0	0	11
+OTHER SOFTWARE	SELF	48	0	0	7
+OTHER SOFTWARE	NONE	11	0	0	3
+OTHER SOFTWARE	(empty)	2	0	0	2
+OTHER SOFTWARE	HOMEMAKER	1	0	0	1
+OTHER SOFTWARE	ALL	3867	0	0	68
+ALL	NOT EMPLOYED	2457	0	0	46
+ALL	SELF EMPLOYED	568	0	0	35
+ALL	N/A	364	0	0	8
+ALL	SELF-EMPLOYED	359	0	0	23
+ALL	RETIRED	240	0	0	24
+ALL	SELF	77	0	0	16
+ALL	NA	45	0	0	1
+ALL	NONE	18	0	0	6
+ALL	HOMEMAKER	6	0	0	3
+ALL	(empty)	3	0	0	3
+ALL	ALL	4137	0	0	86

@@ -1,0 +1,298 @@
+# Rule A2 (LIMITS.md, point 9): how it decides the employer cells of the Schedule A lines of the first-filed reports compared for the base rate. Lines
+# beginning with # are this note; the header is the first line that does not. A line is its first-filed report and transaction id; every Schedule A line
+# of 25 fields or more is counted, whatever its employer (a line of fewer fields is not read: LIMITS.md, point 16).
+# What it lists, in four groups. (1) most frequent counted as named: the 60 cells counted as another named employer on the most lines. (2) most frequent
+# counted as not named: the 60 cells not so counted on the most lines. In each, cells with the same number of lines stand in the order of the cell as
+# printed (by character code), and the group ends at its 60th cell. Cells not listed that have as many lines as the 60th cell: group (1), 1 (each 127 lines);
+# group (2), 2 (each 1 line). These two groups are a sample: the other cells of each kind are not listed.
+# (3) near cell, three kinds, each complete: a word of the list of A2 (or an empty cell) written in quotation marks, with a final period or in other letter
+# case; a cell beginning with RETIRED or SELF; a cell that, read as the rule reads it, is exactly NOT-EMPLOYED, RETIREE, MYSELF, HOME MAKER, DISABLED, STUDENT, REFUSED, UNKNOWN, NULL or NOT APPLICABLE.
+# The column near_because says which.
+# (4) counted as named, examples: a cell beginning with another word of the list, or giving a non-answer in other words, is counted as named and is not
+# a near cell. The examples are every cell that, read as the rule reads it, is NO EMPLOYER, BEST EFFORTS MADE, N.A or NONE--; other such cells are not listed.
+# A cell can stand in more than one group.
+# What it leaves out: the cells of lines of reports not compared for the base rate (LIMITS.md, point 16). Made by build/count_filings.py.
+group	cell_as_printed	cell_as_the_rule_reads_it	distinct_first_filed_lines	committees	lines_found_again_in_an_amendment	lines_INFORMATION_REQUESTED_in_an_amendment	lines_in_the_two_reports_of_the_card	decision	why	near_because
+most frequent counted as named	"ENTREPRENEUR"	ENTREPRENEUR	1538	4	1538	0	0	IN	a named employer	
+most frequent counted as named	Bear River Energy	BEAR RIVER ENERGY	930	1	930	0	0	IN	a named employer	
+most frequent counted as named	"DISABLED"	DISABLED	659	4	659	0	0	IN	a named employer	one of the fixed list
+most frequent counted as named	"WESTERN VILLAGE HEALTH CLUB"	WESTERN VILLAGE HEALTH CLUB	551	1	551	0	0	IN	a named employer	
+most frequent counted as named	"SITE DEVELOPMENT"	SITE DEVELOPMENT	471	3	471	0	0	IN	a named employer	
+most frequent counted as named	"JACOBS"	JACOBS	458	2	458	0	0	IN	a named employer	
+most frequent counted as named	"PARAGON EQUITIES"	PARAGON EQUITIES	421	2	421	0	0	IN	a named employer	
+most frequent counted as named	TriRx Medical	TRIRX MEDICAL	383	1	383	0	0	IN	a named employer	
+most frequent counted as named	Google	GOOGLE	373	38	373	0	0	IN	a named employer	
+most frequent counted as named	Not-Employed	NOT-EMPLOYED	352	5	352	0	0	IN	a named employer	one of the fixed list
+most frequent counted as named	Site Development, Inc.	SITE DEVELOPMENT, INC	335	1	335	0	0	IN	a named employer	
+most frequent counted as named	"COMPASSUS HOSPICE"	COMPASSUS HOSPICE	327	3	327	0	0	IN	a named employer	
+most frequent counted as named	"GLOBAL BUSINESS SOLUTIONS LLC"	GLOBAL BUSINESS SOLUTIONS LLC	295	1	295	0	0	IN	a named employer	
+most frequent counted as named	"TRIRX MEDICAL"	TRIRX MEDICAL	280	2	280	0	0	IN	a named employer	
+most frequent counted as named	"PSSI"	PSSI	251	3	251	0	0	IN	a named employer	
+most frequent counted as named	Kaiser Permanente	KAISER PERMANENTE	249	26	242	0	0	IN	a named employer	
+most frequent counted as named	Willis	WILLIS	247	13	247	0	0	IN	a named employer	
+most frequent counted as named	"BOCA RATON FITNESS"	BOCA RATON FITNESS	246	1	246	0	0	IN	a named employer	
+most frequent counted as named	DGS Consulting	DGS CONSULTING	241	1	241	0	0	IN	a named employer	
+most frequent counted as named	"STATE OF HAWAII - DOE"	STATE OF HAWAII - DOE	236	2	236	0	0	IN	a named employer	
+most frequent counted as named	"NGC"	NGC	213	2	213	0	0	IN	a named employer	
+most frequent counted as named	Columbia University	COLUMBIA UNIVERSITY	208	24	208	0	0	IN	a named employer	
+most frequent counted as named	HUNTON ANDREWS KURTH LLP	HUNTON ANDREWS KURTH LLP	200	1	200	0	0	IN	a named employer	
+most frequent counted as named	"KAISER"	KAISER	195	2	195	0	0	IN	a named employer	
+most frequent counted as named	"BADCOCK FURNITURE"	BADCOCK FURNITURE	194	6	194	0	0	IN	a named employer	
+most frequent counted as named	Jeranbi Inc	JERANBI INC	191	1	191	0	0	IN	a named employer	
+most frequent counted as named	Microsoft	MICROSOFT	191	34	187	0	0	IN	a named employer	
+most frequent counted as named	Tidwell Excavation	TIDWELL EXCAVATION	190	1	190	0	0	IN	a named employer	
+most frequent counted as named	DERM PARTNERS	DERM PARTNERS	188	6	188	0	3	IN	a named employer	
+most frequent counted as named	UCLA	UCLA	183	14	183	0	0	IN	a named employer	
+most frequent counted as named	"GALLIUM ARTISTIC SERVICES"	GALLIUM ARTISTIC SERVICES	182	1	182	0	0	IN	a named employer	
+most frequent counted as named	Wheaton College	WHEATON COLLEGE	177	2	177	0	0	IN	a named employer	
+most frequent counted as named	"JERANBI INC"	JERANBI INC	171	3	171	0	0	IN	a named employer	
+most frequent counted as named	"STRC"	STRC	169	1	169	0	0	IN	a named employer	
+most frequent counted as named	Integrated Tug Barge	INTEGRATED TUG BARGE	164	1	164	0	0	IN	a named employer	
+most frequent counted as named	Amazon	AMAZON	158	28	157	0	0	IN	a named employer	
+most frequent counted as named	"BEAR RIVER ENERGY LLC"	BEAR RIVER ENERGY LLC	153	2	153	0	0	IN	a named employer	
+most frequent counted as named	Boca Raton fitness	BOCA RATON FITNESS	153	1	153	0	0	IN	a named employer	
+most frequent counted as named	Stanford University	STANFORD UNIVERSITY	153	30	153	0	0	IN	a named employer	
+most frequent counted as named	Cargille Sacher Labs	CARGILLE SACHER LABS	148	4	148	0	0	IN	a named employer	
+most frequent counted as named	Rutgers University	RUTGERS UNIVERSITY	148	16	148	0	0	IN	a named employer	
+most frequent counted as named	"DPC WOOD WORK"	DPC WOOD WORK	147	2	147	0	0	IN	a named employer	
+most frequent counted as named	American Airlines	AMERICAN AIRLINES	147	12	145	0	0	IN	a named employer	
+most frequent counted as named	Harvard University	HARVARD UNIVERSITY	143	23	143	0	0	IN	a named employer	
+most frequent counted as named	"AJEY JAIN"	AJEY JAIN	141	1	141	0	0	IN	a named employer	
+most frequent counted as named	BGR Group	BGR GROUP	140	37	140	0	0	IN	a named employer	
+most frequent counted as named	Wells Fargo	WELLS FARGO	140	20	140	0	0	IN	a named employer	
+most frequent counted as named	UCSF	UCSF	139	17	139	0	0	IN	a named employer	
+most frequent counted as named	"HCP"	HCP	137	1	137	0	0	IN	a named employer	
+most frequent counted as named	Sam's Club	SAM'S CLUB	133	1	133	0	0	IN	a named employer	
+most frequent counted as named	Boeing	BOEING	131	11	131	0	0	IN	a named employer	
+most frequent counted as named	Microsoft Corporation	MICROSOFT CORPORATION	131	14	130	0	0	IN	a named employer	
+most frequent counted as named	"DEPARTMENT OF VETERANS AFFAIRS"	DEPARTMENT OF VETERANS AFFAIRS	130	1	130	0	0	IN	a named employer	
+most frequent counted as named	"FMCNA"	FMCNA	130	2	130	0	0	IN	a named employer	
+most frequent counted as named	AT&T	AT&T	130	20	129	0	0	IN	a named employer	
+most frequent counted as named	"ANDREW FARMS, INC"	ANDREW FARMS, INC	129	1	129	0	0	IN	a named employer	
+most frequent counted as named	Performance Shotgunning Solutions, Inc	PERFORMANCE SHOTGUNNING SOLUTIONS, INC	128	1	128	0	0	IN	a named employer	
+most frequent counted as named	Wayland Baptist University	WAYLAND BAPTIST UNIVERSITY	128	3	128	0	0	IN	a named employer	
+most frequent counted as named	"SELF.  PSSI"	SELF.  PSSI	127	1	127	0	0	IN	a named employer	beginning with SELF
+most frequent counted as named	BEAR RIVER ENERGY	BEAR RIVER ENERGY	127	8	127	0	0	IN	a named employer	
+most frequent counted as not named			574145	176	533530	0	479	OUT	empty	
+most frequent counted as not named	Not Employed	NOT EMPLOYED	306750	104	304205	0	0	OUT	a NOT_NAMED word	other letter case
+most frequent counted as not named	"RETIRED"	RETIRED	206934	14	206931	0	0	OUT	a NOT_NAMED word	in quotation marks
+most frequent counted as not named	Retired	RETIRED	66119	47	66052	0	0	OUT	a NOT_NAMED word	other letter case
+most frequent counted as not named	RETIRED	RETIRED	36672	51	36640	3	1950	OUT	a NOT_NAMED word	
+most frequent counted as not named	N/A	N/A	22088	35	21492	0	0	OUT	a NOT_NAMED word	
+most frequent counted as not named	Self Employed	SELF EMPLOYED	17395	77	17266	0	0	OUT	a NOT_NAMED word	other letter case
+most frequent counted as not named	Self-Employed	SELF-EMPLOYED	15212	65	15164	6	0	OUT	a NOT_NAMED word	other letter case
+most frequent counted as not named	NONE	NONE	8689	17	8689	0	0	OUT	a NOT_NAMED word	
+most frequent counted as not named	"SELF-EMPLOYED"	SELF-EMPLOYED	7625	14	7625	0	0	OUT	a NOT_NAMED word	in quotation marks
+most frequent counted as not named	Self	SELF	2576	37	2416	9	0	OUT	a NOT_NAMED word	other letter case
+most frequent counted as not named	Not employed	NOT EMPLOYED	2541	12	2539	0	0	OUT	a NOT_NAMED word	other letter case
+most frequent counted as not named	""		2463	17	2463	0	0	OUT	empty	in quotation marks
+most frequent counted as not named	"NONE"	NONE	2117	11	2117	0	0	OUT	a NOT_NAMED word	in quotation marks
+most frequent counted as not named	"SELF"	SELF	1293	12	1293	0	0	OUT	a NOT_NAMED word	in quotation marks
+most frequent counted as not named	None	NONE	1252	37	1087	1	0	OUT	a NOT_NAMED word	other letter case
+most frequent counted as not named	SELF EMPLOYED	SELF EMPLOYED	1062	38	1060	0	6	OUT	a NOT_NAMED word	
+most frequent counted as not named	SELF	SELF	1004	37	1001	0	87	OUT	a NOT_NAMED word	
+most frequent counted as not named	"HOMEMAKER"	HOMEMAKER	907	12	907	0	0	OUT	a NOT_NAMED word	in quotation marks
+most frequent counted as not named	Information Requested	INFORMATION REQUESTED	889	35	887	748	0	OUT	holds REQUESTED	
+most frequent counted as not named	"INFORMATION REQUESTED PER BEST EFFORTS"	INFORMATION REQUESTED PER BEST EFFORTS	822	13	822	822	0	OUT	holds REQUESTED	
+most frequent counted as not named	NOT EMPLOYED	NOT EMPLOYED	676	25	676	0	0	OUT	a NOT_NAMED word	
+most frequent counted as not named	none	NONE	641	6	639	0	0	OUT	a NOT_NAMED word	other letter case
+most frequent counted as not named	SELF-EMPLOYED	SELF-EMPLOYED	603	29	603	0	7	OUT	a NOT_NAMED word	
+most frequent counted as not named	self	SELF	601	7	601	0	0	OUT	a NOT_NAMED word	other letter case
+most frequent counted as not named	HOMEMAKER	HOMEMAKER	572	28	571	0	1	OUT	a NOT_NAMED word	
+most frequent counted as not named	INFORMATION REQUESTED	INFORMATION REQUESTED	496	29	496	468	35	OUT	holds REQUESTED	
+most frequent counted as not named	"SELF EMPLOYED"	SELF EMPLOYED	405	12	405	0	0	OUT	a NOT_NAMED word	in quotation marks
+most frequent counted as not named	"UNEMPLOYED"	UNEMPLOYED	273	5	273	0	0	OUT	a NOT_NAMED word	in quotation marks
+most frequent counted as not named	retired	RETIRED	262	6	262	0	0	OUT	a NOT_NAMED word	other letter case
+most frequent counted as not named	Homemaker	HOMEMAKER	259	9	259	0	0	OUT	a NOT_NAMED word	other letter case
+most frequent counted as not named	"NA"	NA	219	5	219	0	0	OUT	a NOT_NAMED word	in quotation marks
+most frequent counted as not named	n/a	N/A	188	4	188	0	0	OUT	a NOT_NAMED word	other letter case
+most frequent counted as not named	Anthropic	ANTHROPIC	146	31	145	0	0	OUT	Anthropic by A1	
+most frequent counted as not named	UNEMPLOYED	UNEMPLOYED	99	15	99	0	12	OUT	a NOT_NAMED word	
+most frequent counted as not named	Self-employed	SELF-EMPLOYED	94	8	94	0	0	OUT	a NOT_NAMED word	other letter case
+most frequent counted as not named	NA	NA	84	13	83	0	0	OUT	a NOT_NAMED word	
+most frequent counted as not named	self-employed	SELF-EMPLOYED	64	3	64	0	0	OUT	a NOT_NAMED word	other letter case
+most frequent counted as not named	Self employed	SELF EMPLOYED	58	10	58	0	0	OUT	a NOT_NAMED word	other letter case
+most frequent counted as not named	ANTHROPIC	ANTHROPIC	53	14	53	11	11	OUT	Anthropic by A1	
+most frequent counted as not named	Unemployed	UNEMPLOYED	50	7	48	0	0	OUT	a NOT_NAMED word	other letter case
+most frequent counted as not named	"NOT EMPLOYED"	NOT EMPLOYED	40	8	40	0	0	OUT	a NOT_NAMED word	in quotation marks
+most frequent counted as not named	self employed	SELF EMPLOYED	35	3	35	0	0	OUT	a NOT_NAMED word	other letter case
+most frequent counted as not named	"N/A"	N/A	34	4	34	0	0	OUT	a NOT_NAMED word	in quotation marks
+most frequent counted as not named	Anthropic PBC	ANTHROPIC PBC	33	16	33	0	0	OUT	Anthropic by A1	
+most frequent counted as not named	Na	NA	18	3	17	0	0	OUT	a NOT_NAMED word	other letter case
+most frequent counted as not named	"."		17	1	17	0	0	OUT	empty	in quotation marks; with a final period
+most frequent counted as not named	"ANTHROPIC"	ANTHROPIC	16	3	16	0	0	OUT	Anthropic by A1	
+most frequent counted as not named	ANTHROPIC PBC	ANTHROPIC PBC	12	7	12	5	5	OUT	Anthropic by A1	
+most frequent counted as not named	Anthropic, PBC	ANTHROPIC, PBC	11	4	11	0	0	OUT	Anthropic by A1	
+most frequent counted as not named	not employed	NOT EMPLOYED	9	2	9	0	0	OUT	a NOT_NAMED word	other letter case
+most frequent counted as not named	na	NA	7	1	7	0	0	OUT	a NOT_NAMED word	other letter case
+most frequent counted as not named	INFORMATION REQUESTED PER BEST EFFORTS	INFORMATION REQUESTED PER BEST EFFORTS	6	3	6	6	0	OUT	holds REQUESTED	
+most frequent counted as not named	Info Requested	INFO REQUESTED	5	2	5	5	0	OUT	holds REQUESTED	
+most frequent counted as not named	Self.	SELF	4	1	2	0	0	OUT	a NOT_NAMED word	with a final period; other letter case
+most frequent counted as not named	"RETIRED."	RETIRED	3	1	3	0	0	OUT	a NOT_NAMED word	in quotation marks; with a final period
+most frequent counted as not named	REQUESTED	REQUESTED	2	2	2	2	0	OUT	holds REQUESTED	
+most frequent counted as not named	Requested	REQUESTED	2	1	2	2	0	OUT	holds REQUESTED	
+most frequent counted as not named	.		1	1	1	0	0	OUT	empty	with a final period
+most frequent counted as not named	INFO REQUESTED	INFO REQUESTED	1	1	1	1	0	OUT	holds REQUESTED	
+near cell	Not Employed	NOT EMPLOYED	306750	104	304205	0	0	OUT	a NOT_NAMED word	other letter case
+near cell	"RETIRED"	RETIRED	206934	14	206931	0	0	OUT	a NOT_NAMED word	in quotation marks
+near cell	Retired	RETIRED	66119	47	66052	0	0	OUT	a NOT_NAMED word	other letter case
+near cell	Self Employed	SELF EMPLOYED	17395	77	17266	0	0	OUT	a NOT_NAMED word	other letter case
+near cell	Self-Employed	SELF-EMPLOYED	15212	65	15164	6	0	OUT	a NOT_NAMED word	other letter case
+near cell	"SELF-EMPLOYED"	SELF-EMPLOYED	7625	14	7625	0	0	OUT	a NOT_NAMED word	in quotation marks
+near cell	Self	SELF	2576	37	2416	9	0	OUT	a NOT_NAMED word	other letter case
+near cell	Not employed	NOT EMPLOYED	2541	12	2539	0	0	OUT	a NOT_NAMED word	other letter case
+near cell	""		2463	17	2463	0	0	OUT	empty	in quotation marks
+near cell	"NONE"	NONE	2117	11	2117	0	0	OUT	a NOT_NAMED word	in quotation marks
+near cell	"SELF"	SELF	1293	12	1293	0	0	OUT	a NOT_NAMED word	in quotation marks
+near cell	None	NONE	1252	37	1087	1	0	OUT	a NOT_NAMED word	other letter case
+near cell	"HOMEMAKER"	HOMEMAKER	907	12	907	0	0	OUT	a NOT_NAMED word	in quotation marks
+near cell	"DISABLED"	DISABLED	659	4	659	0	0	IN	a named employer	one of the fixed list
+near cell	none	NONE	641	6	639	0	0	OUT	a NOT_NAMED word	other letter case
+near cell	self	SELF	601	7	601	0	0	OUT	a NOT_NAMED word	other letter case
+near cell	"SELF EMPLOYED"	SELF EMPLOYED	405	12	405	0	0	OUT	a NOT_NAMED word	in quotation marks
+near cell	Not-Employed	NOT-EMPLOYED	352	5	352	0	0	IN	a named employer	one of the fixed list
+near cell	"UNEMPLOYED"	UNEMPLOYED	273	5	273	0	0	OUT	a NOT_NAMED word	in quotation marks
+near cell	retired	RETIRED	262	6	262	0	0	OUT	a NOT_NAMED word	other letter case
+near cell	Homemaker	HOMEMAKER	259	9	259	0	0	OUT	a NOT_NAMED word	other letter case
+near cell	"NA"	NA	219	5	219	0	0	OUT	a NOT_NAMED word	in quotation marks
+near cell	n/a	N/A	188	4	188	0	0	OUT	a NOT_NAMED word	other letter case
+near cell	"SELF.  PSSI"	SELF.  PSSI	127	1	127	0	0	IN	a named employer	beginning with SELF
+near cell	SELF.  PSSI	SELF.  PSSI	109	6	109	0	0	IN	a named employer	beginning with SELF
+near cell	Self-employed	SELF-EMPLOYED	94	8	94	0	0	OUT	a NOT_NAMED word	other letter case
+near cell	SELF.   PSSI	SELF.   PSSI	92	5	92	0	22	IN	a named employer	beginning with SELF
+near cell	self-employed	SELF-EMPLOYED	64	3	64	0	0	OUT	a NOT_NAMED word	other letter case
+near cell	Self employed	SELF EMPLOYED	58	10	58	0	0	OUT	a NOT_NAMED word	other letter case
+near cell	Unemployed	UNEMPLOYED	50	7	48	0	0	OUT	a NOT_NAMED word	other letter case
+near cell	SELF EMPL	SELF EMPL	45	1	45	0	0	IN	a named employer	beginning with SELF
+near cell	"NOT EMPLOYED"	NOT EMPLOYED	40	8	40	0	0	OUT	a NOT_NAMED word	in quotation marks
+near cell	Disabled	DISABLED	39	3	39	0	0	IN	a named employer	one of the fixed list
+near cell	SELF TO	SELF TO	37	1	37	0	0	IN	a named employer	beginning with SELF
+near cell	self employed	SELF EMPLOYED	35	3	35	0	0	OUT	a NOT_NAMED word	other letter case
+near cell	"N/A"	N/A	34	4	34	0	0	OUT	a NOT_NAMED word	in quotation marks
+near cell	Self  Employed	SELF  EMPLOYED	24	1	24	0	0	IN	a named employer	beginning with SELF
+near cell	Myself	MYSELF	21	4	19	0	0	IN	a named employer	one of the fixed list
+near cell	Na	NA	18	3	17	0	0	OUT	a NOT_NAMED word	other letter case
+near cell	"."		17	1	17	0	0	OUT	empty	in quotation marks; with a final period
+near cell	"NOT APPLICABLE"	NOT APPLICABLE	16	1	16	0	0	IN	a named employer	one of the fixed list
+near cell	SELF EMPLYED	SELF EMPLYED	13	1	13	0	0	IN	a named employer	beginning with SELF
+near cell	Retired Federal Employee	RETIRED FEDERAL EMPLOYEE	11	1	9	0	0	IN	a named employer	beginning with RETIRED
+near cell	"SELF EMPLOYEE"	SELF EMPLOYEE	10	1	10	0	0	IN	a named employer	beginning with SELF
+near cell	RETIRED AVIATOR	RETIRED AVIATOR	10	1	10	0	0	IN	a named employer	beginning with RETIRED
+near cell	Retired - Not Employed	RETIRED - NOT EMPLOYED	10	1	10	0	0	IN	a named employer	beginning with RETIRED
+near cell	Self-Help Ventures Fund	SELF-HELP VENTURES FUND	10	1	9	0	0	IN	a named employer	beginning with SELF
+near cell	Student	STUDENT	10	5	10	0	0	IN	a named employer	one of the fixed list
+near cell	"SELF EMPLOYE"	SELF EMPLOYE	9	1	9	0	0	IN	a named employer	beginning with SELF
+near cell	"SELF-"	SELF-	9	1	9	0	0	IN	a named employer	beginning with SELF
+near cell	"STUDENT"	STUDENT	9	1	9	0	0	IN	a named employer	one of the fixed list
+near cell	not employed	NOT EMPLOYED	9	2	9	0	0	OUT	a NOT_NAMED word	other letter case
+near cell	Not Applicable	NOT APPLICABLE	7	1	7	0	0	IN	a named employer	one of the fixed list
+near cell	Self Emloyed	SELF EMLOYED	7	1	7	0	0	IN	a named employer	beginning with SELF
+near cell	disabled	DISABLED	7	1	7	0	0	IN	a named employer	one of the fixed list
+near cell	na	NA	7	1	7	0	0	OUT	a NOT_NAMED word	other letter case
+near cell	SELFEMPLOYER	SELFEMPLOYER	6	1	6	0	0	IN	a named employer	beginning with SELF
+near cell	Self Employee	SELF EMPLOYEE	6	2	6	0	0	IN	a named employer	beginning with SELF
+near cell	Self Empoyed	SELF EMPOYED	6	1	6	0	0	IN	a named employer	beginning with SELF
+near cell	Self emploted	SELF EMPLOTED	6	1	6	0	0	IN	a named employer	beginning with SELF
+near cell	myself	MYSELF	6	1	6	0	0	IN	a named employer	one of the fixed list
+near cell	STUDENT	STUDENT	5	2	5	0	0	IN	a named employer	one of the fixed list
+near cell	Self-AAP	SELF-AAP	5	1	5	0	0	IN	a named employer	beginning with SELF
+near cell	Self/Kittson County	SELF/KITTSON COUNTY	5	1	5	0	0	IN	a named employer	beginning with SELF
+near cell	MYSELF	MYSELF	4	2	4	0	3	IN	a named employer	one of the fixed list
+near cell	NOT APPLICABLE	NOT APPLICABLE	4	1	4	0	0	IN	a named employer	one of the fixed list
+near cell	SELF EMPLOYED, YODERMAN CONSTRUCTION	SELF EMPLOYED, YODERMAN CONSTRUCTION	4	1	4	0	0	IN	a named employer	beginning with SELF
+near cell	SELF EMPLOYMENT	SELF EMPLOYMENT	4	2	4	0	0	IN	a named employer	beginning with SELF
+near cell	Self - Employed	SELF - EMPLOYED	4	2	4	0	0	IN	a named employer	beginning with SELF
+near cell	Self-Employed Consultant	SELF-EMPLOYED CONSULTANT	4	2	4	0	0	IN	a named employer	beginning with SELF
+near cell	Self.	SELF	4	1	2	0	0	OUT	a NOT_NAMED word	with a final period; other letter case
+near cell	"RETIRED."	RETIRED	3	1	3	0	0	OUT	a NOT_NAMED word	in quotation marks; with a final period
+near cell	"SELF COMING UP"	SELF COMING UP	3	1	3	0	0	IN	a named employer	beginning with SELF
+near cell	"SELF- EMPLOYED"	SELF- EMPLOYED	3	1	3	0	0	IN	a named employer	beginning with SELF
+near cell	Retired / Not Employed	RETIRED / NOT EMPLOYED	3	1	3	0	0	IN	a named employer	beginning with RETIRED
+near cell	Retired But Operate Business	RETIRED BUT OPERATE BUSINESS	3	1	3	0	0	IN	a named employer	beginning with RETIRED
+near cell	SELF EMPLOED	SELF EMPLOED	3	1	3	0	0	IN	a named employer	beginning with SELF
+near cell	SELF-EMLOYED	SELF-EMLOYED	3	1	3	0	0	IN	a named employer	beginning with SELF
+near cell	SELF. PSSI	SELF. PSSI	3	1	3	0	0	IN	a named employer	beginning with SELF
+near cell	SELFSELF	SELFSELF	3	1	3	0	0	IN	a named employer	beginning with SELF
+near cell	Self - Spirit Space Landscape Design	SELF - SPIRIT SPACE LANDSCAPE DESIGN	3	1	3	0	0	IN	a named employer	beginning with SELF
+near cell	Self By	SELF BY	3	1	3	0	0	IN	a named employer	beginning with SELF
+near cell	Self Emploted	SELF EMPLOTED	3	1	3	0	0	IN	a named employer	beginning with SELF
+near cell	Self Emplotes	SELF EMPLOTES	3	1	3	0	0	IN	a named employer	beginning with SELF
+near cell	Self Employed - June Hines Pilates LLC	SELF EMPLOYED - JUNE HINES PILATES LLC	3	1	3	0	0	IN	a named employer	beginning with SELF
+near cell	Self Employeed	SELF EMPLOYEED	3	1	3	0	0	IN	a named employer	beginning with SELF
+near cell	Self Employes	SELF EMPLOYES	3	1	3	0	0	IN	a named employer	beginning with SELF
+near cell	Self Emplyoyed	SELF EMPLYOYED	3	2	3	0	0	IN	a named employer	beginning with SELF
+near cell	Self Etc	SELF ETC	3	1	1	0	0	IN	a named employer	beginning with SELF
+near cell	Self H2 Xero Landscape	SELF H2 XERO LANDSCAPE	3	1	3	0	0	IN	a named employer	beginning with SELF
+near cell	Self-Emploted	SELF-EMPLOTED	3	1	3	0	0	IN	a named employer	beginning with SELF
+near cell	Self-Employment	SELF-EMPLOYMENT	3	1	3	0	0	IN	a named employer	beginning with SELF
+near cell	Selff-Employed	SELFF-EMPLOYED	3	1	3	0	0	IN	a named employer	beginning with SELF
+near cell	"SELF SINCE1956"	SELF SINCE1956	2	1	2	0	0	IN	a named employer	beginning with SELF
+near cell	DISABLED	DISABLED	2	1	2	0	0	IN	a named employer	one of the fixed list
+near cell	NOT-EMPLOYED	NOT-EMPLOYED	2	2	2	0	0	IN	a named employer	one of the fixed list
+near cell	RETIRED; ADVENT INTERNATIONAL CORP.	RETIRED; ADVENT INTERNATIONAL CORP	2	1	2	0	0	IN	a named employer	beginning with RETIRED
+near cell	RETIRED; WAL-MART STORES, INC.	RETIRED; WAL-MART STORES, INC	2	1	2	0	0	IN	a named employer	beginning with RETIRED
+near cell	Retired Disabled	RETIRED DISABLED	2	1	2	0	0	IN	a named employer	beginning with RETIRED
+near cell	SELF EMPLOYEE	SELF EMPLOYEE	2	2	2	0	0	IN	a named employer	beginning with SELF
+near cell	SELF EMPOYED	SELF EMPOYED	2	1	2	0	0	IN	a named employer	beginning with SELF
+near cell	SELF-EMPLOYD	SELF-EMPLOYD	2	1	2	0	0	IN	a named employer	beginning with SELF
+near cell	SELFEMPLOYED	SELFEMPLOYED	2	1	2	0	0	IN	a named employer	beginning with SELF
+near cell	Self / retired	SELF / RETIRED	2	1	2	0	0	IN	a named employer	beginning with SELF
+near cell	Self Emlpoyed	SELF EMLPOYED	2	1	2	0	0	IN	a named employer	beginning with SELF
+near cell	Self Employed; Ashok Parmar, MD, Inc.	SELF EMPLOYED; ASHOK PARMAR, MD, INC	2	1	2	0	0	IN	a named employer	beginning with SELF
+near cell	Self State Farm	SELF STATE FARM	2	1	2	0	0	IN	a named employer	beginning with SELF
+near cell	Self employed - owner	SELF EMPLOYED - OWNER	2	1	2	0	0	IN	a named employer	beginning with SELF
+near cell	Self lnf	SELF LNF	2	1	2	0	0	IN	a named employer	beginning with SELF
+near cell	Self-Help Federal Credit Union	SELF-HELP FEDERAL CREDIT UNION	2	2	2	0	0	IN	a named employer	beginning with SELF
+near cell	"MYSELF"	MYSELF	1	1	1	0	0	IN	a named employer	one of the fixed list
+near cell	"RETIRED VKMC OTHER"	RETIRED VKMC OTHER	1	1	1	0	0	IN	a named employer	beginning with RETIRED
+near cell	"RETIREDRN"	RETIREDRN	1	1	1	0	0	IN	a named employer	beginning with RETIRED
+near cell	.		1	1	1	0	0	OUT	empty	with a final period
+near cell	Myself.	MYSELF	1	1	1	0	0	IN	a named employer	one of the fixed list
+near cell	N/a	N/A	1	1	1	0	0	OUT	a NOT_NAMED word	other letter case
+near cell	RETIRED - GOLDHABER POLICY SERVICES LL	RETIRED - GOLDHABER POLICY SERVICES LL	1	1	1	0	0	IN	a named employer	beginning with RETIRED
+near cell	RETIRED - VICE CHAIR - CS BANK	RETIRED - VICE CHAIR - CS BANK	1	1	1	0	0	IN	a named employer	beginning with RETIRED
+near cell	RETIRED ELEC. ENGINEER	RETIRED ELEC. ENGINEER	1	1	1	0	1	IN	a named employer	beginning with RETIRED
+near cell	Retired.	RETIRED	1	1	1	0	0	OUT	a NOT_NAMED word	with a final period; other letter case
+near cell	Retiree	RETIREE	1	1	1	0	0	IN	a named employer	one of the fixed list
+near cell	SELF - DUNKEL GOVERNMENT RELATIONS	SELF - DUNKEL GOVERNMENT RELATIONS	1	1	1	0	0	IN	a named employer	beginning with SELF
+near cell	SELF - JIM MURREN	SELF - JIM MURREN	1	1	1	0	0	IN	a named employer	beginning with SELF
+near cell	SELF - UNITED TEL-SUPPLY	SELF - UNITED TEL-SUPPLY	1	1	1	0	0	IN	a named employer	beginning with SELF
+near cell	SELF EMPLOYED SALES	SELF EMPLOYED SALES	1	1	1	0	0	IN	a named employer	beginning with SELF
+near cell	SELF EMPLOYEED	SELF EMPLOYEED	1	1	1	0	0	IN	a named employer	beginning with SELF
+near cell	SELF- JEKMAR ASSOCIATES, INC.	SELF- JEKMAR ASSOCIATES, INC	1	1	1	0	0	IN	a named employer	beginning with SELF
+near cell	SELF-CARE	SELF-CARE	1	1	1	0	0	IN	a named employer	beginning with SELF
+near cell	SELF-DUNKEL GOVERNMENT RELATIONS	SELF-DUNKEL GOVERNMENT RELATIONS	1	1	1	0	0	IN	a named employer	beginning with SELF
+near cell	SELF-EMPLOYMENT	SELF-EMPLOYMENT	1	1	1	0	0	IN	a named employer	beginning with SELF
+near cell	SELF.    PSSI	SELF.    PSSI	1	1	1	0	0	IN	a named employer	beginning with SELF
+near cell	SELF_PICARD CHIROPRACTIC	SELF_PICARD CHIROPRACTIC	1	1	1	0	0	IN	a named employer	beginning with SELF
+near cell	Self CSUN Manatt	SELF CSUN MANATT	1	1	1	0	0	IN	a named employer	beginning with SELF
+near cell	Self Emp	SELF EMP	1	1	1	0	0	IN	a named employer	beginning with SELF
+near cell	Self Employ	SELF EMPLOY	1	1	1	0	0	IN	a named employer	beginning with SELF
+near cell	Self Employed - William Wendt	SELF EMPLOYED - WILLIAM WENDT	1	1	1	0	0	IN	a named employer	beginning with SELF
+near cell	Self Emplyoed	SELF EMPLYOED	1	1	1	0	0	IN	a named employer	beginning with SELF
+near cell	Self Empolyed	SELF EMPOLYED	1	1	1	0	0	IN	a named employer	beginning with SELF
+near cell	Self Enployed Partner Baker Botts LLP	SELF ENPLOYED PARTNER BAKER BOTTS LLP	1	1	1	0	0	IN	a named employer	beginning with SELF
+near cell	Self Quill Nomen Editing Services	SELF QUILL NOMEN EDITING SERVICES	1	1	1	0	0	IN	a named employer	beginning with SELF
+near cell	Self Sarah Lawrence College	SELF SARAH LAWRENCE COLLEGE	1	1	1	0	0	IN	a named employer	beginning with SELF
+near cell	Self- Affiliated With Keller Williams	SELF- AFFILIATED WITH KELLER WILLIAMS	1	1	1	0	0	IN	a named employer	beginning with SELF
+near cell	Self-Employed, Hinson Ltd PR	SELF-EMPLOYED, HINSON LTD PR	1	1	1	0	0	IN	a named employer	beginning with SELF
+near cell	Self-Employee	SELF-EMPLOYEE	1	1	1	0	0	IN	a named employer	beginning with SELF
+near cell	Self-Help For The Elderly	SELF-HELP FOR THE ELDERLY	1	1	1	0	0	IN	a named employer	beginning with SELF
+near cell	Self-Inmates	SELF-INMATES	1	1	1	0	0	IN	a named employer	beginning with SELF
+near cell	Self/Amcor	SELF/AMCOR	1	1	1	0	0	IN	a named employer	beginning with SELF
+near cell	Self/Winningresults	SELF/WINNINGRESULTS	1	1	1	0	0	IN	a named employer	beginning with SELF
+near cell	Selfd	SELFD	1	1	1	0	0	IN	a named employer	beginning with SELF
+near cell	Selfemployed	SELFEMPLOYED	1	1	1	0	0	IN	a named employer	beginning with SELF
+near cell	self - Dunkel Government Relations	SELF - DUNKEL GOVERNMENT RELATIONS	1	1	1	0	0	IN	a named employer	beginning with SELF
+near cell	self employeed	SELF EMPLOYEED	1	1	1	0	0	IN	a named employer	beginning with SELF
+near cell	self-employed (LLC)	SELF-EMPLOYED (LLC)	1	1	1	0	0	IN	a named employer	beginning with SELF
+near cell	self-employed (Sperry Restructuring Ad	SELF-EMPLOYED (SPERRY RESTRUCTURING AD	1	1	1	0	0	IN	a named employer	beginning with SELF
+counted as named, examples	No Employer	NO EMPLOYER	61	7	61	0	0	IN	a named employer	
+counted as named, examples	No employer	NO EMPLOYER	15	1	15	0	0	IN	a named employer	
+counted as named, examples	NO EMPLOYER	NO EMPLOYER	7	3	7	0	0	IN	a named employer	
+counted as named, examples	Best Efforts Made	BEST EFFORTS MADE	82	1	82	0	0	IN	a named employer	
+counted as named, examples	Best Efforts made	BEST EFFORTS MADE	2	1	2	0	0	IN	a named employer	
+counted as named, examples	N.A.	N.A	9	3	9	0	0	IN	a named employer	
+counted as named, examples	N.A	N.A	1	1	1	0	0	IN	a named employer	
+counted as named, examples	none--	NONE--	10	1	10	0	0	IN	a named employer	
+counted as named, examples	None--	NONE--	4	1	4	0	0	IN	a named employer	

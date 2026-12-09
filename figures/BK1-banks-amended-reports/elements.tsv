@@ -1,0 +1,54 @@
+element_id	part	size_px_on_1500	drawn	text	rests_on
+kicker	kicker	23	yes	JIM BANKS, R-IN · HIS COMMITTEES' REPORTS FOR APRIL TO JUNE 2026, AS FIRST FILED AND AS AMENDED	BK.cov
+title	title	45	yes	Jim Banks's committees first reported Anthropic as the employer on 12 gifts ($56,500). On Sept. 11, 2026 they amended both reports; the employer on each now reads 'Information Requested'.	BK.gifts; BK.gifts_usd; BK.amend_day; BK.to_ir
+col.first	column head	25	yes	AS FIRST FILED · JULY 15, 2026	BK.first_day
+col.amended	column head	25	yes	AS AMENDED · SEPT. 11, 2026	BK.amend_day
+grp.bfs	group label	23	yes	BANKS FOR SENATE (his campaign committee) · FEC-1994865, amended by FEC-2011599 · 9 gifts, $31,500	F.bfs_first; F.bfs_amended; BK.bfs_gifts; BK.bfs_usd
+row.999.1.gift	row	23	yes	April 9, 2026 · $3,500 · 2030 general · MACHINE LEARNING RESEARCHER	record/lines_first_filed_and_amended.tsv
+row.999.1.first	row	25	yes	ANTHROPIC PBC	record/lines_first_filed_and_amended.tsv
+row.999.1.amended	row	25	yes	INFORMATION REQUESTED	record/lines_first_filed_and_amended.tsv
+row.999.2.gift	row	23	yes	April 9, 2026 · $3,500 · 2030 primary · MACHINE LEARNING RESEARCHER	record/lines_first_filed_and_amended.tsv
+row.999.2.first	row	25	yes	ANTHROPIC PBC	record/lines_first_filed_and_amended.tsv
+row.999.2.amended	row	25	yes	INFORMATION REQUESTED	record/lines_first_filed_and_amended.tsv
+row.999.3.gift	row	23	yes	April 9, 2026 · $3,500 · 2030 general · RESEARCHER	record/lines_first_filed_and_amended.tsv
+row.999.3.first	row	25	yes	ANTHROPIC	record/lines_first_filed_and_amended.tsv
+row.999.3.amended	row	25	yes	INFORMATION REQUESTED	record/lines_first_filed_and_amended.tsv
+row.999.4.gift	row	23	yes	April 9, 2026 · $3,500 · 2030 primary · RESEARCHER	record/lines_first_filed_and_amended.tsv
+row.999.4.first	row	25	yes	ANTHROPIC	record/lines_first_filed_and_amended.tsv
+row.999.4.amended	row	25	yes	INFORMATION REQUESTED	record/lines_first_filed_and_amended.tsv
+row.999.5.gift	row	23	yes	April 10, 2026 · $3,500 · 2030 primary · RESEARCH ENGINEER	record/lines_first_filed_and_amended.tsv
+row.999.5.first	row	25	yes	ANTHROPIC	record/lines_first_filed_and_amended.tsv
+row.999.5.amended	row	25	yes	INFORMATION REQUESTED	record/lines_first_filed_and_amended.tsv
+row.999.6.gift	row	23	yes	April 16, 2026 · $3,500 · 2030 general · TECHNICAL STAFF	record/lines_first_filed_and_amended.tsv
+row.999.6.first	row	25	yes	ANTHROPIC	record/lines_first_filed_and_amended.tsv
+row.999.6.amended	row	25	yes	INFORMATION REQUESTED	record/lines_first_filed_and_amended.tsv
+row.999.7.gift	row	23	yes	April 16, 2026 · $3,500 · 2030 primary · TECHNICAL STAFF	record/lines_first_filed_and_amended.tsv
+row.999.7.first	row	25	yes	ANTHROPIC	record/lines_first_filed_and_amended.tsv
+row.999.7.amended	row	25	yes	INFORMATION REQUESTED	record/lines_first_filed_and_amended.tsv
+row.999.8.gift	row	23	yes	April 17, 2026 · $3,500 · 2030 primary · MEMBER OF TECHNICAL STAFF	record/lines_first_filed_and_amended.tsv
+row.999.8.first	row	25	yes	ANTHROPIC	record/lines_first_filed_and_amended.tsv
+row.999.8.amended	row	25	yes	INFORMATION REQUESTED	record/lines_first_filed_and_amended.tsv
+row.999.9.gift	row	23	yes	April 17, 2026 · $3,500 · 2030 general · MEMBER OF TECHNICAL STAFF	record/lines_first_filed_and_amended.tsv
+row.999.9.first	row	25	yes	ANTHROPIC	record/lines_first_filed_and_amended.tsv
+row.999.9.amended	row	25	yes	INFORMATION REQUESTED	record/lines_first_filed_and_amended.tsv
+grp.bvf	group label	23	yes	BANKS VICTORY FUND (a joint fundraising committee) · FEC-1994622, amended by FEC-2011598 · 3 gifts, $25,000	F.bvf_first; F.bvf_amended; BK.bvf_gifts; BK.bvf_usd
+row.913.1.gift	row	23	yes	June 21, 2026 · $9,000 · MEMBER OF TECHNICAL STAFF	record/lines_first_filed_and_amended.tsv
+row.913.1.first	row	25	yes	ANTHROPIC PBC	record/lines_first_filed_and_amended.tsv
+row.913.1.amended	row	25	yes	INFORMATION REQUESTED	record/lines_first_filed_and_amended.tsv
+row.913.2.gift	row	23	yes	June 23, 2026 · $8,000 · TECHNICAL STAFF	record/lines_first_filed_and_amended.tsv
+row.913.2.first	row	25	yes	ANTHROPIC	record/lines_first_filed_and_amended.tsv
+row.913.2.amended	row	25	yes	INFORMATION REQUESTED	record/lines_first_filed_and_amended.tsv
+row.913.3.gift	row	23	yes	June 23, 2026 · $8,000 · MTS	record/lines_first_filed_and_amended.tsv
+row.913.3.first	row	25	yes	ANTHROPIC	record/lines_first_filed_and_amended.tsv
+row.913.3.amended	row	25	yes	INFORMATION REQUESTED	record/lines_first_filed_and_amended.tsv
+band.other	band	24	yes	The same two amendments changed 6 other lines to 'Information Requested' (3 first filed as retired, 3 with a law firm) and 4 lines the other way, to a named employer.	BK.other_to_ir; BK.other_retired; BK.other_firm; BK.other_from_ir
+band.memo	band	24	yes	Also changed the same way: 4 memo lines of the joint committee's transfers ($14,000; not further gifts), first filed with Anthropic as the employer.	BK.memo; BK.memo_usd
+band.base	band	26	yes	Across the amended reports of 195 committees in the study, 271 lines first named Anthropic as the employer. 253 still do. 16 now read 'Information Requested': all 16 are in these two reports. (The other 2: LIMITS.md.)	BR.committees; BR.distinct; BR.kept; BR.ir; BR.other_two
+band.why	band	24	yes	Neither amendment says why these lines changed; each repeats its report's note on best efforts.	TN.same; TN.names_line; TN.names_employer; NEG.why_cells; NEG.f99
+band.still	band	24	yes	Banks for Senate's report for July to September 2025 has no amendment on file and names Anthropic as the employer on 2 gifts ($7,000).	Q3.date; Q3.amendments; Q3.lines; Q3.usd
+band.refund	band	24	yes	No refund of these gifts in the reports on file (Banks for Senate's to Sept. 30, 2026; Banks Victory Fund's to Nov. 23, 2026).	RF.to_givers; NEG.sb_g; NEG.sa_neg_g; RF.bfs_end; RF.bvf_end
+foot.bills	foot	23	yes	His bills S. 3150 and S. 4456 are named by number in lobbying reports filed for Anthropic.	B.s3150; B.s4456; B.namings
+foot.position	foot	23	yes	Naming a bill in a lobbying report is not a position on it.	
+foot.why	foot	23	yes	A record of gifts shows who gave and who received, not why.	
+foot.made	foot	23	yes	Made by scripts and AI models; not checked by a person.	
+foot.src	foot	23	yes	Sources: FEC electronic filings FEC-1994865 and FEC-1994622 (July 15, 2026), FEC-2011599 and FEC-2011598 (Sept. 11, 2026) and FEC-1920284, Banks for Senate's later reports to Sept. 30, 2026 and Banks Victory Fund's to Nov. 23, 2026, and the other committees' amended reports (fec.gov) · the bill status files (govinfo.gov) · lobbying reports for Anthropic (lda.gov) · the study's public tables, github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts	F.bfs_first; F.bvf_first; BK.first_day; F.bfs_amended; F.bvf_amended; BK.amend_day; Q3.report; RF.bfs_end; RF.bvf_end

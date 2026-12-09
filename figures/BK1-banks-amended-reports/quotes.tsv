@@ -1,0 +1,10 @@
+quotation	source_id	source_address	place_in_the_source	printed_in
+must either: File amendments to the original reports; or File a memo Schedule A with its next regularly scheduled report	F4	https://www.fec.gov/help-candidates-and-committees/best-efforts-document-receipts/	section "File amendments if necessary"	LIMITS.md
+THESE EFFORTS INCLUDE A CLEAR REQUEST WITH THE ORIGINAL SOLICITATION, FOLLOWED BY A REQUEST FOR MISSING INFORMATION LETTER WITHIN 30 DAYS, WHICH CLEARLY ASKS FOR THE MISSING INFORMATION WITHOUT SOLICITING A CONTRIBUTION.	E2011599	https://docquery.fec.gov/dcdev/posted/2011599.fec	its TEXT record, line 3 (the same words in E2011598, E1994865 and E1994622)	LIMITS.md
+A SECOND REQUEST FOR MISSING INFORMATION LETTER IS SENT IF WE DO NOT RECEIVE THE INFORMATION IN A TIMELY MANNER.	E2011599	https://docquery.fec.gov/dcdev/posted/2011599.fec	its TEXT record, line 3 (the same words in E2011598, E1994865 and E1994622)	LIMITS.md
+IN THE EVENT THAT WE RECEIVE ADDITIONAL INFORMATION FROM CONTRIBUTORS WHOSE INFORMATION WAS NOT ORIGINALLY DISCLOSED, WE WILL AMEND THE APPROPRIATE REPORT TO REFLECT THE ADDITIONAL DISCLOSURES PROPERLY.	E2011599	https://docquery.fec.gov/dcdev/posted/2011599.fec	its TEXT record, line 3 (the same words in E2011598, E1994865 and E1994622)	LIMITS.md
+[BANKS VICTORY FUND - C00734913]	E1994865	https://docquery.fec.gov/dcdev/posted/1994865.fec	field 44 (memo text) of the 4 memo lines	LIMITS.md
+DUE TO A SOFTWARE LIMITATION	E2011598	https://docquery.fec.gov/dcdev/posted/2011598.fec	its TEXT record, line 3 (the same words in E1994622)	LIMITS.md
+due to the software limitation	E1980265	https://docquery.fec.gov/dcdev/posted/1980265.fec	its Form 99 text	LIMITS.md
+INFORMATION REQUESTED PER BEST EFFORTS	A1	https://www.fec.gov/files/bulk-downloads/electronic/	an employer cell as printed (record/rule_a2_cells.tsv)	LIMITS.md
+Gifts through committees owned by members include campaign committees, member-owned joint fundraisers and leadership PACs.	S1d	https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/716a06a792b3c0a23964742f62ce17b5a5ab9775/METHODS.md	line 45	LIMITS.md

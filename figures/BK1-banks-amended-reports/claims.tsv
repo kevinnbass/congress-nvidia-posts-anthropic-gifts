@@ -1,0 +1,86 @@
+n	text	sentence	rests_on
+1	CLAIM	Jim Banks's committees first reported Anthropic as the employer on 12 gifts ($56,500).	BK.gifts; BK.gifts_usd
+2	CLAIM	On Sept. 11 they amended both reports; all 12 now read "Information Requested."	BK.amend_day; BK.gifts; BK.to_ir
+3	CLAIM	Of 271 such lines in the study's amended reports, 16 read that way: these 12 and 4 memo lines beside them.	BR.distinct; BR.ir; BK.gifts; BK.memo
+4	LONG_TO_HIM	The employer box on a campaign filing is how anyone reading it learns where a giver works.	E1994865; E1994622; record/lines_first_filed_and_amended.tsv
+5	LONG_TO_HIM	It starts with two reports Senator Jim Banks's committees filed in July, for April to June.	BK.first_day; BK.cov
+6	LONG_TO_HIM	On 12 gifts, the employer box names Anthropic.	BK.gifts
+7	LONG_TO_HIM	Nine print ANTHROPIC, three ANTHROPIC PBC.	record/lines_first_filed_and_amended.tsv
+8	LONG_TO_HIM	$56,500 in all.	BK.gifts_usd
+9	LONG_TO_HIM	Researchers.	record/lines_first_filed_and_amended.tsv
+10	LONG_TO_HIM	A research engineer.	record/lines_first_filed_and_amended.tsv
+11	LONG_TO_HIM	Members of technical staff.	record/lines_first_filed_and_amended.tsv
+12	LONG_TO_HIM	In September, his committees amended both reports.	BK.amend_day
+13	LONG_TO_HIM	Every one of those lines now reads "Information Requested."	BK.gifts; BK.to_ir
+14	LONG_TO_HIM	Same gifts.	NEG.why_cells; record/lines_first_filed_and_amended.tsv
+15	LONG_TO_HIM	Same amounts.	NEG.why_cells; record/lines_first_filed_and_amended.tsv
+16	LONG_TO_HIM	Same dates.	NEG.why_cells; record/lines_first_filed_and_amended.tsv
+17	LONG_TO_HIM	The occupation column did not change on a single line.	BK.occ_same
+18	LONG_TO_HIM	Only the employer did.	NEG.why_cells; record/lines_first_filed_and_amended.tsv
+19	LONG_TO_HIM	So does this happen in amended reports all the time?	record/base_rate_counts.tsv
+20	LONG_TO_HIM	The study's amended reports answer that.	S1a; record/base_rate_counts.tsv
+21	LONG_TO_HIM	Across every one it can set beside its first filing, 271 lines first named Anthropic as the employer.	BR.committees; BR.reports; BR.distinct
+22	LONG_TO_HIM	253 still do.	BR.kept
+23	LONG_TO_HIM	16 now read "Information Requested."	BR.ir
+24	LONG_TO_HIM	And all 16 are in Banks's two reports: the 12 gifts, and 4 memo lines of the same gifts.	BK.anth_to_ir; BK.gifts; BK.memo
+25	LONG_TO_HIM	But look at the rest of his two reports.	record/lines_in_the_two_reports.tsv
+26	LONG_TO_HIM	Of 318 other lines with a named employer, 3 changed to those words.	BK.named_lines; BK.named_to_ir
+27	LONG_TO_HIM	All 3 are one giver's lines, and on them the amendment also respells the giver's surname.	BK.other_firm; record/other_lines_changed.tsv
+28	LONG_TO_HIM	Three of the gifts went to his joint fundraising committee, which divided them among three committees.	JFC.gifts; JT.n; record/jfc_shares.tsv; record/jfc_transfers.tsv
+29	LONG_TO_HIM	Banks for Senate reports its share on the memo lines.	JFC.bfs; BK.memo
+30	LONG_TO_HIM	And you can see the other two shares in other committees' reports: a PAC with the same treasurer ($8,000) and the NRSC ($3,000).	JFC.pac; JFC.nrsc; record/covers.tsv
+31	LONG_TO_HIM	And both still name Anthropic as the employer.	record/jfc_shares.tsv
+32	LONG_TO_HIM	Neither report has an amendment on file.	NEG.shares_am
+33	LONG_TO_HIM	So the same gifts read one way in his committees' amended reports and another way in the reports beside them.	BK.to_ir; record/jfc_shares.tsv
+34	LONG_TO_HIM	But Anthropic has not left his own filings either.	Q3.lines; record/report_2025_q3_lines.tsv
+35	LONG_TO_HIM	A Banks for Senate report for July to September 2025 has no amendment on file, and it names Anthropic as the employer on two gifts.	Q3.report; Q3.date; Q3.amendments; Q3.lines
+36	LONG_TO_HIM	The committees' own note sits in both reports and both amendments.	TN.line; record/text_notes.tsv
+37	LONG_TO_HIM	It says they "will amend" a report if they receive more information from contributors whose information was not originally disclosed.	E2011599; E2011598; record/text_notes.tsv
+38	LONG_TO_HIM	And it is the same, word for word, in July and in September.	TN.same; BK.first_day; BK.amend_day
+39	LONG_TO_HIM	It names none of these lines.	TN.names_line
+40	LONG_TO_HIM	On these lines, an employer was disclosed in July.	BK.first_day; record/lines_first_filed_and_amended.tsv
+41	LONG_TO_HIM	Read that again: the same givers, the same dollars, the same dates, and one box changed.	NEG.why_cells; BK.occ_same; record/lines_first_filed_and_amended.tsv
+42	LONG_TO_HIM	You can read every line yourself, first filed and amended, side by side.	record/lines_first_filed_and_amended.tsv
+43	LONG_TO_HIM	Senator, why does the employer on these lines read differently in your committees' amended reports?	E2011599; E2011598
+44	LONG_TO_HIM	Every line, with the filings' addresses: github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts	S1a; E1994865; E1994622; E2011599; E2011598
+45	LONG_TO_READERS	The employer box on a campaign filing is how anyone reading it learns where a giver works.	E1994865; E1994622; record/lines_first_filed_and_amended.tsv
+46	LONG_TO_READERS	It starts with two reports Senator Jim Banks's committees filed in July, for April to June.	BK.first_day; BK.cov
+47	LONG_TO_READERS	On 12 gifts, the employer box names Anthropic.	BK.gifts
+48	LONG_TO_READERS	Nine print ANTHROPIC, three ANTHROPIC PBC.	record/lines_first_filed_and_amended.tsv
+49	LONG_TO_READERS	$56,500 in all.	BK.gifts_usd
+50	LONG_TO_READERS	Researchers.	record/lines_first_filed_and_amended.tsv
+51	LONG_TO_READERS	A research engineer.	record/lines_first_filed_and_amended.tsv
+52	LONG_TO_READERS	Members of technical staff.	record/lines_first_filed_and_amended.tsv
+53	LONG_TO_READERS	In September, his committees amended both reports.	BK.amend_day
+54	LONG_TO_READERS	Every one of those lines now reads "Information Requested."	BK.gifts; BK.to_ir
+55	LONG_TO_READERS	Same gifts.	NEG.why_cells; record/lines_first_filed_and_amended.tsv
+56	LONG_TO_READERS	Same amounts.	NEG.why_cells; record/lines_first_filed_and_amended.tsv
+57	LONG_TO_READERS	Same dates.	NEG.why_cells; record/lines_first_filed_and_amended.tsv
+58	LONG_TO_READERS	The occupation column did not change on a single line.	BK.occ_same
+59	LONG_TO_READERS	Only the employer did.	NEG.why_cells; record/lines_first_filed_and_amended.tsv
+60	LONG_TO_READERS	So does this happen in amended reports all the time?	record/base_rate_counts.tsv
+61	LONG_TO_READERS	The study's amended reports answer that.	S1a; record/base_rate_counts.tsv
+62	LONG_TO_READERS	Across every one it can set beside its first filing, 271 lines first named Anthropic as the employer.	BR.committees; BR.reports; BR.distinct
+63	LONG_TO_READERS	253 still do.	BR.kept
+64	LONG_TO_READERS	16 now read "Information Requested."	BR.ir
+65	LONG_TO_READERS	And all 16 are in Banks's two reports: the 12 gifts, and 4 memo lines of the same gifts.	BK.anth_to_ir; BK.gifts; BK.memo
+66	LONG_TO_READERS	But look at the rest of his two reports.	record/lines_in_the_two_reports.tsv
+67	LONG_TO_READERS	Of 318 other lines with a named employer, 3 changed to those words.	BK.named_lines; BK.named_to_ir
+68	LONG_TO_READERS	All 3 are one giver's lines, and on them the amendment also respells the giver's surname.	BK.other_firm; record/other_lines_changed.tsv
+69	LONG_TO_READERS	Three of the gifts went to his joint fundraising committee, which divided them among three committees.	JFC.gifts; JT.n; record/jfc_shares.tsv; record/jfc_transfers.tsv
+70	LONG_TO_READERS	Banks for Senate reports its share on the memo lines.	JFC.bfs; BK.memo
+71	LONG_TO_READERS	And you can see the other two shares in other committees' reports: a PAC with the same treasurer ($8,000) and the NRSC ($3,000).	JFC.pac; JFC.nrsc; record/covers.tsv
+72	LONG_TO_READERS	And both still name Anthropic as the employer.	record/jfc_shares.tsv
+73	LONG_TO_READERS	Neither report has an amendment on file.	NEG.shares_am
+74	LONG_TO_READERS	So the same gifts read one way in his committees' amended reports and another way in the reports beside them.	BK.to_ir; record/jfc_shares.tsv
+75	LONG_TO_READERS	But Anthropic has not left his own filings either.	Q3.lines; record/report_2025_q3_lines.tsv
+76	LONG_TO_READERS	A Banks for Senate report for July to September 2025 has no amendment on file, and it names Anthropic as the employer on two gifts.	Q3.report; Q3.date; Q3.amendments; Q3.lines
+77	LONG_TO_READERS	The committees' own note sits in both reports and both amendments.	TN.line; record/text_notes.tsv
+78	LONG_TO_READERS	It says they "will amend" a report if they receive more information from contributors whose information was not originally disclosed.	E2011599; E2011598; record/text_notes.tsv
+79	LONG_TO_READERS	And it is the same, word for word, in July and in September.	TN.same; BK.first_day; BK.amend_day
+80	LONG_TO_READERS	It names none of these lines.	TN.names_line
+81	LONG_TO_READERS	On these lines, an employer was disclosed in July.	BK.first_day; record/lines_first_filed_and_amended.tsv
+82	LONG_TO_READERS	Read that again: the same givers, the same dollars, the same dates, and one box changed.	NEG.why_cells; BK.occ_same; record/lines_first_filed_and_amended.tsv
+83	LONG_TO_READERS	You can read every line yourself, first filed and amended, side by side.	record/lines_first_filed_and_amended.tsv
+84	LONG_TO_READERS	When the employer on gifts already reported reads differently in an amended report, what should the filing have to say?	E2011599; E2011598; BK.to_ir
+85	LONG_TO_READERS	Every line, with the filings' addresses: github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts	S1a; E1994865; E1994622; E2011599; E2011598

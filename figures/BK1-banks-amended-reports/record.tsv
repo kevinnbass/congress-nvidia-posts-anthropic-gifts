@@ -1,0 +1,148 @@
+id	value	what	source
+BK.cov	2026-04-01 to 2026-06-30	the period both reports cover, as first filed and as amended	record/refunds_schedule_b.tsv, columns coverage_from and coverage_through_on_the_cover (E1994865, E1994622, E2011599, E2011598)
+BK.first_day	2026-07-15	the day both first-filed reports were filed	record/refunds_schedule_b.tsv, column filed_day (E1994865, E1994622)
+BK.amend_day	2026-09-11	the day both amendments were filed	record/refunds_schedule_b.tsv, column filed_day (E2011599, E2011598)
+F.bfs_first	FEC-1994865	Banks for Senate's first-filed report for April to June 2026	E1994865
+F.bfs_amended	FEC-2011599	its amendment	E2011599
+F.bvf_first	FEC-1994622	Banks Victory Fund's first-filed report for April to June 2026	E1994622
+F.bvf_amended	FEC-2011598	its amendment	E2011598
+BK.lines	16	lines of the two first-filed reports whose employer names Anthropic (12 gifts and 4 memo lines)	record/lines_first_filed_and_amended.tsv (E1994865, E1994622, E2011599, E2011598)
+BK.gifts	12	of them contribution lines (Schedule A line 11(a)(i)): the gifts on the card	record/lines_first_filed_and_amended.tsv (E1994865, E1994622, E2011599, E2011598)
+BK.gifts_usd	56500.00	their sum in dollars	record/lines_first_filed_and_amended.tsv (E1994865, E1994622, E2011599, E2011598)
+BK.bfs_gifts	9	of them to Banks for Senate	record/lines_first_filed_and_amended.tsv (E1994865, E1994622, E2011599, E2011598)
+BK.bfs_usd	31500.00	their sum	record/lines_first_filed_and_amended.tsv (E1994865, E1994622, E2011599, E2011598)
+BK.bvf_gifts	3	of them to Banks Victory Fund	record/lines_first_filed_and_amended.tsv (E1994865, E1994622, E2011599, E2011598)
+BK.bvf_usd	25000.00	their sum	record/lines_first_filed_and_amended.tsv (E1994865, E1994622, E2011599, E2011598)
+BK.givers	7	givers of the 12 gifts (not named on the card)	record/lines_first_filed_and_amended.tsv (E1994865, E1994622, E2011599, E2011598)
+BK.memo	4	memo lines of the joint committee's transfers on the campaign's report	record/lines_first_filed_and_amended.tsv (E1994865, E1994622, E2011599, E2011598)
+BK.memo_usd	14000.00	their sum (not further gifts)	record/lines_first_filed_and_amended.tsv (E1994865, E1994622, E2011599, E2011598)
+BK.to_ir	16	of the lines, those whose employer reads INFORMATION REQUESTED in the amendment	record/lines_first_filed_and_amended.tsv (E1994865, E1994622, E2011599, E2011598)
+BK.occ_same	16	of the lines, those whose occupation is the same in the amendment	record/lines_first_filed_and_amended.tsv (E1994865, E1994622, E2011599, E2011598)
+BK.other_to_ir	6	other lines of the two reports changed to INFORMATION REQUESTED	record/other_lines_changed.tsv
+BK.other_retired	3	of them first filed as RETIRED	record/other_lines_changed.tsv
+BK.other_firm	3	of them first filed with a law firm	record/other_lines_changed.tsv
+BK.other_from_ir	4	lines of the two reports changed from INFORMATION REQUESTED to a named employer	record/other_lines_changed.tsv
+BK.named_lines	318	lines of the two first-filed reports with another named employer (rule A2), found again in the amendment	record/lines_in_the_two_reports.tsv
+BK.named_to_ir	3	of them INFORMATION REQUESTED in the amendment	record/lines_in_the_two_reports.tsv
+BK.bfs_more	13	lines more in Banks for Senate's amendment than in its first-filed report	record/lines_in_the_two_reports.tsv
+BK.other_fields	129	other matched lines of the two reports changed in some field (125 and 4)	record/lines_in_the_two_reports.tsv
+IR.bfs_first	27	other lines of Banks for Senate's first-filed report with INFORMATION REQUESTED as the employer, found again	record/lines_in_the_two_reports.tsv
+IR.bvf_first	8	the same in Banks Victory Fund's	record/lines_in_the_two_reports.tsv
+IR.bfs_named	2	of them given a named employer in the amendment	record/lines_in_the_two_reports.tsv
+IR.bvf_named	2	of them given a named employer in the amendment	record/lines_in_the_two_reports.tsv
+BK.anth_lines	16	lines of the two first-filed reports first filed with Anthropic, found again	record/lines_in_the_two_reports.tsv
+BK.anth_to_ir	16	of them INFORMATION REQUESTED in the amendment	record/lines_in_the_two_reports.tsv
+BR.ids	335	committee ids of the study's main count	record/base_rate_counts.tsv
+BR.committees	195	committees with an amended report on Form 3 or Form 3X compared (its first-filed report in the archive)	record/base_rate_counts.tsv
+BR.reports	508	first-filed reports with an amendment compared (by committee id)	record/base_rate_counts.tsv
+BR.several	77	of them with more than one amendment in the archive	record/base_rate_counts.tsv
+BR.not_on_file	300	amended reports whose first-filed report is not in the archive	record/base_rate_counts.tsv
+BR.distinct	271	distinct lines first filed with Anthropic as the employer (rule A1)	record/base_rate_counts.tsv
+BR.anth_committees	57	committees with such a line	record/base_rate_counts.tsv
+BR.kept	253	of them still Anthropic in the newest amendment	record/base_rate_counts.tsv
+BR.ir	16	of them INFORMATION REQUESTED in the newest amendment	record/base_rate_counts.tsv
+BR.other	1	of them with the occupation in the employer cell	record/base_rate_counts.tsv
+BR.not_in	1	of them not in the newest amendment	record/base_rate_counts.tsv
+BR.cmp_anth	298	comparisons: lines first filed with Anthropic found again	record/base_rate_counts.tsv
+BR.cmp_kept	281	comparisons: of them still Anthropic	record/base_rate_counts.tsv
+BR.cmp_named	207244	comparisons: lines first filed with another named employer (rule A2)	record/base_rate_counts.tsv
+BR.cmp_named_ir	16	comparisons: of them INFORMATION REQUESTED	record/base_rate_counts.tsv
+BR.cmp_named_ir_banks	3	of those, at the two Banks committees	record/base_rate_counts.tsv
+BR.cmp_named_ir_others	13	of those, at other committees	record/base_rate_counts.tsv
+BR.archive_reports	932	amended reports on Form 3 or Form 3X of the study's committees in the archive	record/base_rate_counts.tsv
+BR.amended_compared	632	of them compared (their first-filed report in the archive)	record/base_rate_counts.tsv
+BR.kinds	quarterly or year-end 383; pre-election 68; monthly 37; mid-year 14; post-election 6	the first-filed reports compared, by the kind of report the cover's report code names	record/base_rate_counts.tsv
+BR.short_first	6	Schedule A lines of fewer than 25 fields in the first-filed reports compared (not read)	record/base_rate_counts.tsv
+BR.short_amended	6	the same in the amended reports compared	record/base_rate_counts.tsv
+BR.short_fields	23 fields: 12	the fields of those lines	record/base_rate_counts.tsv
+BR.period_lines	26	distinct lines that the run of periods and spaces at the end of the employer cell alone takes out of rule A2	record/base_rate_counts.tsv
+BR.period_cells	5	their cells	record/base_rate_counts.tsv
+LW.other	3867	lines first filed with another named employer whose employer cell in the newest amendment is a word of the list of rule A2 or empty, at committees whose newest amendment names other software	record/named_to_a_list_word.tsv
+LW.other_words	NOT EMPLOYED 2457; SELF EMPLOYED 549; N/A 364; SELF-EMPLOYED 315; RETIRED 120; SELF 48; NONE 11; (empty) 2; HOMEMAKER 1	the same, by the cell in the newest amendment	record/named_to_a_list_word.tsv
+LW.cm	270	the same, at committees whose newest amendment names Campaign Manager 360	record/named_to_a_list_word.tsv
+LW.banks	0	the same, at Banks's two committees	record/named_to_a_list_word.tsv
+LW.anthropic	0	lines first filed with Anthropic whose employer cell in the newest amendment is a word of the list of rule A2 or empty	record/named_to_a_list_word.tsv
+JT.n	5	the joint committee's transfers of proceeds at Schedule B line 22 of FEC-2011598	record/jfc_transfers.tsv (E2011598)
+JT.day	2026-06-24	their date	record/jfc_transfers.tsv (E2011598)
+JT.lines	63; 64; 65; 66; 67	their lines of FEC-2011598	record/jfc_transfers.tsv (E2011598)
+JT.first_lines	61; 62; 63; 64; 65	the lines of FEC-1994622 with the same transaction ids	record/jfc_transfers.tsv (E1994622)
+JT.bfs	22345.82; 10514.34	the transfers to Banks for Senate	record/jfc_transfers.tsv (E2011598)
+JT.pac	14734.41	the transfer to BUILDING A NATIONAL KNOWLEDGEABLE SECURITY PAC	record/jfc_transfers.tsv (E2011598)
+JT.nrsc	3000.00; 4772.52	the transfers to the NRSC	record/jfc_transfers.tsv (E2011598)
+BR.other_two	2	the other 2 lines: the occupation in the employer cell, and not in the newest amendment	record/base_rate_counts.tsv
+BR.archive_to	2026-12-08	the last day of the archive read	record/base_rate_counts.tsv
+SW.cm_committees	46	committees whose newest amendment names Campaign Manager 360	record/software_split.tsv
+SW.cm_anth	16	of them holding a line first filed with Anthropic	record/software_split.tsv
+SW.cm_anth_others	14	of those, committees other than Banks's two	record/software_split.tsv
+SW.cm_anth_others_changed	0	of those, committees with an Anthropic line changed to INFORMATION REQUESTED	record/software_split.tsv
+SW.cm_anth_lines_others	49	their lines first filed with Anthropic	record/software_split.tsv
+SW.cm_anth_found	65	lines first filed with Anthropic at those 46 committees found again in an amendment	record/software_split.tsv
+SW.cm_anth_ir_banks	16	Anthropic lines changed to INFORMATION REQUESTED at Banks's two committees	record/software_split.tsv
+SW.cm_named_ir_banks	3	lines of other named employers changed at Banks's two committees	record/software_split.tsv
+SW.cm_named_ir_others_newest	3	lines of other named employers at other committees reading INFORMATION REQUESTED in the newest amendment	record/software_split.tsv
+SW.cm_named_ir_others_any	6	the same, in at least one amendment	record/software_split.tsv
+SW.cm_named_ir_other_committees	2	the committees of those lines	record/software_split.tsv
+SW.other_sw_named	171036	distinct lines first filed with another named employer at committees whose newest amendment names other software	record/software_split.tsv
+SW.other_sw_named_found	169566	of them found again in an amendment	record/software_split.tsv
+SW.other_sw_to_ir	0	of them changed to INFORMATION REQUESTED	record/software_split.tsv
+SW.ngp_anth	145	lines first filed with Anthropic at committees whose newest amendment names NGP	record/software_split.tsv
+SW.ngp_committees	28	their committees	record/software_split.tsv
+SW.mixed	3	committees whose amended reports name more than one software	record/software_split.tsv
+NOTE.bfs_reports	9	Banks for Senate's reports in the archive	record/text_notes_by_report.tsv
+NOTE.bfs_best	3	of them with a text note on best efforts	record/text_notes_by_report.tsv
+NOTE.bvf_reports	12	Banks Victory Fund's reports in the archive	record/text_notes_by_report.tsv
+NOTE.bvf_best	8	of them with a text note on best efforts	record/text_notes_by_report.tsv
+KIND.cc_lines	12	his lines of the study's gift table, kind campaign committee	record/amount_by_kind.tsv (S1a)
+KIND.cc_usd	42000.00	their sum	record/amount_by_kind.tsv (S1a)
+KIND.jfc_lines	3	kind joint fundraising committee	record/amount_by_kind.tsv (S1a)
+KIND.jfc_usd	25000.00	their sum	record/amount_by_kind.tsv (S1a)
+JFC.gifts	3	the joint gifts (Banks Victory Fund lines 12, 13 and 18 of FEC-1994622)	record/jfc_shares.tsv
+JFC.total	25000.00	their sum, and the sum of the shares	record/jfc_shares.tsv
+JFC.bfs	14000.00	Banks for Senate's share (the 4 memo lines)	record/jfc_shares.tsv (E1994865)
+JFC.pac	8000.00	the share BUILDING A NATIONAL KNOWLEDGEABLE SECURITY PAC (C00832469) reports	record/jfc_shares.tsv (E2000379)
+JFC.nrsc	3000.00	the share the NRSC (C00027466) reports	record/jfc_shares.tsv (E2000421)
+NEG.shares_am	0	amendments of FEC-2000379 or FEC-2000421 in the archive (control: NEG.shares.amended)	record/searches.tsv
+TB.named	123	Team Banks's lines first filed with another named employer, found again in its amendment	record/searches.tsv (E1994594, E2003781)
+TB.found	0	of them INFORMATION REQUESTED in the amendment, and lines of either filing with Anthropic as the employer	record/searches.tsv
+NEG.why_cells	0	of the 16 lines, those with a cell other than the employer that differs in the amendment	record/searches.tsv
+NEG.why_cells_control	10	control: the other 10 changed lines of the two reports with such a cell	record/searches.tsv
+NEG.f99	0	Form 99s of the two committees dated Sept. 11, 2026 or later in the archive	record/searches.tsv
+NEG.f99_days	89	days of the archive in that span	record/searches.tsv
+NEG.sb	847	Schedule B lines of the 8 reports from April 2026 on	record/searches.tsv
+NEG.sb_g	0	of them to any of the seven givers	record/searches.tsv
+NEG.sa_neg	1161	Schedule A lines below $0 of the same 8 reports	record/searches.tsv
+NEG.sa_neg_g	0	of them of the seven givers	record/searches.tsv
+TN.same	yes	each amendment's text note is word for word its first-filed report's	record/text_notes.tsv
+TN.names_anthropic	no	a note names Anthropic	record/text_notes.tsv
+TN.bfs_words	204	words of the text note of FEC-2011599, the same as FEC-1994865's	record/text_notes.tsv
+TN.bvf_words	205	words of the text note of FEC-2011598, the same as FEC-1994622's	record/text_notes.tsv
+TN.bfs_sha	dabb01e02861a488	the first 16 characters of the sha256 of that note (the same in both reports)	record/text_notes.tsv
+TN.bvf_sha	f0e6d2d5b0a46d6a	the first 16 characters of the sha256 of that note (the same in both reports)	record/text_notes.tsv
+TN.line	3	the line of each of the four filings that holds its note (the TEXT record)	record/text_notes.tsv
+TN.none	0	text notes in FEC-1920284 and FEC-2025003	record/text_notes.tsv
+TN.names_line	0	transaction ids of the two reports' lines named in the amendments' notes	record/text_notes.tsv
+TN.names_employer	0	named employers of the two reports' lines named in the amendments' notes	record/text_notes.tsv
+TN.software	CAMPAIGN MANAGER 360	the software the headers of the six reports named in LIMITS.md print	record/text_notes.tsv
+Q3.report	FEC-1920284	Banks for Senate's report for July to September 2025	E1920284
+Q3.lines	2	its lines with Anthropic as the employer	record/report_2025_q3_lines.tsv
+Q3.usd	7000.00	their sum	record/report_2025_q3_lines.tsv
+Q3.date	2025-09-04	their date	record/report_2025_q3_lines.tsv
+Q3.amendments	0	amendments of that report in the archive	record/base_rate_counts.tsv
+RF.reports	8	reports of the two committees whose coverage begins April 1, 2026 or later	record/refunds_schedule_b.tsv
+RF.sb_lines	847	their Schedule B lines	record/refunds_schedule_b.tsv
+RF.to_givers	0	of them to any of the seven givers	record/refunds_schedule_b.tsv
+RF.bfs_end	2026-09-30	the last day Banks for Senate's reports in the archive cover	record/refunds_schedule_b.tsv
+RF.bvf_end	2026-11-23	the last day Banks Victory Fund's reports in the archive cover	record/refunds_schedule_b.tsv
+SEN.n	100	senators in the study	record/senators_main_count.tsv (S1b, S1c)
+SEN.all	67000.00	his figure on the study's main count, which keeps the employer a first-filed report names	record/senators_main_count.tsv (S1b, S1c)
+SEN.place	22	his place: 1 + the senators with more	record/senators_main_count.tsv (S1b, S1c)
+SEN.same	0	other senators at the same figure	record/senators_main_count.tsv (S1b, S1c)
+SEN.latest	10500.00	his figure on the latest filings (no place is given)	record/senators_main_count.tsv (S1b, S1c)
+B.s3150	S. 3150	the GAIN AI Act of 2025	record/bills.tsv (B1)
+B.s4456	S. 4456	the AI OVERWATCH Act	record/bills.tsv (B2)
+B.s3150_introduced	2025-11-06	introduced	record/bills.tsv (B1)
+B.s4456_introduced	2026-04-30	introduced	record/bills.tsv (B2)
+B.sponsor	Banks	the sponsor of both	record/bills.tsv (B1, B2)
+B.namings	3	lobbying reports for Anthropic that name one of the two bills by number	record/lobbying_namings.tsv (L1, L2, L3)
+RQ.bfs_latest	2026-05-07	the latest request for additional information to Banks for Senate (about its 2025 year-end report); not counted here	F5a
+RQ.bvf_latest	2025-12-09	the latest to Banks Victory Fund (about its October quarterly report of 2025); not counted here	F5c

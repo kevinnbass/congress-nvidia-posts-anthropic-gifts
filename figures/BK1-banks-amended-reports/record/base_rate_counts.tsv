@@ -1,0 +1,32 @@
+measure	count
+committee ids of the study	335
+amended reports on Form 3 or Form 3X (F3A, F3XA) of them in the archive	932
+amended reports whose first-filed report is not in the archive	300
+committees compared	195
+first-filed reports with an amendment compared	508
+of them with more than one amendment	77
+amended reports compared	632
+receipt lines matched by transaction id (comparisons)	1566885
+distinct lines first filed with Anthropic as the employer	271
+committees with such a line	57
+distinct: still Anthropic in the newest amendment	253
+distinct: INFORMATION REQUESTED in the newest amendment	16
+distinct: another employer cell in the newest amendment	1
+distinct: not in the newest amendment	1
+comparisons: lines first filed with Anthropic found again	298
+comparisons: of them still Anthropic	281
+comparisons: lines first filed with another named employer	207244
+comparisons: of them INFORMATION REQUESTED	16
+comparisons: of them INFORMATION REQUESTED, at the two Banks committees	3
+comparisons: of them INFORMATION REQUESTED, at other committees	13
+the 2025 July to September report of Banks for Senate (FEC-1920284): amendments of it in the archive	0
+Schedule A lines of fewer than 25 fields in the first-filed reports compared (not read)	6
+Schedule A lines of fewer than 25 fields in the amended reports compared (not read)	6
+first-filed reports compared, by the report code on the cover	12C 1; 12G 24; 12P 41; 12S 2; 30G 6; M10 2; M11 1; M2 2; M3 3; M4 11; M5 5; M6 3; M7 5; M8 3; M9 2; MY 9; MYE 5; Q1 104; Q2 104; Q3 75; YE 100
+first-filed reports compared, by kind of report	quarterly or year-end 383; pre-election 68; monthly 37; mid-year 14; post-election 6
+the fields of those lines	23 fields: 12
+distinct lines whose employer cell the run of periods and spaces at its end alone takes out of rule A2	26
+cells of those lines	5
+distinct lines first filed with another named employer, a word of the list of rule A2 or an empty cell in the newest amendment	4137
+distinct lines first filed with Anthropic, a word of the list of rule A2 or an empty cell in the newest amendment	0
+the archive runs to	20261208
