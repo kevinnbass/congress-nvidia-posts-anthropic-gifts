@@ -1,0 +1,40 @@
+n	element	drawn	sentence	rests_on
+1	h1	yes	House Energy and Commerce's members received 2.24 times the House average from Anthropic's employees.	IF00.mult; CH.H.line
+2	sub	yes	It was referred 4 of the 12 House bills that reports filed for Anthropic name, and 56 of the 175 House bills with AI in the title. House Foreign Affairs was referred 4 named bills and stands at 0.95. In the Senate, committees referred a named bill stand no higher than the rest (median 0.99 against 1.00).	IF00.named; BL.house; AI.house_IF00; AI.house; FA00.named; FA00.mult; BR.S.med_with; BR.S.med_without
+3	key.with	yes	30 of 54: members with a gift	IF00.with; IF00.members
+4	panel.H	yes	House · 1.0 = average $8,392 a member · 149 of 431 with a gift	CH.H.line; CH.H.with; CH.H.members
+5	panel.S	yes	Senate · 1.0 = $35,308 a member · 63 of 100 with a gift	CH.S.line; CH.S.with; CH.S.members
+6	med.H.with	yes	1.11	BR.H.med_with
+7	med.H.without	yes	0.66	BR.H.med_without
+8	med.S.with	yes	0.99	BR.S.med_with
+9	med.S.without	yes	1.00	BR.S.med_without
+10	f.bills	yes	Named bills: the 34 that reports filed for Anthropic name by number, 2025 Q1 to 2026 Q3 (lda.gov). Referrals: the bill record.	BL.n; BL.period
+11	short text	text	House Energy and Commerce's members received 2.24 times the House average from Anthropic's employees.	IF00.mult; CH.H.line
+12	short text	text	But House Foreign Affairs was referred just as many of the bills that reports filed for Anthropic name, 4, and its members stand at 0.95.	FA00.named; IF00.named; FA00.mult
+13	long text	text	House Energy and Commerce's members received 2.24 times the House average from Anthropic's employees.	IF00.mult; CH.H.line
+14	long text	text	So I measured every full committee of Congress, 22 in the House and 20 in the Senate, the same way.	BR.H.n; BR.S.n
+15	long text	text	Take a committee's gifts from people who list Anthropic as their employer.	IF00.dollars
+16	long text	text	The rosters are the committees' members as the House and the Senate listed them on the evening of Dec. 7.	RO.lists
+17	long text	text	Energy and Commerce stands first in the House.	IF00.rank
+18	long text	text	It still stands at 1.63.	IF00.wo3
+19	long text	text	No other House committee stays above the line that way.	BR.H.above_wo3
+20	long text	text	More than half its members received such a gift.	IF00.pct; IF00.with; IF00.members
+21	long text	text	Across the House, about a third did.	CH.H.pct
+22	long text	text	The gifts are spread across the committee, not three seats.	IF00.with; IF00.members; IF00.top3share
+23	long text	text	The lobbying reports filed for Anthropic name 12 House bills by number.	BL.house
+24	long text	text	4 of them were referred to Energy and Commerce.	IF00.named
+25	long text	text	This committee is sent a large share of the House's AI bills, whether or not a report names them.	AI.house_IF00; AI.house
+26	long text	text	56 of the 175 House bills with AI in the title went there.	AI.house_IF00; AI.house
+27	long text	text	And House Foreign Affairs was referred 4 named bills as well.	FA00.named
+28	long text	text	Its members stand at 0.95, under the line.	FA00.mult
+29	long text	text	A committee with as many named bills sits in the middle of the House.	FA00.rank; BR.H.n; FA00.named; IF00.named
+30	long text	text	It shows no difference at the median.	BR.S.med_with; BR.S.med_without
+31	long text	text	Its committees referred a named bill sit at a median 0.99.	BR.S.med_with
+32	long text	text	The rest sit at 1.00.	BR.S.med_without
+33	long text	text	In the Senate, named bills and gifts do not line up at the median.	BR.S.med_with; BR.S.med_without
+34	long text	text	In the House they partly do: 1.11 against 0.66.	BR.H.med_with; BR.H.med_without
+35	long text	text	But Foreign Affairs, with as many named bills, sits under the line.	FA00.mult; FA00.named; IF00.named
+36	long text	text	What stands in the House is one committee.	IF00.wo3; BR.H.above_wo3
+37	long text	text	Its members received more than twice the House line.	IF00.mult
+38	long text	text	It stays above the line with its three largest members left out.	IF00.wo3
+39	long text	text	And the gifts reach more than half its seats.	IF00.pct

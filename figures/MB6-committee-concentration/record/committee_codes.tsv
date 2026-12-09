@@ -1,0 +1,43 @@
+chamber	code	bill_record_code	committee
+Senate	SSAS	ssas00	Committee on Armed Services
+Senate	SSAP	ssap00	Committee on Appropriations
+Senate	SSBK	ssbk00	Committee on Banking, Housing, and Urban Affairs
+Senate	SSCM	sscm00	Committee on Commerce, Science, and Transportation
+Senate	SSEV	ssev00	Committee on Environment and Public Works
+House	IF00	hsif00	Committee on Energy and Commerce
+Senate	SLIN	slin00	Select Committee on Intelligence
+Senate	SSRA	ssra00	Committee on Rules and Administration
+Senate	SSBU	ssbu00	Committee on the Budget
+Senate	SSHR	sshr00	Committee on Health, Education, Labor, and Pensions
+Senate	SSJU	ssju00	Committee on the Judiciary
+Senate	SSFR	ssfr00	Committee on Foreign Relations
+Senate	SSSB	sssb00	Committee on Small Business and Entrepreneurship
+Senate	SSFI	ssfi00	Committee on Finance
+Senate	SSVA	ssva00	Committee on Veterans' Affairs
+House	BA00	hsba00	Committee on Financial Services
+House	AS00	hsas00	Committee on Armed Services
+Senate	SSAF	ssaf00	Committee on Agriculture, Nutrition, and Forestry
+Senate	SSEG	sseg00	Committee on Energy and Natural Resources
+House	JU00	hsju00	Committee on the Judiciary
+House	PW00	hspw00	Committee on Transportation and Infrastructure
+Senate	SPAG	spag00	Special Committee on Aging
+House	FA00	hsfa00	Committee on Foreign Affairs
+Senate	SLIA	slia00	Committee on Indian Affairs
+House	AP00	hsap00	Committee on Appropriations
+House	SY00	hssy00	Committee on Science, Space, and Technology
+House	ZS00	hlzs00	Select Committee on the Strategic Competition Between the United States and the Chinese Communist Party
+Senate	SSGA	ssga00	Committee on Homeland Security and Governmental Affairs
+House	AG00	hsag00	Committee on Agriculture
+House	IG00	hlig00	Permanent Select Committee on Intelligence
+House	BU00	hsbu00	Committee on the Budget
+House	WM00	hswm00	Committee on Ways and Means
+House	II00	hsii00	Committee on Natural Resources
+Senate	SLET	slet00	Select Committee on Ethics
+House	GO00	hsgo00	Committee on Oversight and Government Reform
+House	VR00	hsvr00	Committee on Veterans' Affairs
+House	SO00	hsso00	Committee on Ethics
+House	HM00	hshm00	Committee on Homeland Security
+House	ED00	hsed00	Committee on Education and Workforce
+House	SM00	hssm00	Committee on Small Business
+House	HA00	hsha00	Committee on House Administration
+House	RU00	hsru00	Committee on Rules

@@ -1,0 +1,163 @@
+element_id	form	kind	size_px_on_1500	drawn	text	rests_on	length
+h1	square	h1	56	yes	House Energy and Commerce's members received 2.24 times the House average from Anthropic's employees.	IF00.mult; CH.H.line	101
+sub	square	sub	28	yes	It was referred 4 of the 12 House bills that reports filed for Anthropic name, and 56 of the 175 House bills with AI in the title. House Foreign Affairs was referred 4 named bills and stands at 0.95. In the Senate, committees referred a named bill stand no higher than the rest (median 0.99 against 1.00).	IF00.named; BL.house; AI.house_IF00; AI.house; FA00.named; FA00.mult; BR.S.med_with; BR.S.med_without	305
+key.filled	square	key	23	yes	named bills referred		20
+key.hollow	square	key	23	yes	none		4
+key.light	square	key	23	yes	without its three largest members		33
+key.with	square	key	23	yes	30 of 54: members with a gift	IF00.with; IF00.members	29
+panel.H	square	panel	23	yes	House · 1.0 = average $8,392 a member · 149 of 431 with a gift	CH.H.line; CH.H.with; CH.H.members	62
+r.IF00.name	square	row	23	yes	Energy and Commerce	IF00.full	19
+r.IF00.with	square	row	23	yes	30 of 54	IF00.with; IF00.members	8
+r.IF00.mult	square	rownum_top	30	yes	2.24	IF00.mult	4
+r.IF00.badge	square	badge	23	yes	4	IF00.named	1
+r.SO00.name	square	row	23	yes	Ethics	SO00.full	6
+r.SO00.with	square	row	23	yes	5 of 10	SO00.with; SO00.members	7
+r.SO00.mult	square	rownum	24	yes	2.09	SO00.mult	4
+r.ZS00.name	square	row	23	yes	Strategic Competition	ZS00.full	21
+r.ZS00.with	square	row	23	yes	13 of 24	ZS00.with; ZS00.members	8
+r.ZS00.mult	square	rownum	24	yes	1.64	ZS00.mult	4
+r.IG00.name	square	row	23	yes	Intelligence	IG00.full	12
+r.IG00.with	square	row	23	yes	12 of 25	IG00.with; IG00.members	8
+r.IG00.mult	square	rownum	24	yes	1.25	IG00.mult	4
+r.JU00.name	square	row	23	yes	Judiciary	JU00.full	9
+r.JU00.with	square	row	23	yes	19 of 44	JU00.with; JU00.members	8
+r.JU00.mult	square	rownum	24	yes	1.23	JU00.mult	4
+r.JU00.badge	square	badge	23	yes	1	JU00.named	1
+r.SY00.name	square	row	23	yes	Science	SY00.full	7
+r.SY00.with	square	row	23	yes	17 of 40	SY00.with; SY00.members	8
+r.SY00.mult	square	rownum	24	yes	1.14	SY00.mult	4
+r.SY00.badge	square	badge	23	yes	1	SY00.named	1
+r.BA00.name	square	row	23	yes	Financial Services	BA00.full	18
+r.BA00.with	square	row	23	yes	19 of 54	BA00.with; BA00.members	8
+r.BA00.mult	square	rownum	24	yes	1.14	BA00.mult	4
+r.BA00.badge	square	badge	23	yes	1	BA00.named	1
+r.AS00.name	square	row	23	yes	Armed Services	AS00.full	14
+r.AS00.with	square	row	23	yes	18 of 56	AS00.with; AS00.members	8
+r.AS00.mult	square	rownum	24	yes	1.08	AS00.mult	4
+r.AS00.badge	square	badge	23	yes	1	AS00.named	1
+r.VR00.name	square	row	23	yes	Veterans' Affairs	VR00.full	17
+r.VR00.with	square	row	23	yes	6 of 23	VR00.with; VR00.members	7
+r.VR00.mult	square	rownum	24	yes	0.95	VR00.mult	4
+r.FA00.name	square	row	23	yes	Foreign Affairs	FA00.full	15
+r.FA00.with	square	row	23	yes	17 of 51	FA00.with; FA00.members	8
+r.FA00.mult	square	rownum	24	yes	0.95	FA00.mult	4
+r.FA00.badge	square	badge	23	yes	4	FA00.named	1
+r.BU00.name	square	row	23	yes	Budget	BU00.full	6
+r.BU00.with	square	row	23	yes	11 of 36	BU00.with; BU00.members	8
+r.BU00.mult	square	rownum	24	yes	0.83	BU00.mult	4
+r.BU00.badge	square	badge	23	yes	1	BU00.named	1
+r.PW00.name	square	row	23	yes	Transportation	PW00.full	14
+r.PW00.with	square	row	23	yes	21 of 65	PW00.with; PW00.members	8
+r.PW00.mult	square	rownum	24	yes	0.81	PW00.mult	4
+r.AP00.name	square	row	23	yes	Appropriations	AP00.full	14
+r.AP00.with	square	row	23	yes	20 of 63	AP00.with; AP00.members	8
+r.AP00.mult	square	rownum	24	yes	0.74	AP00.mult	4
+r.WM00.name	square	row	23	yes	Ways and Means	WM00.full	14
+r.WM00.with	square	row	23	yes	10 of 42	WM00.with; WM00.members	8
+r.WM00.mult	square	rownum	24	yes	0.66	WM00.mult	4
+r.HM00.name	square	row	23	yes	Homeland Security	HM00.full	17
+r.HM00.with	square	row	23	yes	12 of 31	HM00.with; HM00.members	8
+r.HM00.mult	square	rownum	24	yes	0.65	HM00.mult	4
+r.AG00.name	square	row	23	yes	Agriculture	AG00.full	11
+r.AG00.with	square	row	23	yes	15 of 53	AG00.with; AG00.members	8
+r.AG00.mult	square	rownum	24	yes	0.64	AG00.mult	4
+r.HA00.name	square	row	23	yes	House Administration	HA00.full	20
+r.HA00.with	square	row	23	yes	3 of 12	HA00.with; HA00.members	7
+r.HA00.mult	square	rownum	24	yes	0.62	HA00.mult	4
+r.II00.name	square	row	23	yes	Natural Resources	II00.full	17
+r.II00.with	square	row	23	yes	10 of 43	II00.with; II00.members	8
+r.II00.mult	square	rownum	24	yes	0.62	II00.mult	4
+r.II00.badge	square	badge	23	yes	1	II00.named	1
+r.GO00.name	square	row	23	yes	Oversight	GO00.full	9
+r.GO00.with	square	row	23	yes	14 of 46	GO00.with; GO00.members	8
+r.GO00.mult	square	rownum	24	yes	0.53	GO00.mult	4
+r.ED00.name	square	row	23	yes	Education	ED00.full	9
+r.ED00.with	square	row	23	yes	7 of 36	ED00.with; ED00.members	7
+r.ED00.mult	square	rownum	24	yes	0.42	ED00.mult	4
+r.SM00.name	square	row	23	yes	Small Business	SM00.full	14
+r.SM00.with	square	row	23	yes	3 of 25	SM00.with; SM00.members	7
+r.SM00.mult	square	rownum	24	yes	0.42	SM00.mult	4
+r.RU00.name	square	row	23	yes	Rules	RU00.full	5
+r.RU00.with	square	row	23	yes	2 of 13	RU00.with; RU00.members	7
+r.RU00.mult	square	rownum	24	yes	0.20	RU00.mult	4
+med.H	square	median	23	yes	Medians		7
+med.H.with	square	median	23	yes	1.11	BR.H.med_with	4
+med.H.without	square	median	23	yes	0.66	BR.H.med_without	4
+panel.S	square	panel	23	yes	Senate · 1.0 = $35,308 a member · 63 of 100 with a gift	CH.S.line; CH.S.with; CH.S.members	55
+r.SLIN.name	square	row	23	yes	Intelligence	SLIN.full	12
+r.SLIN.with	square	row	23	yes	14 of 17	SLIN.with; SLIN.members	8
+r.SLIN.mult	square	rownum	24	yes	1.56	SLIN.mult	4
+r.SLIN.badge	square	badge	23	yes	1	SLIN.named	1
+r.SSEV.name	square	row	23	yes	Environment	SSEV.full	11
+r.SSEV.with	square	row	23	yes	14 of 19	SSEV.with; SSEV.members	8
+r.SSEV.mult	square	rownum	24	yes	1.53	SSEV.mult	4
+r.SSEV.badge	square	badge	23	yes	1	SSEV.named	1
+r.SSAS.name	square	row	23	yes	Armed Services	SSAS.full	14
+r.SSAS.with	square	row	23	yes	19 of 27	SSAS.with; SSAS.members	8
+r.SSAS.mult	square	rownum	24	yes	1.35	SSAS.mult	4
+r.SSAS.badge	square	badge	23	yes	4	SSAS.named	1
+r.SSRA.name	square	row	23	yes	Rules	SSRA.full	5
+r.SSRA.with	square	row	23	yes	10 of 17	SSRA.with; SSRA.members	8
+r.SSRA.mult	square	rownum	24	yes	1.31	SSRA.mult	4
+r.SSBK.name	square	row	23	yes	Banking	SSBK.full	7
+r.SSBK.with	square	row	23	yes	17 of 24	SSBK.with; SSBK.members	8
+r.SSBK.mult	square	rownum	24	yes	1.30	SSBK.mult	4
+r.SSBK.badge	square	badge	23	yes	5	SSBK.named	1
+r.SSAP.name	square	row	23	yes	Appropriations	SSAP.full	14
+r.SSAP.with	square	row	23	yes	17 of 29	SSAP.with; SSAP.members	8
+r.SSAP.mult	square	rownum	24	yes	1.14	SSAP.mult	4
+r.SSCM.name	square	row	23	yes	Commerce	SSCM.full	8
+r.SSCM.with	square	row	23	yes	19 of 28	SSCM.with; SSCM.members	8
+r.SSCM.mult	square	rownum	24	yes	1.08	SSCM.mult	4
+r.SSCM.badge	square	badge	23	yes	6	SSCM.named	1
+r.SSBU.name	square	row	23	yes	Budget	SSBU.full	6
+r.SSBU.with	square	row	23	yes	12 of 21	SSBU.with; SSBU.members	8
+r.SSBU.mult	square	rownum	24	yes	1.05	SSBU.mult	4
+r.SLET.name	square	row	23	yes	Ethics	SLET.full	6
+r.SLET.with	square	row	23	yes	5 of 6	SLET.with; SLET.members	6
+r.SLET.mult	square	rownum	24	yes	1.05	SLET.mult	4
+r.SLIA.name	square	row	23	yes	Indian Affairs	SLIA.full	14
+r.SLIA.with	square	row	23	yes	6 of 11	SLIA.with; SLIA.members	7
+r.SLIA.mult	square	rownum	24	yes	1.03	SLIA.mult	4
+r.SSSB.name	square	row	23	yes	Small Business	SSSB.full	14
+r.SSSB.with	square	row	23	yes	11 of 19	SSSB.with; SSSB.members	8
+r.SSSB.mult	square	rownum	24	yes	0.98	SSSB.mult	4
+r.SPAG.name	square	row	23	yes	Aging	SPAG.full	5
+r.SPAG.with	square	row	23	yes	8 of 13	SPAG.with; SPAG.members	7
+r.SPAG.mult	square	rownum	24	yes	0.96	SPAG.mult	4
+r.SSJU.name	square	row	23	yes	Judiciary	SSJU.full	9
+r.SSJU.with	square	row	23	yes	14 of 22	SSJU.with; SSJU.members	8
+r.SSJU.mult	square	rownum	24	yes	0.89	SSJU.mult	4
+r.SSJU.badge	square	badge	23	yes	2	SSJU.named	1
+r.SSHR.name	square	row	23	yes	Health	SSHR.full	6
+r.SSHR.with	square	row	23	yes	17 of 23	SSHR.with; SSHR.members	8
+r.SSHR.mult	square	rownum	24	yes	0.88	SSHR.mult	4
+r.SSHR.badge	square	badge	23	yes	2	SSHR.named	1
+r.SSFR.name	square	row	23	yes	Foreign Relations	SSFR.full	17
+r.SSFR.with	square	row	23	yes	13 of 22	SSFR.with; SSFR.members	8
+r.SSFR.mult	square	rownum	24	yes	0.86	SSFR.mult	4
+r.SSVA.name	square	row	23	yes	Veterans' Affairs	SSVA.full	17
+r.SSVA.with	square	row	23	yes	14 of 19	SSVA.with; SSVA.members	8
+r.SSVA.mult	square	rownum	24	yes	0.85	SSVA.mult	4
+r.SSVA.badge	square	badge	23	yes	1	SSVA.named	1
+r.SSEG.name	square	row	23	yes	Energy	SSEG.full	6
+r.SSEG.with	square	row	23	yes	12 of 20	SSEG.with; SSEG.members	8
+r.SSEG.mult	square	rownum	24	yes	0.70	SSEG.mult	4
+r.SSEG.badge	square	badge	23	yes	1	SSEG.named	1
+r.SSFI.name	square	row	23	yes	Finance	SSFI.full	7
+r.SSFI.with	square	row	23	yes	16 of 27	SSFI.with; SSFI.members	8
+r.SSFI.mult	square	rownum	24	yes	0.64	SSFI.mult	4
+r.SSAF.name	square	row	23	yes	Agriculture	SSAF.full	11
+r.SSAF.with	square	row	23	yes	11 of 23	SSAF.with; SSAF.members	8
+r.SSAF.mult	square	rownum	24	yes	0.62	SSAF.mult	4
+r.SSGA.name	square	row	23	yes	Homeland Security	SSGA.full	17
+r.SSGA.with	square	row	23	yes	8 of 15	SSGA.with; SSGA.members	7
+r.SSGA.mult	square	rownum	24	yes	0.59	SSGA.mult	4
+r.SSGA.badge	square	badge	23	yes	1	SSGA.named	1
+med.S	square	median	23	yes	Medians		7
+med.S.with	square	median	23	yes	0.99	BR.S.med_with	4
+med.S.without	square	median	23	yes	1.00	BR.S.med_without	4
+f.cautions	square	foot	23	yes	A record of gifts shows who gave and who received, not why. Naming a bill in a lobbying report is not a position on it.		119
+f.roster	square	foot	23	yes	Members: the House's and the Senate's committee lists of Dec. 7 and 8, 2026. A member on several committees counts in each.		123
+f.bills	square	foot	23	yes	Named bills: the 34 that reports filed for Anthropic name by number, 2025 Q1 to 2026 Q3 (lda.gov). Referrals: the bill record.	BL.n; BL.period	126
+f.notice	square	foot	23	yes	Gifts from people who list Anthropic as their employer: FEC, main count. Made by scripts and AI models; not checked by a person.		128

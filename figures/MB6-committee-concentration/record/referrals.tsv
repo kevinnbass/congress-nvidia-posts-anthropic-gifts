@@ -1,0 +1,60 @@
+bill	chamber	committee	subcommittee	code	kind	referral_text
+H.R. 1	House	Budget		hsbu00	original measure (the committee reported it)	The House Committee on the Budget reported an original measure, H. Rept. 119-106, by Mr. Arrington.
+H.R. 3447	House	Foreign Affairs		hsfa00	primary referral	Referred to the House Committee on Foreign Affairs.
+H.R. 4776	Senate	Environment and Public Works		ssev00	referred on arrival in the other chamber	Received in the Senate and Read twice and referred to the Committee on Environment and Public Works.
+H.R. 4776	House	Natural Resources		hsii00	primary referral	Referred to the House Committee on Natural Resources.
+H.R. 5360	House	Energy and Commerce		hsif00	primary referral	Referred to the House Committee on Energy and Commerce.
+H.R. 5360	House	Energy and Commerce	Commerce, Manufacturing, and Trade Subcommittee	hsif17	subcommittee referral	Referred to the Subcommittee on Commerce, Manufacturing, and Trade.
+H.R. 5885	House	Foreign Affairs		hsfa00	primary referral	Referred to the House Committee on Foreign Affairs.
+H.R. 6875	House	Foreign Affairs		hsfa00	primary referral	Referred to the House Committee on Foreign Affairs.
+H.R. 7688	House	Financial Services		hsba00	primary referral	Referred to the House Committee on Financial Services.
+H.R. 7757	Senate	Commerce, Science, and Transportation		sscm00	referred on arrival in the other chamber	Received in the Senate and Read twice and referred to the Committee on Commerce, Science, and Transportation.
+H.R. 7757	House	Judiciary		hsju00	referred in addition	Referred to the Committee on Energy and Commerce, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.
+H.R. 7757	House	Energy and Commerce		hsif00	primary referral	Referred to the Committee on Energy and Commerce, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.
+H.R. 8170	House	Foreign Affairs		hsfa00	primary referral	Referred to the House Committee on Foreign Affairs.
+H.R. 8800	House	Oversight and Government Reform		hsgo00	exchange of letters (no referral printed)	
+H.R. 8800	House	Intelligence		hlig00	exchange of letters (no referral printed)	
+H.R. 8800	House	Appropriations		hsap00	exchange of letters (no referral printed)	
+H.R. 8800	House	Veterans' Affairs		hsvr00	exchange of letters (no referral printed)	
+H.R. 8800	House	Ways and Means		hswm00	exchange of letters (no referral printed)	
+H.R. 8800	House	Small Business		hssm00	exchange of letters (no referral printed)	
+H.R. 8800	House	Judiciary		hsju00	exchange of letters (no referral printed)	
+H.R. 8800	House	Education and Workforce		hsed00	exchange of letters (no referral printed)	
+H.R. 8800	House	Homeland Security		hshm00	exchange of letters (no referral printed)	
+H.R. 8800	House	Energy and Commerce		hsif00	exchange of letters (no referral printed)	
+H.R. 8800	House	Natural Resources		hsii00	exchange of letters (no referral printed)	
+H.R. 8800	House	Science, Space, and Technology		hssy00	exchange of letters (no referral printed)	
+H.R. 8800	House	Transportation and Infrastructure		hspw00	exchange of letters (no referral printed)	
+H.R. 8800	House	Budget		hsbu00	exchange of letters (no referral printed)	
+H.R. 8800	House	Armed Services		hsas00	primary referral	Referred to the House Committee on Armed Services.
+H.R. 9340	House	Energy and Commerce		hsif00	primary referral	Referred to the House Committee on Energy and Commerce.
+H.R. 9340	House	Energy and Commerce	Energy Subcommittee	hsif03	subcommittee referral	Referred to the Subcommittee on Energy.
+H.R. 9925	House	Science, Space, and Technology		hssy00	referred in addition	Referred to the Committee on Energy and Commerce, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.
+H.R. 9925	House	Energy and Commerce		hsif00	primary referral	Referred to the Committee on Energy and Commerce, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.
+S. 1071	House	Armed Services		hsas00	other activity (no referral printed)	
+S. 1071	Senate	Veterans' Affairs		ssva00	primary referral	Read twice and referred to the Committee on Veterans' Affairs.
+S. 1705	Senate	Banking, Housing, and Urban Affairs		ssbk00	primary referral	Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.
+S. 1748	Senate	Commerce, Science, and Transportation		sscm00	primary referral	Read twice and referred to the Committee on Commerce, Science, and Transportation. (Sponsor introductory remarks on measure: CR S2929-2930)
+S. 2296	Senate	Armed Services		ssas00	original measure (the committee reported it)	Committee on Armed Services. Original measure reported to Senate by Senator Wicker. With written report No. 119-39.
+S. 2296	Senate	Armed Services	Personnel Subcommittee	ssas17	other activity (no referral printed)	
+S. 2296	Senate	Armed Services	Cybersecurity Subcommittee	ssas21	other activity (no referral printed)	
+S. 2296	Senate	Armed Services	Emerging Threats and Capabilities Subcommittee	ssas20	other activity (no referral printed)	
+S. 2296	Senate	Armed Services	Readiness and Management Support Subcommittee	ssas15	other activity (no referral printed)	
+S. 3062	Senate	Judiciary		ssju00	primary referral	Read twice and referred to the Committee on the Judiciary.
+S. 3108	Senate	Health, Education, Labor, and Pensions		sshr00	primary referral	Read twice and referred to the Committee on Health, Education, Labor, and Pensions.
+S. 3150	Senate	Banking, Housing, and Urban Affairs		ssbk00	primary referral	Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.
+S. 3741	Senate	Commerce, Science, and Transportation		sscm00	primary referral	Read twice and referred to the Committee on Commerce, Science, and Transportation.
+S. 4046	Senate	Commerce, Science, and Transportation		sscm00	primary referral	Read twice and referred to the Committee on Commerce, Science, and Transportation.
+S. 4281	Senate	Banking, Housing, and Urban Affairs		ssbk00	primary referral	Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.
+S. 4456	Senate	Banking, Housing, and Urban Affairs		ssbk00	primary referral	Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.
+S. 4476	Senate	Health, Education, Labor, and Pensions		sshr00	primary referral	Read twice and referred to the Committee on Health, Education, Labor, and Pensions.
+S. 4615	Senate	Intelligence		slin00	original measure (the committee reported it)	Select Committee on Intelligence. Original measure reported to Senate by Senator Cotton. Without written report.
+S. 4656	Senate	Armed Services		ssas00	primary referral	Read twice and referred to the Committee on Armed Services.
+S. 4707	Senate	Armed Services		ssas00	primary referral	Read twice and referred to the Committee on Armed Services.
+S. 4728	Senate	Homeland Security and Governmental Affairs		ssga00	primary referral	Read twice and referred to the Committee on Homeland Security and Governmental Affairs.
+S. 4784	Senate	Armed Services		ssas00	original measure (the committee reported it)	Committee on Armed Services. Original measure reported to Senate by Senator Wicker. With written report No. 119-127.
+S. 5028	Senate	Energy and Natural Resources		sseg00	primary referral	Read twice and referred to the Committee on Energy and Natural Resources.
+S. 5051	Senate	Commerce, Science, and Transportation		sscm00	primary referral	Read twice and referred to the Committee on Commerce, Science, and Transportation.
+S. 5061	Senate	Commerce, Science, and Transportation		sscm00	primary referral	Read twice and referred to the Committee on Commerce, Science, and Transportation.
+S. 5105	Senate	Judiciary		ssju00	primary referral	Read twice and referred to the Committee on the Judiciary.
+S. 5252	Senate	Banking, Housing, and Urban Affairs		ssbk00	primary referral	Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.

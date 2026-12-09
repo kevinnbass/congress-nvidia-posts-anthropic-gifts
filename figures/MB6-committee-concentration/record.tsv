@@ -1,0 +1,698 @@
+id	kind	value	printed	what	source
+CH.S.members	count	100	100	Senate members counted on the lists of Dec. 7 and 8, 2026	record/chambers.tsv, row Senate
+CH.S.with	count	63	63	Senate members with any gift	record/chambers.tsv, row Senate
+CH.S.pct	share	63.0	63.0%	Senate share of members with any gift	record/chambers.tsv, row Senate
+CH.S.dollars	amount	3530792.00	$3,530,792	Senate members' dollars, all members	record/chambers.tsv, row Senate
+CH.S.line	amount	35307.92	$35,308	Senate's dollars a member (its line, 1.0)	record/chambers.tsv, row Senate: dollars over members
+CH.S.line_cents	amount	35307.92	$35,307.92	Senate's dollars a member to the cent (the line is this, rounded to the dollar)	record/chambers.tsv, row Senate: dollars over members
+CH.H.members	count	431	431	House members counted on the lists of Dec. 7 and 8, 2026	record/chambers.tsv, row House
+CH.H.with	count	149	149	House members with any gift	record/chambers.tsv, row House
+CH.H.pct	share	34.6	34.6%	House share of members with any gift	record/chambers.tsv, row House
+CH.H.dollars	amount	3617055.98	$3,617,056	House members' dollars, all members	record/chambers.tsv, row House
+CH.H.line	amount	8392.24	$8,392	House's dollars a member (its line, 1.0)	record/chambers.tsv, row House: dollars over members
+CH.H.line_cents	amount	8392.24	$8,392.24	House's dollars a member to the cent (the line is this, rounded to the dollar)	record/chambers.tsv, row House: dollars over members
+SSAS.name	text	Armed Services	Armed Services	Senate committee: the name as the row prints it	record/gifts_by_committee.tsv, line 2 (committee_as_printed, by the naming rule)
+SSAS.full	text	Committee on Armed Services	Committee on Armed Services	the name as its chamber's page prints it	record/gifts_by_committee.tsv, line 2
+SSAS.members	count	27	27	members counted	record/gifts_by_committee.tsv, line 2
+SSAS.with	count	19	19	members with any gift	record/gifts_by_committee.tsv, line 2
+SSAS.pct	share	70.4	70.4%	share of its members with any gift	record/gifts_by_committee.tsv, line 2
+SSAS.dollars	amount	1284003.00	$1,284,003	its members' dollars	record/gifts_by_committee.tsv, line 2
+SSAS.dpm	amount	47555.67	$47,556	dollars a member	record/gifts_by_committee.tsv, line 2: dollars over members_counted
+SSAS.mult	multiple	1.35	1.35	dollars a member over its own chamber's dollars a member, rounded half up to two places	record/gifts_by_committee.tsv, line 2 and record/chambers.tsv
+SSAS.wo3	multiple	1.03	1.03	the same with its three largest members left out: dollars less their figures, over members less three, over the chamber's dollars a member	record/committee_seats_main_count.tsv, committee_code SSAS
+SSAS.top3	text	Mike Rounds 161600.00; Dan Sullivan 127000.00; Ashley Moody 125000.00	(not drawn)	its three largest members and their figures (record only; no member is named on the picture)	record/committee_seats_main_count.tsv, committee_code SSAS
+SSAS.top3share	share	32.2	32.2%	the three largest members' share of its dollars	record/committee_seats_main_count.tsv, committee_code SSAS
+SSAS.named	count	4	4	bills of the list named by number that were referred to it	record/referrals.tsv, code ssas00
+SSAS.named_list	text	S. 2296 (original measure (the committee reported it)); S. 4656 (primary referral); S. 4707 (primary referral); S. 4784 (original measure (the committee reported it))	(not drawn)	those bills and the kind of referral	record/referrals.tsv, code ssas00
+SSAS.ai	count	10	10	AI-titled bills referred to it	record/ai_titled_bills.tsv, committees column, Senate Armed Services
+SSAP.name	text	Appropriations	Appropriations	Senate committee: the name as the row prints it	record/gifts_by_committee.tsv, line 3 (committee_as_printed, by the naming rule)
+SSAP.full	text	Committee on Appropriations	Committee on Appropriations	the name as its chamber's page prints it	record/gifts_by_committee.tsv, line 3
+SSAP.members	count	29	29	members counted	record/gifts_by_committee.tsv, line 3
+SSAP.with	count	17	17	members with any gift	record/gifts_by_committee.tsv, line 3
+SSAP.pct	share	58.6	58.6%	share of its members with any gift	record/gifts_by_committee.tsv, line 3
+SSAP.dollars	amount	1164539.00	$1,164,539	its members' dollars	record/gifts_by_committee.tsv, line 3
+SSAP.dpm	amount	40156.52	$40,157	dollars a member	record/gifts_by_committee.tsv, line 3: dollars over members_counted
+SSAP.mult	multiple	1.14	1.14	dollars a member over its own chamber's dollars a member, rounded half up to two places	record/gifts_by_committee.tsv, line 3 and record/chambers.tsv
+SSAP.wo3	multiple	0.74	0.74	the same with its three largest members left out: dollars less their figures, over members less three, over the chamber's dollars a member	record/committee_seats_main_count.tsv, committee_code SSAP
+SSAP.top3	text	Jon Ossoff 218639.00; Mike Rounds 161600.00; Jon Husted 108500.00	(not drawn)	its three largest members and their figures (record only; no member is named on the picture)	record/committee_seats_main_count.tsv, committee_code SSAP
+SSAP.top3share	share	42.0	42.0%	the three largest members' share of its dollars	record/committee_seats_main_count.tsv, committee_code SSAP
+SSAP.named	count	0	0	bills of the list named by number that were referred to it	record/referrals.tsv, code ssap00
+SSAP.named_list	text		(not drawn)	those bills and the kind of referral	record/referrals.tsv, code ssap00
+SSAP.ai	count	0	0	AI-titled bills referred to it	record/ai_titled_bills.tsv, committees column, Senate Appropriations
+SSBK.name	text	Banking	Banking	Senate committee: the name as the row prints it	record/gifts_by_committee.tsv, line 4 (committee_as_printed, by the naming rule)
+SSBK.full	text	Committee on Banking, Housing, and Urban Affairs	Committee on Banking, Housing, and Urban Affairs	the name as its chamber's page prints it	record/gifts_by_committee.tsv, line 4
+SSBK.members	count	24	24	members counted	record/gifts_by_committee.tsv, line 4
+SSBK.with	count	17	17	members with any gift	record/gifts_by_committee.tsv, line 4
+SSBK.pct	share	70.8	70.8%	share of its members with any gift	record/gifts_by_committee.tsv, line 4
+SSBK.dollars	amount	1100940.00	$1,100,940	its members' dollars	record/gifts_by_committee.tsv, line 4
+SSBK.dpm	amount	45872.50	$45,873	dollars a member	record/gifts_by_committee.tsv, line 4: dollars over members_counted
+SSBK.mult	multiple	1.30	1.30	dollars a member over its own chamber's dollars a member, rounded half up to two places	record/gifts_by_committee.tsv, line 4 and record/chambers.tsv
+SSBK.wo3	multiple	0.77	0.77	the same with its three largest members left out: dollars less their figures, over members less three, over the chamber's dollars a member	record/committee_seats_main_count.tsv, committee_code SSBK
+SSBK.top3	text	Pete Ricketts 234500.00; Mike Rounds 161600.00; Mark R. Warner 133000.00	(not drawn)	its three largest members and their figures (record only; no member is named on the picture)	record/committee_seats_main_count.tsv, committee_code SSBK
+SSBK.top3share	share	48.1	48.1%	the three largest members' share of its dollars	record/committee_seats_main_count.tsv, committee_code SSBK
+SSBK.named	count	5	5	bills of the list named by number that were referred to it	record/referrals.tsv, code ssbk00
+SSBK.named_list	text	S. 1705 (primary referral); S. 3150 (primary referral); S. 4281 (primary referral); S. 4456 (primary referral); S. 5252 (primary referral)	(not drawn)	those bills and the kind of referral	record/referrals.tsv, code ssbk00
+SSBK.ai	count	9	9	AI-titled bills referred to it	record/ai_titled_bills.tsv, committees column, Senate Banking, Housing, and Urban Affairs
+SSCM.name	text	Commerce	Commerce	Senate committee: the name as the row prints it	record/gifts_by_committee.tsv, line 5 (committee_as_printed, by the naming rule)
+SSCM.full	text	Committee on Commerce, Science, and Transportation	Committee on Commerce, Science, and Transportation	the name as its chamber's page prints it	record/gifts_by_committee.tsv, line 5
+SSCM.members	count	28	28	members counted	record/gifts_by_committee.tsv, line 5
+SSCM.with	count	19	19	members with any gift	record/gifts_by_committee.tsv, line 5
+SSCM.pct	share	67.9	67.9%	share of its members with any gift	record/gifts_by_committee.tsv, line 5
+SSCM.dollars	amount	1067223.00	$1,067,223	its members' dollars	record/gifts_by_committee.tsv, line 5
+SSCM.dpm	amount	38115.11	$38,115	dollars a member	record/gifts_by_committee.tsv, line 5: dollars over members_counted
+SSCM.mult	multiple	1.08	1.08	dollars a member over its own chamber's dollars a member, rounded half up to two places	record/gifts_by_committee.tsv, line 5 and record/chambers.tsv
+SSCM.wo3	multiple	0.82	0.82	the same with its three largest members left out: dollars less their figures, over members less three, over the chamber's dollars a member	record/committee_seats_main_count.tsv, committee_code SSCM
+SSCM.top3	text	Dan Sullivan 127000.00; Roger F. Wicker 112000.00; John Thune 108000.00	(not drawn)	its three largest members and their figures (record only; no member is named on the picture)	record/committee_seats_main_count.tsv, committee_code SSCM
+SSCM.top3share	share	32.5	32.5%	the three largest members' share of its dollars	record/committee_seats_main_count.tsv, committee_code SSCM
+SSCM.named	count	6	6	bills of the list named by number that were referred to it	record/referrals.tsv, code sscm00
+SSCM.named_list	text	H.R. 7757 (referred on arrival in the other chamber); S. 1748 (primary referral); S. 3741 (primary referral); S. 4046 (primary referral); S. 5051 (primary referral); S. 5061 (primary referral)	(not drawn)	those bills and the kind of referral	record/referrals.tsv, code sscm00
+SSCM.ai	count	47	47	AI-titled bills referred to it	record/ai_titled_bills.tsv, committees column, Senate Commerce, Science, and Transportation
+SSEV.name	text	Environment	Environment	Senate committee: the name as the row prints it	record/gifts_by_committee.tsv, line 6 (committee_as_printed, by the naming rule)
+SSEV.full	text	Committee on Environment and Public Works	Committee on Environment and Public Works	the name as its chamber's page prints it	record/gifts_by_committee.tsv, line 6
+SSEV.members	count	19	19	members counted	record/gifts_by_committee.tsv, line 6
+SSEV.with	count	14	14	members with any gift	record/gifts_by_committee.tsv, line 6
+SSEV.pct	share	73.7	73.7%	share of its members with any gift	record/gifts_by_committee.tsv, line 6
+SSEV.dollars	amount	1026940.00	$1,026,940	its members' dollars	record/gifts_by_committee.tsv, line 6
+SSEV.dpm	amount	54049.47	$54,049	dollars a member	record/gifts_by_committee.tsv, line 6: dollars over members_counted
+SSEV.mult	multiple	1.53	1.53	dollars a member over its own chamber's dollars a member, rounded half up to two places	record/gifts_by_committee.tsv, line 6 and record/chambers.tsv
+SSEV.wo3	multiple	0.98	0.98	the same with its three largest members left out: dollars less their figures, over members less three, over the chamber's dollars a member	record/committee_seats_main_count.tsv, committee_code SSEV
+SSEV.top3	text	Pete Ricketts 234500.00; Dan Sullivan 127000.00; Roger F. Wicker 112000.00	(not drawn)	its three largest members and their figures (record only; no member is named on the picture)	record/committee_seats_main_count.tsv, committee_code SSEV
+SSEV.top3share	share	46.1	46.1%	the three largest members' share of its dollars	record/committee_seats_main_count.tsv, committee_code SSEV
+SSEV.named	count	1	1	bills of the list named by number that were referred to it	record/referrals.tsv, code ssev00
+SSEV.named_list	text	H.R. 4776 (referred on arrival in the other chamber)	(not drawn)	those bills and the kind of referral	record/referrals.tsv, code ssev00
+SSEV.ai	count	1	1	AI-titled bills referred to it	record/ai_titled_bills.tsv, committees column, Senate Environment and Public Works
+IF00.name	text	Energy and Commerce	Energy and Commerce	House committee: the name as the row prints it	record/gifts_by_committee.tsv, line 7 (committee_as_printed, by the naming rule)
+IF00.full	text	Committee on Energy and Commerce	Committee on Energy and Commerce	the name as its chamber's page prints it	record/gifts_by_committee.tsv, line 7
+IF00.members	count	54	54	members counted	record/gifts_by_committee.tsv, line 7
+IF00.with	count	30	30	members with any gift	record/gifts_by_committee.tsv, line 7
+IF00.pct	share	55.6	55.6%	share of its members with any gift	record/gifts_by_committee.tsv, line 7
+IF00.dollars	amount	1014436.77	$1,014,437	its members' dollars	record/gifts_by_committee.tsv, line 7
+IF00.dpm	amount	18785.87	$18,786	dollars a member	record/gifts_by_committee.tsv, line 7: dollars over members_counted
+IF00.mult	multiple	2.24	2.24	dollars a member over its own chamber's dollars a member, rounded half up to two places	record/gifts_by_committee.tsv, line 7 and record/chambers.tsv
+IF00.wo3	multiple	1.63	1.63	the same with its three largest members left out: dollars less their figures, over members less three, over the chamber's dollars a member	record/committee_seats_main_count.tsv, committee_code IF00
+IF00.top3	text	Brett Guthrie 147413.22; Jay Obernolte 102257.18; Frank Pallone, Jr. 68300.00	(not drawn)	its three largest members and their figures (record only; no member is named on the picture)	record/committee_seats_main_count.tsv, committee_code IF00
+IF00.top3share	share	31.3	31.3%	the three largest members' share of its dollars	record/committee_seats_main_count.tsv, committee_code IF00
+IF00.named	count	4	4	bills of the list named by number that were referred to it	record/referrals.tsv, code hsif00
+IF00.named_list	text	H.R. 5360 (primary referral); H.R. 7757 (primary referral); H.R. 9340 (primary referral); H.R. 9925 (primary referral)	(not drawn)	those bills and the kind of referral	record/referrals.tsv, code hsif00
+IF00.ai	count	56	56	AI-titled bills referred to it	record/ai_titled_bills.tsv, committees column, House Energy and Commerce
+SLIN.name	text	Intelligence	Intelligence	Senate committee: the name as the row prints it	record/gifts_by_committee.tsv, line 8 (committee_as_printed, by the naming rule)
+SLIN.full	text	Select Committee on Intelligence	Select Committee on Intelligence	the name as its chamber's page prints it	record/gifts_by_committee.tsv, line 8
+SLIN.members	count	17	17	members counted	record/gifts_by_committee.tsv, line 8
+SLIN.with	count	14	14	members with any gift	record/gifts_by_committee.tsv, line 8
+SLIN.pct	share	82.4	82.4%	share of its members with any gift	record/gifts_by_committee.tsv, line 8
+SLIN.dollars	amount	937899.00	$937,899	its members' dollars	record/gifts_by_committee.tsv, line 8
+SLIN.dpm	amount	55170.53	$55,171	dollars a member	record/gifts_by_committee.tsv, line 8: dollars over members_counted
+SLIN.mult	multiple	1.56	1.56	dollars a member over its own chamber's dollars a member, rounded half up to two places	record/gifts_by_committee.tsv, line 8 and record/chambers.tsv
+SLIN.wo3	multiple	0.86	0.86	the same with its three largest members left out: dollars less their figures, over members less three, over the chamber's dollars a member	record/committee_seats_main_count.tsv, committee_code SLIN
+SLIN.top3	text	Jon Ossoff 218639.00; Mike Rounds 161600.00; Mark R. Warner 133000.00	(not drawn)	its three largest members and their figures (record only; no member is named on the picture)	record/committee_seats_main_count.tsv, committee_code SLIN
+SLIN.top3share	share	54.7	54.7%	the three largest members' share of its dollars	record/committee_seats_main_count.tsv, committee_code SLIN
+SLIN.named	count	1	1	bills of the list named by number that were referred to it	record/referrals.tsv, code slin00
+SLIN.named_list	text	S. 4615 (original measure (the committee reported it))	(not drawn)	those bills and the kind of referral	record/referrals.tsv, code slin00
+SLIN.ai	count	1	1	AI-titled bills referred to it	record/ai_titled_bills.tsv, committees column, Senate Intelligence
+SSRA.name	text	Rules	Rules	Senate committee: the name as the row prints it	record/gifts_by_committee.tsv, line 9 (committee_as_printed, by the naming rule)
+SSRA.full	text	Committee on Rules and Administration	Committee on Rules and Administration	the name as its chamber's page prints it	record/gifts_by_committee.tsv, line 9
+SSRA.members	count	17	17	members counted	record/gifts_by_committee.tsv, line 9
+SSRA.with	count	10	10	members with any gift	record/gifts_by_committee.tsv, line 9
+SSRA.pct	share	58.8	58.8%	share of its members with any gift	record/gifts_by_committee.tsv, line 9
+SSRA.dollars	amount	789089.00	$789,089	its members' dollars	record/gifts_by_committee.tsv, line 9
+SSRA.dpm	amount	46417.00	$46,417	dollars a member	record/gifts_by_committee.tsv, line 9: dollars over members_counted
+SSRA.mult	multiple	1.31	1.31	dollars a member over its own chamber's dollars a member, rounded half up to two places	record/gifts_by_committee.tsv, line 9 and record/chambers.tsv
+SSRA.wo3	multiple	0.66	0.66	the same with its three largest members left out: dollars less their figures, over members less three, over the chamber's dollars a member	record/committee_seats_main_count.tsv, committee_code SSRA
+SSRA.top3	text	Jon Ossoff 218639.00; Mark R. Warner 133000.00; Roger F. Wicker 112000.00	(not drawn)	its three largest members and their figures (record only; no member is named on the picture)	record/committee_seats_main_count.tsv, committee_code SSRA
+SSRA.top3share	share	58.8	58.8%	the three largest members' share of its dollars	record/committee_seats_main_count.tsv, committee_code SSRA
+SSRA.named	count	0	0	bills of the list named by number that were referred to it	record/referrals.tsv, code ssra00
+SSRA.named_list	text		(not drawn)	those bills and the kind of referral	record/referrals.tsv, code ssra00
+SSRA.ai	count	5	5	AI-titled bills referred to it	record/ai_titled_bills.tsv, committees column, Senate Rules and Administration
+SSBU.name	text	Budget	Budget	Senate committee: the name as the row prints it	record/gifts_by_committee.tsv, line 10 (committee_as_printed, by the naming rule)
+SSBU.full	text	Committee on the Budget	Committee on the Budget	the name as its chamber's page prints it	record/gifts_by_committee.tsv, line 10
+SSBU.members	count	21	21	members counted	record/gifts_by_committee.tsv, line 10
+SSBU.with	count	12	12	members with any gift	record/gifts_by_committee.tsv, line 10
+SSBU.pct	share	57.1	57.1%	share of its members with any gift	record/gifts_by_committee.tsv, line 10
+SSBU.dollars	amount	775260.00	$775,260	its members' dollars	record/gifts_by_committee.tsv, line 10
+SSBU.dpm	amount	36917.14	$36,917	dollars a member	record/gifts_by_committee.tsv, line 10: dollars over members_counted
+SSBU.mult	multiple	1.05	1.05	dollars a member over its own chamber's dollars a member, rounded half up to two places	record/gifts_by_committee.tsv, line 10 and record/chambers.tsv
+SSBU.wo3	multiple	0.51	0.51	the same with its three largest members left out: dollars less their figures, over members less three, over the chamber's dollars a member	record/committee_seats_main_count.tsv, committee_code SSBU
+SSBU.top3	text	Pete Ricketts 234500.00; Mark R. Warner 133000.00; Ben Ray Luján 84500.00	(not drawn)	its three largest members and their figures (record only; no member is named on the picture)	record/committee_seats_main_count.tsv, committee_code SSBU
+SSBU.top3share	share	58.3	58.3%	the three largest members' share of its dollars	record/committee_seats_main_count.tsv, committee_code SSBU
+SSBU.named	count	0	0	bills of the list named by number that were referred to it	record/referrals.tsv, code ssbu00
+SSBU.named_list	text		(not drawn)	those bills and the kind of referral	record/referrals.tsv, code ssbu00
+SSBU.ai	count	0	0	AI-titled bills referred to it	record/ai_titled_bills.tsv, committees column, Senate Budget
+SSHR.name	text	Health	Health	Senate committee: the name as the row prints it	record/gifts_by_committee.tsv, line 11 (committee_as_printed, by the naming rule)
+SSHR.full	text	Committee on Health, Education, Labor, and Pensions	Committee on Health, Education, Labor, and Pensions	the name as its chamber's page prints it	record/gifts_by_committee.tsv, line 11
+SSHR.members	count	23	23	members counted	record/gifts_by_committee.tsv, line 11
+SSHR.with	count	17	17	members with any gift	record/gifts_by_committee.tsv, line 11
+SSHR.pct	share	73.9	73.9%	share of its members with any gift	record/gifts_by_committee.tsv, line 11
+SSHR.dollars	amount	712530.00	$712,530	its members' dollars	record/gifts_by_committee.tsv, line 11
+SSHR.dpm	amount	30979.57	$30,980	dollars a member	record/gifts_by_committee.tsv, line 11: dollars over members_counted
+SSHR.mult	multiple	0.88	0.88	dollars a member over its own chamber's dollars a member, rounded half up to two places	record/gifts_by_committee.tsv, line 11 and record/chambers.tsv
+SSHR.wo3	multiple	0.55	0.55	the same with its three largest members left out: dollars less their figures, over members less three, over the chamber's dollars a member	record/committee_seats_main_count.tsv, committee_code SSHR
+SSHR.top3	text	Ashley Moody 125000.00; Jon Husted 108500.00; John W. Hickenlooper 91000.00	(not drawn)	its three largest members and their figures (record only; no member is named on the picture)	record/committee_seats_main_count.tsv, committee_code SSHR
+SSHR.top3share	share	45.5	45.5%	the three largest members' share of its dollars	record/committee_seats_main_count.tsv, committee_code SSHR
+SSHR.named	count	2	2	bills of the list named by number that were referred to it	record/referrals.tsv, code sshr00
+SSHR.named_list	text	S. 3108 (primary referral); S. 4476 (primary referral)	(not drawn)	those bills and the kind of referral	record/referrals.tsv, code sshr00
+SSHR.ai	count	14	14	AI-titled bills referred to it	record/ai_titled_bills.tsv, committees column, Senate Health, Education, Labor, and Pensions
+SSJU.name	text	Judiciary	Judiciary	Senate committee: the name as the row prints it	record/gifts_by_committee.tsv, line 12 (committee_as_printed, by the naming rule)
+SSJU.full	text	Committee on the Judiciary	Committee on the Judiciary	the name as its chamber's page prints it	record/gifts_by_committee.tsv, line 12
+SSJU.members	count	22	22	members counted	record/gifts_by_committee.tsv, line 12
+SSJU.with	count	14	14	members with any gift	record/gifts_by_committee.tsv, line 12
+SSJU.pct	share	63.6	63.6%	share of its members with any gift	record/gifts_by_committee.tsv, line 12
+SSJU.dollars	amount	694423.00	$694,423	its members' dollars	record/gifts_by_committee.tsv, line 12
+SSJU.dpm	amount	31564.68	$31,565	dollars a member	record/gifts_by_committee.tsv, line 12: dollars over members_counted
+SSJU.mult	multiple	0.89	0.89	dollars a member over its own chamber's dollars a member, rounded half up to two places	record/gifts_by_committee.tsv, line 12 and record/chambers.tsv
+SSJU.wo3	multiple	0.54	0.54	the same with its three largest members left out: dollars less their figures, over members less three, over the chamber's dollars a member	record/committee_seats_main_count.tsv, committee_code SSJU
+SSJU.top3	text	Ashley Moody 125000.00; Richard Blumenthal 107000.00; Adam B. Schiff 99500.00	(not drawn)	its three largest members and their figures (record only; no member is named on the picture)	record/committee_seats_main_count.tsv, committee_code SSJU
+SSJU.top3share	share	47.7	47.7%	the three largest members' share of its dollars	record/committee_seats_main_count.tsv, committee_code SSJU
+SSJU.named	count	2	2	bills of the list named by number that were referred to it	record/referrals.tsv, code ssju00
+SSJU.named_list	text	S. 3062 (primary referral); S. 5105 (primary referral)	(not drawn)	those bills and the kind of referral	record/referrals.tsv, code ssju00
+SSJU.ai	count	10	10	AI-titled bills referred to it	record/ai_titled_bills.tsv, committees column, Senate Judiciary
+SSFR.name	text	Foreign Relations	Foreign Relations	Senate committee: the name as the row prints it	record/gifts_by_committee.tsv, line 13 (committee_as_printed, by the naming rule)
+SSFR.full	text	Committee on Foreign Relations	Committee on Foreign Relations	the name as its chamber's page prints it	record/gifts_by_committee.tsv, line 13
+SSFR.members	count	22	22	members counted	record/gifts_by_committee.tsv, line 13
+SSFR.with	count	13	13	members with any gift	record/gifts_by_committee.tsv, line 13
+SSFR.pct	share	59.1	59.1%	share of its members with any gift	record/gifts_by_committee.tsv, line 13
+SSFR.dollars	amount	665150.00	$665,150	its members' dollars	record/gifts_by_committee.tsv, line 13
+SSFR.dpm	amount	30234.09	$30,234	dollars a member	record/gifts_by_committee.tsv, line 13: dollars over members_counted
+SSFR.mult	multiple	0.86	0.86	dollars a member over its own chamber's dollars a member, rounded half up to two places	record/gifts_by_committee.tsv, line 13 and record/chambers.tsv
+SSFR.wo3	multiple	0.38	0.38	the same with its three largest members left out: dollars less their figures, over members less three, over the chamber's dollars a member	record/committee_seats_main_count.tsv, committee_code SSFR
+SSFR.top3	text	Pete Ricketts 234500.00; David McCormick 91000.00; Chris Van Hollen 84000.00	(not drawn)	its three largest members and their figures (record only; no member is named on the picture)	record/committee_seats_main_count.tsv, committee_code SSFR
+SSFR.top3share	share	61.6	61.6%	the three largest members' share of its dollars	record/committee_seats_main_count.tsv, committee_code SSFR
+SSFR.named	count	0	0	bills of the list named by number that were referred to it	record/referrals.tsv, code ssfr00
+SSFR.named_list	text		(not drawn)	those bills and the kind of referral	record/referrals.tsv, code ssfr00
+SSFR.ai	count	2	2	AI-titled bills referred to it	record/ai_titled_bills.tsv, committees column, Senate Foreign Relations
+SSSB.name	text	Small Business	Small Business	Senate committee: the name as the row prints it	record/gifts_by_committee.tsv, line 14 (committee_as_printed, by the naming rule)
+SSSB.full	text	Committee on Small Business and Entrepreneurship	Committee on Small Business and Entrepreneurship	the name as its chamber's page prints it	record/gifts_by_committee.tsv, line 14
+SSSB.members	count	19	19	members counted	record/gifts_by_committee.tsv, line 14
+SSSB.with	count	11	11	members with any gift	record/gifts_by_committee.tsv, line 14
+SSSB.pct	share	57.9	57.9%	share of its members with any gift	record/gifts_by_committee.tsv, line 14
+SSSB.dollars	amount	659650.00	$659,650	its members' dollars	record/gifts_by_committee.tsv, line 14
+SSSB.dpm	amount	34718.42	$34,718	dollars a member	record/gifts_by_committee.tsv, line 14: dollars over members_counted
+SSSB.mult	multiple	0.98	0.98	dollars a member over its own chamber's dollars a member, rounded half up to two places	record/gifts_by_committee.tsv, line 14 and record/chambers.tsv
+SSSB.wo3	multiple	0.64	0.64	the same with its three largest members left out: dollars less their figures, over members less three, over the chamber's dollars a member	record/committee_seats_main_count.tsv, committee_code SSSB
+SSSB.top3	text	Jon Husted 108500.00; Adam B. Schiff 99500.00; John W. Hickenlooper 91000.00	(not drawn)	its three largest members and their figures (record only; no member is named on the picture)	record/committee_seats_main_count.tsv, committee_code SSSB
+SSSB.top3share	share	45.3	45.3%	the three largest members' share of its dollars	record/committee_seats_main_count.tsv, committee_code SSSB
+SSSB.named	count	0	0	bills of the list named by number that were referred to it	record/referrals.tsv, code sssb00
+SSSB.named_list	text		(not drawn)	those bills and the kind of referral	record/referrals.tsv, code sssb00
+SSSB.ai	count	4	4	AI-titled bills referred to it	record/ai_titled_bills.tsv, committees column, Senate Small Business and Entrepreneurship
+SSFI.name	text	Finance	Finance	Senate committee: the name as the row prints it	record/gifts_by_committee.tsv, line 15 (committee_as_printed, by the naming rule)
+SSFI.full	text	Committee on Finance	Committee on Finance	the name as its chamber's page prints it	record/gifts_by_committee.tsv, line 15
+SSFI.members	count	27	27	members counted	record/gifts_by_committee.tsv, line 15
+SSFI.with	count	16	16	members with any gift	record/gifts_by_committee.tsv, line 15
+SSFI.pct	share	59.3	59.3%	share of its members with any gift	record/gifts_by_committee.tsv, line 15
+SSFI.dollars	amount	607510.00	$607,510	its members' dollars	record/gifts_by_committee.tsv, line 15
+SSFI.dpm	amount	22500.37	$22,500	dollars a member	record/gifts_by_committee.tsv, line 15: dollars over members_counted
+SSFI.mult	multiple	0.64	0.64	dollars a member over its own chamber's dollars a member, rounded half up to two places	record/gifts_by_committee.tsv, line 15 and record/chambers.tsv
+SSFI.wo3	multiple	0.33	0.33	the same with its three largest members left out: dollars less their figures, over members less three, over the chamber's dollars a member	record/committee_seats_main_count.tsv, committee_code SSFI
+SSFI.top3	text	Mark R. Warner 133000.00; John Thune 108000.00; Ben Ray Luján 84500.00	(not drawn)	its three largest members and their figures (record only; no member is named on the picture)	record/committee_seats_main_count.tsv, committee_code SSFI
+SSFI.top3share	share	53.6	53.6%	the three largest members' share of its dollars	record/committee_seats_main_count.tsv, committee_code SSFI
+SSFI.named	count	0	0	bills of the list named by number that were referred to it	record/referrals.tsv, code ssfi00
+SSFI.named_list	text		(not drawn)	those bills and the kind of referral	record/referrals.tsv, code ssfi00
+SSFI.ai	count	5	5	AI-titled bills referred to it	record/ai_titled_bills.tsv, committees column, Senate Finance
+SSVA.name	text	Veterans' Affairs	Veterans' Affairs	Senate committee: the name as the row prints it	record/gifts_by_committee.tsv, line 16 (committee_as_printed, by the naming rule)
+SSVA.full	text	Committee on Veterans' Affairs	Committee on Veterans' Affairs	the name as its chamber's page prints it	record/gifts_by_committee.tsv, line 16
+SSVA.members	count	19	19	members counted	record/gifts_by_committee.tsv, line 16
+SSVA.with	count	14	14	members with any gift	record/gifts_by_committee.tsv, line 16
+SSVA.pct	share	73.7	73.7%	share of its members with any gift	record/gifts_by_committee.tsv, line 16
+SSVA.dollars	amount	572850.00	$572,850	its members' dollars	record/gifts_by_committee.tsv, line 16
+SSVA.dpm	amount	30150.00	$30,150	dollars a member	record/gifts_by_committee.tsv, line 16: dollars over members_counted
+SSVA.mult	multiple	0.85	0.85	dollars a member over its own chamber's dollars a member, rounded half up to two places	record/gifts_by_committee.tsv, line 16 and record/chambers.tsv
+SSVA.wo3	multiple	0.48	0.48	the same with its three largest members left out: dollars less their figures, over members less three, over the chamber's dollars a member	record/committee_seats_main_count.tsv, committee_code SSVA
+SSVA.top3	text	Dan Sullivan 127000.00; Richard Blumenthal 107000.00; Jim Banks 67000.00	(not drawn)	its three largest members and their figures (record only; no member is named on the picture)	record/committee_seats_main_count.tsv, committee_code SSVA
+SSVA.top3share	share	52.5	52.5%	the three largest members' share of its dollars	record/committee_seats_main_count.tsv, committee_code SSVA
+SSVA.named	count	1	1	bills of the list named by number that were referred to it	record/referrals.tsv, code ssva00
+SSVA.named_list	text	S. 1071 (primary referral)	(not drawn)	those bills and the kind of referral	record/referrals.tsv, code ssva00
+SSVA.ai	count	0	0	AI-titled bills referred to it	record/ai_titled_bills.tsv, committees column, Senate Veterans' Affairs
+BA00.name	text	Financial Services	Financial Services	House committee: the name as the row prints it	record/gifts_by_committee.tsv, line 17 (committee_as_printed, by the naming rule)
+BA00.full	text	Committee on Financial Services	Committee on Financial Services	the name as its chamber's page prints it	record/gifts_by_committee.tsv, line 17
+BA00.members	count	54	54	members counted	record/gifts_by_committee.tsv, line 17
+BA00.with	count	19	19	members with any gift	record/gifts_by_committee.tsv, line 17
+BA00.pct	share	35.2	35.2%	share of its members with any gift	record/gifts_by_committee.tsv, line 17
+BA00.dollars	amount	514683.00	$514,683	its members' dollars	record/gifts_by_committee.tsv, line 17
+BA00.dpm	amount	9531.17	$9,531	dollars a member	record/gifts_by_committee.tsv, line 17: dollars over members_counted
+BA00.mult	multiple	1.14	1.14	dollars a member over its own chamber's dollars a member, rounded half up to two places	record/gifts_by_committee.tsv, line 17 and record/chambers.tsv
+BA00.wo3	multiple	0.82	0.82	the same with its three largest members left out: dollars less their figures, over members less three, over the chamber's dollars a member	record/committee_seats_main_count.tsv, committee_code BA00
+BA00.top3	text	Michael Lawler 60357.14; Gregory W. Meeks 53000.00; Tom Emmer 50330.58	(not drawn)	its three largest members and their figures (record only; no member is named on the picture)	record/committee_seats_main_count.tsv, committee_code BA00
+BA00.top3share	share	31.8	31.8%	the three largest members' share of its dollars	record/committee_seats_main_count.tsv, committee_code BA00
+BA00.named	count	1	1	bills of the list named by number that were referred to it	record/referrals.tsv, code hsba00
+BA00.named_list	text	H.R. 7688 (primary referral)	(not drawn)	those bills and the kind of referral	record/referrals.tsv, code hsba00
+BA00.ai	count	7	7	AI-titled bills referred to it	record/ai_titled_bills.tsv, committees column, House Financial Services
+AS00.name	text	Armed Services	Armed Services	House committee: the name as the row prints it	record/gifts_by_committee.tsv, line 18 (committee_as_printed, by the naming rule)
+AS00.full	text	Committee on Armed Services	Committee on Armed Services	the name as its chamber's page prints it	record/gifts_by_committee.tsv, line 18
+AS00.members	count	56	56	members counted	record/gifts_by_committee.tsv, line 18
+AS00.with	count	18	18	members with any gift	record/gifts_by_committee.tsv, line 18
+AS00.pct	share	32.1	32.1%	share of its members with any gift	record/gifts_by_committee.tsv, line 18
+AS00.dollars	amount	507628.67	$507,629	its members' dollars	record/gifts_by_committee.tsv, line 18
+AS00.dpm	amount	9064.80	$9,065	dollars a member	record/gifts_by_committee.tsv, line 18: dollars over members_counted
+AS00.mult	multiple	1.08	1.08	dollars a member over its own chamber's dollars a member, rounded half up to two places	record/gifts_by_committee.tsv, line 18 and record/chambers.tsv
+AS00.wo3	multiple	0.76	0.76	the same with its three largest members left out: dollars less their figures, over members less three, over the chamber's dollars a member	record/committee_seats_main_count.tsv, committee_code AS00
+AS00.top3	text	Adam Smith 65000.00; Ro Khanna 55800.00; Maggie Goodlander 47350.00	(not drawn)	its three largest members and their figures (record only; no member is named on the picture)	record/committee_seats_main_count.tsv, committee_code AS00
+AS00.top3share	share	33.1	33.1%	the three largest members' share of its dollars	record/committee_seats_main_count.tsv, committee_code AS00
+AS00.named	count	1	1	bills of the list named by number that were referred to it	record/referrals.tsv, code hsas00
+AS00.named_list	text	H.R. 8800 (primary referral)	(not drawn)	those bills and the kind of referral	record/referrals.tsv, code hsas00
+AS00.ai	count	9	9	AI-titled bills referred to it	record/ai_titled_bills.tsv, committees column, House Armed Services
+SSAF.name	text	Agriculture	Agriculture	Senate committee: the name as the row prints it	record/gifts_by_committee.tsv, line 19 (committee_as_printed, by the naming rule)
+SSAF.full	text	Committee on Agriculture, Nutrition, and Forestry	Committee on Agriculture, Nutrition, and Forestry	the name as its chamber's page prints it	record/gifts_by_committee.tsv, line 19
+SSAF.members	count	23	23	members counted	record/gifts_by_committee.tsv, line 19
+SSAF.with	count	11	11	members with any gift	record/gifts_by_committee.tsv, line 19
+SSAF.pct	share	47.8	47.8%	share of its members with any gift	record/gifts_by_committee.tsv, line 19
+SSAF.dollars	amount	499570.00	$499,570	its members' dollars	record/gifts_by_committee.tsv, line 19
+SSAF.dpm	amount	21720.43	$21,720	dollars a member	record/gifts_by_committee.tsv, line 19: dollars over members_counted
+SSAF.mult	multiple	0.62	0.62	dollars a member over its own chamber's dollars a member, rounded half up to two places	record/gifts_by_committee.tsv, line 19 and record/chambers.tsv
+SSAF.wo3	multiple	0.29	0.29	the same with its three largest members left out: dollars less their figures, over members less three, over the chamber's dollars a member	record/committee_seats_main_count.tsv, committee_code SSAF
+SSAF.top3	text	John Thune 108000.00; Adam B. Schiff 99500.00; Ben Ray Luján 84500.00	(not drawn)	its three largest members and their figures (record only; no member is named on the picture)	record/committee_seats_main_count.tsv, committee_code SSAF
+SSAF.top3share	share	58.5	58.5%	the three largest members' share of its dollars	record/committee_seats_main_count.tsv, committee_code SSAF
+SSAF.named	count	0	0	bills of the list named by number that were referred to it	record/referrals.tsv, code ssaf00
+SSAF.named_list	text		(not drawn)	those bills and the kind of referral	record/referrals.tsv, code ssaf00
+SSAF.ai	count	1	1	AI-titled bills referred to it	record/ai_titled_bills.tsv, committees column, Senate Agriculture, Nutrition, and Forestry
+SSEG.name	text	Energy	Energy	Senate committee: the name as the row prints it	record/gifts_by_committee.tsv, line 20 (committee_as_printed, by the naming rule)
+SSEG.full	text	Committee on Energy and Natural Resources	Committee on Energy and Natural Resources	the name as its chamber's page prints it	record/gifts_by_committee.tsv, line 20
+SSEG.members	count	20	20	members counted	record/gifts_by_committee.tsv, line 20
+SSEG.with	count	12	12	members with any gift	record/gifts_by_committee.tsv, line 20
+SSEG.pct	share	60.0	60.0%	share of its members with any gift	record/gifts_by_committee.tsv, line 20
+SSEG.dollars	amount	495270.00	$495,270	its members' dollars	record/gifts_by_committee.tsv, line 20
+SSEG.dpm	amount	24763.50	$24,764	dollars a member	record/gifts_by_committee.tsv, line 20: dollars over members_counted
+SSEG.mult	multiple	0.70	0.70	dollars a member over its own chamber's dollars a member, rounded half up to two places	record/gifts_by_committee.tsv, line 20 and record/chambers.tsv
+SSEG.wo3	multiple	0.35	0.35	the same with its three largest members left out: dollars less their figures, over members less three, over the chamber's dollars a member	record/committee_seats_main_count.tsv, committee_code SSEG
+SSEG.top3	text	Tom Cotton 106000.00; John W. Hickenlooper 91000.00; David McCormick 91000.00	(not drawn)	its three largest members and their figures (record only; no member is named on the picture)	record/committee_seats_main_count.tsv, committee_code SSEG
+SSEG.top3share	share	58.2	58.2%	the three largest members' share of its dollars	record/committee_seats_main_count.tsv, committee_code SSEG
+SSEG.named	count	1	1	bills of the list named by number that were referred to it	record/referrals.tsv, code sseg00
+SSEG.named_list	text	S. 5028 (primary referral)	(not drawn)	those bills and the kind of referral	record/referrals.tsv, code sseg00
+SSEG.ai	count	5	5	AI-titled bills referred to it	record/ai_titled_bills.tsv, committees column, Senate Energy and Natural Resources
+JU00.name	text	Judiciary	Judiciary	House committee: the name as the row prints it	record/gifts_by_committee.tsv, line 21 (committee_as_printed, by the naming rule)
+JU00.full	text	Committee on the Judiciary	Committee on the Judiciary	the name as its chamber's page prints it	record/gifts_by_committee.tsv, line 21
+JU00.members	count	44	44	members counted	record/gifts_by_committee.tsv, line 21
+JU00.with	count	19	19	members with any gift	record/gifts_by_committee.tsv, line 21
+JU00.pct	share	43.2	43.2%	share of its members with any gift	record/gifts_by_committee.tsv, line 21
+JU00.dollars	amount	455210.99	$455,211	its members' dollars	record/gifts_by_committee.tsv, line 21
+JU00.dpm	amount	10345.70	$10,346	dollars a member	record/gifts_by_committee.tsv, line 21: dollars over members_counted
+JU00.mult	multiple	1.23	1.23	dollars a member over its own chamber's dollars a member, rounded half up to two places	record/gifts_by_committee.tsv, line 21 and record/chambers.tsv
+JU00.wo3	multiple	0.83	0.83	the same with its three largest members left out: dollars less their figures, over members less three, over the chamber's dollars a member	record/committee_seats_main_count.tsv, committee_code JU00
+JU00.top3	text	Ted Lieu 84000.00; Laurel M. Lee 47000.00; Ben Cline 37500.00	(not drawn)	its three largest members and their figures (record only; no member is named on the picture)	record/committee_seats_main_count.tsv, committee_code JU00
+JU00.top3share	share	37.0	37.0%	the three largest members' share of its dollars	record/committee_seats_main_count.tsv, committee_code JU00
+JU00.named	count	1	1	bills of the list named by number that were referred to it	record/referrals.tsv, code hsju00
+JU00.named_list	text	H.R. 7757 (referred in addition)	(not drawn)	those bills and the kind of referral	record/referrals.tsv, code hsju00
+JU00.ai	count	21	21	AI-titled bills referred to it	record/ai_titled_bills.tsv, committees column, House Judiciary
+PW00.name	text	Transportation	Transportation	House committee: the name as the row prints it	record/gifts_by_committee.tsv, line 22 (committee_as_printed, by the naming rule)
+PW00.full	text	Committee on Transportation and Infrastructure	Committee on Transportation and Infrastructure	the name as its chamber's page prints it	record/gifts_by_committee.tsv, line 22
+PW00.members	count	65	65	members counted	record/gifts_by_committee.tsv, line 22
+PW00.with	count	21	21	members with any gift	record/gifts_by_committee.tsv, line 22
+PW00.pct	share	32.3	32.3%	share of its members with any gift	record/gifts_by_committee.tsv, line 22
+PW00.dollars	amount	439934.93	$439,935	its members' dollars	record/gifts_by_committee.tsv, line 22
+PW00.dpm	amount	6768.23	$6,768	dollars a member	record/gifts_by_committee.tsv, line 22: dollars over members_counted
+PW00.mult	multiple	0.81	0.81	dollars a member over its own chamber's dollars a member, rounded half up to two places	record/gifts_by_committee.tsv, line 22 and record/chambers.tsv
+PW00.wo3	multiple	0.50	0.50	the same with its three largest members left out: dollars less their figures, over members less three, over the chamber's dollars a member	record/committee_seats_main_count.tsv, committee_code PW00
+PW00.top3	text	Chris Pappas 70650.00; Brian J. Mast 57000.00; Tom Barrett 50000.00	(not drawn)	its three largest members and their figures (record only; no member is named on the picture)	record/committee_seats_main_count.tsv, committee_code PW00
+PW00.top3share	share	40.4	40.4%	the three largest members' share of its dollars	record/committee_seats_main_count.tsv, committee_code PW00
+PW00.named	count	0	0	bills of the list named by number that were referred to it	record/referrals.tsv, code hspw00
+PW00.named_list	text		(not drawn)	those bills and the kind of referral	record/referrals.tsv, code hspw00
+PW00.ai	count	2	2	AI-titled bills referred to it	record/ai_titled_bills.tsv, committees column, House Transportation and Infrastructure
+SPAG.name	text	Aging	Aging	Senate committee: the name as the row prints it	record/gifts_by_committee.tsv, line 23 (committee_as_printed, by the naming rule)
+SPAG.full	text	Special Committee on Aging	Special Committee on Aging	the name as its chamber's page prints it	record/gifts_by_committee.tsv, line 23
+SPAG.members	count	13	13	members counted	record/gifts_by_committee.tsv, line 23
+SPAG.with	count	8	8	members with any gift	record/gifts_by_committee.tsv, line 23
+SPAG.pct	share	61.5	61.5%	share of its members with any gift	record/gifts_by_committee.tsv, line 23
+SPAG.dollars	amount	439180.00	$439,180	its members' dollars	record/gifts_by_committee.tsv, line 23
+SPAG.dpm	amount	33783.08	$33,783	dollars a member	record/gifts_by_committee.tsv, line 23: dollars over members_counted
+SPAG.mult	multiple	0.96	0.96	dollars a member over its own chamber's dollars a member, rounded half up to two places	record/gifts_by_committee.tsv, line 23 and record/chambers.tsv
+SPAG.wo3	multiple	0.32	0.32	the same with its three largest members left out: dollars less their figures, over members less three, over the chamber's dollars a member	record/committee_seats_main_count.tsv, committee_code SPAG
+SPAG.top3	text	Ashley Moody 125000.00; Jon Husted 108500.00; David McCormick 91000.00	(not drawn)	its three largest members and their figures (record only; no member is named on the picture)	record/committee_seats_main_count.tsv, committee_code SPAG
+SPAG.top3share	share	73.9	73.9%	the three largest members' share of its dollars	record/committee_seats_main_count.tsv, committee_code SPAG
+SPAG.named	count	0	0	bills of the list named by number that were referred to it	record/referrals.tsv, code spag00
+SPAG.named_list	text		(not drawn)	those bills and the kind of referral	record/referrals.tsv, code spag00
+SPAG.ai	count	0	0	AI-titled bills referred to it	record/ai_titled_bills.tsv, committees column, Senate Aging
+FA00.name	text	Foreign Affairs	Foreign Affairs	House committee: the name as the row prints it	record/gifts_by_committee.tsv, line 24 (committee_as_printed, by the naming rule)
+FA00.full	text	Committee on Foreign Affairs	Committee on Foreign Affairs	the name as its chamber's page prints it	record/gifts_by_committee.tsv, line 24
+FA00.members	count	51	51	members counted	record/gifts_by_committee.tsv, line 24
+FA00.with	count	17	17	members with any gift	record/gifts_by_committee.tsv, line 24
+FA00.pct	share	33.3	33.3%	share of its members with any gift	record/gifts_by_committee.tsv, line 24
+FA00.dollars	amount	404500.00	$404,500	its members' dollars	record/gifts_by_committee.tsv, line 24
+FA00.dpm	amount	7931.37	$7,931	dollars a member	record/gifts_by_committee.tsv, line 24: dollars over members_counted
+FA00.mult	multiple	0.95	0.95	dollars a member over its own chamber's dollars a member, rounded half up to two places	record/gifts_by_committee.tsv, line 24 and record/chambers.tsv
+FA00.wo3	multiple	0.50	0.50	the same with its three largest members left out: dollars less their figures, over members less three, over the chamber's dollars a member	record/committee_seats_main_count.tsv, committee_code FA00
+FA00.top3	text	Ted Lieu 84000.00; Michael Lawler 60357.14; Brian J. Mast 57000.00	(not drawn)	its three largest members and their figures (record only; no member is named on the picture)	record/committee_seats_main_count.tsv, committee_code FA00
+FA00.top3share	share	49.8	49.8%	the three largest members' share of its dollars	record/committee_seats_main_count.tsv, committee_code FA00
+FA00.named	count	4	4	bills of the list named by number that were referred to it	record/referrals.tsv, code hsfa00
+FA00.named_list	text	H.R. 3447 (primary referral); H.R. 5885 (primary referral); H.R. 6875 (primary referral); H.R. 8170 (primary referral)	(not drawn)	those bills and the kind of referral	record/referrals.tsv, code hsfa00
+FA00.ai	count	16	16	AI-titled bills referred to it	record/ai_titled_bills.tsv, committees column, House Foreign Affairs
+SLIA.name	text	Indian Affairs	Indian Affairs	Senate committee: the name as the row prints it	record/gifts_by_committee.tsv, line 25 (committee_as_printed, by the naming rule)
+SLIA.full	text	Committee on Indian Affairs	Committee on Indian Affairs	the name as its chamber's page prints it	record/gifts_by_committee.tsv, line 25
+SLIA.members	count	11	11	members counted	record/gifts_by_committee.tsv, line 25
+SLIA.with	count	6	6	members with any gift	record/gifts_by_committee.tsv, line 25
+SLIA.pct	share	54.5	54.5%	share of its members with any gift	record/gifts_by_committee.tsv, line 25
+SLIA.dollars	amount	398600.00	$398,600	its members' dollars	record/gifts_by_committee.tsv, line 25
+SLIA.dpm	amount	36236.36	$36,236	dollars a member	record/gifts_by_committee.tsv, line 25: dollars over members_counted
+SLIA.mult	multiple	1.03	1.03	dollars a member over its own chamber's dollars a member, rounded half up to two places	record/gifts_by_committee.tsv, line 25 and record/chambers.tsv
+SLIA.wo3	multiple	0.32	0.32	the same with its three largest members left out: dollars less their figures, over members less three, over the chamber's dollars a member	record/committee_seats_main_count.tsv, committee_code SLIA
+SLIA.top3	text	Mike Rounds 161600.00; Ben Ray Luján 84500.00; Brian Schatz 62500.00	(not drawn)	its three largest members and their figures (record only; no member is named on the picture)	record/committee_seats_main_count.tsv, committee_code SLIA
+SLIA.top3share	share	77.4	77.4%	the three largest members' share of its dollars	record/committee_seats_main_count.tsv, committee_code SLIA
+SLIA.named	count	0	0	bills of the list named by number that were referred to it	record/referrals.tsv, code slia00
+SLIA.named_list	text		(not drawn)	those bills and the kind of referral	record/referrals.tsv, code slia00
+SLIA.ai	count	0	0	AI-titled bills referred to it	record/ai_titled_bills.tsv, committees column, Senate Indian Affairs
+AP00.name	text	Appropriations	Appropriations	House committee: the name as the row prints it	record/gifts_by_committee.tsv, line 26 (committee_as_printed, by the naming rule)
+AP00.full	text	Committee on Appropriations	Committee on Appropriations	the name as its chamber's page prints it	record/gifts_by_committee.tsv, line 26
+AP00.members	count	63	63	members counted	record/gifts_by_committee.tsv, line 26
+AP00.with	count	20	20	members with any gift	record/gifts_by_committee.tsv, line 26
+AP00.pct	share	31.7	31.7%	share of its members with any gift	record/gifts_by_committee.tsv, line 26
+AP00.dollars	amount	392910.00	$392,910	its members' dollars	record/gifts_by_committee.tsv, line 26
+AP00.dpm	amount	6236.67	$6,237	dollars a member	record/gifts_by_committee.tsv, line 26: dollars over members_counted
+AP00.mult	multiple	0.74	0.74	dollars a member over its own chamber's dollars a member, rounded half up to two places	record/gifts_by_committee.tsv, line 26 and record/chambers.tsv
+AP00.wo3	multiple	0.55	0.55	the same with its three largest members left out: dollars less their figures, over members less three, over the chamber's dollars a member	record/committee_seats_main_count.tsv, committee_code AP00
+AP00.top3	text	Henry Cuellar 41000.00; Ben Cline 37500.00; Julia Letlow 36000.00	(not drawn)	its three largest members and their figures (record only; no member is named on the picture)	record/committee_seats_main_count.tsv, committee_code AP00
+AP00.top3share	share	29.1	29.1%	the three largest members' share of its dollars	record/committee_seats_main_count.tsv, committee_code AP00
+AP00.named	count	0	0	bills of the list named by number that were referred to it	record/referrals.tsv, code hsap00
+AP00.named_list	text		(not drawn)	those bills and the kind of referral	record/referrals.tsv, code hsap00
+AP00.ai	count	0	0	AI-titled bills referred to it	record/ai_titled_bills.tsv, committees column, House Appropriations
+SY00.name	text	Science	Science	House committee: the name as the row prints it	record/gifts_by_committee.tsv, line 27 (committee_as_printed, by the naming rule)
+SY00.full	text	Committee on Science, Space, and Technology	Committee on Science, Space, and Technology	the name as its chamber's page prints it	record/gifts_by_committee.tsv, line 27
+SY00.members	count	40	40	members counted	record/gifts_by_committee.tsv, line 27
+SY00.with	count	17	17	members with any gift	record/gifts_by_committee.tsv, line 27
+SY00.pct	share	42.5	42.5%	share of its members with any gift	record/gifts_by_committee.tsv, line 27
+SY00.dollars	amount	382557.18	$382,557	its members' dollars	record/gifts_by_committee.tsv, line 27
+SY00.dpm	amount	9563.93	$9,564	dollars a member	record/gifts_by_committee.tsv, line 27: dollars over members_counted
+SY00.mult	multiple	1.14	1.14	dollars a member over its own chamber's dollars a member, rounded half up to two places	record/gifts_by_committee.tsv, line 27 and record/chambers.tsv
+SY00.wo3	multiple	0.67	0.67	the same with its three largest members left out: dollars less their figures, over members less three, over the chamber's dollars a member	record/committee_seats_main_count.tsv, committee_code SY00
+SY00.top3	text	Jay Obernolte 102257.18; Bill Foster 36500.00; Deborah K. Ross 35000.00	(not drawn)	its three largest members and their figures (record only; no member is named on the picture)	record/committee_seats_main_count.tsv, committee_code SY00
+SY00.top3share	share	45.4	45.4%	the three largest members' share of its dollars	record/committee_seats_main_count.tsv, committee_code SY00
+SY00.named	count	1	1	bills of the list named by number that were referred to it	record/referrals.tsv, code hssy00
+SY00.named_list	text	H.R. 9925 (referred in addition)	(not drawn)	those bills and the kind of referral	record/referrals.tsv, code hssy00
+SY00.ai	count	45	45	AI-titled bills referred to it	record/ai_titled_bills.tsv, committees column, House Science, Space, and Technology
+ZS00.name	text	Strategic Competition	Strategic Competition	House committee: the name as the row prints it	record/gifts_by_committee.tsv, line 28 (committee_as_printed, by the naming rule)
+ZS00.full	text	Select Committee on the Strategic Competition Between the United States and the Chinese Communist Party	Select Committee on the Strategic Competition Between the United States and the Chinese Communist Party	the name as its chamber's page prints it	record/gifts_by_committee.tsv, line 28
+ZS00.members	count	24	24	members counted	record/gifts_by_committee.tsv, line 28
+ZS00.with	count	13	13	members with any gift	record/gifts_by_committee.tsv, line 28
+ZS00.pct	share	54.2	54.2%	share of its members with any gift	record/gifts_by_committee.tsv, line 28
+ZS00.dollars	amount	329956.93	$329,957	its members' dollars	record/gifts_by_committee.tsv, line 28
+ZS00.dpm	amount	13748.21	$13,748	dollars a member	record/gifts_by_committee.tsv, line 28: dollars over members_counted
+ZS00.mult	multiple	1.64	1.64	dollars a member over its own chamber's dollars a member, rounded half up to two places	record/gifts_by_committee.tsv, line 28 and record/chambers.tsv
+ZS00.wo3	multiple	0.96	0.96	the same with its three largest members left out: dollars less their figures, over members less three, over the chamber's dollars a member	record/committee_seats_main_count.tsv, committee_code ZS00
+ZS00.top3	text	Nathaniel Moran 60500.00; Ro Khanna 55800.00; Jill N. Tokuda 44500.00	(not drawn)	its three largest members and their figures (record only; no member is named on the picture)	record/committee_seats_main_count.tsv, committee_code ZS00
+ZS00.top3share	share	48.7	48.7%	the three largest members' share of its dollars	record/committee_seats_main_count.tsv, committee_code ZS00
+ZS00.named	count	0	0	bills of the list named by number that were referred to it	record/referrals.tsv, code hlzs00
+ZS00.named_list	text		(not drawn)	those bills and the kind of referral	record/referrals.tsv, code hlzs00
+ZS00.ai	count	0	0	AI-titled bills referred to it	record/ai_titled_bills.tsv, committees column, House the Strategic Competition Between the United States and the Chinese Communist Party
+SSGA.name	text	Homeland Security	Homeland Security	Senate committee: the name as the row prints it	record/gifts_by_committee.tsv, line 29 (committee_as_printed, by the naming rule)
+SSGA.full	text	Committee on Homeland Security and Governmental Affairs	Committee on Homeland Security and Governmental Affairs	the name as its chamber's page prints it	record/gifts_by_committee.tsv, line 29
+SSGA.members	count	15	15	members counted	record/gifts_by_committee.tsv, line 29
+SSGA.with	count	8	8	members with any gift	record/gifts_by_committee.tsv, line 29
+SSGA.pct	share	53.3	53.3%	share of its members with any gift	record/gifts_by_committee.tsv, line 29
+SSGA.dollars	amount	312340.00	$312,340	its members' dollars	record/gifts_by_committee.tsv, line 29
+SSGA.dpm	amount	20822.67	$20,823	dollars a member	record/gifts_by_committee.tsv, line 29: dollars over members_counted
+SSGA.mult	multiple	0.59	0.59	dollars a member over its own chamber's dollars a member, rounded half up to two places	record/gifts_by_committee.tsv, line 29 and record/chambers.tsv
+SSGA.wo3	multiple	0.04	0.04	the same with its three largest members left out: dollars less their figures, over members less three, over the chamber's dollars a member	record/committee_seats_main_count.tsv, committee_code SSGA
+SSGA.top3	text	Ashley Moody 125000.00; Richard Blumenthal 107000.00; Margaret Wood Hassan 64500.00	(not drawn)	its three largest members and their figures (record only; no member is named on the picture)	record/committee_seats_main_count.tsv, committee_code SSGA
+SSGA.top3share	share	94.9	94.9%	the three largest members' share of its dollars	record/committee_seats_main_count.tsv, committee_code SSGA
+SSGA.named	count	1	1	bills of the list named by number that were referred to it	record/referrals.tsv, code ssga00
+SSGA.named_list	text	S. 4728 (primary referral)	(not drawn)	those bills and the kind of referral	record/referrals.tsv, code ssga00
+SSGA.ai	count	7	7	AI-titled bills referred to it	record/ai_titled_bills.tsv, committees column, Senate Homeland Security and Governmental Affairs
+AG00.name	text	Agriculture	Agriculture	House committee: the name as the row prints it	record/gifts_by_committee.tsv, line 30 (committee_as_printed, by the naming rule)
+AG00.full	text	Committee on Agriculture	Committee on Agriculture	the name as its chamber's page prints it	record/gifts_by_committee.tsv, line 30
+AG00.members	count	53	53	members counted	record/gifts_by_committee.tsv, line 30
+AG00.with	count	15	15	members with any gift	record/gifts_by_committee.tsv, line 30
+AG00.pct	share	28.3	28.3%	share of its members with any gift	record/gifts_by_committee.tsv, line 30
+AG00.dollars	amount	285736.12	$285,736	its members' dollars	record/gifts_by_committee.tsv, line 30
+AG00.dpm	amount	5391.25	$5,391	dollars a member	record/gifts_by_committee.tsv, line 30: dollars over members_counted
+AG00.mult	multiple	0.64	0.64	dollars a member over its own chamber's dollars a member, rounded half up to two places	record/gifts_by_committee.tsv, line 30 and record/chambers.tsv
+AG00.wo3	multiple	0.38	0.38	the same with its three largest members left out: dollars less their figures, over members less three, over the chamber's dollars a member	record/committee_seats_main_count.tsv, committee_code AG00
+AG00.top3	text	Eric A. "Rick" Crawford 45500.00; Jill N. Tokuda 44500.00; Barry Moore 35000.00	(not drawn)	its three largest members and their figures (record only; no member is named on the picture)	record/committee_seats_main_count.tsv, committee_code AG00
+AG00.top3share	share	43.7	43.7%	the three largest members' share of its dollars	record/committee_seats_main_count.tsv, committee_code AG00
+AG00.named	count	0	0	bills of the list named by number that were referred to it	record/referrals.tsv, code hsag00
+AG00.named_list	text		(not drawn)	those bills and the kind of referral	record/referrals.tsv, code hsag00
+AG00.ai	count	2	2	AI-titled bills referred to it	record/ai_titled_bills.tsv, committees column, House Agriculture
+IG00.name	text	Intelligence	Intelligence	House committee: the name as the row prints it	record/gifts_by_committee.tsv, line 31 (committee_as_printed, by the naming rule)
+IG00.full	text	Permanent Select Committee on Intelligence	Permanent Select Committee on Intelligence	the name as its chamber's page prints it	record/gifts_by_committee.tsv, line 31
+IG00.members	count	25	25	members counted	record/gifts_by_committee.tsv, line 31
+IG00.with	count	12	12	members with any gift	record/gifts_by_committee.tsv, line 31
+IG00.pct	share	48.0	48.0%	share of its members with any gift	record/gifts_by_committee.tsv, line 31
+IG00.dollars	amount	261892.14	$261,892	its members' dollars	record/gifts_by_committee.tsv, line 31
+IG00.dpm	amount	10475.69	$10,476	dollars a member	record/gifts_by_committee.tsv, line 31: dollars over members_counted
+IG00.mult	multiple	1.25	1.25	dollars a member over its own chamber's dollars a member, rounded half up to two places	record/gifts_by_committee.tsv, line 31 and record/chambers.tsv
+IG00.wo3	multiple	0.77	0.77	the same with its three largest members left out: dollars less their figures, over members less three, over the chamber's dollars a member	record/committee_seats_main_count.tsv, committee_code IG00
+IG00.top3	text	Eric A. "Rick" Crawford 45500.00; Ben Cline 37500.00; Raja Krishnamoorthi 37035.00	(not drawn)	its three largest members and their figures (record only; no member is named on the picture)	record/committee_seats_main_count.tsv, committee_code IG00
+IG00.top3share	share	45.8	45.8%	the three largest members' share of its dollars	record/committee_seats_main_count.tsv, committee_code IG00
+IG00.named	count	0	0	bills of the list named by number that were referred to it	record/referrals.tsv, code hlig00
+IG00.named_list	text		(not drawn)	those bills and the kind of referral	record/referrals.tsv, code hlig00
+IG00.ai	count	5	5	AI-titled bills referred to it	record/ai_titled_bills.tsv, committees column, House Intelligence
+BU00.name	text	Budget	Budget	House committee: the name as the row prints it	record/gifts_by_committee.tsv, line 32 (committee_as_printed, by the naming rule)
+BU00.full	text	Committee on the Budget	Committee on the Budget	the name as its chamber's page prints it	record/gifts_by_committee.tsv, line 32
+BU00.members	count	36	36	members counted	record/gifts_by_committee.tsv, line 32
+BU00.with	count	11	11	members with any gift	record/gifts_by_committee.tsv, line 32
+BU00.pct	share	30.6	30.6%	share of its members with any gift	record/gifts_by_committee.tsv, line 32
+BU00.dollars	amount	250707.18	$250,707	its members' dollars	record/gifts_by_committee.tsv, line 32
+BU00.dpm	amount	6964.09	$6,964	dollars a member	record/gifts_by_committee.tsv, line 32: dollars over members_counted
+BU00.mult	multiple	0.83	0.83	dollars a member over its own chamber's dollars a member, rounded half up to two places	record/gifts_by_committee.tsv, line 32 and record/chambers.tsv
+BU00.wo3	multiple	0.29	0.29	the same with its three largest members left out: dollars less their figures, over members less three, over the chamber's dollars a member	record/committee_seats_main_count.tsv, committee_code BU00
+BU00.top3	text	Jay Obernolte 102257.18; Ben Cline 37500.00; Gabe Amo 29500.00	(not drawn)	its three largest members and their figures (record only; no member is named on the picture)	record/committee_seats_main_count.tsv, committee_code BU00
+BU00.top3share	share	67.5	67.5%	the three largest members' share of its dollars	record/committee_seats_main_count.tsv, committee_code BU00
+BU00.named	count	1	1	bills of the list named by number that were referred to it	record/referrals.tsv, code hsbu00
+BU00.named_list	text	H.R. 1 (original measure (the committee reported it))	(not drawn)	those bills and the kind of referral	record/referrals.tsv, code hsbu00
+BU00.ai	count	0	0	AI-titled bills referred to it	record/ai_titled_bills.tsv, committees column, House Budget
+WM00.name	text	Ways and Means	Ways and Means	House committee: the name as the row prints it	record/gifts_by_committee.tsv, line 33 (committee_as_printed, by the naming rule)
+WM00.full	text	Committee on Ways and Means	Committee on Ways and Means	the name as its chamber's page prints it	record/gifts_by_committee.tsv, line 33
+WM00.members	count	42	42	members counted	record/gifts_by_committee.tsv, line 33
+WM00.with	count	10	10	members with any gift	record/gifts_by_committee.tsv, line 33
+WM00.pct	share	23.8	23.8%	share of its members with any gift	record/gifts_by_committee.tsv, line 33
+WM00.dollars	amount	234300.00	$234,300	its members' dollars	record/gifts_by_committee.tsv, line 33
+WM00.dpm	amount	5578.57	$5,579	dollars a member	record/gifts_by_committee.tsv, line 33: dollars over members_counted
+WM00.mult	multiple	0.66	0.66	dollars a member over its own chamber's dollars a member, rounded half up to two places	record/gifts_by_committee.tsv, line 33 and record/chambers.tsv
+WM00.wo3	multiple	0.30	0.30	the same with its three largest members left out: dollars less their figures, over members less three, over the chamber's dollars a member	record/committee_seats_main_count.tsv, committee_code WM00
+WM00.top3	text	Nathaniel Moran 60500.00; Donald S. Beyer, Jr. 40000.00; Steven Horsford 34000.00	(not drawn)	its three largest members and their figures (record only; no member is named on the picture)	record/committee_seats_main_count.tsv, committee_code WM00
+WM00.top3share	share	57.4	57.4%	the three largest members' share of its dollars	record/committee_seats_main_count.tsv, committee_code WM00
+WM00.named	count	0	0	bills of the list named by number that were referred to it	record/referrals.tsv, code hswm00
+WM00.named_list	text		(not drawn)	those bills and the kind of referral	record/referrals.tsv, code hswm00
+WM00.ai	count	11	11	AI-titled bills referred to it	record/ai_titled_bills.tsv, committees column, House Ways and Means
+II00.name	text	Natural Resources	Natural Resources	House committee: the name as the row prints it	record/gifts_by_committee.tsv, line 34 (committee_as_printed, by the naming rule)
+II00.full	text	Committee on Natural Resources	Committee on Natural Resources	the name as its chamber's page prints it	record/gifts_by_committee.tsv, line 34
+II00.members	count	43	43	members counted	record/gifts_by_committee.tsv, line 34
+II00.with	count	10	10	members with any gift	record/gifts_by_committee.tsv, line 34
+II00.pct	share	23.3	23.3%	share of its members with any gift	record/gifts_by_committee.tsv, line 34
+II00.dollars	amount	223137.00	$223,137	its members' dollars	record/gifts_by_committee.tsv, line 34
+II00.dpm	amount	5189.23	$5,189	dollars a member	record/gifts_by_committee.tsv, line 34: dollars over members_counted
+II00.mult	multiple	0.62	0.62	dollars a member over its own chamber's dollars a member, rounded half up to two places	record/gifts_by_committee.tsv, line 34 and record/chambers.tsv
+II00.wo3	multiple	0.33	0.33	the same with its three largest members left out: dollars less their figures, over members less three, over the chamber's dollars a member	record/committee_seats_main_count.tsv, committee_code II00
+II00.top3	text	Robert J. Wittman 39287.00; Darren Soto 38500.00; Celeste Maloy 35000.00	(not drawn)	its three largest members and their figures (record only; no member is named on the picture)	record/committee_seats_main_count.tsv, committee_code II00
+II00.top3share	share	50.5	50.5%	the three largest members' share of its dollars	record/committee_seats_main_count.tsv, committee_code II00
+II00.named	count	1	1	bills of the list named by number that were referred to it	record/referrals.tsv, code hsii00
+II00.named_list	text	H.R. 4776 (primary referral)	(not drawn)	those bills and the kind of referral	record/referrals.tsv, code hsii00
+II00.ai	count	1	1	AI-titled bills referred to it	record/ai_titled_bills.tsv, committees column, House Natural Resources
+SLET.name	text	Ethics	Ethics	Senate committee: the name as the row prints it	record/gifts_by_committee.tsv, line 35 (committee_as_printed, by the naming rule)
+SLET.full	text	Select Committee on Ethics	Select Committee on Ethics	the name as its chamber's page prints it	record/gifts_by_committee.tsv, line 35
+SLET.members	count	6	6	members counted	record/gifts_by_committee.tsv, line 35
+SLET.with	count	5	5	members with any gift	record/gifts_by_committee.tsv, line 35
+SLET.pct	share	83.3	83.3%	share of its members with any gift	record/gifts_by_committee.tsv, line 35
+SLET.dollars	amount	221500.00	$221,500	its members' dollars	record/gifts_by_committee.tsv, line 35
+SLET.dpm	amount	36916.67	$36,917	dollars a member	record/gifts_by_committee.tsv, line 35: dollars over members_counted
+SLET.mult	multiple	1.05	1.05	dollars a member over its own chamber's dollars a member, rounded half up to two places	record/gifts_by_committee.tsv, line 35 and record/chambers.tsv
+SLET.wo3	multiple	0.34	0.34	the same with its three largest members left out: dollars less their figures, over members less three, over the chamber's dollars a member	record/committee_seats_main_count.tsv, committee_code SLET
+SLET.top3	text	James E. Risch 63000.00; Brian Schatz 62500.00; Deb Fischer 60000.00	(not drawn)	its three largest members and their figures (record only; no member is named on the picture)	record/committee_seats_main_count.tsv, committee_code SLET
+SLET.top3share	share	83.7	83.7%	the three largest members' share of its dollars	record/committee_seats_main_count.tsv, committee_code SLET
+SLET.named	count	0	0	bills of the list named by number that were referred to it	record/referrals.tsv, code slet00
+SLET.named_list	text		(not drawn)	those bills and the kind of referral	record/referrals.tsv, code slet00
+SLET.ai	count	0	0	AI-titled bills referred to it	record/ai_titled_bills.tsv, committees column, Senate Ethics
+GO00.name	text	Oversight	Oversight	House committee: the name as the row prints it	record/gifts_by_committee.tsv, line 36 (committee_as_printed, by the naming rule)
+GO00.full	text	Committee on Oversight and Government Reform	Committee on Oversight and Government Reform	the name as its chamber's page prints it	record/gifts_by_committee.tsv, line 36
+GO00.members	count	46	46	members counted	record/gifts_by_committee.tsv, line 36
+GO00.with	count	14	14	members with any gift	record/gifts_by_committee.tsv, line 36
+GO00.pct	share	30.4	30.4%	share of its members with any gift	record/gifts_by_committee.tsv, line 36
+GO00.dollars	amount	202749.28	$202,749	its members' dollars	record/gifts_by_committee.tsv, line 36
+GO00.dpm	amount	4407.59	$4,408	dollars a member	record/gifts_by_committee.tsv, line 36: dollars over members_counted
+GO00.mult	multiple	0.53	0.53	dollars a member over its own chamber's dollars a member, rounded half up to two places	record/gifts_by_committee.tsv, line 36 and record/chambers.tsv
+GO00.wo3	multiple	0.22	0.22	the same with its three largest members left out: dollars less their figures, over members less three, over the chamber's dollars a member	record/committee_seats_main_count.tsv, committee_code GO00
+GO00.top3	text	Ro Khanna 55800.00; Raja Krishnamoorthi 37035.00; Greg Casar 31500.00	(not drawn)	its three largest members and their figures (record only; no member is named on the picture)	record/committee_seats_main_count.tsv, committee_code GO00
+GO00.top3share	share	61.3	61.3%	the three largest members' share of its dollars	record/committee_seats_main_count.tsv, committee_code GO00
+GO00.named	count	0	0	bills of the list named by number that were referred to it	record/referrals.tsv, code hsgo00
+GO00.named_list	text		(not drawn)	those bills and the kind of referral	record/referrals.tsv, code hsgo00
+GO00.ai	count	18	18	AI-titled bills referred to it	record/ai_titled_bills.tsv, committees column, House Oversight and Government Reform
+VR00.name	text	Veterans' Affairs	Veterans' Affairs	House committee: the name as the row prints it	record/gifts_by_committee.tsv, line 37 (committee_as_printed, by the naming rule)
+VR00.full	text	Committee on Veterans' Affairs	Committee on Veterans' Affairs	the name as its chamber's page prints it	record/gifts_by_committee.tsv, line 37
+VR00.members	count	23	23	members counted	record/gifts_by_committee.tsv, line 37
+VR00.with	count	6	6	members with any gift	record/gifts_by_committee.tsv, line 37
+VR00.pct	share	26.1	26.1%	share of its members with any gift	record/gifts_by_committee.tsv, line 37
+VR00.dollars	amount	183500.00	$183,500	its members' dollars	record/gifts_by_committee.tsv, line 37
+VR00.dpm	amount	7978.26	$7,978	dollars a member	record/gifts_by_committee.tsv, line 37: dollars over members_counted
+VR00.mult	multiple	0.95	0.95	dollars a member over its own chamber's dollars a member, rounded half up to two places	record/gifts_by_committee.tsv, line 37 and record/chambers.tsv
+VR00.wo3	multiple	0.09	0.09	the same with its three largest members left out: dollars less their figures, over members less three, over the chamber's dollars a member	record/committee_seats_main_count.tsv, committee_code VR00
+VR00.top3	text	Chris Pappas 70650.00; Tom Barrett 50000.00; Maggie Goodlander 47350.00	(not drawn)	its three largest members and their figures (record only; no member is named on the picture)	record/committee_seats_main_count.tsv, committee_code VR00
+VR00.top3share	share	91.6	91.6%	the three largest members' share of its dollars	record/committee_seats_main_count.tsv, committee_code VR00
+VR00.named	count	0	0	bills of the list named by number that were referred to it	record/referrals.tsv, code hsvr00
+VR00.named_list	text		(not drawn)	those bills and the kind of referral	record/referrals.tsv, code hsvr00
+VR00.ai	count	4	4	AI-titled bills referred to it	record/ai_titled_bills.tsv, committees column, House Veterans' Affairs
+SO00.name	text	Ethics	Ethics	House committee: the name as the row prints it	record/gifts_by_committee.tsv, line 38 (committee_as_printed, by the naming rule)
+SO00.full	text	Committee on Ethics	Committee on Ethics	the name as its chamber's page prints it	record/gifts_by_committee.tsv, line 38
+SO00.members	count	10	10	members counted	record/gifts_by_committee.tsv, line 38
+SO00.with	count	5	5	members with any gift	record/gifts_by_committee.tsv, line 38
+SO00.pct	share	50.0	50.0%	share of its members with any gift	record/gifts_by_committee.tsv, line 38
+SO00.dollars	amount	175000.00	$175,000	its members' dollars	record/gifts_by_committee.tsv, line 38
+SO00.dpm	amount	17500.00	$17,500	dollars a member	record/gifts_by_committee.tsv, line 38: dollars over members_counted
+SO00.mult	multiple	2.09	2.09	dollars a member over its own chamber's dollars a member, rounded half up to two places	record/gifts_by_committee.tsv, line 38 and record/chambers.tsv
+SO00.wo3	multiple	0.55	0.55	the same with its three largest members left out: dollars less their figures, over members less three, over the chamber's dollars a member	record/committee_seats_main_count.tsv, committee_code SO00
+SO00.top3	text	Nathaniel Moran 60500.00; Andrew R. Garbarino 47000.00; Deborah K. Ross 35000.00	(not drawn)	its three largest members and their figures (record only; no member is named on the picture)	record/committee_seats_main_count.tsv, committee_code SO00
+SO00.top3share	share	81.4	81.4%	the three largest members' share of its dollars	record/committee_seats_main_count.tsv, committee_code SO00
+SO00.named	count	0	0	bills of the list named by number that were referred to it	record/referrals.tsv, code hsso00
+SO00.named_list	text		(not drawn)	those bills and the kind of referral	record/referrals.tsv, code hsso00
+SO00.ai	count	0	0	AI-titled bills referred to it	record/ai_titled_bills.tsv, committees column, House Ethics
+HM00.name	text	Homeland Security	Homeland Security	House committee: the name as the row prints it	record/gifts_by_committee.tsv, line 39 (committee_as_printed, by the naming rule)
+HM00.full	text	Committee on Homeland Security	Committee on Homeland Security	the name as its chamber's page prints it	record/gifts_by_committee.tsv, line 39
+HM00.members	count	31	31	members counted	record/gifts_by_committee.tsv, line 39
+HM00.with	count	12	12	members with any gift	record/gifts_by_committee.tsv, line 39
+HM00.pct	share	38.7	38.7%	share of its members with any gift	record/gifts_by_committee.tsv, line 39
+HM00.dollars	amount	169112.14	$169,112	its members' dollars	record/gifts_by_committee.tsv, line 39
+HM00.dpm	amount	5455.23	$5,455	dollars a member	record/gifts_by_committee.tsv, line 39: dollars over members_counted
+HM00.mult	multiple	0.65	0.65	dollars a member over its own chamber's dollars a member, rounded half up to two places	record/gifts_by_committee.tsv, line 39 and record/chambers.tsv
+HM00.wo3	multiple	0.22	0.22	the same with its three largest members left out: dollars less their figures, over members less three, over the chamber's dollars a member	record/committee_seats_main_count.tsv, committee_code HM00
+HM00.top3	text	Andrew R. Garbarino 47000.00; Troy A. Carter 44500.00; Brad Knott 25500.00	(not drawn)	its three largest members and their figures (record only; no member is named on the picture)	record/committee_seats_main_count.tsv, committee_code HM00
+HM00.top3share	share	69.2	69.2%	the three largest members' share of its dollars	record/committee_seats_main_count.tsv, committee_code HM00
+HM00.named	count	0	0	bills of the list named by number that were referred to it	record/referrals.tsv, code hshm00
+HM00.named_list	text		(not drawn)	those bills and the kind of referral	record/referrals.tsv, code hshm00
+HM00.ai	count	11	11	AI-titled bills referred to it	record/ai_titled_bills.tsv, committees column, House Homeland Security
+ED00.name	text	Education	Education	House committee: the name as the row prints it	record/gifts_by_committee.tsv, line 40 (committee_as_printed, by the naming rule)
+ED00.full	text	Committee on Education and Workforce	Committee on Education and Workforce	the name as its chamber's page prints it	record/gifts_by_committee.tsv, line 40
+ED00.members	count	36	36	members counted	record/gifts_by_committee.tsv, line 40
+ED00.with	count	7	7	members with any gift	record/gifts_by_committee.tsv, line 40
+ED00.pct	share	19.4	19.4%	share of its members with any gift	record/gifts_by_committee.tsv, line 40
+ED00.dollars	amount	126907.14	$126,907	its members' dollars	record/gifts_by_committee.tsv, line 40
+ED00.dpm	amount	3525.20	$3,525	dollars a member	record/gifts_by_committee.tsv, line 40: dollars over members_counted
+ED00.mult	multiple	0.42	0.42	dollars a member over its own chamber's dollars a member, rounded half up to two places	record/gifts_by_committee.tsv, line 40 and record/chambers.tsv
+ED00.wo3	multiple	0.04	0.04	the same with its three largest members left out: dollars less their figures, over members less three, over the chamber's dollars a member	record/committee_seats_main_count.tsv, committee_code ED00
+ED00.top3	text	Lisa C. McClain 47000.00; Julia Letlow 36000.00; Greg Casar 31500.00	(not drawn)	its three largest members and their figures (record only; no member is named on the picture)	record/committee_seats_main_count.tsv, committee_code ED00
+ED00.top3share	share	90.2	90.2%	the three largest members' share of its dollars	record/committee_seats_main_count.tsv, committee_code ED00
+ED00.named	count	0	0	bills of the list named by number that were referred to it	record/referrals.tsv, code hsed00
+ED00.named_list	text		(not drawn)	those bills and the kind of referral	record/referrals.tsv, code hsed00
+ED00.ai	count	17	17	AI-titled bills referred to it	record/ai_titled_bills.tsv, committees column, House Education and Workforce
+SM00.name	text	Small Business	Small Business	House committee: the name as the row prints it	record/gifts_by_committee.tsv, line 41 (committee_as_printed, by the naming rule)
+SM00.full	text	Committee on Small Business	Committee on Small Business	the name as its chamber's page prints it	record/gifts_by_committee.tsv, line 41
+SM00.members	count	25	25	members counted	record/gifts_by_committee.tsv, line 41
+SM00.with	count	3	3	members with any gift	record/gifts_by_committee.tsv, line 41
+SM00.pct	share	12.0	12.0%	share of its members with any gift	record/gifts_by_committee.tsv, line 41
+SM00.dollars	amount	87525.00	$87,525	its members' dollars	record/gifts_by_committee.tsv, line 41
+SM00.dpm	amount	3501.00	$3,501	dollars a member	record/gifts_by_committee.tsv, line 41: dollars over members_counted
+SM00.mult	multiple	0.42	0.42	dollars a member over its own chamber's dollars a member, rounded half up to two places	record/gifts_by_committee.tsv, line 41 and record/chambers.tsv
+SM00.wo3	multiple	0.00	0.00	the same with its three largest members left out: dollars less their figures, over members less three, over the chamber's dollars a member	record/committee_seats_main_count.tsv, committee_code SM00
+SM00.top3	text	Maggie Goodlander 47350.00; Derek Tran 31675.00; Lateefah Simon 8500.00	(not drawn)	its three largest members and their figures (record only; no member is named on the picture)	record/committee_seats_main_count.tsv, committee_code SM00
+SM00.top3share	share	100.0	100.0%	the three largest members' share of its dollars	record/committee_seats_main_count.tsv, committee_code SM00
+SM00.named	count	0	0	bills of the list named by number that were referred to it	record/referrals.tsv, code hssm00
+SM00.named_list	text		(not drawn)	those bills and the kind of referral	record/referrals.tsv, code hssm00
+SM00.ai	count	6	6	AI-titled bills referred to it	record/ai_titled_bills.tsv, committees column, House Small Business
+HA00.name	text	House Administration	House Administration	House committee: the name as the row prints it	record/gifts_by_committee.tsv, line 42 (committee_as_printed, by the naming rule)
+HA00.full	text	Committee on House Administration	Committee on House Administration	the name as its chamber's page prints it	record/gifts_by_committee.tsv, line 42
+HA00.members	count	12	12	members counted	record/gifts_by_committee.tsv, line 42
+HA00.with	count	3	3	members with any gift	record/gifts_by_committee.tsv, line 42
+HA00.pct	share	25.0	25.0%	share of its members with any gift	record/gifts_by_committee.tsv, line 42
+HA00.dollars	amount	62500.00	$62,500	its members' dollars	record/gifts_by_committee.tsv, line 42
+HA00.dpm	amount	5208.33	$5,208	dollars a member	record/gifts_by_committee.tsv, line 42: dollars over members_counted
+HA00.mult	multiple	0.62	0.62	dollars a member over its own chamber's dollars a member, rounded half up to two places	record/gifts_by_committee.tsv, line 42 and record/chambers.tsv
+HA00.wo3	multiple	0.00	0.00	the same with its three largest members left out: dollars less their figures, over members less three, over the chamber's dollars a member	record/committee_seats_main_count.tsv, committee_code HA00
+HA00.top3	text	Laurel M. Lee 47000.00; Joseph D. Morelle 12000.00; H. Morgan Griffith 3500.00	(not drawn)	its three largest members and their figures (record only; no member is named on the picture)	record/committee_seats_main_count.tsv, committee_code HA00
+HA00.top3share	share	100.0	100.0%	the three largest members' share of its dollars	record/committee_seats_main_count.tsv, committee_code HA00
+HA00.named	count	0	0	bills of the list named by number that were referred to it	record/referrals.tsv, code hsha00
+HA00.named_list	text		(not drawn)	those bills and the kind of referral	record/referrals.tsv, code hsha00
+HA00.ai	count	4	4	AI-titled bills referred to it	record/ai_titled_bills.tsv, committees column, House Committee on House Administration
+RU00.name	text	Rules	Rules	House committee: the name as the row prints it	record/gifts_by_committee.tsv, line 43 (committee_as_printed, by the naming rule)
+RU00.full	text	Committee on Rules	Committee on Rules	the name as its chamber's page prints it	record/gifts_by_committee.tsv, line 43
+RU00.members	count	13	13	members counted	record/gifts_by_committee.tsv, line 43
+RU00.with	count	2	2	members with any gift	record/gifts_by_committee.tsv, line 43
+RU00.pct	share	15.4	15.4%	share of its members with any gift	record/gifts_by_committee.tsv, line 43
+RU00.dollars	amount	21900.00	$21,900	its members' dollars	record/gifts_by_committee.tsv, line 43
+RU00.dpm	amount	1684.62	$1,685	dollars a member	record/gifts_by_committee.tsv, line 43: dollars over members_counted
+RU00.mult	multiple	0.20	0.20	dollars a member over its own chamber's dollars a member, rounded half up to two places	record/gifts_by_committee.tsv, line 43 and record/chambers.tsv
+RU00.wo3	multiple	0.00	0.00	the same with its three largest members left out: dollars less their figures, over members less three, over the chamber's dollars a member	record/committee_seats_main_count.tsv, committee_code RU00
+RU00.top3	text	Erin Houchin 18400.00; H. Morgan Griffith 3500.00; Virginia Foxx 0.00	(not drawn)	its three largest members and their figures (record only; no member is named on the picture)	record/committee_seats_main_count.tsv, committee_code RU00
+RU00.top3share	share	100.0	100.0%	the three largest members' share of its dollars	record/committee_seats_main_count.tsv, committee_code RU00
+RU00.named	count	0	0	bills of the list named by number that were referred to it	record/referrals.tsv, code hsru00
+RU00.named_list	text		(not drawn)	those bills and the kind of referral	record/referrals.tsv, code hsru00
+RU00.ai	count	0	0	AI-titled bills referred to it	record/ai_titled_bills.tsv, committees column, House Rules
+IF00.rank	count	1	1	place among the 22 House committees by the multiple	from the multiples above
+SO00.rank	count	2	2	place among the 22 House committees by the multiple	from the multiples above
+ZS00.rank	count	3	3	place among the 22 House committees by the multiple	from the multiples above
+IG00.rank	count	4	4	place among the 22 House committees by the multiple	from the multiples above
+JU00.rank	count	5	5	place among the 22 House committees by the multiple	from the multiples above
+SY00.rank	count	6	6	place among the 22 House committees by the multiple	from the multiples above
+BA00.rank	count	7	7	place among the 22 House committees by the multiple	from the multiples above
+AS00.rank	count	8	8	place among the 22 House committees by the multiple	from the multiples above
+VR00.rank	count	9	9	place among the 22 House committees by the multiple	from the multiples above
+FA00.rank	count	10	10	place among the 22 House committees by the multiple	from the multiples above
+BU00.rank	count	11	11	place among the 22 House committees by the multiple	from the multiples above
+PW00.rank	count	12	12	place among the 22 House committees by the multiple	from the multiples above
+AP00.rank	count	13	13	place among the 22 House committees by the multiple	from the multiples above
+WM00.rank	count	14	14	place among the 22 House committees by the multiple	from the multiples above
+HM00.rank	count	15	15	place among the 22 House committees by the multiple	from the multiples above
+AG00.rank	count	16	16	place among the 22 House committees by the multiple	from the multiples above
+HA00.rank	count	17	17	place among the 22 House committees by the multiple	from the multiples above
+II00.rank	count	18	18	place among the 22 House committees by the multiple	from the multiples above
+GO00.rank	count	19	19	place among the 22 House committees by the multiple	from the multiples above
+ED00.rank	count	20	20	place among the 22 House committees by the multiple	from the multiples above
+SM00.rank	count	21	21	place among the 22 House committees by the multiple	from the multiples above
+RU00.rank	count	22	22	place among the 22 House committees by the multiple	from the multiples above
+BR.H.n	count	22	22	House committees	record/gifts_by_committee.tsv
+BR.H.n_with	count	8	8	House committees referred a named bill	record/referrals.tsv
+BR.H.n_without	count	14	14	House committees referred none	record/referrals.tsv
+BR.H.med_with	multiple	1.11	1.11	median multiple, committees referred a named bill (median of the exact multiples, then rounded)	from the multiples above
+BR.H.med_without	multiple	0.66	0.66	median multiple, the others	from the multiples above
+BR.H.mean_with	multiple	1.15	1.15	mean multiple, committees referred a named bill (mean of the exact multiples, then rounded)	from the multiples above
+BR.H.mean_without	multiple	0.83	0.83	mean multiple, the others	from the multiples above
+BR.H.above	count	8	8	House committees above 1.0	from the multiples above
+BR.H.above_with	count	5	5	of those, referred a named bill	from the multiples above
+BR.H.above_wo3	count	1	1	of those above 1.0, how many stay above it with their three largest members left out	from the multiples above
+BR.H.seats	count	846	846	House committee seats counted (a member on several committees counts in each)	record/gifts_by_committee.tsv, members_counted summed
+BR.H.seats_per_member	ratio	1.96	1.96	House committee seats a member	the seats over the chamber's members (record/chambers.tsv)
+BR.H.sum_member_shares	share	196.3	196.3%	House committees' shares of the chamber's members, added	the same
+BR.H.sum_dollar_shares	share	186.0	186.0%	House committees' shares of the chamber's dollars, added	record/gifts_by_committee.tsv and record/chambers.tsv
+BR.H.rho_ai	correlation	0.12	0.12	House: rank correlation (Spearman) of the multiple against the number of bills with AI in the title referred	from the rows above
+BR.H.rho_named	correlation	0.41	0.41	House: rank correlation (Spearman) of the multiple against the number of named bills referred	from the rows above
+BR.H.small	count	3	3	committees with fewer than 15 members counted	record/gifts_by_committee.tsv
+SLIN.rank	count	1	1	place among the 20 Senate committees by the multiple	from the multiples above
+SSEV.rank	count	2	2	place among the 20 Senate committees by the multiple	from the multiples above
+SSAS.rank	count	3	3	place among the 20 Senate committees by the multiple	from the multiples above
+SSRA.rank	count	4	4	place among the 20 Senate committees by the multiple	from the multiples above
+SSBK.rank	count	5	5	place among the 20 Senate committees by the multiple	from the multiples above
+SSAP.rank	count	6	6	place among the 20 Senate committees by the multiple	from the multiples above
+SSCM.rank	count	7	7	place among the 20 Senate committees by the multiple	from the multiples above
+SSBU.rank	count	8	8	place among the 20 Senate committees by the multiple	from the multiples above
+SLET.rank	count	9	9	place among the 20 Senate committees by the multiple	from the multiples above
+SLIA.rank	count	10	10	place among the 20 Senate committees by the multiple	from the multiples above
+SSSB.rank	count	11	11	place among the 20 Senate committees by the multiple	from the multiples above
+SPAG.rank	count	12	12	place among the 20 Senate committees by the multiple	from the multiples above
+SSJU.rank	count	13	13	place among the 20 Senate committees by the multiple	from the multiples above
+SSHR.rank	count	14	14	place among the 20 Senate committees by the multiple	from the multiples above
+SSFR.rank	count	15	15	place among the 20 Senate committees by the multiple	from the multiples above
+SSVA.rank	count	16	16	place among the 20 Senate committees by the multiple	from the multiples above
+SSEG.rank	count	17	17	place among the 20 Senate committees by the multiple	from the multiples above
+SSFI.rank	count	18	18	place among the 20 Senate committees by the multiple	from the multiples above
+SSAF.rank	count	19	19	place among the 20 Senate committees by the multiple	from the multiples above
+SSGA.rank	count	20	20	place among the 20 Senate committees by the multiple	from the multiples above
+BR.S.n	count	20	20	Senate committees	record/gifts_by_committee.tsv
+BR.S.n_with	count	10	10	Senate committees referred a named bill	record/referrals.tsv
+BR.S.n_without	count	10	10	Senate committees referred none	record/referrals.tsv
+BR.S.med_with	multiple	0.99	0.99	median multiple, committees referred a named bill (median of the exact multiples, then rounded)	from the multiples above
+BR.S.med_without	multiple	1.00	1.00	median multiple, the others	from the multiples above
+BR.S.mean_with	multiple	1.07	1.07	mean multiple, committees referred a named bill (mean of the exact multiples, then rounded)	from the multiples above
+BR.S.mean_without	multiple	0.96	0.96	mean multiple, the others	from the multiples above
+BR.S.above	count	10	10	Senate committees above 1.0	from the multiples above
+BR.S.above_with	count	5	5	of those, referred a named bill	from the multiples above
+BR.S.above_wo3	count	1	1	of those above 1.0, how many stay above it with their three largest members left out	from the multiples above
+BR.S.seats	count	402	402	Senate committee seats counted (a member on several committees counts in each)	record/gifts_by_committee.tsv, members_counted summed
+BR.S.seats_per_member	ratio	4.02	4.02	Senate committee seats a member	the seats over the chamber's members (record/chambers.tsv)
+BR.S.sum_member_shares	share	402.0	402.0%	Senate committees' shares of the chamber's members, added	the same
+BR.S.sum_dollar_shares	share	408.5	408.5%	Senate committees' shares of the chamber's dollars, added	record/gifts_by_committee.tsv and record/chambers.tsv
+BR.S.rho_ai	correlation	-0.04	-0.04	Senate: rank correlation (Spearman) of the multiple against the number of bills with AI in the title referred	from the rows above
+BR.S.rho_named	correlation	0.21	0.21	Senate: rank correlation (Spearman) of the multiple against the number of named bills referred	from the rows above
+BR.S.small	count	3	3	committees with fewer than 15 members counted	record/gifts_by_committee.tsv
+SLIN.ex_officio	count	4	4	Senate Intelligence: ex officio members counted apart (the table's note)	record/gifts_by_committee.tsv, row SLIN, note
+BL.n	count	34	34	bills that reports filed for Anthropic name by number	record/bills_named.tsv
+BL.house	count	12	12	of them House bills	record/bills_named.tsv
+BL.senate	count	22	22	of them Senate bills	record/bills_named.tsv
+BL.first_q	text	2025 Q2	second quarter of 2025	the first quarter whose reports name one	record/bills_named.tsv, quarters_named
+BL.last_q	text	2026 Q3	third quarter of 2026	the last quarter whose reports name one	record/bills_named.tsv, quarters_named
+BL.period	text	2025 Q1 to 2026 Q3	first quarter of 2025 to third quarter of 2026	the quarters of the reports read for the list	the list's rule: every report filed for Anthropic for these quarters, in-house and outside firms; record/bills_named.tsv
+RO.lists	text	2026-12-07 and 2026-12-08	Dec. 7 and 8, 2026	the committee lists counted: the House's and the Senate's of Dec. 7 and 8, 2026	record/chambers.tsv, basis (the pages as read on 2026-12-08 UTC)
+AI.rows	count	292	292	rows of record/ai_titled_bills.tsv, those the title rule leaves out among them	record/ai_titled_bills.tsv
+AI.left_out	text	hr8048; s4179	(not drawn)	rows the title rule leaves out: the letters AI there are the token AI/AN (American Indian and Alaska Native)	record/ai_titled_bills.tsv, column class
+AI.n	count	290	290	bills of this Congress with AI in the title	record/ai_titled_bills.tsv, rows of class in
+AI.house	count	175	175	of them House bills and resolutions	record/ai_titled_bills.tsv
+AI.house_IF00	count	56	56	House AI-titled bills and resolutions referred to House Energy and Commerce (the four kinds)	record/ai_titled_bills.tsv
+AI.bills	count	278	278	AI-titled bills of this Congress (H.R. or S.)	record/ai_titled_bills.tsv, bill_key
+AI.resolutions	count	12	12	AI-titled resolutions of this Congress (H.Res., S.Res. or S.Con.Res.)	record/ai_titled_bills.tsv, bill_key
+AI.house_bills	count	168	168	AI-titled bills of the House (H.R. or S.)	record/ai_titled_bills.tsv, bill_key
+AI.house_resolutions	count	7	7	AI-titled resolutions of the House (H.Res., S.Res. or S.Con.Res.)	record/ai_titled_bills.tsv, bill_key
+AI.house_IF00_bills	count	53	53	AI-titled bills of the House referred to House Energy and Commerce (H.R. or S.)	record/ai_titled_bills.tsv, bill_key
+AI.house_IF00_resolutions	count	3	3	AI-titled resolutions of the House referred to House Energy and Commerce (H.Res., S.Res. or S.Con.Res.)	record/ai_titled_bills.tsv, bill_key
+AI.house_IF00_pct	share	32.0	32.0%	share of the House AI-titled bills and resolutions referred to House Energy and Commerce	the two counts above
+BL.house_IF00_pct	share	33.3	33.3%	share of the named House bills referred to House Energy and Commerce	record/bills_named.tsv and record/referrals.tsv

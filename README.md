@@ -202,6 +202,7 @@ Each folder under `figures/` holds one figure as built, the table of every strin
 | Seven people who list Anthropic as their employer each gave $3,500 to Celeste Maloy's campaign committee in gifts dated June 18, 2026, five days before Utah's June 23 primary day. | [figures/SD3-same-day-largest-days/](figures/SD3-same-day-largest-days/) |
 | The FRONTIER Act in its own words: new state obligations on AI developers barred in three areas, a federal order that can suspend or restrict a model, and who is reported to back it. | [figures/OB1-frontier-act-whole-act-card/](figures/OB1-frontier-act-whole-act-card/) |
 | Two bars: gifts from people who list Anthropic as their employer are dated the same day as another such giver's gift to the same member of Congress 1.89 times as often as the average shuffle of the days gives (454 of the 1,317 gifts; 1,000 shuffles average 240). | [figures/SD4-same-day-bars/](figures/SD4-same-day-bars/) |
+| House Energy and Commerce's members received 2.24 times the House average from Anthropic's employees. | [figures/MB6-committee-concentration/](figures/MB6-committee-concentration/) |
 
 ## Reproduce
 
