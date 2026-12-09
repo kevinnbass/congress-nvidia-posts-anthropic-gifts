@@ -1,0 +1,39 @@
+id	value	what	source
+OB.name	Jay Obernolte, R-CA	the bill's sponsor	B2 sponsor
+OB.all	102257.18	his gifts from people who list Anthropic as their employer, the study's main count over every year of the study; drawn in whole dollars, cents left off	record/house_members_dec7.tsv, column anthropic_employee_all (S1)
+OB.rank	2	his place among House members by that amount (drawn: second among House members)	record/house_members_dec7.tsv, counted
+H.first	Brett Guthrie	first among House members by that amount	record/house_members_dec7.tsv, counted
+H.first_all	147413.22	his amount	record/house_members_dec7.tsv, counted
+OB.lines	26	his lines of the main count	record/sponsor_lines_main_count.tsv, counted (S4; M2)
+OB.campaign	72257.18	of them to his campaign committee, Jay Obernolte for Congress (23 lines)	record/sponsor_lines_main_count.tsv, summed by kind
+OB.jfc	30000.00	of them to his joint fundraising committee, Obernolte Victory Fund (3 lines)	record/sponsor_lines_main_count.tsv, summed by kind
+OB.memo_own	25500.00	of the $30,000.00, the memo receipts his own committees report	record/jfc_memo_receipts.tsv, summed
+OB.memo_not	4500.00	of the $30,000.00, not in his own committees' filings on file	record/jfc_memo_receipts.tsv and OB.jfc
+H.n	431	House members on the lists of Dec. 7, 2026	record/house_members_dec7.tsv, counted (S2 less S3)
+H.with	149	of them with any such gift (amount above zero)	record/house_members_dec7.tsv, counted
+H.n_nov26	433	House members on the study's list of Nov. 26, 2026, as the card ME2 printed	ME2's record.tsv
+H.with_nov26	150	of them with any such gift, as the card ME2 printed	ME2's record.tsv
+B.num	H.R. 9925	the bill's number	B1
+B.introduced	2026-07-23	the day it was introduced (drawn: July 23, 2026)	B2 introducedDate
+B.cosponsors	11	its cosponsors	record/bill_cosponsors.tsv, counted
+B.original	5	of them on the day of introduction	record/bill_cosponsors.tsv, counted
+B.dems	6	of them Democrats, by the names the record prints	record/bill_cosponsors.tsv, counted
+B.read_to	2026-12-04	the day the bill record is read to (drawn: Dec. 4, 2026)	the newest action of any House bill in govinfo's bulk bill-status data read Dec. 8, 2026 (entry ME2-frontier-act-card, record.tsv row B.read_to; M2)
+B.areas_n	3	the Covered Subject Areas of Sec. 9(a), (1) to (3) (drawn: three areas)	B1 Sec. 9(a); counted from elements.tsv r5.areas
+B.fm	10^26	the computing power of a frontier model, integer or floating-point operations (Sec. 2(12)), as the XML prints it	B3
+P.order_civil	10000000	civil penalty for violating an emergency order, at most, per violation (Sec. 8(m)(1))	B1
+P.s4_civil	1000000	civil penalty for violating Sec. 4, at most, per violation (Sec. 4(j)(1))	B1
+P.crim_fine	1000000	criminal fine for willfully violating an emergency order, at most, per violation (Sec. 8(m)(3))	B1
+P.prison	10	years of prison, at most, for the same (Sec. 8(m)(3))	B1
+I.hours	72	hours to report a critical safety incident (Sec. 4(h)(1))	B1
+R.date	2026-09-16	The Record's article (drawn: Sept. 16, 2026)	R1
+R.quoted	Brett Guthrie; David Sacks; Clem Delangue	the people the article quotes; none of them from Anthropic (drawn: the article quotes no one from Anthropic)	R1
+L.filed	2026-10-20	Anthropic's third-quarter report filed (drawn: Oct. 20, 2026)	L1
+L.bills_n	18	numbered bills named under each of the report's activities that name H.R. 9925	record/lobbying_q3_own_bills.tsv, counted
+L.areas_n	2	the report's issue areas that name H.R. 9925	record/lobbying_q3_own_bills.tsv, counted
+L.activities	5	the report's issue areas	record/lobbying_reports_2026_q3.tsv
+N.clients	26	clients whose third-quarter 2026 reports name the bill	record/clients_naming.tsv, counted (L2)
+N.opposed	2	of them, reports that say they opposed it	record/positions.tsv, counted (L2)
+N.support	0	of them, reports that say they support it	record/positions.tsv, counted (L2)
+X.sacks_frontier	10^27	David Sacks's figure for today's frontier models, in FLOPs	X1
+X.sacks_anthropic	10^25	the line of the sample legislation Sacks says Anthropic circulated, in FLOPs	X1

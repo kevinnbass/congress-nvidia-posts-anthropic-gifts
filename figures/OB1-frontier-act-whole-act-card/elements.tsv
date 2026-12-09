@@ -1,0 +1,41 @@
+element_id	part	size_px_on_1500	drawn	text	rests_on
+h1	headline	42	yes	The FRONTIER Act in its own words: new state obligations on AI developers barred in three areas, a federal order that can suspend or restrict a model, and who is reported to back it.	B.num; B.areas_n
+sub	sub-head	24	yes	H.R. 9925, introduced July 23, 2026 by Jay Obernolte; 11 cosponsors. Referred to Energy and Commerce and in addition to Science, Space, and Technology. No action since, in the bill record read to Dec. 4, 2026.	B.num; B.introduced; B.cosponsors; B.read_to
+r1.label	row 1 label	23	yes	1  THE SPONSOR	
+r1.name	row 1	27	yes	Jay Obernolte, R-CA	OB.name
+r1.num	row 1, the one large red number	88	yes	$102,257	OB.all
+r1.unit	row 1	25	yes	from people who list Anthropic as their employer	
+r1.rank	row 1	25	yes	second among House members	OB.rank
+r1.base	row 1	24	yes	149 of the 431 House members have any such gift	H.with; H.n
+r2.label	row 2 label	23	yes	2  WHO IS REPORTED TO BACK IT	
+r2.record	row 2	25	yes	The Record, Sept. 16, 2026: the bill "has garnered support from OpenAI, Anthropic ..."	R.date
+r2.clients	row 2	23	yes	26 clients' third-quarter reports name the bill; none says it supports it, 2 say they opposed it.	N.clients; N.support; N.opposed
+r2.lda_label	row 2 sub-label	23	yes	ANTHROPIC'S OWN LOBBYING REPORT	
+r2.lda	row 2	25	yes	In-house · third quarter 2026 · filed Oct. 20, 2026: "H.R.9925 - FRONTIER Act; provisions related to Artificial Intelligence"	L.filed; B.num
+r2.where	row 2	23	yes	one of 18 bills named under each of 2 of the report's 5 issue areas (Computer Industry; Science/Technology)	L.bills_n; L.areas_n; L.activities
+r3.label	row 3 label	23	yes	3  WHO IT COVERS	
+r3.fm	row 3	24	yes	A "frontier model" is "a foundation model that was trained using a quantity of computing power greater than 10^26 integer or floating-point operations."	B.fm
+r3.count	row 3	23	yes	The count "includes computing for the original training run and for any subsequent fine-tuning, reinforcement learning, or other substantial modification the developer applies to a preceding foundation model."	
+r3.t1	row 3, tier 1	23	no: LIMITS.md point 19, cut 4 of 9	frontier developer: one "that has trained, or initiated the training of, a frontier model"; no revenue test	
+r3.t2	row 3, tier 2	23	no: LIMITS.md point 19, cut 5 of 9	large: with affiliates, over "the preceding 36-month period", "gross revenues in excess of $50,000,000" and "not less than $1,000,000,000 in AI-related development expenditures"	
+r3.t3	row 3, tier 3	23	no: LIMITS.md point 19, cut 6 of 9	very large: "$5,000,000,000" and "$10,000,000,000"	
+r4.label	row 4 label	23	yes	4  WHAT WASHINGTON GETS	
+r4.order	row 4	24	yes	Sec. 8: the Secretary of Commerce "may issue an emergency order suspending or restricting a frontier developer's development, deployment, or internal use of a frontier model upon finding that ... that model presents an imminent catastrophic risk." The finding "shall be set forth in a written statement".	
+r4.crim	row 4	23	yes	A person that "willfully violates" an emergency order "shall be fined not more than $1,000,000 per violation, imprisoned not more than 10 years, or both."	P.crim_fine; P.prison
+r4.civil	row 4	23	yes	Civil penalties: for violating an order, "not more than $10,000,000 per violation"; for violating Sec. 4, "not more than $1,000,000 per violation"; "each day during which a violation continues constitutes a separate violation."	P.order_civil; P.s4_civil
+r4.incident	row 4	23	yes	Sec. 4(h): a critical safety incident is reported to the Under Secretary "not later than 72 hours after a frontier developer learns facts sufficient to establish a reasonable belief" that one "has occurred".	I.hours
+r4.office	row 4	23	no: LIMITS.md point 19, cut 9 of 9	"the Under Secretary of Commerce for AI Security, who shall be appointed by the Secretary."	
+r5.label	row 5 label	23	yes	5  WHAT THE STATES LOSE	
+r5.bar	row 5	24	yes	Sec. 9(b): "Except as provided in subsection (c), no State or political subdivision of a State may adopt or enforce any law, regulation, order, or other requirement that imposes new substantive obligations on artificial intelligence developers with respect to any Covered Subject Area."	
+r5.areas	row 5	23	yes	(1) "Frontier ai risk transparency" · (2) "Frontier ai third-party auditing and independent verification" · (3) "Frontier ai incident reporting"	
+r5.areas_def	row 5	23	no: LIMITS.md point 19, cut 7 of 9	each as Sec. 9(a) defines it: (1) and (2) turn on "catastrophic risks"; (3) covers "safety or security incidents involving an AI model" and speaks of "catastrophic harm" in one example and in (B)	
+r5.dev	row 5	23	no: LIMITS.md point 19, cut 8 of 9	Sec. 9(d): a developer is "an entity that builds, designs, codes, produces, trains, or owns an artificial intelligence model or models for internal use or for use by a third party" ...; not one "solely a deployer".	
+r5.keeps	row 5	23	yes	Sec. 9(c) keeps for the States: "generally applicable laws" that "do not target artificial intelligence developers"; rules on use by "deployers or users"; the "protection of minors"; "procurement or use of AI systems by State governments".	
+r6.label	row 6 label	23	no: LIMITS.md point 19, cut 1 of 9	6  THE LICENSED VERIFIERS	
+r6.ivo	row 6	23	no: LIMITS.md point 19, cut 2 of 9	"a very large frontier developer shall retain an independent verification organization that has been licensed" ...; each IVO "shall obtain a license from the Under Secretary."	
+r6.immune	row 6	23	no: LIMITS.md point 19, cut 3 of 9	"An IVO shall be immune from suit and liability under Federal and State law with respect to all claims for loss caused by ... the materialization of a catastrophic risk of a frontier model assessed by the IVO" ...; one exception: "death or serious physical injury proximately caused by willful misconduct".	
+foot1	foot, line 1	23	yes	A record of gifts shows who gave and who received, not why. Naming a bill in a lobbying report is not a position on it.	
+foot1b	foot, line 2	23	yes	The Record's sentence is its reporter's; the article quotes no one from Anthropic.	R.quoted
+foot2	foot, line 3	23	yes	Gifts: the study's count in every year it holds; House members as listed Dec. 7, 2026.	H.n
+foot3	foot, line 4	23	yes	Made by scripts and AI models; not checked by a person.	
+foot4	foot, line 5	23	yes	Sources: H.R. 9925 as introduced and its bill record (govinfo.gov) · The Record, Sept. 16, 2026 (therecord.media) · lobbying reports, third quarter 2026 (lda.gov) · the study's public tables, github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts (federal campaign filings)	

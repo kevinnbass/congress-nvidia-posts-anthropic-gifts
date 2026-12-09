@@ -1,0 +1,37 @@
+filing_uuid	activity_number	issue_code	issue_area_as_filed	bill_as_filed	chamber
+d0b9f104-2212-4fcc-8304-5c978c366768	1	CPI	Computer Industry	H.R.5360	House
+d0b9f104-2212-4fcc-8304-5c978c366768	1	CPI	Computer Industry	H.R.6875	House
+d0b9f104-2212-4fcc-8304-5c978c366768	1	CPI	Computer Industry	H.R.7688	House
+d0b9f104-2212-4fcc-8304-5c978c366768	1	CPI	Computer Industry	H.R.8170	House
+d0b9f104-2212-4fcc-8304-5c978c366768	1	CPI	Computer Industry	H.R.8800	House
+d0b9f104-2212-4fcc-8304-5c978c366768	1	CPI	Computer Industry	H.R.9340	House
+d0b9f104-2212-4fcc-8304-5c978c366768	1	CPI	Computer Industry	H.R.9925	House
+d0b9f104-2212-4fcc-8304-5c978c366768	1	CPI	Computer Industry	S.1705	Senate
+d0b9f104-2212-4fcc-8304-5c978c366768	1	CPI	Computer Industry	S.1748	Senate
+d0b9f104-2212-4fcc-8304-5c978c366768	1	CPI	Computer Industry	S.3062	Senate
+d0b9f104-2212-4fcc-8304-5c978c366768	1	CPI	Computer Industry	S.3741	Senate
+d0b9f104-2212-4fcc-8304-5c978c366768	1	CPI	Computer Industry	S.4281	Senate
+d0b9f104-2212-4fcc-8304-5c978c366768	1	CPI	Computer Industry	S.4784	Senate
+d0b9f104-2212-4fcc-8304-5c978c366768	1	CPI	Computer Industry	S.5028	Senate
+d0b9f104-2212-4fcc-8304-5c978c366768	1	CPI	Computer Industry	S.5051	Senate
+d0b9f104-2212-4fcc-8304-5c978c366768	1	CPI	Computer Industry	S.5061	Senate
+d0b9f104-2212-4fcc-8304-5c978c366768	1	CPI	Computer Industry	S.5105	Senate
+d0b9f104-2212-4fcc-8304-5c978c366768	1	CPI	Computer Industry	S.5252	Senate
+d0b9f104-2212-4fcc-8304-5c978c366768	2	SCI	Science/Technology	H.R.5360	House
+d0b9f104-2212-4fcc-8304-5c978c366768	2	SCI	Science/Technology	H.R.6875	House
+d0b9f104-2212-4fcc-8304-5c978c366768	2	SCI	Science/Technology	H.R.7688	House
+d0b9f104-2212-4fcc-8304-5c978c366768	2	SCI	Science/Technology	H.R.8170	House
+d0b9f104-2212-4fcc-8304-5c978c366768	2	SCI	Science/Technology	H.R.8800	House
+d0b9f104-2212-4fcc-8304-5c978c366768	2	SCI	Science/Technology	H.R.9340	House
+d0b9f104-2212-4fcc-8304-5c978c366768	2	SCI	Science/Technology	H.R.9925	House
+d0b9f104-2212-4fcc-8304-5c978c366768	2	SCI	Science/Technology	S.1705	Senate
+d0b9f104-2212-4fcc-8304-5c978c366768	2	SCI	Science/Technology	S.1748	Senate
+d0b9f104-2212-4fcc-8304-5c978c366768	2	SCI	Science/Technology	S.3062	Senate
+d0b9f104-2212-4fcc-8304-5c978c366768	2	SCI	Science/Technology	S.3741	Senate
+d0b9f104-2212-4fcc-8304-5c978c366768	2	SCI	Science/Technology	S.4281	Senate
+d0b9f104-2212-4fcc-8304-5c978c366768	2	SCI	Science/Technology	S.4784	Senate
+d0b9f104-2212-4fcc-8304-5c978c366768	2	SCI	Science/Technology	S.5028	Senate
+d0b9f104-2212-4fcc-8304-5c978c366768	2	SCI	Science/Technology	S.5051	Senate
+d0b9f104-2212-4fcc-8304-5c978c366768	2	SCI	Science/Technology	S.5061	Senate
+d0b9f104-2212-4fcc-8304-5c978c366768	2	SCI	Science/Technology	S.5105	Senate
+d0b9f104-2212-4fcc-8304-5c978c366768	2	SCI	Science/Technology	S.5252	Senate
