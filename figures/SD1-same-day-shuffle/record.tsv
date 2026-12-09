@@ -1,0 +1,193 @@
+id	kind	value	printed	what	source
+lines	count	1317	1,317	gift lines in the table	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+givers	count	98	98	givers by name_on_cards	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+members	count	212	212	members by member_key	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+usd_total	count	7147847.98	$7,147,847.98	the dollars of all lines	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+first_date	count	2022-10-30	Oct. 30, 2022	the earliest date in the table	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+last_date	count	2026-10-29	Oct. 29, 2026	the latest date in the table	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+observed	count	454	454	lines that share member and day with a line of another giver	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+observed_pct	count	34.5	34.5	the same, as a share of all lines (per cent)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+member_days_2plus	count	149	149	member-days with two or more givers	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+member_days_3plus	count	39	39	member-days with three or more givers	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+runs	count	1000	1,000	shuffled calendars	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+seed	count	120805	120805	the seed of the shuffled calendars	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+shuffle_mean	count	239.7	239.7	the mean count of the shuffled calendars	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+shuffle_min	count	196	196	the lowest count of the shuffled calendars	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+shuffle_max	count	286	286	the highest count of the shuffled calendars	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+runs_at_or_above	count	0	0	shuffled calendars with a count at or above the observed	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+ratio	count	1.89	1.89	observed over the mean of the shuffled calendars	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+large.min_usd	count	1000	$1,000	the least amount of a large gift (a line's own amount)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+large.lines	count	1246	1,246	lines of $1,000 or more	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+large.observed	count	453	453	on the lines of $1,000 or more only: lines that share member and day with such a line of another giver	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+large.shuffle_mean	count	239.8	239.8	on the lines of $1,000 or more only: the mean of 1,000 shuffles, the same seed	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+top5_pct	count	37.8	37.8	share of the dollars given by the five largest givers (per cent)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+top20_pct	count	77.1	77.1	share of the dollars given by the twenty largest givers (per cent)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+shuffle_mean_whole	count	239.7	240	the mean of the shuffled calendars, to the whole gift	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+kind.campaign_committee.lines	count	790	790	campaign committee: lines (record/by_kind.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+kind.campaign_committee.givers	count	92	92	campaign committee: givers (record/by_kind.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+kind.campaign_committee.observed	count	255	255	campaign committee: observed (record/by_kind.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+kind.campaign_committee.shuffle_mean	count	140.5	140.5	campaign committee: shuffle mean (record/by_kind.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+kind.campaign_committee.shuffle_max	count	181	181	campaign committee: shuffle max (record/by_kind.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+kind.campaign_committee.runs_at_or_above	count	0	0	campaign committee: runs at or above (record/by_kind.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+kind.campaign_committee.ratio	count	1.81	1.81	campaign committee: ratio (record/by_kind.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+kind.joint_fundraising_committee.lines	count	327	327	joint fundraising committee: lines (record/by_kind.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+kind.joint_fundraising_committee.givers	count	51	51	joint fundraising committee: givers (record/by_kind.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+kind.joint_fundraising_committee.observed	count	118	118	joint fundraising committee: observed (record/by_kind.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+kind.joint_fundraising_committee.shuffle_mean	count	46.2	46.2	joint fundraising committee: shuffle mean (record/by_kind.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+kind.joint_fundraising_committee.shuffle_max	count	72	72	joint fundraising committee: shuffle max (record/by_kind.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+kind.joint_fundraising_committee.runs_at_or_above	count	0	0	joint fundraising committee: runs at or above (record/by_kind.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+kind.joint_fundraising_committee.ratio	count	2.55	2.55	joint fundraising committee: ratio (record/by_kind.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+kind.leadership_PAC.lines	count	200	200	leadership PAC: lines (record/by_kind.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+kind.leadership_PAC.givers	count	44	44	leadership PAC: givers (record/by_kind.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+kind.leadership_PAC.observed	count	63	63	leadership PAC: observed (record/by_kind.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+kind.leadership_PAC.shuffle_mean	count	31.8	31.8	leadership PAC: shuffle mean (record/by_kind.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+kind.leadership_PAC.shuffle_max	count	50	50	leadership PAC: shuffle max (record/by_kind.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+kind.leadership_PAC.runs_at_or_above	count	0	0	leadership PAC: runs at or above (record/by_kind.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+kind.leadership_PAC.ratio	count	1.98	1.98	leadership PAC: ratio (record/by_kind.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+dates.schedule_a	count	1103	1,103	lines with no allocation_type: the receiving committee's own Schedule A day (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+dates.share	count	82	82	lines that are a member committee's share of a gift to a joint fundraiser (allocation_type share) (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+dates.share_redated	count	18	18	of them, shares the table marks "share re-dated by its gift" (donor_pointer_source) (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+dates.notice	count	59	59	lines from 48-hour notices (allocation_type notice) (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+dates.conduit	count	50	50	lines from a conduit's report (allocation_type conduit or conduit_conflict) (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+dates.before2025	count	23	23	lines dated before 2025 (allocation_type before2025) (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+dates.weekend	count	203	203	lines dated on a Saturday or a Sunday (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+without_shares_conduits_notices.lines	count	1126	1,126	without_shares_conduits_notices: lines (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+without_shares_conduits_notices.observed	count	366	366	without_shares_conduits_notices: lines that share member and day with another giver (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+without_shares_conduits_notices.shuffle_mean	count	184.3	184.3	without_shares_conduits_notices: mean of 1,000 shuffles, seed 120810 (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+without_shares_conduits_notices.shuffle_max	count	233	233	without_shares_conduits_notices: highest of the 1,000 shuffles (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+without_shares_conduits_notices.ratio	count	1.99	1.99	without_shares_conduits_notices: observed over the mean (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+without_days_of_5plus.lines	count	1282	1,282	without_days_of_5plus: lines (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+without_days_of_5plus.observed	count	419	419	without_days_of_5plus: lines that share member and day with another giver (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+without_days_of_5plus.shuffle_mean	count	227.7	227.7	without_days_of_5plus: mean of 1,000 shuffles, seed 120811 (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+without_days_of_5plus.shuffle_max	count	267	267	without_days_of_5plus: highest of the 1,000 shuffles (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+without_days_of_5plus.ratio	count	1.84	1.84	without_days_of_5plus: observed over the mean (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+member_days_5plus	count	6	6	member-days of five or more givers (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+member_days_all	count	866	866	member-days on which a member received such a gift (one or more givers) (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+household.member_days	count	0	0	member-days of two or more givers on which two givers share a family name (the part of name_on_cards before the comma) (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+repeat_lines	count	0	0	lines whose filing pointers, member, date, amount and giver all repeat another line (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+big1.member_day	count	maloy 2026-06-18	maloy 2026-06-18	the member-day ranked 1 (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+big1.weekday	count	Thursday	Thursday	its day of the week (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+big1.date_from	count	Schedule A	Schedule A	where its lines' dates come from (allocation_type; Schedule A where empty) (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+big2.member_day	count	casar 2026-08-21	casar 2026-08-21	the member-day ranked 2 (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+big2.weekday	count	Friday	Friday	its day of the week (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+big2.date_from	count	Schedule A	Schedule A	where its lines' dates come from (allocation_type; Schedule A where empty) (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+big3.member_day	count	ross 2026-09-29	ross 2026-09-29	the member-day ranked 3 (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+big3.weekday	count	Tuesday	Tuesday	its day of the week (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+big3.date_from	count	Schedule A	Schedule A	where its lines' dates come from (allocation_type; Schedule A where empty) (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+big4.member_day	count	scott 2026-07-13	scott 2026-07-13	the member-day ranked 4 (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+big4.weekday	count	Monday	Monday	its day of the week (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+big4.date_from	count	Schedule A	Schedule A	where its lines' dates come from (allocation_type; Schedule A where empty) (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+big5.member_day	count	clyburn 2026-10-18	clyburn 2026-10-18	the member-day ranked 5 (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+big5.weekday	count	Sunday	Sunday	its day of the week (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+big5.date_from	count	notice	notice	where its lines' dates come from (allocation_type; Schedule A where empty) (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+big6.member_day	count	lujan 2026-10-26	lujan 2026-10-26	the member-day ranked 6 (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+big6.weekday	count	Monday	Monday	its day of the week (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+big6.date_from	count	notice	notice	where its lines' dates come from (allocation_type; Schedule A where empty) (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+others_all.employers	count	20	20	other employers in the second count (every gift) (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+others_all.own_lines	count	28	28	second-count lines (every gift), 2025 on, under another employer, whose giver is one of the main count's givers: left out (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+others_all.own_givers	count	5	5	the main count's givers among them (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+others_all.own_lines_by_company	count	amazon 2; google 10; meta 9; openai 7	amazon 2; google 10; meta 9; openai 7	those lines by the employer the second count files them under (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+others_all.two_plus.member_days	count	149	149	member-days, 2025 on, of two plus givers of the main count (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+others_all.two_plus.lines	count	102	102	every gift from the other employers' employees to the same member on those member-days (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+others_all.two_plus.expected	count	115.80	115.80	expected from each member's own month (that member's such gifts in the month over its days) (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+others_all.two_plus.days_with_any	count	42	42	of those member-days, how many have any such gift (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+others_all.three_plus.member_days	count	39	39	member-days, 2025 on, of three plus givers of the main count (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+others_all.three_plus.lines	count	46	46	every gift from the other employers' employees to the same member on those member-days (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+others_all.three_plus.expected	count	44.52	44.52	expected from each member's own month (that member's such gifts in the month over its days) (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+others_all.three_plus.days_with_any	count	15	15	of those member-days, how many have any such gift (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+others_all.one.member_days	count	694	694	member-days, 2025 on, of one givers of the main count (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+others_all.one.lines	count	2002	2,002	every gift from the other employers' employees to the same member on those member-days (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+others_all.one.expected	count	1166.20	1166.20	expected from each member's own month (that member's such gifts in the month over its days) (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+others_all.one.days_with_any	count	189	189	of those member-days, how many have any such gift (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+others.employers	count	20	20	other employers in the second count (gifts of $1,000 or more) (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+others.own_lines	count	25	25	second-count lines (gifts of $1,000 or more), 2025 on, under another employer, whose giver is one of the main count's givers: left out (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+others.own_givers	count	4	4	the main count's givers among them (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+others.own_lines_by_company	count	google 9; meta 9; openai 7	google 9; meta 9; openai 7	those lines by the employer the second count files them under (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+others.two_plus.member_days	count	149	149	member-days, 2025 on, of two plus givers of the main count (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+others.two_plus.lines	count	11	11	gifts of $1,000 or more from the other employers' employees to the same member on those member-days (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+others.two_plus.expected	count	6.52	6.52	expected from each member's own month (that member's such gifts in the month over its days) (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+others.two_plus.days_with_any	count	9	9	of those member-days, how many have any such gift (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+others.three_plus.member_days	count	39	39	member-days, 2025 on, of three plus givers of the main count (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+others.three_plus.lines	count	5	5	gifts of $1,000 or more from the other employers' employees to the same member on those member-days (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+others.three_plus.expected	count	1.80	1.80	expected from each member's own month (that member's such gifts in the month over its days) (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+others.three_plus.days_with_any	count	5	5	of those member-days, how many have any such gift (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+others.one.member_days	count	694	694	member-days, 2025 on, of one givers of the main count (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+others.one.lines	count	52	52	gifts of $1,000 or more from the other employers' employees to the same member on those member-days (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+others.one.expected	count	31.08	31.08	expected from each member's own month (that member's such gifts in the month over its days) (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+others.one.days_with_any	count	40	40	of those member-days, how many have any such gift (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+lines.giver_member_days	count	1075	1,075	giver-member-days the lines make (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+lines.second_lines	count	242	242	lines that are a giver's second or later line to that member that day (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+count.giver_member_days	count	358	358	giver-member-days the counted lines make (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+count.second_lines	count	96	96	counted lines that are a giver's second or later line to that member that day (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+one_giver.second_lines	count	146	146	lines on member-days of one giver that are that giver's second or later line (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+dates.schedule_a.sa11ai	count	1091	1,091	no allocation_type, pointing to a line SA11AI of the receiving committee's report (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+dates.schedule_a.sa11c	count	4	4	no allocation_type, pointing to a line SA11C (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+dates.schedule_a.no_pointer	count	8	8	no allocation_type and no filing pointer (donor_pointer_source "pack row") (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+dates.notice_first	count	2026-10-15	Oct. 15, 2026	the earliest date of a notice line (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+dates.notice_last	count	2026-10-29	Oct. 29, 2026	the latest date of a notice line (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+who.employer	count	1287	1,287	lines whose employer as filed holds "Anthropic" (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+who.occupation_only	count	14	14	lines with "Anthropic" in the occupation field only (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+who.neither	count	16	16	lines whose employer and occupation as filed hold neither (a misspelling or an empty field) (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+repeat_same_gift	count	134	134	lines that repeat another line's giver, member, committee, day and amount under other filing pointers (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+household.family_names_two_givers	count	3	3	family names carried by two or more givers (record/limits.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+seed1.highest	count	290	290	the highest of 1,000 shuffles with seed 1	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+seed1.mean	count	239.7	239.7	the mean of 1,000 shuffles with seed 1	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+seed2.highest	count	291	291	the highest of 1,000 shuffles with seed 2	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+seed2.mean	count	239.6	239.6	the mean of 1,000 shuffles with seed 2	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+seed3.highest	count	286	286	the highest of 1,000 shuffles with seed 3	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+seed3.mean	count	239.4	239.4	the mean of 1,000 shuffles with seed 3	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+seed4.highest	count	290	290	the highest of 1,000 shuffles with seed 4	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+seed4.mean	count	239.6	239.6	the mean of 1,000 shuffles with seed 4	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+seed5.highest	count	297	297	the highest of 1,000 shuffles with seed 5	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+seed5.mean	count	239.5	239.5	the mean of 1,000 shuffles with seed 5	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+seed6.highest	count	288	288	the highest of 1,000 shuffles with seed 6	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+seed6.mean	count	240.0	240.0	the mean of 1,000 shuffles with seed 6	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+seed7.highest	count	280	280	the highest of 1,000 shuffles with seed 7	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+seed7.mean	count	239.4	239.4	the mean of 1,000 shuffles with seed 7	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+seed8.highest	count	285	285	the highest of 1,000 shuffles with seed 8	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+seed8.mean	count	240.0	240.0	the mean of 1,000 shuffles with seed 8	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+seed9.highest	count	291	291	the highest of 1,000 shuffles with seed 9	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+seed9.mean	count	239.4	239.4	the mean of 1,000 shuffles with seed 9	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+seed10.highest	count	286	286	the highest of 1,000 shuffles with seed 10	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+seed10.mean	count	239.9	239.9	the mean of 1,000 shuffles with seed 10	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+other_sets.n	count	10	Ten	further sets of 1,000 shuffles (record/other_seeds.tsv)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+other_sets.highest_low	count	280	280	the lowest of their highest counts	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+other_sets.highest_high	count	297	297	the highest of their highest counts	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+other_sets.at_or_above	count	0	0	their runs at or above the observed count, together	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+runs.word	count	1000	thousand	the shuffled calendars, in words (a thousand)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+observed_pct.words	count	34.5	About a third	the observed share in words: about a third	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+shuffle_over_observed	count	0.53	about half	the shuffles' mean over the observed count, in words	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+big.notice_days	count	2	Two	of the member-days of five or more givers, those whose lines all come from 48-hour notices	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+member_days_2plus.rule	count	2	two	the member-days of member_days_2plus: two or more givers, in words	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+largest_member_day.word	count	7	seven	the givers of the largest member-day (record/largest_days.tsv), in words	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+member_days_5plus.word	count	6	six	member-days of five or more givers, in words	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+others.two_plus.expected_whole	count	6.52	7	the expected count of the member's own month on the member-days of two or more givers, to the whole gift (from the unrounded value)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+others.two_plus.expected_1	count	6.52	6.5	the same, to one decimal	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+others.three_plus.expected_1	count	1.80	1.8	the same on three or more givers, to one decimal	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+others.one.expected_1	count	31.08	31.1	the same on member-days of one giver, to one decimal	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+large.shuffle_mean_1	count	239.8	239.8	on the lines of $1,000 or more: the shuffles' mean	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+large.shuffle_mean_whole	count	239.8	240	on the lines of $1,000 or more: the shuffles' mean, to the whole gift (from the unrounded value)	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+others_all.two_plus.expected_whole	count	115.80	116	every gift: the expected count of the member's own month on the member-days of two or more givers, to the whole gift	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+others_all.two_plus.expected_1	count	115.80	115.8	the same, to one decimal	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+others_all.three_plus.expected_1	count	44.52	44.5	every gift, three or more givers, to one decimal	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+others_all.one.expected_whole	count	1166.20	1,166	every gift, member-days of one giver, to the whole gift	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+FEC.utah_primary	count	2026-06-23	June 23, 2026	Utah Primary, election day (the page prints 06/23/2026)	fec.gov, "Congressional pre-election reporting dates (2026)", saved in record/fec_page/ on 2026-12-09, read by build/make_record.py
+FEC.utah_48h	count	06/04/2026 - 06/20/2026	06/04/2026 - 06/20/2026	Utah Primary, the 48-hour notice period as the page prints it	fec.gov, "Congressional pre-election reporting dates (2026)", saved in record/fec_page/ on 2026-12-09, read by build/make_record.py
+FEC.utah_48h_first	count	2026-06-04	June 4, 2026	the first day of that period	fec.gov, "Congressional pre-election reporting dates (2026)", saved in record/fec_page/ on 2026-12-09, read by build/make_record.py
+FEC.utah_48h_last	count	2026-06-20	June 20, 2026	the last day of that period	fec.gov, "Congressional pre-election reporting dates (2026)", saved in record/fec_page/ on 2026-12-09, read by build/make_record.py
+FEC.title	count	Congressional pre-election reporting dates (2026)	Congressional pre-election reporting dates (2026)	the page's title as the page prints it	fec.gov, "Congressional pre-election reporting dates (2026)", saved in record/fec_page/ on 2026-12-09, read by build/make_record.py
+big1.days_to_primary	count	5	five	days from the largest member-day to Utah's primary day, in words	fec.gov, "Congressional pre-election reporting dates (2026)", saved in record/fec_page/ on 2026-12-09, read by build/make_record.py; record/limits.tsv
+FEC.saved	count	2026-12-09	Dec. 9, 2026	the day the page was saved	fec.gov, "Congressional pre-election reporting dates (2026)", saved in record/fec_page/ on 2026-12-09, read by build/make_record.py
+dates.not_shown	count	49	49	lines whose pointer does not show the date as a report's or a notice's: shares re-dated by their gift, lines before 2025, lines without a pointer	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+big1.date	count	2026-06-18	June 18, 2026	the date of the member-day big1	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+big2.date	count	2026-08-21	Aug. 21, 2026	the date of the member-day big2	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+big3.date	count	2026-09-29	Sept. 29, 2026	the date of the member-day big3	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+big4.date	count	2026-07-13	July 13, 2026	the date of the member-day big4	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+big5.date	count	2026-10-18	Oct. 18, 2026	the date of the member-day big5	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+big6.date	count	2026-10-26	Oct. 26, 2026	the date of the member-day big6	the study's data/money/frozen_employee_gifts.tsv, counted by build/count.py
+Q.methods_owned	quotation	Gifts through committees owned by members include campaign committees, member-owned joint fundraisers and leadership PACs.	Gifts through committees owned by members include campaign committees, member-owned joint fundraisers and leadership PACs.	the study's sentence on whose committees a member's gifts go to	the repository's METHODS.md, word for word
+Q.methods_recipients	quotation	Recipients include the member's campaign committee, leadership PAC and joint fundraisers.	Recipients include the member's campaign committee, leadership PAC and joint fundraisers.	the main count's recipients	the repository's METHODS.md, word for word
+Q.methods_dated	quotation	Receipts dated in the employee extract span 2022-10-30 to 2026-10-29.	Receipts dated in the employee extract span 2022-10-30 to 2026-10-29.	what the dates are: receipts	the repository's METHODS.md, word for word
+Q.methods_notices	quotation	ActBlue and WinRed earmarks, 48-hour notices, documented shared allocations and reversals	ActBlue and WinRed earmarks, 48-hour notices, documented shared allocations and reversals	a part of it: the filings the study reads, among them 48-hour notices	the repository's METHODS.md, word for word
+Q.methods_shared	quotation	Shared fundraisers use the recorded allocation for that member.	Shared fundraisers use the recorded allocation for that member.	how a joint fundraiser's gift is counted for a member	the repository's METHODS.md, word for word
+Q.data_table	quotation	Dated employee contributions at amounts counted by the cards.	Dated employee contributions at amounts counted by the cards.	what the table data/money/frozen_employee_gifts.tsv is	the repository's DATA.md, word for word

@@ -1,0 +1,12 @@
+element_id	kind	size_px_on_1500	drawn	text	rests_on
+h1	headline	50	yes	454 of the 1,317 gifts from people who list Anthropic as their employer are dated the same day as another such giver's gift to the same member of Congress.	observed; lines
+sub	sub-head	32	yes	Deal each month's days out again among that month's gifts, 1,000 times: the highest count was 286, the average 240.	runs; shuffle_max; shuffle_mean_whole
+count	count line	26	yes	1,317 gifts · 98 givers · 212 members	lines; givers; members
+hist	label of the grey bars	26	yes	1,000 shuffles of the gifts' days inside each month	runs
+mark1	label of the average	26	yes	the average shuffle: 240	shuffle_mean_whole
+mark2	label of the highest	26	yes	the highest of 1,000: 286	runs; shuffle_max
+real	label of the red mark	34	yes	THE REAL CALENDAR: 454	observed
+axis	axis label	26	yes	gifts that share a member and a day with another giver's gift	
+foot1	foot	24	yes	A record of gifts shows who gave and who received, not why. An event, a joint fundraiser, a shared appeal or the day a committee enters its receipts can each put several givers on one day.	
+foot2	foot	23	yes	A date is the day the receiving committee's report gives for the gift (for 50 gifts, a conduit's report). Each shuffle keeps who gave to whom and in which month, and moves only the day.	dates.conduit
+foot3	foot	23	yes	The study's main count, one line per gift; the latest gift is dated Oct. 29, 2026. Made by scripts and AI models; not checked by a person.	last_date

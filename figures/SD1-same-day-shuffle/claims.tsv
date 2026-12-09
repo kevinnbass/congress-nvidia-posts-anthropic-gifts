@@ -1,0 +1,18 @@
+n	text	sentence	rests_on
+1	short	People who list Anthropic as their employer gave 1,317 gifts to members of Congress.	lines; Q.methods_recipients
+2	short	454 of them share a date and a member with another such giver's gift.	observed; lines
+3	short	I dealt each month's days out again 1,000 times.	runs
+4	short	The highest count was 286.	shuffle_max
+5	long	A thousand shuffles of the days never came close to the calendar as filed.	runs.word; runs_at_or_above; shuffle_max; observed
+6	long	98 givers who list Anthropic as their employer gave every gift in the study's main count.	givers; lines
+7	long	454 times.	observed
+8	long	About a third of the gifts.	observed_pct.words; observed_pct
+9	long	And do it a thousand times over.	runs.word; runs
+10	long	The highest of them all is 286.	shuffle_max
+11	long	Campaign committees, joint fundraisers and leadership PACs each come out well above their own shuffle.	kind.campaign_committee.ratio; kind.joint_fundraising_committee.ratio; kind.leadership_PAC.ratio; kind.campaign_committee.runs_at_or_above; kind.joint_fundraising_committee.runs_at_or_above; kind.leadership_PAC.runs_at_or_above
+12	long	And the last days before an election draw gifts from everyone: two of the six biggest days come from the 48-hour notices filed then, and the biggest of all, seven givers, falls five days before Utah's primary day.	big.notice_days; member_days_5plus.word; big5.date_from; big6.date_from; dates.notice_first; dates.notice_last; FEC.utah_48h; Q.methods_notices; largest_member_day.word; big1.days_to_primary; FEC.utah_primary
+13	long	The count is still 1.99 times its shuffle.	without_shares_conduits_notices.ratio; without_shares_conduits_notices.observed; without_shares_conduits_notices.shuffle_mean
+14	long	I took out the six biggest days instead.	member_days_5plus.word; member_days_5plus
+15	long	Still 1.84 times.	without_days_of_5plus.ratio; without_days_of_5plus.observed; without_days_of_5plus.shuffle_mean
+16	long	On the 149 days when two or more such givers gave to one member, employees of 20 other employers gave that member 102 gifts, against about 116 expected if their gifts were spread evenly over the month; counting only gifts of $1,000 or more, 11 against about 6.5.	member_days_2plus; member_days_2plus.rule; others_all.employers; others_all.two_plus.lines; others_all.two_plus.expected_whole; others_all.two_plus.expected; large.min_usd; others.two_plus.lines; others.two_plus.expected_1; others.two_plus.expected
+17	long	Only the days moved, and the count fell to about half.	shuffle_over_observed; shuffle_mean; observed
