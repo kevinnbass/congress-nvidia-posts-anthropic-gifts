@@ -1,0 +1,78 @@
+id	value	what	source
+H.n	431	House members on the lists of Dec. 7, 2026, with a row in the gifts study	record/house_members_dec7.tsv, counted (S2 less S3)
+H.with	149	of them with any gift of the main count (amount above zero)	record/house_members_dec7.tsv, counted (S1)
+H.seated	432	House members seated that day: the 431 with a row in the study and Mark Tedford, sworn in Nov. 30, 2026, who has none	H.n; S3 (the words of the House vacancies page as the study read it: Tedford's oath of Nov. 30, 2026); S2 (no row for him)
+G.count	anthropic_employee_all	the count drawn: the study's main count, gifts from people who list Anthropic as their employer, every year the study holds	S1; SM
+BEYER.all	40000.00	Don Beyer: the main count, dollars (drawn in whole dollars)	record/house_members_dec7.tsv (S1)
+BEYER.place	30th	Don Beyer: place among the House members by that amount (one more than the number with a larger amount)	record/house_members_dec7.tsv, counted
+BEYER.tied	1	Don Beyer: House members at that same amount, Don Beyer included	record/house_members_dec7.tsv, counted
+BEYER.pac	0.00	Don Beyer: gifts of Anthropic's PAC, dollars	record/house_members_dec7.tsv (S1, anthropic_pac)
+BEYER.lobbyist	0.00	Don Beyer: gifts of lobbyists registered for Anthropic, dollars	record/house_members_dec7.tsv (S1, anthropic_lobbyist)
+BEYER.any_channel	yes	Don Beyer: the study's flag for any gift by any channel	record/house_members_dec7.tsv (S1, anthropic_any_channel)
+BEYER.lines	11	Don Beyer: lines of the main count	record/authors_lines_main_count.tsv, counted (S4)
+BEYER.campaign	35000.00	Don Beyer: of them to the campaign committee, dollars	record/authors_lines_main_count.tsv, summed by kind
+BEYER.campaign_n	10	Don Beyer: lines to the campaign committee	record/authors_lines_main_count.tsv, counted by kind
+BEYER.lpac	5000.00	Don Beyer: of them to a leadership PAC, dollars	record/authors_lines_main_count.tsv, summed by kind
+BEYER.lpac_n	1	Don Beyer: lines to a leadership PAC	record/authors_lines_main_count.tsv, counted by kind
+BEYER.jfc	0.00	Don Beyer: of them to a joint fundraising committee, dollars	record/authors_lines_main_count.tsv, summed by kind
+BEYER.jfc_n	0	Don Beyer: lines to a joint fundraising committee	record/authors_lines_main_count.tsv, counted by kind
+BEYER.kinds_other	0	Don Beyer: lines of any other kind of committee	record/authors_lines_main_count.tsv, counted
+MALOY.all	35000.00	Celeste Maloy: the main count, dollars (drawn in whole dollars)	record/house_members_dec7.tsv (S1)
+MALOY.place	41st	Celeste Maloy: place among the House members by that amount (one more than the number with a larger amount)	record/house_members_dec7.tsv, counted
+MALOY.tied	4	Celeste Maloy: House members at that same amount, Celeste Maloy included	record/house_members_dec7.tsv, counted
+MALOY.pac	0.00	Celeste Maloy: gifts of Anthropic's PAC, dollars	record/house_members_dec7.tsv (S1, anthropic_pac)
+MALOY.lobbyist	0.00	Celeste Maloy: gifts of lobbyists registered for Anthropic, dollars	record/house_members_dec7.tsv (S1, anthropic_lobbyist)
+MALOY.any_channel	yes	Celeste Maloy: the study's flag for any gift by any channel	record/house_members_dec7.tsv (S1, anthropic_any_channel)
+MALOY.lines	10	Celeste Maloy: lines of the main count	record/authors_lines_main_count.tsv, counted (S4)
+MALOY.campaign	35000.00	Celeste Maloy: of them to the campaign committee, dollars	record/authors_lines_main_count.tsv, summed by kind
+MALOY.campaign_n	10	Celeste Maloy: lines to the campaign committee	record/authors_lines_main_count.tsv, counted by kind
+MALOY.lpac	0.00	Celeste Maloy: of them to a leadership PAC, dollars	record/authors_lines_main_count.tsv, summed by kind
+MALOY.lpac_n	0	Celeste Maloy: lines to a leadership PAC	record/authors_lines_main_count.tsv, counted by kind
+MALOY.jfc	0.00	Celeste Maloy: of them to a joint fundraising committee, dollars	record/authors_lines_main_count.tsv, summed by kind
+MALOY.jfc_n	0	Celeste Maloy: lines to a joint fundraising committee	record/authors_lines_main_count.tsv, counted by kind
+MALOY.kinds_other	0	Celeste Maloy: lines of any other kind of committee	record/authors_lines_main_count.tsv, counted
+JACOBS.all	0.00	Sara Jacobs: the main count, dollars (drawn in whole dollars)	record/house_members_dec7.tsv (S1)
+JACOBS.place	150th	Sara Jacobs: place among the House members by that amount (one more than the number with a larger amount)	record/house_members_dec7.tsv, counted
+JACOBS.tied	282	Sara Jacobs: House members at that same amount, Sara Jacobs included	record/house_members_dec7.tsv, counted
+JACOBS.pac	0.00	Sara Jacobs: gifts of Anthropic's PAC, dollars	record/house_members_dec7.tsv (S1, anthropic_pac)
+JACOBS.lobbyist	0.00	Sara Jacobs: gifts of lobbyists registered for Anthropic, dollars	record/house_members_dec7.tsv (S1, anthropic_lobbyist)
+JACOBS.any_channel	no	Sara Jacobs: the study's flag for any gift by any channel	record/house_members_dec7.tsv (S1, anthropic_any_channel)
+JACOBS.lines	0	Sara Jacobs: lines of the main count	record/authors_lines_main_count.tsv, counted (S4)
+JACOBS.campaign	0.00	Sara Jacobs: of them to the campaign committee, dollars	record/authors_lines_main_count.tsv, summed by kind
+JACOBS.campaign_n	0	Sara Jacobs: lines to the campaign committee	record/authors_lines_main_count.tsv, counted by kind
+JACOBS.lpac	0.00	Sara Jacobs: of them to a leadership PAC, dollars	record/authors_lines_main_count.tsv, summed by kind
+JACOBS.lpac_n	0	Sara Jacobs: lines to a leadership PAC	record/authors_lines_main_count.tsv, counted by kind
+JACOBS.jfc	0.00	Sara Jacobs: of them to a joint fundraising committee, dollars	record/authors_lines_main_count.tsv, summed by kind
+JACOBS.jfc_n	0	Sara Jacobs: lines to a joint fundraising committee	record/authors_lines_main_count.tsv, counted by kind
+JACOBS.kinds_other	0	Sara Jacobs: lines of any other kind of committee	record/authors_lines_main_count.tsv, counted
+AI.n	290	measures of this Congress with AI in the title, by the class of the entry MB6-committee-concentration	record/ai_titled_bills.tsv, counted (MB)
+HR9965.ai_class	in	H.R. 9965 in that table: in the class or left out	record/ai_titled_bills.tsv (MB)
+NAMED.n	34	bills that lobbying reports filed for Anthropic name by number, reports through 2026 Q3	record/bills_named.tsv, counted (MB)
+HR9965.named	no	H.R. 9965 among them	record/bills_named.tsv (MB)
+HR9925.named	yes	H.R. 9925 among them (the control: the search can find a bill)	record/bills_named.tsv (MB)
+H.two_of_three	0.2754	share of all sets of three of the H.n House members of which two or more are among the H.with with any gift of the main count (hypergeometric; four decimals)	record/house_members_dec7.tsv, counted
+AUTH.lines	21	the three authors' lines of the main count	record/authors_lines_main_count.tsv, counted (S4)
+AUTH.first	2025-12-11	the earliest date of the three authors' lines	record/authors_lines_main_count.tsv (S4)
+AUTH.last	2026-06-18	the latest date of the three authors' lines	record/authors_lines_main_count.tsv (S4)
+BEYER.occ_n	2	Don Beyer: lines that give Anthropic in the filing's occupation field and another employer	record/authors_lines_main_count.tsv, counted (S4, occupation_as_filed and employer_as_filed)
+BEYER.occ	7000.00	Don Beyer: those lines, dollars	record/authors_lines_main_count.tsv, summed
+BEYER.occ_dates	2026-05-03	Don Beyer: the dates of those lines	record/authors_lines_main_count.tsv (S4)
+BEYER.occ_employers	Software Engineer	Don Beyer: the employer those lines give	record/authors_lines_main_count.tsv (S4, employer_as_filed)
+JACOBS.nvidia	950.00	Sara Jacobs: gifts from people who list Nvidia as employer, dollars	record/house_members_dec7.tsv (S1, nvidia_employee_all)
+D.kind	2026-12-02	a discussion draft, released by the three that day; not introduced; no number	R1; D1 (no "H.R." followed by a number); N1; B2 (D.title_search)
+D.title_search	0	measures of the 119th Congress in the bill record as read whose title holds "Safe and Accountable Federal Evaluations", "Federal Evaluations on Artificial Intelligence", "Federal Evaluations of Artificial Intelligence" or "SAFE AI Act", letter case ignored (the control, the same search for H.R. 9965's title: 1)	B2 (every title element of the 20,371 measures)
+D.bill_record_newest_house	2026-12-04	the newest action of the House in the bill record as read	B2
+D.authors	Don Beyer; Sara Jacobs; Celeste Maloy	the draft's three authors	R1
+D.no_number	0	the draft text's count of "H.R." followed by a number (the bill record of H.R. 9965 holds 1: the control)	D1; B1
+D.402d1	Sec. 402(d)(1)	each covered developer is assigned a dedicated examination team	D1
+D.402d3	Sec. 402(d)(3)	members of each team stationed on the premises on a continuous basis	D1
+D.director	Sec. 3; Sec. 101(a)	the Director is the Director of CAISI, a unit within the Department of Commerce	D1
+D.301a	Sec. 301(a), (f)(3)	notice to CAISI, with access, before the deployments listed; no deployment before the period ends	D1
+D.203a	Sec. 203(a), (b)(1)	the Director may by rule require bounds that the developer sets in its framework	D1
+Q.q1	Sec. 402(d)(3)	quotation 1	D1
+Q.q2	Sec. 301(f)(2)	quotation 2	D1
+Q.q3	Sec. 203(b)(1)	quotation 3	D1
+Q.q4	Sec. 901(b)	quotation 4	D1
+Q.cover1	10^26	Sec. 4: the computing power of a frontier model, integer or floating-point operations, as the text layer prints it	D1
+Q.cover2	100000000	Sec. 4(b)(1)(B): dollars spent on training in the preceding 12-month period	D1
+B9965.introduced	2026-07-27	H.R. 9965's day of introduction	B1

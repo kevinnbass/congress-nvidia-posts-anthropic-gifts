@@ -1,0 +1,86 @@
+quote_id	source_id	words	place	printed_in
+Q001	D1	The Director shall station members of each team on the premises of the covered developer on a continuous basis	Sec. 402	claims.tsv; elements.tsv
+Q002	D1	the applicable notice period is 30 days.	Sec. 301	claims.tsv; elements.tsv
+Q003	D1	may include requirements that a covered developer	Sec. 203	elements.tsv
+Q004	D1	specify in its framework, and adhere to, bounds on the rate of growth in capabilities	Sec. 203	elements.tsv
+Q005	D1	Nothing in this Act preempts, displaces, or limits the authority of a State	Sec. 901	elements.tsv
+Q006	D1	to adopt or enforce a requirement that is more protective than a requirement of this Act	Sec. 901	elements.tsv
+Q007	D1	not less than 10^26 integer or floating-point operations	Sec. 4	elements.tsv
+Q008	D1	spent not less than $100,000,000	Sec. 4	elements.tsv
+Q009	D1	during the preceding 12-month period	Sec. 4	elements.tsv
+Q010	D1	The Director may, by rule, modify the frequency of examinations under section 402(c)(1) and the assignment of resident examination teams under section 402(d) for covered developers described in paragraph (4), consistent with the capabilities of their frontier models and the risks presented within each covered risk domain.	Sec. 4	LIMITS.md
+Q011	D1	members of each team	Sec. 402	LIMITS.md
+Q012	D1	in such number as the Director determines necessary, consistent with the approved access plan.	Sec. 402	LIMITS.md
+Q013	D1	the approved access plan	Sec. 402	LIMITS.md
+Q014	D1	Personnel of a verifier, or of an applicant authorized under section 105(d), may be stationed on the premises of a covered developer only as provided in the approved access plan.	Sec. 402	LIMITS.md
+Q015	D1	the model access plan	Sec. 905	LIMITS.md
+Q016	D1	The facilities, areas, hours, and number and roles of examiner personnel for on-site presence under section 402(d), and the workspace and the notice of and access to meetings to be provided under that section.	Sec. 403	LIMITS.md
+Q017	D1	An objection stays only the provisions to which it is addressed, and every other provision takes effect.	Sec. 403	LIMITS.md
+Q018	D1	The duties imposed by subsections (a) and (e) of this section, and by section 402(d), are enforceable only as provided in this subsection.	Sec. 403	LIMITS.md
+Q019	D1	shall cease to have effect on the date that is 10 years after the date of enactment of this Act, unless reauthorized by Act of Congress.	Sec. 907	LIMITS.md
+Q020	D1	means the Director of CAISI.	Sec. 3	LIMITS.md
+Q021	D1	The Center for AI Standards and Innovation is established as a distinct organizational unit within the Department of Commerce.	Sec. 101	LIMITS.md
+Q022	D1	CAISI shall be headed by a Director, appointed by the President by and with the advice and consent of the Senate.	Sec. 102	LIMITS.md
+Q023	D1	The Director shall assign to each covered developer a dedicated examination team responsible for its continuous supervision.	Sec. 402	LIMITS.md
+Q024	D1	The Director shall rotate the members of each examination team, and the personnel of the evaluation unit assigned to any covered developer, at intervals not exceeding 3 years.	Sec. 402	LIMITS.md
+Q025	D1	A covered developer shall provide team members stationed on its premises with dedicated workspace, notice of and access to meetings relevant to the implementation of its framework, and access under section 403.	Sec. 402	LIMITS.md
+Q026	R1	released the discussion draft text for the bipartisan SAFE AI Act	the release	LIMITS.md
+Q027	R1	The members previously released an outline of the bipartisan bill last month.	the release	LIMITS.md
+Q028	N1	publicly circulated the discussion draft	the article's text	LIMITS.md
+Q029	N1	with the ultimate goal of formally introducing the legislation	the article's text	LIMITS.md
+Q030	R1	The SAFE AI Act is the strongest frontier AI safety proposal that has been introduced in Congress	the release	LIMITS.md
+Q031	D1	This title shall take effect on the date of the enactment of this Act and shall apply to conduct occurring, and injuries arising, on or after that date.	Sec. 807	LIMITS.md
+Q032	D1	Each action described in the following table shall be completed not later than the period specified, measured from the date of enactment of this Act.	Sec. 905	LIMITS.md
+Q033	D1	12 months The Director publishes the model access plan.	Sec. 905	LIMITS.md
+Q034	D1	15 months The Director assigns an examination team to each covered developer	Sec. 905	LIMITS.md
+Q035	D1	18 months CAISI begins the first examinations. The Director publishes the date on	Sec. 905	LIMITS.md
+Q036	D1	Not later than 60 days after the Director first assigns an examination team	Sec. 403	LIMITS.md
+Q037	D1	Not later than 30 days after receiving the proposal	Sec. 403	LIMITS.md
+Q038	D1	An approved plan takes effect 30 days after service or, if earlier, upon the written acceptance of the covered developer	Sec. 403	LIMITS.md
+Q039	D1	RESIDENT EXAMINATION TEAMS	Sec. 402	LIMITS.md
+Q040	D1	APPLICABLE NOTICE PERIOD	Sec. 301	LIMITS.md
+Q041	D1	STATE AUTHORITY PRESERVED	Sec. 901	LIMITS.md
+Q042	D1	REQUIREMENTS FOR AUTOMATED AI RESEARCH AND DEVELOPMENT	Sec. 203	LIMITS.md
+Q043	D1	A covered developer shall notify CAISI, and provide the access described in subsection (e), not less than the applicable notice period before	Sec. 301	LIMITS.md
+Q044	D1	Nothing in this section conditions a deployment, or the commencement of an activity, on the approval of CAISI.	Sec. 301	LIMITS.md
+Q045	D1	Title III shall apply beginning on the date on which examinations begin	Sec. 905	LIMITS.md
+Q046	D1	Until a rule under paragraph (1) first takes effect, the applicable notice period is 30 days.	Sec. 301	LIMITS.md
+Q047	D1	The applicable notice period is the period prescribed by the Director by rule, which shall be not less than 15 days and which may differ among covered risk domains, classes of frontier models or covered systems, and types of deployment or activity.	Sec. 301	LIMITS.md
+Q048	D1	A covered developer may not deploy the model, or begin the activity, before the applicable notice period, including any extension under subsection (g), expires.	Sec. 301	LIMITS.md
+Q049	D1	The Director may extend a notice period once, by not more than 15 days, for cause stated in writing to the covered developer.	Sec. 301	LIMITS.md
+Q050	D1	the Director may extend the notice period a second time, by not more than 15 days, for cause stated in writing.	Sec. 301	LIMITS.md
+Q051	D1	A requirement under this section may take the form of bounds or procedures specified by covered developers subject to minimum requirements, bounds or levels specified by the Director, or any combination.	Sec. 203	LIMITS.md
+Q052	D1	In establishing or revising the minimum Federal safety requirements for the covered risk domain described in section 201(a)(3), the Director may prescribe, by rule, requirements concerning how automated AI R&D relates to the rate of growth in the capabilities of frontier models	Sec. 203	LIMITS.md
+Q053	D1	Requirements under subsection (a)	Sec. 203	LIMITS.md
+Q054	D1	or on inputs to the development of frontier models, or procedures by which it will establish and revise such bounds	Sec. 203	LIMITS.md
+Q055	D1	or that covers conduct not covered by this Act	Sec. 901	LIMITS.md
+Q056	D1	except as provided in section 105(h)(3)	Sec. 901	LIMITS.md
+Q057	D1	to regulate artificial intelligence models and developers that are not frontier models or covered developers.	Sec. 901	LIMITS.md
+Q058	D1	satisfies a requirement of the law of a State only to the extent that	Sec. 901	LIMITS.md
+Q059	D1	covers the same conduct	Sec. 901	LIMITS.md
+Q060	D1	is at least as protective of public safety and national security as the requirement of State law.	Sec. 901	LIMITS.md
+Q061	D1	except as subsection (d) provides, subsection (a) is the only basis on which this Act or an agency action under this Act may preempt, displace, or limit a requirement, right, cause of action, remedy, penalty, or enforcement authority under State law.	Sec. 901	LIMITS.md
+Q062	D1	A requirement of State law is displaced solely to the extent that simultaneous compliance with that requirement and an obligation imposed by a valid order issued under this Act, including an access plan approved under section 403, is physically impossible, and only while that obligation is in effect and not stayed.	Sec. 901	LIMITS.md
+Q063	D1	has trained, or has begun training, a frontier model; and	Sec. 4	LIMITS.md
+Q064	D1	remains one, whether or not it continues to meet paragraph (1)(B)	Sec. 4	LIMITS.md
+Q065	D1	has spent not less than $10,000,000, as adjusted under section 6(2), in the aggregate on the production of that model, including the training of the model and the acquisition of model outputs or other data used in its distillation.	Sec. 4	LIMITS.md
+Q066	D1	Paragraph (4) applies beginning on the date on which minimum Federal safety requirements first take effect for any covered risk domain.	Sec. 4	LIMITS.md
+Q067	D1	together with its affiliates	Sec. 4	LIMITS.md
+Q068	D1	undergoing training intended to use	Sec. 4	LIMITS.md
+Q069	D1	as adjusted under section 6	Sec. 4	LIMITS.md
+Q070	D1	An artificial intelligence model that meets capability-based criteria established under section 6(3) is also a frontier model.	Sec. 4	LIMITS.md
+Q071	SM	Receipts dated in the employee extract span 2022-10-30 to 2026-10-29.	METHODS.md	LIMITS.md
+Q072	SM	Gifts through committees owned by members include campaign committees, member-owned joint fundraisers and leadership PACs.	METHODS.md	LIMITS.md
+Q073	SM	Recipients include the member's campaign committee, leadership PAC and joint fundraisers.	METHODS.md	LIMITS.md
+Q074	SM	The cards can use first-filed employer labels and member-specific receipt, identity and conduit rules.	METHODS.md	LIMITS.md
+Q075	B1	AI Threat Output and Monitoring Incident Containment Act	the bill record	LIMITS.md
+Q076	B1	Rep. Maloy, Celeste [R-UT-2]	the bill record	LIMITS.md
+Q077	B1	Rep. Jacobs, Sara [D-CA-51]	the bill record	LIMITS.md
+Q078	B1	Referred to the House Committee on Science, Space, and Technology.	the bill record	LIMITS.md
+Q079	MB	a bill or resolution whose title as the bill record displays it, or whose official title, holds	LIMITS.md of that entry	LIMITS.md
+Q080	MB	(in any letter case), the letters AI standing for artificial intelligence; the token AI/AN (American Indian and Alaska Native) is not.	LIMITS.md of that entry	LIMITS.md
+Q081	X1	would be set by the federal government, not AI companies	the post	claims.tsv
+Q082	D1	bounds on the rate of growth in capabilities	Sec. 203	claims.tsv
+Q083	D1	to adopt or enforce a requirement that is more protective	Sec. 901	claims.tsv
+Q084	X2	the most aggressive, comprehensive AI safety bill seen in Congress	the post	claims.tsv
+Q085	B2	A bill to require providers of certain artificial intelligence systems to implement child safety by design, parental settings, and independent audits, to prohibit child targeted advertising and the sale or sharing of children's personal information, and for other purposes.	the bill record: the official title of S. 4855	record/ai_titled_bills.tsv

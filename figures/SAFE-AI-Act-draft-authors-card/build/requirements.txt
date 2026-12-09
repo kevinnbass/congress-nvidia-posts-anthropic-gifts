@@ -1,0 +1,2 @@
+# Rendering figure.png (build/build.py --render): Playwright for Python, which drives Google Chrome 158.0.8127.88.
+playwright==1.62.0

@@ -1,0 +1,23 @@
+claim_id	text	sentence	rests_on
+C1	CLAIM	The SAFE AI Act draft would station members of an examination team on the premises of each covered developer on a continuous basis.	D.402d1; D.402d3; D.kind
+C2	CLAIM	Gifts to its authors from people who list Anthropic as their employer: Beyer $40,000, Maloy $35,000, Jacobs $0.	D.authors; G.count; BEYER.all; MALOY.all; JACOBS.all
+C3	CLAIM	149 of 431 House members got any such gift.	H.with; H.n
+L1	LONG	Rep. Beyer says the rules in his SAFE AI Act "would be set by the federal government, not AI companies".	X1
+L2	LONG	It is a discussion draft, released by Beyer, Sara Jacobs and Celeste Maloy on Dec. 2.	D.kind; D.authors; R1
+L3	LONG	Not yet introduced. No bill number.	D.kind; D.no_number; N1
+L4	LONG	A developer with a frontier model that spent at least $100 million training AI models in the past year.	Q.cover2
+L5	LONG	The Director of CAISI, a unit of the Commerce Department, assigns each covered developer its own examination team.	D.director; D.402d1
+L6	LONG	And "The Director shall station members of each team on the premises of the covered developer on a continuous basis ...".	Q.q1; D1
+L7	LONG	Before it deploys a new frontier model in the ways the draft lists, a lab must notify CAISI and give it access.	D.301a
+L8	LONG	By default "the applicable notice period is 30 days."	Q.q2; D1
+L9	LONG	It may not deploy until the period runs out.	D.301a
+L10	LONG	The Director may require a lab to set, and keep to, "bounds on the rate of growth in capabilities".	Q.q3; D.203a; D1
+L11	LONG	The draft says nothing in it limits a State's power "to adopt or enforce a requirement that is more protective".	Q.q4; D1
+L12	LONG	Rep. Jacobs calls it "the most aggressive, comprehensive AI safety bill seen in Congress".	X2
+L13	LONG	Beyer's committees received $40,000 in gifts from people who list Anthropic as their employer.	BEYER.all; BEYER.campaign; BEYER.lpac; G.count
+L14	LONG	30th of the 431 House members.	BEYER.place; H.n
+L15	LONG	Maloy's campaign committee received $35,000 from the same kind of givers.	MALOY.all; MALOY.campaign
+L16	LONG	Four members stand at that figure.	MALOY.tied
+L17	LONG	Jacobs received no such gift.	JACOBS.all; JACOBS.any_channel
+L18	LONG	For scale: 149 of the 431 House members received any such gift.	H.with; H.n
+L19	LONG	Congressman, you wrote that these rules would be set by the government, not AI companies.	X1

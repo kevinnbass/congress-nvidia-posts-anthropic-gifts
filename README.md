@@ -208,6 +208,7 @@ Each folder under `figures/` holds one figure as built, the table of every strin
 | Of the 10 largest recipients of gifts from Anthropic's employees in each chamber, 3 in the House and 4 in the Senate sponsor one of the 34 bills that lobbying reports filed for Anthropic name by number; of those bills' sponsors, 5 of 12 in the House and 1 of 13 in the Senate received no such gift. | [figures/MB3-both-directions/](figures/MB3-both-directions/) |
 | Tom Cotton sponsors 3 of the 34 bills that lobbying reports filed for Anthropic name by number. | [figures/C1-cotton-three-listed-bills/](figures/C1-cotton-three-listed-bills/) |
 | Reports filed for Anthropic name 9 chip and AI trade bills. House Foreign Affairs ordered 3 to be reported; none has been reported or passed. | [figures/MB1-chip-export-bills-map/](figures/MB1-chip-export-bills-map/) |
+| Reps. Beyer, Jacobs and Maloy's SAFE AI Act draft would station members of an examination team on the premises of each covered AI developer, on a continuous basis. | [figures/SAFE-AI-Act-draft-authors-card/](figures/SAFE-AI-Act-draft-authors-card/) |
 
 ## Reproduce
 

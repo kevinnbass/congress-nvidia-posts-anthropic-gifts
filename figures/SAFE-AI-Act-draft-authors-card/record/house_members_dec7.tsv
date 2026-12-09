@@ -1,0 +1,432 @@
+bioguide	name	party	state	anthropic_employee_all	anthropic_pac	anthropic_lobbyist	anthropic_any_channel	nvidia_employee_all
+A000055	Robert B. Aderholt	R	AL	0.00	0.00	0.00	no	0.00
+A000148	Jake Auchincloss	D	MA	46250.00	0.00	1500.00	yes	0.00
+A000369	Mark E. Amodei	R	NV	0.00	0.00	0.00	no	0.00
+A000370	Alma S. Adams	D	NC	0.00	0.00	0.00	no	0.00
+A000371	Pete Aguilar	D	CA	30000.00	3500.00	4750.00	yes	20.00
+A000372	Rick W. Allen	R	GA	0.00	0.00	0.00	no	0.00
+A000375	Jodey C. Arrington	R	TX	0.00	0.00	0.00	no	0.00
+A000379	Mark Alford	R	MO	0.00	0.00	500.00	yes	0.00
+A000380	Gabe Amo	D	RI	29500.00	3500.00	2750.00	yes	0.00
+A000381	Yassamin Ansari	D	AZ	14000.00	0.00	0.00	yes	42.69
+B000490	Sanford D. Bishop, Jr.	D	GA	0.00	0.00	0.00	no	0.00
+B000668	Cliff Bentz	R	OR	0.00	0.00	0.00	no	0.00
+B000740	Stephanie I. Bice	R	OK	0.00	0.00	4500.00	yes	0.00
+B000825	Lauren Boebert	R	CO	0.00	0.00	0.00	no	0.00
+B001257	Gus M. Bilirakis	R	FL	0.00	3500.00	0.00	yes	0.00
+B001260	Vern Buchanan	R	FL	0.00	0.00	0.00	no	0.00
+B001278	Suzanne Bonamici	D	OR	0.00	0.00	0.00	no	1000.00
+B001281	Joyce Beatty	D	OH	0.00	0.00	0.00	no	0.00
+B001282	Andy Barr	R	KY	0.00	0.00	0.00	no	0.00
+B001285	Julia Brownley	D	CA	0.00	0.00	0.00	no	5.00
+B001287	Ami Bera	D	CA	0.00	1500.00	1000.00	yes	0.00
+B001291	Brian Babin	R	TX	0.00	0.00	1000.00	yes	0.00
+B001292	Donald S. Beyer, Jr.	D	VA	40000.00	0.00	0.00	yes	7.69
+B001295	Mike Bost	R	IL	0.00	0.00	0.00	no	0.00
+B001296	Brendan F. Boyle	D	PA	0.00	0.00	0.00	no	0.00
+B001298	Don Bacon	R	NE	0.00	0.00	0.00	no	0.00
+B001300	Nanette Diaz Barragán	D	CA	0.00	0.00	0.00	no	0.00
+B001301	Jack Bergman	R	MI	0.00	0.00	500.00	yes	0.00
+B001302	Andy Biggs	R	AZ	0.00	0.00	0.00	no	0.00
+B001306	Troy Balderson	R	OH	30000.00	3500.00	1000.00	yes	0.00
+B001307	James R. Baird	R	IN	0.00	0.00	0.00	no	0.00
+B001309	Tim Burchett	R	TN	0.00	0.00	0.00	no	0.00
+B001313	Shontel M. Brown	D	OH	0.00	0.00	0.00	no	0.00
+B001314	Aaron Bean	R	FL	0.00	0.00	3500.00	yes	0.00
+B001315	Nikki Budzinski	D	IL	1000.00	0.00	1000.00	yes	0.00
+B001316	Eric Burlison	R	MO	0.00	0.00	500.00	yes	0.00
+B001317	Josh Brecheen	R	OK	0.00	0.00	0.00	no	0.00
+B001318	Becca Balint	D	VT	20500.00	0.00	0.00	yes	0.00
+B001321	Tom Barrett	R	MI	50000.00	2500.00	500.00	yes	0.00
+B001322	Michael Baumgartner	R	WA	0.00	1500.00	0.00	yes	0.00
+B001323	Nicholas J. Begich III	R	AK	0.00	0.00	0.00	no	0.00
+B001324	Wesley Bell	D	MO	0.00	0.00	0.00	no	0.00
+B001325	Sheri Biggs	R	SC	0.00	0.00	0.00	no	0.00
+B001326	Janelle S. Bynum	D	OR	3500.00	0.00	0.00	yes	5872.59
+B001327	Robert P. Bresnahan, Jr.	R	PA	0.00	0.00	500.00	yes	0.00
+B001328	Everton Blair Jr.	D	GA	0.00	0.00	0.00	no	15.00
+C000059	Ken Calvert	R	CA	0.00	0.00	2000.00	yes	0.00
+C000537	James E. Clyburn	D	SC	17500.00	0.00	0.00	yes	0.00
+C001039	Kat Cammack	R	FL	0.00	0.00	0.00	no	0.00
+C001051	John R. Carter	R	TX	0.00	0.00	1000.00	yes	0.00
+C001053	Tom Cole	R	OK	0.00	0.00	0.00	no	0.00
+C001055	Ed Case	D	HI	0.00	0.00	0.00	no	0.00
+C001059	Jim Costa	D	CA	0.00	0.00	0.00	no	0.00
+C001061	Emanuel Cleaver	D	MO	3500.00	0.00	0.00	yes	0.00
+C001063	Henry Cuellar	D	TX	41000.00	1250.00	1000.00	yes	1000.00
+C001066	Kathy Castor	D	FL	15111.11	0.00	2500.00	yes	1055.00
+C001067	Yvette D. Clarke	D	NY	14000.00	0.00	0.00	yes	0.00
+C001068	Steve Cohen	D	TN	0.00	0.00	0.00	no	0.00
+C001069	Joe Courtney	D	CT	0.00	0.00	0.00	no	0.00
+C001072	André Carson	D	IN	0.00	0.00	0.00	no	3625.00
+C001080	Judy Chu	D	CA	0.00	0.00	0.00	no	0.00
+C001087	"Eric A. ""Rick"" Crawford"	R	AR	45500.00	1000.00	3500.00	yes	0.00
+C001091	Joaquin Castro	D	TX	0.00	0.00	0.00	no	250.00
+C001101	Katherine M. Clark	D	MA	42500.00	3500.00	18500.00	yes	0.00
+C001103	"Earl L. ""Buddy"" Carter"	R	GA	0.00	0.00	1000.00	yes	0.00
+C001108	James Comer	R	KY	0.00	0.00	0.00	no	0.00
+C001110	J. Luis Correa	D	CA	250.00	0.00	2000.00	yes	0.00
+C001112	Salud O. Carbajal	D	CA	0.00	0.00	2500.00	yes	0.00
+C001115	Michael Cloud	R	TX	0.00	0.00	0.00	no	0.00
+C001116	Andrew S. Clyde	R	GA	0.00	0.00	0.00	no	500.00
+C001117	Sean Casten	D	IL	0.00	0.00	500.00	yes	0.00
+C001118	Ben Cline	R	VA	37500.00	0.00	0.00	yes	0.00
+C001119	Angie Craig	D	MN	29000.00	0.00	1500.00	yes	1100.00
+C001120	Dan Crenshaw	R	TX	3500.00	0.00	500.00	yes	450.00
+C001121	Jason Crow	D	CO	0.00	0.00	0.00	no	820.00
+C001123	Gilbert Ray Cisneros, Jr.	D	CA	0.00	0.00	0.00	no	0.00
+C001125	Troy A. Carter	D	LA	44500.00	2500.00	0.00	yes	0.00
+C001126	Mike Carey	R	OH	0.00	0.00	2000.00	yes	0.00
+C001129	Mike Collins	R	GA	0.00	0.00	1000.00	yes	45.00
+C001130	Jasmine Crockett	D	TX	175.00	0.00	0.00	yes	1127.50
+C001131	Greg Casar	D	TX	31500.00	0.00	0.00	yes	0.00
+C001132	Elijah Crane	R	AZ	0.00	0.00	0.00	no	0.00
+C001133	Juan Ciscomani	R	AZ	0.00	0.00	2000.00	yes	0.00
+C001136	Herbert C. Conaway, Jr.	D	NJ	0.00	1250.00	0.00	yes	0.00
+C001137	Jeff Crank	R	CO	0.00	0.00	500.00	yes	0.00
+D000032	Byron Donalds	R	FL	0.00	0.00	0.00	no	0.00
+D000096	Danny K. Davis	D	IL	0.00	0.00	0.00	no	0.00
+D000197	Diana DeGette	D	CO	12000.00	0.00	4750.00	yes	0.00
+D000216	Rosa L. DeLauro	D	CT	0.00	0.00	0.00	no	0.00
+D000230	Donald G. Davis	D	NC	10900.00	1250.00	0.00	yes	2795.00
+D000399	Lloyd Doggett	D	TX	0.00	0.00	0.00	no	500.00
+D000530	Christopher R. Deluzio	D	PA	5000.00	0.00	0.00	yes	2020.00
+D000594	Monica De La Cruz	R	TX	0.00	0.00	0.00	no	578.75
+D000600	Mario Diaz-Balart	R	FL	0.00	0.00	0.00	no	0.00
+D000616	Scott DesJarlais	R	TN	0.00	0.00	0.00	no	0.00
+D000617	Suzan K. DelBene	D	WA	30000.00	0.00	0.00	yes	106.00
+D000623	Mark DeSaulnier	D	CA	0.00	0.00	500.00	yes	0.00
+D000624	Debbie Dingell	D	MI	34000.00	0.00	3750.00	yes	0.00
+D000626	Warren Davidson	R	OH	0.00	0.00	0.00	no	0.00
+D000628	Neal P. Dunn	R	FL	0.00	0.00	0.00	no	0.00
+D000629	Sharice Davids	D	KS	0.00	0.00	500.00	yes	25.00
+D000631	Madeleine Dean	D	PA	20500.00	0.00	0.00	yes	0.00
+D000634	Troy Downing	R	MT	0.00	0.00	0.00	no	0.00
+D000635	Maxine Dexter	D	OR	0.00	0.00	0.00	no	1000.00
+E000071	Jake Ellzey	R	TX	0.00	0.00	5500.00	yes	200.00
+E000235	Mike Ezell	R	MS	0.00	0.00	500.00	yes	0.00
+E000246	Chuck Edwards	R	NC	0.00	0.00	0.00	no	0.00
+E000294	Tom Emmer	R	MN	50330.58	3500.00	6000.00	yes	0.00
+E000296	Dwight Evans	D	PA	0.00	0.00	0.00	no	0.00
+E000297	Adriano Espaillat	D	NY	0.00	0.00	0.00	no	0.00
+E000298	Ron Estes	R	KS	0.00	0.00	3500.00	yes	0.00
+E000299	Veronica Escobar	D	TX	0.00	0.00	0.00	no	0.00
+E000300	Gabe Evans	R	CO	0.00	0.00	2000.00	yes	0.00
+E000301	Sarah Elfreth	D	MD	0.00	0.00	0.00	no	7.69
+F000110	Cleo Fields	D	LA	0.00	0.00	0.00	no	50.00
+F000246	Pat Fallon	R	TX	8500.00	0.00	4500.00	yes	0.00
+F000446	Randy Feenstra	R	IA	0.00	0.00	1500.00	yes	0.00
+F000450	Virginia Foxx	R	NC	0.00	0.00	0.00	no	0.00
+F000454	Bill Foster	D	IL	36500.00	0.00	0.00	yes	0.00
+F000459	"Charles J. ""Chuck"" Fleischmann"	R	TN	3500.00	0.00	0.00	yes	0.00
+F000462	Lois Frankel	D	FL	0.00	0.00	0.00	no	0.00
+F000466	Brian K. Fitzpatrick	R	PA	3500.00	0.00	0.00	yes	0.00
+F000468	Lizzie Fletcher	D	TX	5000.00	0.00	500.00	yes	0.00
+F000469	Russ Fulcher	R	ID	0.00	0.00	0.00	no	0.00
+F000470	Michelle Fischbach	R	MN	0.00	0.00	0.00	no	0.00
+F000471	Scott Fitzgerald	R	WI	35280.99	0.00	4000.00	yes	0.00
+F000472	Scott Franklin	R	FL	0.00	2500.00	1000.00	yes	0.00
+F000474	Mike Flood	R	NE	0.00	0.00	0.00	no	0.00
+F000475	Brad Finstad	R	MN	0.00	0.00	0.00	no	0.00
+F000476	Maxwell Frost	D	FL	17500.00	0.00	0.00	yes	54.00
+F000477	Valerie P. Foushee	D	NC	22500.00	0.00	1000.00	yes	2350.00
+F000478	Russell Fry	R	SC	35000.00	2500.00	1000.00	yes	0.00
+F000480	Vince Fong	R	CA	7000.00	3500.00	0.00	yes	3500.00
+F000481	Shomari Figures	D	AL	10111.12	0.00	250.00	yes	512.50
+F000482	Julie Fedorchak	R	ND	0.00	0.00	500.00	yes	0.00
+F000483	Laura Friedman	D	CA	0.00	0.00	0.00	no	0.00
+F000484	Randy Fine	R	FL	0.00	0.00	3500.00	yes	25.50
+F000485	Clay Fuller	R	GA	0.00	0.00	0.00	no	0.00
+G000546	Sam Graves	R	MO	0.00	0.00	0.00	no	0.00
+G000553	Al Green	D	TX	0.00	0.00	0.00	no	1065.00
+G000558	Brett Guthrie	R	KY	147413.22	3500.00	8000.00	yes	0.00
+G000559	John Garamendi	D	CA	0.00	0.00	0.00	no	0.00
+G000565	Paul A. Gosar	R	AZ	0.00	0.00	0.00	no	0.00
+G000568	H. Morgan Griffith	R	VA	3500.00	0.00	1500.00	yes	0.00
+G000576	Glenn Grothman	R	WI	0.00	0.00	500.00	yes	0.00
+G000581	Vicente Gonzalez	D	TX	7000.00	1500.00	2000.00	yes	8966.67
+G000583	Josh Gottheimer	D	NJ	24000.00	0.00	0.00	yes	0.00
+G000586	"Jesús G. ""Chuy"" García"	D	IL	0.00	0.00	0.00	no	0.00
+G000587	Sylvia R. Garcia	D	TX	0.00	0.00	0.00	no	0.00
+G000589	Lance Gooden	R	TX	17000.00	1000.00	500.00	yes	0.00
+G000591	Michael Guest	R	MS	0.00	0.00	1000.00	yes	0.00
+G000592	Jared F. Golden	D	ME	0.00	0.00	0.00	no	0.00
+G000593	Carlos A. Gimenez	R	FL	0.00	0.00	500.00	yes	0.00
+G000597	Andrew R. Garbarino	R	NY	47000.00	0.00	4000.00	yes	0.00
+G000598	Robert Garcia	D	CA	0.00	0.00	0.00	no	110.00
+G000599	Daniel S. Goldman	D	NY	5.00	0.00	0.00	yes	0.00
+G000600	Marie Gluesenkamp Perez	D	WA	9560.00	0.00	0.00	yes	6992.59
+G000601	Craig A. Goldman	R	TX	0.00	0.00	0.00	no	0.00
+G000602	Laura Gillen	D	NY	6000.00	0.00	0.00	yes	1785.00
+G000603	Brandon Gill	R	TX	0.00	0.00	500.00	yes	368.63
+G000604	Maggie Goodlander	D	NH	47350.00	0.00	0.00	yes	0.00
+G000605	Adam Gray	D	CA	6725.00	0.00	0.00	yes	5600.92
+G000606	Adelita S. Grijalva	D	AZ	0.00	0.00	0.00	no	0.00
+G000607	James Gallagher	R	CA	0.00	0.00	0.00	no	0.00
+H000874	Steny H. Hoyer	D	MD	0.00	0.00	0.00	no	97.50
+H001047	James A. Himes	D	CT	29000.00	2000.00	0.00	yes	0.00
+H001052	Andy Harris	R	MD	17000.00	0.00	0.00	yes	0.00
+H001058	Bill Huizenga	R	MI	30000.00	3500.00	1500.00	yes	0.00
+H001066	Steven Horsford	D	NV	34000.00	0.00	0.00	yes	1525.00
+H001067	Richard Hudson	R	NC	50000.00	2500.00	3000.00	yes	0.00
+H001068	Jared Huffman	D	CA	0.00	0.00	0.00	no	0.00
+H001072	J. French Hill	R	AR	34000.00	1500.00	11000.00	yes	0.00
+H001077	Clay Higgins	R	LA	0.00	0.00	0.00	no	0.00
+H001081	Jahana Hayes	D	CT	3500.00	0.00	0.00	yes	0.00
+H001085	Chrissy Houlahan	D	PA	0.00	0.00	0.00	no	0.00
+H001086	Diana Harshbarger	R	TN	0.00	0.00	1000.00	yes	0.00
+H001090	Josh Harder	D	CA	0.00	0.00	0.00	no	8140.00
+H001091	Ashley Hinson	R	IA	7000.00	0.00	15500.00	yes	270.00
+H001093	Erin Houchin	R	IN	18400.00	1000.00	1000.00	yes	0.00
+H001094	Val T. Hoyle	D	OR	0.00	0.00	0.00	no	1500.00
+H001095	Wesley Hunt	R	TX	0.00	0.00	0.00	no	0.00
+H001096	Harriet M. Hageman	R	WY	0.00	0.00	6000.00	yes	0.40
+H001098	Abraham J. Hamadeh	R	AZ	0.00	0.00	0.00	no	0.00
+H001099	Mike Haridopolos	R	FL	0.00	0.00	500.00	yes	0.00
+H001100	Jeff Hurd	R	CO	0.00	0.00	2000.00	yes	0.00
+H001101	Pat Harrigan	R	NC	7000.00	2500.00	1500.00	yes	0.00
+H001102	Mark Harris	R	NC	0.00	0.00	0.00	no	0.00
+I000056	Darrell Issa	R	CA	0.00	0.00	0.00	no	0.00
+I000058	Glenn Ivey	D	MD	0.00	0.00	0.00	no	0.00
+J000288	"Henry C. ""Hank"" Johnson, Jr."	D	GA	0.00	0.00	0.00	no	0.00
+J000289	Jim Jordan	R	OH	12000.00	0.00	18500.00	yes	101.00
+J000294	Hakeem S. Jeffries	D	NY	3500.00	0.00	0.00	yes	763.00
+J000295	David P. Joyce	R	OH	0.00	0.00	0.00	no	0.00
+J000298	Pramila Jayapal	D	WA	21500.00	0.00	0.00	yes	2064.45
+J000299	Mike Johnson	R	LA	22000.00	0.00	16000.00	yes	152.50
+J000301	Dusty Johnson	R	SD	0.00	0.00	0.00	no	0.00
+J000302	John Joyce	R	PA	0.00	0.00	2500.00	yes	0.00
+J000304	Ronny Jackson	R	TX	0.00	0.00	0.00	no	1.00
+J000305	Sara Jacobs	D	CA	0.00	0.00	0.00	no	950.00
+J000307	John James	R	MI	0.00	0.00	0.00	no	0.00
+J000309	Jonathan L. Jackson	D	IL	0.00	0.00	0.00	no	0.00
+J000310	Julie Johnson	D	TX	0.00	0.00	0.00	no	21.00
+J000311	Brian Jack	R	GA	0.00	0.00	4250.00	yes	0.00
+K000009	Marcy Kaptur	D	OH	4500.00	1500.00	0.00	yes	1027.50
+K000375	William R. Keating	D	MA	0.00	0.00	0.00	no	0.00
+K000376	Mike Kelly	R	PA	0.00	0.00	0.00	no	0.00
+K000385	Robin L. Kelly	D	IL	0.00	0.00	0.00	no	150.00
+K000388	Trent Kelly	R	MS	0.00	0.00	0.00	no	0.00
+K000389	Ro Khanna	D	CA	55800.00	0.00	0.00	yes	28176.00
+K000391	Raja Krishnamoorthi	D	IL	37035.00	0.00	500.00	yes	1880.00
+K000392	David Kustoff	R	TN	0.00	0.00	1500.00	yes	0.00
+K000397	Young Kim	R	CA	1857.15	0.00	0.00	yes	517.00
+K000398	Thomas H. Kean, Jr.	R	NJ	1857.15	0.00	1500.00	yes	0.00
+K000399	Jennifer A. Kiggans	R	VA	0.00	0.00	0.00	no	0.00
+K000400	Sydney Kamlager-Dove	D	CA	0.00	0.00	0.00	no	25.26
+K000401	Kevin Kiley	I	CA	0.00	0.00	0.00	no	1775.00
+K000402	Timothy M. Kennedy	D	NY	0.00	0.00	0.00	no	0.00
+K000403	Mike Kennedy	R	UT	2500.00	0.00	0.00	yes	0.00
+K000405	Brad Knott	R	NC	25500.00	1000.00	4000.00	yes	0.00
+L000273	Teresa Leger Fernandez	D	NM	0.00	0.00	0.00	no	0.00
+L000397	Zoe Lofgren	D	CA	30500.00	2000.00	0.00	yes	455.00
+L000491	Frank D. Lucas	R	OK	0.00	0.00	0.00	no	0.00
+L000557	John B. Larson	D	CT	0.00	0.00	0.00	no	32.50
+L000560	Rick Larsen	D	WA	0.00	0.00	0.00	no	0.00
+L000562	Stephen F. Lynch	D	MA	0.00	0.00	0.00	no	0.00
+L000566	Robert E. Latta	R	OH	0.00	0.00	1000.00	yes	0.00
+L000582	Ted Lieu	D	CA	84000.00	3500.00	1500.00	yes	0.00
+L000583	Barry Loudermilk	R	GA	0.00	0.00	0.00	no	0.00
+L000585	Darin LaHood	R	IL	30500.00	1500.00	9500.00	yes	0.00
+L000590	Susie Lee	D	NV	29100.00	0.00	1000.00	yes	3010.00
+L000593	Mike Levin	D	CA	0.00	0.00	0.00	no	720.00
+L000595	Julia Letlow	R	LA	36000.00	1000.00	500.00	yes	2.50
+L000596	Anna Paulina Luna	R	FL	5357.14	0.00	0.00	yes	115.00
+L000597	Laurel M. Lee	R	FL	47000.00	3500.00	1500.00	yes	0.00
+L000598	Nick LaLota	R	NY	7000.00	0.00	1500.00	yes	0.00
+L000599	Michael Lawler	R	NY	60357.14	0.00	4000.00	yes	0.00
+L000600	Nicholas A. Langworthy	R	NY	0.00	0.00	1500.00	yes	0.00
+L000601	Greg Landsman	D	OH	35611.11	0.00	3500.00	yes	1035.00
+L000602	Summer L. Lee	D	PA	3500.00	0.00	0.00	yes	4400.00
+L000603	Morgan Luttrell	R	TX	0.00	0.00	8041.02	yes	175.00
+L000606	George Latimer	D	NY	0.00	0.00	0.00	no	0.00
+L000607	Sam T. Liccardo	D	CA	43500.00	2000.00	500.00	yes	11250.00
+M000194	Nancy Mace	R	SC	0.00	0.00	500.00	yes	75.00
+M000312	James P. McGovern	D	MA	0.00	0.00	2500.00	yes	0.00
+M000317	Nicole Malliotakis	R	NY	0.00	0.00	0.00	no	0.00
+M000687	Kweisi Mfume	D	MD	0.00	0.00	0.00	no	0.00
+M000871	Tracey Mann	R	KS	0.00	0.00	0.00	no	0.00
+M001136	Lisa C. McClain	R	MI	47000.00	1000.00	5500.00	yes	0.00
+M001137	Gregory W. Meeks	D	NY	53000.00	2500.00	0.00	yes	0.00
+M001143	Betty McCollum	D	MN	0.00	0.00	0.00	no	0.00
+M001157	Michael T. McCaul	R	TX	0.00	0.00	1000.00	yes	0.00
+M001160	Gwen Moore	D	WI	0.00	0.00	0.00	no	0.00
+M001163	Doris O. Matsui	D	CA	62000.00	0.00	1500.00	yes	2520.00
+M001177	Tom McClintock	R	CA	0.00	0.00	0.00	no	0.00
+M001184	Thomas Massie	R	KY	8500.00	0.00	1500.00	yes	2931.23
+M001188	Grace Meng	D	NY	17000.00	0.00	0.00	yes	0.00
+M001194	John R. Moolenaar	R	MI	31750.00	0.00	0.00	yes	0.00
+M001196	Seth Moulton	D	MA	316.67	0.00	0.00	yes	25.00
+M001199	Brian J. Mast	R	FL	57000.00	2500.00	0.00	yes	0.00
+M001204	Daniel Meuser	R	PA	0.00	0.00	0.00	no	0.00
+M001205	Carol D. Miller	R	WV	0.00	0.00	0.00	no	0.00
+M001206	Joseph D. Morelle	D	NY	12000.00	0.00	1000.00	yes	0.00
+M001208	Lucy McBath	D	GA	0.00	0.00	0.00	no	250.00
+M001210	Gregory F. Murphy	R	NC	0.00	0.00	0.00	no	0.00
+M001211	Mary E. Miller	R	IL	0.00	0.00	0.00	no	0.00
+M001212	Barry Moore	R	AL	35000.00	0.00	0.00	yes	0.00
+M001213	Blake D. Moore	R	UT	0.00	2500.00	4000.00	yes	0.00
+M001214	Frank J. Mrvan	D	IN	3500.00	0.00	0.00	yes	0.00
+M001215	Mariannette Miller-Meeks	R	IA	11000.00	0.00	0.00	yes	0.00
+M001216	Cory Mills	R	FL	0.00	0.00	0.00	no	0.00
+M001217	Jared Moskowitz	D	FL	7000.00	0.00	1000.00	yes	2800.00
+M001218	Richard McCormick	R	GA	0.00	0.00	1000.00	yes	276.00
+M001220	Morgan McGarvey	D	KY	0.00	0.00	1750.00	yes	0.00
+M001222	Max L. Miller	R	OH	0.00	0.00	0.00	no	0.00
+M001223	Seth Magaziner	D	RI	24000.00	0.00	500.00	yes	0.00
+M001224	Nathaniel Moran	R	TX	60500.00	2500.00	2000.00	yes	0.00
+M001225	Kevin Mullin	D	CA	39000.00	2000.00	0.00	yes	0.00
+M001226	Robert Menendez	D	NJ	0.00	1500.00	500.00	yes	0.00
+M001227	Jennifer L. McClellan	D	VA	54500.00	0.00	0.00	yes	0.00
+M001228	Celeste Maloy	R	UT	35000.00	0.00	0.00	yes	0.00
+M001229	LaMonica McIver	D	NJ	0.00	0.00	0.00	no	127.50
+M001230	Ryan Mackenzie	R	PA	1857.14	0.00	500.00	yes	0.00
+M001231	John W. Mannion	D	NY	0.00	0.00	0.00	no	1350.00
+M001232	April McClain Delaney	D	MD	14000.00	0.00	0.00	yes	0.00
+M001233	Mark B. Messmer	R	IN	0.00	0.00	0.00	no	0.00
+M001234	Kelly Morrison	D	MN	0.00	0.00	0.00	no	0.00
+M001235	Riley M. Moore	R	WV	0.00	0.00	5500.00	yes	0.00
+M001236	Tim Moore	R	NC	0.00	0.00	0.00	no	0.00
+M001237	Kristen McDonald Rivet	D	MI	24000.00	1500.00	500.00	yes	1010.00
+M001238	Sarah McBride	D	DE	21000.00	0.00	0.00	yes	0.00
+M001239	John J. McGuire III	R	VA	0.00	0.00	0.00	no	0.00
+M001240	Addison P. McDowell	R	NC	0.00	0.00	500.00	yes	0.00
+M001241	Dave Min	D	CA	25.00	0.00	250.00	yes	950.00
+M001245	Christian D. Menefee	D	TX	0.00	0.00	0.00	no	0.00
+M001246	Analilia Mejia	D	NJ	0.00	0.00	0.00	no	575.00
+N000002	Jerrold Nadler	D	NY	0.00	0.00	0.00	no	0.00
+N000015	Richard E. Neal	D	MA	0.00	0.00	1500.00	yes	0.00
+N000026	Troy E. Nehls	R	TX	0.00	0.00	0.00	no	0.00
+N000188	Donald Norcross	D	NJ	0.00	0.00	0.00	no	0.00
+N000189	Dan Newhouse	R	WA	0.00	0.00	0.00	no	0.00
+N000190	Ralph Norman	R	SC	0.00	0.00	0.00	no	0.00
+N000191	Joe Neguse	D	CO	0.00	0.00	0.00	no	0.00
+N000193	Zachary Nunn	R	IA	0.00	2500.00	6500.00	yes	0.00
+O000019	Jay Obernolte	R	CA	102257.18	3500.00	3500.00	yes	0.00
+O000086	Burgess Owens	R	UT	0.00	0.00	0.00	no	0.00
+O000172	Alexandria Ocasio-Cortez	D	NY	3737.00	0.00	0.00	yes	33689.00
+O000173	Ilhan Omar	D	MN	3550.00	0.00	0.00	yes	38019.70
+O000175	Andrew Ogles	R	TN	0.00	0.00	500.00	yes	0.00
+O000176	Johnny Olszewski, Jr.	D	MD	0.00	0.00	250.00	yes	0.00
+O000177	Robert F. Onder, Jr.	R	MO	0.00	2500.00	0.00	yes	0.00
+P000034	Frank Pallone, Jr.	D	NJ	68300.00	2500.00	18000.00	yes	0.00
+P000048	August Pfluger	R	TX	5000.00	2500.00	17100.00	yes	323.75
+P000197	Nancy Pelosi	D	CA	0.00	0.00	0.00	no	1865.50
+P000597	Chellie Pingree	D	ME	0.00	0.00	0.00	no	0.00
+P000605	Scott Perry	R	PA	5357.14	0.00	0.00	yes	0.00
+P000607	Mark Pocan	D	WI	0.00	0.00	500.00	yes	0.00
+P000608	Scott H. Peters	D	CA	4500.00	0.00	500.00	yes	0.00
+P000609	Gary J. Palmer	R	AL	0.00	0.00	0.00	no	0.00
+P000613	Jimmy Panetta	D	CA	3500.00	1500.00	4000.00	yes	0.00
+P000614	Chris Pappas	D	NH	70650.00	0.00	7500.00	yes	10079.63
+P000617	Ayanna Pressley	D	MA	3500.00	0.00	0.00	yes	260.00
+P000620	Brittany Pettersen	D	CO	0.00	0.00	0.00	no	0.00
+P000621	Nellie Pou	D	NJ	3500.00	0.00	750.00	yes	1510.00
+P000622	Jimmy Patronis	R	FL	0.00	0.00	3500.00	yes	0.50
+Q000023	Mike Quigley	D	IL	0.00	0.00	0.00	no	0.00
+R000305	Deborah K. Ross	D	NC	35000.00	0.00	0.00	yes	1500.00
+R000395	Harold Rogers	R	KY	0.00	0.00	0.00	no	0.00
+R000575	Mike Rogers	R	AL	45000.00	2500.00	3500.00	yes	0.00
+R000579	Patrick Ryan	D	NY	39000.00	0.00	1000.00	yes	0.00
+R000599	Raul Ruiz	D	CA	0.00	1250.00	1000.00	yes	0.00
+R000603	David Rouzer	R	NC	0.00	0.00	2000.00	yes	0.00
+R000606	Jamie Raskin	D	MD	0.00	0.00	0.00	no	832.70
+R000609	John H. Rutherford	R	FL	0.00	0.00	2500.00	yes	0.00
+R000610	Guy Reschenthaler	R	PA	30000.00	3500.00	3250.00	yes	34.65
+R000612	John W. Rose	R	TN	0.00	0.00	0.00	no	0.00
+R000614	Chip Roy	R	TX	0.00	0.00	0.00	no	0.00
+R000617	Delia C. Ramirez	D	IL	3500.00	0.00	0.00	yes	250.00
+R000619	Michael A. Rulli	R	OH	0.00	0.00	500.00	yes	0.00
+R000620	Luz M. Rivas	D	CA	0.00	0.00	0.00	no	0.00
+R000621	Emily Randall	D	WA	0.00	0.00	0.00	no	50.00
+R000622	Josh Riley	D	NY	6000.00	0.00	500.00	yes	3260.00
+S000168	Maria Elvira Salazar	R	FL	1857.14	0.00	0.00	yes	15.00
+S000185	"Robert C. ""Bobby"" Scott"	D	VA	0.00	0.00	0.00	no	0.00
+S000250	Pete Sessions	R	TX	0.00	0.00	0.00	no	0.00
+S000344	Brad Sherman	D	CA	0.00	0.00	0.00	no	0.00
+S000510	Adam Smith	D	WA	65000.00	2000.00	500.00	yes	0.00
+S000522	Christopher H. Smith	R	NJ	0.00	0.00	0.00	no	0.00
+S000929	Victoria Spartz	R	IN	0.00	0.00	0.00	no	0.00
+S001145	Janice D. Schakowsky	D	IL	0.00	0.00	0.00	no	0.00
+S001148	Michael K. Simpson	R	ID	0.00	0.00	500.00	yes	0.00
+S001156	Linda T. Sánchez	D	CA	0.00	0.00	7000.00	yes	0.00
+S001159	Marilyn Strickland	D	WA	32500.00	0.00	2500.00	yes	0.00
+S001172	Adrian Smith	R	NE	0.00	0.00	4500.00	yes	0.00
+S001176	Steve Scalise	R	LA	0.00	0.00	7500.00	yes	1525.00
+S001183	David Schweikert	R	AZ	0.00	0.00	0.00	no	0.00
+S001185	Terri A. Sewell	D	AL	0.00	0.00	1000.00	yes	0.00
+S001188	Marlin A. Stutzman	R	IN	0.00	0.00	0.00	no	0.00
+S001189	Austin Scott	R	GA	0.00	0.00	0.00	no	0.00
+S001190	Bradley Scott Schneider	D	IL	0.00	0.00	500.00	yes	0.00
+S001195	Jason Smith	R	MO	0.00	0.00	10000.00	yes	0.00
+S001196	Elise M. Stefanik	R	NY	0.00	0.00	0.00	no	1290.00
+S001199	Lloyd Smucker	R	PA	0.00	0.00	1000.00	yes	0.00
+S001200	Darren Soto	D	FL	38500.00	0.00	2750.00	yes	0.00
+S001201	Thomas R. Suozzi	D	NY	3800.00	0.00	0.00	yes	3120.00
+S001205	Mary Gay Scanlon	D	PA	0.00	0.00	0.00	no	0.00
+S001211	Greg Stanton	D	AZ	2500.00	0.00	0.00	yes	0.00
+S001212	Pete Stauber	R	MN	0.00	0.00	500.00	yes	0.00
+S001213	Bryan Steil	R	WI	0.00	0.00	0.00	no	0.00
+S001214	W. Gregory Steube	R	FL	3500.00	0.00	0.00	yes	0.00
+S001215	Haley M. Stevens	D	MI	0.00	0.00	1750.00	yes	50.00
+S001216	Kim Schrier	D	WA	34000.00	0.00	0.00	yes	0.00
+S001218	Melanie A. Stansbury	D	NM	0.00	0.00	0.00	no	90.00
+S001220	Dale W. Strong	R	AL	0.00	0.00	0.00	no	0.00
+S001221	Hillary J. Scholten	D	MI	0.00	0.00	500.00	yes	0.00
+S001223	Emilia Strong Sykes	D	OH	5000.00	0.00	0.00	yes	510.00
+S001224	Keith Self	R	TX	0.00	0.00	0.00	no	0.00
+S001225	Eric Sorensen	D	IL	0.00	0.00	0.00	no	0.00
+S001226	Andrea Salinas	D	OR	25500.00	0.00	0.00	yes	2175.00
+S001228	Derek Schmidt	R	KS	0.00	0.00	0.00	no	0.00
+S001229	Jefferson Shreve	R	IN	3500.00	0.00	0.00	yes	0.00
+S001230	Suhas Subramanyam	D	VA	0.00	0.00	0.00	no	7.69
+S001231	Lateefah Simon	D	CA	8500.00	0.00	0.00	yes	5750.00
+T000165	Thomas P. Tiffany	R	WI	0.00	0.00	0.00	no	0.00
+T000193	Bennie G. Thompson	D	MS	0.00	0.00	0.00	no	0.00
+T000460	Mike Thompson	D	CA	0.00	0.00	0.00	no	0.00
+T000463	Michael R. Turner	R	OH	0.00	0.00	0.00	no	0.00
+T000467	Glenn Thompson	R	PA	0.00	0.00	0.00	no	0.00
+T000468	Dina Titus	D	NV	0.00	0.00	0.00	no	1000.00
+T000469	Paul Tonko	D	NY	5000.00	0.00	0.00	yes	0.00
+T000472	Mark Takano	D	CA	0.00	0.00	0.00	no	10.00
+T000474	Norma J. Torres	D	CA	0.00	0.00	0.00	no	0.00
+T000478	Claudia Tenney	R	NY	0.00	0.00	500.00	yes	3300.00
+T000480	William R. Timmons IV	R	SC	0.00	0.00	1500.00	yes	0.00
+T000481	Rashida Tlaib	D	MI	3500.00	0.00	0.00	yes	20472.50
+T000482	Lori Trahan	D	MA	43500.00	3500.00	1000.00	yes	0.00
+T000486	Ritchie Torres	D	NY	0.00	0.00	0.00	no	650.00
+T000487	Jill N. Tokuda	D	HI	44500.00	0.00	0.00	yes	0.00
+T000488	Shri Thanedar	D	MI	0.00	0.00	500.00	yes	0.00
+T000490	David J. Taylor	R	OH	0.00	0.00	0.00	no	0.00
+T000491	Derek Tran	D	CA	31675.00	1500.00	250.00	yes	3670.92
+U000040	Lauren Underwood	D	IL	0.00	0.00	0.00	no	85.00
+V000081	Nydia M. Velázquez	D	NY	0.00	0.00	0.00	no	0.00
+V000129	David G. Valadao	R	CA	0.00	0.00	0.00	no	0.00
+V000130	Juan Vargas	D	CA	0.00	0.00	0.00	no	0.00
+V000131	Marc A. Veasey	D	TX	0.00	0.00	0.00	no	0.00
+V000133	Jefferson Van Drew	R	NJ	0.00	0.00	0.00	no	0.00
+V000134	Beth Van Duyne	R	TX	0.00	0.00	0.00	no	0.00
+V000135	Derrick Van Orden	R	WI	0.00	0.00	0.00	no	103.35
+V000136	Gabe Vasquez	D	NM	23500.00	1250.00	250.00	yes	2117.42
+V000138	Eugene Simon Vindman	D	VA	6500.00	0.00	500.00	yes	3568.69
+V000139	Matt Van Epps	R	TN	0.00	0.00	0.00	no	0.00
+W000187	Maxine Waters	D	CA	0.00	0.00	0.00	no	5.00
+W000788	Nikema Williams	D	GA	0.00	0.00	0.00	no	0.00
+W000795	Joe Wilson	R	SC	0.00	0.00	0.00	no	0.00
+W000797	Debbie Wasserman Schultz	D	FL	0.00	0.00	0.00	no	30.00
+W000798	Tim Walberg	R	MI	0.00	0.00	500.00	yes	0.00
+W000804	Robert J. Wittman	R	VA	39287.00	3500.00	3500.00	yes	0.00
+W000806	Daniel Webster	R	FL	0.00	0.00	0.00	no	0.00
+W000808	Frederica S. Wilson	D	FL	0.00	0.00	0.00	no	0.00
+W000809	Steve Womack	R	AR	0.00	0.00	0.00	no	0.00
+W000812	Ann Wagner	R	MO	0.00	0.00	0.00	no	0.00
+W000814	Randy K. Weber, Sr.	R	TX	0.00	0.00	0.00	no	0.00
+W000816	Roger Williams	R	TX	0.00	0.00	500.00	yes	0.00
+W000821	Bruce Westerman	R	AR	0.00	0.00	0.00	no	0.00
+W000822	Bonnie Watson Coleman	D	NJ	0.00	0.00	0.00	no	0.00
+W000829	Tony Wied	R	WI	0.00	0.00	0.00	no	0.00
+W000830	George Whitesides	D	CA	28800.00	0.00	0.00	yes	2260.00
+W000831	James R. Walkinshaw	D	VA	0.00	0.00	2000.00	yes	0.00
+W000832	Aisha Wahab	D	CA	7000.00	0.00	0.00	yes	3919.00
+Y000067	Rudy Yakym III	R	IN	25000.00	0.00	7000.00	yes	5.00
+Z000018	Ryan K. Zinke	R	MT	0.00	0.00	0.00	no	127.50

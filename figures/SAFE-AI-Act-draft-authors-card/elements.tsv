@@ -1,0 +1,22 @@
+element_id	part	size_px_on_1500	drawn	text	rests_on
+kicker	kicker	23	yes	SAFE AI ACT · A DISCUSSION DRAFT RELEASED DEC. 2, 2026 · NOT AN INTRODUCED BILL · NO NUMBER	D.kind; D.no_number; D.title_search
+title	title	44	yes	Reps. Beyer, Jacobs and Maloy's SAFE AI Act draft would station members of an examination team on the premises of each covered AI developer, on a continuous basis.	D.authors; D.402d1; D.402d3; D1; R1
+r1.head	row 1, its label	26	yes	1 THE AUTHORS	D.authors
+r1.label	row 1, the kind of gift	28	yes	from people who list Anthropic as their employer, any year	G.count
+r1.beyer	row 1, first author (drawn on two lines; the separator before the place is in the string and not drawn at the line break)	32	yes	Don Beyer, D-VA · $40,000 · 30th of the 431 House members as listed Dec. 7	BEYER.all; BEYER.place; H.n
+r1.maloy	row 1, second author (drawn on two lines; the separator before the place is in the string and not drawn at the line break)	32	yes	Celeste Maloy, R-UT · $35,000 · four members stand at that figure, from 41st	MALOY.all; MALOY.place; MALOY.tied
+r1.jacobs	row 1, third author	32	yes	Sara Jacobs, D-CA · $0	JACOBS.all
+r1.base	row 1, the House line	30	yes	149 of the 431 House members received any such gift	H.with; H.n
+r2.head	row 2, its label	26	yes	2 THE DRAFT, IN ITS OWN WORDS	D.kind; D1
+q1.sec	row 2, quotation 1, section	25	yes	SEC. 402(d)(3), RESIDENT EXAMINATION TEAMS	Q.q1; D1
+q1	row 2, quotation 1	36	yes	"The Director shall station members of each team on the premises of the covered developer on a continuous basis ..."	Q.q1; D1
+q2.sec	row 2, quotation 2, section	25	yes	SEC. 301(f)(2), APPLICABLE NOTICE PERIOD, DEFAULT	Q.q2; D1
+q2	row 2, quotation 2	36	yes	"... the applicable notice period is 30 days."	Q.q2; D1
+q3.sec	row 2, quotation 3, section	25	yes	SEC. 203(b)(1), REQUIREMENTS FOR AUTOMATED AI RESEARCH AND DEVELOPMENT	Q.q3; D1
+q3	row 2, quotation 3	36	yes	"... may include requirements that a covered developer ... specify in its framework, and adhere to, bounds on the rate of growth in capabilities ..."	Q.q3; D1
+q4.sec	row 2, quotation 4, section	25	yes	SEC. 901(b), STATE AUTHORITY PRESERVED	Q.q4; D1
+q4	row 2, quotation 4	36	yes	"Nothing in this Act preempts, displaces, or limits the authority of a State ... to adopt or enforce a requirement that is more protective than a requirement of this Act ..."	Q.q4; D1
+r2.cover	row 2, who is covered	27	yes	Sec. 4, who is covered: a developer that has trained, or begun training, a model using "not less than 10^26 integer or floating-point operations" and "spent not less than $100,000,000" on training "during the preceding 12-month period".	Q.cover1; Q.cover2; D1
+foot.why	foot, line 1	23	yes	A record of gifts shows who gave and who received, not why.	G.count
+foot.made	foot, line 2	23	yes	Made by scripts and AI models; not checked by a person.	CHECKS.md
+foot.src	foot, lines 3 and 4	23	yes	Sources: the SAFE AI Act discussion draft and the sponsors' release, Dec. 2, 2026 (sarajacobs.house.gov, beyer.house.gov) · Gifts: the study's main count, any year · github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts	D1; R1; R2; G.count; S1
