@@ -1,0 +1,25 @@
+n	text	sentence	rests_on
+1	picture	Seven people who list Anthropic as their employer each gave $3,500 to Celeste Maloy's campaign committee in gifts dated June 18, 2026, five days before Utah's June 23 primary day.	r1.givers_word; r1.each; r1.member; r1.date; FEC.utah_primary; r1.days_to_primary
+2	picture	Of the 866 member-days with such a gift, 149 have two or more such givers; 39 have three or more.	member_days_2plus; member_days_all; member_days_3plus; rule.two; rule.three
+3	picture	In 1,000 shuffles of the gifts' days inside each month, 240 gifts on average shared a member and a day with another giver's.	runs; shuffle_mean_whole; observed
+4	picture	The real count: 454.	runs; shuffle_mean_whole; observed
+5	short	Seven givers who list Anthropic as their employer each gave $3,500 to Celeste Maloy's campaign committee in gifts dated June 18, 2026, five days before Utah's June 23 primary day.	r1.givers_word; r1.each; r1.member; r1.committee; r1.date; FEC.utah_primary; r1.days_to_primary
+6	short	149 times, two or more such givers gave to one member of Congress on the same day.	member_days_2plus; rule.two
+7	long	Seven givers, one member, one day.	r1.givers_word
+8	long	In gifts dated June 18, 2026, seven givers who list Anthropic as their employer each gave $3,500 to Celeste Maloy's campaign committee.	r1.date; r1.givers_word; r1.each; r1.member; r1.committee
+9	long	That falls five days before Utah's primary day.	r1.days_to_primary; FEC.utah_primary
+10	long	Six days in the record have five or more such givers giving to one member.	member_days_5plus.word_upper; member_days_5plus; rule.five
+11	long	Greg Casar's campaign committee got six on one Friday in August.	r2.givers_word; r2.member; r2.weekday; r2.date; r2.committee
+12	long	Deborah K. Ross's leadership PAC got six the day before the quarter's last day.	r3.givers_word; r3.member; r3.committee; r3.date; r3.quarter_end
+13	long	Tim Scott's joint fundraising committee got five.	r4.givers_word; r4.member; r4.committee
+14	long	James E. Clyburn and Ben Ray Luján got five each in late October.	r5.givers_word; r6.givers_word; r5.member; r6.member; r5.date; r6.date
+15	long	Count every such day, these six among them: 149 times, two or more such givers gave to the same member on the same day.	member_days_5plus.word_upper; member_days_5plus; member_days_2plus; rule.two
+16	long	39 times, three or more.	member_days_3plus; rule.three
+17	long	A thousand shuffles average 240 gifts that share a member and a day with another giver's.	runs.word; runs; shuffle_mean_whole
+18	long	The calendar as filed holds 454.	observed
+19	long	Clyburn's and Luján's days come wholly from 48-hour notices, which committees file in the days before an election.	r5.member; r6.member; r5.all_notice; r6.all_notice; r5.date_from; r6.date_from; Q.fec_48h; FEC.title
+20	long	Maloy's day sits five days before Utah's primary day.	r1.member; r1.days_to_primary; FEC.utah_primary
+21	long	Scott's day went to a joint fundraising committee.	r4.member; r4.date; r4.kind; r4.committee
+22	long	Ross's day is the day before a quarter's end.	r3.member; r3.date; r3.quarter_end
+23	long	Only Casar's day carries none of these.	r2.member; r2.date; r2.date_from; r2.kind; r2.fec_state; r2.fec_state_rows_holding
+24	long	Only the days move, and the count falls to about half.	shuffle_over_observed; shuffle_mean; observed

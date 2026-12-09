@@ -1,0 +1,99 @@
+id	value	what
+dates.schedule_a	1103	lines with no allocation_type: the receiving committee's own Schedule A day
+dates.share	82	lines that are a member committee's share of a gift to a joint fundraiser (allocation_type share)
+dates.share_redated	18	of them, shares the table marks "share re-dated by its gift" (donor_pointer_source)
+dates.notice	59	lines from 48-hour notices (allocation_type notice)
+dates.conduit	50	lines from a conduit's report (allocation_type conduit or conduit_conflict)
+dates.before2025	23	lines dated before 2025 (allocation_type before2025)
+dates.weekend	203	lines dated on a Saturday or a Sunday
+without_shares_conduits_notices.lines	1126	without_shares_conduits_notices: lines
+without_shares_conduits_notices.observed	366	without_shares_conduits_notices: lines that share member and day with another giver
+without_shares_conduits_notices.shuffle_mean	184.3	without_shares_conduits_notices: mean of 1,000 shuffles, seed 120810
+without_shares_conduits_notices.shuffle_max	233	without_shares_conduits_notices: highest of the 1,000 shuffles
+without_shares_conduits_notices.ratio	1.99	without_shares_conduits_notices: observed over the mean
+without_days_of_5plus.lines	1282	without_days_of_5plus: lines
+without_days_of_5plus.observed	419	without_days_of_5plus: lines that share member and day with another giver
+without_days_of_5plus.shuffle_mean	227.7	without_days_of_5plus: mean of 1,000 shuffles, seed 120811
+without_days_of_5plus.shuffle_max	267	without_days_of_5plus: highest of the 1,000 shuffles
+without_days_of_5plus.ratio	1.84	without_days_of_5plus: observed over the mean
+member_days_5plus	6	member-days of five or more givers
+member_days_all	866	member-days on which a member received such a gift (one or more givers)
+household.member_days	0	member-days of two or more givers on which two givers share a family name (the part of name_on_cards before the comma)
+repeat_lines	0	lines whose filing pointers, member, date, amount and giver all repeat another line
+big1.member_day	maloy 2026-06-18	the member-day ranked 1
+big1.weekday	Thursday	its day of the week
+big1.date_from	Schedule A	where its lines' dates come from (allocation_type; Schedule A where empty)
+big1.donor_filing_lines	SA11AI	the report lines its lines point to (donor_filing_line)
+big1.receiving_committee_ids	C00842765	the committee whose report holds its lines (filing_committee_id)
+big2.member_day	casar 2026-08-21	the member-day ranked 2
+big2.weekday	Friday	its day of the week
+big2.date_from	Schedule A	where its lines' dates come from (allocation_type; Schedule A where empty)
+big2.donor_filing_lines	SA11AI	the report lines its lines point to (donor_filing_line)
+big2.receiving_committee_ids	; C00791897	the committee whose report holds its lines (filing_committee_id)
+big3.member_day	ross 2026-09-29	the member-day ranked 3
+big3.weekday	Tuesday	its day of the week
+big3.date_from	Schedule A	where its lines' dates come from (allocation_type; Schedule A where empty)
+big3.donor_filing_lines	SA11AI	the report lines its lines point to (donor_filing_line)
+big3.receiving_committee_ids	C00768408	the committee whose report holds its lines (filing_committee_id)
+big4.member_day	scott 2026-07-13	the member-day ranked 4
+big4.weekday	Monday	its day of the week
+big4.date_from	Schedule A	where its lines' dates come from (allocation_type; Schedule A where empty)
+big4.donor_filing_lines	SA11AI	the report lines its lines point to (donor_filing_line)
+big4.receiving_committee_ids	C00776526	the committee whose report holds its lines (filing_committee_id)
+big5.member_day	clyburn 2026-10-18	the member-day ranked 5
+big5.weekday	Sunday	its day of the week
+big5.date_from	notice	where its lines' dates come from (allocation_type; Schedule A where empty)
+big5.donor_filing_lines	F65	the report lines its lines point to (donor_filing_line)
+big5.receiving_committee_ids		the committee whose report holds its lines (filing_committee_id)
+big6.member_day	lujan 2026-10-26	the member-day ranked 6
+big6.weekday	Monday	its day of the week
+big6.date_from	notice	where its lines' dates come from (allocation_type; Schedule A where empty)
+big6.donor_filing_lines	F65	the report lines its lines point to (donor_filing_line)
+big6.receiving_committee_ids		the committee whose report holds its lines (filing_committee_id)
+others_all.employers	20	other employers in the second count (every gift)
+others_all.own_lines	28	second-count lines (every gift), 2025 on, under another employer, whose giver is one of the main count's givers: left out
+others_all.own_givers	5	the main count's givers among them
+others_all.own_lines_by_company	amazon 2; google 10; meta 9; openai 7	those lines by the employer the second count files them under
+others_all.two_plus.member_days	149	member-days, 2025 on, of two plus givers of the main count
+others_all.two_plus.lines	102	every gift from the other employers' employees to the same member on those member-days
+others_all.two_plus.expected	115.80	expected from each member's own month (that member's such gifts in the month over its days)
+others_all.two_plus.days_with_any	42	of those member-days, how many have any such gift
+others_all.three_plus.member_days	39	member-days, 2025 on, of three plus givers of the main count
+others_all.three_plus.lines	46	every gift from the other employers' employees to the same member on those member-days
+others_all.three_plus.expected	44.52	expected from each member's own month (that member's such gifts in the month over its days)
+others_all.three_plus.days_with_any	15	of those member-days, how many have any such gift
+others_all.one.member_days	694	member-days, 2025 on, of one givers of the main count
+others_all.one.lines	2002	every gift from the other employers' employees to the same member on those member-days
+others_all.one.expected	1166.20	expected from each member's own month (that member's such gifts in the month over its days)
+others_all.one.days_with_any	189	of those member-days, how many have any such gift
+others.employers	20	other employers in the second count (gifts of $1,000 or more)
+others.own_lines	25	second-count lines (gifts of $1,000 or more), 2025 on, under another employer, whose giver is one of the main count's givers: left out
+others.own_givers	4	the main count's givers among them
+others.own_lines_by_company	google 9; meta 9; openai 7	those lines by the employer the second count files them under
+others.two_plus.member_days	149	member-days, 2025 on, of two plus givers of the main count
+others.two_plus.lines	11	gifts of $1,000 or more from the other employers' employees to the same member on those member-days
+others.two_plus.expected	6.52	expected from each member's own month (that member's such gifts in the month over its days)
+others.two_plus.days_with_any	9	of those member-days, how many have any such gift
+others.three_plus.member_days	39	member-days, 2025 on, of three plus givers of the main count
+others.three_plus.lines	5	gifts of $1,000 or more from the other employers' employees to the same member on those member-days
+others.three_plus.expected	1.80	expected from each member's own month (that member's such gifts in the month over its days)
+others.three_plus.days_with_any	5	of those member-days, how many have any such gift
+others.one.member_days	694	member-days, 2025 on, of one givers of the main count
+others.one.lines	52	gifts of $1,000 or more from the other employers' employees to the same member on those member-days
+others.one.expected	31.08	expected from each member's own month (that member's such gifts in the month over its days)
+others.one.days_with_any	40	of those member-days, how many have any such gift
+lines.giver_member_days	1075	giver-member-days the lines make
+lines.second_lines	242	lines that are a giver's second or later line to that member that day
+count.giver_member_days	358	giver-member-days the counted lines make
+count.second_lines	96	counted lines that are a giver's second or later line to that member that day
+one_giver.second_lines	146	lines on member-days of one giver that are that giver's second or later line
+dates.schedule_a.sa11ai	1091	no allocation_type, pointing to a line SA11AI of the receiving committee's report
+dates.schedule_a.sa11c	4	no allocation_type, pointing to a line SA11C
+dates.schedule_a.no_pointer	8	no allocation_type and no filing pointer (donor_pointer_source "pack row")
+dates.notice_first	2026-10-15	the earliest date of a notice line
+dates.notice_last	2026-10-29	the latest date of a notice line
+who.employer	1287	lines whose employer as filed holds "Anthropic"
+who.occupation_only	14	lines with "Anthropic" in the occupation field only
+who.neither	16	lines whose employer and occupation as filed hold neither (a misspelling or an empty field)
+repeat_same_gift	134	lines that repeat another line's giver, member, committee, day and amount under other filing pointers
+household.family_names_two_givers	3	family names carried by two or more givers

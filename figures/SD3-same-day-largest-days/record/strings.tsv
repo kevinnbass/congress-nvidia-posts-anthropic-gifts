@@ -1,0 +1,31 @@
+element_id	kind	size_px_on_1500	frame	rests_on
+h1	headline	46	{r1.givers_word} people who list Anthropic as their employer each gave {r1.each} to {r1.member}'s campaign committee in gifts dated {r1.date}, five days before Utah's June 23 primary day.	r1.givers_word; r1.each; r1.member; r1.date; FEC.utah_primary; r1.days_to_primary
+sub	sub-head	28	A member-day is one member on one day. Of the {member_days_all} member-days with such a gift, {member_days_2plus} have two or more such givers; {member_days_3plus} have three or more.	member_days_2plus; member_days_all; member_days_3plus; rule.two; rule.three
+rule	label over the rows	24	THE {member_days_5plus.word_upper} MEMBER-DAYS WITH FIVE OR MORE SUCH GIVERS	member_days_5plus.word_upper
+r1.day	row 1 day	24	{r1.date} · {r1.weekday}	r1.date; r1.weekday
+r1.name	row 1 member	30	{r1.member} ({r1.party_state})	r1.member; r1.party_state
+r1.what	row 1 line	23	{r1.givers} givers · {r1.lines} x {r1.each} · {r1.total}	r1.givers; r1.lines; r1.each; r1.total
+r1.fact	row 1 calendar	23	{r1.days_to_primary} days before Utah's {FEC.utah_primary} primary day	r1.days_to_primary; FEC.utah_primary
+r2.day	row 2 day	24	{r2.date} · {r2.weekday}	r2.date; r2.weekday
+r2.name	row 2 member	30	{r2.member} ({r2.party_state})	r2.member; r2.party_state
+r2.what	row 2 line	23	{r2.givers} givers · {r2.lines} x {r2.each} · {r2.total}	r2.givers; r2.lines; r2.each; r2.total
+r3.day	row 3 day	24	{r3.date} · {r3.weekday}	r3.date; r3.weekday
+r3.name	row 3 member	30	{r3.member} ({r3.party_state})	r3.member; r3.party_state
+r3.what	row 3 line	23	{r3.givers} givers · {r3.lines} x {r3.each} to the {r3.kind} {r3.committee_title} · {r3.total}	r3.givers; r3.lines; r3.each; r3.total; r3.kind; r3.committee_title
+r3.fact	row 3 calendar	23	{r3.quarter_end}	r3.quarter_end; r3.date
+r4.day	row 4 day	24	{r4.date} · {r4.weekday}	r4.date; r4.weekday
+r4.name	row 4 member	30	{r4.member} ({r4.party_state})	r4.member; r4.party_state
+r4.what	row 4 line	23	{r4.givers} givers · {r4.lines} x {r4.each} to the {r4.kind} {r4.committee_title} · {r4.total}	r4.givers; r4.lines; r4.each; r4.total; r4.kind; r4.committee_title
+r5.day	row 5 day	24	{r5.date} · {r5.weekday}	r5.date; r5.weekday
+r5.name	row 5 member	30	{r5.member} ({r5.party_state})	r5.member; r5.party_state
+r5.what	row 5 line	23	{r5.givers} givers · {r5.lines} x {r5.each} · {r5.total}	r5.givers; r5.lines; r5.each; r5.total
+r5.fact	row 5 calendar	23	{r5.all_notice}, filed in the days before an election	r5.all_notice; r5.date_from; Q.fec_48h; FEC.title
+r6.day	row 6 day	24	{r6.date} · {r6.weekday}	r6.date; r6.weekday
+r6.name	row 6 member	30	{r6.member} ({r6.party_state})	r6.member; r6.party_state
+r6.what	row 6 line	23	{r6.givers} givers · {r6.total} (one giver in two lines, {r6.split_a} and {r6.split_b})	r6.givers; r6.total; r6.split_a; r6.split_b
+r6.fact	row 6 calendar	23	{r6.all_notice}, filed in the days before an election	r6.all_notice; r6.date_from; Q.fec_48h; FEC.title
+base	the shuffle line	26	In {runs} shuffles of the gifts' days inside each month, {shuffle_mean_whole} gifts on average shared a member and a day with another giver's. The real count: {observed}.	runs; shuffle_mean_whole; observed
+count	count line	24	{lines} gifts · {givers} givers · {members} members	lines; givers; members
+foot1	foot	24	A record of gifts shows who gave and who received, not why. An event, a joint fundraiser, a shared appeal or the day a committee enters its receipts can each put several givers on one day.	
+foot2	foot	23	A date is the day the receiving committee's report gives for the gift (for {dates.conduit} gifts, a conduit's report). Each shuffle keeps who gave to whom and in which month, and moves only the day.	dates.conduit
+foot3	foot	23	The study's main count, one line per gift; the latest gift is dated {last_date}. Made by scripts and AI models; not checked by a person.	last_date

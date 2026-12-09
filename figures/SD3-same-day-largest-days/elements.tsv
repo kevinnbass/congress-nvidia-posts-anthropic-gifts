@@ -1,0 +1,31 @@
+element_id	kind	size_px_on_1500	drawn	text	rests_on
+h1	headline	46	yes	Seven people who list Anthropic as their employer each gave $3,500 to Celeste Maloy's campaign committee in gifts dated June 18, 2026, five days before Utah's June 23 primary day.	r1.givers_word; r1.each; r1.member; r1.date; FEC.utah_primary; r1.days_to_primary
+sub	sub-head	28	yes	A member-day is one member on one day. Of the 866 member-days with such a gift, 149 have two or more such givers; 39 have three or more.	member_days_2plus; member_days_all; member_days_3plus; rule.two; rule.three
+rule	label over the rows	24	yes	THE SIX MEMBER-DAYS WITH FIVE OR MORE SUCH GIVERS	member_days_5plus.word_upper
+r1.day	row 1 day	24	yes	June 18, 2026 · Thursday	r1.date; r1.weekday
+r1.name	row 1 member	30	yes	Celeste Maloy (R-UT)	r1.member; r1.party_state
+r1.what	row 1 line	23	yes	7 givers · 7 x $3,500 · $24,500	r1.givers; r1.lines; r1.each; r1.total
+r1.fact	row 1 calendar	23	yes	five days before Utah's June 23 primary day	r1.days_to_primary; FEC.utah_primary
+r2.day	row 2 day	24	yes	Aug. 21, 2026 · Friday	r2.date; r2.weekday
+r2.name	row 2 member	30	yes	Greg Casar (D-TX)	r2.member; r2.party_state
+r2.what	row 2 line	23	yes	6 givers · 6 x $3,500 · $21,000	r2.givers; r2.lines; r2.each; r2.total
+r3.day	row 3 day	24	yes	Sept. 29, 2026 · Tuesday	r3.date; r3.weekday
+r3.name	row 3 member	30	yes	Deborah K. Ross (D-NC)	r3.member; r3.party_state
+r3.what	row 3 line	23	yes	6 givers · 6 x $5,000 to the leadership PAC Carolina Victory Fund · $30,000	r3.givers; r3.lines; r3.each; r3.total; r3.kind; r3.committee_title
+r3.fact	row 3 calendar	23	yes	the day before a quarter's end	r3.quarter_end; r3.date
+r4.day	row 4 day	24	yes	July 13, 2026 · Monday	r4.date; r4.weekday
+r4.name	row 4 member	30	yes	Tim Scott (R-SC)	r4.member; r4.party_state
+r4.what	row 4 line	23	yes	5 givers · 5 x $8,500 to the joint fundraising committee Tim Scott Victory Fund · $42,500	r4.givers; r4.lines; r4.each; r4.total; r4.kind; r4.committee_title
+r5.day	row 5 day	24	yes	Oct. 18, 2026 · Sunday	r5.date; r5.weekday
+r5.name	row 5 member	30	yes	James E. Clyburn (D-SC)	r5.member; r5.party_state
+r5.what	row 5 line	23	yes	5 givers · 5 x $3,500 · $17,500	r5.givers; r5.lines; r5.each; r5.total
+r5.fact	row 5 calendar	23	yes	every line from a 48-hour notice, filed in the days before an election	r5.all_notice; r5.date_from; Q.fec_48h; FEC.title
+r6.day	row 6 day	24	yes	Oct. 26, 2026 · Monday	r6.date; r6.weekday
+r6.name	row 6 member	30	yes	Ben Ray Luján (D-NM)	r6.member; r6.party_state
+r6.what	row 6 line	23	yes	5 givers · $17,500 (one giver in two lines, $1,500 and $2,000)	r6.givers; r6.total; r6.split_a; r6.split_b
+r6.fact	row 6 calendar	23	yes	every line from a 48-hour notice, filed in the days before an election	r6.all_notice; r6.date_from; Q.fec_48h; FEC.title
+base	the shuffle line	26	yes	In 1,000 shuffles of the gifts' days inside each month, 240 gifts on average shared a member and a day with another giver's. The real count: 454.	runs; shuffle_mean_whole; observed
+count	count line	24	yes	1,317 gifts · 98 givers · 212 members	lines; givers; members
+foot1	foot	24	yes	A record of gifts shows who gave and who received, not why. An event, a joint fundraiser, a shared appeal or the day a committee enters its receipts can each put several givers on one day.	
+foot2	foot	23	yes	A date is the day the receiving committee's report gives for the gift (for 50 gifts, a conduit's report). Each shuffle keeps who gave to whom and in which month, and moves only the day.	dates.conduit
+foot3	foot	23	yes	The study's main count, one line per gift; the latest gift is dated Oct. 29, 2026. Made by scripts and AI models; not checked by a person.	last_date
