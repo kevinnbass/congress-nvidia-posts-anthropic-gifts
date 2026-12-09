@@ -1,0 +1,26 @@
+n	text	sentence	rests_on
+1	short	Jay Obernolte introduced the bill that would bar new state obligations on AI developers' catastrophic-risk disclosures, outside checks and incident reports.	B.sponsor; B.introduced; S9.b; S9.a1; S9.a2; S9.a3; S9.a1_cr
+2	short	Anthropic's own lobbying report names it.	L.inhouse; L.words
+3	short	He is second in the House for gifts from Anthropic's employees: $102,257.	OB.all; OB.rank_words; H.n
+4	long	Jay Obernolte of House Energy and Commerce introduced the bill that would bar states from putting new obligations on AI developers in three areas: risk disclosures, outside checks and incident reports.	B.sponsor; OB.on_EC; B.introduced; S9.b; S9.areas_n; S9.a1; S9.a2; S9.a3
+5	long	Anthropic named that bill in its own lobbying report.	L.inhouse; L.words
+6	long	The FRONTIER Act, H.R. 9925.	B.short; B.num
+7	long	The big ones must publish "a frontier AI framework" on how they handle catastrophic risk.	S2.framework; S2.fw_def
+8	long	The very biggest must retain a licensed outside checker.	S5.ivo; S2.ivo_def
+9	long	A new Under Secretary for AI Security would oversee them.	S1.under; S5.a
+10	long	It says "no State or political subdivision of a State may adopt or enforce" new obligations on AI developers on risk disclosures, outside checks and incident reports.	S9.b; S9.a1; S9.a2; S9.a3
+11	long	Its lobbying report for the third quarter lists "H.R.9925 - FRONTIER Act; provisions related to Artificial Intelligence."	L.period; L.words
+12	long	Its own policy paper says more: "Congress should not preempt state law unless it enacts a rigorous federal regime" that meets Anthropic's strongest measures.	A.june
+13	long	The bill pairs a federal regime with a preemption section.	S2.framework; S5.ivo; S1.under; S9.b
+14	long	No filing says whether it meets the bar Anthropic set.	L.words; L.f2026; A.june
+15	long	By the study's main count, Obernolte received $102,257 in gifts from Anthropic's employees, second in the House.	OB.all; OB.rank_words; H.n
+16	long	About a third of House members received any such gift at all.	H.with; H.n; H.pct
+17	long	The bill still sits at referral.	B.referral; B.last_action; B.read_to
+18	long	No hearing.	B.last_action; B.read_to; B.actions_n; B.heard_bills
+19	long	No markup.	B.last_action; B.read_to; B.actions_n; H10152.markup1; H10152.markup2; H10152.mk1_words; H10152.mk2_words
+20	long	One, the Open-Source AI Leadership Act, was ordered reported 26-21.	H10152.title; H10152.vote
+21	long	The ranking member, Frank Pallone, said in his prepared statement: "I am opposed to that bill."	P.ranking; P.opposed
+22	long	Anthropic's reports don't name that one.	L.f2026; L.f2026_10152
+23	long	The bill that would bar new state obligations on AI developers in those three areas sits in this committee.	S9.b; S9.areas_n; B.referral
+24	long	Its sponsor is second in the House for gifts from Anthropic's employees.	B.sponsor; OB.rank_words; H.n
+25	long	And Anthropic reported lobbying on it.	L.inhouse; L.words

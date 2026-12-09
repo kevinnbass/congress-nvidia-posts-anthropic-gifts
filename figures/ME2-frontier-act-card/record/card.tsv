@@ -1,0 +1,27 @@
+element_id	row	kind	size_px_on_1500	drawn	frame	rests_on
+h1	top	headline	46	yes	[[B.sponsor]]'s [[B.short]] would bar new state obligations on AI developers in [[S9.areas_n]] areas.	B.sponsor; B.short; S9.areas_n
+r1.label	1	row label	24	yes	1  THE BILL	
+r1.name	1	bill	34	yes	[[B.num]] · [[B.short]]	B.num; B.short
+r1.qlabel	1	label	24	yes	SEC. 9(b)	
+r1.quote	1	quotation	40	yes	"[[S9.b]]"	S9.b
+r1.areas	1	label	24	yes	COVERED SUBJECT AREAS, SEC. 9(a):	
+r1.a1	1	quotation	26	yes	(1) "[[S9.a1]]"	S9.a1
+r1.a2	1	quotation	26	yes	(2) "[[S9.a2]]"	S9.a2
+r1.a3	1	quotation	26	yes	(3) "[[S9.a3]]"	S9.a3
+r1.title	1	official title	24	yes	Official title: "[[B.title]]"	B.title
+r1.ref	1	status	24	yes	[[B.referral_cut]]	B.referral_cut
+r1.status	1	status	24	yes	Introduced [[B.introduced]]. No action since, in the bill record read to [[B.read_to]].	B.introduced; B.last_action; B.read_to
+r2.label	2	row label	24	yes	2  ANTHROPIC'S OWN LOBBYING REPORT	L.inhouse
+r2.meta	2	report	28	yes	In-house · [[L.period]] · filed [[L.filed]]	L.inhouse; L.period; L.filed
+r2.quote	2	quotation	40	yes	"[[L.words]]"	L.words
+r2.where	2	report	24	yes	one of [[L.bills_n]] bills named under each of [[L.act_naming]] of the report's [[L.activities]] issue areas ([[L.areas]])	L.bills_n; L.act_naming; L.activities; L.areas
+r3.label	3	row label	24	yes	3  THE SPONSOR	
+r3.name	3	name	34	yes	[[B.sponsor]], [[B.sponsor_party]]-[[B.sponsor_state]]	B.sponsor; B.sponsor_party; B.sponsor_state
+r3.num	3	amount	104	yes	[[OB.all]]	OB.all
+r3.unit	3	amount label	28	yes	from people who list Anthropic as their employer	OB.all
+r3.rank	3	rank	30	yes	[[OB.rank_words]] among House members	OB.rank; H.n
+r3.base	3	base	26	yes	[[H.with]] of the [[H.n]] House members have any such gift	H.with; H.n
+foot1	foot	foot	24	yes	[[Q_GIFTS]] [[Q_LOBBY]]	Q_GIFTS; Q_LOBBY
+foot2	foot	foot	23	yes	Gifts: the study's count in every year it holds; House members serving Nov. 26, 2026.	H.roster
+foot3	foot	foot	23	yes	[[Q_MADE]]	Q_MADE
+foot4	foot	sources line	23	yes	Sources: H.R. 9925 as introduced and its bill record (govinfo.gov) · Anthropic's lobbying report, third quarter 2026 (lda.gov) · the study's public tables, [[Q_REPO]] (federal campaign filings)	Q_REPO

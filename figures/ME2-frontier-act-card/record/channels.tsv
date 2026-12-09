@@ -1,0 +1,3 @@
+member_key	channel	study_table	gifts	dollars	gifts_by_a_lobbyist_on_anthropics_own_filing	that_gift_dollars	that_gift_date_as_the_table_prints_it	that_lobbyist_named_under_each_activity_naming_hr9925_in_the_q3_2026_own_report
+obernolte	anthropic_pac	data/money/anthropac_gifts.tsv	1	3500.00				
+obernolte	anthropic_lobbyist	data/money/anthropic_lobbyist_gifts.tsv	4	3500.00	1	500.00	2026-05-20	yes

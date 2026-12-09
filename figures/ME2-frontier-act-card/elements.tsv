@@ -1,0 +1,27 @@
+element_id	row	kind	size_px_on_1500	drawn	text	rests_on	typed_words
+h1	top	headline	46	yes	Jay Obernolte's FRONTIER Act would bar new state obligations on AI developers in three areas.	B.sponsor; B.short; S9.areas_n	's | would bar new state obligations on AI developers in | areas.
+r1.label	1	row label	24	yes	1  THE BILL		1  THE BILL
+r1.name	1	bill	34	yes	H.R. 9925 · FRONTIER Act	B.num; B.short	·
+r1.qlabel	1	label	24	yes	SEC. 9(b)		SEC. 9(b)
+r1.quote	1	quotation	40	yes	"Except as provided in subsection (c), no State or political subdivision of a State may adopt or enforce any law, regulation, order, or other requirement that imposes new substantive obligations on artificial intelligence developers with respect to any Covered Subject Area."	S9.b	" | "
+r1.areas	1	label	24	yes	COVERED SUBJECT AREAS, SEC. 9(a):		COVERED SUBJECT AREAS, SEC. 9(a):
+r1.a1	1	quotation	26	yes	(1) "Frontier ai risk transparency"	S9.a1	(1) " | "
+r1.a2	1	quotation	26	yes	(2) "Frontier ai third-party auditing and independent verification"	S9.a2	(2) " | "
+r1.a3	1	quotation	26	yes	(3) "Frontier ai incident reporting"	S9.a3	(3) " | "
+r1.title	1	official title	24	yes	Official title: "To provide for Federal oversight of the development and deployment of frontier artificial intelligence in interstate and foreign commerce, and for other purposes."	B.title	Official title: " | "
+r1.ref	1	status	24	yes	Referred to the Committee on Energy and Commerce, and in addition to the Committee on Science, Space, and Technology ...	B.referral_cut	
+r1.status	1	status	24	yes	Introduced July 23, 2026. No action since, in the bill record read to Dec. 4, 2026.	B.introduced; B.last_action; B.read_to	Introduced | . No action since, in the bill record read to | .
+r2.label	2	row label	24	yes	2  ANTHROPIC'S OWN LOBBYING REPORT	L.inhouse	2  ANTHROPIC'S OWN LOBBYING REPORT
+r2.meta	2	report	28	yes	In-house · third quarter 2026 · filed Oct. 20, 2026	L.inhouse; L.period; L.filed	In-house · | · filed
+r2.quote	2	quotation	40	yes	"H.R.9925 - FRONTIER Act; provisions related to Artificial Intelligence"	L.words	" | "
+r2.where	2	report	24	yes	one of 18 bills named under each of 2 of the report's 5 issue areas (Computer Industry; Science/Technology)	L.bills_n; L.act_naming; L.activities; L.areas	one of | bills named under each of | of the report's | issue areas ( | )
+r3.label	3	row label	24	yes	3  THE SPONSOR		3  THE SPONSOR
+r3.name	3	name	34	yes	Jay Obernolte, R-CA	B.sponsor; B.sponsor_party; B.sponsor_state	, | -
+r3.num	3	amount	104	yes	$102,257	OB.all	
+r3.unit	3	amount label	28	yes	from people who list Anthropic as their employer	OB.all	from people who list Anthropic as their employer
+r3.rank	3	rank	30	yes	second among House members	OB.rank; H.n	among House members
+r3.base	3	base	26	yes	150 of the 433 House members have any such gift	H.with; H.n	of the | House members have any such gift
+foot1	foot	foot	24	yes	A record of gifts shows who gave and who received, not why. A lobbying report names an issue or a bill, not a position.	Q_GIFTS; Q_LOBBY	
+foot2	foot	foot	23	yes	Gifts: the study's count in every year it holds; House members serving Nov. 26, 2026.	H.roster	Gifts: the study's count in every year it holds; House members serving Nov. 26, 2026.
+foot3	foot	foot	23	yes	Made by scripts and AI models; not checked by a person.	Q_MADE	
+foot4	foot	sources line	23	yes	Sources: H.R. 9925 as introduced and its bill record (govinfo.gov) · Anthropic's lobbying report, third quarter 2026 (lda.gov) · the study's public tables, github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts (federal campaign filings)	Q_REPO	Sources: H.R. 9925 as introduced and its bill record (govinfo.gov) · Anthropic's lobbying report, third quarter 2026 (lda.gov) · the study's public tables, | (federal campaign filings)

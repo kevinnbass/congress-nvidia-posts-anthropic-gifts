@@ -196,6 +196,7 @@ Each folder under `figures/` holds one figure as built, the table of every strin
 | Ted Lieu on Nov. 13: "Alice Huang used Jensen to get advanced AI chips to China. Get it?" | [figures/MS4-lieu-card/](figures/MS4-lieu-card/) |
 | Employees' gifts to members of Congress: Anthropic beside other employers (nine pictures) | [figures/EM1-employers-compared/](figures/EM1-employers-compared/) |
 | Tom Cotton on 60 Minutes, Dec. 6, of Megaspeed: "a Chinese communist front company" | [figures/MS6-cotton-card/](figures/MS6-cotton-card/) |
+| Jay Obernolte's FRONTIER Act would bar new state obligations on AI developers in three areas | [figures/ME2-frontier-act-card/](figures/ME2-frontier-act-card/) |
 
 ## Reproduce
 
