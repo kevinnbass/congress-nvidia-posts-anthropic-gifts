@@ -1,0 +1,22 @@
+bar	cut	place	employer	name	red	lines	same_day	shuffle_mean	runs	at_or_above	ratio	ratio1
+all.openai	every gift	1	openai	OpenAI	yes	236	19	9.5	1000	2	1.99	2.0
+all.anthropic	every gift	2	anthropic	Anthropic	yes	1339	465	235.5	1000	0	1.97	2.0
+all.qualcomm	every gift	3	qualcomm	Qualcomm	no	1226	154	119.6	1000	5	1.29	1.3
+all.broadcom	every gift	4	broadcom	Broadcom	no	1675	289	231.9	1000	0	1.25	1.3
+all.comcast	every gift	5	comcast	Comcast	no	2547	843	695.8	1000	0	1.21	1.2
+all.goldman_sachs	every gift	6	goldman_sachs	Goldman Sachs	no	445	45	37.7	1000	84	1.19	1.2
+all.pfizer	every gift	7	pfizer	Pfizer	no	2149	542	485.9	1000	0	1.12	1.1
+all.jpmorgan_chase	every gift	8	jpmorgan_chase	JPMorgan Chase	no	3914	1567	1407.0	1000	0	1.11	1.1
+all.intel	every gift	9	intel	Intel	no	3428	1271	1164.2	1000	0	1.09	1.1
+all.lockheed_martin	every gift	10	lockheed_martin	Lockheed Martin	no	5598	1823	1698.3	1000	0	1.07	1.1
+all.boeing	every gift	11	boeing	Boeing	no	10336	3994	3749.4	1000	0	1.07	1.1
+all.att	every gift	12	att	AT&T	no	8229	3757	3544.4	1000	0	1.06	1.1
+all.meta	every gift	13	meta	Meta	no	3944	1965	1865.8	1000	0	1.05	1.1
+all.microsoft	every gift	14	microsoft	Microsoft	no	8745	4397	4228.4	1000	0	1.04	1.0
+all.apple	every gift	15	apple	Apple	no	8886	4932	4780.8	1000	0	1.03	1.0
+all.google	every gift	16	google	Google	no	11533	6833	6627.2	1000	0	1.03	1.0
+all.nvidia	every gift	17	nvidia	Nvidia	no	1984	490	476.1	1000	219	1.03	1.0
+all.walmart	every gift	18	walmart	Walmart	no	23893	11160	10913.9	1000	0	1.02	1.0
+all.amazon	every gift	19	amazon	Amazon	no	18800	9261	9192.7	1000	77	1.01	1.0
+all.amd	every gift	20	amd	AMD	no	768	99	98.7	1000	512	1.00	1.0
+all.micron	every gift	21	micron	Micron	no	409	18	34.5	1000	999	0.52	0.5

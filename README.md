@@ -209,6 +209,7 @@ Each folder under `figures/` holds one figure as built, the table of every strin
 | Tom Cotton sponsors 3 of the 34 bills that lobbying reports filed for Anthropic name by number. | [figures/C1-cotton-three-listed-bills/](figures/C1-cotton-three-listed-bills/) |
 | Reports filed for Anthropic name 9 chip and AI trade bills. House Foreign Affairs ordered 3 to be reported; none has been reported or passed. | [figures/MB1-chip-export-bills-map/](figures/MB1-chip-export-bills-map/) |
 | Reps. Beyer, Jacobs and Maloy's SAFE AI Act draft would station members of an examination team on the premises of each covered AI developer, on a continuous basis. | [figures/SAFE-AI-Act-draft-authors-card/](figures/SAFE-AI-Act-draft-authors-card/) |
+| Twenty-one employers, every gift dated 2025 on: gifts from OpenAI's and Anthropic's employees are dated the same day as a colleague's gift to the same member of Congress about twice as often as the average shuffle of the days gives (1.99 and 1.97); the other 19 employers stand between 0.52 and 1.29. | [figures/SD6-same-day-employer-bars/](figures/SD6-same-day-employer-bars/) |
 
 ## Reproduce
 

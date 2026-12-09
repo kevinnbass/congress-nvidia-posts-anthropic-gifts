@@ -1,0 +1,232 @@
+class	company	member_key	giver_id	dollars	date	filing_line	in_published_lines	counted	paired_company	paired_date	paired_filing_line	paired_counted	paired_basis_kind	employer_as_filed	paired_employer_as_filed
+taken out: its basis names the committee row	amazon	sanders	MAYER,BRANDON	27.00	2025-03-24	1909062:14512359	no	yes	amazon	2025-03-24	1887707:7464	yes	committee report	AMAZON	Amazon
+taken out: its basis names the committee row	amazon	ocasiocortez	CHO,GLENN	15.00	2025-04-01	1909062:3864001	no	yes	amazon	2025-04-01	1902035:9657	yes	committee report	AMAZON	Amazon
+taken out: its basis names the committee row	amazon	stefanik	MILES,ANNA	1.00	2025-04-13	1945557:7351649	no	yes	amazon	2025-04-14	1927983:1965	yes	committee report	AMAZON	AMAZON
+taken out: its basis names the committee row	amazon	kelly	WU,DAVID	200.00	2025-07-31	1953256:25365268	yes	yes	amazon	2025-07-31	1920997:20416	yes	committee report	AMAZON.COM	Amazon.Com
+taken out: its basis names the committee row	amazon	khanna	HAYWOOD,BARRY	15.00	2026-10-23	2058201:4130630	no	yes	amazon	2026-10-23	2055012:867	yes	committee report	AMAZON	Amazon
+taken out: its basis names the committee row	amd	massie	MUNOZ,EDGAR	52.05	2026-05-18	2002713:3599600	no	yes	amd	2026-05-18	1993714:4897	yes	committee report	AMD	AMD
+taken out: its basis names the committee row	anthropic	cuellar	BILLS,STEVEN	3500.00	2026-10-07	2038132:341873	yes	yes	anthropic	2026-10-07	2039497:17	yes	committee report	ANTHROPIC	Anthropic
+taken out: its basis names the committee row	apple	sanders	SINGER,DAVID	100.00	2025-04-11	1909062:20855782	no	yes	apple	2025-04-11	1902303:18468	yes	committee report	APPLE	Apple
+taken out: its basis names the committee row	apple	ocasiocortez	PIERSOL,KURT	10.00	2025-07-03	1953256:18169576	yes	yes	apple	2025-07-03	1920441:15976	yes	committee report	APPLE INC.	Apple Inc
+taken out: its basis names the committee row	apple	kelly	SOLEY,WILLIAM	50.00	2025-12-04	1953256:21703332	no	yes	apple	2025-12-04	1941700:20987	yes	committee report	APPLE	Apple
+taken out: its basis names the committee row	apple	kelly	MARKS,AMANDA	1000.00	2026-07-16	2034267:3173720	yes	yes	apple	2026-07-16	2026162:98698	yes	committee report	APPLE INC	Apple, Inc.
+taken out: its basis names the committee row	att	kelly	GLAZER,MARTIN	100.00	2025-03-10	1909062:8120860	yes	yes	att	2025-03-10	1887093:1010	yes	committee report	ATT	Att
+taken out: its basis names the committee row	att	khanna	GILL,DAVID	25.00	2026-10-28	2058201:3472509	no	yes	att	2026-10-26	2055012:721	yes	committee report	AT&T	AT&T
+taken out: its basis names the committee row	boeing	ocasiocortez	JENSEN,JAMES	5.00	2026-04-03	2034260:1935685	no	yes	boeing	2026-04-03	1993951:28155	yes	committee report	BOEING	Boeing
+taken out: its basis names the committee row	boeing	ossoff	JENSEN,JAMES	5.00	2026-05-02	2034262:2343098	yes	yes	boeing	2026-05-02	1996824:95976	yes	committee report	BOEING	Boeing
+taken out: its basis names the committee row	boeing	jayapal	JENSEN,JAMES	5.00	2026-08-03	2034271:2687045	no	yes	boeing	2026-08-03	2023538:2048	yes	committee report	BOEING	Boeing
+taken out: its basis names the committee row	boeing	kelly	JENSEN,JAMES	5.00	2026-08-15	2034271:2687102	no	yes	boeing	2026-08-15	2026162:35232	yes	committee report	BOEING	Boeing
+taken out: its basis names the committee row	boeing	ossoff	JENSEN,JAMES	5.00	2026-09-22	2033365:3496315	no	yes	boeing	2026-09-22	2026660:237079	yes	committee report	BOEING	Boeing
+taken out: its basis names the committee row	boeing	vindman	JENSEN,JAMES	5.00	2026-10-07	2038132:2035382	no	yes	boeing	2026-10-07	2038367:8367	yes	committee report	BOEING	Boeing
+taken out: its basis names the committee row	broadcom	pappas	NGUYEN,UT	25.00	2026-10-15	2058201:7090524	yes	yes	broadcom	2026-10-15	2057938:11683	yes	committee report	BROADCOM	Broadcom Inc.
+taken out: its basis names the committee row	google	ocasiocortez	ZHENG,JEAN	50.00	2025-04-06	1909062:25059320	no	yes	google	2025-04-06	1902035:64573	yes	committee report	GOOGLE	Google
+taken out: its basis names the committee row	google	ossoff	BORCHERS,AL	1000.00	2026-09-06	2033365:697195	yes	yes	google	2026-09-06	2026660:205722	yes	committee report	GOOGLE	Google
+taken out: its basis names the committee row	google	pappas	BORCHERS,AL	1000.00	2026-09-06	2033365:697196	yes	yes	google	2026-09-06	2027053:11370	yes	committee report	GOOGLE	Google
+taken out: its basis names the committee row	google	pappas	MACKENZIE,PHILIP	200.00	2026-10-21	2058201:5985985	no	yes	google	2026-10-21	2057938:14988	yes	committee report	GOOGLE	Google
+taken out: its basis names the committee row	google	ossoff	LITT,JOSHUA	25.00	2026-10-23	2058201:5767300	no	yes	google	2026-10-23	2057071:110436	yes	committee report	GOOGLE	Google
+taken out: its basis names the committee row	jpmorgan_chase	riley	WINTROUB,NOAH	3500.00	2026-08-06	2034271:5998496	yes	yes	jpmorgan_chase	2026-08-05	2027536:4277	yes	committee report	JPMORGAN	JPMorgan
+taken out: its basis names the committee row	lockheed_martin	sanders	BREAKWELL,JOHN	27.00	2025-03-15	1909062:2462820	no	yes	lockheed_martin	2025-03-15	1887707:1158	yes	committee report	LOCKHEED MARTIN	Lockheed Martin
+taken out: its basis names the committee row	lockheed_martin	sanders	NGUYEN,HUY	1000.00	2025-04-19	1909062:16451312	yes	yes	lockheed_martin	2025-04-19	1902303:14681	yes	committee report	LOCKHEED MARTIN	Lockheed Martin
+taken out: its basis names the committee row	lockheed_martin	hoyer	BLAU,LISA	15.00	2025-10-03	1953256:2029185	no	yes	lockheed_martin	2025-10-03	1926009:3261	yes	committee report	LOCKHEED MARTIN	Lockheed Martin Corporation
+taken out: its basis names the committee row	lockheed_martin	coons	DONAHUE,PATRICK	1000.00	2025-12-01	1953256:5882747	yes	yes	lockheed_martin	2025-12-01	1939432:548	yes	committee report	LOCKHEED MARTIN CORPORATION	Lockheed Martin
+taken out: its basis names the committee row	lockheed_martin	crockett	COLLINS,GLENN	10.00	2026-02-20	1955709:849105	no	yes	lockheed_martin	2026-02-20	1965674:1565	yes	committee report	LOCKHEED MARTIN	Lockheed Martin
+taken out: its basis names the committee row	lockheed_martin	collins	HELLWIG,MICHAEL	100.00	2026-07-25	2026143:2235526	yes	yes	lockheed_martin	2026-07-25	2024181:14169	yes	committee report	LOCKHEED MARTIN	Lockheed Martin
+taken out: its basis names the committee row	lockheed_martin	collins	BELL,DAVID	45.00	2026-10-15	2057411:369346	yes	yes	lockheed_martin	2026-10-13	2038211:1669	yes	committee report	LOCKHEED MARTIN	Lockheed Martin
+taken out: its basis names the committee row	meta	ossoff	SURESHKUMAR,KRISHNAN	25.00	2026-03-15	2034257:4628022	yes	yes	meta	2026-03-15	1966092:77028	yes	committee report	META	Meta
+taken out: its basis names the committee row	meta	massie	BOULDIN,JOHANNA	50.00	2026-05-19	2002713:3903535	no	yes	meta	2026-05-19	1993714:796	yes	committee report	Meta Platforms	META PLATFORMS
+taken out: its basis names the committee row	microsoft	ocasiocortez	MAY,KEENAN	10.00	2025-04-04	1909062:14504951	no	yes	microsoft	2025-04-04	1902035:37053	yes	committee report	MICROSOFT	Microsoft
+taken out: its basis names the committee row	microsoft	ossoff	NICK,TERESA	25.00	2026-10-02	2038132:3043702	no	yes	microsoft	2026-10-02	2038475:32560	yes	committee report	MICROSOFT CORPORATION	Microsoft
+taken out: its basis names the committee row	nvidia	sanders	CHARNAS,ANDY	27.00	2025-03-06	1909062:3755036	yes	yes	nvidia	2025-03-06	1887707:1849	yes	committee report	NVIDIA	Nvidia
+taken out: its basis names the committee row	nvidia	sanders	CHARNAS,ANDY	100.00	2025-03-16	1909062:3755041	no	yes	nvidia	2025-03-16	1887707:1851	yes	committee report	NVIDIA	Nvidia
+taken out: its basis names the committee row	walmart	hoyer	MICHAUD,ROBERT	9.00	2025-05-28	1909062:15293519	no	yes	walmart	2025-05-28	1905504:8595	yes	committee report	WALMART	Walmart
+taken out: its basis names the committee row	walmart	ruiz	NORDSTROM,LYNALOU	1.00	2025-07-03	1953256:16955646	no	yes	walmart	2025-07-02	1941887:1623	yes	committee report	WALMART	Walmart
+taken out: its basis names the committee row	walmart	ruiz	NORDSTROM,LYNALOU	1.00	2025-07-05	1953256:16955649	no	yes	walmart	2025-07-08	1941887:1173	yes	committee report	WALMART	Walmart
+taken out: its basis names the committee row	walmart	ruiz	NORDSTROM,LYNALOU	1.00	2025-07-05	1953256:16955650	no	yes	walmart	2025-07-08	1941887:1173	yes	committee report	WALMART	Walmart
+taken out: its basis names the committee row	walmart	ruiz	NORDSTROM,LYNALOU	1.00	2025-07-05	1953256:16955653	no	yes	walmart	2025-07-08	1941887:1173	yes	committee report	WALMART	Walmart
+taken out: its basis names the committee row	walmart	ruiz	NORDSTROM,LYNALOU	1.00	2025-07-05	1953256:16955657	no	yes	walmart	2025-07-08	1941887:1173	yes	committee report	WALMART	Walmart
+taken out: its basis names the committee row	walmart	ruiz	NORDSTROM,LYNALOU	1.00	2025-07-05	1953256:16955660	no	yes	walmart	2025-07-08	1941887:1173	yes	committee report	WALMART	Walmart
+taken out: its basis names the committee row	walmart	ruiz	NORDSTROM,LYNALOU	1.00	2025-07-06	1953256:16955689	no	yes	walmart	2025-07-08	1941887:1173	yes	committee report	WALMART	Walmart
+taken out: its basis names the committee row	walmart	ruiz	NORDSTROM,LYNALOU	1.00	2025-07-06	1953256:16955704	no	yes	walmart	2025-07-08	1941887:1173	yes	committee report	WALMART	Walmart
+taken out: its basis names the committee row	walmart	ruiz	NORDSTROM,LYNALOU	2.00	2025-07-12	1953256:16955798	no	yes	walmart	2025-07-12	1941887:17287	yes	committee report	WALMART	Walmart
+taken out: its basis names the committee row	walmart	barr	DOWDY,LOUIS	30.00	2025-10-03	1942656:6080123	no	yes	walmart	2025-10-03	1939410:4520	yes	committee report	WAL-MART	WALMART
+taken out: its basis names the committee row	walmart	kelly	WERTINLLL,JOHN	10.00	2025-11-23	1953256:24536775	yes	yes	walmart	2025-11-23	1941700:18923	yes	committee report	WALMART	Walmart
+taken out: its basis names the committee row	walmart	kelly	WERTINLLL,JOHN	10.00	2025-12-23	1953256:24536797	yes	yes	walmart	2025-12-23	1941700:38125	yes	committee report	WALMART	Walmart
+taken out: its basis names the committee row	walmart	zinke	DODD,TONY	1.00	2026-01-12	1965426:540990	no	yes	walmart	2026-01-12	1964549:10435	yes	committee report	Walmart	WALMART
+taken out: its basis names the committee row	walmart	jeffries	HART,KAREN	6.00	2026-01-14	1949164:1878674	no	yes	walmart	2026-01-14	1966662:13154	yes	committee report	WALMART	Walmart
+taken out: its basis names the committee row	walmart	hoyer	GREEN,ALEX	3.00	2026-02-22	1955709:1706818	no	yes	walmart	2026-02-23	1969705:1705	yes	committee report	WALMART	Walmart
+taken out: its basis names the committee row	walmart	hoyer	GREEN,ALEX	6.00	2026-02-22	1955709:1706819	no	yes	walmart	2026-02-24	1969705:1701	yes	committee report	WALMART	Walmart
+taken out: its basis names the committee row	walmart	hoyer	GREEN,ALEX	5.00	2026-02-22	1955709:1706820	no	yes	walmart	2026-02-25	1969705:1703	yes	committee report	WALMART	Walmart
+taken out: its basis names the committee row	walmart	hoyer	GREEN,ALEX	3.00	2026-02-23	1955709:1706824	yes	yes	walmart	2026-02-23	1969705:1705	yes	committee report	WALMART	Walmart
+taken out: its basis names the committee row	walmart	kelly	WERTINLLL,JOHN	10.00	2026-02-23	1955709:4796885	yes	yes	walmart	2026-02-23	1964176:32606	yes	committee report	WALMART	Walmart
+taken out: its basis names the committee row	walmart	hoyer	GREEN,ALEX	6.00	2026-02-24	1955709:1706830	yes	yes	walmart	2026-02-24	1969705:1701	yes	committee report	WALMART	Walmart
+taken out: its basis names the committee row	walmart	hoyer	GREEN,ALEX	5.00	2026-02-25	1955709:1706833	yes	yes	walmart	2026-02-25	1969705:1703	yes	committee report	WALMART	Walmart
+taken out: a 48-hour notice follows	anthropic	pallone	CHEN,BRIAN	3500.00	2026-10-15	2058201:1646130	yes	yes	anthropic	2026-10-16	2029560:5	yes	48-hour notice (Form 6)	ANTHROPIC	Anthropic
+taken out: a 48-hour notice follows	anthropic	omar	JUDD,DAVID	3500.00	2026-10-19	2058201:4914865	yes	yes	anthropic	2026-10-20	2040012:5	yes	48-hour notice (Form 6)	ANTHROPIC	Anthropic
+taken out: a 48-hour notice follows	anthropic	ansari	ORR,DAVID	3500.00	2026-10-19	2058201:7309680	yes	yes	anthropic	2026-10-25	2042302:3	yes	48-hour notice (Form 6)	ANTHROPIC	Anthropic
+taken out: a 48-hour notice follows	anthropic	lujan	LOFGREN,PETER	3500.00	2026-10-20	2058201:5798884	yes	yes	anthropic	2026-10-26	2042856:7	yes	48-hour notice (Form 6)	ANTHROPIC	Anthropic
+taken out: a 48-hour notice follows	anthropic	lujan	SAUNDERS,WILLIAM	3500.00	2026-10-21	2058201:8595232	yes	yes	anthropic	2026-10-26	2042856:3	yes	48-hour notice (Form 6)	ANTHROPIC	Anthropic
+taken out: a 48-hour notice follows	anthropic	lujan	LEIKE,JAN	3500.00	2026-10-23	2058201:5619355	yes	yes	anthropic	2026-10-26	2042856:19	yes	48-hour notice (Form 6)	ANTHROPIC	Anthropic
+taken out: a 48-hour notice follows	broadcom	costa	SHEPHERD,ANDREW	1000.00	2026-10-22	2058201:8900537	yes	yes	broadcom	2026-10-28	2044043:13	yes	48-hour notice (Form 6)	BROADCOM	Broadcom
+taken out: a 48-hour notice follows	google	lujan	WOOLVERTON,KATE	3500.00	2026-10-22	2058201:10689548	yes	yes	google	2026-10-26	2042856:15	yes	48-hour notice (Form 6)	GOOGLE	Google DeepMind
+taken out: a 48-hour notice follows	nvidia	omar	COWGILL,RICHARD	1000.00	2026-10-15	2058201:1998872	yes	yes	nvidia	2026-10-16	2030071:3	yes	48-hour notice (Form 6)	NVIDIA	Nvidia
+left in: a committee report row follows	amazon	scalise	MILES,ANNA	10.00	2025-07-09	1942656:585722	yes	yes	amazon	2025-07-12	1920224:387	yes	committee report	AMAZON	AMAZON
+left in: a committee report row follows	amazon	kim-ca	MOYER,JAMES	5.21	2026-03-15	1965426:5450231	yes	yes	amazon	2026-03-25	1996176:31378	yes	committee report	AMAZON	Amazon
+left in: a committee report row follows	amazon	blackburn	MOYER,JAMES	2.08	2026-03-26	1965426:6127112	yes	yes	amazon	2026-04-01	1993683:669	yes	committee report	AMAZON	AMAZON
+left in: a committee report row follows	amazon	ocasiocortez	RUBIN,GREGORY	10.00	2026-07-29	2034267:4354103	yes	yes	amazon	2026-07-29	2024431:159961	yes	committee report	AMAZON.COM	Amazon.com
+left in: a committee report row follows	amazon	ocasiocortez	RUBIN,GREGORY	10.00	2026-08-29	2034271:4739886	yes	yes	amazon	2026-08-29	2024431:1750	yes	committee report	AMAZON.COM	Amazon.com
+left in: a committee report row follows	amazon	ocasiocortez	RUBIN,GREGORY	10.00	2026-09-29	2033365:6183853	yes	yes	amazon	2026-09-29	2024431:121829	yes	committee report	AMAZON.COM	Amazon.com
+left in: a committee report row follows	amazon	ocasiocortez	RUBIN,GREGORY	10.00	2026-10-29	2058201:8411415	yes	yes	amazon	2026-10-29	2055528:37221	yes	committee report	AMAZON.COM	Amazon
+left in: a committee report row follows	apple	sanders	CASTILLO,LINDA	27.00	2025-06-15	1909062:3584892	yes	yes	apple	2025-06-19	1902303:3179	yes	committee report	APPLE	Apple
+left in: a committee report row follows	apple	ocasiocortez	MALONE,MARK	50.00	2026-01-20	1949164:2814101	yes	yes	apple	2026-01-20	1963942:103985	yes	committee report	APPLE INC.	Apple Inc.
+left in: a committee report row follows	att	khanna	GILL,DAVID	25.00	2026-09-28	2033365:2539212	yes	yes	att	2026-10-05	2036910:394	yes	committee report	AT&T	AT&T
+left in: a committee report row follows	boeing	ocasiocortez	JENSEN,JAMES	5.00	2026-03-26	2034257:2318064	yes	yes	boeing	2026-04-03	1993951:28155	yes	committee report	BOEING	Boeing
+left in: a committee report row follows	google	ossoff	WEINBERGER,PETER	3500.00	2026-08-24	2034271:5833534	yes	yes	google	2026-08-29	2027182:5980	yes	committee report	GOOGLE	Google
+left in: a committee report row follows	lockheed_martin	sanders	BREAKWELL,JOHN	27.00	2025-03-10	1909062:2462818	yes	yes	lockheed_martin	2025-03-15	1887707:1158	yes	committee report	LOCKHEED MARTIN	Lockheed Martin
+left in: a committee report row follows	lockheed_martin	hoyer	BLAU,LISA	15.00	2025-09-25	1953256:2029127	yes	yes	lockheed_martin	2025-10-03	1926009:3261	yes	committee report	LOCKHEED MARTIN	Lockheed Martin Corporation
+left in: a committee report row follows	qualcomm	warren	ACAR,CAN	14.00	2025-12-30	1953256:78202	yes	yes	qualcomm	2025-12-30	1942459:41	yes	committee report	QUALCOMM TECHNOLOGIES INC	Qualcomm Technologies Inc
+left in: a committee report row follows	walmart	emmer	LECKEY,WARREN	33.25	2025-05-14	1945557:9322124	yes	yes	walmart	2025-05-23	1902735:4656	yes	committee report	Walmart	WALMART
+left in: a committee report row follows	walmart	scalise	WOODRUFF,SCOTT	10.00	2025-08-10	1942656:2567751	yes	yes	walmart	2025-08-20	1920224:2123	yes	committee report	Walmart	WALMART
+left in: a committee report row follows	walmart	barr	DOWDY,LOUIS	30.00	2025-09-29	1942656:6006072	yes	yes	walmart	2025-10-03	1939410:4520	yes	committee report	WAL-MART	WALMART
+left in: a committee report row follows	walmart	jordan	TSUKAMOTO,DANIEL	10.00	2025-12-28	1942656:12129243	yes	yes	walmart	2025-12-31	1937411:23979	yes	committee report	WAL MART	WAL MART
+left in: a committee report row follows	walmart	hoyer	GREEN,ALEX	6.00	2026-02-16	1955709:1706791	yes	yes	walmart	2026-02-24	1969705:1701	yes	committee report	WALMART	Walmart
+left in: a committee report row follows	walmart	hoyer	GREEN,ALEX	5.00	2026-02-19	1955709:1706805	yes	yes	walmart	2026-02-25	1969705:1703	yes	committee report	WALMART	Walmart
+left in: a committee report row follows	walmart	ellzey	MILLER,ELAINE	9.50	2026-02-27	1965426:3921665	yes	yes	walmart	2026-03-04	1964412:4230	yes	committee report	Walmart	WALMART
+left in: a committee report row follows	walmart	collins-ga	MAKTHEPHARAKS,BRANDON	1.00	2026-05-01	2002713:2339658	yes	yes	walmart	2026-05-06	2023236:6681	yes	committee report	Walmart	WALMART
+left in: the committee row it names is another company's	amazon	ossoff	HIRSCH,CYNTHIA	5.00	2025-01-19	1909062:10043522	yes	yes	apple	2025-01-19	1893900:22682	yes	committee report	AMAZON	Apple
+left in: the committee row it names is another company's	amazon	ossoff	HIRSCH,CYNTHIA	5.00	2025-01-27	1909062:10043523	yes	yes	apple	2025-01-27	1893900:19311	yes	committee report	AMAZON	Apple
+left in: the committee row it names is another company's	amazon	ossoff	HIRSCH,CYNTHIA	5.00	2025-02-19	1909062:10043527	yes	yes	apple	2025-02-19	1893900:10265	yes	committee report	AMAZON	Apple
+left in: the committee row it names is another company's	amazon	ossoff	HIRSCH,CYNTHIA	5.00	2025-02-27	1909062:10043530	yes	yes	apple	2025-02-27	1893900:1011	yes	committee report	AMAZON	Apple
+left in: the committee row it names is another company's	amazon	murray	RUBIN,GREGORY	500.00	2025-03-15	1909062:19447970	yes	yes	apple	2025-03-15	1887566:2526	yes	committee report	AMAZON.COM	Apple Inc
+left in: the committee row it names is another company's	amazon	cantwell	RUBIN,GREGORY	500.00	2025-03-15	1909062:19447971	yes	yes	apple	2025-03-15	1887177:122	yes	committee report	AMAZON.COM	Apple
+left in: the committee row it names is another company's	amazon	ossoff	HIRSCH,CYNTHIA	5.00	2025-03-19	1909062:10043534	yes	yes	apple	2025-03-19	1893900:6623	yes	committee report	AMAZON	Apple
+left in: the committee row it names is another company's	amazon	ossoff	HIRSCH,CYNTHIA	5.00	2025-03-27	1909062:10043535	yes	yes	apple	2025-03-27	1893900:31146	yes	committee report	AMAZON	Apple
+left in: the committee row it names is another company's	amazon	ossoff	HIRSCH,CYNTHIA	5.00	2025-04-19	1909062:10043539	yes	yes	apple	2025-04-19	1902829:40749	yes	committee report	AMAZON	Apple
+left in: the committee row it names is another company's	amazon	ossoff	HIRSCH,CYNTHIA	5.00	2025-04-27	1909062:10043541	yes	yes	apple	2025-04-27	1902829:48372	yes	committee report	AMAZON	Apple
+left in: the committee row it names is another company's	amazon	ossoff	HIRSCH,CYNTHIA	5.00	2025-05-19	1909062:10043545	yes	yes	apple	2025-05-19	1902829:27920	yes	committee report	AMAZON	Apple
+left in: the committee row it names is another company's	amazon	ossoff	HIRSCH,CYNTHIA	5.00	2025-05-27	1909062:10043546	yes	yes	apple	2025-05-27	1902829:47486	yes	committee report	AMAZON	Apple
+left in: the committee row it names is another company's	amazon	ossoff	HIRSCH,CYNTHIA	5.00	2025-06-19	1909062:10043552	yes	yes	apple	2025-06-19	1902829:17622	yes	committee report	AMAZON	Apple
+left in: the committee row it names is another company's	amazon	ossoff	HIRSCH,CYNTHIA	5.00	2025-06-27	1909062:10043555	yes	yes	apple	2025-06-27	1902829:41969	yes	committee report	AMAZON	Apple
+left in: the committee row it names is another company's	amazon	ossoff	HIRSCH,CYNTHIA	5.00	2025-07-19	1953256:10267040	yes	yes	apple	2025-07-19	1921132:53338	yes	committee report	AMAZON	Apple
+left in: the committee row it names is another company's	amazon	ossoff	HIRSCH,CYNTHIA	5.00	2025-07-27	1953256:10267041	yes	yes	apple	2025-07-27	1921132:68683	yes	committee report	AMAZON	Apple
+left in: the committee row it names is another company's	amazon	ossoff	HIRSCH,CYNTHIA	5.00	2025-08-19	1953256:10267051	yes	yes	apple	2025-08-19	1921132:77369	yes	committee report	AMAZON	Apple
+left in: the committee row it names is another company's	amazon	ossoff	HIRSCH,CYNTHIA	5.00	2025-08-27	1953256:10267052	yes	yes	apple	2025-08-27	1921132:6156	yes	committee report	AMAZON	Apple
+left in: the committee row it names is another company's	amazon	ossoff	HIRSCH,CYNTHIA	5.00	2025-09-17	1953256:10267057	yes	yes	apple	2025-09-17	1921132:9334	yes	committee report	AMAZON	Apple
+left in: the committee row it names is another company's	amazon	ossoff	HIRSCH,CYNTHIA	5.00	2025-09-19	1953256:10267058	yes	yes	apple	2025-09-17	1921132:9334	yes	committee report	AMAZON	Apple
+left in: the committee row it names is another company's	amazon	ossoff	HIRSCH,CYNTHIA	5.00	2025-09-27	1953256:10267061	yes	yes	apple	2025-09-27	1921132:96253	yes	committee report	AMAZON	Apple
+left in: the committee row it names is another company's	amazon	ossoff	HIRSCH,CYNTHIA	5.00	2025-10-19	1953256:10267065	yes	yes	apple	2025-10-19	1943025:104964	yes	committee report	AMAZON	Apple
+left in: the committee row it names is another company's	amazon	ossoff	HIRSCH,CYNTHIA	5.00	2025-10-27	1953256:10267066	yes	yes	apple	2025-10-27	1943025:15245	yes	committee report	AMAZON	Apple
+left in: the committee row it names is another company's	amazon	ossoff	HIRSCH,CYNTHIA	5.00	2025-11-19	1953256:10267069	yes	yes	apple	2025-11-19	1943025:39891	yes	committee report	AMAZON	Apple
+left in: the committee row it names is another company's	amazon	ossoff	HIRSCH,CYNTHIA	5.00	2025-11-27	1953256:10267070	yes	yes	apple	2025-11-27	1943025:22329	yes	committee report	AMAZON	Apple
+left in: the committee row it names is another company's	amazon	ossoff	HIRSCH,CYNTHIA	5.00	2025-12-19	1953256:10267078	yes	yes	apple	2025-12-19	1943025:90411	yes	committee report	AMAZON	Apple
+left in: the committee row it names is another company's	amazon	ossoff	HIRSCH,CYNTHIA	5.00	2025-12-27	1953256:10267079	yes	yes	apple	2025-12-27	1943025:59073	yes	committee report	AMAZON	Apple
+left in: the committee row it names is another company's	amazon	ossoff	HIRSCH,CYNTHIA	5.00	2026-01-19	1949164:2008101	yes	yes	apple	2026-01-19	1966092:66662	yes	committee report	AMAZON	Apple
+left in: the committee row it names is another company's	amazon	ossoff	HIRSCH,CYNTHIA	5.00	2026-01-27	1949164:2008102	yes	yes	apple	2026-01-27	1966092:115853	yes	committee report	AMAZON	Apple
+left in: the committee row it names is another company's	amazon	ossoff	HIRSCH,CYNTHIA	5.00	2026-02-19	1955709:2005379	yes	yes	apple	2026-02-19	1966092:104197	yes	committee report	AMAZON	Apple
+left in: the committee row it names is another company's	amazon	ossoff	HIRSCH,CYNTHIA	5.00	2026-02-27	1955709:2005381	yes	yes	apple	2026-02-27	1966092:34240	yes	committee report	AMAZON	Apple
+left in: the committee row it names is another company's	amazon	ossoff	HIRSCH,CYNTHIA	5.00	2026-03-19	2034257:2110798	yes	yes	apple	2026-03-19	1966092:114576	yes	committee report	AMAZON	Apple
+left in: the committee row it names is another company's	amazon	ossoff	HIRSCH,CYNTHIA	10.00	2026-03-20	2034257:2110800	yes	yes	apple	2026-03-20	1966092:7843	yes	committee report	AMAZON	Apple
+left in: the committee row it names is another company's	amazon	ossoff	HIRSCH,CYNTHIA	5.00	2026-03-27	2034257:2110801	yes	yes	apple	2026-03-27	1966092:62349	yes	committee report	AMAZON	Apple
+left in: the committee row it names is another company's	amazon	ossoff	HIRSCH,CYNTHIA	5.00	2026-04-19	2034260:1761892	yes	yes	apple	2026-04-19	1973327:504	yes	committee report	AMAZON	Apple
+left in: the committee row it names is another company's	amazon	ossoff	HIRSCH,CYNTHIA	5.00	2026-04-27	2034260:1761893	yes	yes	apple	2026-04-27	1973327:12247	yes	committee report	AMAZON	Apple
+left in: the committee row it names is another company's	amazon	ossoff	HIRSCH,CYNTHIA	5.00	2026-05-19	2034262:2129760	yes	yes	apple	2026-05-19	1996824:114676	yes	committee report	AMAZON	Apple
+left in: the committee row it names is another company's	amazon	ossoff	HIRSCH,CYNTHIA	5.00	2026-05-27	2034262:2129765	yes	yes	apple	2026-05-27	1996824:178705	yes	committee report	AMAZON	Apple
+left in: the committee row it names is another company's	amazon	ossoff	HIRSCH,CYNTHIA	5.00	2026-06-19	2034264:2128981	yes	yes	apple	2026-06-19	1996824:169814	yes	committee report	AMAZON	Apple
+left in: the committee row it names is another company's	amazon	ossoff	HIRSCH,CYNTHIA	5.00	2026-06-27	2034264:2128989	yes	yes	apple	2026-06-27	1996824:28489	yes	committee report	AMAZON	Apple
+left in: the committee row it names is another company's	anthropic	warner	BILLS,STEVEN	7000.00	2025-10-10	1953256:1873361	yes	yes	google	2025-10-10	1965606:90	no	committee report	ANTHROPIC	Google
+left in: the committee row it names is another company's	anthropic	warner	BILLS,STEVEN	15000.00	2025-10-18	1953256:1873363	yes	yes	google	2025-10-18	1937983:166	no	committee report	ANTHROPIC	Google, Inc.
+left in: the committee row it names is another company's	anthropic	schiff	BILLS,STEVEN	5000.00	2025-11-25	1953256:1873372	yes	yes	google	2025-11-25	1943064:19	no	committee report	ANTHROPIC	Google
+left in: the committee row it names is another company's	anthropic	warnock	MARKOV,TODOR	5000.00	2026-10-12	2038132:2621275	yes	yes	openai	2026-10-12	2038118:3	no	committee report	ANTHROPIC	OpenAI
+left in: the committee row it names is another company's	att	tlaib	HABIBY,SAMER	20.00	2026-01-23	1949164:1781938	yes	yes	google	2026-01-23	1964762:291	yes	committee report	AT&T	Google
+left in: the committee row it names is another company's	att	sanders	RAMACHANDRAN,GOMATHI	27.00	2026-01-29	1949164:3677672	yes	yes	amazon	2026-01-29	1965001:42628	yes	committee report	AT&T	AWS
+left in: the committee row it names is another company's	att	tlaib	HABIBY,SAMER	20.00	2026-02-23	1955709:1779272	yes	yes	google	2026-02-23	1964762:669	yes	committee report	AT&T	Google
+left in: the committee row it names is another company's	att	sanders	RAMACHANDRAN,GOMATHI	27.00	2026-02-28	1955709:3662658	yes	yes	amazon	2026-02-28	1965001:42630	yes	committee report	AT&T	AWS
+left in: the committee row it names is another company's	att	tlaib	HABIBY,SAMER	20.00	2026-03-23	2034257:1871187	yes	yes	google	2026-03-23	1964762:129	yes	committee report	AT&T	Google
+left in: the committee row it names is another company's	att	sanders	RAMACHANDRAN,GOMATHI	27.00	2026-03-29	2034257:3852998	yes	yes	amazon	2026-03-29	1965001:42632	yes	committee report	AT&T	AWS
+left in: the committee row it names is another company's	att	tlaib	HABIBY,SAMER	20.00	2026-04-23	2034260:1560536	yes	yes	google	2026-04-23	1996480:6658	yes	committee report	AT&T	Google
+left in: the committee row it names is another company's	att	sanders	RAMACHANDRAN,GOMATHI	27.00	2026-04-29	2034260:3220013	yes	yes	amazon	2026-04-29	2003883:40424	yes	committee report	AT&T	AWS
+left in: the committee row it names is another company's	att	tlaib	HABIBY,SAMER	20.00	2026-05-23	2034262:1887875	yes	yes	google	2026-05-23	1996480:5360	yes	committee report	AT&T	Google
+left in: the committee row it names is another company's	att	sanders	RAMACHANDRAN,GOMATHI	27.00	2026-05-29	2034262:3901033	yes	yes	amazon	2026-05-29	2003883:40426	yes	committee report	AT&T	AWS
+left in: the committee row it names is another company's	att	tlaib	HABIBY,SAMER	20.00	2026-06-23	2034264:1886620	yes	yes	google	2026-06-23	1996480:6049	yes	committee report	AT&T	Google
+left in: the committee row it names is another company's	att	sanders	RAMACHANDRAN,GOMATHI	27.00	2026-06-29	2034264:3900566	yes	yes	amazon	2026-06-29	2003883:40428	yes	committee report	AT&T	AWS
+left in: the committee row it names is another company's	att	tlaib	HABIBY,SAMER	20.00	2026-07-23	2034267:1981512	yes	yes	google	2026-07-23	2027661:4334	yes	committee report	AT&T	Google
+left in: the committee row it names is another company's	att	sanders	RAMACHANDRAN,GOMATHI	27.00	2026-07-29	2034267:4109354	yes	yes	amazon	2026-07-29	2023789:42981	yes	committee report	AT&T	AWS
+left in: the committee row it names is another company's	att	sanders	RAMACHANDRAN,GOMATHI	27.00	2026-08-29	2034271:4473531	yes	yes	amazon	2026-08-29	2023789:42983	yes	committee report	AT&T	AWS
+left in: the committee row it names is another company's	att	sanders	RAMACHANDRAN,GOMATHI	27.00	2026-09-29	2033365:5831232	yes	yes	amazon	2026-09-29	2023789:42985	yes	committee report	AT&T	AWS
+left in: the committee row it names is another company's	att	sanders	RAMACHANDRAN,GOMATHI	27.00	2026-10-29	2058201:7933608	yes	yes	amazon	2026-10-29	2052642:9498	yes	committee report	AT&T	AWS
+left in: the committee row it names is another company's	boeing	pappas	SCOTT,JAMES	15.00	2026-05-24	2034262:4299169	yes	yes	microsoft	2026-05-24	2001226:13794	yes	committee report	BOEING	Microsoft
+left in: the committee row it names is another company's	broadcom	booker	BROMLEY,GREGG	100.00	2026-10-01	2038132:477060	yes	yes	amd	2026-10-01	2038131:534	yes	committee report	BROADCOM CORP	AMD
+left in: the committee row it names is another company's	google	scalise	MOLLER,GRANT	50.00	2025-10-25	1942656:7623204	yes	yes	amazon	2025-10-25	1942473:20478	yes	committee report	GOOGLE	AMAZON
+left in: the committee row it names is another company's	google	mcbride	MURPHY,SHANNON	100.00	2025-11-22	1953256:16467062	yes	yes	microsoft	2025-11-22	1950892:2107	yes	committee report	GOOGLE	Microsoft Corporation
+left in: the committee row it names is another company's	google	scalise	MOLLER,GRANT	50.00	2025-11-25	1942656:9739682	yes	yes	amazon	2025-11-25	1942473:39883	yes	committee report	GOOGLE	AMAZON
+left in: the committee row it names is another company's	google	scalise	MOLLER,GRANT	50.00	2025-12-25	1942656:11660986	yes	yes	amazon	2025-12-25	1942473:63600	yes	committee report	GOOGLE	AMAZON
+left in: the committee row it names is another company's	google	scalise	MOLLER,GRANT	50.00	2026-04-25	2002713:2016858	yes	yes	amazon	2026-04-25	1995059:17630	yes	committee report	GOOGLE	AMAZON
+left in: the committee row it names is another company's	google	scalise	MOLLER,GRANT	50.00	2026-05-25	2002713:4492858	yes	yes	amazon	2026-05-25	1995059:35098	yes	committee report	GOOGLE	AMAZON
+left in: the committee row it names is another company's	google	scalise	MOLLER,GRANT	50.00	2026-06-25	2002713:6777826	yes	yes	amazon	2026-06-25	1995059:54676	yes	committee report	GOOGLE	AMAZON
+left in: the committee row it names is another company's	google	scalise	MOLLER,GRANT	50.00	2026-07-25	2026143:2192023	yes	yes	amazon	2026-07-25	2024823:20584	yes	committee report	GOOGLE	AMAZON
+left in: the committee row it names is another company's	google	scalise	MOLLER,GRANT	50.00	2026-08-25	2026143:4129166	yes	yes	amazon	2026-08-25	2024823:38600	yes	committee report	GOOGLE	AMAZON
+left in: the committee row it names is another company's	google	scalise	MOLLER,GRANT	50.00	2026-09-25	2026143:6504283	yes	yes	amazon	2026-09-25	2024823:56778	yes	committee report	GOOGLE	AMAZON
+left in: the committee row it names is another company's	google	scalise	MOLLER,GRANT	50.00	2026-10-25	2057411:965940	yes	yes	amazon	2026-10-25	2055727:7241	yes	committee report	GOOGLE	AMAZON
+left in: the committee row it names is another company's	intel	kelly	HYDER,PERRY	1000.00	2025-07-31	1953256:10900187	yes	yes	google	2025-07-31	1920997:12481	yes	committee report	INTEL	Google
+left in: the committee row it names is another company's	intel	kelly	HYDER,PERRY	500.00	2025-09-30	1953256:10900188	yes	yes	google	2025-09-30	1920997:19401	yes	committee report	INTEL	Google
+left in: the committee row it names is another company's	intel	kelly	HYDER,PERRY	1000.00	2025-12-17	1953256:10900190	yes	yes	google	2025-12-17	1941700:28010	yes	committee report	INTEL	Google
+left in: the committee row it names is another company's	intel	omar	AZIZI,SHAHRNAZ	25.00	2026-04-30	2034260:154256	yes	yes	walmart	2026-04-30	2003145:577	yes	committee report	INTEL CORP	Walmart Inc
+left in: the committee row it names is another company's	intel	omar	AZIZI,SHAHRNAZ	25.00	2026-04-30	2034260:154257	yes	yes	walmart	2026-04-30	2003145:577	yes	committee report	INTEL CORP	Walmart Inc
+left in: the committee row it names is another company's	intel	omar	AZIZI,SHAHRNAZ	50.00	2026-06-20	2034264:183323	yes	yes	walmart	2026-06-21	2003145:581	yes	committee report	INTEL CORP	Walmart Inc
+left in: the committee row it names is another company's	intel	omar	AZIZI,SHAHRNAZ	50.00	2026-06-20	2034264:183325	yes	yes	walmart	2026-06-21	2003145:581	yes	committee report	INTEL CORP	Walmart Inc
+left in: the committee row it names is another company's	intel	omar	AZIZI,SHAHRNAZ	50.00	2026-08-06	2034271:215048	yes	yes	walmart	2026-08-06	2027439:598	yes	committee report	INTEL CORP	Walmart Inc
+left in: the committee row it names is another company's	meta	schrier	BORT,DAVID	2000.00	2025-06-12	1909062:2222442	yes	yes	google	2025-06-12	1902989:114	yes	committee report	FACEBOOK	Google
+left in: the committee row it names is another company's	meta	ocasiocortez	YOVINO,LAURYN	5.00	2026-04-25	2034260:4382018	yes	yes	apple	2026-04-25	1993951:98537	yes	committee report	META	Apple
+left in: the committee row it names is another company's	meta	ossoff	TEMPLETON,ADLY	20000.00	2026-05-15	2034262:4756699	yes	no	anthropic	2026-05-15	1996950:657	yes	committee report	FACEBOOK	Anthropic
+left in: the committee row it names is another company's	meta	ocasiocortez	YOVINO,LAURYN	5.00	2026-05-25	2034262:5305560	yes	yes	apple	2026-05-25	1993951:12484	yes	committee report	META	Apple
+left in: the committee row it names is another company's	meta	ocasiocortez	YOVINO,LAURYN	5.00	2026-06-25	2034264:5306739	yes	yes	apple	2026-06-25	1994262:13134	yes	committee report	META	Apple
+left in: the committee row it names is another company's	meta	craig	TEMPLETON,ADLY	7000.00	2026-06-30	2034264:4760065	yes	no	anthropic	2026-06-30	2011230:12744	yes	committee report	FACEBOOK	Anthropic
+left in: the committee row it names is another company's	meta	jayapal	TEMPLETON,ADLY	4000.00	2026-08-02	2034271:5460173	yes	no	anthropic	2026-08-02	2023538:4502	yes	committee report	FACEBOOK	Anthropic
+left in: the committee row it names is another company's	meta	casar	TEMPLETON,ADLY	3500.00	2026-08-21	2034271:5460176	yes	no	anthropic	2026-08-21	2022695:588	yes	committee report	FACEBOOK	Anthropic
+left in: the committee row it names is another company's	meta	clark	TEMPLETON,ADLY	3500.00	2026-10-02	2038132:4148137	yes	no	anthropic	2026-10-02	2044171:182	yes	committee report	FACEBOOK	Anthropic, PBC
+left in: the committee row it names is another company's	meta	pallone	TEMPLETON,ADLY	3500.00	2026-10-14	2038132:4148139	yes	no	anthropic	2026-10-14	2038569:70	yes	committee report	FACEBOOK	Anthropic
+left in: the committee row it names is another company's	meta	horsford	TEMPLETON,ADLY	3500.00	2026-10-14	2038132:4148140	yes	no	anthropic	2026-10-14	2038694:93	yes	committee report	FACEBOOK	Anthropic PBC
+left in: the committee row it names is another company's	meta	clyburn	TEMPLETON,ADLY	3500.00	2026-10-18	2058201:9672715	yes	no	anthropic	2026-10-18	2057899:246	yes	committee report	FACEBOOK	Anthropic
+left in: the committee row it names is another company's	microsoft	ocasiocortez	KENLEY,LAURIE	5.00	2025-04-20	1909062:11788041	yes	yes	jpmorgan_chase	2025-04-20	1902035:30504	yes	committee report	MICROSOFT	Jp Morgan Chase
+left in: the committee row it names is another company's	microsoft	ocasiocortez	KENLEY,LAURIE	5.00	2025-05-20	1909062:11788043	yes	yes	jpmorgan_chase	2025-05-20	1902035:30506	yes	committee report	MICROSOFT	Jp Morgan Chase
+left in: the committee row it names is another company's	microsoft	ocasiocortez	KENLEY,LAURIE	50.00	2025-06-12	1909062:11788050	yes	yes	jpmorgan_chase	2025-06-12	1902035:30508	yes	committee report	MICROSOFT	Jp Morgan Chase
+left in: the committee row it names is another company's	microsoft	ocasiocortez	KENLEY,LAURIE	5.00	2025-06-12	1909062:11788051	yes	yes	jpmorgan_chase	2025-06-12	1902035:30510	yes	committee report	MICROSOFT	Jp Morgan Chase
+left in: the committee row it names is another company's	microsoft	ocasiocortez	KENLEY,LAURIE	5.00	2025-06-20	1909062:11788052	yes	yes	jpmorgan_chase	2025-06-20	1902035:30512	yes	committee report	MICROSOFT	Jp Morgan Chase
+left in: the committee row it names is another company's	microsoft	ocasiocortez	KENLEY,LAURIE	5.00	2025-07-12	1953256:12071827	yes	yes	jpmorgan_chase	2025-07-12	1920441:85056	yes	committee report	MICROSOFT	Jp Morgan Chase
+left in: the committee row it names is another company's	microsoft	ocasiocortez	KENLEY,LAURIE	5.00	2025-07-20	1953256:12071831	yes	yes	jpmorgan_chase	2025-07-20	1920441:71374	yes	committee report	MICROSOFT	Jp Morgan Chase
+left in: the committee row it names is another company's	microsoft	ocasiocortez	KENLEY,LAURIE	5.00	2025-08-12	1953256:12071832	yes	yes	jpmorgan_chase	2025-08-12	1920441:36879	yes	committee report	MICROSOFT	Jp Morgan Chase
+left in: the committee row it names is another company's	microsoft	ocasiocortez	KENLEY,LAURIE	5.00	2025-08-20	1953256:12071835	yes	yes	jpmorgan_chase	2025-08-20	1920441:32117	yes	committee report	MICROSOFT	Jp Morgan Chase
+left in: the committee row it names is another company's	microsoft	ocasiocortez	KENLEY,LAURIE	5.00	2025-09-12	1953256:12071839	yes	yes	jpmorgan_chase	2025-09-12	1920441:88710	yes	committee report	MICROSOFT	Jp Morgan Chase
+left in: the committee row it names is another company's	microsoft	ocasiocortez	KENLEY,LAURIE	5.00	2025-09-20	1953256:12071843	yes	yes	jpmorgan_chase	2025-09-20	1920441:21053	yes	committee report	MICROSOFT	Jp Morgan Chase
+left in: the committee row it names is another company's	microsoft	ocasiocortez	KENLEY,LAURIE	5.00	2025-10-12	1953256:12071849	yes	yes	jpmorgan_chase	2025-10-12	1940014:54793	yes	committee report	MICROSOFT	Jp Morgan Chase
+left in: the committee row it names is another company's	microsoft	ocasiocortez	KENLEY,LAURIE	5.00	2025-10-20	1953256:12071851	yes	yes	jpmorgan_chase	2025-10-20	1940014:52048	yes	committee report	MICROSOFT	Jp Morgan Chase
+left in: the committee row it names is another company's	microsoft	ocasiocortez	KENLEY,LAURIE	5.00	2025-11-12	1953256:12071855	yes	yes	jpmorgan_chase	2025-11-12	1940014:50970	yes	committee report	MICROSOFT	Jp Morgan Chase
+left in: the committee row it names is another company's	microsoft	ocasiocortez	KENLEY,LAURIE	5.00	2025-11-20	1953256:12071857	yes	yes	jpmorgan_chase	2025-11-20	1940014:21126	yes	committee report	MICROSOFT	Jp Morgan Chase
+left in: the committee row it names is another company's	microsoft	ocasiocortez	KENLEY,LAURIE	5.00	2025-12-12	1953256:12071859	yes	yes	jpmorgan_chase	2025-12-12	1940014:57258	yes	committee report	MICROSOFT	Jp Morgan Chase
+left in: the committee row it names is another company's	microsoft	ocasiocortez	KENLEY,LAURIE	5.00	2025-12-20	1953256:12071863	yes	yes	jpmorgan_chase	2025-12-20	1940014:19675	yes	committee report	MICROSOFT	Jp Morgan Chase
+left in: the committee row it names is another company's	microsoft	ossoff	DEMILLE,MICHELLE	50.00	2026-02-10	1955709:1049612	yes	yes	amazon	2026-02-10	1966092:154578	yes	committee report	MICROSOFT	Amazon
+left in: the committee row it names is another company's	microsoft	ocasiocortez	KRAUSKOPF,KOREY	100.00	2026-02-17	1955709:2470522	yes	yes	meta	2026-02-17	1963942:58723	yes	committee report	MICROSOFT	Meta Reality Labs
+left in: the committee row it names is another company's	microsoft	delbene	WHITE,JULIA	20000.00	2026-02-23	1955709:4819577	yes	yes	amazon	2026-02-26	1978943:31	yes	committee report	MICROSOFT	Amazon
+left in: the committee row it names is another company's	microsoft	ocasiocortez	KRAUSKOPF,KOREY	50.00	2026-04-08	2034260:2175498	yes	yes	meta	2026-04-08	1993951:10362	yes	committee report	MICROSOFT	Meta Reality Labs
+left in: the committee row it names is another company's	microsoft	ossoff	DEMILLE,MICHELLE	75.00	2026-05-10	2034262:1110348	yes	yes	amazon	2026-05-10	1996824:129950	yes	committee report	MICROSOFT	Amazon
+left in: the committee row it names is another company's	microsoft	ossoff	DEMILLE,MICHELLE	50.00	2026-05-12	2034262:1110352	yes	yes	amazon	2026-05-12	1996824:150734	yes	committee report	MICROSOFT	Amazon
+left in: the committee row it names is another company's	microsoft	ossoff	DEMILLE,MICHELLE	75.00	2026-06-28	2034264:1107950	yes	yes	amazon	2026-06-28	1996824:147510	yes	committee report	MICROSOFT	Amazon
+left in: the committee row it names is another company's	microsoft	ossoff	DEMILLE,MICHELLE	20.00	2026-07-21	2034267:1165724	yes	yes	amazon	2026-07-21	2026660:156464	yes	committee report	MICROSOFT	Amazon Web Services
+left in: the committee row it names is another company's	microsoft	ossoff	DEMILLE,MICHELLE	50.00	2026-09-10	2033365:1654595	yes	yes	amazon	2026-09-10	2026660:95249	yes	committee report	MICROSOFT	Amazon Web Services
+left in: the committee row it names is another company's	nvidia	kelly	SKENDE,ANDI	250.00	2026-01-22	1949164:4191222	yes	yes	amd	2026-01-22	1964176:47755	yes	committee report	NVIDIA	AMD
+left in: the committee row it names is another company's	openai	hickenlooper	MARKOV,TODOR	5000.00	2025-10-24	1953256:14519823	yes	no	anthropic	2025-10-24	1939486:14	yes	committee report	OPENAI	Anthropic
+left in: the committee row it names is another company's	openai	hickenlooper	MARKOV,TODOR	7000.00	2025-10-24	1953256:14519824	yes	no	anthropic	2025-10-24	1941916:3209	yes	committee report	OPENAI	Anthropic
+left in: the committee row it names is another company's	openai	meeks	MARKOV,TODOR	7000.00	2025-10-25	1953256:14519825	yes	no	anthropic	2025-10-25	1939817:30	yes	committee report	OPENAI	Anthropic PBC
+left in: the committee row it names is another company's	openai	schiff	MARKOV,TODOR	5000.00	2025-11-24	1953256:14519826	yes	no	anthropic	2025-11-24	1943064:66	yes	committee report	OPENAI	Anthropic
+left in: the committee row it names is another company's	openai	jeffries	MARKOV,TODOR	3500.00	2025-12-12	1953256:14519827	yes	no	anthropic	2025-12-12	1941951:14991	yes	committee report	OPENAI	Anthropic
+left in: the committee row it names is another company's	openai	murray	MARKOV,TODOR	2500.00	2025-12-12	1953256:14519828	yes	no	anthropic	2025-12-12	1941892:2185	yes	committee report	OPENAI	Anthropic
+left in: a committee report row follows, paired with another conduit row	amazon	blackburn	MOYER,JAMES	2.08	2026-03-27	1965426:6390524	yes	yes	amazon	2026-04-01	1993683:669	yes	committee report	AMAZON	AMAZON
+left in: a committee report row follows, paired with another conduit row	boeing	ocasiocortez	JENSEN,JAMES	5.00	2026-03-29	2034257:2318095	yes	yes	boeing	2026-04-03	1993951:28155	yes	committee report	BOEING	Boeing
+left in: a committee report row follows, paired with another conduit row	lockheed_martin	hoyer	BLAU,LISA	15.00	2025-10-02	1953256:2029169	yes	yes	lockheed_martin	2025-10-03	1926009:3261	yes	committee report	LOCKHEED MARTIN	Lockheed Martin Corporation
+left in: a committee report row follows, paired with another conduit row	lockheed_martin	hoyer	BLAU,LISA	15.00	2025-10-03	1953256:2029179	yes	yes	lockheed_martin	2025-10-03	1926009:3261	yes	committee report	LOCKHEED MARTIN	Lockheed Martin Corporation
+left in: a committee report row follows, paired with another conduit row	walmart	barr	DOWDY,LOUIS	30.00	2025-09-29	1942656:6224893	yes	yes	walmart	2025-10-03	1939410:4520	yes	committee report	WAL-MART	WALMART
+left in: a committee report row follows, paired with another conduit row	walmart	hoyer	GREEN,ALEX	6.00	2026-02-17	1955709:1706795	yes	yes	walmart	2026-02-24	1969705:1701	yes	committee report	WALMART	Walmart
+left in: a committee report row follows, paired with another conduit row	walmart	hoyer	GREEN,ALEX	5.00	2026-02-20	1955709:1706812	yes	yes	walmart	2026-02-25	1969705:1703	yes	committee report	WALMART	Walmart
+left in: a committee report row follows, paired with another conduit row	walmart	hoyer	GREEN,ALEX	5.00	2026-02-20	1955709:1706813	yes	yes	walmart	2026-02-25	1969705:1703	yes	committee report	WALMART	Walmart
+left in: a committee report row follows, paired with another conduit row	walmart	hoyer	GREEN,ALEX	5.00	2026-02-21	1955709:1706815	yes	yes	walmart	2026-02-25	1969705:1703	yes	committee report	WALMART	Walmart
+left in: a committee report row follows, paired with another conduit row	walmart	hoyer	GREEN,ALEX	5.00	2026-02-21	1955709:1706816	yes	yes	walmart	2026-02-25	1969705:1703	yes	committee report	WALMART	Walmart
+left in: a committee report row follows, paired with another conduit row	walmart	ellzey	MILLER,ELAINE	9.50	2026-02-25	1965426:4349479	yes	yes	walmart	2026-03-04	1964412:4230	yes	committee report	Walmart	WALMART

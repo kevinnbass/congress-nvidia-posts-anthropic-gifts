@@ -1,0 +1,27 @@
+id	value	what
+n_emp	21	employers on the picture
+n_other	19	employers on the picture other than Anthropic and OpenAI
+other_lo	0.5	the lowest ratio of those, to one place
+other_hi	1.3	the highest ratio of those, to one place
+n_big	12	employers with 100 or more lines of $1,000 or more (LIMITS.md)
+min_big	100	lines of $1,000 or more an employer needs to stand in the table of LIMITS.md
+runs	1000	shuffles of each set
+left_all	28	lines left out of the other employers on every gift: a giver of the main count
+left_all_g	5	givers of those lines
+left_big	25	the same at $1,000 or more: lines
+left_big_g	4	the same at $1,000 or more: givers
+zero_lines	2	lines of $0 left out
+refund_lines	150	lines below $0 left out
+went	333	rows of record/lines_went.tsv taken out of the second count
+came	8	rows of record/lines_came.tsv put in
+not_gift	11	lines of more than $0 (every gift, 21 employers) left out because the column gift is not 1: gifts refunded in full later
+not_gift_anthropic	1	of those, Anthropic's
+zero_reach_others	13	other employers on the picture whose real count no shuffle reached
+sd_first	Anthropic	the employer whose count stands most standard deviations above its shuffles (every gift)
+sd_second	Comcast	the next
+sd_second_value	7.0	its standard deviations above
+not_drawn_openai_lines	90	OpenAI's lines of $1,000 or more (under the minimum)
+not_drawn_openai_same_day	11	of those, the count
+not_drawn_openai_mean	6.6	their shuffles' mean
+not_drawn_openai_ratio	1.68	their ratio
+not_drawn_openai_at_or_above	67	their runs at or above

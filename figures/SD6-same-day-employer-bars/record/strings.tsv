@@ -1,0 +1,97 @@
+element_id	kind	size_px_on_1500	frame
+h1	headline	38	Gifts from OpenAI's and Anthropic's employees land on the same member of Congress on the same day about twice as often as the average shuffle of the days gives. The other {n_other} employers stand between {other_lo} and {other_hi}.
+sub	sub-head	27	Every gift dated Jan. 1, 2025 or later. A bar: an employer's employees' gifts dated the same day as another of its employees' gifts to the same member, divided by the average of {runs} shuffles of each month's days.
+key	key	23	One count of the FEC's lines by employer, gifts dated 2025 on, Anthropic's row included; a conduit's line that repeats a gift the committee's own line or notice reports is taken out where the two can be paired (LIMITS.md). The study's main count of Anthropic (every year) gives 1.89. Left out of the other employers: {left_all} lines of {left_all_g} givers also in the main count.
+head.all	head of the bars	24	Every gift, all {n_emp} employers
+col.test	head of the test column	24	shuffles that reached the real count, of {runs}
+all.openai.name	employer	27	{all.openai.name}
+all.openai.val	ratio at the bar end	44	{all.openai.ratio}
+all.openai.counts	the bar's gifts	23	{all.openai.same_day} of {all.openai.lines} gifts; the average shuffle {all.openai.shuffle_mean}
+all.openai.test	shuffles that reached the real count	24	{all.openai.at_or_above}
+all.anthropic.name	employer	27	{all.anthropic.name}
+all.anthropic.val	ratio at the bar end	44	{all.anthropic.ratio}
+all.anthropic.counts	the bar's gifts	23	{all.anthropic.same_day} of {all.anthropic.lines} gifts; the average shuffle {all.anthropic.shuffle_mean}
+all.anthropic.test	shuffles that reached the real count	24	{all.anthropic.at_or_above}
+all.qualcomm.name	employer	25	{all.qualcomm.name}
+all.qualcomm.val	ratio at the bar end	30	{all.qualcomm.ratio}
+all.qualcomm.counts	the bar's gifts	24	{all.qualcomm.lines} gifts
+all.qualcomm.test	shuffles that reached the real count	24	{all.qualcomm.at_or_above}
+all.broadcom.name	employer	25	{all.broadcom.name}
+all.broadcom.val	ratio at the bar end	30	{all.broadcom.ratio}
+all.broadcom.counts	the bar's gifts	24	{all.broadcom.lines} gifts
+all.broadcom.test	shuffles that reached the real count	24	{all.broadcom.at_or_above}
+all.comcast.name	employer	25	{all.comcast.name}
+all.comcast.val	ratio at the bar end	30	{all.comcast.ratio}
+all.comcast.counts	the bar's gifts	24	{all.comcast.lines} gifts
+all.comcast.test	shuffles that reached the real count	24	{all.comcast.at_or_above}
+all.goldman_sachs.name	employer	25	{all.goldman_sachs.name}
+all.goldman_sachs.val	ratio at the bar end	30	{all.goldman_sachs.ratio}
+all.goldman_sachs.counts	the bar's gifts	24	{all.goldman_sachs.same_day} of {all.goldman_sachs.lines} gifts; the average shuffle {all.goldman_sachs.shuffle_mean}
+all.goldman_sachs.test	shuffles that reached the real count	24	{all.goldman_sachs.at_or_above}
+all.pfizer.name	employer	25	{all.pfizer.name}
+all.pfizer.val	ratio at the bar end	30	{all.pfizer.ratio}
+all.pfizer.counts	the bar's gifts	24	{all.pfizer.lines} gifts
+all.pfizer.test	shuffles that reached the real count	24	{all.pfizer.at_or_above}
+all.jpmorgan_chase.name	employer	25	{all.jpmorgan_chase.name}
+all.jpmorgan_chase.val	ratio at the bar end	30	{all.jpmorgan_chase.ratio}
+all.jpmorgan_chase.counts	the bar's gifts	24	{all.jpmorgan_chase.lines} gifts
+all.jpmorgan_chase.test	shuffles that reached the real count	24	{all.jpmorgan_chase.at_or_above}
+all.intel.name	employer	25	{all.intel.name}
+all.intel.val	ratio at the bar end	30	{all.intel.ratio}
+all.intel.counts	the bar's gifts	24	{all.intel.lines} gifts
+all.intel.test	shuffles that reached the real count	24	{all.intel.at_or_above}
+all.lockheed_martin.name	employer	25	{all.lockheed_martin.name}
+all.lockheed_martin.val	ratio at the bar end	30	{all.lockheed_martin.ratio}
+all.lockheed_martin.counts	the bar's gifts	24	{all.lockheed_martin.lines} gifts
+all.lockheed_martin.test	shuffles that reached the real count	24	{all.lockheed_martin.at_or_above}
+all.boeing.name	employer	25	{all.boeing.name}
+all.boeing.val	ratio at the bar end	30	{all.boeing.ratio}
+all.boeing.counts	the bar's gifts	24	{all.boeing.lines} gifts
+all.boeing.test	shuffles that reached the real count	24	{all.boeing.at_or_above}
+all.att.name	employer	25	{all.att.name}
+all.att.val	ratio at the bar end	30	{all.att.ratio}
+all.att.counts	the bar's gifts	24	{all.att.lines} gifts
+all.att.test	shuffles that reached the real count	24	{all.att.at_or_above}
+all.meta.name	employer	25	{all.meta.name}
+all.meta.val	ratio at the bar end	30	{all.meta.ratio}
+all.meta.counts	the bar's gifts	24	{all.meta.lines} gifts
+all.meta.test	shuffles that reached the real count	24	{all.meta.at_or_above}
+all.microsoft.name	employer	25	{all.microsoft.name}
+all.microsoft.val	ratio at the bar end	30	{all.microsoft.ratio}
+all.microsoft.counts	the bar's gifts	24	{all.microsoft.lines} gifts
+all.microsoft.test	shuffles that reached the real count	24	{all.microsoft.at_or_above}
+all.apple.name	employer	25	{all.apple.name}
+all.apple.val	ratio at the bar end	30	{all.apple.ratio}
+all.apple.counts	the bar's gifts	24	{all.apple.lines} gifts
+all.apple.test	shuffles that reached the real count	24	{all.apple.at_or_above}
+all.google.name	employer	25	{all.google.name}
+all.google.val	ratio at the bar end	30	{all.google.ratio}
+all.google.counts	the bar's gifts	24	{all.google.lines} gifts
+all.google.test	shuffles that reached the real count	24	{all.google.at_or_above}
+all.nvidia.name	employer	25	{all.nvidia.name}
+all.nvidia.val	ratio at the bar end	30	{all.nvidia.ratio}
+all.nvidia.counts	the bar's gifts	24	{all.nvidia.lines} gifts
+all.nvidia.test	shuffles that reached the real count	24	{all.nvidia.at_or_above}
+all.walmart.name	employer	25	{all.walmart.name}
+all.walmart.val	ratio at the bar end	30	{all.walmart.ratio}
+all.walmart.counts	the bar's gifts	24	{all.walmart.lines} gifts
+all.walmart.test	shuffles that reached the real count	24	{all.walmart.at_or_above}
+all.amazon.name	employer	25	{all.amazon.name}
+all.amazon.val	ratio at the bar end	30	{all.amazon.ratio}
+all.amazon.counts	the bar's gifts	24	{all.amazon.lines} gifts
+all.amazon.test	shuffles that reached the real count	24	{all.amazon.at_or_above}
+all.amd.name	employer	25	{all.amd.name}
+all.amd.val	ratio at the bar end	30	{all.amd.ratio}
+all.amd.counts	the bar's gifts	24	{all.amd.lines} gifts
+all.amd.test	shuffles that reached the real count	24	{all.amd.at_or_above}
+all.micron.name	employer	25	{all.micron.name}
+all.micron.val	ratio at the bar end	30	{all.micron.ratio}
+all.micron.counts	the bar's gifts	24	{all.micron.same_day} of {all.micron.lines} gifts; the average shuffle {all.micron.shuffle_mean}
+all.micron.test	shuffles that reached the real count	24	{all.micron.at_or_above}
+tick.0	axis tick	24	0
+tick.1	axis tick	24	1
+tick.2	axis tick	24	2
+rule	label of the rule at 1	24	1 = the same as the average shuffle
+axis	axis label	24	each count divided by the average of its own shuffles
+foot1	foot	23	A record of gifts shows who gave and who received, not why. An event, a joint fundraiser, a shared appeal or the day a committee enters its receipts can each put several givers on one day.
+foot2	foot	23	Each shuffle keeps who gave to whom and in which month, and moves only the day. A date is the day a filing gives for the gift: the receiving committee's or a conduit's. Made by scripts and AI models; not checked by a person.

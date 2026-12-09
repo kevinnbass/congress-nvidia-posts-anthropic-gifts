@@ -1,0 +1,97 @@
+element_id	kind	size_px_on_1500	drawn	text	rests_on
+h1	headline	38	yes	Gifts from OpenAI's and Anthropic's employees land on the same member of Congress on the same day about twice as often as the average shuffle of the days gives. The other 19 employers stand between 0.5 and 1.3.	n_other; other_lo; other_hi
+sub	sub-head	27	yes	Every gift dated Jan. 1, 2025 or later. A bar: an employer's employees' gifts dated the same day as another of its employees' gifts to the same member, divided by the average of 1,000 shuffles of each month's days.	runs
+key	key	23	yes	One count of the FEC's lines by employer, gifts dated 2025 on, Anthropic's row included; a conduit's line that repeats a gift the committee's own line or notice reports is taken out where the two can be paired (LIMITS.md). The study's main count of Anthropic (every year) gives 1.89. Left out of the other employers: 28 lines of 5 givers also in the main count.	left_all; left_all_g
+head.all	head of the bars	24	yes	Every gift, all 21 employers	n_emp
+col.test	head of the test column	24	yes	shuffles that reached the real count, of 1,000	runs
+all.openai.name	employer	27	yes	OpenAI	all.openai.name
+all.openai.val	ratio at the bar end	44	yes	1.99	all.openai.ratio
+all.openai.counts	the bar's gifts	23	yes	19 of 236 gifts; the average shuffle 9.5	all.openai.same_day; all.openai.lines; all.openai.shuffle_mean
+all.openai.test	shuffles that reached the real count	24	yes	2	all.openai.at_or_above
+all.anthropic.name	employer	27	yes	Anthropic	all.anthropic.name
+all.anthropic.val	ratio at the bar end	44	yes	1.97	all.anthropic.ratio
+all.anthropic.counts	the bar's gifts	23	yes	465 of 1,339 gifts; the average shuffle 235.5	all.anthropic.same_day; all.anthropic.lines; all.anthropic.shuffle_mean
+all.anthropic.test	shuffles that reached the real count	24	yes	0	all.anthropic.at_or_above
+all.qualcomm.name	employer	25	yes	Qualcomm	all.qualcomm.name
+all.qualcomm.val	ratio at the bar end	30	yes	1.29	all.qualcomm.ratio
+all.qualcomm.counts	the bar's gifts	24	yes	1,226 gifts	all.qualcomm.lines
+all.qualcomm.test	shuffles that reached the real count	24	yes	5	all.qualcomm.at_or_above
+all.broadcom.name	employer	25	yes	Broadcom	all.broadcom.name
+all.broadcom.val	ratio at the bar end	30	yes	1.25	all.broadcom.ratio
+all.broadcom.counts	the bar's gifts	24	yes	1,675 gifts	all.broadcom.lines
+all.broadcom.test	shuffles that reached the real count	24	yes	0	all.broadcom.at_or_above
+all.comcast.name	employer	25	yes	Comcast	all.comcast.name
+all.comcast.val	ratio at the bar end	30	yes	1.21	all.comcast.ratio
+all.comcast.counts	the bar's gifts	24	yes	2,547 gifts	all.comcast.lines
+all.comcast.test	shuffles that reached the real count	24	yes	0	all.comcast.at_or_above
+all.goldman_sachs.name	employer	25	yes	Goldman Sachs	all.goldman_sachs.name
+all.goldman_sachs.val	ratio at the bar end	30	yes	1.19	all.goldman_sachs.ratio
+all.goldman_sachs.counts	the bar's gifts	24	yes	45 of 445 gifts; the average shuffle 37.7	all.goldman_sachs.same_day; all.goldman_sachs.lines; all.goldman_sachs.shuffle_mean
+all.goldman_sachs.test	shuffles that reached the real count	24	yes	84	all.goldman_sachs.at_or_above
+all.pfizer.name	employer	25	yes	Pfizer	all.pfizer.name
+all.pfizer.val	ratio at the bar end	30	yes	1.12	all.pfizer.ratio
+all.pfizer.counts	the bar's gifts	24	yes	2,149 gifts	all.pfizer.lines
+all.pfizer.test	shuffles that reached the real count	24	yes	0	all.pfizer.at_or_above
+all.jpmorgan_chase.name	employer	25	yes	JPMorgan Chase	all.jpmorgan_chase.name
+all.jpmorgan_chase.val	ratio at the bar end	30	yes	1.11	all.jpmorgan_chase.ratio
+all.jpmorgan_chase.counts	the bar's gifts	24	yes	3,914 gifts	all.jpmorgan_chase.lines
+all.jpmorgan_chase.test	shuffles that reached the real count	24	yes	0	all.jpmorgan_chase.at_or_above
+all.intel.name	employer	25	yes	Intel	all.intel.name
+all.intel.val	ratio at the bar end	30	yes	1.09	all.intel.ratio
+all.intel.counts	the bar's gifts	24	yes	3,428 gifts	all.intel.lines
+all.intel.test	shuffles that reached the real count	24	yes	0	all.intel.at_or_above
+all.lockheed_martin.name	employer	25	yes	Lockheed Martin	all.lockheed_martin.name
+all.lockheed_martin.val	ratio at the bar end	30	yes	1.07	all.lockheed_martin.ratio
+all.lockheed_martin.counts	the bar's gifts	24	yes	5,598 gifts	all.lockheed_martin.lines
+all.lockheed_martin.test	shuffles that reached the real count	24	yes	0	all.lockheed_martin.at_or_above
+all.boeing.name	employer	25	yes	Boeing	all.boeing.name
+all.boeing.val	ratio at the bar end	30	yes	1.07	all.boeing.ratio
+all.boeing.counts	the bar's gifts	24	yes	10,336 gifts	all.boeing.lines
+all.boeing.test	shuffles that reached the real count	24	yes	0	all.boeing.at_or_above
+all.att.name	employer	25	yes	AT&T	all.att.name
+all.att.val	ratio at the bar end	30	yes	1.06	all.att.ratio
+all.att.counts	the bar's gifts	24	yes	8,229 gifts	all.att.lines
+all.att.test	shuffles that reached the real count	24	yes	0	all.att.at_or_above
+all.meta.name	employer	25	yes	Meta	all.meta.name
+all.meta.val	ratio at the bar end	30	yes	1.05	all.meta.ratio
+all.meta.counts	the bar's gifts	24	yes	3,944 gifts	all.meta.lines
+all.meta.test	shuffles that reached the real count	24	yes	0	all.meta.at_or_above
+all.microsoft.name	employer	25	yes	Microsoft	all.microsoft.name
+all.microsoft.val	ratio at the bar end	30	yes	1.04	all.microsoft.ratio
+all.microsoft.counts	the bar's gifts	24	yes	8,745 gifts	all.microsoft.lines
+all.microsoft.test	shuffles that reached the real count	24	yes	0	all.microsoft.at_or_above
+all.apple.name	employer	25	yes	Apple	all.apple.name
+all.apple.val	ratio at the bar end	30	yes	1.03	all.apple.ratio
+all.apple.counts	the bar's gifts	24	yes	8,886 gifts	all.apple.lines
+all.apple.test	shuffles that reached the real count	24	yes	0	all.apple.at_or_above
+all.google.name	employer	25	yes	Google	all.google.name
+all.google.val	ratio at the bar end	30	yes	1.03	all.google.ratio
+all.google.counts	the bar's gifts	24	yes	11,533 gifts	all.google.lines
+all.google.test	shuffles that reached the real count	24	yes	0	all.google.at_or_above
+all.nvidia.name	employer	25	yes	Nvidia	all.nvidia.name
+all.nvidia.val	ratio at the bar end	30	yes	1.03	all.nvidia.ratio
+all.nvidia.counts	the bar's gifts	24	yes	1,984 gifts	all.nvidia.lines
+all.nvidia.test	shuffles that reached the real count	24	yes	219	all.nvidia.at_or_above
+all.walmart.name	employer	25	yes	Walmart	all.walmart.name
+all.walmart.val	ratio at the bar end	30	yes	1.02	all.walmart.ratio
+all.walmart.counts	the bar's gifts	24	yes	23,893 gifts	all.walmart.lines
+all.walmart.test	shuffles that reached the real count	24	yes	0	all.walmart.at_or_above
+all.amazon.name	employer	25	yes	Amazon	all.amazon.name
+all.amazon.val	ratio at the bar end	30	yes	1.01	all.amazon.ratio
+all.amazon.counts	the bar's gifts	24	yes	18,800 gifts	all.amazon.lines
+all.amazon.test	shuffles that reached the real count	24	yes	77	all.amazon.at_or_above
+all.amd.name	employer	25	yes	AMD	all.amd.name
+all.amd.val	ratio at the bar end	30	yes	1.00	all.amd.ratio
+all.amd.counts	the bar's gifts	24	yes	768 gifts	all.amd.lines
+all.amd.test	shuffles that reached the real count	24	yes	512	all.amd.at_or_above
+all.micron.name	employer	25	yes	Micron	all.micron.name
+all.micron.val	ratio at the bar end	30	yes	0.52	all.micron.ratio
+all.micron.counts	the bar's gifts	24	yes	18 of 409 gifts; the average shuffle 34.5	all.micron.same_day; all.micron.lines; all.micron.shuffle_mean
+all.micron.test	shuffles that reached the real count	24	yes	999	all.micron.at_or_above
+tick.0	axis tick	24	yes	0	
+tick.1	axis tick	24	yes	1	
+tick.2	axis tick	24	yes	2	
+rule	label of the rule at 1	24	yes	1 = the same as the average shuffle	
+axis	axis label	24	yes	each count divided by the average of its own shuffles	
+foot1	foot	23	yes	A record of gifts shows who gave and who received, not why. An event, a joint fundraiser, a shared appeal or the day a committee enters its receipts can each put several givers on one day.	
+foot2	foot	23	yes	Each shuffle keeps who gave to whom and in which month, and moves only the day. A date is the day a filing gives for the gift: the receiving committee's or a conduit's. Made by scripts and AI models; not checked by a person.	
