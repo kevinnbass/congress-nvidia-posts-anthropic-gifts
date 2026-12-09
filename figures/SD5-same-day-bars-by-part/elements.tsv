@@ -1,0 +1,25 @@
+element_id	kind	size_px_on_1500	drawn	text	rests_on
+h1	headline	50	yes	454 of the 1,317 gifts from people who list Anthropic as their employer are dated the same day as another such giver's gift to the same member of Congress.	main.count; main.lines
+sub	sub-head	32	yes	Deal each month's days out again among that month's gifts, 1,000 times: the highest count was 286, the average 240.	runs; main.shuffle_max; main.shuffle_mean_whole
+count	count line	26	yes	1,317 gifts · 98 givers · 212 members · the study's main count, one line per gift, to Oct. 29, 2026	lines; givers; members; last_date
+b.rule	label of the rule at 1.0	28	yes	the same as the average shuffle	
+b.lab_real	label of the red bar	34	yes	THE REAL CALENDAR: 454 of the 1,317 gifts; the average shuffle: 240	main.count; main.lines; main.shuffle_mean_whole
+b.val_real	value of the red bar	130	yes	1.89	main.ratio
+b.checks	head of the grey bars	28	yes	The same count on parts of the gifts, each part against its own 1,000 shuffles:	runs
+b.lab_campaign	label of a grey bar	26	yes	campaign committees: 255 of 790	campaign.count; campaign.lines
+b.val_campaign	value of a grey bar	30	yes	1.81	campaign.ratio
+b.lab_joint	label of a grey bar	26	yes	joint fundraising committees: 118 of 327	joint.count; joint.lines
+b.val_joint	value of a grey bar	30	yes	2.55	joint.ratio
+b.lab_leadership	label of a grey bar	26	yes	leadership PACs: 63 of 200	leadership.count; leadership.lines
+b.val_leadership	value of a grey bar	30	yes	1.98	leadership.ratio
+b.lab_no_shares	label of a grey bar	26	yes	without joint-fundraiser shares, conduit reports and 48-hour notices: 366 of 1,126	no_shares.count; no_shares.lines
+b.val_no_shares	value of a grey bar	30	yes	1.99	no_shares.ratio
+b.lab_no_big6	label of a grey bar	26	yes	without the 6 days on which 5 or more such givers gave to one member: 419 of 1,282	member_days_5plus; big_day_givers; no_big6.count; no_big6.lines
+b.val_no_big6	value of a grey bar	30	yes	1.84	no_big6.ratio
+tick.0	axis tick	26	yes	0	
+tick.1	axis tick	26	yes	1	
+tick.2	axis tick	26	yes	2	
+tick.3	axis tick	26	yes	3	
+b.scale	axis label	26	yes	each count divided by the average of its own shuffles	
+foot1	foot	24	yes	A record of gifts shows who gave and who received, not why. An event, a joint fundraiser, a shared appeal or the day a committee enters its receipts can each put several givers on one day.	
+foot2	foot	23	yes	Each shuffle keeps who gave to whom and in which month, and moves only the day. A date is the day the receiving committee's report gives for the gift (for 50 gifts, a conduit's report). Made by scripts and AI models; not checked by a person.	conduit

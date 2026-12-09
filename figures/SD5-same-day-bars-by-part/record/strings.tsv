@@ -1,0 +1,25 @@
+element_id	kind	size_px_on_1500	frame
+h1	headline	50	{main.count} of the {main.lines} gifts from people who list Anthropic as their employer are dated the same day as another such giver's gift to the same member of Congress.
+sub	sub-head	32	Deal each month's days out again among that month's gifts, {runs} times: the highest count was {main.shuffle_max}, the average {main.shuffle_mean_whole}.
+count	count line	26	{lines} gifts · {givers} givers · {members} members · the study's main count, one line per gift, to {last_date}
+b.rule	label of the rule at 1.0	28	the same as the average shuffle
+b.lab_real	label of the red bar	34	THE REAL CALENDAR: {main.count} of the {main.lines} gifts; the average shuffle: {main.shuffle_mean_whole}
+b.val_real	value of the red bar	130	{main.ratio}
+b.checks	head of the grey bars	28	The same count on parts of the gifts, each part against its own {runs} shuffles:
+b.lab_campaign	label of a grey bar	26	campaign committees: {campaign.count} of {campaign.lines}
+b.val_campaign	value of a grey bar	30	{campaign.ratio}
+b.lab_joint	label of a grey bar	26	joint fundraising committees: {joint.count} of {joint.lines}
+b.val_joint	value of a grey bar	30	{joint.ratio}
+b.lab_leadership	label of a grey bar	26	leadership PACs: {leadership.count} of {leadership.lines}
+b.val_leadership	value of a grey bar	30	{leadership.ratio}
+b.lab_no_shares	label of a grey bar	26	without joint-fundraiser shares, conduit reports and 48-hour notices: {no_shares.count} of {no_shares.lines}
+b.val_no_shares	value of a grey bar	30	{no_shares.ratio}
+b.lab_no_big6	label of a grey bar	26	without the {member_days_5plus} days on which {big_day_givers} or more such givers gave to one member: {no_big6.count} of {no_big6.lines}
+b.val_no_big6	value of a grey bar	30	{no_big6.ratio}
+tick.0	axis tick	26	0
+tick.1	axis tick	26	1
+tick.2	axis tick	26	2
+tick.3	axis tick	26	3
+b.scale	axis label	26	each count divided by the average of its own shuffles
+foot1	foot	24	A record of gifts shows who gave and who received, not why. An event, a joint fundraiser, a shared appeal or the day a committee enters its receipts can each put several givers on one day.
+foot2	foot	23	Each shuffle keeps who gave to whom and in which month, and moves only the day. A date is the day the receiving committee's report gives for the gift (for {conduit} gifts, a conduit's report). Made by scripts and AI models; not checked by a person.

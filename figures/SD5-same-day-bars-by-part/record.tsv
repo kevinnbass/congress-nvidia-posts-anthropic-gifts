@@ -1,0 +1,268 @@
+id	kind	value	printed	what	source
+lines	count	1317	1,317	gift lines in the table	figures/SD1-same-day-shuffle/record.tsv, its line 2
+givers	count	98	98	givers by name_on_cards	figures/SD1-same-day-shuffle/record.tsv, its line 3
+members	count	212	212	members by member_key	figures/SD1-same-day-shuffle/record.tsv, its line 4
+usd_total	count	7147847.98	$7,147,847.98	the dollars of all lines	figures/SD1-same-day-shuffle/record.tsv, its line 5
+first_date	count	2022-10-30	Oct. 30, 2022	the earliest date in the table	figures/SD1-same-day-shuffle/record.tsv, its line 6
+last_date	count	2026-10-29	Oct. 29, 2026	the latest date in the table	figures/SD1-same-day-shuffle/record.tsv, its line 7
+observed	count	454	454	lines that share member and day with a line of another giver	figures/SD1-same-day-shuffle/record.tsv, its line 8
+observed_pct	count	34.5	34.5	the same, as a share of all lines (per cent)	figures/SD1-same-day-shuffle/record.tsv, its line 9
+member_days_2plus	count	149	149	member-days with two or more givers	figures/SD1-same-day-shuffle/record.tsv, its line 10
+member_days_3plus	count	39	39	member-days with three or more givers	figures/SD1-same-day-shuffle/record.tsv, its line 11
+runs	count	1000	1,000	shuffled calendars	figures/SD1-same-day-shuffle/record.tsv, its line 12
+seed	count	120805	120805	the seed of the shuffled calendars	figures/SD1-same-day-shuffle/record.tsv, its line 13
+shuffle_mean	count	239.7	239.7	the mean count of the shuffled calendars	figures/SD1-same-day-shuffle/record.tsv, its line 14
+shuffle_min	count	196	196	the lowest count of the shuffled calendars	figures/SD1-same-day-shuffle/record.tsv, its line 15
+shuffle_max	count	286	286	the highest count of the shuffled calendars	figures/SD1-same-day-shuffle/record.tsv, its line 16
+runs_at_or_above	count	0	0	shuffled calendars with a count at or above the observed	figures/SD1-same-day-shuffle/record.tsv, its line 17
+ratio	count	1.89	1.89	observed over the mean of the shuffled calendars	figures/SD1-same-day-shuffle/record.tsv, its line 18
+large.min_usd	count	1000	$1,000	the least amount of a large gift (a line's own amount)	figures/SD1-same-day-shuffle/record.tsv, its line 19
+large.lines	count	1246	1,246	lines of $1,000 or more	figures/SD1-same-day-shuffle/record.tsv, its line 20
+large.observed	count	453	453	on the lines of $1,000 or more only: lines that share member and day with such a line of another giver	figures/SD1-same-day-shuffle/record.tsv, its line 21
+large.shuffle_mean	count	239.8	239.8	on the lines of $1,000 or more only: the mean of 1,000 shuffles, the same seed	figures/SD1-same-day-shuffle/record.tsv, its line 22
+top5_pct	count	37.8	37.8	share of the dollars given by the five largest givers (per cent)	figures/SD1-same-day-shuffle/record.tsv, its line 23
+top20_pct	count	77.1	77.1	share of the dollars given by the twenty largest givers (per cent)	figures/SD1-same-day-shuffle/record.tsv, its line 24
+shuffle_mean_whole	count	239.7	240	the mean of the shuffled calendars, to the whole gift	figures/SD1-same-day-shuffle/record.tsv, its line 25
+kind.campaign_committee.lines	count	790	790	campaign committee: lines (record/by_kind.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 26
+kind.campaign_committee.givers	count	92	92	campaign committee: givers (record/by_kind.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 27
+kind.campaign_committee.observed	count	255	255	campaign committee: observed (record/by_kind.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 28
+kind.campaign_committee.shuffle_mean	count	140.5	140.5	campaign committee: shuffle mean (record/by_kind.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 29
+kind.campaign_committee.shuffle_max	count	181	181	campaign committee: shuffle max (record/by_kind.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 30
+kind.campaign_committee.runs_at_or_above	count	0	0	campaign committee: runs at or above (record/by_kind.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 31
+kind.campaign_committee.ratio	count	1.81	1.81	campaign committee: ratio (record/by_kind.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 32
+kind.joint_fundraising_committee.lines	count	327	327	joint fundraising committee: lines (record/by_kind.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 33
+kind.joint_fundraising_committee.givers	count	51	51	joint fundraising committee: givers (record/by_kind.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 34
+kind.joint_fundraising_committee.observed	count	118	118	joint fundraising committee: observed (record/by_kind.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 35
+kind.joint_fundraising_committee.shuffle_mean	count	46.2	46.2	joint fundraising committee: shuffle mean (record/by_kind.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 36
+kind.joint_fundraising_committee.shuffle_max	count	72	72	joint fundraising committee: shuffle max (record/by_kind.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 37
+kind.joint_fundraising_committee.runs_at_or_above	count	0	0	joint fundraising committee: runs at or above (record/by_kind.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 38
+kind.joint_fundraising_committee.ratio	count	2.55	2.55	joint fundraising committee: ratio (record/by_kind.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 39
+kind.leadership_PAC.lines	count	200	200	leadership PAC: lines (record/by_kind.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 40
+kind.leadership_PAC.givers	count	44	44	leadership PAC: givers (record/by_kind.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 41
+kind.leadership_PAC.observed	count	63	63	leadership PAC: observed (record/by_kind.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 42
+kind.leadership_PAC.shuffle_mean	count	31.8	31.8	leadership PAC: shuffle mean (record/by_kind.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 43
+kind.leadership_PAC.shuffle_max	count	50	50	leadership PAC: shuffle max (record/by_kind.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 44
+kind.leadership_PAC.runs_at_or_above	count	0	0	leadership PAC: runs at or above (record/by_kind.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 45
+kind.leadership_PAC.ratio	count	1.98	1.98	leadership PAC: ratio (record/by_kind.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 46
+dates.schedule_a	count	1103	1,103	lines with no allocation_type: the receiving committee's own Schedule A day (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 47
+dates.share	count	82	82	lines that are a member committee's share of a gift to a joint fundraiser (allocation_type share) (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 48
+dates.share_redated	count	18	18	of them, shares the table marks "share re-dated by its gift" (donor_pointer_source) (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 49
+dates.notice	count	59	59	lines from 48-hour notices (allocation_type notice) (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 50
+dates.conduit	count	50	50	lines from a conduit's report (allocation_type conduit or conduit_conflict) (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 51
+dates.before2025	count	23	23	lines dated before 2025 (allocation_type before2025) (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 52
+dates.weekend	count	203	203	lines dated on a Saturday or a Sunday (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 53
+without_shares_conduits_notices.lines	count	1126	1,126	without_shares_conduits_notices: lines (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 54
+without_shares_conduits_notices.observed	count	366	366	without_shares_conduits_notices: lines that share member and day with another giver (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 55
+without_shares_conduits_notices.shuffle_mean	count	184.3	184.3	without_shares_conduits_notices: mean of 1,000 shuffles, seed 120810 (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 56
+without_shares_conduits_notices.shuffle_max	count	233	233	without_shares_conduits_notices: highest of the 1,000 shuffles (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 57
+without_shares_conduits_notices.ratio	count	1.99	1.99	without_shares_conduits_notices: observed over the mean (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 58
+without_days_of_5plus.lines	count	1282	1,282	without_days_of_5plus: lines (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 59
+without_days_of_5plus.observed	count	419	419	without_days_of_5plus: lines that share member and day with another giver (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 60
+without_days_of_5plus.shuffle_mean	count	227.7	227.7	without_days_of_5plus: mean of 1,000 shuffles, seed 120811 (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 61
+without_days_of_5plus.shuffle_max	count	267	267	without_days_of_5plus: highest of the 1,000 shuffles (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 62
+without_days_of_5plus.ratio	count	1.84	1.84	without_days_of_5plus: observed over the mean (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 63
+member_days_5plus	count	6	6	member-days of five or more givers (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 64
+member_days_all	count	866	866	member-days on which a member received such a gift (one or more givers) (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 65
+household.member_days	count	0	0	member-days of two or more givers on which two givers share a family name (the part of name_on_cards before the comma) (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 66
+repeat_lines	count	0	0	lines whose filing pointers, member, date, amount and giver all repeat another line (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 67
+big1.member_day	count	maloy 2026-06-18	maloy 2026-06-18	the member-day ranked 1 (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 68
+big1.weekday	count	Thursday	Thursday	its day of the week (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 69
+big1.date_from	count	Schedule A	Schedule A	where its lines' dates come from (allocation_type; Schedule A where empty) (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 70
+big2.member_day	count	casar 2026-08-21	casar 2026-08-21	the member-day ranked 2 (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 71
+big2.weekday	count	Friday	Friday	its day of the week (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 72
+big2.date_from	count	Schedule A	Schedule A	where its lines' dates come from (allocation_type; Schedule A where empty) (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 73
+big3.member_day	count	ross 2026-09-29	ross 2026-09-29	the member-day ranked 3 (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 74
+big3.weekday	count	Tuesday	Tuesday	its day of the week (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 75
+big3.date_from	count	Schedule A	Schedule A	where its lines' dates come from (allocation_type; Schedule A where empty) (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 76
+big4.member_day	count	scott 2026-07-13	scott 2026-07-13	the member-day ranked 4 (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 77
+big4.weekday	count	Monday	Monday	its day of the week (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 78
+big4.date_from	count	Schedule A	Schedule A	where its lines' dates come from (allocation_type; Schedule A where empty) (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 79
+big5.member_day	count	clyburn 2026-10-18	clyburn 2026-10-18	the member-day ranked 5 (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 80
+big5.weekday	count	Sunday	Sunday	its day of the week (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 81
+big5.date_from	count	notice	notice	where its lines' dates come from (allocation_type; Schedule A where empty) (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 82
+big6.member_day	count	lujan 2026-10-26	lujan 2026-10-26	the member-day ranked 6 (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 83
+big6.weekday	count	Monday	Monday	its day of the week (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 84
+big6.date_from	count	notice	notice	where its lines' dates come from (allocation_type; Schedule A where empty) (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 85
+others_all.employers	count	20	20	other employers in the second count (every gift) (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 86
+others_all.own_lines	count	28	28	second-count lines (every gift), 2025 on, under another employer, whose giver is one of the main count's givers: left out (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 87
+others_all.own_givers	count	5	5	the main count's givers among them (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 88
+others_all.own_lines_by_company	count	amazon 2; google 10; meta 9; openai 7	amazon 2; google 10; meta 9; openai 7	those lines by the employer the second count files them under (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 89
+others_all.two_plus.member_days	count	149	149	member-days, 2025 on, of two plus givers of the main count (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 90
+others_all.two_plus.lines	count	102	102	every gift from the other employers' employees to the same member on those member-days (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 91
+others_all.two_plus.even_spread	count	115.80	115.80	spread evenly over each member's own month (that member's such gifts in the month over its days) (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 92
+others_all.two_plus.days_with_any	count	42	42	of those member-days, how many have any such gift (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 93
+others_all.three_plus.member_days	count	39	39	member-days, 2025 on, of three plus givers of the main count (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 94
+others_all.three_plus.lines	count	46	46	every gift from the other employers' employees to the same member on those member-days (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 95
+others_all.three_plus.even_spread	count	44.52	44.52	spread evenly over each member's own month (that member's such gifts in the month over its days) (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 96
+others_all.three_plus.days_with_any	count	15	15	of those member-days, how many have any such gift (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 97
+others_all.one.member_days	count	694	694	member-days, 2025 on, of one givers of the main count (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 98
+others_all.one.lines	count	2002	2,002	every gift from the other employers' employees to the same member on those member-days (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 99
+others_all.one.even_spread	count	1166.20	1166.20	spread evenly over each member's own month (that member's such gifts in the month over its days) (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 100
+others_all.one.days_with_any	count	189	189	of those member-days, how many have any such gift (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 101
+others.employers	count	20	20	other employers in the second count (gifts of $1,000 or more) (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 102
+others.own_lines	count	25	25	second-count lines (gifts of $1,000 or more), 2025 on, under another employer, whose giver is one of the main count's givers: left out (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 103
+others.own_givers	count	4	4	the main count's givers among them (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 104
+others.own_lines_by_company	count	google 9; meta 9; openai 7	google 9; meta 9; openai 7	those lines by the employer the second count files them under (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 105
+others.two_plus.member_days	count	149	149	member-days, 2025 on, of two plus givers of the main count (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 106
+others.two_plus.lines	count	11	11	gifts of $1,000 or more from the other employers' employees to the same member on those member-days (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 107
+others.two_plus.even_spread	count	6.52	6.52	spread evenly over each member's own month (that member's such gifts in the month over its days) (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 108
+others.two_plus.days_with_any	count	9	9	of those member-days, how many have any such gift (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 109
+others.three_plus.member_days	count	39	39	member-days, 2025 on, of three plus givers of the main count (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 110
+others.three_plus.lines	count	5	5	gifts of $1,000 or more from the other employers' employees to the same member on those member-days (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 111
+others.three_plus.even_spread	count	1.80	1.80	spread evenly over each member's own month (that member's such gifts in the month over its days) (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 112
+others.three_plus.days_with_any	count	5	5	of those member-days, how many have any such gift (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 113
+others.one.member_days	count	694	694	member-days, 2025 on, of one givers of the main count (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 114
+others.one.lines	count	52	52	gifts of $1,000 or more from the other employers' employees to the same member on those member-days (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 115
+others.one.even_spread	count	31.08	31.08	spread evenly over each member's own month (that member's such gifts in the month over its days) (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 116
+others.one.days_with_any	count	40	40	of those member-days, how many have any such gift (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 117
+lines.giver_member_days	count	1075	1,075	giver-member-days the lines make (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 118
+lines.second_lines	count	242	242	lines that are a giver's second or later line to that member that day (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 119
+count.giver_member_days	count	358	358	giver-member-days the counted lines make (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 120
+count.second_lines	count	96	96	counted lines that are a giver's second or later line to that member that day (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 121
+one_giver.second_lines	count	146	146	lines on member-days of one giver that are that giver's second or later line (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 122
+dates.schedule_a.sa11ai	count	1091	1,091	no allocation_type, pointing to a line SA11AI of the receiving committee's report (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 123
+dates.schedule_a.sa11c	count	4	4	no allocation_type, pointing to a line SA11C (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 124
+dates.schedule_a.no_pointer	count	8	8	no allocation_type and no filing pointer (donor_pointer_source "pack row") (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 125
+dates.notice_first	count	2026-10-15	Oct. 15, 2026	the earliest date of a notice line (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 126
+dates.notice_last	count	2026-10-29	Oct. 29, 2026	the latest date of a notice line (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 127
+who.employer	count	1287	1,287	lines whose employer as filed holds "Anthropic" (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 128
+who.occupation_only	count	14	14	lines with "Anthropic" in the occupation field only (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 129
+who.neither	count	16	16	lines whose employer and occupation as filed hold neither (a misspelling or an empty field) (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 130
+repeat_same_gift	count	134	134	lines that repeat another line's giver, member, committee, day and amount under other filing pointers (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 131
+household.family_names_two_givers	count	3	3	family names carried by two or more givers (record/limits.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 132
+seed1.highest	count	290	290	the highest of 1,000 shuffles with seed 1	figures/SD1-same-day-shuffle/record.tsv, its line 133
+seed1.mean	count	239.7	239.7	the mean of 1,000 shuffles with seed 1	figures/SD1-same-day-shuffle/record.tsv, its line 134
+seed2.highest	count	291	291	the highest of 1,000 shuffles with seed 2	figures/SD1-same-day-shuffle/record.tsv, its line 135
+seed2.mean	count	239.6	239.6	the mean of 1,000 shuffles with seed 2	figures/SD1-same-day-shuffle/record.tsv, its line 136
+seed3.highest	count	286	286	the highest of 1,000 shuffles with seed 3	figures/SD1-same-day-shuffle/record.tsv, its line 137
+seed3.mean	count	239.4	239.4	the mean of 1,000 shuffles with seed 3	figures/SD1-same-day-shuffle/record.tsv, its line 138
+seed4.highest	count	290	290	the highest of 1,000 shuffles with seed 4	figures/SD1-same-day-shuffle/record.tsv, its line 139
+seed4.mean	count	239.6	239.6	the mean of 1,000 shuffles with seed 4	figures/SD1-same-day-shuffle/record.tsv, its line 140
+seed5.highest	count	297	297	the highest of 1,000 shuffles with seed 5	figures/SD1-same-day-shuffle/record.tsv, its line 141
+seed5.mean	count	239.5	239.5	the mean of 1,000 shuffles with seed 5	figures/SD1-same-day-shuffle/record.tsv, its line 142
+seed6.highest	count	288	288	the highest of 1,000 shuffles with seed 6	figures/SD1-same-day-shuffle/record.tsv, its line 143
+seed6.mean	count	240.0	240.0	the mean of 1,000 shuffles with seed 6	figures/SD1-same-day-shuffle/record.tsv, its line 144
+seed7.highest	count	280	280	the highest of 1,000 shuffles with seed 7	figures/SD1-same-day-shuffle/record.tsv, its line 145
+seed7.mean	count	239.4	239.4	the mean of 1,000 shuffles with seed 7	figures/SD1-same-day-shuffle/record.tsv, its line 146
+seed8.highest	count	285	285	the highest of 1,000 shuffles with seed 8	figures/SD1-same-day-shuffle/record.tsv, its line 147
+seed8.mean	count	240.0	240.0	the mean of 1,000 shuffles with seed 8	figures/SD1-same-day-shuffle/record.tsv, its line 148
+seed9.highest	count	291	291	the highest of 1,000 shuffles with seed 9	figures/SD1-same-day-shuffle/record.tsv, its line 149
+seed9.mean	count	239.4	239.4	the mean of 1,000 shuffles with seed 9	figures/SD1-same-day-shuffle/record.tsv, its line 150
+seed10.highest	count	286	286	the highest of 1,000 shuffles with seed 10	figures/SD1-same-day-shuffle/record.tsv, its line 151
+seed10.mean	count	239.9	239.9	the mean of 1,000 shuffles with seed 10	figures/SD1-same-day-shuffle/record.tsv, its line 152
+other_sets.n	count	10	Ten	further sets of 1,000 shuffles (record/other_seeds.tsv)	figures/SD1-same-day-shuffle/record.tsv, its line 153
+other_sets.highest_low	count	280	280	the lowest of their highest counts	figures/SD1-same-day-shuffle/record.tsv, its line 154
+other_sets.highest_high	count	297	297	the highest of their highest counts	figures/SD1-same-day-shuffle/record.tsv, its line 155
+other_sets.at_or_above	count	0	0	their runs at or above the observed count, together	figures/SD1-same-day-shuffle/record.tsv, its line 156
+runs.word	count	1000	thousand	the shuffled calendars, in words (a thousand)	figures/SD1-same-day-shuffle/record.tsv, its line 157
+observed_pct.words	count	34.5	About a third	the observed share in words: about a third	figures/SD1-same-day-shuffle/record.tsv, its line 158
+shuffle_over_observed	count	0.53	about half	the shuffles' mean over the observed count, in words	figures/SD1-same-day-shuffle/record.tsv, its line 159
+big.notice_days	count	2	Two	of the member-days of five or more givers, those whose lines all come from 48-hour notices	figures/SD1-same-day-shuffle/record.tsv, its line 160
+member_days_2plus.rule	count	2	two	the member-days of member_days_2plus: two or more givers, in words	figures/SD1-same-day-shuffle/record.tsv, its line 161
+largest_member_day.word	count	7	seven	the givers of the largest member-day (record/largest_days.tsv), in words	figures/SD1-same-day-shuffle/record.tsv, its line 162
+member_days_5plus.word	count	6	six	member-days of five or more givers, in words	figures/SD1-same-day-shuffle/record.tsv, its line 163
+others.two_plus.even_spread_whole	count	6.52	7	the count, spread evenly, of the member's own month on the member-days of two or more givers, to the whole gift (from the unrounded value)	figures/SD1-same-day-shuffle/record.tsv, its line 164
+others.two_plus.even_spread_1	count	6.52	6.5	the same, to one decimal	figures/SD1-same-day-shuffle/record.tsv, its line 165
+others.three_plus.even_spread_1	count	1.80	1.8	the same on three or more givers, to one decimal	figures/SD1-same-day-shuffle/record.tsv, its line 166
+others.one.even_spread_1	count	31.08	31.1	the same on member-days of one giver, to one decimal	figures/SD1-same-day-shuffle/record.tsv, its line 167
+large.shuffle_mean_1	count	239.8	239.8	on the lines of $1,000 or more: the shuffles' mean	figures/SD1-same-day-shuffle/record.tsv, its line 168
+large.shuffle_mean_whole	count	239.8	240	on the lines of $1,000 or more: the shuffles' mean, to the whole gift (from the unrounded value)	figures/SD1-same-day-shuffle/record.tsv, its line 169
+others_all.two_plus.even_spread_whole	count	115.80	116	every gift: the count, spread evenly, of the member's own month on the member-days of two or more givers, to the whole gift	figures/SD1-same-day-shuffle/record.tsv, its line 170
+others_all.two_plus.even_spread_1	count	115.80	115.8	the same, to one decimal	figures/SD1-same-day-shuffle/record.tsv, its line 171
+others_all.three_plus.even_spread_1	count	44.52	44.5	every gift, three or more givers, to one decimal	figures/SD1-same-day-shuffle/record.tsv, its line 172
+others_all.one.even_spread_whole	count	1166.20	1,166	every gift, member-days of one giver, to the whole gift	figures/SD1-same-day-shuffle/record.tsv, its line 173
+FEC.utah_primary	count	2026-06-23	June 23, 2026	Utah Primary, election day (the page prints 06/23/2026)	figures/SD1-same-day-shuffle/record.tsv, its line 174
+FEC.utah_48h	count	06/04/2026 - 06/20/2026	06/04/2026 - 06/20/2026	Utah Primary, the 48-hour notice period as the page prints it	figures/SD1-same-day-shuffle/record.tsv, its line 175
+FEC.utah_48h_first	count	2026-06-04	June 4, 2026	the first day of that period	figures/SD1-same-day-shuffle/record.tsv, its line 176
+FEC.utah_48h_last	count	2026-06-20	June 20, 2026	the last day of that period	figures/SD1-same-day-shuffle/record.tsv, its line 177
+FEC.title	count	Congressional pre-election reporting dates (2026)	Congressional pre-election reporting dates (2026)	the page's title as the page prints it	figures/SD1-same-day-shuffle/record.tsv, its line 178
+big1.days_to_primary	count	5	five	days from the largest member-day to Utah's primary day, in words	figures/SD1-same-day-shuffle/record.tsv, its line 179
+FEC.saved	count	2026-12-09	Dec. 9, 2026	the day the page was saved	figures/SD1-same-day-shuffle/record.tsv, its line 180
+dates.not_shown	count	49	49	lines whose pointer does not show the date as a report's or a notice's: shares re-dated by their gift, lines before 2025, lines without a pointer	figures/SD1-same-day-shuffle/record.tsv, its line 181
+big1.date	count	2026-06-18	June 18, 2026	the date of the member-day big1	figures/SD1-same-day-shuffle/record.tsv, its line 182
+big2.date	count	2026-08-21	Aug. 21, 2026	the date of the member-day big2	figures/SD1-same-day-shuffle/record.tsv, its line 183
+big3.date	count	2026-09-29	Sept. 29, 2026	the date of the member-day big3	figures/SD1-same-day-shuffle/record.tsv, its line 184
+big4.date	count	2026-07-13	July 13, 2026	the date of the member-day big4	figures/SD1-same-day-shuffle/record.tsv, its line 185
+big5.date	count	2026-10-18	Oct. 18, 2026	the date of the member-day big5	figures/SD1-same-day-shuffle/record.tsv, its line 186
+big6.date	count	2026-10-26	Oct. 26, 2026	the date of the member-day big6	figures/SD1-same-day-shuffle/record.tsv, its line 187
+Q.methods_owned	quotation	Gifts through committees owned by members include campaign committees, member-owned joint fundraisers and leadership PACs.	Gifts through committees owned by members include campaign committees, member-owned joint fundraisers and leadership PACs.	the study's sentence on whose committees a member's gifts go to	figures/SD1-same-day-shuffle/record.tsv, its line 188
+Q.methods_recipients	quotation	Recipients include the member's campaign committee, leadership PAC and joint fundraisers.	Recipients include the member's campaign committee, leadership PAC and joint fundraisers.	the main count's recipients	figures/SD1-same-day-shuffle/record.tsv, its line 189
+Q.methods_dated	quotation	Receipts dated in the employee extract span 2022-10-30 to 2026-10-29.	Receipts dated in the employee extract span 2022-10-30 to 2026-10-29.	what the dates are: receipts	figures/SD1-same-day-shuffle/record.tsv, its line 190
+Q.methods_notices	quotation	ActBlue and WinRed earmarks, 48-hour notices, documented shared allocations and reversals	ActBlue and WinRed earmarks, 48-hour notices, documented shared allocations and reversals	a part of it: the filings the study reads, among them 48-hour notices	figures/SD1-same-day-shuffle/record.tsv, its line 191
+Q.methods_shared	quotation	Shared fundraisers use the recorded allocation for that member.	Shared fundraisers use the recorded allocation for that member.	how a joint fundraiser's gift is counted for a member	figures/SD1-same-day-shuffle/record.tsv, its line 192
+Q.data_table	quotation	Dated employee contributions at amounts counted by the cards.	Dated employee contributions at amounts counted by the cards.	what the table data/money/frozen_employee_gifts.tsv is	figures/SD1-same-day-shuffle/record.tsv, its line 193
+bar.main.lines	count	1317	1,317	lines of the bar: every line	record/bars.tsv (build/bars.py, from the study's table)
+bar.main.givers	count	98	98	givers of the bar: every line	record/bars.tsv (build/bars.py, from the study's table)
+bar.main.count	count	454	454	count of the bar: every line	record/bars.tsv (build/bars.py, from the study's table)
+bar.main.shuffle_mean	count	239.7	239.7	shuffle_mean of the bar: every line	record/bars.tsv (build/bars.py, from the study's table)
+bar.main.shuffle_mean_whole	count	240	240	shuffle_mean_whole of the bar: every line	record/bars.tsv (build/bars.py, from the study's table)
+bar.main.shuffle_max	count	286	286	shuffle_max of the bar: every line	record/bars.tsv (build/bars.py, from the study's table)
+bar.main.runs_at_or_above	count	0	0	runs_at_or_above of the bar: every line	record/bars.tsv (build/bars.py, from the study's table)
+bar.main.ratio	ratio	1.89	1.89	ratio of the bar: every line	record/bars.tsv (build/bars.py, from the study's table)
+bar.main.seed	seed	120805	120805	seed of the bar: every line	record/bars.tsv (build/bars.py, from the study's table)
+bar.campaign.lines	count	790	790	lines of the bar: the lines to a campaign committee alone, with their own shuffle	record/bars.tsv (build/bars.py, from the study's table)
+bar.campaign.givers	count	92	92	givers of the bar: the lines to a campaign committee alone, with their own shuffle	record/bars.tsv (build/bars.py, from the study's table)
+bar.campaign.count	count	255	255	count of the bar: the lines to a campaign committee alone, with their own shuffle	record/bars.tsv (build/bars.py, from the study's table)
+bar.campaign.shuffle_mean	count	140.5	140.5	shuffle_mean of the bar: the lines to a campaign committee alone, with their own shuffle	record/bars.tsv (build/bars.py, from the study's table)
+bar.campaign.shuffle_mean_whole	count	140	140	shuffle_mean_whole of the bar: the lines to a campaign committee alone, with their own shuffle	record/bars.tsv (build/bars.py, from the study's table)
+bar.campaign.shuffle_max	count	181	181	shuffle_max of the bar: the lines to a campaign committee alone, with their own shuffle	record/bars.tsv (build/bars.py, from the study's table)
+bar.campaign.runs_at_or_above	count	0	0	runs_at_or_above of the bar: the lines to a campaign committee alone, with their own shuffle	record/bars.tsv (build/bars.py, from the study's table)
+bar.campaign.ratio	ratio	1.81	1.81	ratio of the bar: the lines to a campaign committee alone, with their own shuffle	record/bars.tsv (build/bars.py, from the study's table)
+bar.campaign.seed	seed	120806	120806	seed of the bar: the lines to a campaign committee alone, with their own shuffle	record/bars.tsv (build/bars.py, from the study's table)
+bar.joint.lines	count	327	327	lines of the bar: the lines to a joint fundraising committee alone, with their own shuffle	record/bars.tsv (build/bars.py, from the study's table)
+bar.joint.givers	count	51	51	givers of the bar: the lines to a joint fundraising committee alone, with their own shuffle	record/bars.tsv (build/bars.py, from the study's table)
+bar.joint.count	count	118	118	count of the bar: the lines to a joint fundraising committee alone, with their own shuffle	record/bars.tsv (build/bars.py, from the study's table)
+bar.joint.shuffle_mean	count	46.2	46.2	shuffle_mean of the bar: the lines to a joint fundraising committee alone, with their own shuffle	record/bars.tsv (build/bars.py, from the study's table)
+bar.joint.shuffle_mean_whole	count	46	46	shuffle_mean_whole of the bar: the lines to a joint fundraising committee alone, with their own shuffle	record/bars.tsv (build/bars.py, from the study's table)
+bar.joint.shuffle_max	count	72	72	shuffle_max of the bar: the lines to a joint fundraising committee alone, with their own shuffle	record/bars.tsv (build/bars.py, from the study's table)
+bar.joint.runs_at_or_above	count	0	0	runs_at_or_above of the bar: the lines to a joint fundraising committee alone, with their own shuffle	record/bars.tsv (build/bars.py, from the study's table)
+bar.joint.ratio	ratio	2.55	2.55	ratio of the bar: the lines to a joint fundraising committee alone, with their own shuffle	record/bars.tsv (build/bars.py, from the study's table)
+bar.joint.seed	seed	120807	120807	seed of the bar: the lines to a joint fundraising committee alone, with their own shuffle	record/bars.tsv (build/bars.py, from the study's table)
+bar.leadership.lines	count	200	200	lines of the bar: the lines to a leadership PAC alone, with their own shuffle	record/bars.tsv (build/bars.py, from the study's table)
+bar.leadership.givers	count	44	44	givers of the bar: the lines to a leadership PAC alone, with their own shuffle	record/bars.tsv (build/bars.py, from the study's table)
+bar.leadership.count	count	63	63	count of the bar: the lines to a leadership PAC alone, with their own shuffle	record/bars.tsv (build/bars.py, from the study's table)
+bar.leadership.shuffle_mean	count	31.8	31.8	shuffle_mean of the bar: the lines to a leadership PAC alone, with their own shuffle	record/bars.tsv (build/bars.py, from the study's table)
+bar.leadership.shuffle_mean_whole	count	32	32	shuffle_mean_whole of the bar: the lines to a leadership PAC alone, with their own shuffle	record/bars.tsv (build/bars.py, from the study's table)
+bar.leadership.shuffle_max	count	50	50	shuffle_max of the bar: the lines to a leadership PAC alone, with their own shuffle	record/bars.tsv (build/bars.py, from the study's table)
+bar.leadership.runs_at_or_above	count	0	0	runs_at_or_above of the bar: the lines to a leadership PAC alone, with their own shuffle	record/bars.tsv (build/bars.py, from the study's table)
+bar.leadership.ratio	ratio	1.98	1.98	ratio of the bar: the lines to a leadership PAC alone, with their own shuffle	record/bars.tsv (build/bars.py, from the study's table)
+bar.leadership.seed	seed	120808	120808	seed of the bar: the lines to a leadership PAC alone, with their own shuffle	record/bars.tsv (build/bars.py, from the study's table)
+bar.no_shares.lines	count	1126	1,126	lines of the bar: without the lines of shares, conduit reports and 48-hour notices	record/bars.tsv (build/bars.py, from the study's table)
+bar.no_shares.givers	count	82	82	givers of the bar: without the lines of shares, conduit reports and 48-hour notices	record/bars.tsv (build/bars.py, from the study's table)
+bar.no_shares.count	count	366	366	count of the bar: without the lines of shares, conduit reports and 48-hour notices	record/bars.tsv (build/bars.py, from the study's table)
+bar.no_shares.shuffle_mean	count	184.3	184.3	shuffle_mean of the bar: without the lines of shares, conduit reports and 48-hour notices	record/bars.tsv (build/bars.py, from the study's table)
+bar.no_shares.shuffle_mean_whole	count	184	184	shuffle_mean_whole of the bar: without the lines of shares, conduit reports and 48-hour notices	record/bars.tsv (build/bars.py, from the study's table)
+bar.no_shares.shuffle_max	count	233	233	shuffle_max of the bar: without the lines of shares, conduit reports and 48-hour notices	record/bars.tsv (build/bars.py, from the study's table)
+bar.no_shares.runs_at_or_above	count	0	0	runs_at_or_above of the bar: without the lines of shares, conduit reports and 48-hour notices	record/bars.tsv (build/bars.py, from the study's table)
+bar.no_shares.ratio	ratio	1.99	1.99	ratio of the bar: without the lines of shares, conduit reports and 48-hour notices	record/bars.tsv (build/bars.py, from the study's table)
+bar.no_shares.seed	seed	120810	120810	seed of the bar: without the lines of shares, conduit reports and 48-hour notices	record/bars.tsv (build/bars.py, from the study's table)
+bar.no_big6.lines	count	1282	1,282	lines of the bar: without the member-days of five or more givers	record/bars.tsv (build/bars.py, from the study's table)
+bar.no_big6.givers	count	98	98	givers of the bar: without the member-days of five or more givers	record/bars.tsv (build/bars.py, from the study's table)
+bar.no_big6.count	count	419	419	count of the bar: without the member-days of five or more givers	record/bars.tsv (build/bars.py, from the study's table)
+bar.no_big6.shuffle_mean	count	227.7	227.7	shuffle_mean of the bar: without the member-days of five or more givers	record/bars.tsv (build/bars.py, from the study's table)
+bar.no_big6.shuffle_mean_whole	count	228	228	shuffle_mean_whole of the bar: without the member-days of five or more givers	record/bars.tsv (build/bars.py, from the study's table)
+bar.no_big6.shuffle_max	count	267	267	shuffle_max of the bar: without the member-days of five or more givers	record/bars.tsv (build/bars.py, from the study's table)
+bar.no_big6.runs_at_or_above	count	0	0	runs_at_or_above of the bar: without the member-days of five or more givers	record/bars.tsv (build/bars.py, from the study's table)
+bar.no_big6.ratio	ratio	1.84	1.84	ratio of the bar: without the member-days of five or more givers	record/bars.tsv (build/bars.py, from the study's table)
+bar.no_big6.seed	seed	120811	120811	seed of the bar: without the member-days of five or more givers	record/bars.tsv (build/bars.py, from the study's table)
+bar.large.lines	count	1246	1,246	lines of the bar: the lines of $1,000 or more alone (a line's own amount)	record/bars.tsv (build/bars.py, from the study's table)
+bar.large.givers	count	72	72	givers of the bar: the lines of $1,000 or more alone (a line's own amount)	record/bars.tsv (build/bars.py, from the study's table)
+bar.large.count	count	453	453	count of the bar: the lines of $1,000 or more alone (a line's own amount)	record/bars.tsv (build/bars.py, from the study's table)
+bar.large.shuffle_mean	count	239.8	239.8	shuffle_mean of the bar: the lines of $1,000 or more alone (a line's own amount)	record/bars.tsv (build/bars.py, from the study's table)
+bar.large.shuffle_mean_whole	count	240	240	shuffle_mean_whole of the bar: the lines of $1,000 or more alone (a line's own amount)	record/bars.tsv (build/bars.py, from the study's table)
+bar.large.shuffle_max	count	285	285	shuffle_max of the bar: the lines of $1,000 or more alone (a line's own amount)	record/bars.tsv (build/bars.py, from the study's table)
+bar.large.runs_at_or_above	count	0	0	runs_at_or_above of the bar: the lines of $1,000 or more alone (a line's own amount)	record/bars.tsv (build/bars.py, from the study's table)
+bar.large.ratio	ratio	1.89	1.89	ratio of the bar: the lines of $1,000 or more alone (a line's own amount)	record/bars.tsv (build/bars.py, from the study's table)
+bar.large.seed	seed	120805	120805	seed of the bar: the lines of $1,000 or more alone (a line's own amount)	record/bars.tsv (build/bars.py, from the study's table)
+cell.lines	count	1317	1,317	gift lines in the table	record/cells.tsv (build/bars.py)
+cell.givers	count	98	98	givers by name_on_cards	record/cells.tsv (build/bars.py)
+cell.members	count	212	212	members by member_key	record/cells.tsv (build/bars.py)
+cell.last_date	count	2026-10-29	2026-10-29	the latest date in the table	record/cells.tsv (build/bars.py)
+cell.conduit	count	50	50	lines from a conduit's report	record/cells.tsv (build/bars.py)
+cell.member_days_5plus	count	6	6	member-days of five or more givers	record/cells.tsv (build/bars.py)
+cell.big_day_givers	count	5	5	the least number of givers on a member-day counted among the largest days	record/cells.tsv (build/bars.py)
+cell.runs	count	1000	1,000	shuffled calendars of each bar	record/cells.tsv (build/bars.py)
+rule.at	ratio	1.0	1	the place of the dashed rule on the axis: each bar's own shuffles' average over itself	build/build.py
+bar.main.min_ratio	ratio	0.82	0.82	the lowest single shuffle of every line over their average	shuffle_min (the same-day figure's record) over bar.main.shuffle_mean
+bar.main.max_ratio	ratio	1.19	1.19	the highest single shuffle of every line over their average	bar.main.shuffle_max over bar.main.shuffle_mean
+bar.kinds.lines_sum	count	1317	1,317	the lines of the three kinds of committee, added	bar.campaign.lines + bar.joint.lines + bar.leadership.lines

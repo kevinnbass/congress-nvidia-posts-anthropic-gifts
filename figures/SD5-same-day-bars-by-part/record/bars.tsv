@@ -1,0 +1,8 @@
+bar	what	lines	givers	count	shuffle_mean	shuffle_mean_whole	shuffle_max	runs_at_or_above	ratio	seed
+main	every line	1317	98	454	239.7	240	286	0	1.89	120805
+campaign	the lines to a campaign committee alone, with their own shuffle	790	92	255	140.5	140	181	0	1.81	120806
+joint	the lines to a joint fundraising committee alone, with their own shuffle	327	51	118	46.2	46	72	0	2.55	120807
+leadership	the lines to a leadership PAC alone, with their own shuffle	200	44	63	31.8	32	50	0	1.98	120808
+no_shares	without the lines of shares, conduit reports and 48-hour notices	1126	82	366	184.3	184	233	0	1.99	120810
+no_big6	without the member-days of five or more givers	1282	98	419	227.7	228	267	0	1.84	120811
+large	the lines of $1,000 or more alone (a line's own amount)	1246	72	453	239.8	240	285	0	1.89	120805
