@@ -210,6 +210,7 @@ Each folder under `figures/` holds one figure as built, the table of every strin
 | Reports filed for Anthropic name 9 chip and AI trade bills. House Foreign Affairs ordered 3 to be reported; none has been reported or passed. | [figures/MB1-chip-export-bills-map/](figures/MB1-chip-export-bills-map/) |
 | Reps. Beyer, Jacobs and Maloy's SAFE AI Act draft would station members of an examination team on the premises of each covered AI developer, on a continuous basis. | [figures/SAFE-AI-Act-draft-authors-card/](figures/SAFE-AI-Act-draft-authors-card/) |
 | Twenty-one employers, every gift dated 2025 on: gifts from OpenAI's and Anthropic's employees are dated the same day as a colleague's gift to the same member of Congress about twice as often as the average shuffle of the days gives (1.99 and 1.97); the other 19 employers stand between 0.52 and 1.29. | [figures/SD6-same-day-employer-bars/](figures/SD6-same-day-employer-bars/) |
+| Tom Cotton's Chip Security Act (S. 1705) in its own words: it would have the Commerce Secretary require location verification on covered chips and computers before export; referred to Senate Banking on May 8, 2025, with no later step in the bill record, and named by number in reports for 35 lobbying clients. | [figures/C3-chip-security-act-in-its-own-words/](figures/C3-chip-security-act-in-its-own-words/) |
 
 ## Reproduce
 

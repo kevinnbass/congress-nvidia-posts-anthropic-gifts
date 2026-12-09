@@ -1,0 +1,58 @@
+id	value	what	source
+S1705.bill	S. 1705	the bill	B1; T1
+S1705.title	Chip Security Act	its short title (Sec. 1 of its text: This Act may be cited as the "Chip Security Act")	T1; B1
+S1705.sponsor	Sen. Cotton, Tom [R-AR]	its sponsor as the bill record prints it (the text: "Mr. Cotton introduced the following bill"); an input	B1; T1
+S1705.intro	2025-05-08	introduced in the Senate (drawn: May 8, 2025)	record/actions.tsv (B1)
+S1705.ref	Banking, Housing, and Urban Affairs	the committee it was read twice and referred to (drawn: Senate Banking)	record/actions.tsv (B1)
+S1705.later	0	its actions dated after the day of introduction (drawn: no later step)	record/actions.tsv (B1)
+S1705.actions	2	its actions in the bill record	record/actions.tsv (B1)
+B.read_to	2026-12-04	the newest action in the bill record as read (drawn: Dec. 4, 2026): the House bills file (B4); the Senate bills file's is 2026-12-03 (B1); an input, not recounted here	B4; B1
+HR3447.bill	H.R. 3447	the related House bill (also called the Chip Security Act)	B4
+HR3447.related	H.R. 3447>S. 1705: Related bill | S. 1705>H.R. 3447: Related bill	each bill's record marks the other a related bill (identified by CRS)	record/related_bills.tsv (B1; B4)
+HR3447.vote	2026-03-26 42-0 hsfa00	H.R. 3447 ordered to be reported in the nature of a substitute by House Foreign Affairs (hsfa00), 42 to 0, March 26, 2026	record/actions.tsv (B4)
+HR3447.latest	2026-03-26	H.R. 3447's latest action in the bill record	record/actions.tsv (B4)
+T.days	180	Sec. 4(a)(1): "Not later than 180 days after the date of the enactment of this Act"	T1
+T.secretary	Commerce	Sec. 3(7): The term "Secretary" means the Secretary of Commerce	T1
+T.introduced_by	Mr. Cotton	the text's head: who introduced it	T1
+CL.names	38	names as filed of the clients whose reports name S. 1705 by number	record/clients_s1705.tsv (CL)
+CL.fold	35	clients by step 1 of the rule (the fold)	record/clients_s1705.tsv (CL)
+CL.read	35	clients by both steps of the rule (drawn: 35)	record/clients_s1705.tsv (CL)
+CL.ids	46	client ids	record/clients_s1705.tsv (CL)
+CL.reports	165	reports that name S. 1705 by number	record/clients_s1705.tsv (CL)
+CL.joins2	0	names step 2 joins (a name that says it is another)	record/clients_s1705.tsv (CL)
+CL.near	3	near pairs left apart (ARM, Oracle, TSMC)	record/clients_s1705.tsv; record/client_name_pairs_s1705.tsv (CL)
+CL.if_all	32	the count if each near pair were one organisation	record/clients_s1705.tsv (CL)
+CL.anthropic	yes	Anthropic among them	record/clients_s1705.tsv (CL)
+AN.inhouse	2026 Q2 | 2026 Q3	quarters of Anthropic's own reports that name S. 1705 by number	record/namings_s1705.tsv (L1; L2)
+AN.inhouse_activities	3 | 3	activities of each of those reports that name it	record/namings_s1705.tsv (L1; L2)
+AN.fierce	2026 Q2 | 2026 Q3	quarters of the reports filed for Anthropic by Fierce Government Relations that name it	record/namings_s1705.tsv (L4; L5)
+AN.aquia	2026 Q3	quarters of the reports filed for Anthropic by Aquia Group that name it	record/namings_s1705.tsv (L3)
+AN.firms	2	outside firms whose reports filed for Anthropic name it	record/namings_s1705.tsv (L3; L4; L5)
+S1705.cosponsors	22	cosponsors of S. 1705 the bill record prints (drawn on no card; the texts: Twenty-two senators)	record/cosponsors_s1705.tsv (B1)
+S1705.cosponsors_on_intro	0	of them, cosponsors on the day of introduction	record/cosponsors_s1705.tsv (B1)
+S1705.cosponsors_first	2025-05-20	the first day a cosponsor joined	record/cosponsors_s1705.tsv (B1)
+S1705.cosponsors_last	2026-11-16	the last day a cosponsor joined	record/cosponsors_s1705.tsv (B1)
+S1705.cosponsors_withdrawn	0	cosponsors withdrawn	record/cosponsors_s1705.tsv (B1)
+S1705.cosponsors_R	12	cosponsors with the party letter R	record/cosponsors_s1705.tsv (B1)
+S1705.cosponsors_D	10	cosponsors with the party letter D	record/cosponsors_s1705.tsv (B1)
+B.senate_read_to	2026-12-03	the newest action in the Senate bills file (B1), where S. 1705 is; an input, not recounted here	B1
+HR3447.sponsor	Rep. Huizenga, Bill [R-MI-4]	H.R. 3447's sponsor as the bill record prints it; an input	B4
+HR3447.intro	2025-05-15	H.R. 3447 introduced in the House	record/actions.tsv (B4)
+HR3447.reports	0	committee reports the bill record prints for H.R. 3447; an input	B4
+HR3447.after_vote	0	H.R. 3447's actions dated after March 26, 2026	record/actions.tsv (B4)
+T.head4	REQUIREMENTS FOR SECURITY MECHANISMS FOR EXPORT OF INTEGRATED CIRCUIT PRODUCTS	the heading of Sec. 4 of the bill's text	T1
+T.head4c	Enforcement Authority	the heading of Sec. 4(c) of the bill's text	T1
+X1.day	2026-12-02	the day of the post (UTC: Wed Dec 02 21:53:33 +0000 2026); an input	X1
+X1.video_seconds	60.725	the length of the post's video by the saved page; its words were not heard; an input	X1
+CL.inhouse_only	21	clients whose reports here are all their own (filed in-house)	record/clients_s1705.tsv (CL)
+CL.firms_only	6	clients whose reports here are all filed by firms	record/clients_s1705.tsv (CL)
+CL.both	8	clients with both	record/clients_s1705.tsv (CL)
+CL.first_2025Q2	13	clients whose reports first name S. 1705 in 2025 Q2	record/clients_s1705.tsv (CL)
+AN.first	2026 Q2	the first quarter in which Anthropic's reports name it	record/clients_s1705.tsv (CL)
+HR3447.title	Chip Security Act	H.R. 3447's short title, as record/related_bills.tsv prints it (its own record: Short Title(s) as Introduced)	record/related_bills.tsv (B4)
+HR3447.cbo_estimates	1	Congressional Budget Office cost estimates the bill record prints for H.R. 3447; an input	B4
+HR3447.cbo_published	2026-05-01	the day the estimate was published, as the bill record prints it; an input	B4
+HR3447.cbo_words	As ordered reported by the House Committee on Foreign Affairs on March 26, 2026	the estimate's description in the bill record; an input	B4
+HR3447.cosponsors	44	cosponsors of H.R. 3447 the bill record prints; an input	B4
+HR3447.cosponsors_on_intro	7	of them, cosponsors on the day of introduction (May 15, 2025); an input	B4
+HR3447.cosponsors_last	2026-12-03	the last day a cosponsor of H.R. 3447 joined; an input	B4

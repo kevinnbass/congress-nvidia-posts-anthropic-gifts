@@ -1,0 +1,7 @@
+bill	kind	client_name_folded	names_as_filed	why	count_if_one
+S. 1705	step 1, folded: one client	ANTHROPIC	ANTHROPIC | ANTHROPIC, PBC	the names fold to one	
+S. 1705	step 1, folded: one client	DELL TECHNOLOGIES	DELL TECHNOLOGIES INC | DELL TECHNOLOGIES, INC.	the names fold to one	
+S. 1705	step 1, folded: one client	INFORMATION TECHNOLOGY INDUSTRY COUNCIL	INFORMATION TECHNOLOGY INDUSTRY COUNCIL | INFORMATION TECHNOLOGY INDUSTRY COUNCIL (ITI)	the names fold to one	
+S. 1705	near pair: left apart	ARM / ARM HOLDINGS PLC	ARM INC / ARM HOLDINGS PLC	filed under two names; no name says they are one	34
+S. 1705	near pair: left apart	ORACLE / ORACLE AMERICA	ORACLE CORPORATION / ORACLE AMERICA, INC.	filed under two names; no name says they are one	34
+S. 1705	near pair: left apart	TAIWAN SEMICONDUCTOR MANUFACTURING / TSMC ARIZONA	TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY (TSMC) / TSMC ARIZONA	filed under two names; no name says they are one	34

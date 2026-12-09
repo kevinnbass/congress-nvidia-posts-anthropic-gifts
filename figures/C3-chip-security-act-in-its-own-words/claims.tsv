@@ -1,0 +1,70 @@
+n	text	sentence	rests_on
+1	CLAIM	Tom Cotton's Chip Security Act would have the Commerce Secretary require location verification on covered chips and computers before export.	S1705.sponsor; S1705.title; T.secretary; T1
+2	CLAIM	It went to Senate Banking May 8, 2025; the bill record shows no later step.	S1705.intro; S1705.ref; S1705.later; B.read_to
+3	CLAIM	Reports for 35 lobbying clients name it, Anthropic among them.	CL.read; CL.anthropic; CL
+4	LONG_TO_HIM	Tom Cotton's Chip Security Act would have the Commerce Secretary require location verification on covered chips and computers before export, within 180 days of enactment.	S1705.sponsor; S1705.title; T.secretary; T1; T.days
+5	LONG_TO_HIM	Senator, you wrote that Congress must "pass export control and enforcement laws to ensure it never happens again".	X1
+6	LONG_TO_HIM	So I read one you already wrote.	-
+7	LONG_TO_HIM	S. 1705.	S1705.bill
+8	LONG_TO_HIM	First, what it covers.	-
+9	LONG_TO_HIM	Advanced chips, and computers and other products, each named by its export control number.	T1
+10	LONG_TO_HIM	Then the core.	-
+11	LONG_TO_HIM	The Secretary "shall require any covered integrated circuit product to be outfitted with chip security mechanisms that implement location verification ...".	T1
+12	LONG_TO_HIM	That would have the Secretary require every covered product to carry a location-verification mechanism before it is exported.	T1
+13	LONG_TO_HIM	Next, the reporting.	-
+14	LONG_TO_HIM	License holders would have to report when they obtain "credible information" that a chip "has been diverted to a user other than the user specified in the application".	T1
+15	LONG_TO_HIM	So a license holder would have to speak up when it learns a chip has gone to a user other than the one it named.	T1
+16	LONG_TO_HIM	Then the ledger.	-
+17	LONG_TO_HIM	The Secretary may "maintain a record of covered integrated circuit products and include in the record the location and current end-user of each such product".	T1
+18	LONG_TO_HIM	That allows a government list of where each chip sits and who holds it.	T1
+19	LONG_TO_HIM	That is an export control and enforcement bill.	T1; T.head4; T.head4c
+20	LONG_TO_HIM	It has been on paper since May 2025.	S1705.intro
+21	LONG_TO_HIM	Now look at where it stands.	-
+22	LONG_TO_HIM	It went to Senate Banking the day you introduced it.	S1705.intro; S1705.ref
+23	LONG_TO_HIM	Twenty-two senators have cosponsored it since.	S1705.cosponsors; S1705.cosponsors_on_intro
+24	LONG_TO_HIM	The bill record shows no later step.	S1705.later; B.read_to
+25	LONG_TO_HIM	A related House bill of the same name did move.	HR3447.bill; HR3447.related; HR3447.vote; HR3447.title; S1705.title
+26	LONG_TO_HIM	House Foreign Affairs ordered it reported with a substitute text, 42 to 0, in March 2026.	HR3447.bill; HR3447.related; HR3447.vote
+27	LONG_TO_HIM	Forty-two to nothing in a House committee.	HR3447.vote
+28	LONG_TO_HIM	No later step in the Senate.	S1705.later
+29	LONG_TO_HIM	And it does not lack readers.	-
+30	LONG_TO_HIM	Lobbying reports for 35 clients name S. 1705 by number.	S1705.bill; CL.read; CL.anthropic; CL
+31	LONG_TO_HIM	Anthropic's own reports name it, and so do reports filed for Anthropic by two outside firms.	AN.inhouse; L1; L2; AN.firms; L3; L4; L5
+32	LONG_TO_HIM	Naming a bill in a report is not a position on it.	-
+33	LONG_TO_HIM	You can read the bill's own words and every count yourself.	-
+34	LONG_TO_HIM	Senator, is S. 1705 one of the laws you mean?	S1705.bill
+35	LONG_TO_HIM	The data: github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts	-
+36	LONG_TO_READERS	Tom Cotton's Chip Security Act would have the Commerce Secretary require location verification on covered chips and computers before export, within 180 days of enactment.	S1705.sponsor; S1705.title; T.secretary; T1; T.days
+37	LONG_TO_READERS	On Dec. 2, Tom Cotton wrote that China had access to Nvidia's most advanced chips and that Congress must "pass export control and enforcement laws to ensure it never happens again".	X1; X1.day
+38	LONG_TO_READERS	So I read one he already wrote.	-
+39	LONG_TO_READERS	Here is what you find in it.	-
+40	LONG_TO_READERS	S. 1705.	S1705.bill
+41	LONG_TO_READERS	First, what it covers.	-
+42	LONG_TO_READERS	Advanced chips, and computers and other products, each named by its export control number.	T1
+43	LONG_TO_READERS	Then the core.	-
+44	LONG_TO_READERS	The Secretary "shall require any covered integrated circuit product to be outfitted with chip security mechanisms that implement location verification ...".	T1
+45	LONG_TO_READERS	That would have the Secretary require every covered product to carry a location-verification mechanism before it is exported.	T1
+46	LONG_TO_READERS	Next, the reporting.	-
+47	LONG_TO_READERS	License holders would have to report when they obtain "credible information" that a chip "has been diverted to a user other than the user specified in the application".	T1
+48	LONG_TO_READERS	So a license holder would have to speak up when it learns a chip has gone to a user other than the one it named.	T1
+49	LONG_TO_READERS	Then the ledger.	-
+50	LONG_TO_READERS	The Secretary may "maintain a record of covered integrated circuit products and include in the record the location and current end-user of each such product".	T1
+51	LONG_TO_READERS	That allows a government list of where each chip sits and who holds it.	T1
+52	LONG_TO_READERS	That is an export control and enforcement bill.	T1; T.head4; T.head4c
+53	LONG_TO_READERS	It has been on paper since May 2025.	S1705.intro
+54	LONG_TO_READERS	Now look at where it stands.	-
+55	LONG_TO_READERS	It went to Senate Banking the day he introduced it.	S1705.intro; S1705.ref
+56	LONG_TO_READERS	Twenty-two senators have cosponsored it since.	S1705.cosponsors; S1705.cosponsors_on_intro
+57	LONG_TO_READERS	The bill record shows no later step.	S1705.later; B.read_to
+58	LONG_TO_READERS	A related House bill of the same name did move.	HR3447.bill; HR3447.related; HR3447.vote; HR3447.title; S1705.title
+59	LONG_TO_READERS	House Foreign Affairs ordered it reported with a substitute text, 42 to 0, in March 2026.	HR3447.bill; HR3447.related; HR3447.vote
+60	LONG_TO_READERS	Forty-two to nothing in a House committee.	HR3447.vote
+61	LONG_TO_READERS	No later step in the Senate.	S1705.later
+62	LONG_TO_READERS	And it does not lack readers.	-
+63	LONG_TO_READERS	Lobbying reports for 35 clients name S. 1705 by number.	S1705.bill; CL.read; CL.anthropic; CL
+64	LONG_TO_READERS	Anthropic's own reports name it, and so do reports filed for Anthropic by two outside firms.	AN.inhouse; L1; L2; AN.firms; L3; L4; L5
+65	LONG_TO_READERS	Naming a bill in a report is not a position on it.	-
+66	LONG_TO_READERS	You can read the bill's own words and every count yourself.	-
+67	LONG_TO_READERS	His own bill on export controls has sat in a Senate committee since the day he introduced it.	S1705.intro; S1705.later
+68	LONG_TO_READERS	What should Congress do with it?	-
+69	LONG_TO_READERS	The data: github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts	-
