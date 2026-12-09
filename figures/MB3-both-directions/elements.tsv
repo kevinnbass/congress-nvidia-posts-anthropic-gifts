@@ -1,0 +1,192 @@
+element_id	block	kind	size_px_on_1500	drawn	text	rests_on
+headline.A	top	headline	56	yes	Top 10 recipients from Anthropic's employees: 3 in the House, 4 in the Senate sponsor a listed bill. Sponsors with $0: 5 of 12 House, 1 of 13 Senate.	L.ten; D1.House.sponsor; D2.House.sponsors; D2.House.none; D1.Senate.sponsor; D2.Senate.sponsors; D2.Senate.none
+sub	top	sub-head	28	yes	The list: the 34 bills that lobbying reports filed for Anthropic name by number, first quarter of 2025 to third quarter of 2026, in its own reports and outside firms'. Gifts: from people who list Anthropic as their employer.	L.n; L.period
+sub.clients	top	sub-head, line 3: other clients' reports name bills on the list too	28	yes	Other clients' reports name bills on the list too: 25 name the FRONTIER Act, more than 75 the KIDS Act.	CL.frontier; CL.kids
+K.filled	key	key	23	yes	a gift, any year (whole dollars)	
+K.white	key	key	23	yes	$0	
+K.mark	key	key	23	yes	in both lists	
+K.any	key	key	23	yes	The gifts went to the member, not to a bill.	
+House.head	House	panel head	30	yes	HOUSE	
+House.share	House	the chamber's share (sub-head size)	28	yes	149 of 431 received such a gift (34.6%)	CH.House.with; CH.House.members; CH.House.pct
+House.L.count	House	block head with its count	24	yes	The 10 largest figures: 3 sponsor a bill on the list	L.ten; D1.House.sponsor
+House.L.1.place	House	list: place	23	yes	1	M.G000558.place
+House.L.1.name	House	list: name	23	yes	Brett Guthrie	M.G000558.name
+House.L.1.fig	House	list: figure (beside its bar)	23	yes	$147,413	M.G000558.fig
+House.L.1.bill	House	list: the bill (beside the mark)	23	yes	H.R. 7757	B.HR7757.num
+House.L.2.place	House	list: place	23	yes	2	M.O000019.place
+House.L.2.name	House	list: name	23	yes	Jay Obernolte	M.O000019.name
+House.L.2.fig	House	list: figure (beside its bar)	23	yes	$102,257	M.O000019.fig
+House.L.2.bill	House	list: the bill (beside the mark)	23	yes	H.R. 9925	B.HR9925.num
+House.L.3.place	House	list: place	23	yes	3	M.L000582.place
+House.L.3.name	House	list: name	23	yes	Ted Lieu	M.L000582.name
+House.L.3.fig	House	list: figure (beside its bar)	23	yes	$84,000	M.L000582.fig
+House.L.4.place	House	list: place	23	yes	4	M.P000614.place
+House.L.4.name	House	list: name	23	yes	Chris Pappas	M.P000614.name
+House.L.4.fig	House	list: figure (beside its bar)	23	yes	$70,650	M.P000614.fig
+House.L.5.place	House	list: place	23	yes	5	M.P000034.place
+House.L.5.name	House	list: name	23	yes	Frank Pallone, Jr.	M.P000034.name
+House.L.5.fig	House	list: figure (beside its bar)	23	yes	$68,300	M.P000034.fig
+House.L.6.place	House	list: place	23	yes	6	M.S000510.place
+House.L.6.name	House	list: name	23	yes	Adam Smith	M.S000510.name
+House.L.6.fig	House	list: figure (beside its bar)	23	yes	$65,000	M.S000510.fig
+House.L.7.place	House	list: place	23	yes	7	M.M001163.place
+House.L.7.name	House	list: name	23	yes	Doris O. Matsui	M.M001163.name
+House.L.7.fig	House	list: figure (beside its bar)	23	yes	$62,000	M.M001163.fig
+House.L.8.place	House	list: place	23	yes	8	M.M001224.place
+House.L.8.name	House	list: name	23	yes	Nathaniel Moran	M.M001224.name
+House.L.8.fig	House	list: figure (beside its bar)	23	yes	$60,500	M.M001224.fig
+House.L.9.place	House	list: place	23	yes	9	M.L000599.place
+House.L.9.name	House	list: name	23	yes	Michael Lawler	M.L000599.name
+House.L.9.fig	House	list: figure (beside its bar)	23	yes	$60,357	M.L000599.fig
+House.L.10.place	House	list: place	23	yes	10	M.M001199.place
+House.L.10.name	House	list: name	23	yes	Brian J. Mast	M.M001199.name
+House.L.10.fig	House	list: figure (beside its bar)	23	yes	$57,000	M.M001199.fig
+House.L.10.bill	House	list: the bill (beside the mark)	23	yes	H.R. 6875	B.HR6875.num
+House.R.count	House	block head with its count	24	yes	All 12 sponsors, by bill number: 7 with a gift, 5 with $0	D2.House.sponsors; D2.House.with; D2.House.none
+House.R.1.name	House	tile line 1: name	23	yes	Jodey C. Arrington	M.A000375.name
+House.R.1.party	House	tile line 1: party and state	23	yes	R-TX	M.A000375.party; M.A000375.state
+House.R.1.fig	House	tile line 2: figure (or $0)	24	yes	$0	M.A000375.fig
+House.R.1.bill	House	tile line 2: the bill numbers, or their count	23	yes	H.R. 1	B.HR1.num
+House.R.2.name	House	tile line 1: name	23	yes	Bill Huizenga	M.H001058.name
+House.R.2.party	House	tile line 1: party and state	23	yes	R-MI	M.H001058.party; M.H001058.state
+House.R.2.fig	House	tile line 2: figure (or $0)	24	yes	$30,000	M.H001058.fig
+House.R.2.bill	House	tile line 2: the bill numbers, or their count	23	yes	H.R. 3447	B.HR3447.num
+House.R.3.name	House	tile line 1: name	23	yes	Bruce Westerman	M.W000821.name
+House.R.3.party	House	tile line 1: party and state	23	yes	R-AR	M.W000821.party; M.W000821.state
+House.R.3.fig	House	tile line 2: figure (or $0)	24	yes	$0	M.W000821.fig
+House.R.3.bill	House	tile line 2: the bill numbers, or their count	23	yes	H.R. 4776	B.HR4776.num
+House.R.4.name	House	tile line 1: name	23	yes	Erin Houchin	M.H001093.name
+House.R.4.party	House	tile line 1: party and state	23	yes	R-IN	M.H001093.party; M.H001093.state
+House.R.4.fig	House	tile line 2: figure (or $0)	24	yes	$18,400	M.H001093.fig
+House.R.4.bill	House	tile line 2: the bill numbers, or their count	23	yes	H.R. 5360	B.HR5360.num
+House.R.5.name	House	tile line 1: name	23	yes	John R. Moolenaar	M.M001194.name
+House.R.5.party	House	tile line 1: party and state	23	yes	R-MI	M.M001194.party; M.M001194.state
+House.R.5.fig	House	tile line 2: figure (or $0)	24	yes	$31,750	M.M001194.fig
+House.R.5.bill	House	tile line 2: the bill numbers, or their count	23	yes	H.R. 5885	B.HR5885.num
+House.R.6.name	House	tile line 1: name	23	yes	Brian J. Mast	M.M001199.name
+House.R.6.party	House	tile line 1: party and state	23	yes	R-FL	M.M001199.party; M.M001199.state
+House.R.6.fig	House	tile line 2: figure (or $0)	24	yes	$57,000	M.M001199.fig
+House.R.6.bill	House	tile line 2: the bill numbers, or their count	23	yes	H.R. 6875	B.HR6875.num
+House.R.7.name	House	tile line 1: name	23	yes	Warren Davidson	M.D000626.name
+House.R.7.party	House	tile line 1: party and state	23	yes	R-OH	M.D000626.party; M.D000626.state
+House.R.7.fig	House	tile line 2: figure (or $0)	24	yes	$0	M.D000626.fig
+House.R.7.bill	House	tile line 2: the bill numbers, or their count	23	yes	H.R. 7688	B.HR7688.num
+House.R.8.name	House	tile line 1: name	23	yes	Brett Guthrie	M.G000558.name
+House.R.8.party	House	tile line 1: party and state	23	yes	R-KY	M.G000558.party; M.G000558.state
+House.R.8.fig	House	tile line 2: figure (or $0)	24	yes	$147,413	M.G000558.fig
+House.R.8.bill	House	tile line 2: the bill numbers, or their count	23	yes	H.R. 7757	B.HR7757.num
+House.R.9.name	House	tile line 1: name	23	yes	Michael Baumgartner	M.B001322.name
+House.R.9.party	House	tile line 1: party and state	23	yes	R-WA	M.B001322.party; M.B001322.state
+House.R.9.fig	House	tile line 2: figure (or $0)	24	yes	$0	M.B001322.fig
+House.R.9.bill	House	tile line 2: the bill numbers, or their count	23	yes	H.R. 8170	B.HR8170.num
+House.R.10.name	House	tile line 1: name	23	yes	Mike Rogers	M.R000575.name
+House.R.10.party	House	tile line 1: party and state	23	yes	R-AL	M.R000575.party; M.R000575.state
+House.R.10.fig	House	tile line 2: figure (or $0)	24	yes	$45,000	M.R000575.fig
+House.R.10.bill	House	tile line 2: the bill numbers, or their count	23	yes	H.R. 8800	B.HR8800.num
+House.R.11.name	House	tile line 1: name	23	yes	Gabe Evans	M.E000300.name
+House.R.11.party	House	tile line 1: party and state	23	yes	R-CO	M.E000300.party; M.E000300.state
+House.R.11.fig	House	tile line 2: figure (or $0)	24	yes	$0	M.E000300.fig
+House.R.11.bill	House	tile line 2: the bill numbers, or their count	23	yes	H.R. 9340	B.HR9340.num
+House.R.12.name	House	tile line 1: name	23	yes	Jay Obernolte	M.O000019.name
+House.R.12.party	House	tile line 1: party and state	23	yes	R-CA	M.O000019.party; M.O000019.state
+House.R.12.fig	House	tile line 2: figure (or $0)	24	yes	$102,257	M.O000019.fig
+House.R.12.bill	House	tile line 2: the bill numbers, or their count	23	yes	H.R. 9925	B.HR9925.num
+Senate.head	Senate	panel head	30	yes	SENATE	
+Senate.share	Senate	the chamber's share (sub-head size)	28	yes	63 of 100 received such a gift (63.0%)	CH.Senate.with; CH.Senate.members; CH.Senate.pct
+Senate.L.count	Senate	block head with its count	24	yes	The 10 largest figures: 4 sponsor a bill on the list	L.ten; D1.Senate.sponsor
+Senate.L.1.place	Senate	list: place	23	yes	1	M.R000618.place
+Senate.L.1.name	Senate	list: name	23	yes	Pete Ricketts	M.R000618.name
+Senate.L.1.fig	Senate	list: figure (beside its bar)	23	yes	$234,500	M.R000618.fig
+Senate.L.1.bill	Senate	list: the bill (beside the mark)	23	yes	S. 4281	B.S4281.num
+Senate.L.2.place	Senate	list: place	23	yes	2	M.O000174.place
+Senate.L.2.name	Senate	list: name	23	yes	Jon Ossoff	M.O000174.name
+Senate.L.2.fig	Senate	list: figure (beside its bar)	23	yes	$218,639	M.O000174.fig
+Senate.L.3.place	Senate	list: place	23	yes	3	M.R000605.place
+Senate.L.3.name	Senate	list: name	23	yes	Mike Rounds	M.R000605.name
+Senate.L.3.fig	Senate	list: figure (beside its bar)	23	yes	$161,600	M.R000605.fig
+Senate.L.4.place	Senate	list: place	23	yes	4	M.W000805.place
+Senate.L.4.name	Senate	list: name	23	yes	Mark R. Warner	M.W000805.name
+Senate.L.4.fig	Senate	list: figure (beside its bar)	23	yes	$133,000	M.W000805.fig
+Senate.L.4.bill	Senate	list: the bill (beside the mark)	23	yes	5 bills	N.W000805.bills
+Senate.L.5.place	Senate	list: place	23	yes	5	M.S001198.place
+Senate.L.5.name	Senate	list: name	23	yes	Dan Sullivan	M.S001198.name
+Senate.L.5.fig	Senate	list: figure (beside its bar)	23	yes	$127,000	M.S001198.fig
+Senate.L.6.place	Senate	list: place	23	yes	6	M.M001244.place
+Senate.L.6.name	Senate	list: name	23	yes	Ashley Moody	M.M001244.name
+Senate.L.6.fig	Senate	list: figure (beside its bar)	23	yes	$125,000	M.M001244.fig
+Senate.L.7.place	Senate	list: place	23	yes	7	M.W000437.place
+Senate.L.7.name	Senate	list: name	23	yes	Roger F. Wicker	M.W000437.name
+Senate.L.7.fig	Senate	list: figure (beside its bar)	23	yes	$112,000	M.W000437.fig
+Senate.L.7.bill	Senate	list: the bill (beside the mark)	23	yes	2 bills	N.W000437.bills
+Senate.L.8.place	Senate	list: place	23	yes	8	M.H001104.place
+Senate.L.8.name	Senate	list: name	23	yes	Jon Husted	M.H001104.name
+Senate.L.8.fig	Senate	list: figure (beside its bar)	23	yes	$108,500	M.H001104.fig
+Senate.L.8.bill	Senate	list: the bill (beside the mark)	23	yes	S. 5028	B.S5028.num
+Senate.L.9.place	Senate	list: place	23	yes	9	M.T000250.place
+Senate.L.9.name	Senate	list: name	23	yes	John Thune	M.T000250.name
+Senate.L.9.fig	Senate	list: figure (beside its bar)	23	yes	$108,000	M.T000250.fig
+Senate.L.10.place	Senate	list: place	23	yes	10	M.B001277.place
+Senate.L.10.name	Senate	list: name	23	yes	Richard Blumenthal	M.B001277.name
+Senate.L.10.fig	Senate	list: figure (beside its bar)	23	yes	$107,000	M.B001277.fig
+Senate.R.count	Senate	block head with its count	24	yes	All 13 sponsors, by bill number: 12 with a gift, 1 with $0	D2.Senate.sponsors; D2.Senate.with; D2.Senate.none
+Senate.R.1.name	Senate	tile line 1: name	23	yes	John Cornyn	M.C001056.name
+Senate.R.1.party	Senate	tile line 1: party and state	23	yes	R-TX	M.C001056.party; M.C001056.state
+Senate.R.1.fig	Senate	tile line 2: figure (or $0)	24	yes	$7,000	M.C001056.fig
+Senate.R.1.bill	Senate	tile line 2: the bill numbers, or their count	23	yes	S. 1071	B.S1071.num
+Senate.R.2.name	Senate	tile line 1: name	23	yes	Tom Cotton	M.C001095.name
+Senate.R.2.party	Senate	tile line 1: party and state	23	yes	R-AR	M.C001095.party; M.C001095.state
+Senate.R.2.fig	Senate	tile line 2: figure (or $0)	24	yes	$106,000	M.C001095.fig
+Senate.R.2.bill	Senate	tile line 2: the bill numbers, or their count	23	yes	3 bills	N.C001095.bills
+Senate.R.3.name	Senate	tile line 1: name	23	yes	Marsha Blackburn	M.B001243.name
+Senate.R.3.party	Senate	tile line 1: party and state	23	yes	R-TN	M.B001243.party; M.B001243.state
+Senate.R.3.fig	Senate	tile line 2: figure (or $0)	24	yes	$0	M.B001243.fig
+Senate.R.3.bill	Senate	tile line 2: the bill numbers, or their count	23	yes	S. 1748	B.S1748.num
+Senate.R.4.name	Senate	tile line 1: name	23	yes	Roger F. Wicker	M.W000437.name
+Senate.R.4.party	Senate	tile line 1: party and state	23	yes	R-MS	M.W000437.party; M.W000437.state
+Senate.R.4.fig	Senate	tile line 2: figure (or $0)	24	yes	$112,000	M.W000437.fig
+Senate.R.4.bill	Senate	tile line 2: the bill numbers, or their count	23	yes	S. 2296 · S. 4784	B.S2296.num; B.S4784.num
+Senate.R.5.name	Senate	tile line 1: name	23	yes	Josh Hawley	M.H001089.name
+Senate.R.5.party	Senate	tile line 1: party and state	23	yes	R-MO	M.H001089.party; M.H001089.state
+Senate.R.5.fig	Senate	tile line 2: figure (or $0)	24	yes	$7,000	M.H001089.fig
+Senate.R.5.bill	Senate	tile line 2: the bill numbers, or their count	23	yes	S. 3062 · S. 3108	B.S3062.num; B.S3108.num
+Senate.R.6.name	Senate	tile line 1: name	23	yes	Jim Banks	M.B001299.name
+Senate.R.6.party	Senate	tile line 1: party and state	23	yes	R-IN	M.B001299.party; M.B001299.state
+Senate.R.6.fig	Senate	tile line 2: figure (or $0)	24	yes	$67,000	M.B001299.fig
+Senate.R.6.bill	Senate	tile line 2: the bill numbers, or their count	23	yes	S. 3150 · S. 4456	B.S3150.num; B.S4456.num
+Senate.R.7.name	Senate	tile line 1: name	23	yes	Mark R. Warner	M.W000805.name
+Senate.R.7.party	Senate	tile line 1: party and state	23	yes	D-VA	M.W000805.party; M.W000805.state
+Senate.R.7.fig	Senate	tile line 2: figure (or $0)	24	yes	$133,000	M.W000805.fig
+Senate.R.7.bill	Senate	tile line 2: the bill numbers, or their count	23	yes	5 bills	N.W000805.bills
+Senate.R.8.name	Senate	tile line 1: name	23	yes	Pete Ricketts	M.R000618.name
+Senate.R.8.party	Senate	tile line 1: party and state	23	yes	R-NE	M.R000618.party; M.R000618.state
+Senate.R.8.fig	Senate	tile line 2: figure (or $0)	24	yes	$234,500	M.R000618.fig
+Senate.R.8.bill	Senate	tile line 2: the bill numbers, or their count	23	yes	S. 4281	B.S4281.num
+Senate.R.9.name	Senate	tile line 1: name	23	yes	Kirsten E. Gillibrand	M.G000555.name
+Senate.R.9.party	Senate	tile line 1: party and state	23	yes	D-NY	M.G000555.party; M.G000555.state
+Senate.R.9.fig	Senate	tile line 2: figure (or $0)	24	yes	$55,000	M.G000555.fig
+Senate.R.9.bill	Senate	tile line 2: the bill numbers, or their count	23	yes	S. 4656	B.S4656.num
+Senate.R.10.name	Senate	tile line 1: name	23	yes	Christopher A. Coons	M.C001088.name
+Senate.R.10.party	Senate	tile line 1: party and state	23	yes	D-DE	M.C001088.party; M.C001088.state
+Senate.R.10.fig	Senate	tile line 2: figure (or $0)	24	yes	$33,000	M.C001088.fig
+Senate.R.10.bill	Senate	tile line 2: the bill numbers, or their count	23	yes	S. 4707	B.S4707.num
+Senate.R.11.name	Senate	tile line 1: name	23	yes	Jon Husted	M.H001104.name
+Senate.R.11.party	Senate	tile line 1: party and state	23	yes	R-OH	M.H001104.party; M.H001104.state
+Senate.R.11.fig	Senate	tile line 2: figure (or $0)	24	yes	$108,500	M.H001104.fig
+Senate.R.11.bill	Senate	tile line 2: the bill numbers, or their count	23	yes	S. 5028	B.S5028.num
+Senate.R.12.name	Senate	tile line 1: name	23	yes	Adam B. Schiff	M.S001150.name
+Senate.R.12.party	Senate	tile line 1: party and state	23	yes	D-CA	M.S001150.party; M.S001150.state
+Senate.R.12.fig	Senate	tile line 2: figure (or $0)	24	yes	$99,500	M.S001150.fig
+Senate.R.12.bill	Senate	tile line 2: the bill numbers, or their count	23	yes	S. 5105	B.S5105.num
+Senate.R.13.name	Senate	tile line 1: name	23	yes	Bill Hagerty	M.H000601.name
+Senate.R.13.party	Senate	tile line 1: party and state	23	yes	R-TN	M.H000601.party; M.H000601.state
+Senate.R.13.fig	Senate	tile line 2: figure (or $0)	24	yes	$7,000	M.H000601.fig
+Senate.R.13.bill	Senate	tile line 2: the bill numbers, or their count	23	yes	S. 5252	B.S5252.num
+C.big	control	control count (sub-head size)	28	yes	Sponsors of all 290 bills with AI in the title: 79 of the 145 in the study received such a gift	C.bills; C.with; C.in_study
+C.House	control	control count by chamber	24	yes	House: 46 of 101	C.House.in_study_with; C.House.in_study
+C.Senate	control	control count by chamber	24	yes	Senate: 33 of 44	C.Senate.in_study_with; C.Senate.in_study
+C.deleg	control	control note	23	yes	Not in the study: the Delegate from Guam and the Resident Commissioner of Puerto Rico.	C.not_in_study
+F.c1	foot	caution	23	yes	A record of gifts shows who gave and who received, not why.	
+F.c2	foot	caution	23	yes	Naming a bill in a lobbying report is not a position on it.	
+F.roster	foot	foot	23	yes	Members: the chambers' own lists of Dec. 7, 2026. Gifts: the study's main count.	
+F.notice	foot	foot	23	yes	Made by scripts and AI models; not checked by a person.	
+F.sources	foot	foot	23	yes	Sources: lda.gov · govinfo.gov, bills to Dec. 4, 2026 · github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts	

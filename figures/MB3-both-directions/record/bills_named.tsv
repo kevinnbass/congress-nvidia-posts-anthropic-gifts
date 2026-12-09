@@ -1,0 +1,35 @@
+bill	title	chamber	sponsor_name	ai_titled	quarters_named	reports	sponsor_bioguide
+H.R. 1	An act to provide for reconciliation pursuant to title II of H. Con. Res. 14.	House	Rep. Arrington, Jodey C. [R-TX-19]	no	2025 Q2	Anthropic's own (in-house)	A000375
+H.R. 3447	Chip Security Act	House	Rep. Huizenga, Bill [R-MI-4]	no	2026 Q2, 2026 Q3	AQUIA GROUP INC.; FIERCE GOVERNMENT RELATIONS	H001058
+H.R. 4776	SPEED Act	House	Rep. Westerman, Bruce [R-AR-4]	no	2025 Q4	Anthropic's own (in-house)	W000821
+H.R. 5360	AWARE Act	House	Rep. Houchin, Erin [R-IN-9]	yes	2026 Q3	Anthropic's own (in-house)	H001093
+H.R. 5885	GAIN AI Act of 2025	House	Rep. Moolenaar, John R. [R-MI-2]	yes	2025 Q4	Anthropic's own (in-house)	M001194
+H.R. 6875	AI OVERWATCH Act	House	Rep. Mast, Brian J. [R-FL-21]	yes	2026 Q1, 2026 Q2, 2026 Q3	AQUIA GROUP INC.; FIERCE GOVERNMENT RELATIONS; Anthropic's own (in-house)	M001199
+H.R. 7688	DPA Modernization Act of 2026	House	Rep. Davidson, Warren [R-OH-8]	no	2026 Q3	Anthropic's own (in-house)	D000626
+H.R. 7757	KIDS Act	House	Rep. Guthrie, Brett [R-KY-2]	no	2026 Q1, 2026 Q2	Anthropic's own (in-house)	G000558
+H.R. 8170	MATCH Act	House	Rep. Baumgartner, Michael [R-WA-5]	no	2026 Q2, 2026 Q3	AQUIA GROUP INC.; FIERCE GOVERNMENT RELATIONS; Anthropic's own (in-house)	B001322
+H.R. 8800	National Defense Authorization Act for Fiscal Year 2027	House	Rep. Rogers, Mike D. [R-AL-3]	no	2026 Q3	FIERCE GOVERNMENT RELATIONS; NAVIGATORS GLOBAL LLC (FORMERLY DC NAVIGATORS, LLC); Anthropic's own (in-house)	R000575
+H.R. 9340	Ratepayer Protection Act	House	Rep. Evans, Gabe [R-CO-8]	no	2026 Q3	Anthropic's own (in-house)	E000300
+H.R. 9925	FRONTIER Act	House	Rep. Obernolte, Jay [R-CA-23]	yes	2026 Q3	Anthropic's own (in-house)	O000019
+S. 1071	National Defense Authorization Act for Fiscal Year 2026	Senate	Sen. Cornyn, John [R-TX]	no	2025 Q4	FIERCE GOVERNMENT RELATIONS	C001056
+S. 1705	A bill to require the Secretary of Commerce to issue standards with respect to chip security mechanisms for integrated circuit products, and for other purposes.	Senate	Sen. Cotton, Tom [R-AR]	no	2026 Q2, 2026 Q3	AQUIA GROUP INC.; FIERCE GOVERNMENT RELATIONS; Anthropic's own (in-house)	C001095
+S. 1748	Kids Online Safety Act	Senate	Sen. Blackburn, Marsha [R-TN]	no	2026 Q3	Anthropic's own (in-house)	B001243
+S. 2296	National Defense Authorization Act for Fiscal Year 2026	Senate	Sen. Wicker, Roger F. [R-MS]	no	2025 Q3	Anthropic's own (in-house)	W000437
+S. 3062	GUARD Act	Senate	Sen. Hawley, Josh [R-MO]	yes	2026 Q2, 2026 Q3	Anthropic's own (in-house)	H001089
+S. 3108	AI-Related Job Impacts Clarity Act	Senate	Sen. Hawley, Josh [R-MO]	yes	2026 Q2	Anthropic's own (in-house)	H001089
+S. 3150	GAIN AI Act of 2025	Senate	Sen. Banks, Jim [R-IN]	yes	2025 Q4	FIERCE GOVERNMENT RELATIONS	B001299
+S. 3741	Biosecurity Modernization and Innovation Act of 2026	Senate	Sen. Cotton, Tom [R-AR]	no	2026 Q3	Anthropic's own (in-house)	C001095
+S. 4046	Economy of the Future Commission Act of 2026	Senate	Sen. Warner, Mark R. [D-VA]	no	2026 Q1, 2026 Q2	Anthropic's own (in-house)	W000805
+S. 4281	Multilateral Alignment of Technology Controls on Hardware (MATCH) Act	Senate	Sen. Ricketts, Pete [R-NE]	no	2026 Q2, 2026 Q3	AQUIA GROUP INC.; FIERCE GOVERNMENT RELATIONS; Anthropic's own (in-house)	R000618
+S. 4456	AI OVERWATCH Act	Senate	Sen. Banks, Jim [R-IN]	yes	2026 Q2, 2026 Q3	FIERCE GOVERNMENT RELATIONS	B001299
+S. 4476	Workforce Transparency Act of 2026	Senate	Sen. Warner, Mark R. [D-VA]	yes	2026 Q2	Anthropic's own (in-house)	W000805
+S. 4615	Intelligence Authorization Act for Fiscal Year 2027	Senate	Sen. Cotton, Tom [R-AR]	no	2026 Q2	Anthropic's own (in-house)	C001095
+S. 4656	Secure and Accountable Military AI Act of 2026	Senate	Sen. Gillibrand, Kirsten E. [D-NY]	yes	2026 Q2	Anthropic's own (in-house)	G000555
+S. 4707	Responsible Artificial Intelligence Defense Act of 2026	Senate	Sen. Coons, Christopher A. [D-DE]	yes	2026 Q2	Anthropic's own (in-house)	C001088
+S. 4728	Combat Emerging Threats to Critical Infrastructure Act of 2026	Senate	Sen. Warner, Mark R. [D-VA]	no	2026 Q2	Anthropic's own (in-house)	W000805
+S. 4784	National Defense Authorization Act for Fiscal Year 2027	Senate	Sen. Wicker, Roger F. [R-MS]	no	2026 Q3	NAVIGATORS GLOBAL LLC (FORMERLY DC NAVIGATORS, LLC); Anthropic's own (in-house)	W000437
+S. 5028	Ratepayer Protection Act	Senate	Sen. Husted, Jon [R-OH]	no	2026 Q3	Anthropic's own (in-house)	H001104
+S. 5051	AI AGENT Act of 2026	Senate	Sen. Warner, Mark R. [D-VA]	yes	2026 Q3	Anthropic's own (in-house)	W000805
+S. 5061	Secure A.I. Development Act of 2026	Senate	Sen. Warner, Mark R. [D-VA]	yes	2026 Q3	Anthropic's own (in-house)	W000805
+S. 5105	Collaboration on Adversarial Threats and Security Risks Act	Senate	Sen. Schiff, Adam B. [D-CA]	yes	2026 Q3	Anthropic's own (in-house)	S001150
+S. 5252	BLADE Act	Senate	Sen. Hagerty, Bill [R-TN]	yes	2026 Q3	Anthropic's own (in-house)	H000601

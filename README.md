@@ -205,6 +205,7 @@ Each folder under `figures/` holds one figure as built, the table of every strin
 | House Energy and Commerce's members received 2.24 times the House average from Anthropic's employees. | [figures/MB6-committee-concentration/](figures/MB6-committee-concentration/) |
 | Six bars by part: the same-day count on every gift (1.89 times the average shuffle), on each kind of receiving committee (1.81, 2.55, 1.98) and without some lines (1.99, 1.84), each part against its own 1,000 shuffles. | [figures/SD5-same-day-bars-by-part/](figures/SD5-same-day-bars-by-part/) |
 | Anthropic's own lobbying reports name four bills referred to House Energy and Commerce. The House passed two; none is law. | [figures/MB2-energy-and-commerce-bills-path/](figures/MB2-energy-and-commerce-bills-path/) |
+| Of the 10 largest recipients of gifts from Anthropic's employees in each chamber, 3 in the House and 4 in the Senate sponsor one of the 34 bills that lobbying reports filed for Anthropic name by number; of those bills' sponsors, 5 of 12 in the House and 1 of 13 in the Senate received no such gift. | [figures/MB3-both-directions/](figures/MB3-both-directions/) |
 
 ## Reproduce
 

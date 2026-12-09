@@ -1,0 +1,25 @@
+n	text	sentence	rests_on
+1	picture	Of the ten members of each chamber who received the most from Anthropic's employees, 3 in the House and 4 in the Senate sponsor a bill that reports filed for Anthropic name.	L.ten; D1.House.sponsor; D1.Senate.sponsor
+2	picture	Of those bills' sponsors, 5 of 12 in the House and 1 of 13 in the Senate received no such gift.	D2.House.none; D2.House.sponsors; D2.Senate.none; D2.Senate.sponsors
+3	picture	7 of the 12 House sponsors received such a gift; 12 of the 13 Senate sponsors did.	D2.House.with; D2.House.sponsors; D2.Senate.with; D2.Senate.sponsors
+4	picture	149 of 431 House members received any such gift (34.6%).	CH.House.with; CH.House.members; CH.House.pct
+5	picture	63 of 100 senators received any such gift (63.0%).	CH.Senate.with; CH.Senate.members; CH.Senate.pct
+6	picture	Of the sponsors of the 290 bills of this Congress with AI in the title, 79 of the 145 in the study received such a gift.	C.with; C.in_study; C.bills
+7	picture	House: 46 of 101. Senate: 33 of 44.	C.House.in_study_with; C.House.in_study; C.Senate.in_study_with; C.Senate.in_study
+8	picture	Other clients' reports name bills on the list too: 25 name the FRONTIER Act, more than 75 the KIDS Act.	CL.frontier; CL.kids
+9	picture	Brett Guthrie received $147,413 from people who list Anthropic as their employer, first among House members.	M.G000558.name; M.G000558.fig; M.G000558.place
+10	picture	Jay Obernolte received $102,257, second among House members.	M.O000019.name; M.O000019.fig; M.O000019.place
+11	picture	The reports name 34 bills by number, first quarter of 2025 to third quarter of 2026.	L.n; L.period
+12	LIMITS.md	26 clients in all, Anthropic's among them, as ME3's picture counts them	CL.frontier_all
+13	LIMITS.md	(290 in the 119th Congress: 278 bills, 12 resolutions; the picture says "bills" for all	C.bills; C.bills_proper; C.resolutions
+14	LIMITS.md	House 46 of 101, Senate 33 of 44	C.House.in_study_with; C.House.in_study; C.Senate.in_study_with; C.Senate.in_study
+15	LIMITS.md	64 of 127 (House 41 of 94, Senate 23 of 33)	C.others_in_study_with; C.others_in_study; C.House.others_in_study_with; C.House.others_in_study; C.Senate.others_in_study_with; C.Senate.others_in_study
+16	LIMITS.md	Michael Baumgartner, $1,500 from Anthropic's PAC; Gabe Evans, $2,000 from three lobbyists registered for Anthropic (three gifts in the study's lobbyist table	M.B001322.name; M.B001322.pac; M.E000300.name; M.E000300.lobbyist; M.E000300.lobbyist_gifts
+17	LIMITS.md	93 other client ids; 87 other client names as filed; 81 other clients by the fold	CL.kids_ids; CL.kids_printed; CL.kids_fold
+18	LIMITS.md	15 of the 34 have AI in the title	C.named_ai; L.n
+19	LIMITS.md	77 if they are one organisation	CL.kids_mcgraw
+20	LIMITS.md	Jim Banks's $67,000 is the study's main count	M.B001299.name; M.B001299.fig
+21	LIMITS.md	Two such reports were later amended and the employer changed	M.B001299.amended_reports
+22	LIMITS.md	the MS5 entry give $10,500.00	M.B001299.replay
+23	LIMITS.md	78 other clients by reading, where three pairs are one organisation each	CL.kids; CL.kids_pairs
+24	LIMITS.md	The FRONTIER Act's 25 other clients are 25 by both steps	CL.frontier

@@ -1,0 +1,35 @@
+bill	client_ids_whose_reports_name_it	of_them_client_ids_of_reports_filed_for_anthropic	other_client_ids	quarters	how_named	from
+H.R. 1	not counted					the census gives search totals for this bill, not a count of clients read report by report
+H.R. 3447	46	2	44	second quarter of 2025 to third quarter of 2026	by number or title	the census of reports by bill (sources.tsv, LDA-C)
+H.R. 4776	not counted					the census gives search totals for this bill, not a count of clients read report by report
+H.R. 5360	12	1	11	third quarter of 2025 to third quarter of 2026	by number or title	the census of reports by bill (sources.tsv, LDA-C)
+H.R. 5885	22	1	21	fourth quarter of 2025 to third quarter of 2026	by number or title	the census of reports by bill (sources.tsv, LDA-C)
+H.R. 6875	36	3	33	fourth quarter of 2025 to third quarter of 2026	by number or title	the census of reports by bill (sources.tsv, LDA-C)
+H.R. 7688	not counted					the census gives search totals for this bill, not a count of clients read report by report
+H.R. 7757	94	1	93	first quarter of 2026 to third quarter of 2026	by number or title	the census of reports by bill (sources.tsv, LDA-C)
+H.R. 8170	42	3	39	second quarter of 2026 to third quarter of 2026	by number or title	the census of reports by bill (sources.tsv, LDA-C)
+H.R. 8800	not counted					the census gives search totals for this bill, not a count of clients read report by report
+H.R. 9340	92	1	91	second quarter of 2026 to third quarter of 2026	by number or title	the census of reports by bill (sources.tsv, LDA-C)
+H.R. 9925	26	1	25	third quarter of 2026	by number or title	the census of reports by bill (sources.tsv, LDA-C); the same count as figures/ME3-frontier-act-who-named-it
+S. 1071	not counted					the census gives search totals for this bill, not a count of clients read report by report
+S. 1705	46	3	43	second quarter of 2025 to third quarter of 2026	by number or title	the census of reports by bill (sources.tsv, LDA-C)
+S. 1748	not counted					the census gives search totals for this bill, not a count of clients read report by report
+S. 2296	not counted					the census gives search totals for this bill, not a count of clients read report by report
+S. 3062	not counted					the census gives search totals for this bill, not a count of clients read report by report
+S. 3108	not counted					the census gives search totals for this bill, not a count of clients read report by report
+S. 3150	18	1	17	fourth quarter of 2025 to third quarter of 2026	by number or title	the census of reports by bill (sources.tsv, LDA-C)
+S. 3741	not counted					the census gives search totals for this bill, not a count of clients read report by report
+S. 4046	not counted					the census gives search totals for this bill, not a count of clients read report by report
+S. 4281	22	3	19	second quarter of 2026 to third quarter of 2026	by number or title	the census of reports by bill (sources.tsv, LDA-C)
+S. 4456	13	1	12	second quarter of 2026 to third quarter of 2026	by number or title	the census of reports by bill (sources.tsv, LDA-C)
+S. 4476	not counted					the census gives search totals for this bill, not a count of clients read report by report
+S. 4615	not counted					the census gives search totals for this bill, not a count of clients read report by report
+S. 4656	not counted					the census gives search totals for this bill, not a count of clients read report by report
+S. 4707	not counted					the census gives search totals for this bill, not a count of clients read report by report
+S. 4728	not counted					the census gives search totals for this bill, not a count of clients read report by report
+S. 4784	not counted					the census gives search totals for this bill, not a count of clients read report by report
+S. 5028	not counted					the census gives search totals for this bill, not a count of clients read report by report
+S. 5051	not counted					the census gives search totals for this bill, not a count of clients read report by report
+S. 5061	not counted					the census gives search totals for this bill, not a count of clients read report by report
+S. 5105	not counted					the census gives search totals for this bill, not a count of clients read report by report
+S. 5252	5	1	4	third quarter of 2026	by number or title	the census of reports by bill (sources.tsv, LDA-C)

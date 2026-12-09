@@ -1,0 +1,274 @@
+id	kind	value	printed	what	source
+L.n	number	34	34	bills on the list	record/bills_named.tsv (rows)
+L.period	text	first quarter of 2025 to third quarter of 2026	first quarter of 2025 to third quarter of 2026	the quarters searched	record/bills_named.tsv (the list rule)
+CH.House.with	number	149	149	House members with any such gift, lists of Dec. 7, 2026	record/chambers.tsv
+CH.House.members	number	431	431	House members with a figure, lists of Dec. 7, 2026	record/chambers.tsv
+CH.House.pct	text	34.6%	34.6%	House share, recomputed	record/chambers.tsv
+D1.House.sponsor	number	3	3	House: of the ten largest figures, members who sponsor a bill on the list	record/directions.tsv
+D2.House.sponsors	number	12	12	House: sponsors of a bill on the list	record/directions.tsv
+D2.House.with	number	7	7	House: of them, with a gift	record/directions.tsv
+D2.House.none	number	5	5	House: of them, with none	record/directions.tsv
+C.House.with	number	46	46	House: sponsors of AI-titled bills with a gift	record/control_counts.tsv
+C.House.sponsors	number	103	103	House: sponsors of AI-titled bills	record/control_counts.tsv
+CH.Senate.with	number	63	63	Senate members with any such gift, lists of Dec. 7, 2026	record/chambers.tsv
+CH.Senate.members	number	100	100	Senate members with a figure, lists of Dec. 7, 2026	record/chambers.tsv
+CH.Senate.pct	text	63.0%	63.0%	Senate share, recomputed	record/chambers.tsv
+D1.Senate.sponsor	number	4	4	Senate: of the ten largest figures, members who sponsor a bill on the list	record/directions.tsv
+D2.Senate.sponsors	number	13	13	Senate: sponsors of a bill on the list	record/directions.tsv
+D2.Senate.with	number	12	12	Senate: of them, with a gift	record/directions.tsv
+D2.Senate.none	number	1	1	Senate: of them, with none	record/directions.tsv
+C.Senate.with	number	33	33	Senate: sponsors of AI-titled bills with a gift	record/control_counts.tsv
+C.Senate.sponsors	number	44	44	Senate: sponsors of AI-titled bills	record/control_counts.tsv
+L.ten	number	10	ten	members drawn in each chamber for direction 1	the rule in LIMITS.md
+C.bills	number	290	290	AI-titled bills of this Congress	record/control_counts.tsv
+C.sponsors	number	147	147	their sponsors	record/control_counts.tsv
+C.with	number	79	79	of them, with a gift	record/control_counts.tsv
+C.not_in_study	number	2	2	House sponsors of AI-titled bills with no row in the study (a Delegate and the Resident Commissioner)	record/control_counts.tsv
+M.G000558.name	text	Brett Guthrie	Brett Guthrie	name as the study prints it	data/members/members.tsv
+M.G000558.party	text	R	R	party letter	data/members/members.tsv
+M.G000558.state	text	KY	KY	state	data/members/members.tsv
+M.G000558.fig	number	147413.22	$147,413	main count, anthropic_employee_all	data/money/member_totals.tsv
+M.G000558.place	number	1	1	place among the House's members by the main count (competition rank)	record/directions.tsv
+B.HR7757.num	text	H.R. 7757	H.R. 7757	bill number	record/bills_named.tsv
+M.O000019.name	text	Jay Obernolte	Jay Obernolte	name as the study prints it	data/members/members.tsv
+M.O000019.party	text	R	R	party letter	data/members/members.tsv
+M.O000019.state	text	CA	CA	state	data/members/members.tsv
+M.O000019.fig	number	102257.18	$102,257	main count, anthropic_employee_all	data/money/member_totals.tsv
+M.O000019.place	number	2	2	place among the House's members by the main count (competition rank)	record/directions.tsv
+B.HR9925.num	text	H.R. 9925	H.R. 9925	bill number	record/bills_named.tsv
+M.L000582.name	text	Ted Lieu	Ted Lieu	name as the study prints it	data/members/members.tsv
+M.L000582.party	text	D	D	party letter	data/members/members.tsv
+M.L000582.state	text	CA	CA	state	data/members/members.tsv
+M.L000582.fig	number	84000.00	$84,000	main count, anthropic_employee_all	data/money/member_totals.tsv
+M.L000582.place	number	3	3	place among the House's members by the main count (competition rank)	record/directions.tsv
+M.P000614.name	text	Chris Pappas	Chris Pappas	name as the study prints it	data/members/members.tsv
+M.P000614.party	text	D	D	party letter	data/members/members.tsv
+M.P000614.state	text	NH	NH	state	data/members/members.tsv
+M.P000614.fig	number	70650.00	$70,650	main count, anthropic_employee_all	data/money/member_totals.tsv
+M.P000614.place	number	4	4	place among the House's members by the main count (competition rank)	record/directions.tsv
+M.P000034.name	text	Frank Pallone, Jr.	Frank Pallone, Jr.	name as the study prints it	data/members/members.tsv
+M.P000034.party	text	D	D	party letter	data/members/members.tsv
+M.P000034.state	text	NJ	NJ	state	data/members/members.tsv
+M.P000034.fig	number	68300.00	$68,300	main count, anthropic_employee_all	data/money/member_totals.tsv
+M.P000034.place	number	5	5	place among the House's members by the main count (competition rank)	record/directions.tsv
+M.S000510.name	text	Adam Smith	Adam Smith	name as the study prints it	data/members/members.tsv
+M.S000510.party	text	D	D	party letter	data/members/members.tsv
+M.S000510.state	text	WA	WA	state	data/members/members.tsv
+M.S000510.fig	number	65000.00	$65,000	main count, anthropic_employee_all	data/money/member_totals.tsv
+M.S000510.place	number	6	6	place among the House's members by the main count (competition rank)	record/directions.tsv
+M.M001163.name	text	Doris O. Matsui	Doris O. Matsui	name as the study prints it	data/members/members.tsv
+M.M001163.party	text	D	D	party letter	data/members/members.tsv
+M.M001163.state	text	CA	CA	state	data/members/members.tsv
+M.M001163.fig	number	62000.00	$62,000	main count, anthropic_employee_all	data/money/member_totals.tsv
+M.M001163.place	number	7	7	place among the House's members by the main count (competition rank)	record/directions.tsv
+M.M001224.name	text	Nathaniel Moran	Nathaniel Moran	name as the study prints it	data/members/members.tsv
+M.M001224.party	text	R	R	party letter	data/members/members.tsv
+M.M001224.state	text	TX	TX	state	data/members/members.tsv
+M.M001224.fig	number	60500.00	$60,500	main count, anthropic_employee_all	data/money/member_totals.tsv
+M.M001224.place	number	8	8	place among the House's members by the main count (competition rank)	record/directions.tsv
+M.L000599.name	text	Michael Lawler	Michael Lawler	name as the study prints it	data/members/members.tsv
+M.L000599.party	text	R	R	party letter	data/members/members.tsv
+M.L000599.state	text	NY	NY	state	data/members/members.tsv
+M.L000599.fig	number	60357.14	$60,357	main count, anthropic_employee_all	data/money/member_totals.tsv
+M.L000599.place	number	9	9	place among the House's members by the main count (competition rank)	record/directions.tsv
+M.M001199.name	text	Brian J. Mast	Brian J. Mast	name as the study prints it	data/members/members.tsv
+M.M001199.party	text	R	R	party letter	data/members/members.tsv
+M.M001199.state	text	FL	FL	state	data/members/members.tsv
+M.M001199.fig	number	57000.00	$57,000	main count, anthropic_employee_all	data/money/member_totals.tsv
+M.M001199.place	number	10	10	place among the House's members by the main count (competition rank)	record/directions.tsv
+B.HR6875.num	text	H.R. 6875	H.R. 6875	bill number	record/bills_named.tsv
+M.A000375.name	text	Jodey C. Arrington	Jodey C. Arrington	name as the study prints it	data/members/members.tsv
+M.A000375.party	text	R	R	party letter	data/members/members.tsv
+M.A000375.state	text	TX	TX	state	data/members/members.tsv
+M.A000375.fig	number	0.00	$0	main count, anthropic_employee_all	data/money/member_totals.tsv
+B.HR1.num	text	H.R. 1	H.R. 1	bill number	record/bills_named.tsv
+M.H001058.name	text	Bill Huizenga	Bill Huizenga	name as the study prints it	data/members/members.tsv
+M.H001058.party	text	R	R	party letter	data/members/members.tsv
+M.H001058.state	text	MI	MI	state	data/members/members.tsv
+M.H001058.fig	number	30000.00	$30,000	main count, anthropic_employee_all	data/money/member_totals.tsv
+M.H001058.place	number	55	55	place among the House's members by the main count (competition rank)	record/directions.tsv
+B.HR3447.num	text	H.R. 3447	H.R. 3447	bill number	record/bills_named.tsv
+M.W000821.name	text	Bruce Westerman	Bruce Westerman	name as the study prints it	data/members/members.tsv
+M.W000821.party	text	R	R	party letter	data/members/members.tsv
+M.W000821.state	text	AR	AR	state	data/members/members.tsv
+M.W000821.fig	number	0.00	$0	main count, anthropic_employee_all	data/money/member_totals.tsv
+B.HR4776.num	text	H.R. 4776	H.R. 4776	bill number	record/bills_named.tsv
+M.H001093.name	text	Erin Houchin	Erin Houchin	name as the study prints it	data/members/members.tsv
+M.H001093.party	text	R	R	party letter	data/members/members.tsv
+M.H001093.state	text	IN	IN	state	data/members/members.tsv
+M.H001093.fig	number	18400.00	$18,400	main count, anthropic_employee_all	data/money/member_totals.tsv
+M.H001093.place	number	78	78	place among the House's members by the main count (competition rank)	record/directions.tsv
+B.HR5360.num	text	H.R. 5360	H.R. 5360	bill number	record/bills_named.tsv
+M.M001194.name	text	John R. Moolenaar	John R. Moolenaar	name as the study prints it	data/members/members.tsv
+M.M001194.party	text	R	R	party letter	data/members/members.tsv
+M.M001194.state	text	MI	MI	state	data/members/members.tsv
+M.M001194.fig	number	31750.00	$31,750	main count, anthropic_employee_all	data/money/member_totals.tsv
+M.M001194.place	number	50	50	place among the House's members by the main count (competition rank)	record/directions.tsv
+B.HR5885.num	text	H.R. 5885	H.R. 5885	bill number	record/bills_named.tsv
+M.D000626.name	text	Warren Davidson	Warren Davidson	name as the study prints it	data/members/members.tsv
+M.D000626.party	text	R	R	party letter	data/members/members.tsv
+M.D000626.state	text	OH	OH	state	data/members/members.tsv
+M.D000626.fig	number	0.00	$0	main count, anthropic_employee_all	data/money/member_totals.tsv
+B.HR7688.num	text	H.R. 7688	H.R. 7688	bill number	record/bills_named.tsv
+M.B001322.name	text	Michael Baumgartner	Michael Baumgartner	name as the study prints it	data/members/members.tsv
+M.B001322.party	text	R	R	party letter	data/members/members.tsv
+M.B001322.state	text	WA	WA	state	data/members/members.tsv
+M.B001322.fig	number	0.00	$0	main count, anthropic_employee_all	data/money/member_totals.tsv
+B.HR8170.num	text	H.R. 8170	H.R. 8170	bill number	record/bills_named.tsv
+M.R000575.name	text	Mike Rogers	Mike Rogers	name as the study prints it	data/members/members.tsv
+M.R000575.party	text	R	R	party letter	data/members/members.tsv
+M.R000575.state	text	AL	AL	state	data/members/members.tsv
+M.R000575.fig	number	45000.00	$45,000	main count, anthropic_employee_all	data/money/member_totals.tsv
+M.R000575.place	number	23	23	place among the House's members by the main count (competition rank)	record/directions.tsv
+B.HR8800.num	text	H.R. 8800	H.R. 8800	bill number	record/bills_named.tsv
+M.E000300.name	text	Gabe Evans	Gabe Evans	name as the study prints it	data/members/members.tsv
+M.E000300.party	text	R	R	party letter	data/members/members.tsv
+M.E000300.state	text	CO	CO	state	data/members/members.tsv
+M.E000300.fig	number	0.00	$0	main count, anthropic_employee_all	data/money/member_totals.tsv
+B.HR9340.num	text	H.R. 9340	H.R. 9340	bill number	record/bills_named.tsv
+M.R000618.name	text	Pete Ricketts	Pete Ricketts	name as the study prints it	data/members/members.tsv
+M.R000618.party	text	R	R	party letter	data/members/members.tsv
+M.R000618.state	text	NE	NE	state	data/members/members.tsv
+M.R000618.fig	number	234500.00	$234,500	main count, anthropic_employee_all	data/money/member_totals.tsv
+M.R000618.place	number	1	1	place among the Senate's members by the main count (competition rank)	record/directions.tsv
+B.S4281.num	text	S. 4281	S. 4281	bill number	record/bills_named.tsv
+M.O000174.name	text	Jon Ossoff	Jon Ossoff	name as the study prints it	data/members/members.tsv
+M.O000174.party	text	D	D	party letter	data/members/members.tsv
+M.O000174.state	text	GA	GA	state	data/members/members.tsv
+M.O000174.fig	number	218639.00	$218,639	main count, anthropic_employee_all	data/money/member_totals.tsv
+M.O000174.place	number	2	2	place among the Senate's members by the main count (competition rank)	record/directions.tsv
+M.R000605.name	text	Mike Rounds	Mike Rounds	name as the study prints it	data/members/members.tsv
+M.R000605.party	text	R	R	party letter	data/members/members.tsv
+M.R000605.state	text	SD	SD	state	data/members/members.tsv
+M.R000605.fig	number	161600.00	$161,600	main count, anthropic_employee_all	data/money/member_totals.tsv
+M.R000605.place	number	3	3	place among the Senate's members by the main count (competition rank)	record/directions.tsv
+M.W000805.name	text	Mark R. Warner	Mark R. Warner	name as the study prints it	data/members/members.tsv
+M.W000805.party	text	D	D	party letter	data/members/members.tsv
+M.W000805.state	text	VA	VA	state	data/members/members.tsv
+M.W000805.fig	number	133000.00	$133,000	main count, anthropic_employee_all	data/money/member_totals.tsv
+M.W000805.place	number	4	4	place among the Senate's members by the main count (competition rank)	record/directions.tsv
+B.S4046.num	text	S. 4046	S. 4046	bill number	record/bills_named.tsv
+B.S4476.num	text	S. 4476	S. 4476	bill number	record/bills_named.tsv
+B.S4728.num	text	S. 4728	S. 4728	bill number	record/bills_named.tsv
+B.S5051.num	text	S. 5051	S. 5051	bill number	record/bills_named.tsv
+B.S5061.num	text	S. 5061	S. 5061	bill number	record/bills_named.tsv
+M.S001198.name	text	Dan Sullivan	Dan Sullivan	name as the study prints it	data/members/members.tsv
+M.S001198.party	text	R	R	party letter	data/members/members.tsv
+M.S001198.state	text	AK	AK	state	data/members/members.tsv
+M.S001198.fig	number	127000.00	$127,000	main count, anthropic_employee_all	data/money/member_totals.tsv
+M.S001198.place	number	5	5	place among the Senate's members by the main count (competition rank)	record/directions.tsv
+M.M001244.name	text	Ashley Moody	Ashley Moody	name as the study prints it	data/members/members.tsv
+M.M001244.party	text	R	R	party letter	data/members/members.tsv
+M.M001244.state	text	FL	FL	state	data/members/members.tsv
+M.M001244.fig	number	125000.00	$125,000	main count, anthropic_employee_all	data/money/member_totals.tsv
+M.M001244.place	number	6	6	place among the Senate's members by the main count (competition rank)	record/directions.tsv
+M.W000437.name	text	Roger F. Wicker	Roger F. Wicker	name as the study prints it	data/members/members.tsv
+M.W000437.party	text	R	R	party letter	data/members/members.tsv
+M.W000437.state	text	MS	MS	state	data/members/members.tsv
+M.W000437.fig	number	112000.00	$112,000	main count, anthropic_employee_all	data/money/member_totals.tsv
+M.W000437.place	number	7	7	place among the Senate's members by the main count (competition rank)	record/directions.tsv
+B.S2296.num	text	S. 2296	S. 2296	bill number	record/bills_named.tsv
+B.S4784.num	text	S. 4784	S. 4784	bill number	record/bills_named.tsv
+M.H001104.name	text	Jon Husted	Jon Husted	name as the study prints it	data/members/members.tsv
+M.H001104.party	text	R	R	party letter	data/members/members.tsv
+M.H001104.state	text	OH	OH	state	data/members/members.tsv
+M.H001104.fig	number	108500.00	$108,500	main count, anthropic_employee_all	data/money/member_totals.tsv
+M.H001104.place	number	8	8	place among the Senate's members by the main count (competition rank)	record/directions.tsv
+B.S5028.num	text	S. 5028	S. 5028	bill number	record/bills_named.tsv
+M.T000250.name	text	John Thune	John Thune	name as the study prints it	data/members/members.tsv
+M.T000250.party	text	R	R	party letter	data/members/members.tsv
+M.T000250.state	text	SD	SD	state	data/members/members.tsv
+M.T000250.fig	number	108000.00	$108,000	main count, anthropic_employee_all	data/money/member_totals.tsv
+M.T000250.place	number	9	9	place among the Senate's members by the main count (competition rank)	record/directions.tsv
+M.B001277.name	text	Richard Blumenthal	Richard Blumenthal	name as the study prints it	data/members/members.tsv
+M.B001277.party	text	D	D	party letter	data/members/members.tsv
+M.B001277.state	text	CT	CT	state	data/members/members.tsv
+M.B001277.fig	number	107000.00	$107,000	main count, anthropic_employee_all	data/money/member_totals.tsv
+M.B001277.place	number	10	10	place among the Senate's members by the main count (competition rank)	record/directions.tsv
+M.C001056.name	text	John Cornyn	John Cornyn	name as the study prints it	data/members/members.tsv
+M.C001056.party	text	R	R	party letter	data/members/members.tsv
+M.C001056.state	text	TX	TX	state	data/members/members.tsv
+M.C001056.fig	number	7000.00	$7,000	main count, anthropic_employee_all	data/money/member_totals.tsv
+M.C001056.place	number	50	50	place among the Senate's members by the main count (competition rank)	record/directions.tsv
+B.S1071.num	text	S. 1071	S. 1071	bill number	record/bills_named.tsv
+M.C001095.name	text	Tom Cotton	Tom Cotton	name as the study prints it	data/members/members.tsv
+M.C001095.party	text	R	R	party letter	data/members/members.tsv
+M.C001095.state	text	AR	AR	state	data/members/members.tsv
+M.C001095.fig	number	106000.00	$106,000	main count, anthropic_employee_all	data/money/member_totals.tsv
+M.C001095.place	number	11	11	place among the Senate's members by the main count (competition rank)	record/directions.tsv
+B.S1705.num	text	S. 1705	S. 1705	bill number	record/bills_named.tsv
+B.S3741.num	text	S. 3741	S. 3741	bill number	record/bills_named.tsv
+B.S4615.num	text	S. 4615	S. 4615	bill number	record/bills_named.tsv
+M.B001243.name	text	Marsha Blackburn	Marsha Blackburn	name as the study prints it	data/members/members.tsv
+M.B001243.party	text	R	R	party letter	data/members/members.tsv
+M.B001243.state	text	TN	TN	state	data/members/members.tsv
+M.B001243.fig	number	0.00	$0	main count, anthropic_employee_all	data/money/member_totals.tsv
+B.S1748.num	text	S. 1748	S. 1748	bill number	record/bills_named.tsv
+M.H001089.name	text	Josh Hawley	Josh Hawley	name as the study prints it	data/members/members.tsv
+M.H001089.party	text	R	R	party letter	data/members/members.tsv
+M.H001089.state	text	MO	MO	state	data/members/members.tsv
+M.H001089.fig	number	7000.00	$7,000	main count, anthropic_employee_all	data/money/member_totals.tsv
+M.H001089.place	number	50	50	place among the Senate's members by the main count (competition rank)	record/directions.tsv
+B.S3062.num	text	S. 3062	S. 3062	bill number	record/bills_named.tsv
+B.S3108.num	text	S. 3108	S. 3108	bill number	record/bills_named.tsv
+M.B001299.name	text	Jim Banks	Jim Banks	name as the study prints it	data/members/members.tsv
+M.B001299.party	text	R	R	party letter	data/members/members.tsv
+M.B001299.state	text	IN	IN	state	data/members/members.tsv
+M.B001299.fig	number	67000.00	$67,000	main count, anthropic_employee_all	data/money/member_totals.tsv
+M.B001299.place	number	22	22	place among the Senate's members by the main count (competition rank)	record/directions.tsv
+B.S3150.num	text	S. 3150	S. 3150	bill number	record/bills_named.tsv
+B.S4456.num	text	S. 4456	S. 4456	bill number	record/bills_named.tsv
+M.G000555.name	text	Kirsten E. Gillibrand	Kirsten E. Gillibrand	name as the study prints it	data/members/members.tsv
+M.G000555.party	text	D	D	party letter	data/members/members.tsv
+M.G000555.state	text	NY	NY	state	data/members/members.tsv
+M.G000555.fig	number	55000.00	$55,000	main count, anthropic_employee_all	data/money/member_totals.tsv
+M.G000555.place	number	30	30	place among the Senate's members by the main count (competition rank)	record/directions.tsv
+B.S4656.num	text	S. 4656	S. 4656	bill number	record/bills_named.tsv
+M.C001088.name	text	Christopher A. Coons	Christopher A. Coons	name as the study prints it	data/members/members.tsv
+M.C001088.party	text	D	D	party letter	data/members/members.tsv
+M.C001088.state	text	DE	DE	state	data/members/members.tsv
+M.C001088.fig	number	33000.00	$33,000	main count, anthropic_employee_all	data/money/member_totals.tsv
+M.C001088.place	number	39	39	place among the Senate's members by the main count (competition rank)	record/directions.tsv
+B.S4707.num	text	S. 4707	S. 4707	bill number	record/bills_named.tsv
+M.S001150.name	text	Adam B. Schiff	Adam B. Schiff	name as the study prints it	data/members/members.tsv
+M.S001150.party	text	D	D	party letter	data/members/members.tsv
+M.S001150.state	text	CA	CA	state	data/members/members.tsv
+M.S001150.fig	number	99500.00	$99,500	main count, anthropic_employee_all	data/money/member_totals.tsv
+M.S001150.place	number	13	13	place among the Senate's members by the main count (competition rank)	record/directions.tsv
+B.S5105.num	text	S. 5105	S. 5105	bill number	record/bills_named.tsv
+M.H000601.name	text	Bill Hagerty	Bill Hagerty	name as the study prints it	data/members/members.tsv
+M.H000601.party	text	R	R	party letter	data/members/members.tsv
+M.H000601.state	text	TN	TN	state	data/members/members.tsv
+M.H000601.fig	number	7000.00	$7,000	main count, anthropic_employee_all	data/money/member_totals.tsv
+M.H000601.place	number	50	50	place among the Senate's members by the main count (competition rank)	record/directions.tsv
+B.S5252.num	text	S. 5252	S. 5252	bill number	record/bills_named.tsv
+CL.frontier	number	25	25	other clients (Anthropic left out) whose third-quarter 2026 reports name H.R. 9925 (the FRONTIER Act) by number or title	the FRONTIER Act census (figures/ME3-frontier-act-who-named-it)
+CL.frontier_all	number	26	26	clients in all whose third-quarter 2026 reports name H.R. 9925 (the FRONTIER Act) by number or title, Anthropic's among them	the FRONTIER Act census (figures/ME3-frontier-act-who-named-it)
+CL.kids	number	78	more than 75	other clients (Anthropic left out) whose 2026 reports name H.R. 7757 (the KIDS Act) by number or title, by the rule in two steps of LIMITS.md point 8 (78 by reading; 77 if MCGRAW HILL, LLC and MCGRAW-HILL EDUCATION are one organisation); name by name in record/kids_act_other_clients.tsv	the census of clients naming the listed bills (first to third quarter of 2026)
+N.W000805.bills	number	5	5	bills on the list Mark R. Warner sponsors	record/directions.tsv
+N.W000437.bills	number	2	2	bills on the list Roger F. Wicker sponsors	record/directions.tsv
+N.C001095.bills	number	3	3	bills on the list Tom Cotton sponsors	record/directions.tsv
+C.in_study	number	145	145	sponsors of AI-titled bills with a row in the study	record/control_counts.tsv
+C.House.in_study	number	101	101	House: sponsors of AI-titled bills with a row in the study	record/control_counts.tsv
+C.House.in_study_with	number	46	46	House: of them, with a gift	record/control_counts.tsv
+C.Senate.in_study	number	44	44	Senate: sponsors of AI-titled bills with a row in the study	record/control_counts.tsv
+C.Senate.in_study_with	number	33	33	Senate: of them, with a gift	record/control_counts.tsv
+C.named_ai	number	15	15	bills of the 34 that are in the class of AI-titled bills	record/bills_named.tsv, column ai_titled
+C.bills_proper	number	278	278	of the class, bills (H.R. and S.)	record/ai_titled_bills.tsv
+C.resolutions	number	12	12	of the class, resolutions	record/ai_titled_bills.tsv
+C.House.others_in_study	number	94	94	House: sponsors of AI-titled bills in the study, leaving out the sponsors of the 34	record/control_counts.tsv
+C.House.others_in_study_with	number	41	41	House: of them, with a gift	record/control_counts.tsv
+C.Senate.others_in_study	number	33	33	Senate: sponsors of AI-titled bills in the study, leaving out the sponsors of the 34	record/control_counts.tsv
+C.Senate.others_in_study_with	number	23	23	Senate: of them, with a gift	record/control_counts.tsv
+C.others_in_study	number	127	127	sponsors of AI-titled bills in the study, leaving out the sponsors of the 34	record/control_counts.tsv
+C.others_in_study_with	number	64	64	of them, with a gift	record/control_counts.tsv
+M.B001322.pac	number	1500.00	$1,500	Michael Baumgartner: Anthropic's PAC	data/money/member_totals.tsv, column anthropic_pac
+M.E000300.lobbyist	number	2000.00	$2,000	Gabe Evans: three lobbyists registered for Anthropic	data/money/member_totals.tsv, column anthropic_lobbyist
+CL.kids_ids	number	93	93	other client ids whose 2026 reports name H.R. 7757 (the KIDS Act) by number or title	the census of clients naming the listed bills
+CL.kids_printed	number	87	87	other client names as filed (distinct strings) whose 2026 reports name H.R. 7757 (the KIDS Act) by number or title	the census of clients naming the listed bills
+CL.kids_mcgraw	number	77	77	other clients whose 2026 reports name H.R. 7757 (the KIDS Act), by the rule in two steps of LIMITS.md point 8, if MCGRAW HILL, LLC and MCGRAW-HILL EDUCATION are one organisation	the census of clients naming the listed bills
+M.E000300.lobbyist_gifts	number	3	three	Gabe Evans: gifts in the study's lobbyist table, each by a different lobbyist registered for Anthropic	data/money/anthropic_lobbyist_gifts.tsv
+M.B001299.replay	number	10500.00	$10,500.00	Jim Banks: the study's second column, on the latest filings (anthropic_employee_replay_all); the same in figures/MS5-senate-banking	data/money/member_totals.tsv, column anthropic_employee_replay_all; figures/MS5-senate-banking/differences_from_the_study.tsv
+M.B001299.amended_reports	number	2	two	Jim Banks: first-filed reports behind his gift lines that were later amended	data/money/frozen_employee_gifts.tsv, column donor_pointer_source (amended_first_filed), two values of donor_filing_file
+CL.kids_fold	number	81	81	other clients whose 2026 reports name H.R. 7757 (the KIDS Act), by step 1 of the rule of LIMITS.md point 8 (the fold)	the census of clients naming the listed bills; record/kids_act_other_clients.tsv
+CL.kids_pairs	number	3	three	pairs of names of other clients of H.R. 7757 (the KIDS Act) that are one organisation each by step 2 of the rule of LIMITS.md point 8 (by reading)	record/kids_act_other_clients.tsv

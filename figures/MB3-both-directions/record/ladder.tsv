@@ -1,0 +1,11 @@
+chamber	largest_n	members_drawn	who_sponsor_a_bill_on_the_list	tie_at_the_cut	their_places
+House	2	2	2	no	1, 2
+House	5	5	2	no	1, 2
+House	10	10	3	no	1, 2, 10
+House	20	20	3	no	1, 2, 10
+House	50	50	5	no	1, 2, 10, 23, 50
+Senate	2	2	1	no	1
+Senate	5	5	2	no	1, 4
+Senate	10	10	4	no	1, 4, 7, 8
+Senate	20	20	6	no	1, 4, 7, 8, 11, 13
+Senate	50	53	12	yes	1, 4, 7, 8, 11, 13, 22, 30, 39, 50, 50, 50
