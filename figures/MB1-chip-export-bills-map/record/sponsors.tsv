@@ -1,0 +1,9 @@
+sponsor	bioguide	party	state	chamber	bills_of_the_nine	anthropic_employee_all	any_gift	rank_in_chamber	members_in_chamber	source
+Bill Huizenga	H001058	R	MI	House	H.R. 3447	30000.00	yes	55	431	data/money/member_totals.tsv column anthropic_employee_all (commit 716a06a); place on the lists of Dec. 7, 2026, read Dec. 8, 2026 UTC
+John R. Moolenaar	M001194	R	MI	House	H.R. 5885	31750.00	yes	50	431	data/money/member_totals.tsv column anthropic_employee_all (commit 716a06a); place on the lists of Dec. 7, 2026, read Dec. 8, 2026 UTC
+Brian J. Mast	M001199	R	FL	House	H.R. 6875	57000.00	yes	10	431	data/money/member_totals.tsv column anthropic_employee_all (commit 716a06a); place on the lists of Dec. 7, 2026, read Dec. 8, 2026 UTC
+Michael Baumgartner	B001322	R	WA	House	H.R. 8170	0.00	no	none (149 members of the chamber rank above with any gift)	431	data/money/member_totals.tsv column anthropic_employee_all (commit 716a06a); place on the lists of Dec. 7, 2026, read Dec. 8, 2026 UTC
+Tom Cotton	C001095	R	AR	Senate	S. 1705	106000.00	yes	11	100	data/money/member_totals.tsv column anthropic_employee_all (commit 716a06a); place on the lists of Dec. 7, 2026, read Dec. 8, 2026 UTC
+Jim Banks	B001299	R	IN	Senate	S. 3150; S. 4456	67000.00	yes	22	100	data/money/member_totals.tsv column anthropic_employee_all (commit 716a06a); place on the lists of Dec. 7, 2026, read Dec. 8, 2026 UTC
+Pete Ricketts	R000618	R	NE	Senate	S. 4281	234500.00	yes	1	100	data/money/member_totals.tsv column anthropic_employee_all (commit 716a06a); place on the lists of Dec. 7, 2026, read Dec. 8, 2026 UTC
+Bill Hagerty	H000601	R	TN	Senate	S. 5252	7000.00	yes	50	100	data/money/member_totals.tsv column anthropic_employee_all (commit 716a06a); place on the lists of Dec. 7, 2026, read Dec. 8, 2026 UTC

@@ -1,0 +1,27 @@
+bill	kind	client_name_folded	names_as_filed	why	count_if_one
+H.R. 3447	step 1, folded: one client	ANTHROPIC	ANTHROPIC | ANTHROPIC, PBC	the names fold to one	
+H.R. 3447	step 1, folded: one client	CTIA THE WIRELESS ASSOCIATION	CTIA-THE WIRELESS ASSOCIATION | CTIA: THE WIRELESS ASSOCIATION	the names fold to one	
+H.R. 3447	step 1, folded: one client	DELL TECHNOLOGIES	DELL TECHNOLOGIES INC | DELL TECHNOLOGIES, INC.	the names fold to one	
+H.R. 3447	step 1, folded: one client	INFORMATION TECHNOLOGY INDUSTRY COUNCIL	INFORMATION TECHNOLOGY INDUSTRY COUNCIL | INFORMATION TECHNOLOGY INDUSTRY COUNCIL (ITI)	the names fold to one	
+H.R. 3447	near pair: left apart	ARM / ARM HOLDINGS PLC	ARM INC / ARM HOLDINGS PLC	two legal persons; no name says they are one	35
+H.R. 3447	near pair: left apart	TAIWAN SEMICONDUCTOR MANUFACTURING / TSMC ARIZONA	TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY (TSMC) / TSMC ARIZONA	two legal persons; no name says they are one	35
+H.R. 5885	step 1, folded: one client	ADVANCED MICRO DEVICES	ADVANCED MICRO DEVICES (AMD) | ADVANCED MICRO DEVICES, INC.	the names fold to one	
+H.R. 5885	near pair: left apart	ORACLE / ORACLE AMERICA	ORACLE CORPORATION / ORACLE AMERICA, INC.	two legal persons; no name says they are one	19
+H.R. 5885	near pair: left apart	TAIWAN SEMICONDUCTOR MANUFACTURING / TSMC ARIZONA	TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY (TSMC) / TSMC ARIZONA	two legal persons; no name says they are one	19
+H.R. 6875	step 1, folded: one client	ANTHROPIC	ANTHROPIC | ANTHROPIC, PBC	the names fold to one	
+H.R. 6875	step 1, folded: one client	INTEL	INTEL CORP | INTEL CORPORATION	the names fold to one	
+H.R. 6875	near pair: left apart	ORACLE / ORACLE AMERICA	ORACLE CORPORATION / ORACLE AMERICA, INC.	two legal persons; no name says they are one	29
+H.R. 8170	step 1, folded: one client	ANTHROPIC	ANTHROPIC | ANTHROPIC, PBC	the names fold to one	
+H.R. 8170	step 1, folded: one client	TERADYNE	TERADYNE INC. | TERADYNE, INC.	the names fold to one	
+S. 1705	step 1, folded: one client	ANTHROPIC	ANTHROPIC | ANTHROPIC, PBC	the names fold to one	
+S. 1705	step 1, folded: one client	DELL TECHNOLOGIES	DELL TECHNOLOGIES INC | DELL TECHNOLOGIES, INC.	the names fold to one	
+S. 1705	step 1, folded: one client	INFORMATION TECHNOLOGY INDUSTRY COUNCIL	INFORMATION TECHNOLOGY INDUSTRY COUNCIL | INFORMATION TECHNOLOGY INDUSTRY COUNCIL (ITI)	the names fold to one	
+S. 1705	near pair: left apart	ARM / ARM HOLDINGS PLC	ARM INC / ARM HOLDINGS PLC	two legal persons; no name says they are one	34
+S. 1705	near pair: left apart	ORACLE / ORACLE AMERICA	ORACLE CORPORATION / ORACLE AMERICA, INC.	two legal persons; no name says they are one	34
+S. 1705	near pair: left apart	TAIWAN SEMICONDUCTOR MANUFACTURING / TSMC ARIZONA	TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY (TSMC) / TSMC ARIZONA	two legal persons; no name says they are one	34
+S. 3150	step 1, folded: one client	INTEL	INTEL CORP | INTEL CORPORATION	the names fold to one	
+S. 3150	step 2, joined by reading: one organisation	BSA THE SOFTWARE ALLIANCE / BUSINESS SOFTWARE ALLIANCE	BSA THE SOFTWARE ALLIANCE (FORMERLY BSA BUSINESS SOFTWARE ALLIANCE INC) / BUSINESS SOFTWARE ALLIANCE	"BSA THE SOFTWARE ALLIANCE (FORMERLY BSA BUSINESS SOFTWARE ALLIANCE INC)" says FORMERLY	
+S. 3150	near pair: left apart	ORACLE / ORACLE AMERICA	ORACLE CORPORATION / ORACLE AMERICA, INC.	two legal persons; no name says they are one	15
+S. 3150	near pair: left apart	TAIWAN SEMICONDUCTOR MANUFACTURING / TSMC ARIZONA	TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY (TSMC) / TSMC ARIZONA	two legal persons; no name says they are one	15
+S. 4281	step 1, folded: one client	ANTHROPIC	ANTHROPIC | ANTHROPIC, PBC	the names fold to one	
+S. 4281	step 1, folded: one client	TERADYNE	TERADYNE INC. | TERADYNE, INC.	the names fold to one	

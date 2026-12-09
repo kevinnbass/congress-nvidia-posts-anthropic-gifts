@@ -1,0 +1,29 @@
+bill	action_date	action_type	action_code	action_text	committee_code	source_system
+H.R. 3447	2025-05-15	IntroReferral	1000	Introduced in House		Library of Congress
+H.R. 3447	2025-05-15	IntroReferral	H11100	Referred to the House Committee on Foreign Affairs.	hsfa00	House floor actions
+H.R. 3447	2025-05-15	IntroReferral	Intro-H	Introduced in House		Library of Congress
+H.R. 3447	2026-03-26	Committee		Committee Consideration and Mark-up Session Held	hsfa00	House committee actions
+H.R. 3447	2026-03-26	Committee		Ordered to be Reported in the Nature of a Substitute by the Yeas and Nays: 42 - 0.	hsfa00	House committee actions
+H.R. 5885	2025-10-31	IntroReferral	1000	Introduced in House		Library of Congress
+H.R. 5885	2025-10-31	IntroReferral	H11100	Referred to the House Committee on Foreign Affairs.	hsfa00	House floor actions
+H.R. 5885	2025-10-31	IntroReferral	Intro-H	Introduced in House		Library of Congress
+H.R. 6875	2025-12-18	IntroReferral	1000	Introduced in House		Library of Congress
+H.R. 6875	2025-12-18	IntroReferral	H11100	Referred to the House Committee on Foreign Affairs.	hsfa00	House floor actions
+H.R. 6875	2025-12-18	IntroReferral	Intro-H	Introduced in House		Library of Congress
+H.R. 6875	2026-01-21	Committee		Committee Consideration and Mark-up Session Held	hsfa00	House committee actions
+H.R. 6875	2026-01-21	Committee		Ordered to be Reported in the Nature of a Substitute by the Yeas and Nays: 42 - 2.	hsfa00	House committee actions
+H.R. 8170	2026-04-02	IntroReferral	1000	Introduced in House		Library of Congress
+H.R. 8170	2026-04-02	IntroReferral	H11100	Referred to the House Committee on Foreign Affairs.	hsfa00	House floor actions
+H.R. 8170	2026-04-02	IntroReferral	Intro-H	Introduced in House		Library of Congress
+H.R. 8170	2026-04-22	Committee		Committee Consideration and Mark-up Session Held	hsfa00	House committee actions
+H.R. 8170	2026-04-22	Committee		Ordered to be Reported in the Nature of a Substitute (Amended) by the Yeas and Nays: 36 - 8.	hsfa00	House committee actions
+S. 1705	2025-05-08	IntroReferral		Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.	ssbk00	Senate
+S. 1705	2025-05-08	IntroReferral	10000	Introduced in Senate		Library of Congress
+S. 3150	2025-11-06	IntroReferral		Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.	ssbk00	Senate
+S. 3150	2025-11-06	IntroReferral	10000	Introduced in Senate		Library of Congress
+S. 4281	2026-04-13	IntroReferral		Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.	ssbk00	Senate
+S. 4281	2026-04-13	IntroReferral	10000	Introduced in Senate		Library of Congress
+S. 4456	2026-04-30	IntroReferral		Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.	ssbk00	Senate
+S. 4456	2026-04-30	IntroReferral	10000	Introduced in Senate		Library of Congress
+S. 5252	2026-08-05	IntroReferral		Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.	ssbk00	Senate
+S. 5252	2026-08-05	IntroReferral	10000	Introduced in Senate		Library of Congress

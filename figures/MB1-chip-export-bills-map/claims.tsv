@@ -1,0 +1,73 @@
+n	where	sentence	rests_on
+1	the entry	Lobbying reports filed for Anthropic name 9 of the 23 chip and AI trade measures of this Congress by number.	D.named; D.n
+2	the entry	19 of the 23 were referred to House Foreign Affairs or Senate Banking: the 9, and 10 of the other 14, which these reports do not name.	D.two; D.n; D.named; D.other_two; D.other
+3	the entry	House Foreign Affairs ordered 3 of the 9 to be reported; the record shows 0 reported and 0 passed, as of Dec. 4, 2026.	C.hsfa00; ST.ordered_n; D.named; ST.reported_n; ST.passed_n; A.newest
+4	the entry	Anthropic's own reports name 6 of the 9; reports filed for Anthropic by 2 outside firms name 7.	W.own.bills_n; D.named; W.outside.filers_n; W.outside.bills_n
+5	the entry	7 of the 8 sponsors of the 9 received any gift from people who list Anthropic as their employer; of the members each chamber listed on Dec. 7, 2026, 149 of 431 in the House did, and 63 of 100 in the Senate.	BD.sponsors_with_gift; BD.sponsors; D.named; M.roster_day; BD.house_with_gift; BD.house_members; BD.senate_with_gift; BD.senate_members
+6	the entry	Of the 10 largest figures in each chamber, 1 in the House and 1 in the Senate belong to a sponsor of one of the 9.	BD.house_top10_n; BD.house_top10_sponsoring; BD.senate_top10_sponsoring; D.named
+7	the entry	Of the 19 sponsors of all 23 measures, the study covers 18, and 14 of the 18 received any such gift.	BD.denominator_sponsors; D.n; D.sponsors_in_the_study; BD.denominator_sponsors_with_gift
+8	the entry	Reports of 36 clients, each counted once by the rule of LIMITS.md, name H.R. 3447 by number, 2025 Q2 to 2026 Q3 (46 client ids, 168 reports); Anthropic is among them.	K.hr3447.clients; hr3447.number; K.hr3447.first_q; K.hr3447.last_q; K.hr3447.client_ids; K.hr3447.reports; K.hr3447.anthropic
+9	the entry	Reports of 20 clients, each counted once by the rule of LIMITS.md, name H.R. 5885 by number, 2025 Q4 to 2026 Q3 (22 client ids, 47 reports); Anthropic is among them.	K.hr5885.clients; hr5885.number; K.hr5885.first_q; K.hr5885.last_q; K.hr5885.client_ids; K.hr5885.reports; K.hr5885.anthropic
+10	the entry	Reports of 30 clients, each counted once by the rule of LIMITS.md, name H.R. 6875 by number, 2025 Q4 to 2026 Q3 (36 client ids, 100 reports); Anthropic is among them.	K.hr6875.clients; hr6875.number; K.hr6875.first_q; K.hr6875.last_q; K.hr6875.client_ids; K.hr6875.reports; K.hr6875.anthropic
+11	the entry	Reports of 36 clients, each counted once by the rule of LIMITS.md, name H.R. 8170 by number, 2026 Q2 to 2026 Q3 (42 client ids, 74 reports); Anthropic is among them.	K.hr8170.clients; hr8170.number; K.hr8170.first_q; K.hr8170.last_q; K.hr8170.client_ids; K.hr8170.reports; K.hr8170.anthropic
+12	the entry	Reports of 35 clients, each counted once by the rule of LIMITS.md, name S. 1705 by number, 2025 Q2 to 2026 Q3 (46 client ids, 165 reports); Anthropic is among them.	K.s1705.clients; s1705.number; K.s1705.first_q; K.s1705.last_q; K.s1705.client_ids; K.s1705.reports; K.s1705.anthropic
+13	the entry	Reports of 16 clients, each counted once by the rule of LIMITS.md, name S. 3150 by number, 2025 Q4 to 2026 Q3 (18 client ids, 44 reports); Anthropic is among them.	K.s3150.clients; s3150.number; K.s3150.first_q; K.s3150.last_q; K.s3150.client_ids; K.s3150.reports; K.s3150.anthropic
+14	the entry	Reports of 18 clients, each counted once by the rule of LIMITS.md, name S. 4281 by number, 2026 Q2 to 2026 Q3 (22 client ids, 34 reports); Anthropic is among them.	K.s4281.clients; s4281.number; K.s4281.first_q; K.s4281.last_q; K.s4281.client_ids; K.s4281.reports; K.s4281.anthropic
+15	the entry	Reports of 13 clients, each counted once by the rule of LIMITS.md, name S. 4456 by number, 2026 Q2 to 2026 Q3 (13 client ids, 19 reports); Anthropic is among them.	K.s4456.clients; s4456.number; K.s4456.first_q; K.s4456.last_q; K.s4456.client_ids; K.s4456.reports; K.s4456.anthropic
+16	the entry	Reports of 5 clients, each counted once by the rule of LIMITS.md, name S. 5252 by number, 2026 Q3 (5 client ids, 5 reports); Anthropic is among them.	K.s5252.clients; s5252.number; K.s5252.first_q; K.s5252.last_q; K.s5252.client_ids; K.s5252.reports; K.s5252.anthropic
+17	the entry	Pete Ricketts, sponsor of S. 4281, received $234,500 from people who list Anthropic as their employer, in the main count; his place is 1 of 100 in the Senate.	S.R000618.name; S.R000618.figure; s4281.number; S.R000618.rank; M.Senate.n
+18	the entry	Michael Baumgartner, sponsor of H.R. 8170, received $0 in the main count.	S.B001322.name; S.B001322.figure; hr8170.number
+19	the entry	Each report that names one of the 9 names 1 to 18 of the 34 bills by number; Anthropic's own, 2 to 18.	D.named; F.min; F.max; L.n; F.own_min; F.own_max
+20	the entry	Reports name the 9 from 2025 Q4 to 2026 Q3; the reports read run through 2026 Q3.	D.named; N.first; N.last
+21	the entry	One report, filed for Anthropic by AQUIA GROUP INC. for 2025 Q4, lists "GAIN AI Act" with no number; it is shown apart and counted nowhere.	TO.n; TO.quarter; TO.words
+22	the entry	House Foreign Affairs' 51 members received 0.95 times the House's gift dollars a member, below the House's line; 0.50 without its three largest; 33.3% of them have any such gift, the House 34.6%.	C.hsfa00; CM.largest_left_out_n; CM.FA00.members_counted; CM.FA00.multiple; CM.FA00.multiple_without_its_three_largest; CM.FA00.pct_with_any_gift; CM.FA00.chamber_pct_with_any_gift
+23	the entry	Senate Banking's 24 members received 1.30 times the Senate's gift dollars a member, above the Senate's line; 0.77 without its three largest; 70.8% of them have any such gift, the Senate 63.0%.	C.ssbk00; CM.largest_left_out_n; CM.SSBK.members_counted; CM.SSBK.multiple; CM.SSBK.multiple_without_its_three_largest; CM.SSBK.pct_with_any_gift; CM.SSBK.chamber_pct_with_any_gift
+24	the entry	Jim Banks's $67,000 is the study's main count, which takes the employer a first-filed report names; on the latest filings the study's column anthropic_employee_replay_all gives $10,500 (place 45 of 100).	S.B001299.name; S.B001299.figure; SC.B001299.latest_filings; SC.B001299.latest_filings_place; M.Senate.n
+25	the entry	One House bill, H.R. 8283, carries S. 5252's official title but for one word; the record marks no relation and the reports read do not name it by number.	NT.hr8283.number; NT.hr8283.of_the_nine; NT.hr8283.words; NT.hr8283.named_by_number
+26	the entry	House Foreign Affairs was referred 11 of the 23 measures and ordered 8 to be reported: 3 of the 4 named, and 5 of the 7 not named.	C.hsfa00; DS.hfa_referred; D.n; DS.hfa_ordered; DS.hfa_named_ordered; DS.hfa_named; DS.hfa_not_named_ordered; DS.hfa_not_named
+27	the entry	Of the 14 measures not named, S. 1473 passed the Senate on May 20, 2026, and S. 3301 was reported on Nov. 20, 2026.	D.other; DS.not_named_passed; DS.not_named_reported
+28	the entry	Of the 14 not named, H.R. 6207 was ordered to be reported by House Energy and Commerce, 39 - 0, on Sept. 16, 2026, and S. 3301 by Senate Commerce, Science, and Transportation, on Nov. 18, 2026.	D.other; DS.hr6207.number; DS.hr6207.ordered_other_committee; DS.hr6207.ordered_other_vote; DS.hr6207.ordered_other; DS.s3301.number; DS.s3301.ordered_other_committee; DS.s3301.ordered_other
+29	the entry	Of the 14 measures not named, 7 were ordered to be reported by a committee (5 by House Foreign Affairs, 1 by House Energy and Commerce, 1 by Senate Commerce, Science, and Transportation, which also reported it); of the 9 named, 3.	D.other; DS.not_named_ordered_any; DS.hfa_not_named_ordered; DS.not_named_ordered_hsif00; DS.hr6207.ordered_other_committee; DS.not_named_ordered_sscm00; DS.s3301.ordered_other_committee; DS.s3301.reported; D.named; DS.named_ordered_any
+30	short text	Reports filed for Anthropic name 9 chip and AI trade bills.	D.named
+31	short text	House Foreign Affairs ordered 3 to be reported; none has been reported or passed.	C.hsfa00; ST.ordered_n; ST.reported_n; ST.passed_n
+32	short text	Of the 10 members of each chamber who received the most in gifts from Anthropic's employees, 1 in each sponsors one of the 9.	BD.house_top10_n; BD.house_top10_sponsoring; BD.senate_top10_sponsoring; D.named
+33	long text	Reports filed for Anthropic name 9 chip and AI trade bills.	D.named
+34	long text	House Foreign Affairs ordered 3 to be reported.	C.hsfa00; ST.ordered_n
+35	long text	None has been reported or passed.	ST.reported_n; ST.passed_n; A.newest
+36	long text	I wanted to know which chip bills show up in Anthropic's lobbying.	W.own.filers_n; L.n
+37	long text	So I went to the reports themselves: the ones Anthropic files, and the ones outside firms file for it.	W.own.filers_n; W.outside.filers_n
+38	long text	They name 34 bills by number.	L.n
+39	long text	Nine of them are among this Congress's 23 chip and AI trade measures.	D.named; D.n
+40	long text	Start with the Chip Security Act.	hr3447.short_title
+41	long text	Bill Huizenga's bill in the House.	S.H001058.name; hr3447.sponsor
+42	long text	In March, House Foreign Affairs ordered it reported, with no vote against.	hr3447.furthest_date; hr3447.furthest_words; C.hsfa00
+43	long text	Tom Cotton's Senate version was referred to Senate Banking and sits there.	S.C001095.name; s1705.sponsor; P1.related; s1705.committees; s1705.furthest
+44	long text	That committee vote is the furthest any of the nine has gone.	D.named; ST.ordered_n; ST.reported_n; ST.passed_n
+45	long text	Brian Mast's AI OVERWATCH Act was ordered reported in January.	S.M001199.name; hr6875.sponsor; hr6875.short_title; hr6875.furthest; hr6875.furthest_date
+46	long text	Michael Baumgartner's MATCH Act, in April.	S.B001322.name; hr8170.sponsor; hr8170.short_title; hr8170.furthest_date
+47	long text	Same committee, same step.	hr3447.committees; hr6875.committees; hr8170.committees; hr3447.furthest; hr6875.furthest; hr8170.furthest
+48	long text	And the rest were referred and have not moved: John Moolenaar's GAIN AI Act, Jim Banks's GAIN AI and AI OVERWATCH bills in the Senate, Pete Ricketts's Senate bill with the MATCH Act's official title, Bill Hagerty's BLADE Act.	S.M001194.name; hr5885.short_title; hr5885.furthest; S.B001299.name; S.B001299.bills; s3150.short_title; s4456.short_title; s3150.furthest; s4456.furthest; S.R000618.name; s4281.furthest; P4.same_official_title_words; S.H000601.name; s5252.short_title; s5252.furthest
+49	long text	So all nine are still in committee.	D.named; ST.reported_n; ST.passed_n
+50	long text	All nine.	D.named
+51	long text	Now look at who sponsored them.	S.H001058.bills; S.M001194.bills; S.M001199.bills; S.B001322.bills; S.C001095.bills; S.B001299.bills; S.R000618.bills; S.H000601.bills
+52	long text	Gifts from people who list Anthropic as their employer, to each sponsor, in any year:	S.H001058.figure; S.C001095.figure; S.M001199.figure; S.M001194.figure; S.B001299.figure; S.B001322.figure; S.R000618.figure; S.H000601.figure
+53	long text	Huizenga $30,000.	S.H001058.name; S.H001058.figure
+54	long text	Cotton $106,000.	S.C001095.name; S.C001095.figure
+55	long text	Mast $57,000.	S.M001199.name; S.M001199.figure
+56	long text	Moolenaar $31,750.	S.M001194.name; S.M001194.figure
+57	long text	Banks $67,000.	S.B001299.name; S.B001299.figure
+58	long text	Baumgartner received no such gift.	S.B001322.name; S.B001322.figure
+59	long text	Ricketts $234,500.	S.R000618.name; S.R000618.figure
+60	long text	Hagerty $7,000.	S.H000601.name; S.H000601.figure
+61	long text	Ricketts is first in the Senate.	S.R000618.name; S.R000618.rank
+62	long text	Mast is tenth in the House.	S.M001199.name; S.M001199.rank
+63	long text	Seven of the eight sponsors received gifts from Anthropic's employees.	BD.sponsors_with_gift; BD.sponsors
+64	long text	Across the House, about a third of members did.	BD.house_with_gift; BD.house_members
+65	long text	Across the Senate, most did.	BD.senate_with_gift; BD.senate_members
+66	long text	Of the ten members of each chamber who received the most, one in each sponsors one of these bills.	BD.house_top10_n; BD.house_top10_sponsoring; BD.senate_top10_sponsoring
+67	long text	And the wider field: of the sponsors of every such measure, 14 of the 18 the study covers received such gifts.	D.n; BD.denominator_sponsors_with_gift; D.sponsors_in_the_study
+68	long text	And Anthropic is one client among many: the reports of five to 36 clients name each of the nine, and House Foreign Affairs also ordered reported five of the seven such measures sent to it that these reports do not name, and two other committees ordered one more each.	K.s5252.clients; K.hr3447.clients; K.hr8170.clients; D.named; C.hsfa00; DS.hfa_not_named_ordered; DS.hfa_not_named; DS.not_named_ordered_other_n; DS.not_named_ordered_hsif00; DS.not_named_ordered_sscm00
+69	long text	So most sponsors of this Congress's chip and AI trade measures received such gifts, not only the sponsors of the nine.	BD.denominator_sponsors_with_gift; BD.denominator_sponsors; BD.sponsors_with_gift; D.named
+70	long text	These nine are among this Congress's bills on the trade in chips and AI.	D.named; D.n
+71	long text	Every figure is in the repository, with the address of every report.	W.own.filers_n; W.outside.filers_n
+72	long text	Does it change how you read a chip bill, knowing whether its sponsor received gifts from Anthropic's employees?	BD.sponsors_with_gift; BD.sponsors

@@ -1,0 +1,319 @@
+id	kind	value	printed	what	source
+hr3447.number	text	H.R. 3447	H.R. 3447	the bill's number	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+hr3447.short_title	text	Chip Security Act	Chip Security Act	the short title as the record prints it	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+hr3447.official_title	quotation	To require the Secretary of Commerce to issue standards with respect to chip security mechanisms for integrated circuit products, and for other purposes.	To require the Secretary of Commerce to issue standards with respect to chip security mechanisms for integrated circuit products, and for other purposes.	the official title, word for word	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+hr3447.sponsor	text	Rep. Huizenga, Bill [R-MI-4]	Rep. Huizenga, Bill [R-MI-4]	the sponsor as the record prints it	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+hr3447.introduced	date	2025-05-15	May 15, 2025	introduced	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+hr3447.cosponsors	number	44	44	cosponsors, none withdrawn	record/bills.tsv (from the cosponsors table)
+hr3447.furthest	text	ordered	ordered	the furthest station	record/bills.tsv, from record/actions.tsv
+hr3447.furthest_words	quotation	Ordered to be Reported in the Nature of a Substitute by the Yeas and Nays: 42 - 0.	Ordered to be Reported in the Nature of a Substitute by the Yeas and Nays: 42 - 0.	the action text of that station	record/actions.tsv
+hr3447.furthest_date	date	2026-03-26	March 26, 2026	the day of that station	record/actions.tsv
+hr3447.committees	text	hsfa00	hsfa00	every committee row the record prints for the bill	record/committee_rows.tsv
+hr5885.number	text	H.R. 5885	H.R. 5885	the bill's number	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+hr5885.short_title	text	GAIN AI Act of 2025	GAIN AI Act of 2025	the short title as the record prints it	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+hr5885.official_title	quotation	To require entities seeking a license to export advanced artificial intelligence chips to countries of concern to certify that United States persons have priority in acquiring those chips.	To require entities seeking a license to export advanced artificial intelligence chips to countries of concern to certify that United States persons have priority in acquiring those chips.	the official title, word for word	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+hr5885.sponsor	text	Rep. Moolenaar, John R. [R-MI-2]	Rep. Moolenaar, John R. [R-MI-2]	the sponsor as the record prints it	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+hr5885.introduced	date	2025-10-31	Oct. 31, 2025	introduced	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+hr5885.cosponsors	number	4	4	cosponsors, none withdrawn	record/bills.tsv (from the cosponsors table)
+hr5885.furthest	text	referred	referred	the furthest station	record/bills.tsv, from record/actions.tsv
+hr5885.furthest_words	quotation	Referred to the House Committee on Foreign Affairs.	Referred to the House Committee on Foreign Affairs.	the action text of that station	record/actions.tsv
+hr5885.furthest_date	date	2025-10-31	Oct. 31, 2025	the day of that station	record/actions.tsv
+hr5885.committees	text	hsfa00	hsfa00	every committee row the record prints for the bill	record/committee_rows.tsv
+hr6875.number	text	H.R. 6875	H.R. 6875	the bill's number	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+hr6875.short_title	text	AI OVERWATCH Act	AI OVERWATCH Act	the short title as the record prints it	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+hr6875.official_title	quotation	To require the Under Secretary of Commerce for Industry and Security to require a license for the export, reexport, or in-country transfer of certain integrated circuits, and for other purposes.	To require the Under Secretary of Commerce for Industry and Security to require a license for the export, reexport, or in-country transfer of certain integrated circuits, and for other purposes.	the official title, word for word	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+hr6875.sponsor	text	Rep. Mast, Brian J. [R-FL-21]	Rep. Mast, Brian J. [R-FL-21]	the sponsor as the record prints it	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+hr6875.introduced	date	2025-12-18	Dec. 18, 2025	introduced	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+hr6875.cosponsors	number	46	46	cosponsors, none withdrawn	record/bills.tsv (from the cosponsors table)
+hr6875.furthest	text	ordered	ordered	the furthest station	record/bills.tsv, from record/actions.tsv
+hr6875.furthest_words	quotation	Ordered to be Reported in the Nature of a Substitute by the Yeas and Nays: 42 - 2.	Ordered to be Reported in the Nature of a Substitute by the Yeas and Nays: 42 - 2.	the action text of that station	record/actions.tsv
+hr6875.furthest_date	date	2026-01-21	Jan. 21, 2026	the day of that station	record/actions.tsv
+hr6875.committees	text	hsfa00	hsfa00	every committee row the record prints for the bill	record/committee_rows.tsv
+hr8170.number	text	H.R. 8170	H.R. 8170	the bill's number	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+hr8170.short_title	text	MATCH Act	MATCH Act	the short title as the record prints it	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+hr8170.official_title	quotation	To provide for export restrictions on certain semiconductor manufacturing equipment and components therefor, and for other purposes.	To provide for export restrictions on certain semiconductor manufacturing equipment and components therefor, and for other purposes.	the official title, word for word	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+hr8170.sponsor	text	Rep. Baumgartner, Michael [R-WA-5]	Rep. Baumgartner, Michael [R-WA-5]	the sponsor as the record prints it	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+hr8170.introduced	date	2026-04-02	April 2, 2026	introduced	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+hr8170.cosponsors	number	31	31	cosponsors, none withdrawn	record/bills.tsv (from the cosponsors table)
+hr8170.furthest	text	ordered	ordered	the furthest station	record/bills.tsv, from record/actions.tsv
+hr8170.furthest_words	quotation	Ordered to be Reported in the Nature of a Substitute (Amended) by the Yeas and Nays: 36 - 8.	Ordered to be Reported in the Nature of a Substitute (Amended) by the Yeas and Nays: 36 - 8.	the action text of that station	record/actions.tsv
+hr8170.furthest_date	date	2026-04-22	April 22, 2026	the day of that station	record/actions.tsv
+hr8170.committees	text	hsfa00	hsfa00	every committee row the record prints for the bill	record/committee_rows.tsv
+s1705.number	text	S. 1705	S. 1705	the bill's number	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+s1705.short_title	text	Chip Security Act	Chip Security Act	the short title as the record prints it	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+s1705.official_title	quotation	A bill to require the Secretary of Commerce to issue standards with respect to chip security mechanisms for integrated circuit products, and for other purposes.	A bill to require the Secretary of Commerce to issue standards with respect to chip security mechanisms for integrated circuit products, and for other purposes.	the official title, word for word	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+s1705.sponsor	text	Sen. Cotton, Tom [R-AR]	Sen. Cotton, Tom [R-AR]	the sponsor as the record prints it	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+s1705.introduced	date	2025-05-08	May 8, 2025	introduced	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+s1705.cosponsors	number	22	22	cosponsors, none withdrawn	record/bills.tsv (from the cosponsors table)
+s1705.furthest	text	referred	referred	the furthest station	record/bills.tsv, from record/actions.tsv
+s1705.furthest_words	quotation	Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.	Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.	the action text of that station	record/actions.tsv
+s1705.furthest_date	date	2025-05-08	May 8, 2025	the day of that station	record/actions.tsv
+s1705.committees	text	ssbk00	ssbk00	every committee row the record prints for the bill	record/committee_rows.tsv
+s3150.number	text	S. 3150	S. 3150	the bill's number	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+s3150.short_title	text	GAIN AI Act of 2025	GAIN AI Act of 2025	the short title as the record prints it	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+s3150.official_title	quotation	A bill to require entities seeking a license to export advanced artificial intelligence chips to countries of concern to certify that United States persons have priority in acquiring those chips.	A bill to require entities seeking a license to export advanced artificial intelligence chips to countries of concern to certify that United States persons have priority in acquiring those chips.	the official title, word for word	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+s3150.sponsor	text	Sen. Banks, Jim [R-IN]	Sen. Banks, Jim [R-IN]	the sponsor as the record prints it	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+s3150.introduced	date	2025-11-06	Nov. 6, 2025	introduced	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+s3150.cosponsors	number	5	5	cosponsors, none withdrawn	record/bills.tsv (from the cosponsors table)
+s3150.furthest	text	referred	referred	the furthest station	record/bills.tsv, from record/actions.tsv
+s3150.furthest_words	quotation	Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.	Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.	the action text of that station	record/actions.tsv
+s3150.furthest_date	date	2025-11-06	Nov. 6, 2025	the day of that station	record/actions.tsv
+s3150.committees	text	ssbk00	ssbk00	every committee row the record prints for the bill	record/committee_rows.tsv
+s4281.number	text	S. 4281	S. 4281	the bill's number	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+s4281.short_title	text	Multilateral Alignment of Technology Controls on Hardware (MATCH) Act	Multilateral Alignment of Technology Controls on Hardware (MATCH) Act	the short title as the record prints it	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+s4281.official_title	quotation	A bill to provide for export restrictions on certain semiconductor manufacturing equipment and components therefor, and for other purposes.	A bill to provide for export restrictions on certain semiconductor manufacturing equipment and components therefor, and for other purposes.	the official title, word for word	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+s4281.sponsor	text	Sen. Ricketts, Pete [R-NE]	Sen. Ricketts, Pete [R-NE]	the sponsor as the record prints it	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+s4281.introduced	date	2026-04-13	April 13, 2026	introduced	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+s4281.cosponsors	number	13	13	cosponsors, none withdrawn	record/bills.tsv (from the cosponsors table)
+s4281.furthest	text	referred	referred	the furthest station	record/bills.tsv, from record/actions.tsv
+s4281.furthest_words	quotation	Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.	Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.	the action text of that station	record/actions.tsv
+s4281.furthest_date	date	2026-04-13	April 13, 2026	the day of that station	record/actions.tsv
+s4281.committees	text	ssbk00	ssbk00	every committee row the record prints for the bill	record/committee_rows.tsv
+s4456.number	text	S. 4456	S. 4456	the bill's number	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+s4456.short_title	text	AI OVERWATCH Act	AI OVERWATCH Act	the short title as the record prints it	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+s4456.official_title	quotation	A bill to require the Under Secretary of Commerce for Industry and Security to require a license for the export, reexport, or in-country transfer of certain integrated circuits, and for other purposes.	A bill to require the Under Secretary of Commerce for Industry and Security to require a license for the export, reexport, or in-country transfer of certain integrated circuits, and for other purposes.	the official title, word for word	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+s4456.sponsor	text	Sen. Banks, Jim [R-IN]	Sen. Banks, Jim [R-IN]	the sponsor as the record prints it	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+s4456.introduced	date	2026-04-30	April 30, 2026	introduced	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+s4456.cosponsors	number	12	12	cosponsors, none withdrawn	record/bills.tsv (from the cosponsors table)
+s4456.furthest	text	referred	referred	the furthest station	record/bills.tsv, from record/actions.tsv
+s4456.furthest_words	quotation	Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.	Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.	the action text of that station	record/actions.tsv
+s4456.furthest_date	date	2026-04-30	April 30, 2026	the day of that station	record/actions.tsv
+s4456.committees	text	ssbk00	ssbk00	every committee row the record prints for the bill	record/committee_rows.tsv
+s5252.number	text	S. 5252	S. 5252	the bill's number	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+s5252.short_title	text	BLADE Act	BLADE Act	the short title as the record prints it	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+s5252.official_title	quotation	A bill to prevent foreign adversaries from threatening the national security of the United States by extracting key technical features of closed-source, United States-owned artificial intelligence models, and for other purposes.	A bill to prevent foreign adversaries from threatening the national security of the United States by extracting key technical features of closed-source, United States-owned artificial intelligence models, and for other purposes.	the official title, word for word	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+s5252.sponsor	text	Sen. Hagerty, Bill [R-TN]	Sen. Hagerty, Bill [R-TN]	the sponsor as the record prints it	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+s5252.introduced	date	2026-08-05	Aug. 5, 2026	introduced	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+s5252.cosponsors	number	5	5	cosponsors, none withdrawn	record/bills.tsv (from the cosponsors table)
+s5252.furthest	text	referred	referred	the furthest station	record/bills.tsv, from record/actions.tsv
+s5252.furthest_words	quotation	Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.	Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.	the action text of that station	record/actions.tsv
+s5252.furthest_date	date	2026-08-05	Aug. 5, 2026	the day of that station	record/actions.tsv
+s5252.committees	text	ssbk00	ssbk00	every committee row the record prints for the bill	record/committee_rows.tsv
+ST.ordered_n	number	3	3	bills of the nine whose record reaches the station "ordered"	record/bills.tsv
+ST.reported_n	number	0	0	bills of the nine whose record reaches the station "reported"	record/bills.tsv
+ST.passed_n	number	0	0	bills of the nine whose record reaches the station "passed"	record/bills.tsv
+S.H001058.figure	usd	30000.00	$30,000	gifts from people who list Anthropic as their employer, main count	data/money/member_totals.tsv, column anthropic_employee_all (record/sponsors.tsv)
+S.H001058.rank	number	55	55	rank among the 431 members of the House	record/members_main_count.tsv
+S.H001058.name	text	Bill Huizenga	Huizenga, R-MI	the sponsor: surname, party and state	data/members/members.tsv (record/sponsors.tsv)
+S.H001058.bills	text	H.R. 3447	H.R. 3447	bills of the nine sponsored	record/sponsors.tsv
+S.M001194.figure	usd	31750.00	$31,750	gifts from people who list Anthropic as their employer, main count	data/money/member_totals.tsv, column anthropic_employee_all (record/sponsors.tsv)
+S.M001194.rank	number	50	50	rank among the 431 members of the House	record/members_main_count.tsv
+S.M001194.name	text	John R. Moolenaar	Moolenaar, R-MI	the sponsor: surname, party and state	data/members/members.tsv (record/sponsors.tsv)
+S.M001194.bills	text	H.R. 5885	H.R. 5885	bills of the nine sponsored	record/sponsors.tsv
+S.M001199.figure	usd	57000.00	$57,000	gifts from people who list Anthropic as their employer, main count	data/money/member_totals.tsv, column anthropic_employee_all (record/sponsors.tsv)
+S.M001199.rank	number	10	10	rank among the 431 members of the House	record/members_main_count.tsv
+S.M001199.name	text	Brian J. Mast	Mast, R-FL	the sponsor: surname, party and state	data/members/members.tsv (record/sponsors.tsv)
+S.M001199.bills	text	H.R. 6875	H.R. 6875	bills of the nine sponsored	record/sponsors.tsv
+S.B001322.figure	usd	0.00	$0	gifts from people who list Anthropic as their employer, main count	data/money/member_totals.tsv, column anthropic_employee_all (record/sponsors.tsv)
+S.B001322.rank	number	none (149 members of the chamber rank above with any gift)	none (149 members of the chamber rank above with any gift)	rank among the 431 members of the House	record/members_main_count.tsv
+S.B001322.name	text	Michael Baumgartner	Baumgartner, R-WA	the sponsor: surname, party and state	data/members/members.tsv (record/sponsors.tsv)
+S.B001322.bills	text	H.R. 8170	H.R. 8170	bills of the nine sponsored	record/sponsors.tsv
+S.C001095.figure	usd	106000.00	$106,000	gifts from people who list Anthropic as their employer, main count	data/money/member_totals.tsv, column anthropic_employee_all (record/sponsors.tsv)
+S.C001095.rank	number	11	11	rank among the 100 members of the Senate	record/members_main_count.tsv
+S.C001095.name	text	Tom Cotton	Cotton, R-AR	the sponsor: surname, party and state	data/members/members.tsv (record/sponsors.tsv)
+S.C001095.bills	text	S. 1705	S. 1705	bills of the nine sponsored	record/sponsors.tsv
+S.B001299.figure	usd	67000.00	$67,000	gifts from people who list Anthropic as their employer, main count	data/money/member_totals.tsv, column anthropic_employee_all (record/sponsors.tsv)
+S.B001299.rank	number	22	22	rank among the 100 members of the Senate	record/members_main_count.tsv
+S.B001299.name	text	Jim Banks	Banks, R-IN	the sponsor: surname, party and state	data/members/members.tsv (record/sponsors.tsv)
+S.B001299.bills	text	S. 3150; S. 4456	S. 3150; S. 4456	bills of the nine sponsored	record/sponsors.tsv
+S.R000618.figure	usd	234500.00	$234,500	gifts from people who list Anthropic as their employer, main count	data/money/member_totals.tsv, column anthropic_employee_all (record/sponsors.tsv)
+S.R000618.rank	number	1	1	rank among the 100 members of the Senate	record/members_main_count.tsv
+S.R000618.name	text	Pete Ricketts	Ricketts, R-NE	the sponsor: surname, party and state	data/members/members.tsv (record/sponsors.tsv)
+S.R000618.bills	text	S. 4281	S. 4281	bills of the nine sponsored	record/sponsors.tsv
+S.H000601.figure	usd	7000.00	$7,000	gifts from people who list Anthropic as their employer, main count	data/money/member_totals.tsv, column anthropic_employee_all (record/sponsors.tsv)
+S.H000601.rank	number	50	50	rank among the 100 members of the Senate	record/members_main_count.tsv
+S.H000601.name	text	Bill Hagerty	Hagerty, R-TN	the sponsor: surname, party and state	data/members/members.tsv (record/sponsors.tsv)
+S.H000601.bills	text	S. 5252	S. 5252	bills of the nine sponsored	record/sponsors.tsv
+D.n	number	23	23	measures of the 119th Congress under the rule A terms whose titles name chips, semiconductors, integrated circuits or AI	record/denominator.tsv and record/denominator_referrals.tsv
+D.bills	number	22	22	of them bills	record/denominator.tsv and record/denominator_referrals.tsv
+D.res	number	1	1	of them resolutions	record/denominator.tsv and record/denominator_referrals.tsv
+D.named	number	9	9	of them named by number in the reports	record/denominator.tsv and record/denominator_referrals.tsv
+D.other	number	14	14	of them not named by number in the reports	record/denominator.tsv and record/denominator_referrals.tsv
+D.two	number	19	19	of them referred to House Foreign Affairs or Senate Banking	record/denominator.tsv and record/denominator_referrals.tsv
+D.two_named	number	9	9	named ones referred to those two	record/denominator.tsv and record/denominator_referrals.tsv
+D.other_two	number	10	10	the others referred to those two	record/denominator.tsv and record/denominator_referrals.tsv
+RA.n	number	10	10	bills of the 34 that rule A gives	record/list_of_34.tsv
+RA.bills	text	H.R. 1; H.R. 3447; H.R. 5885; H.R. 6875; H.R. 8170; S. 1705; S. 3150; S. 4281; S. 4456; S. 5252	H.R. 1; H.R. 3447; H.R. 5885; H.R. 6875; H.R. 8170; S. 1705; S. 3150; S. 4281; S. 4456; S. 5252	the bills rule A gives	record/list_of_34.tsv
+RB.n	number	9	9	bills of the 34 that rule B gives	record/list_of_34.tsv
+RB.bills	text	H.R. 3447; H.R. 5885; H.R. 6875; H.R. 8170; S. 1705; S. 3150; S. 4281; S. 4456; S. 5252	H.R. 3447; H.R. 5885; H.R. 6875; H.R. 8170; S. 1705; S. 3150; S. 4281; S. 4456; S. 5252	the bills rule B gives	record/list_of_34.tsv
+L.n	number	34	34	bills on the list the reports name by number, 2025 Q1 to 2026 Q3	record/list_of_34.tsv
+T.policy	text	Foreign Trade and International Finance	Foreign Trade and International Finance	policy area, as printed	the bill record, subjects table
+T.subject	text	Trade restrictions	Trade restrictions	legislative subject, as printed	the bill record, subjects table
+BD.sponsors	number	8	8	sponsors	record/both_directions.tsv (counted from record/members_main_count.tsv, record/sponsors.tsv, record/denominator.tsv)
+BD.sponsors_with_gift	number	7	7	sponsors with gift	record/both_directions.tsv (counted from record/members_main_count.tsv, record/sponsors.tsv, record/denominator.tsv)
+BD.house_sponsors	number	4	4	house sponsors	record/both_directions.tsv (counted from record/members_main_count.tsv, record/sponsors.tsv, record/denominator.tsv)
+BD.house_sponsors_with_gift	number	3	3	house sponsors with gift	record/both_directions.tsv (counted from record/members_main_count.tsv, record/sponsors.tsv, record/denominator.tsv)
+BD.senate_sponsors	number	4	4	senate sponsors	record/both_directions.tsv (counted from record/members_main_count.tsv, record/sponsors.tsv, record/denominator.tsv)
+BD.senate_sponsors_with_gift	number	4	4	senate sponsors with gift	record/both_directions.tsv (counted from record/members_main_count.tsv, record/sponsors.tsv, record/denominator.tsv)
+BD.house_members	number	431	431	house members	record/both_directions.tsv (counted from record/members_main_count.tsv, record/sponsors.tsv, record/denominator.tsv)
+BD.house_with_gift	number	149	149	house with gift	record/both_directions.tsv (counted from record/members_main_count.tsv, record/sponsors.tsv, record/denominator.tsv)
+BD.senate_members	number	100	100	senate members	record/both_directions.tsv (counted from record/members_main_count.tsv, record/sponsors.tsv, record/denominator.tsv)
+BD.senate_with_gift	number	63	63	senate with gift	record/both_directions.tsv (counted from record/members_main_count.tsv, record/sponsors.tsv, record/denominator.tsv)
+BD.house_top10_sponsoring	number	1	1	house top10 sponsoring	record/both_directions.tsv (counted from record/members_main_count.tsv, record/sponsors.tsv, record/denominator.tsv)
+BD.senate_top10_sponsoring	number	1	1	senate top10 sponsoring	record/both_directions.tsv (counted from record/members_main_count.tsv, record/sponsors.tsv, record/denominator.tsv)
+BD.house_top10_n	number	10	10	house top10 n	record/both_directions.tsv (counted from record/members_main_count.tsv, record/sponsors.tsv, record/denominator.tsv)
+BD.senate_top10_n	number	10	10	senate top10 n	record/both_directions.tsv (counted from record/members_main_count.tsv, record/sponsors.tsv, record/denominator.tsv)
+BD.denominator_sponsors	number	19	19	denominator sponsors	record/both_directions.tsv (counted from record/members_main_count.tsv, record/sponsors.tsv, record/denominator.tsv)
+BD.denominator_sponsors_with_gift	number	14	14	denominator sponsors with gift	record/both_directions.tsv (counted from record/members_main_count.tsv, record/sponsors.tsv, record/denominator.tsv)
+F.min	number	1	1	fewest bills one such report names by number	record/filings.tsv
+F.max	number	18	18	most	record/filings.tsv
+F.own_min	number	2	2	fewest, Anthropic's own reports	record/filings.tsv
+F.own_max	number	18	18	most, Anthropic's own reports	record/filings.tsv
+F.n	number	10	10	reports that name one of the nine by number	record/filings.tsv
+N.first	quarter	2025 Q4	2025 Q4	first quarter a report names one of the nine	record/namings.tsv
+N.last	quarter	2026 Q3	2026 Q3	last quarter a report names one of the nine	record/namings.tsv
+N.not_on_file	quarter	2026 Q4	2026 Q4	the first quarter whose reports are not on file when the list was read	record/reports_read.tsv (no report of 2026 Q4)
+N.n	number	49	49	namings (bill, report, activity)	record/namings.tsv
+N.filers	text	ANTHROPIC; AQUIA GROUP INC.; FIERCE GOVERNMENT RELATIONS	ANTHROPIC; AQUIA GROUP INC.; FIERCE GOVERNMENT RELATIONS	filers as filed	record/namings.tsv
+N.grid_first	quarter	2025 Q2	2025 Q2	the grid's first column: the quarter of the first introduction among the nine	record/bills.tsv (S. 1705, introduced 2025-05-08)
+P1.same_official_title_words	text	yes	yes	H.R. 3447 and S. 1705: the same official title words (after "To" or "A bill to")	record/pairs.tsv
+P1.same_short_title	text	yes	yes	a short title as introduced shared by the two bills	record/pairs.tsv (from record/titles.tsv)
+P1.related	text	Related bill (CRS)	Related bill (CRS)	what the record prints as related bills for the pair	record/pairs.tsv (from record/related_bills.tsv)
+P1.bills_with_these_words	text	S. 1705; H.R. 3447	S. 1705; H.R. 3447	every bill of the Congress with these official title words	record/pairs.tsv
+P1.bills_with_the_house_short_title	text	H.R. 3447; S. 1705	H.R. 3447; S. 1705	every bill of the Congress that carries the house bill's short title among its short titles	record/pairs.tsv
+P1.bills_with_the_senate_short_title	text	H.R. 3447; S. 1705	H.R. 3447; S. 1705	every bill of the Congress that carries the senate bill's short title among its short titles	record/pairs.tsv
+P2.same_official_title_words	text	yes	yes	H.R. 5885 and S. 3150: the same official title words (after "To" or "A bill to")	record/pairs.tsv
+P2.same_short_title	text	yes	yes	a short title as introduced shared by the two bills	record/pairs.tsv (from record/titles.tsv)
+P2.related	text	none printed	none printed	what the record prints as related bills for the pair	record/pairs.tsv (from record/related_bills.tsv)
+P2.bills_with_these_words	text	S. 3150; H.R. 5885	S. 3150; H.R. 5885	every bill of the Congress with these official title words	record/pairs.tsv
+P2.bills_with_the_house_short_title	text	H.R. 5885; S. 2296; S. 3150	H.R. 5885; S. 2296; S. 3150	every bill of the Congress that carries the house bill's short title among its short titles	record/pairs.tsv
+P2.bills_with_the_senate_short_title	text	H.R. 5885; S. 2296; S. 3150	H.R. 5885; S. 2296; S. 3150	every bill of the Congress that carries the senate bill's short title among its short titles	record/pairs.tsv
+P3.same_official_title_words	text	yes	yes	H.R. 6875 and S. 4456: the same official title words (after "To" or "A bill to")	record/pairs.tsv
+P3.same_short_title	text	yes	yes	a short title as introduced shared by the two bills	record/pairs.tsv (from record/titles.tsv)
+P3.related	text	none printed	none printed	what the record prints as related bills for the pair	record/pairs.tsv (from record/related_bills.tsv)
+P3.bills_with_these_words	text	S. 4456; H.R. 6875	S. 4456; H.R. 6875	every bill of the Congress with these official title words	record/pairs.tsv
+P3.bills_with_the_house_short_title	text	H.R. 6875; S. 4456	H.R. 6875; S. 4456	every bill of the Congress that carries the house bill's short title among its short titles	record/pairs.tsv
+P3.bills_with_the_senate_short_title	text	H.R. 6875; S. 4456	H.R. 6875; S. 4456	every bill of the Congress that carries the senate bill's short title among its short titles	record/pairs.tsv
+P4.same_official_title_words	text	yes	yes	H.R. 8170 and S. 4281: the same official title words (after "To" or "A bill to")	record/pairs.tsv
+P4.same_short_title	text	no	no	a short title as introduced shared by the two bills	record/pairs.tsv (from record/titles.tsv)
+P4.related	text	none printed	none printed	what the record prints as related bills for the pair	record/pairs.tsv (from record/related_bills.tsv)
+P4.bills_with_these_words	text	S. 4281; H.R. 8170	S. 4281; H.R. 8170	every bill of the Congress with these official title words	record/pairs.tsv
+P4.bills_with_the_house_short_title	text	H.R. 8170	H.R. 8170	every bill of the Congress that carries the house bill's short title among its short titles	record/pairs.tsv
+P4.bills_with_the_senate_short_title	text	S. 4281	S. 4281	every bill of the Congress that carries the senate bill's short title among its short titles	record/pairs.tsv
+P5.same_official_title_words	text	no House bill	no House bill	(none on the list) and S. 5252: the same official title words (after "To" or "A bill to")	record/pairs.tsv
+P5.same_short_title	text	no House bill	no House bill	a short title as introduced shared by the two bills	record/pairs.tsv (from record/titles.tsv)
+P5.related	text	no House bill	no House bill	what the record prints as related bills for the pair	record/pairs.tsv (from record/related_bills.tsv)
+P5.bills_with_these_words	text	S. 5252	S. 5252	every bill of the Congress with these official title words	record/pairs.tsv
+P5.bills_with_the_house_short_title	text	(no House bill)	(no House bill)	every bill of the Congress that carries the house bill's short title among its short titles	record/pairs.tsv
+P5.bills_with_the_senate_short_title	text	S. 5252	S. 5252	every bill of the Congress that carries the senate bill's short title among its short titles	record/pairs.tsv
+D.sponsors_in_the_study	number	18	18	sponsors of the 23 whom the gifts study covers (a row in its table)	record/denominator.tsv
+DS.hfa_referred	number	11	11	measures of the 23 referred to House Foreign Affairs	record/denominator_steps.tsv
+DS.hfa_ordered	number	8	8	of those, ordered to be reported by it	record/denominator_steps.tsv
+DS.hfa_named	number	4	4	of those referred to it, named by number in the reports	record/denominator_steps.tsv
+DS.hfa_named_ordered	number	3	3	named and ordered to be reported	record/denominator_steps.tsv
+DS.hfa_not_named	number	7	7	referred to it and not named in the reports	record/denominator_steps.tsv
+DS.hfa_not_named_ordered	number	5	5	not named and ordered to be reported	record/denominator_steps.tsv
+DS.ssbk_ordered	number	0	0	measures of the 23 referred to Senate Banking and ordered to be reported by it	record/denominator_steps.tsv
+DS.not_named_passed	text	S. 1473	S. 1473 (May 20, 2026)	measures of the 23 not named in the reports that passed a chamber	record/denominator_steps.tsv
+DS.not_named_reported	text	S. 3301	S. 3301 (Nov. 20, 2026)	measures of the 23 not named in the reports that were reported	record/denominator_steps.tsv
+DS.not_named_ordered_any	number	7	7	measures of the 23 not named in the reports that were ordered to be reported by a committee (any committee)	record/denominator_steps.tsv
+DS.named_ordered_any	number	3	3	measures of the 23 named in the reports that were ordered to be reported by a committee (any committee)	record/denominator_steps.tsv
+DS.not_named_ordered_other_n	number	2	2	measures not named that were ordered to be reported by a committee other than House Foreign Affairs or Senate Banking	record/denominator_steps.tsv
+DS.ordered_any_n	number	10	10	measures of the 23 ordered to be reported by a committee (any committee)	record/denominator_steps.tsv
+DS.hr6207.number	text	H.R. 6207	H.R. 6207	a measure not named in the reports, ordered to be reported by another committee	record/denominator_steps.tsv
+DS.hr6207.ordered_other	date	2026-09-16	Sept. 16, 2026	Ordered to be Reported by the Yeas and Nays: 39 - 0.	record/denominator_steps.tsv, column ordered_to_be_reported_by_another_committee
+DS.hr6207.ordered_other_committee	text	hsif00	House Energy and Commerce	the committee that ordered it to be reported	record/denominator_steps.tsv, column ordered_to_be_reported_by_another_committee
+DS.hr6207.ordered_other_vote	text	39 - 0	39 - 0	the vote the action prints	record/denominator_steps.tsv, column ordered_to_be_reported_by_another_committee
+DS.s3301.number	text	S. 3301	S. 3301	a measure not named in the reports, ordered to be reported by another committee	record/denominator_steps.tsv
+DS.s3301.ordered_other	date	2026-11-18	Nov. 18, 2026	Committee on Commerce, Science, and Transportation. Ordered to be reported with an amendment in the nature of a substitute favorably.	record/denominator_steps.tsv, column ordered_to_be_reported_by_another_committee
+DS.s3301.ordered_other_committee	text	sscm00	Senate Commerce, Science, and Transportation	the committee that ordered it to be reported	record/denominator_steps.tsv, column ordered_to_be_reported_by_another_committee
+DS.s3301.ordered_other_vote	text	no recorded vote in the action	no recorded vote in the action	the vote the action prints	record/denominator_steps.tsv, column ordered_to_be_reported_by_another_committee
+DS.s3301.reported	date	2026-11-20	Nov. 20, 2026	Committee on Commerce, Science, and Transportation. Reported by Senator Cruz with an amendment in the nature of a substitute and an amendment to the title. Without written report.	record/denominator_steps.tsv, column reported
+DS.not_named_ordered_hsif00	number	1	1	measures not named ordered to be reported by the committee hsif00	record/denominator_steps.tsv
+DS.not_named_ordered_sscm00	number	1	1	measures not named ordered to be reported by the committee sscm00	record/denominator_steps.tsv
+SC.B001299.latest_filings	money	10500.00	$10,500	Jim Banks: the count on the latest filings (anthropic_employee_replay_all)	record/sponsor_channels.tsv
+SC.B001299.latest_filings_place	number	45	45	Jim Banks: place in the Senate at that figure	record/sponsor_channels.tsv
+NT.n	number	1	1	bills of the Congress whose official title differs from one of the nine's in one place only	record/near_title.tsv
+NT.hr8283.number	text	H.R. 8283	H.R. 8283	the bill	record/near_title.tsv
+NT.hr8283.of_the_nine	text	S. 5252	S. 5252	the bill of the nine whose official title it carries but for one word	record/near_title.tsv
+NT.hr8283.words	text	American-owned | United States-owned	'American-owned' for 'United States-owned'	the one place where the two official titles differ	record/near_title.tsv
+NT.hr8283.sponsor	text	Rep. Huizenga, Bill [R-MI-4]	Rep. Huizenga	its sponsor	record/near_title.tsv
+NT.hr8283.display_title	quotation	Deterring American AI Model Theft Act of 2026	Deterring American AI Model Theft Act of 2026	its display title	record/near_title.tsv
+NT.hr8283.policy_area	text	International Affairs	International Affairs	its policy area	record/near_title.tsv
+NT.hr8283.referred	date	2026-04-15	April 15, 2026	Referred to the House Committee on Foreign Affairs.	record/near_title.tsv
+NT.hr8283.ordered	date	2026-04-22	April 22, 2026	Ordered to be Reported (Amended) by the Yeas and Nays: 43 - 0.	record/near_title.tsv
+NT.hr8283.vote	text	43 - 0	43 - 0	the committee's vote to order it reported	record/near_title.tsv
+NT.hr8283.named_by_number	text	no	no	named by number in the reports read (on the list of 34, or its number in the lists of the filings)	record/near_title.tsv
+TO.words	quotation	GAIN AI Act	GAIN AI Act	a title with no number, as filed	record/title_only.tsv
+TO.n	number	1	1	namings by title alone, shown apart	record/title_only.tsv
+TO.quarter	quarter	2025 Q4	2025 Q4	the quarter of that report	record/title_only.tsv
+C.hsfa00	text	hsfa00	House Foreign Affairs	the committee	record/committee_rows.tsv
+C.ssbk00	text	ssbk00	Senate Banking, Housing, and Urban Affairs	the committee	record/committee_rows.tsv
+A.newest	date	2026-12-04	Dec. 4, 2026	the newest action in the bill record as fetched	the bill record of the 119th Congress, fetched 2026-12-08
+M.roster_day	date	2026-12-07	Dec. 7, 2026	the members as each chamber listed them (read 2026-12-08 UTC), as the study's MA1 entry counts them	data/committees/MA1-all-committees/members.tsv and chamber_changes.tsv (record/members_main_count.tsv)
+M.House.n	number	431	431	House members as listed on Dec. 7, 2026, with a figure in the study	record/members_main_count.tsv
+M.House.gift	number	149	149	House members with any such gift	record/members_main_count.tsv
+M.House.zero	number	282	282	House members with no such gift ($0)	record/members_main_count.tsv
+M.Senate.n	number	100	100	Senate members as listed on Dec. 7, 2026, with a figure in the study	record/members_main_count.tsv
+M.Senate.gift	number	63	63	Senate members with any such gift	record/members_main_count.tsv
+M.Senate.zero	number	37	37	Senate members with no such gift ($0)	record/members_main_count.tsv
+CM.largest_left_out_n	number	3	3	the committee's largest members left out of the second multiple	record/committee_measure.tsv, column multiple_without_its_three_largest
+CM.FA00.members_counted	number	51	51	Committee on Foreign Affairs: members counted	record/committee_measure.tsv
+CM.FA00.multiple	number	0.95	0.95	Committee on Foreign Affairs: dollars a member as a multiple of its chamber's	record/committee_measure.tsv
+CM.FA00.multiple_without_its_three_largest	number	0.50	0.50	Committee on Foreign Affairs: the same without its three largest members	record/committee_measure.tsv
+CM.FA00.pct_with_any_gift	number	33.3	33.3	Committee on Foreign Affairs: share of its members with any such gift, percent	record/committee_measure.tsv
+CM.FA00.chamber_pct_with_any_gift	number	34.6	34.6	Committee on Foreign Affairs: its chamber's share with any such gift, percent	record/committee_measure.tsv
+CM.SSBK.members_counted	number	24	24	Committee on Banking, Housing, and Urban Affairs: members counted	record/committee_measure.tsv
+CM.SSBK.multiple	number	1.30	1.30	Committee on Banking, Housing, and Urban Affairs: dollars a member as a multiple of its chamber's	record/committee_measure.tsv
+CM.SSBK.multiple_without_its_three_largest	number	0.77	0.77	Committee on Banking, Housing, and Urban Affairs: the same without its three largest members	record/committee_measure.tsv
+CM.SSBK.pct_with_any_gift	number	70.8	70.8	Committee on Banking, Housing, and Urban Affairs: share of its members with any such gift, percent	record/committee_measure.tsv
+CM.SSBK.chamber_pct_with_any_gift	number	63.0	63.0	Committee on Banking, Housing, and Urban Affairs: its chamber's share with any such gift, percent	record/committee_measure.tsv
+W.own.bills_n	number	6	6	bills of the nine named by number in own reports	record/namings.tsv
+W.own.filers_n	number	1	1	filers of own reports that name one of the nine	record/namings.tsv
+W.outside.bills_n	number	7	7	bills of the nine named by number in outside reports	record/namings.tsv
+W.outside.filers_n	number	2	2	filers of outside reports that name one of the nine	record/namings.tsv
+K.hr3447.clients	number	36	36	clients whose reports name the bill by number, counted once by the rule in two steps (the fold; then by reading)	lda.gov lobbying reports that name one of the nine by number, searched Dec. 9, 2026 (record/clients_by_bill.tsv)
+K.hr3447.client_ids	number	46	46	the client ids of those clients in the lobbying database (one per filer)	lda.gov lobbying reports that name one of the nine by number, searched Dec. 9, 2026 (record/clients_by_bill.tsv)
+K.hr3447.reports	number	168	168	reports counted that name the bill by number	lda.gov lobbying reports that name one of the nine by number, searched Dec. 9, 2026 (record/clients_by_bill.tsv)
+K.hr3447.first_q	quarter	2025 Q2	2025 Q2	the first quarter of a report counted	lda.gov lobbying reports that name one of the nine by number, searched Dec. 9, 2026 (record/clients_by_bill.tsv)
+K.hr3447.last_q	quarter	2026 Q3	2026 Q3	the last quarter of a report counted	lda.gov lobbying reports that name one of the nine by number, searched Dec. 9, 2026 (record/clients_by_bill.tsv)
+K.hr3447.anthropic	text	a report filed for it	a report filed for it	Anthropic among those clients: by its own report, by a report filed for it, or both	lda.gov lobbying reports that name one of the nine by number, searched Dec. 9, 2026 (record/clients_by_bill.tsv)
+K.hr5885.clients	number	20	20	clients whose reports name the bill by number, counted once by the rule in two steps (the fold; then by reading)	lda.gov lobbying reports that name one of the nine by number, searched Dec. 9, 2026 (record/clients_by_bill.tsv)
+K.hr5885.client_ids	number	22	22	the client ids of those clients in the lobbying database (one per filer)	lda.gov lobbying reports that name one of the nine by number, searched Dec. 9, 2026 (record/clients_by_bill.tsv)
+K.hr5885.reports	number	47	47	reports counted that name the bill by number	lda.gov lobbying reports that name one of the nine by number, searched Dec. 9, 2026 (record/clients_by_bill.tsv)
+K.hr5885.first_q	quarter	2025 Q4	2025 Q4	the first quarter of a report counted	lda.gov lobbying reports that name one of the nine by number, searched Dec. 9, 2026 (record/clients_by_bill.tsv)
+K.hr5885.last_q	quarter	2026 Q3	2026 Q3	the last quarter of a report counted	lda.gov lobbying reports that name one of the nine by number, searched Dec. 9, 2026 (record/clients_by_bill.tsv)
+K.hr5885.anthropic	text	its own report	its own report	Anthropic among those clients: by its own report, by a report filed for it, or both	lda.gov lobbying reports that name one of the nine by number, searched Dec. 9, 2026 (record/clients_by_bill.tsv)
+K.hr6875.clients	number	30	30	clients whose reports name the bill by number, counted once by the rule in two steps (the fold; then by reading)	lda.gov lobbying reports that name one of the nine by number, searched Dec. 9, 2026 (record/clients_by_bill.tsv)
+K.hr6875.client_ids	number	36	36	the client ids of those clients in the lobbying database (one per filer)	lda.gov lobbying reports that name one of the nine by number, searched Dec. 9, 2026 (record/clients_by_bill.tsv)
+K.hr6875.reports	number	100	100	reports counted that name the bill by number	lda.gov lobbying reports that name one of the nine by number, searched Dec. 9, 2026 (record/clients_by_bill.tsv)
+K.hr6875.first_q	quarter	2025 Q4	2025 Q4	the first quarter of a report counted	lda.gov lobbying reports that name one of the nine by number, searched Dec. 9, 2026 (record/clients_by_bill.tsv)
+K.hr6875.last_q	quarter	2026 Q3	2026 Q3	the last quarter of a report counted	lda.gov lobbying reports that name one of the nine by number, searched Dec. 9, 2026 (record/clients_by_bill.tsv)
+K.hr6875.anthropic	text	a report filed for it and its own report	a report filed for it and its own report	Anthropic among those clients: by its own report, by a report filed for it, or both	lda.gov lobbying reports that name one of the nine by number, searched Dec. 9, 2026 (record/clients_by_bill.tsv)
+K.hr8170.clients	number	36	36	clients whose reports name the bill by number, counted once by the rule in two steps (the fold; then by reading)	lda.gov lobbying reports that name one of the nine by number, searched Dec. 9, 2026 (record/clients_by_bill.tsv)
+K.hr8170.client_ids	number	42	42	the client ids of those clients in the lobbying database (one per filer)	lda.gov lobbying reports that name one of the nine by number, searched Dec. 9, 2026 (record/clients_by_bill.tsv)
+K.hr8170.reports	number	74	74	reports counted that name the bill by number	lda.gov lobbying reports that name one of the nine by number, searched Dec. 9, 2026 (record/clients_by_bill.tsv)
+K.hr8170.first_q	quarter	2026 Q2	2026 Q2	the first quarter of a report counted	lda.gov lobbying reports that name one of the nine by number, searched Dec. 9, 2026 (record/clients_by_bill.tsv)
+K.hr8170.last_q	quarter	2026 Q3	2026 Q3	the last quarter of a report counted	lda.gov lobbying reports that name one of the nine by number, searched Dec. 9, 2026 (record/clients_by_bill.tsv)
+K.hr8170.anthropic	text	a report filed for it and its own report	a report filed for it and its own report	Anthropic among those clients: by its own report, by a report filed for it, or both	lda.gov lobbying reports that name one of the nine by number, searched Dec. 9, 2026 (record/clients_by_bill.tsv)
+K.s1705.clients	number	35	35	clients whose reports name the bill by number, counted once by the rule in two steps (the fold; then by reading)	lda.gov lobbying reports that name one of the nine by number, searched Dec. 9, 2026 (record/clients_by_bill.tsv)
+K.s1705.client_ids	number	46	46	the client ids of those clients in the lobbying database (one per filer)	lda.gov lobbying reports that name one of the nine by number, searched Dec. 9, 2026 (record/clients_by_bill.tsv)
+K.s1705.reports	number	165	165	reports counted that name the bill by number	lda.gov lobbying reports that name one of the nine by number, searched Dec. 9, 2026 (record/clients_by_bill.tsv)
+K.s1705.first_q	quarter	2025 Q2	2025 Q2	the first quarter of a report counted	lda.gov lobbying reports that name one of the nine by number, searched Dec. 9, 2026 (record/clients_by_bill.tsv)
+K.s1705.last_q	quarter	2026 Q3	2026 Q3	the last quarter of a report counted	lda.gov lobbying reports that name one of the nine by number, searched Dec. 9, 2026 (record/clients_by_bill.tsv)
+K.s1705.anthropic	text	a report filed for it and its own report	a report filed for it and its own report	Anthropic among those clients: by its own report, by a report filed for it, or both	lda.gov lobbying reports that name one of the nine by number, searched Dec. 9, 2026 (record/clients_by_bill.tsv)
+K.s3150.clients	number	16	16	clients whose reports name the bill by number, counted once by the rule in two steps (the fold; then by reading)	lda.gov lobbying reports that name one of the nine by number, searched Dec. 9, 2026 (record/clients_by_bill.tsv)
+K.s3150.client_ids	number	18	18	the client ids of those clients in the lobbying database (one per filer)	lda.gov lobbying reports that name one of the nine by number, searched Dec. 9, 2026 (record/clients_by_bill.tsv)
+K.s3150.reports	number	44	44	reports counted that name the bill by number	lda.gov lobbying reports that name one of the nine by number, searched Dec. 9, 2026 (record/clients_by_bill.tsv)
+K.s3150.first_q	quarter	2025 Q4	2025 Q4	the first quarter of a report counted	lda.gov lobbying reports that name one of the nine by number, searched Dec. 9, 2026 (record/clients_by_bill.tsv)
+K.s3150.last_q	quarter	2026 Q3	2026 Q3	the last quarter of a report counted	lda.gov lobbying reports that name one of the nine by number, searched Dec. 9, 2026 (record/clients_by_bill.tsv)
+K.s3150.anthropic	text	a report filed for it	a report filed for it	Anthropic among those clients: by its own report, by a report filed for it, or both	lda.gov lobbying reports that name one of the nine by number, searched Dec. 9, 2026 (record/clients_by_bill.tsv)
+K.s4281.clients	number	18	18	clients whose reports name the bill by number, counted once by the rule in two steps (the fold; then by reading)	lda.gov lobbying reports that name one of the nine by number, searched Dec. 9, 2026 (record/clients_by_bill.tsv)
+K.s4281.client_ids	number	22	22	the client ids of those clients in the lobbying database (one per filer)	lda.gov lobbying reports that name one of the nine by number, searched Dec. 9, 2026 (record/clients_by_bill.tsv)
+K.s4281.reports	number	34	34	reports counted that name the bill by number	lda.gov lobbying reports that name one of the nine by number, searched Dec. 9, 2026 (record/clients_by_bill.tsv)
+K.s4281.first_q	quarter	2026 Q2	2026 Q2	the first quarter of a report counted	lda.gov lobbying reports that name one of the nine by number, searched Dec. 9, 2026 (record/clients_by_bill.tsv)
+K.s4281.last_q	quarter	2026 Q3	2026 Q3	the last quarter of a report counted	lda.gov lobbying reports that name one of the nine by number, searched Dec. 9, 2026 (record/clients_by_bill.tsv)
+K.s4281.anthropic	text	a report filed for it and its own report	a report filed for it and its own report	Anthropic among those clients: by its own report, by a report filed for it, or both	lda.gov lobbying reports that name one of the nine by number, searched Dec. 9, 2026 (record/clients_by_bill.tsv)
+K.s4456.clients	number	13	13	clients whose reports name the bill by number, counted once by the rule in two steps (the fold; then by reading)	lda.gov lobbying reports that name one of the nine by number, searched Dec. 9, 2026 (record/clients_by_bill.tsv)
+K.s4456.client_ids	number	13	13	the client ids of those clients in the lobbying database (one per filer)	lda.gov lobbying reports that name one of the nine by number, searched Dec. 9, 2026 (record/clients_by_bill.tsv)
+K.s4456.reports	number	19	19	reports counted that name the bill by number	lda.gov lobbying reports that name one of the nine by number, searched Dec. 9, 2026 (record/clients_by_bill.tsv)
+K.s4456.first_q	quarter	2026 Q2	2026 Q2	the first quarter of a report counted	lda.gov lobbying reports that name one of the nine by number, searched Dec. 9, 2026 (record/clients_by_bill.tsv)
+K.s4456.last_q	quarter	2026 Q3	2026 Q3	the last quarter of a report counted	lda.gov lobbying reports that name one of the nine by number, searched Dec. 9, 2026 (record/clients_by_bill.tsv)
+K.s4456.anthropic	text	a report filed for it	a report filed for it	Anthropic among those clients: by its own report, by a report filed for it, or both	lda.gov lobbying reports that name one of the nine by number, searched Dec. 9, 2026 (record/clients_by_bill.tsv)
+K.s5252.clients	number	5	5	clients whose reports name the bill by number, counted once by the rule in two steps (the fold; then by reading)	lda.gov lobbying reports that name one of the nine by number, searched Dec. 9, 2026 (record/clients_by_bill.tsv)
+K.s5252.client_ids	number	5	5	the client ids of those clients in the lobbying database (one per filer)	lda.gov lobbying reports that name one of the nine by number, searched Dec. 9, 2026 (record/clients_by_bill.tsv)
+K.s5252.reports	number	5	5	reports counted that name the bill by number	lda.gov lobbying reports that name one of the nine by number, searched Dec. 9, 2026 (record/clients_by_bill.tsv)
+K.s5252.first_q	quarter	2026 Q3	2026 Q3	the first quarter of a report counted	lda.gov lobbying reports that name one of the nine by number, searched Dec. 9, 2026 (record/clients_by_bill.tsv)
+K.s5252.last_q	quarter	2026 Q3	2026 Q3	the last quarter of a report counted	lda.gov lobbying reports that name one of the nine by number, searched Dec. 9, 2026 (record/clients_by_bill.tsv)
+K.s5252.anthropic	text	its own report	its own report	Anthropic among those clients: by its own report, by a report filed for it, or both	lda.gov lobbying reports that name one of the nine by number, searched Dec. 9, 2026 (record/clients_by_bill.tsv)
+K.census_day	date	2026-12-09	Dec. 9, 2026	the day the reports were searched (UTC)	lda.gov searches of 2026-12-09

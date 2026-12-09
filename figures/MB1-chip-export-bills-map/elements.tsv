@@ -1,0 +1,79 @@
+element_id	block	kind	size_px_on_1500	drawn	text	rests_on	typed_words
+h1	top	headline	56	yes	Reports filed for Anthropic name 9 chip and AI trade bills. House Foreign Affairs ordered 3 to be reported; none has been reported or passed.	D.named; C.hsfa00; ST.ordered_n; hr3447.committees; hr6875.committees; hr8170.committees; ST.reported_n; ST.passed_n	Reports filed for Anthropic name | chip and AI trade bills. House Foreign Affairs ordered | to be reported; none has been reported or passed.
+h1.alt	top	headline, the one alternative	56	no	Anthropic's own reports name 6 of 9 chip and AI trade bills; reports filed for it by 2 outside firms name 7. None has passed.	W.own.bills_n; D.named; W.outside.filers_n; W.outside.bills_n; ST.passed_n	Anthropic's own reports name | of | chip and AI trade bills; reports filed for it by | outside firms name | . None has passed.
+sub	top	sub-head: the control and the other direction	26	yes	These reports name 34 bills by number; 9 are among this Congress's 23 chip and AI trade measures. 19 of the 23 were referred to the two committees below: the 9, and 10 not named. Of the 10 members of each chamber who received the most in gifts from Anthropic's employees, 1 in each sponsors one of the 9.	L.n; D.n; D.named; D.two; D.other_two; BD.house_top10_n; BD.senate_top10_n; BD.house_top10_sponsoring; BD.senate_top10_sponsoring; C.hsfa00; C.ssbk00	These reports name | bills by number; | are among this Congress's | chip and AI trade measures. | of the | were referred to the two committees below: the | , and | not named. Of the | members of each chamber who received the most in gifts from Anthropic's employees, | in each sponsors one of the
+head.house	heads	committee head	26	yes	REFERRED TO HOUSE FOREIGN AFFAIRS	C.hsfa00	REFERRED TO and the committee's short name
+head.house.measure	committee_head_measure	committee head: members counted, the two multiples and the shares, in one block	23	yes	51 members, 0.95 times the House's gift dollars a member (0.50 without its three largest); 33.3% with any gift (House 34.6%).	CM.FA00.members_counted; CM.FA00.multiple; CM.FA00.multiple_without_its_three_largest; CM.FA00.pct_with_any_gift; CM.FA00.chamber_pct_with_any_gift	members, | times the House's gift dollars a member ( | without its three largest); | % with any gift (House | %).
+head.senate	heads	committee head	26	yes	REFERRED TO SENATE BANKING	C.ssbk00	REFERRED TO and the committee's short name
+head.senate.measure	committee_head_measure	committee head: members counted, the two multiples and the shares, in one block	23	yes	24 members, 1.30 times the Senate's gift dollars a member (0.77 without its three largest); 70.8% with any gift (Senate 63.0%).	CM.SSBK.members_counted; CM.SSBK.multiple; CM.SSBK.multiple_without_its_three_largest; CM.SSBK.pct_with_any_gift; CM.SSBK.chamber_pct_with_any_gift	members, | times the Senate's gift dollars a member ( | without its three largest); | % with any gift (Senate | %).
+r1.title	row1	short title	30	yes	Chip Security Act	hr3447.short_title	
+r1.pair	row1	how the two bills are joined	23	yes	Related bills, as the record marks them	P1.related	all typed from pairs.tsv
+r1.h.num	row1	bill number	32	yes	H.R. 3447	hr3447.number	
+r1.h.sponsor	row1	sponsor	23	yes	Huizenga, R-MI	S.H001058.name	the surname alone; , -
+r1.h.tile	row1	sponsor tile, filled	32	yes	$30,000	S.H001058.figure	$ and the whole dollar
+r1.h.rank	row1	place in the chamber	23	yes	Place 55 of 431, House	S.H001058.rank; M.House.n	Place | of | , | at $0
+r1.h.step	row1	furthest step, the record's words cut	23	yes	Ordered to be reported	hr3447.furthest_words; hr3447.furthest	the record's words, cut to the step
+r1.h.count	row1	clients naming the bill	23	yes	36 clients whose reports name it by number, 2025 Q2 to 2026 Q3	K.hr3447.clients; K.hr3447.first_q; K.hr3447.last_q	clients whose reports name it by number, | to (one quarter alone where the first is the last)
+r1.s.num	row1	bill number	32	yes	S. 1705	s1705.number	
+r1.s.sponsor	row1	sponsor	23	yes	Cotton, R-AR	S.C001095.name	the surname alone; , -
+r1.s.tile	row1	sponsor tile, filled	32	yes	$106,000	S.C001095.figure	$ and the whole dollar
+r1.s.rank	row1	place in the chamber	23	yes	Place 11 of 100, Senate	S.C001095.rank; M.Senate.n	Place | of | , | at $0
+r1.s.step	row1	furthest step, the record's words cut	23	yes	Referred	s1705.furthest_words; s1705.furthest	the record's words, cut to the step
+r1.s.count	row1	clients naming the bill	23	yes	35 clients whose reports name it by number, 2025 Q2 to 2026 Q3	K.s1705.clients; K.s1705.first_q; K.s1705.last_q	clients whose reports name it by number, | to (one quarter alone where the first is the last)
+r2.title	row2	short title	30	yes	GAIN AI Act of 2025	hr5885.short_title	
+r2.pair	row2	how the two bills are joined	23	yes	Same short title	P2.same_short_title	all typed from pairs.tsv
+r2.h.num	row2	bill number	32	yes	H.R. 5885	hr5885.number	
+r2.h.sponsor	row2	sponsor	23	yes	Moolenaar, R-MI	S.M001194.name	the surname alone; , -
+r2.h.tile	row2	sponsor tile, filled	32	yes	$31,750	S.M001194.figure	$ and the whole dollar
+r2.h.rank	row2	place in the chamber	23	yes	Place 50 of 431, House	S.M001194.rank; M.House.n	Place | of | , | at $0
+r2.h.step	row2	furthest step, the record's words cut	23	yes	Referred	hr5885.furthest_words; hr5885.furthest	the record's words, cut to the step
+r2.h.count	row2	clients naming the bill	23	yes	20 clients whose reports name it by number, 2025 Q4 to 2026 Q3	K.hr5885.clients; K.hr5885.first_q; K.hr5885.last_q	clients whose reports name it by number, | to (one quarter alone where the first is the last)
+r2.s.num	row2	bill number	32	yes	S. 3150	s3150.number	
+r2.s.sponsor	row2	sponsor	23	yes	Banks, R-IN	S.B001299.name	the surname alone; , -
+r2.s.tile	row2	sponsor tile, filled	32	yes	$67,000	S.B001299.figure	$ and the whole dollar
+r2.s.rank	row2	place in the chamber	23	yes	Place 22 of 100, Senate	S.B001299.rank; M.Senate.n	Place | of | , | at $0
+r2.s.step	row2	furthest step, the record's words cut	23	yes	Referred	s3150.furthest_words; s3150.furthest	the record's words, cut to the step
+r2.s.count	row2	clients naming the bill	23	yes	16 clients whose reports name it by number, 2025 Q4 to 2026 Q3	K.s3150.clients; K.s3150.first_q; K.s3150.last_q	clients whose reports name it by number, | to (one quarter alone where the first is the last)
+r3.title	row3	short title	30	yes	AI OVERWATCH Act	hr6875.short_title	
+r3.pair	row3	how the two bills are joined	23	yes	Same short title	P3.same_short_title	all typed from pairs.tsv
+r3.h.num	row3	bill number	32	yes	H.R. 6875	hr6875.number	
+r3.h.sponsor	row3	sponsor	23	yes	Mast, R-FL	S.M001199.name	the surname alone; , -
+r3.h.tile	row3	sponsor tile, filled	32	yes	$57,000	S.M001199.figure	$ and the whole dollar
+r3.h.rank	row3	place in the chamber	23	yes	Place 10 of 431, House	S.M001199.rank; M.House.n	Place | of | , | at $0
+r3.h.step	row3	furthest step, the record's words cut	23	yes	Ordered to be reported	hr6875.furthest_words; hr6875.furthest	the record's words, cut to the step
+r3.h.count	row3	clients naming the bill	23	yes	30 clients whose reports name it by number, 2025 Q4 to 2026 Q3	K.hr6875.clients; K.hr6875.first_q; K.hr6875.last_q	clients whose reports name it by number, | to (one quarter alone where the first is the last)
+r3.s.num	row3	bill number	32	yes	S. 4456	s4456.number	
+r3.s.sponsor	row3	sponsor	23	yes	Banks, R-IN	S.B001299.name	the surname alone; , -
+r3.s.tile	row3	sponsor tile, filled	32	yes	$67,000	S.B001299.figure	$ and the whole dollar
+r3.s.rank	row3	place in the chamber	23	yes	Place 22 of 100, Senate	S.B001299.rank; M.Senate.n	Place | of | , | at $0
+r3.s.step	row3	furthest step, the record's words cut	23	yes	Referred	s4456.furthest_words; s4456.furthest	the record's words, cut to the step
+r3.s.count	row3	clients naming the bill	23	yes	13 clients whose reports name it by number, 2026 Q2 to 2026 Q3	K.s4456.clients; K.s4456.first_q; K.s4456.last_q	clients whose reports name it by number, | to (one quarter alone where the first is the last)
+r4.title	row4	short title	30	yes	MATCH Act	hr8170.short_title	
+r4.pair	row4	how the two bills are joined	23	yes	Same official title; the short titles differ	P4.same_official_title_words; P4.same_short_title	all typed from pairs.tsv
+r4.h.num	row4	bill number	32	yes	H.R. 8170	hr8170.number	
+r4.h.sponsor	row4	sponsor	23	yes	Baumgartner, R-WA	S.B001322.name	the surname alone; , -
+r4.h.tile	row4	sponsor tile, white	32	yes	$0	S.B001322.figure	$0
+r4.h.rank	row4	place in the chamber	23	yes	282 of 431 at $0, House	S.B001322.figure; M.House.zero; M.House.n	Place | of | , | at $0
+r4.h.step	row4	furthest step, the record's words cut	23	yes	Ordered to be reported	hr8170.furthest_words; hr8170.furthest	the record's words, cut to the step
+r4.h.count	row4	clients naming the bill	23	yes	36 clients whose reports name it by number, 2026 Q2 to 2026 Q3	K.hr8170.clients; K.hr8170.first_q; K.hr8170.last_q	clients whose reports name it by number, | to (one quarter alone where the first is the last)
+r4.s.num	row4	bill number	32	yes	S. 4281	s4281.number	
+r4.s.sponsor	row4	sponsor	23	yes	Ricketts, R-NE	S.R000618.name	the surname alone; , -
+r4.s.tile	row4	sponsor tile, filled	32	yes	$234,500	S.R000618.figure	$ and the whole dollar
+r4.s.rank	row4	place in the chamber	23	yes	Place 1 of 100, Senate	S.R000618.rank; M.Senate.n	Place | of | , | at $0
+r4.s.step	row4	furthest step, the record's words cut	23	yes	Referred	s4281.furthest_words; s4281.furthest	the record's words, cut to the step
+r4.s.count	row4	clients naming the bill	23	yes	18 clients whose reports name it by number, 2026 Q2 to 2026 Q3	K.s4281.clients; K.s4281.first_q; K.s4281.last_q	clients whose reports name it by number, | to (one quarter alone where the first is the last)
+r5.title	row5	short title	30	yes	BLADE Act	s5252.short_title	
+r5.h.none	row5	no House bill on the list: the House bill of that title but for one word	23	yes	H.R. 8283 carries the same official title but for one word; no report read names it by number.	NT.hr8283.number; NT.hr8283.of_the_nine; NT.hr8283.words; NT.hr8283.named_by_number	carries the same official title but for one word; no report read names it by number.
+r5.s.num	row5	bill number	32	yes	S. 5252	s5252.number	
+r5.s.sponsor	row5	sponsor	23	yes	Hagerty, R-TN	S.H000601.name	the surname alone; , -
+r5.s.tile	row5	sponsor tile, filled	32	yes	$7,000	S.H000601.figure	$ and the whole dollar
+r5.s.rank	row5	place in the chamber	23	yes	Place 50 of 100, Senate	S.H000601.rank; M.Senate.n	Place | of | , | at $0
+r5.s.step	row5	furthest step, the record's words cut	23	yes	Referred	s5252.furthest_words; s5252.furthest	the record's words, cut to the step
+r5.s.count	row5	clients naming the bill	23	yes	5 clients whose reports name it by number, 2026 Q3	K.s5252.clients; K.s5252.first_q; K.s5252.last_q	clients whose reports name it by number, | to (one quarter alone where the first is the last)
+key.grid	key	grid key, the one key	23	yes	Grid, 2025 Q2 to 2026 Q3, filled if named by number; rows, by filer: Anthropic, Aquia Group, Fierce Government Relations.	N.grid_first; N.last; N.filers	Grid, | to | , filled if named by number; rows, by filer: Anthropic, Aquia Group, Fierce Government Relations (the filers' names as filed, AQUIA GROUP INC. and FIERCE GOVERNMENT RELATIONS, in ordinary capitals)
+key.dots	key	dots key: the six stations of each track; Anthropic inside each count	23	yes	Dots: introduced, referred, mark-up, ordered to be reported, reported, passed; red if reached. Counts include Anthropic.	hr3447.furthest; s1705.furthest; K.hr3447.anthropic; K.hr5885.anthropic; K.hr6875.anthropic; K.hr8170.anthropic; K.s1705.anthropic; K.s3150.anthropic; K.s4281.anthropic; K.s4456.anthropic; K.s5252.anthropic	all typed: the six stations in the record's words, cut
+key.tile	key	tile key	23	yes	Tile: gifts to the sponsor in any year, not to the bill, from people who list Anthropic as their employer.		all typed
+foot1	foot	the two cautions	24	yes	A record of gifts shows who gave and who received, not why. Naming a bill in a lobbying report is not a position on it.		the two cautions in the words given
+foot2	foot	the roster and the census day	23	yes	Bill steps as of Dec. 4, 2026; members as listed on Dec. 7, 2026, each counted on every committee; clients' reports searched Dec. 9, 2026.	A.newest; M.roster_day; K.census_day	Bill steps as of | ; members as listed on | , each counted on every committee; clients' reports searched
+foot3	foot	the standing notice	23	yes	Made by scripts and AI models; not checked by a person.		standing notice
+foot4	foot	sources	23	yes	Sources: lda.gov · govinfo.gov · github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts		sources
