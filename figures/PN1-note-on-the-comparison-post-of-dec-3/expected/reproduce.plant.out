@@ -1,0 +1,13 @@
+PASS the roster table lists 24 members of the Senate Banking Committee (24)
+PASS the post's three Anthropic lines fit the 24 without one member, and only one: ['Tina Smith']
+PASS lines.tsv holds six lines (6)
+PASS employees, Anthropic: the tables give $1,043,600.00 to 14 senators (column anthropic_employee_since_2026); the post gives $1,043,600 to 14; equal: yes
+FAIL employees, Nvidia: the tables give $7,869.85 to 8 senators (column nvidia_employee_since_2026); the post gives $7,300 to 6; equal: no
+PASS company PAC, Anthropic: the tables give $30,000.00 to 12 senators (column anthropic_pac_since_2026); the post gives $30,000 to 12; equal: yes
+PASS company PAC, Nvidia: the tables give $0.00 to 0 senators (column nvidia_pac_since_2026_dollars); the post gives $0; equal: yes
+PASS lobbyists named on the company's filings, Anthropic: the tables give $49,000.00 to 12 senators (column anthropic_lobbyist_since_2026); the post gives $49,000 to 12; equal: yes
+PASS lobbyists named on the company's filings, Nvidia: the tables give $22,750.00 to 9 senators (column nvidia_lobbyist_since_2026); the post gives $15,250 to 7; equal: no
+PASS Nvidia employees' lines since Jan. 1, 2026: 45 lines, $7,868.85; without the 4 lines of FEC reports 2057411 and 2058201 ($66.15): $7,802.70
+PASS senators with under $200 on the Nvidia employees' line: 4 of the 8 on it
+PASS the second count of Anthropic employees' gifts since Jan. 1, 2026: $1,049,200.00 to 16 senators
+SELF-TEST: the planted dollar is caught (a FAIL line above)

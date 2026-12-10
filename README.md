@@ -215,6 +215,14 @@ Each folder under `figures/` holds one figure as built, the table of every strin
 | The TRACE Act's two sponsors, as their release of Dec. 9, 2026 names them, each received gifts from people who list Anthropic as their employer: John Moolenaar $31,750 from 6 people (50th of 431 House members as listed Dec. 7, 2026) and Josh Gottheimer $24,000 from 2 people (tied 68th); 149 of the 431 received such a gift. | [figures/TR1-trace-act-two-sponsors/](figures/TR1-trace-act-two-sponsors/) |
 | Anthropic's lobbyists and advisory council, by the past government posts the filings and its release list: 49 lobbyists are named on the 80 lobbying filings whose client is Anthropic (2023 to the third quarter of 2026; 14 filed by Anthropic itself, 66 by outside firms); 39 list a covered position; 15 match a word list fixed before it was applied, 12 of them drawn in the filing's words. The same list picks 10 of the 31 with a covered position on Nvidia's filings. The advisory council's 11 members are those named in Anthropic's release of Aug. 27, 2025, and are not lobbyists. | [figures/AR1-anthropic-roster-by-name/](figures/AR1-anthropic-roster-by-name/) |
 
+## Notes on posts
+
+A dated note sets the lines of a post beside this repository's tables where the two differ, with the reason and a script that rebuilds the tables' side. A note holds no picture. Counted and compared by script; not checked by a person.
+
+| Note | Folder |
+|---|---|
+| The comparison post of Dec. 3, 2026 (Anthropic and Nvidia, Senate Banking, since January 2026), line by line beside the tables | [figures/PN1-note-on-the-comparison-post-of-dec-3/](figures/PN1-note-on-the-comparison-post-of-dec-3/) |
+
 ## Reproduce
 
 With Python 3.11 or later and NumPy 2.3.5, run `python3 reproduce.py` from the repository root. It works offline, writes to a new directory and ends with `REPRODUCED` or `NOT REPRODUCED` with the differences. [Instructions for independent and AI-agent reproduction](AGENTS.md) · [Data dictionary and file hashes](DATA.md) · [License](LICENSE)

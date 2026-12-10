@@ -4,7 +4,7 @@ b2596aa2fcc89fc629ef146ac417e7f3bdb472f5872833133109b03c0a83f39f  .gitignore
 9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411  LICENSE
 1e8427f90c0d2258191698b94b69dde068a03a948441c8edd9b270b79c2dadd1  METHODS.md
 da9ee0223c65fbfd630a6e3b59f8d8778b6f63d7d76b9be7b0852ed1c2c2884a  PLAN-NEXT-WINDOWS.md
-2379bc7b6b155ba0a26f9b6ca0272838dd6452731c83b095e19fed2885b886b0  README.md
+9a61fa42e0f4d9543028927d8d1707e9b946bcb1bd5735399880cea1229d9d2d  README.md
 77095dbe174d6f48df30a5c4b5b9f0a71972fac09a2693a1511dd41c4d52c645  cards/README.md
 1d801339b4d5b2a29cdaada2af81f10ff90773b2656db67c041e5ffc62ef1bf3  cards/both/a1-staircase.html
 310fa95882960c5c73a127fae271c23c643f6a4c2db89e9b8d57affb99eef59e  cards/both/a1-staircase.png
@@ -1344,6 +1344,16 @@ f10054a922c7efbe31eafa0fd818d9461f2efe47edacc8ae5beca6d114a08f3a  figures/OB1-fr
 59544851c4b12913e5989609b3526d9415b0d38250463e0906e06eb03c77c55e  figures/OB1-frontier-act-whole-act-card/record/positions.tsv
 91e1cc72765ce754dea75f8a99086f1e724267275f1f7e2c13108429b04c3b29  figures/OB1-frontier-act-whole-act-card/record/sponsor_lines_main_count.tsv
 447e9a9b179ede524a3e23701c9987ab409f963249274d50f4822b895a49d65c  figures/OB1-frontier-act-whole-act-card/sources.tsv
+f13a1b7039d8464d1610288ac5b5076834bd8b9a926cda975fe469e4dead0714  figures/PN1-note-on-the-comparison-post-of-dec-3/CHECKS.md
+c5b7f26b3933d331f082858bd84595a230c057b18667267c927d57e208b02498  figures/PN1-note-on-the-comparison-post-of-dec-3/LIMITS.md
+7fd6606233c057b11a8929bafe5ae1646070f3a4c7c669f323efce9027308116  figures/PN1-note-on-the-comparison-post-of-dec-3/MANIFEST.sha256
+8112a41b3b2f26336d1aa64f0560e7850a4c25ea613fdf7bfe95e49f908a8c47  figures/PN1-note-on-the-comparison-post-of-dec-3/NOTE.md
+3707fba83aedbb1f08bcb858b7233095fc333d31815707be178305d54436b543  figures/PN1-note-on-the-comparison-post-of-dec-3/REPRODUCE.md
+62083a127f0bcd53d079b6f99cef6bfae4e6bd569cd1fdd3d5cd68e230766da3  figures/PN1-note-on-the-comparison-post-of-dec-3/build/reproduce.py
+a6209ea8992c993a697ed61cc3a894bfe223a61559e0603c29aefbb35699749e  figures/PN1-note-on-the-comparison-post-of-dec-3/expected/reproduce.out
+8feec85dd18998aadf279f48ec59161676aa1b510d57ed76d8a830c0d01bb4cd  figures/PN1-note-on-the-comparison-post-of-dec-3/expected/reproduce.plant.out
+c5db1e30dc077cb130facf8f41230361f74fc609b2ff572aefb7d43867cd0ef1  figures/PN1-note-on-the-comparison-post-of-dec-3/lines.tsv
+75a294ca964bd28c1bb944c84d4f7274299cef475a8296ba9e3e9b9db18199de  figures/PN1-note-on-the-comparison-post-of-dec-3/record/counts_made_on_dec_3.tsv
 9e91480872f862bc19fd3fd63f0abfe3b1cd0091cd84a37744f84e98fb9ddb8d  figures/SAFE-AI-Act-draft-authors-card/CHECKS.md
 35bd57fa2d76adb776c936318c0a2e33e42b9b58461646c7165291ad140bdd99  figures/SAFE-AI-Act-draft-authors-card/LIMITS.md
 8163ad3123273b13739dc89800771e61919e2e98ff2fb9799899c79afeffebc3  figures/SAFE-AI-Act-draft-authors-card/MANIFEST.sha256

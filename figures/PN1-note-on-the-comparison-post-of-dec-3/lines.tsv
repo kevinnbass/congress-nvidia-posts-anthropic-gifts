@@ -1,0 +1,7 @@
+channel	company	post_usd	post_senators	tables_usd	tables_senators	tables_column	post_equals_tables
+employees	Anthropic	1043600	14	1043600.00	14	anthropic_employee_since_2026	yes
+employees	Nvidia	7300	6	7868.85	8	nvidia_employee_since_2026	no
+company PAC	Anthropic	30000	12	30000.00	12	anthropic_pac_since_2026	yes
+company PAC	Nvidia	0		0.00	0	nvidia_pac_since_2026_dollars	yes
+lobbyists named on the company's filings	Anthropic	49000	12	49000.00	12	anthropic_lobbyist_since_2026	yes
+lobbyists named on the company's filings	Nvidia	15250	7	22750.00	9	nvidia_lobbyist_since_2026	no

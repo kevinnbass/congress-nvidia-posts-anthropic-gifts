@@ -1,0 +1,9 @@
+written_utc	written_central	what	channel	usd	gifts	senators	how_counted
+2026-12-03T23:21:41Z	5:21 PM CST	the draft	Nvidia employees, since Jan. 1, 2026	7256.45	37	6	one reading of the Federal Election Commission's bulk file of contributions (each line once); two senators' rows from a count of Nov. 30
+2026-12-03T23:21:41Z	5:21 PM CST	the draft	lobbyists named on Nvidia's filings, since Jan. 1, 2026	15250.00	15	7	a match of lobbyists' names against the lobbyists' own contribution reports
+2026-12-03T23:30:33Z	5:30 PM CST	the post	Nvidia employees, since January 2026	7300		6	the draft, rounded
+2026-12-03T23:30:33Z	5:30 PM CST	the post	lobbyists named on Nvidia's filings, since January 2026	15250		7	the draft
+2026-12-03T23:39:12Z	5:39 PM CST	the full count	Nvidia employees, since Jan. 1, 2026	7802.70	41	8	the code used for Anthropic's employees with the employer changed: gifts through conduits, 48-hour notices, the shares joint fundraising committees report; filings on file through Dec. 2, 2026
+2026-12-03T23:39:12Z	5:39 PM CST	the full count	lobbyists named on Nvidia's filings, since Jan. 1, 2026	22750.00	18	9	the rule used for Anthropic's lobbyists with the client changed: named on a registration or a report for the client that covers the quarter of the gift; reports on file through June 30, 2026
+2026-12-10		the tables at this repository's head	Nvidia employees, since Jan. 1, 2026	7868.85	45	8	data/money/member_totals.tsv, column nvidia_employee_since_2026; the 45 lines are in data/money/employee_lines.tsv (the full count and four lines of FEC reports 2057411 and 2058201)
+2026-12-10		the tables at this repository's head	lobbyists named on Nvidia's filings, since Jan. 1, 2026	22750.00		9	data/money/member_totals.tsv, column nvidia_lobbyist_since_2026
