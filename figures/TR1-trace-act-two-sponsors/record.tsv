@@ -1,0 +1,35 @@
+id	value	what	source
+MOOL.fig	31750.00	John Moolenaar: gifts from people who list Anthropic as their employer, the study's main count	record/gift_lines.tsv; record/member_totals_rows.tsv
+MOOL.people	6	the people behind them	record/gift_lines.tsv
+MOOL.gifts	7	the gift lines	record/gift_lines.tsv
+MOOL.first	2025-09-29	the earliest gift date	record/gift_lines.tsv
+MOOL.last	2026-10-14	the latest gift date	record/gift_lines.tsv
+MOOL.2026	27750.00	the dollars dated 2026	record/gift_lines.tsv
+MOOL.place	50	place among the House members	record/house_members_dec7.tsv
+MOOL.ties	1	members at that amount	record/house_members_dec7.tsv
+MOOL.pac	0.00	gifts of AnthroPAC, the company's PAC	record/member_totals_rows.tsv
+MOOL.lob	0.00	gifts from lobbyists named on Anthropic's filings	record/member_totals_rows.tsv
+GOTT.fig	24000.00	Josh Gottheimer: gifts from people who list Anthropic as their employer, the study's main count	record/gift_lines.tsv; record/member_totals_rows.tsv
+GOTT.people	2	the people behind them	record/gift_lines.tsv
+GOTT.gifts	6	the gift lines	record/gift_lines.tsv
+GOTT.first	2026-01-27	the earliest gift date	record/gift_lines.tsv
+GOTT.last	2026-01-31	the latest gift date	record/gift_lines.tsv
+GOTT.days	5	days from the earliest to the latest, both counted	record/gift_lines.tsv
+GOTT.cc	14000.00	to the campaign committee	record/gift_lines.tsv
+GOTT.lp	10000.00	to the leadership PAC	record/gift_lines.tsv
+GOTT.place	68	place among the House members	record/house_members_dec7.tsv
+GOTT.ties	3	members at that amount	record/house_members_dec7.tsv
+GOTT.pac	0.00	gifts of AnthroPAC, the company's PAC	record/member_totals_rows.tsv
+GOTT.lob	0.00	gifts from lobbyists named on Anthropic's filings	record/member_totals_rows.tsv
+HOUSE.n	431	House members as listed Dec. 7, 2026	record/house_members_dec7.tsv
+HOUSE.with	149	of them, with any such gift	record/house_members_dec7.tsv
+HOUSE.10k	93	of them, with 10,000 dollars or more	record/house_members_dec7.tsv
+GAIN.bill	H.R. 5885	the GAIN AI Act of 2025	record/bill_hr5885.tsv
+GAIN.day	2025-10-31	the day it was introduced	record/bill_hr5885.tsv
+GAIN.quarter	2025 Q4	the quarter of the one report of Anthropic's own that names it by number	record/namings_hr5885.tsv
+GAIN.clients	20	lobbying clients whose reports name it by number	record/clients_hr5885.tsv
+BILL.day	2026-12-09	the day the TRACE Act was introduced, as its sponsors' release gives it	R1
+GOTT.release	2026-05-18	the day of the release on Anthropic	R2
+GOTT.post	2026-05-19	the day of the post on the letter	X2
+AMODEI.day	2026-07-27	the day of the statement on open-weights models	A1
+LDA.through	2026-09-30	the last day of the third quarter of 2026, the latest the lobbying reports read cover	L2

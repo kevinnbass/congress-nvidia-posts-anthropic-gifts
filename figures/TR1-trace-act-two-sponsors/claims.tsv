@@ -1,0 +1,44 @@
+n	text	sentence	rests_on
+1	CLAIM	John Moolenaar and Josh Gottheimer want to register anyone who downloads powerful Chinese AI.	R1
+2	CLAIM	People who list Anthropic as their employer gave them $31,750 and $24,000.	MOOL.fig; GOTT.fig
+3	CLAIM	Congressmen, did an American AI company see your bill while you were writing it?	-
+4	LONG	Congressman, you and John Moolenaar put out a release on your TRACE Act.	R1
+5	LONG	I read it.	-
+6	LONG	Then I went to the filings on both of you.	-
+7	LONG	It starts with the bill.	-
+8	LONG	Platforms like Hugging Face and GitHub would have to "register anyone who uploads or downloads powerful AI models" from China and other foreign adversaries.	R1
+9	LONG	You said it shorter: "you shouldn't be able to do it anonymously."	X1
+10	LONG	That's a sign-in sheet for Chinese AI.	-
+11	LONG	Now, who competes with open models?	-
+12	LONG	Anthropic told its investors.	P1
+13	LONG	Its November prospectus says they "could exert pricing pressure on our offerings".	P1
+14	LONG	The same section names Google and OpenAI as rivals too.	P1
+15	LONG	So a register on Chinese open models is a register on a competitor's product.	-
+16	LONG	The summer's big letter for open models?	-
+17	LONG	Axios says Anthropic "was the only major company not to directly sign".	N2
+18	LONG	Anthropic's chief executive says it "has never advocated for a ban".	A1
+19	LONG	Fine.	-
+20	LONG	Your bill isn't a ban.	-
+21	LONG	It's a list of names.	-
+22	LONG	But that isn't all.	-
+23	LONG	Look at the money.	-
+24	LONG	Two people who list Anthropic as their employer gave you $24,000, in five days of January.	GOTT.people; GOTT.fig; GOTT.days
+25	LONG	Six such people gave Moolenaar $31,750.	MOOL.people; MOOL.fig
+26	LONG	The gifts went to you two, not to a bill.	-
+27	LONG	And you have plenty of company: 149 of 431 House members received such a gift.	HOUSE.with; HOUSE.n
+28	LONG	Then look at your own mail.	-
+29	LONG	You wrote to Dario Amodei about Anthropic's secrecy agreements.	R2
+30	LONG	Anthropic loosened them.	R2
+31	LONG	Your office put out a release with "Praises Anthropic" in the headline.	R2
+32	LONG	Letter in.	-
+33	LONG	Fix out.	-
+34	LONG	Praise.	-
+35	LONG	Now Moolenaar.	-
+36	LONG	Your partner on this bill also sponsors the GAIN AI Act, on AI chip exports.	GAIN.bill
+37	LONG	Anthropic's own lobbying report names that bill by number.	L1; GAIN.quarter
+38	LONG	So one sponsor praised the company.	R2
+39	LONG	The other's chip bill sits in its lobbying report.	L1
+40	LONG	Both got gifts from people who list it as their employer.	MOOL.fig; GOTT.fig
+41	LONG	And their new bill puts a register on Chinese open models, a kind of product its prospectus counts as competition.	R1; P1
+42	LONG	Every row is in the picture, with its date.	-
+43	LONG	Josh Gottheimer, John Moolenaar: did anyone at an American AI company see this bill while you were writing it?	-

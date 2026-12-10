@@ -1,0 +1,37 @@
+element_id	size_px_on_1500	text	rests_on
+h1	50	The TRACE Act's two sponsors each received gifts from people who list Anthropic as their employer.	MOOL.fig; GOTT.fig; R1
+sub	27	The sponsors' release of Dec. 9, 2026 says they introduced it that day and that it "would require open source platforms like Hugging Face and GitHub to register anyone who uploads or downloads powerful AI models, AI agents, and hacking tools developed by foreign adversaries including China".	R1; BILL.day
+hd.1	23	THE MEMBER, ON THE BILL	-
+hd.2	23	GIFTS TO THE MEMBER	-
+hd.3	23	ALSO ON FILE	-
+m1.name	38	John Moolenaar	R1
+m1.seat	23	R-Mich.; chairman, House Select Committee on the Chinese Communist Party	S1; C1
+m1.q	29	"If they host a Chinese model, they need to know who is using it"	R1
+m1.src	23	In the sponsors' release, Dec. 9, 2026	R1; BILL.day
+m1.fig	88	$31,750	MOOL.fig
+m1.who	25	from 6 people who list Anthropic as their employer	MOOL.people
+m1.when	24	7 gifts, Sept. 29, 2025 to Oct. 14, 2026	MOOL.gifts; MOOL.first; MOOL.last
+m1.where	23	All to the campaign committee, Moolenaar for Congress; $27,750 of it dated 2026	MOOL.2026; MOOL.fig
+m1.rank	25	50th of 431 House members	MOOL.place; HOUSE.n
+m1.none	23	AnthroPAC: none on file. Anthropic's lobbyists: none on file.	MOOL.pac; MOOL.lob
+m1.r1	26	Sponsors H.R. 5885, the GAIN AI Act of 2025, introduced Oct. 31, 2025	GAIN.bill; GAIN.day
+m1.r2	24	Anthropic's own lobbying report for 2025 Q4 names it by number. Reports for 20 lobbying clients name it, Anthropic among them.	GAIN.quarter; GAIN.clients; L1
+m2.name	38	Josh Gottheimer	R1
+m2.seat	23	D-N.J.; member, House Permanent Select Committee on Intelligence	C2
+m2.q	29	"if you're downloading or uploading this kind of software, you shouldn't be able to do it anonymously"	X1
+m2.src	23	Post on X, Dec. 9, 2026	X1; BILL.day
+m2.fig	88	$24,000	GOTT.fig
+m2.who	25	from 2 people who list Anthropic as their employer	GOTT.people
+m2.when	24	6 gifts, Jan. 27 to Jan. 31, 2026	GOTT.gifts; GOTT.first; GOTT.last
+m2.where	23	$14,000 to the campaign committee, Josh for Jersey; $10,000 to the leadership PAC, Jersey Values PAC (lighter blocks)	GOTT.cc; GOTT.lp
+m2.rank	25	Tied 68th of 431 House members	GOTT.place; HOUSE.n
+m2.none	23	AnthroPAC: none on file. Anthropic's lobbyists: none on file.	GOTT.pac; GOTT.lob
+m2.r1	26	"Gottheimer Praises Anthropic for Taking Action After Addressing His Concerns"	R2
+m2.r2	23	Headline of a release by the member's office, May 18, 2026	R2; GOTT.release
+m2.r3	26	"I sent a letter to Anthropic CEO Dario Amodei raising serious concerns"	X2
+m2.r4	23	Post on X, May 19, 2026, about the company's Project Glasswing	X2; GOTT.post
+ch.1	26	149 of 431 House members as listed Dec. 7 received such a gift, 93 of them $10,000 or more. The gifts went to the members, not to a bill.	HOUSE.with; HOUSE.n; HOUSE.10k
+ch.2	24	Anthropic's chief executive, July 27, 2026: "Anthropic has never advocated for a ban on open-weights models."	A1; AMODEI.day
+foot.1	23	A record of gifts shows who gave and who received, not why. Naming a bill in a lobbying report is not a position on it.	-
+foot.2	23	No lobbying report on file names the bill (reports on file run through Sept. 30, 2026). Each red block is one gift.	L2; LDA.through
+foot.3	23	Made by scripts and AI models; not checked by a person. Sources: FEC and lobbying filings; the members' release and posts; anthropic.com. github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts	-

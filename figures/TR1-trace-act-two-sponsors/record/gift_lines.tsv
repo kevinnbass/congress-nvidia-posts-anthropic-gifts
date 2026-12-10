@@ -1,0 +1,14 @@
+bioguide	member_key	seq	date	usd	kind	committee	name_as_filed	employer_as_filed	occupation_as_filed	filing_committee_id	filing_file	filing_line_no	filing_tran	pack_public_url
+M001194	moolenaar	1	2025-09-29	4000.0	campaign committee	MOOLENAAR FOR CONGRESS	Ziegler, Daniel	Anthropic PBC	Machine Learning Researcher	C00561530	1920520	158	A371EC10C562C4B66A9F	https://docquery.fec.gov/cgi-bin/fecimg/?202510159791107767
+M001194	moolenaar	2	2026-04-29	3000.0	campaign committee	MOOLENAAR FOR CONGRESS	Ziegler, Daniel	Anthropic PBC	Machine Learning Researcher	C00561530	1993939	41	A47418FEB557448ABB0F	https://docquery.fec.gov/cgi-bin/fecimg/?202607159875161796
+M001194	moolenaar	3	2026-05-16	7000.0	campaign committee	MOOLENAAR FOR CONGRESS	Lin, Tao	Anthropic PBC	Member of Technical Staff	C00561530	1993939	70	AA99CB4EE9F784B62B18	https://docquery.fec.gov/cgi-bin/fecimg/?202607159875161806
+M001194	moolenaar	4	2026-05-19	7000.0	campaign committee	MOOLENAAR FOR CONGRESS	Bricken, Trenton	Anthropic PBC	Researcher	C00561530	1993939	75	A23569CB6098445F8884	https://docquery.fec.gov/cgi-bin/fecimg/?202607159875161808
+M001194	moolenaar	5	2026-05-20	7000.0	campaign committee	MOOLENAAR FOR CONGRESS	Lofgren, Peter	Anthropic PBC	Member of Technical Staff	C00561530	1993939	83	ACF554AC791024C148D3	https://docquery.fec.gov/cgi-bin/fecimg/?202607159875161810
+M001194	moolenaar	6	2026-10-06	3500.0	campaign committee	MOOLENAAR FOR CONGRESS	Burns, Collin	Anthropic	Member of Technical Staff	C00561530	2039153	7	A281697EDD5DE48C3916	
+M001194	moolenaar	7	2026-10-14	250.0	campaign committee	MOOLENAAR FOR CONGRESS	Huang, Sihao	Anthropic	Member of Technical Staff	C00561530	2039153	18	A6B6E458BF70940818D9	
+G000583	gottheimer	1	2026-01-27	3500.0	campaign committee	JOSH FOR JERSEY	Bills, Steven	Anthropic	AI Researcher	C00573949	1978357	735	10816088	https://docquery.fec.gov/cgi-bin/fecimg/?202605219870205814
+G000583	gottheimer	2	2026-01-27	3500.0	campaign committee	JOSH FOR JERSEY	Bills, Steven	Anthropic	AI Researcher	C00573949	1978357	823	10816089	https://docquery.fec.gov/cgi-bin/fecimg/?202605219870205843
+G000583	gottheimer	3	2026-01-30	3500.0	campaign committee	JOSH FOR JERSEY	Markov, Todor	Anthropic	Member of Technical Staff	C00573949	1978357	85	10816090	https://docquery.fec.gov/cgi-bin/fecimg/?202605219870205597
+G000583	gottheimer	4	2026-01-30	3500.0	campaign committee	JOSH FOR JERSEY	Markov, Todor	Anthropic	Member of Technical Staff	C00573949	1978357	174	10816091	https://docquery.fec.gov/cgi-bin/fecimg/?202605219870205627
+G000583	gottheimer	5	2026-01-31	5000.0	leadership PAC	JERSEY VALUES PAC	Markov, Todor	Anthropic	Member of Technical Staff	C00652164	1948804	5	10821301	https://docquery.fec.gov/cgi-bin/fecimg/?202602209834837559
+G000583	gottheimer	6	2026-01-31	5000.0	leadership PAC	JERSEY VALUES PAC	Bills, Steven	Anthropic	AI Researcher	C00652164	1948804	9	10821303	https://docquery.fec.gov/cgi-bin/fecimg/?202602209834837561
