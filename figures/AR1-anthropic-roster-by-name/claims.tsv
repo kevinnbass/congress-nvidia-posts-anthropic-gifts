@@ -1,0 +1,45 @@
+n	text	sentence	rests_on
+1	CLAIM	Anthropic's lobbying filings name 49 lobbyists; 39 list a past government post.	A.lobbyists; A.with
+2	CLAIM	Among the posts: CIA clandestine service officer, NSC staff officer, White House, Treasury, Justice.	quotes.tsv lobbyists 155100 (CIA), 152778 (NSC), 151130, 149822, 152173 (White House), 154391, 152567 (Treasury), 145616 (Justice)
+3	CLAIM	Its advisory council, not lobbyists: 11 named in Aug. 2025, one a former deputy director of CIA.	C.members; sources.tsv REL (named Aug. 27, 2025); quotes.tsv the drawn words on David S. Cohen
+4	LONG	Anthropic sells itself as the safety lab.	-
+5	LONG	So I went to the record of who carries its case in Washington.	-
+6	LONG	Two records.	sources.tsv LA-*, REL
+7	LONG	The lobbying filings whose client is Anthropic, 2023 through the third quarter of 2026.	A.filings; sources.tsv LA-*
+8	LONG	And Anthropic's own release on its advisory council.	sources.tsv REL
+9	LONG	The disclosure law requires the filings to list certain past government posts of each lobbyist.	LIMITS.md point 1
+10	LONG	It calls them covered positions.	LIMITS.md point 1
+11	LONG	So you can read the roster in the filings' own words.	record/rows.tsv
+12	LONG	It starts with the council.	-
+13	LONG	Aug. 27, 2025.	sources.tsv REL
+14	LONG	Anthropic announces its National Security and Public Sector Advisory Council.	sources.tsv REL (headline and first paragraph)
+15	LONG	Among the members: a "former Deputy Director of CIA".	quotes.tsv the paragraphs on David S. Cohen and Patrick M. Shanahan
+16	LONG	A "former Acting Secretary of Defense".	quotes.tsv the paragraph on Patrick M. Shanahan
+17	LONG	That is the company's own list.	sources.tsv REL
+18	LONG	Not a critic's.	-
+19	LONG	Then the lobbyists.	-
+20	LONG	Dec. 1, 2025.	record/rows.tsv 152778, 150286: filing 172432ea-dba7-488d-a8de-b4744a91d884 (Registration, posted 2025-12-01)
+21	LONG	Fierce Government Relations registers to lobby for Anthropic.	filing 172432ea-dba7-488d-a8de-b4744a91d884 (Registration, registrant FIERCE GOVERNMENT RELATIONS, posted 2025-12-01)
+22	LONG	One lobbyist on the registration lists "NSC-Staff Officer".	quotes.tsv lobbyist 152778
+23	LONG	Another lists a post in the "Executive Office of the President".	quotes.tsv lobbyist 150286
+24	LONG	Oct. 15, 2026.	record/rows.tsv 155100: filing 62079cf1-23ea-4988-918e-c690b0f61217 (3rd Quarter - Report, posted 2026-10-15)
+25	LONG	Ballard Partners files its third-quarter report for Anthropic.	filing 62079cf1-23ea-4988-918e-c690b0f61217 (3rd Quarter - Report, registrant BALLARD PARTNERS, posted 2026-10-15)
+26	LONG	A name that is new to Anthropic's filings lists "Clandestine Service Officer, CIA 2003-2009".	record/rows.tsv 155100 (first_quarter 2026 Q3, 1 filing); quotes.tsv lobbyist 155100
+27	LONG	Read that again.	quotes.tsv lobbyist 155100
+28	LONG	A former CIA clandestine officer, on a lobbying report for the safety lab.	quotes.tsv lobbyist 155100
+29	LONG	But that isn't all.	-
+30	LONG	Anthropic's own filings name a lobbyist whose past posts include the "U.S. Department of Justice Office of Legislative Affairs" and the Drug Enforcement Administration.	record/rows.tsv 145616 (registrant ANTHROPIC); quotes.tsv lobbyist 145616
+31	LONG	Another lists the White House twice.	record/rows.tsv 151130 (registrant ANTHROPIC); quotes.tsv lobbyist 151130
+32	LONG	The outside firms add Treasury twice, and a former ambassador.	record/rows.tsv 154391, 152567, 114736; quotes.tsv
+33	LONG	Now count.	-
+34	LONG	49 lobbyists on the filings.	A.lobbyists
+35	LONG	39 list a past government post.	A.with
+36	LONG	15 of those match a word list of security, White House, department and committee posts, published with the data.	A.picked; build/rule_words.tsv
+37	LONG	That is the shape of the Anthropic Network in Washington.	- (the name is the author's); record/rows.tsv order groups 1 to 3
+38	LONG	Intelligence, the National Security Council, the White House, the departments.	record/rows.tsv; elements.tsv
+39	LONG	None of this is hidden.	sources.tsv
+40	LONG	It is on the government's own disclosure site and the company's own website.	sources.tsv LA-* (lda.gov), REL
+41	LONG	You just have to read them by name.	-
+42	LONG	So here is the question for you.	-
+43	LONG	When the lab that asks Washington to write the rules for AI staffs its Washington roster this way, whose rules do you think come out?	-
+44	LONG	Repo to reproduce this analysis https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/tree/main/figures/AR1-anthropic-roster-by-name	-

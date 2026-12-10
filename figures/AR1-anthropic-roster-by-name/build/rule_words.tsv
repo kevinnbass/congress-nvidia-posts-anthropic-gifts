@@ -1,0 +1,130 @@
+group	kind	term
+0	mask	artificial intelligence
+4	phrase	Intelligence Committee
+4	phrase	Committee on Intelligence
+4	phrase	Select Committee on Intelligence
+4	phrase	Armed Services
+4	phrase	Foreign Affairs
+4	phrase	Foreign Relations
+4	phrase	Appropriations
+4	phrase	Homeland Security Committee
+4	phrase	Committee on Homeland Security
+4	phrase	Homeland Security and Governmental Affairs
+4	phrase	Select Committee on China
+4	phrase	China Select Committee
+4	phrase	Select Committee on the CCP
+4	phrase	Select Committee on the Chinese Communist Party
+4	phrase	Select Committee on Strategic Competition
+4	phrase	Select Committee on the Strategic Competition
+4	phrase	Strategic Competition between the United States and the Chinese Communist Party
+4	letters	HPSCI
+4	letters	SSCI
+4	letters	SASC
+4	letters	HASC
+4	letters	HFAC
+4	letters	SFRC
+4	letters	HSGAC
+1	phrase	Intelligence
+1	phrase	Central Intelligence Agency
+1	phrase	National Security Agency
+1	phrase	National Security Council
+1	phrase	National Security Advisor
+1	phrase	National Security Adviser
+1	phrase	National Security Staff
+1	phrase	Homeland Security Council
+1	phrase	Cyber Command
+1	phrase	National Counterterrorism Center
+1	letters	CIA
+1	letters	NSA
+1	letters	NSC
+1	letters	ODNI
+1	letters	DNI
+1	letters	DIA
+1	letters	NGA
+1	letters	NRO
+1	letters	NCTC
+1	letters	CYBERCOM
+2	phrase	White House
+2	phrase	Executive Office of the President
+2	phrase	Office of Management and Budget
+2	phrase	Office of Science and Technology Policy
+2	phrase	National Economic Council
+2	phrase	Domestic Policy Council
+2	phrase	Council of Economic Advisers
+2	phrase	Office of the Vice President
+2	phrase	Vice President of the United States
+2	phrase	Assistant to the President
+2	phrase	Office of the President
+2	phrase	United States Trade Representative
+2	phrase	U.S. Trade Representative
+2	phrase	National Cyber Director
+2	letters	EOP
+2	letters	OMB
+2	letters	OSTP
+2	letters	USTR
+2	letters	ONCD
+3	phrase	Department of Defense
+3	phrase	Defense Department
+3	phrase	Secretary of Defense
+3	phrase	Pentagon
+3	phrase	Joint Chiefs
+3	phrase	Department of the Army
+3	phrase	Department of the Navy
+3	phrase	Department of the Air Force
+3	phrase	Army
+3	phrase	Navy
+3	phrase	Air Force
+3	phrase	Marine Corps
+3	phrase	Defense Advanced Research Projects Agency
+3	phrase	Department of State
+3	phrase	State Department
+3	phrase	Secretary of State
+3	phrase	U.S. Embassy
+3	phrase	Ambassador
+3	phrase	Department of Justice
+3	phrase	Justice Department
+3	phrase	Attorney General
+3	phrase	Federal Bureau of Investigation
+3	phrase	Drug Enforcement Administration
+3	phrase	Department of the Treasury
+3	phrase	Treasury
+3	phrase	Internal Revenue Service
+3	phrase	Office of Foreign Assets Control
+3	phrase	Department of Commerce
+3	phrase	Commerce Department
+3	phrase	Secretary of Commerce
+3	phrase	Bureau of Industry and Security
+3	phrase	National Telecommunications and Information Administration
+3	phrase	National Institute of Standards and Technology
+3	phrase	International Trade Administration
+3	phrase	Patent and Trademark Office
+3	phrase	Census Bureau
+3	phrase	National Oceanic and Atmospheric Administration
+3	phrase	Department of Homeland Security
+3	phrase	Homeland Security
+3	phrase	Customs and Border Protection
+3	phrase	Transportation Security Administration
+3	phrase	Cybersecurity and Infrastructure Security Agency
+3	phrase	Federal Emergency Management Agency
+3	phrase	Secret Service
+3	phrase	Coast Guard
+3	letters	DoD
+3	letters	DOD
+3	letters	OSD
+3	letters	DARPA
+3	letters	DOJ
+3	letters	FBI
+3	letters	DEA
+3	letters	IRS
+3	letters	OFAC
+3	letters	CFIUS
+3	letters	BIS
+3	letters	NTIA
+3	letters	NIST
+3	letters	USPTO
+3	letters	NOAA
+3	letters	DHS
+3	letters	CBP
+3	letters	TSA
+3	letters	CISA
+3	letters	FEMA

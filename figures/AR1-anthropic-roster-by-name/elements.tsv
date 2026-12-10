@@ -1,0 +1,84 @@
+element_id	size_px_on_1500	text	red_words	rests_on
+h1	48	Anthropic's lobbyists and advisory council, by the past government posts the filings and its release list		record.tsv
+band.1n	64	49		A.lobbyists
+band.1t	23	lobbyists named on Anthropic's lobbying filings		A.lobbyists
+band.2n	64	39		A.with
+band.2t	23	of them list a past government post (a covered position)		A.with
+band.3n	64	15		A.picked
+band.3t	23	of those match a published word list of security, White House, department and committee posts		A.picked; build/rule_words.tsv
+date	23	As filed through the third quarter of 2026; pages saved Dec. 10, 2026.		sources.tsv
+hd.L	24	LOBBYISTS NAMED ON ANTHROPIC'S LOBBYING FILINGS: THE PAST POST, IN THE FILING'S WORDS. IN RED, THE WORDS THE LIST MATCHED		record/rows.tsv
+hd.R	24	ITS ADVISORY COUNCIL, NOT LOBBYISTS: THE PAST POST, IN ITS RELEASE'S WORDS (AUG. 27, 2025)		record/council.tsv
+L01.name	25	JACOBUS VREEBURG		record/rows.tsv lobbyist 152778
+L01.meta	23	FIERCE GOVERNMENT RELATIONS, from 2025 Q4:		record/rows.tsv lobbyist 152778
+L01.words	23	"... NSC-Staff Officer ..."	NSC	quotes.tsv lobbyist 152778; record/hits.tsv
+L01.g	0	1		record/rows.tsv order_group
+L02.name	25	AMARYLLIS FOX KENNEDY		record/rows.tsv lobbyist 155100
+L02.meta	23	BALLARD PARTNERS, from 2026 Q3:		record/rows.tsv lobbyist 155100
+L02.words	23	"Clandestine Service Officer, CIA 2003-2009; Deputy Director, National Intelligence 2025-2026; OMB Program Associate Director, Intelligence & International Affairs 2025-2026; President's Intelligence Advisory Board 2025-2026."	CIA | Intelligence | OMB | Intelligence | Intelligence	quotes.tsv lobbyist 155100; record/hits.tsv
+L02.g	0	1		record/rows.tsv order_group
+L03.name	25	MARY CROGHAN		record/rows.tsv lobbyist 149822
+L03.meta	23	Anthropic's own reports, from 2025 Q1:		record/rows.tsv lobbyist 149822
+L03.words	23	"Project Mgr, Office of Cabinet Affairs/White House (Mar-Dec2020) ... Staff/Press Asst, Research/Press Asst, Staff, Cmte on Homeland Security (Apr2021-Aug2023) ..."	White House | Homeland Security	quotes.tsv lobbyist 149822; record/hits.tsv
+L03.g	0	2		record/rows.tsv order_group
+L04.name	25	LEAH HARRELSON GRAHAM		record/rows.tsv lobbyist 151130
+L04.meta	23	Anthropic's own reports, from 2025 Q2:		record/rows.tsv lobbyist 151130
+L04.words	23	"... Deputy Associate Director, The White House (Jan 2003-Apr 2005); Assistant, The White House (Feb 2002-Jan 2003) ..."	White House | White House	quotes.tsv lobbyist 151130; record/hits.tsv
+L04.g	0	2		record/rows.tsv order_group
+L05.name	25	PATRICK CLIFTON		record/rows.tsv lobbyist 150286
+L05.meta	23	FIERCE GOVERNMENT RELATIONS, from 2025 Q4:		record/rows.tsv lobbyist 150286
+L05.words	23	"Special Asst. to the President for Operations, Executive Office of the President, President Donald J. Trump (17-19)"	Executive Office of the President	quotes.tsv lobbyist 150286; record/hits.tsv
+L05.g	0	2		record/rows.tsv order_group
+L06.name	25	CHRISTOPHER C COX		record/rows.tsv lobbyist 32310
+L06.meta	23	NAVIGATORS GLOBAL LLC (FORMERLY DC NAVIGATORS, LLC), from 2026 Q1:		record/rows.tsv lobbyist 32310
+L06.words	23	"Deputy Assistant to the President for Legislative Affairs, White House"	Assistant to the President | White House	quotes.tsv lobbyist 32310; record/hits.tsv
+L06.g	0	2		record/rows.tsv order_group
+L07.name	25	MICAH KETCHEL		record/rows.tsv lobbyist 152173
+L07.meta	23	BALLARD PARTNERS, from 2026 Q1:		record/rows.tsv lobbyist 152173
+L07.words	23	"... Special Assistant to the President & Senior Advisor to the NSA, White House 2025 ..."	Assistant to the President | NSA | White House	quotes.tsv lobbyist 152173; record/hits.tsv
+L07.g	0	2		record/rows.tsv order_group
+L08.name	25	AUSTIN AGRELLA		record/rows.tsv lobbyist 145627
+L08.meta	23	AQUIA GROUP INC., from 2024 Q1:		record/rows.tsv lobbyist 145627
+L08.words	23	"Leg Dir, Rep. Will Hurd (2015-2019) Congressional Liaison, NTIA (2019-2020) ..."	NTIA	quotes.tsv lobbyist 145627; record/hits.tsv
+L08.g	0	3		record/rows.tsv order_group
+L09.name	25	RACHEL APPLETON		record/rows.tsv lobbyist 145616
+L09.meta	23	Anthropic's own reports, from 2024 Q1:		record/rows.tsv lobbyist 145616
+L09.words	23	"... Counsel, U.S. Department of Justice Office of Legislative Affairs (2021); Chief Policy Officer, U.S. Drug Enforcement Administration (2021-2022)"	Department of Justice | Drug Enforcement Administration	quotes.tsv lobbyist 145616; record/hits.tsv
+L09.g	0	3		record/rows.tsv order_group
+L10.name	25	CARLOS TRUJILLO		record/rows.tsv lobbyist 114736
+L10.meta	23	CONTINENTAL STRATEGY, LLC, from 2026 Q1:		record/rows.tsv lobbyist 114736
+L10.words	23	"Former US OAS Ambassador"	Ambassador	quotes.tsv lobbyist 114736; record/hits.tsv
+L10.g	0	3		record/rows.tsv order_group
+L11.name	25	JAMES CARTER		record/rows.tsv lobbyist 152567
+L11.meta	23	NAVIGATORS GLOBAL LLC (FORMERLY DC NAVIGATORS, LLC), from 2026 Q1:		record/rows.tsv lobbyist 152567
+L11.words	23	"... Deputy Assistant Secretary for Economic Policy, U.S. Department of Treasury"	Treasury	quotes.tsv lobbyist 152567; record/hits.tsv
+L11.g	0	3		record/rows.tsv order_group
+L13.name	25	CAROLINE FARR		record/rows.tsv lobbyist 154391
+L13.meta	23	CONTINENTAL STRATEGY, LLC, from 2026 Q3:		record/rows.tsv lobbyist 154391
+L13.words	23	"Senior Advisor, Department of Treasury"	Treasury	quotes.tsv lobbyist 154391; record/hits.tsv
+L13.g	0	3		record/rows.tsv order_group
+C01.name	25	Roy Blunt		record/council.tsv
+C01.words	23	"Former U.S. Senator for Missouri and member of the Select Committee on Intelligence"		quotes.tsv; record/council.tsv
+C02.name	25	David S. Cohen		record/council.tsv
+C02.words	23	"former Deputy Director of CIA"		quotes.tsv; record/council.tsv
+C03.name	25	Richard Fontaine		record/council.tsv
+C03.words	23	"a former foreign policy advisor to the late Senator John McCain"		quotes.tsv; record/council.tsv
+C04.name	25	Christopher Fonzone		record/council.tsv
+C04.words	23	"former General Counsel of ODNI"		quotes.tsv; record/council.tsv
+C05.name	25	Lisa E. Gordon-Hagerty		record/council.tsv
+C05.words	23	"former Under Secretary of Energy for Nuclear Security"		quotes.tsv; record/council.tsv
+C06.name	25	Josh Hodges		record/council.tsv
+C06.words	23	"formerly ... the Senior Director for Western Hemisphere Affairs at the National Security Council"		quotes.tsv; record/council.tsv
+C07.name	25	Jill M. Hruby		record/council.tsv
+C07.words	23	"former Under Secretary of Energy for Nuclear Security"		quotes.tsv; record/council.tsv
+C08.name	25	Mike Kuiken		record/council.tsv
+C08.words	23	"formerly National Security Advisor to Senate Majority Leader Chuck Schumer"		quotes.tsv; record/council.tsv
+C09.name	25	Dave Luber		record/council.tsv
+C09.words	23	"former Director of Cybersecurity at the National Security Agency"		quotes.tsv; record/council.tsv
+C10.name	25	Patrick M. Shanahan		record/council.tsv
+C10.words	23	"former Acting Secretary of Defense"		quotes.tsv; record/council.tsv
+C11.name	25	Jon Tester		record/council.tsv
+C11.words	23	"former Chairman of the Appropriations Subcommittee on Defense"		quotes.tsv; record/council.tsv
+foot.1	23	A covered position is a past post the disclosure law requires a filing to list; it does not say what the person does for the client.		LIMITS.md
+foot.2	23	And 3 more picked, listed in the entry: two lobbyists of one firm whose filings carry the same words, word for word, and one matched only by letters inside a Senate subcommittee's name.		A.not_drawn; A.not_drawn_same; A.not_drawn_letters
+foot.3	23	Sources: lda.gov; anthropic.com. Data, word list and code: github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts		sources.tsv

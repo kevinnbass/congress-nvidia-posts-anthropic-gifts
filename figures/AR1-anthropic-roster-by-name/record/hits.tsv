@@ -1,0 +1,31 @@
+lobbyist_id	name_as_filed	filing	term	kind	group	words_matched	in_the_drawn_wording
+155100	AMARYLLIS FOX KENNEDY	62079cf1-23ea-4988-918e-c690b0f61217	CIA	letters	1	CIA	yes
+155100	AMARYLLIS FOX KENNEDY	62079cf1-23ea-4988-918e-c690b0f61217	Intelligence	phrase	1	Intelligence	yes
+155100	AMARYLLIS FOX KENNEDY	62079cf1-23ea-4988-918e-c690b0f61217	OMB	letters	2	OMB	yes
+155100	AMARYLLIS FOX KENNEDY	62079cf1-23ea-4988-918e-c690b0f61217	Intelligence	phrase	1	Intelligence	yes
+155100	AMARYLLIS FOX KENNEDY	62079cf1-23ea-4988-918e-c690b0f61217	Intelligence	phrase	1	Intelligence	yes
+145627	AUSTIN AGRELLA	7c921e66-2c9a-4838-afc6-82fc4633c673	NTIA	letters	3	NTIA	yes
+114736	CARLOS TRUJILLO	abc974e3-a2b3-41a8-aa82-08e2fae4756c	Ambassador	phrase	3	Ambassador	yes
+154391	CAROLINE FARR	abc974e3-a2b3-41a8-aa82-08e2fae4756c	Treasury	phrase	3	Treasury	yes
+32310	CHRISTOPHER C COX	2797e93c-4d13-4570-aee7-d61488b3023e	Assistant to the President	phrase	2	Assistant to the President	yes
+32310	CHRISTOPHER C COX	2797e93c-4d13-4570-aee7-d61488b3023e	White House	phrase	2	White House	yes
+152778	JACOBUS VREEBURG	172432ea-dba7-488d-a8de-b4744a91d884	NSC	letters	1	NSC	yes
+152567	JAMES CARTER	2797e93c-4d13-4570-aee7-d61488b3023e	Treasury	phrase	3	Treasury	yes
+153955	JAMES WILLIAMS	9389667a-a5ea-4572-bf77-a71207627990	IRS	letters	3	IRS	yes
+61343	KIRSTEN CHADWICK	172432ea-dba7-488d-a8de-b4744a91d884	Assistant to the President	phrase	2	Assistant to the President	yes
+61343	KIRSTEN CHADWICK	172432ea-dba7-488d-a8de-b4744a91d884	White House	phrase	2	White House	yes
+151130	LEAH HARRELSON GRAHAM	df03939f-9d1d-4d6f-8798-54d9204993d7	White House	phrase	2	White House	yes
+151130	LEAH HARRELSON GRAHAM	df03939f-9d1d-4d6f-8798-54d9204993d7	White House	phrase	2	White House	yes
+149822	MARY CROGHAN	1fc93141-c0f8-4174-98dd-850afbed1b12	White House	phrase	2	White House	yes
+149822	MARY CROGHAN	1fc93141-c0f8-4174-98dd-850afbed1b12	Homeland Security	phrase	3	Homeland Security	yes
+152173	MICAH KETCHEL	bed8a620-9864-40dc-b2f7-ad2983a33d9b	Assistant to the President	phrase	2	Assistant to the President	no
+152173	MICAH KETCHEL	bed8a620-9864-40dc-b2f7-ad2983a33d9b	NSA	letters	1	NSA	no
+152173	MICAH KETCHEL	bed8a620-9864-40dc-b2f7-ad2983a33d9b	White House	phrase	2	White House	no
+152173	MICAH KETCHEL	62079cf1-23ea-4988-918e-c690b0f61217	Assistant to the President	phrase	2	Assistant to the President	yes
+152173	MICAH KETCHEL	62079cf1-23ea-4988-918e-c690b0f61217	NSA	letters	1	NSA	yes
+152173	MICAH KETCHEL	62079cf1-23ea-4988-918e-c690b0f61217	White House	phrase	2	White House	yes
+150286	PATRICK CLIFTON	172432ea-dba7-488d-a8de-b4744a91d884	Executive Office of the President	phrase	2	Executive Office of the President	yes
+145616	RACHEL APPLETON	28913e45-e929-40d7-882d-4bad45445577	Department of Justice	phrase	3	Department of Justice	yes
+145616	RACHEL APPLETON	28913e45-e929-40d7-882d-4bad45445577	Drug Enforcement Administration	phrase	3	Drug Enforcement Administration	yes
+62605	WILLIAM KIRK BLALOCK	172432ea-dba7-488d-a8de-b4744a91d884	Assistant to the President	phrase	2	Assistant to the President	yes
+62605	WILLIAM KIRK BLALOCK	172432ea-dba7-488d-a8de-b4744a91d884	White House	phrase	2	White House	yes
