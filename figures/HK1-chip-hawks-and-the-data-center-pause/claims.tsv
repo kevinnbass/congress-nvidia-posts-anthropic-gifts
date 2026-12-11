@@ -1,0 +1,61 @@
+n	text	sentence	rests_on
+1	claim	The 59 members of Congress for restricting chip exports (on two or more chip-export bills, or by own posts), on a data-center pause, Oct. 27 to Dec. 4: 0 for, 1 against, 16 a mention with no side, 42 no post found.	record.tsv n59, wide.two_or_more, A.for, A.against, A.mention, A.none; elements.tsv c1.date, c1.rule; LIMITS.md point 1
+2	claim	Pause posts are rare all over Congress: 3 of the 59, 24 of 463.	record.tsv base.n59_pause, n59, base.other_pause, base.other; LIMITS.md point 2
+3	claim_b	Of the 59 members of Congress for restricting chip exports, 9 have a position or a stated view on record on pausing data centers, each by name under its class on card 2.	record.tsv n59, D.position; rows.tsv drawn_on_card_2_as; elements.tsv c2.g*.hd; record/line_d/SUMMARY.txt line D
+4	long_post	I wrote that the chip-export crowd in Congress is "strangely silent" about colleagues calling for a data-center moratorium.	- the author's own post of Dec. 10, 2026 (its words quoted)
+5	long_post	So I went and checked, member by member.	- narration
+6	long_post	It starts with the roster.	- narration
+7	long_post	Fifty-nine members of Congress are on two or more of five chip-export bills, or have five or more own posts on Nvidia, chips or export controls, and are for restricting chip exports.	record.tsv n59, wide.two_or_more; record/by_member.tsv chips_class; LIMITS.md point 1
+8	long_post	Then one question for each of the 59.	- narration
+9	long_post	Where do you stand on pausing the data-center build-out at home?	- the question asked of each row
+10	long_post	The record: the members' own posts from Oct. 27 to Dec. 4, and the two moratorium bills then in Congress.	elements.tsv c1.date; LIMITS.md point 6
+11	long_post	For a pause: zero.	record.tsv A.for
+12	long_post	Against: one.	record.tsv A.against
+13	long_post	A mention of data centers with no side on a pause: 16.	record.tsv A.mention
+14	long_post	No post found on the build-out: 42.	record.tsv A.none
+15	long_post	Read that again.	- an aside
+16	long_post	Zero.	record.tsv A.for
+17	long_post	The one against is Rep. Richard McCormick.	record/by_member.tsv Richard McCormick class_key AGAINST_PAUSE
+18	long_post	On Oct. 28: "Pause data center construction? That's a pause on jobs, local tax base and investment Georgia communities are counting on."	quotes.tsv P-2115613475447697846; record/posts_quoted.tsv
+19	long_post	That is a position.	- inference from the quoted post
+20	long_post	It is the only one in the window.	record.tsv A.against = 1, A.for = 0
+21	long_post	So I looked outside the window.	- narration
+22	long_post	First where a lead pointed, then at every member's own releases and pages of 2026.	record/outside.tsv; record/line_d/line_d_by_member.tsv own_releases_and_pages_of_2026_searched; LIMITS.md point 5
+23	long_post	Sept. 29.	record/outside.tsv Elizabeth Warren date
+24	long_post	Sen. Elizabeth Warren on CNBC, in the network's own captions: "YOU DO A NATIONAL MORATORIUM UNTIL THE DATA CENTERS CAN ESTABLISH".	quotes.tsv S-CNBC-CAPTIONS; sources.tsv S-CNBC-CAPTIONS
+25	long_post	The condition that follows: data centers show the local community they pay their full costs.	record/outside.tsv Elizabeth Warren condition_or_limit (in our words)
+26	long_post	In December, after the window, Sen. Elissa Slotkin posts a plan with "three big pauses".	record/outside.tsv Elissa Slotkin; quotes.tsv P-2130452615414550706
+27	long_post	One is on "new data centers until states have their own development framework".	quotes.tsv P-2130452615414550706; record/posts_quoted.tsv
+28	long_post	But that isn't all.	- narration
+29	long_post	Rep. Michael Baumgartner sponsors a bill whose text prefers targeted measures "rather than broad restrictions, blanket moratoria".	record/outside.tsv Michael Baumgartner; quotes.tsv T-H.R.9419; record/texts/BILLS-119hr9419ih.htm
+30	long_post	Rep. Brian K. Fitzpatrick cosponsors a resolution on a right of States to pause.	record/outside.tsv Brian K. Fitzpatrick; quotes.tsv T-H.Res.1471
+31	long_post	Then the members' own pages.	- narration
+32	long_post	Rep. Patrick Ryan's newsletter thanks the Governor for New York's temporary moratorium.	record/outside.tsv Patrick Ryan; quotes.tsv T-W06; record/texts/W06.html
+33	long_post	Rep. John R. Moolenaar's campaign site backs moratoriums by States and localities until conditions are met.	record/outside.tsv John R. Moolenaar; quotes.tsv T-W20; record/texts/W20.html
+34	long_post	Rep. Elise M. Stefanik's op-ed is against New York's moratorium.	record/outside.tsv Elise M. Stefanik; quotes.tsv T-W21; record/texts/W21.html
+35	long_post	Sen. David McCormick calls a moratorium one side of a false choice and is for building under conditions.	record/outside.tsv David McCormick (the class as record/outside.tsv gives it); quotes.tsv T-H12
+36	long_post	So nine of the 59 have a position or a stated view on a pause.	record.tsv D.position; record/line_d/SUMMARY.txt line D
+37	long_post	For a national pause with a condition: two.	record.tsv D.national; record/line_d/SUMMARY.txt line D
+38	long_post	For a pause in one State: one.	record.tsv D.one_state; record/line_d/SUMMARY.txt line D
+39	long_post	For pauses by States and localities with a condition: one.	record.tsv D.states_localities; record/line_d/SUMMARY.txt line D
+40	long_post	Names a right of States to pause: one.	record.tsv D.right; record/line_d/SUMMARY.txt line D
+41	long_post	Against a pause: three.	record.tsv D.against; record/line_d/SUMMARY.txt line D
+42	long_post	Calls a moratorium one side of a false choice and is for building under conditions: one.	record.tsv D.false_choice; record/line_d/SUMMARY.txt line D
+43	long_post	None of these found for the other 50, on the members' own releases and pages of 2026 as far as read; two sites not read in full (Richard Blumenthal, Jeanne Shaheen); interviews and other outlets read only where a lead pointed.	record.tsv D.none, D.none_not_read_in_full; LIMITS.md point 5 (the limit word for word)
+44	long_post	The bills cut both ways.	- narration of the next two sentences
+45	long_post	27 of the 59 are on a bill on data centers: 21 on one whose title or text names them.	record.tsv bills.n59, bills.n59_names; record/bills_by_member.tsv counted_for_line_a (a title, or the text read)
+46	long_post	Another 6 are only on the Ratepayer Protection Act, which defines the facility by its computing load.	record.tsv bills.n59_definition; record/bills_found_by_a_summary.tsv H.R. 9340, S. 5028 (counted by the text's definition; the words are not in the text)
+47	long_post	On a bill that imposes a pause: zero.	record.tsv bills.imposes_roster
+48	long_post	That zero is the roster's.	record.tsv bills.imposes_roster, n59; LIMITS.md point 1
+49	long_post	Three members on one chip-export bill each, below the roster's line, are for a pause by an act or a post in the window.	record.tsv wide.not_drawn, wide.not_drawn_for_pause; record/chip_bills_by_member.tsv; LIMITS.md point 1
+50	long_post	Rep. André Carson and Rep. Steve Cohen cosponsor the moratorium bill in the House.	record/chip_bills_by_member.tsv André Carson, Steve Cohen (H.R. 9442, cosponsor, 2026-06-24)
+51	long_post	Sen. Josh Hawley posted for one in the window.	record/chip_bills_by_member.tsv Josh Hawley (one post, 2026-11-11)
+52	long_post	Now the funny part.	- an aside
+53	long_post	Posts on a pause are rare all over Congress.	record.tsv base.roster_pause, base.other_pause
+54	long_post	A post pairing data centers with a word of pause: 3 of the 62 roster members, 24 of the 463 others.	record.tsv base.roster_pause, base.roster, base.other_pause, base.other
+55	long_post	So this is the chip-control machine in Congress.	- the author's inference
+56	long_post	Chips going abroad get bills, cosponsors and posts.	record/by_member.tsv chips_class and chips_act_or_first_words (52 by a bill, 7 by posts)
+57	long_post	The build-out at home gets a mention, a condition, a no, or no post found.	record.tsv A.mention, D.national, D.against, A.none
+58	long_post	You were told chips are a national-security emergency.	- the author's inference
+59	long_post	The emergency stops at the data center.	- the author's inference
+60	long_post	Isn't that a little strange?	- the closing question, to the readers

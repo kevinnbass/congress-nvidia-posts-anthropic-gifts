@@ -1,0 +1,58 @@
+id	value	what	source
+roster	62	members on either frozen roster	record/by_member.tsv
+n59	59	of them, for restricting chip exports (chips_class FOR)	record/by_member.tsv
+n59.by_act	52	of the 59, for restricting by a chip-export bill	record/by_member.tsv
+n59.by_post	7	of the 59, for restricting by their own posts	record/by_member.tsv
+noside	3	on a roster, no side stated on chips (not among the 59)	record/by_member.tsv
+A.for	0	of the 59, for a pause by a bill or a post in the window	record/by_member.tsv class_key
+A.against	1	of the 59, against a pause by a bill or a post in the window	record/by_member.tsv class_key
+A.mention	16	of the 59, a mention of data centers with no side on a pause	record/by_member.tsv class_key
+A.none	42	of the 59, no post found on the build-out	record/by_member.tsv class_key
+B.found	8	of the 59, a statement or act found outside the two sources (the window's posts and the two moratorium bills)	record/outside.tsv | beside record/line_d/SUMMARY.txt line B: 'B. FOUND OUTSIDE THOSE TWO SOURCES, for 8 of the 59:'
+D.national	2	line D, the 59: for a national pause with a condition: Elissa Slotkin, Elizabeth Warren	record/outside.tsv outside_class; record/by_member.tsv class_key | beside record/line_d/SUMMARY.txt line D: 'for a national pause with a condition 2 (Elissa Slotkin, Elizabeth Warren)'
+D.one_state	1	line D, the 59: for a pause in one State: Patrick Ryan	record/outside.tsv outside_class; record/by_member.tsv class_key | beside record/line_d/SUMMARY.txt line D: 'for a pause in one State 1 (Patrick Ryan)'
+D.states_localities	1	line D, the 59: for pauses by States and localities with a condition: John R. Moolenaar	record/outside.tsv outside_class; record/by_member.tsv class_key | beside record/line_d/SUMMARY.txt line D: 'for pauses by States and localities with a condition 1 (John R. Moolenaar)'
+D.right	1	line D, the 59: names a right of States to pause: Brian K. Fitzpatrick	record/outside.tsv outside_class; record/by_member.tsv class_key | beside record/line_d/SUMMARY.txt line D: 'names a right of States to pause 1 (Brian K. Fitzpatrick)'
+D.against	3	line D, the 59: against a pause: Elise M. Stefanik, Michael Baumgartner, Richard McCormick	record/outside.tsv outside_class; record/by_member.tsv class_key | beside record/line_d/SUMMARY.txt line D: 'against a pause 3 (Elise M. Stefanik, Michael Baumgartner, Richard McCormick)'
+D.false_choice	1	line D, the 59: calls a moratorium one side of a false choice and is for building under conditions: David McCormick	record/outside.tsv outside_class; record/by_member.tsv class_key | beside record/line_d/SUMMARY.txt line D: 'calls a moratorium one side of a false choice and is for building under conditions 1 (David McCormick)'
+D.position	9	line D, the 59: with a class above (a position or a stated view on a pause)	record/outside.tsv; record/by_member.tsv class_key | the sum of the six counts of record/line_d/SUMMARY.txt line D: 9
+D.none	50	line D, the 59: none of these found; its limit: on the members' own releases and pages of 2026 as far as read; two sites not read in full (Richard Blumenthal, Jeanne Shaheen); interviews and other outlets read only where a lead pointed	record/outside.tsv; record/by_member.tsv | beside record/line_d/SUMMARY.txt line D: 'none of these found 50'
+D.none_not_read_in_full	2	of the 50 with none of these found, a site not read in full: Richard Blumenthal, Jeanne Shaheen	record/line_d/line_d_by_member.tsv own_releases_and_pages_of_2026_searched | beside record/line_d/SUMMARY.txt line D2: 'D2. Of the 50 with none found: 2 have a site that was NOT READ IN FULL (Jeanne Shaheen, Richard Blumenthal: ...)'
+D.none_lead_not_counted	2	of the 50 with none of these found, a lead that is not counted (LIMITS.md; never on a card)	record/line_d/line_d_by_member.tsv lead_only_not_counted | beside record/line_d/SUMMARY.txt line D2: '2 have a LEAD that is not counted (Ben Cline, Michael Lawler: ...)'
+bills.titled	58	bills and resolutions naming data centers in a title	record/bills_by_member.tsv
+bills.crs	12	bills found by a CRS summary	record/bills_by_member.tsv
+bills.crs_read	12	bills found by a CRS summary, text read	record/bills_by_member.tsv
+bills.not_read	0	bills found by a CRS summary whose text is not yet read	record/bills_by_member.tsv text_read
+bills.roster_titled	18	roster members on one or more titled bills	record/bills_by_member.tsv
+bills.crs_counted	7	bills found by a CRS summary whose text, read, names data centers (counted)	record/bills_by_member.tsv counted_for_line_a; record/texts/
+bills.crs_definition	2	bills found by a CRS summary whose text defines the facility by its computing load without the words (counted by the text's definition)	record/bills_by_member.tsv counted_for_line_a; record/bills_found_by_a_summary.tsv
+bills.crs_not_counted	3	bills found by a CRS summary whose text, read, neither names data centers nor defines such a facility (not counted: found by a summary; text read; does not name data centers)	record/bills_by_member.tsv counted_for_line_a; record/bills_found_by_a_summary.tsv
+bills.roster	28	roster members on a bill on data centers (its title or text names them, or its text defines the facility by its computing load)	record/bills_by_member.tsv
+bills.n59	27	of the 59, on a bill on data centers (its title or text names them, or its text defines the facility by its computing load)	record/bills_by_member.tsv counted_for_line_a; record/by_member.tsv
+bills.n59_names	21	of them, on a bill naming data centers in a title or in the text read	record/bills_by_member.tsv counted_for_line_a; record/by_member.tsv
+bills.n59_definition	6	of them, only by a bill whose text defines the facility by its computing load, without the words (Ratepayer Protection Act)	record/bills_by_member.tsv counted_for_line_a; record/bills_found_by_a_summary.tsv
+bills.n59_not_counted_only	2	of the 59, on a bill found by a CRS summary whose text neither names data centers nor defines such a facility, and on no bill counted	record/bills_by_member.tsv counted_for_line_a; record/bills_found_by_a_summary.tsv
+bills.ids	229	member ids on a bill on data centers (its title or text names them, or its text defines the facility by its computing load)	record/bills_by_member.tsv
+bills.ids_other	201	of them, not on the roster	record/bills_by_member.tsv
+bills.imposes_ids	22	member ids on a bill that imposes a pause	record/bills_by_member.tsv
+bills.imposes_roster	0	roster members on a bill that imposes a pause	record/bills_by_member.tsv
+base.roster	62	roster members with own posts in the two windows	record/posts_by_member.tsv
+base.other	463	other members with own posts in the two windows	record/posts_by_member.tsv
+base.roster_dc	19	roster members with a post naming data centers	record/posts_by_member.tsv
+base.other_dc	109	other members with a post naming data centers	record/posts_by_member.tsv
+base.roster_pause	3	roster members with a post pairing data centers with a word of pause	record/posts_by_member.tsv
+base.other_pause	24	other members with a post pairing data centers with a word of pause	record/posts_by_member.tsv
+base.n59	59	of the 59, members with own posts in the two windows	record/posts_by_member.tsv; record/by_member.tsv
+base.n59_dc	19	of the 59, a post naming data centers	record/posts_by_member.tsv; record/by_member.tsv
+base.n59_pause	3	of the 59, a post pairing data centers with a word of pause	record/posts_by_member.tsv; record/by_member.tsv
+roster.bills	46	on the bills roster (two or more chip-export bill families)	record/by_member.tsv
+roster.posts	26	on the posts roster (five or more own posts tagged Nvidia (the study's topic label for Nvidia, chips and export controls), Oct. 27 to Nov. 26, 2026)	record/by_member.tsv
+roster.both	10	on both rosters	record/by_member.tsv
+wide.on_a_bill	117	serving members on one or more of the five chip-export bill families	record/chip_bills_by_member.tsv
+wide.one_family	71	of them, on exactly one family	record/chip_bills_by_member.tsv
+wide.two_or_more	46	of them, on two or more families (the bills roster)	record/chip_bills_by_member.tsv
+wide.among59	52	of them, among the 59	record/chip_bills_by_member.tsv
+wide.among59_one_family	6	of the 59 on a bill, on exactly one family (and on the posts roster)	record/chip_bills_by_member.tsv
+wide.not_drawn	65	of them, on no frozen roster and not drawn	record/chip_bills_by_member.tsv
+wide.not_drawn_one_family	65	of those not drawn, on exactly one family	record/chip_bills_by_member.tsv
+wide.not_drawn_for_pause	3	of those not drawn, for a pause by an act or a post in the window	record/chip_bills_by_member.tsv

@@ -1,0 +1,207 @@
+element_id	size_px_on_1500	text	rests_on
+c1.h1	50	59 members of Congress for restricting chip exports, each on a pause of the data-center build-out at home	n59
+c1.band.A.for.n	92	0	A.for
+c1.band.A.for.t	24	for a pause	A.for
+c1.band.A.against.n	92	1	A.against
+c1.band.A.against.t	24	against a pause	A.against
+c1.band.A.mention.n	92	16	A.mention
+c1.band.A.mention.t	24	a mention of data centers, no side on a pause	A.mention
+c1.band.A.none.n	92	42	A.none
+c1.band.A.none.t	24	no post found on the build-out	A.none
+c1.bills	25	On a bill on data centers: 27 of the 59; 21 by a bill naming them in a title or the text read, 6 by the Ratepayer Protection Act, whose text defines the facility by its computing load. On a bill that imposes a pause: 0.	bills.n59; bills.n59_names; bills.n59_definition; bills.imposes_roster
+c1.base	25	The base rate, every member with posts: a post pairing data centers with a word of pause, 3 of the 62 roster members and 24 of the 463 others; a post naming data centers at all, 19 of 62 and 109 of 463.	base.roster_pause; base.roster; base.other_pause; base.other; base.roster_dc; base.other_dc
+c1.date	23	The four counts are of the 59, by a bill or a post in the window: posts of Oct. 27 to Dec. 4, 2026, and the two moratorium bills (S. 4214, H.R. 9442). Rosters frozen Dec. 10, 2026. Nothing is open on bills as of Dec. 10, 2026.	record/by_member.tsv; bills.not_read
+c1.sec.for	25	FOR A PAUSE: 0	A.for
+c1.sec.against	25	AGAINST A PAUSE: 1	A.against
+c1.sec.mention	25	A MENTION OF DATA CENTERS, NO SIDE ON A PAUSE: 16	A.mention
+c1.sec.none	25	NO POST FOUND ON THE BUILD-OUT: 42	A.none
+c1.cell.01.name	24	Richard McCormick	record/by_member.tsv: Richard McCormick
+c1.cell.01.ps	24	R-GA	record/by_member.tsv: Richard McCormick
+c1.cell.01.tag	23	2	rows.tsv drawn_on_card_2_as: Richard McCormick
+c1.cell.02.name	24	Elizabeth Warren	record/by_member.tsv: Elizabeth Warren
+c1.cell.02.ps	24	D-MA	record/by_member.tsv: Elizabeth Warren
+c1.cell.02.tag	23	2	rows.tsv drawn_on_card_2_as: Elizabeth Warren
+c1.cell.03.name	24	Brian K. Fitzpatrick	record/by_member.tsv: Brian K. Fitzpatrick
+c1.cell.03.ps	24	R-PA	record/by_member.tsv: Brian K. Fitzpatrick
+c1.cell.03.tag	23	2	rows.tsv drawn_on_card_2_as: Brian K. Fitzpatrick
+c1.cell.04.name	24	Gus M. Bilirakis	record/by_member.tsv: Gus M. Bilirakis
+c1.cell.04.ps	24	R-FL	record/by_member.tsv: Gus M. Bilirakis
+c1.cell.05.name	24	Ben Cline	record/by_member.tsv: Ben Cline
+c1.cell.05.ps	24	R-VA	record/by_member.tsv: Ben Cline
+c1.cell.06.name	24	John Cornyn	record/by_member.tsv: John Cornyn
+c1.cell.06.ps	24	R-TX	record/by_member.tsv: John Cornyn
+c1.cell.07.name	24	Ruben Gallego	record/by_member.tsv: Ruben Gallego
+c1.cell.07.ps	24	D-AZ	record/by_member.tsv: Ruben Gallego
+c1.cell.08.name	24	Pat Harrigan	record/by_member.tsv: Pat Harrigan
+c1.cell.08.ps	24	R-NC	record/by_member.tsv: Pat Harrigan
+c1.cell.09.name	24	Robert E. Latta	record/by_member.tsv: Robert E. Latta
+c1.cell.09.ps	24	R-OH	record/by_member.tsv: Robert E. Latta
+c1.cell.10.name	24	Mike Levin	record/by_member.tsv: Mike Levin
+c1.cell.10.ps	24	D-CA	record/by_member.tsv: Mike Levin
+c1.cell.11.name	24	Catherine Cortez Masto	record/by_member.tsv: Catherine Cortez Masto
+c1.cell.11.ps	24	D-NV	record/by_member.tsv: Catherine Cortez Masto
+c1.cell.12.name	24	David McCormick	record/by_member.tsv: David McCormick
+c1.cell.12.ps	24	R-PA	record/by_member.tsv: David McCormick
+c1.cell.12.tag	23	2	rows.tsv drawn_on_card_2_as: David McCormick
+c1.cell.13.name	24	Patrick Ryan	record/by_member.tsv: Patrick Ryan
+c1.cell.13.ps	24	D-NY	record/by_member.tsv: Patrick Ryan
+c1.cell.13.tag	23	2	rows.tsv drawn_on_card_2_as: Patrick Ryan
+c1.cell.14.name	24	Adam B. Schiff	record/by_member.tsv: Adam B. Schiff
+c1.cell.14.ps	24	D-CA	record/by_member.tsv: Adam B. Schiff
+c1.cell.15.name	24	Jeanne Shaheen	record/by_member.tsv: Jeanne Shaheen
+c1.cell.15.ps	24	D-NH	record/by_member.tsv: Jeanne Shaheen
+c1.cell.16.name	24	Jefferson Shreve	record/by_member.tsv: Jefferson Shreve
+c1.cell.16.ps	24	R-IN	record/by_member.tsv: Jefferson Shreve
+c1.cell.17.name	24	Paul Tonko	record/by_member.tsv: Paul Tonko
+c1.cell.17.ps	24	D-NY	record/by_member.tsv: Paul Tonko
+c1.cell.18.name	24	Elissa Slotkin	record/by_member.tsv: Elissa Slotkin
+c1.cell.18.ps	24	D-MI	record/by_member.tsv: Elissa Slotkin
+c1.cell.18.tag	23	2	rows.tsv drawn_on_card_2_as: Elissa Slotkin
+c1.cell.19.name	24	Michael Baumgartner	record/by_member.tsv: Michael Baumgartner
+c1.cell.19.ps	24	R-WA	record/by_member.tsv: Michael Baumgartner
+c1.cell.19.tag	23	2	rows.tsv drawn_on_card_2_as: Michael Baumgartner
+c1.cell.20.name	24	Gabe Amo	record/by_member.tsv: Gabe Amo
+c1.cell.20.ps	24	D-RI	record/by_member.tsv: Gabe Amo
+c1.cell.21.name	24	Don Bacon	record/by_member.tsv: Don Bacon
+c1.cell.21.ps	24	R-NE	record/by_member.tsv: Don Bacon
+c1.cell.22.name	24	Jim Banks	record/by_member.tsv: Jim Banks
+c1.cell.22.ps	24	R-IN	record/by_member.tsv: Jim Banks
+c1.cell.23.name	24	Richard Blumenthal	record/by_member.tsv: Richard Blumenthal
+c1.cell.23.ps	24	D-CT	record/by_member.tsv: Richard Blumenthal
+c1.cell.24.name	24	Christopher A. Coons	record/by_member.tsv: Christopher A. Coons
+c1.cell.24.ps	24	D-DE	record/by_member.tsv: Christopher A. Coons
+c1.cell.25.name	24	Tom Cotton	record/by_member.tsv: Tom Cotton
+c1.cell.25.ps	24	R-AR	record/by_member.tsv: Tom Cotton
+c1.cell.26.name	24	Kevin Cramer	record/by_member.tsv: Kevin Cramer
+c1.cell.26.ps	24	R-ND	record/by_member.tsv: Kevin Cramer
+c1.cell.27.name	24	Eric A. "Rick" Crawford	record/by_member.tsv: Eric A. "Rick" Crawford
+c1.cell.27.ps	24	R-AR	record/by_member.tsv: Eric A. "Rick" Crawford
+c1.cell.28.name	24	Neal P. Dunn	record/by_member.tsv: Neal P. Dunn
+c1.cell.28.ps	24	R-FL	record/by_member.tsv: Neal P. Dunn
+c1.cell.29.name	24	Randy Fine	record/by_member.tsv: Randy Fine
+c1.cell.29.ps	24	R-FL	record/by_member.tsv: Randy Fine
+c1.cell.30.name	24	Charles J. "Chuck" Fleischmann	record/by_member.tsv: Charles J. "Chuck" Fleischmann
+c1.cell.30.ps	24	R-TN	record/by_member.tsv: Charles J. "Chuck" Fleischmann
+c1.cell.31.name	24	Maggie Goodlander	record/by_member.tsv: Maggie Goodlander
+c1.cell.31.ps	24	D-NH	record/by_member.tsv: Maggie Goodlander
+c1.cell.32.name	24	Josh Gottheimer	record/by_member.tsv: Josh Gottheimer
+c1.cell.32.ps	24	D-NJ	record/by_member.tsv: Josh Gottheimer
+c1.cell.33.name	24	Mike Haridopolos	record/by_member.tsv: Mike Haridopolos
+c1.cell.33.ps	24	R-FL	record/by_member.tsv: Mike Haridopolos
+c1.cell.34.name	24	Bill Huizenga	record/by_member.tsv: Bill Huizenga
+c1.cell.34.ps	24	R-MI	record/by_member.tsv: Bill Huizenga
+c1.cell.35.name	24	Jonathan L. Jackson	record/by_member.tsv: Jonathan L. Jackson
+c1.cell.35.ps	24	D-IL	record/by_member.tsv: Jonathan L. Jackson
+c1.cell.36.name	24	Sydney Kamlager-Dove	record/by_member.tsv: Sydney Kamlager-Dove
+c1.cell.36.ps	24	D-CA	record/by_member.tsv: Sydney Kamlager-Dove
+c1.cell.37.name	24	Thomas H. Kean, Jr.	record/by_member.tsv: Thomas H. Kean, Jr.
+c1.cell.37.ps	24	R-NJ	record/by_member.tsv: Thomas H. Kean, Jr.
+c1.cell.38.name	24	Jennifer A. Kiggans	record/by_member.tsv: Jennifer A. Kiggans
+c1.cell.38.ps	24	R-VA	record/by_member.tsv: Jennifer A. Kiggans
+c1.cell.39.name	24	Andy Kim	record/by_member.tsv: Andy Kim
+c1.cell.39.ps	24	D-NJ	record/by_member.tsv: Andy Kim
+c1.cell.40.name	24	Young Kim	record/by_member.tsv: Young Kim
+c1.cell.40.ps	24	R-CA	record/by_member.tsv: Young Kim
+c1.cell.41.name	24	Raja Krishnamoorthi	record/by_member.tsv: Raja Krishnamoorthi
+c1.cell.41.ps	24	D-IL	record/by_member.tsv: Raja Krishnamoorthi
+c1.cell.42.name	24	Darin LaHood	record/by_member.tsv: Darin LaHood
+c1.cell.42.ps	24	R-IL	record/by_member.tsv: Darin LaHood
+c1.cell.43.name	24	Michael Lawler	record/by_member.tsv: Michael Lawler
+c1.cell.43.ps	24	R-NY	record/by_member.tsv: Michael Lawler
+c1.cell.44.name	24	Seth Magaziner	record/by_member.tsv: Seth Magaziner
+c1.cell.44.ps	24	D-RI	record/by_member.tsv: Seth Magaziner
+c1.cell.45.name	24	Max L. Miller	record/by_member.tsv: Max L. Miller
+c1.cell.45.ps	24	R-OH	record/by_member.tsv: Max L. Miller
+c1.cell.46.name	24	John R. Moolenaar	record/by_member.tsv: John R. Moolenaar
+c1.cell.46.ps	24	R-MI	record/by_member.tsv: John R. Moolenaar
+c1.cell.46.tag	23	2	rows.tsv drawn_on_card_2_as: John R. Moolenaar
+c1.cell.47.name	24	Nathaniel Moran	record/by_member.tsv: Nathaniel Moran
+c1.cell.47.ps	24	R-TX	record/by_member.tsv: Nathaniel Moran
+c1.cell.48.name	24	Jay Obernolte	record/by_member.tsv: Jay Obernolte
+c1.cell.48.ps	24	R-CA	record/by_member.tsv: Jay Obernolte
+c1.cell.49.name	24	Pete Ricketts	record/by_member.tsv: Pete Ricketts
+c1.cell.49.ps	24	R-NE	record/by_member.tsv: Pete Ricketts
+c1.cell.50.name	24	Brian Schatz	record/by_member.tsv: Brian Schatz
+c1.cell.50.ps	24	D-HI	record/by_member.tsv: Brian Schatz
+c1.cell.51.name	24	Charles E. Schumer	record/by_member.tsv: Charles E. Schumer
+c1.cell.51.ps	24	D-NY	record/by_member.tsv: Charles E. Schumer
+c1.cell.52.name	24	Rick Scott	record/by_member.tsv: Rick Scott
+c1.cell.52.ps	24	R-FL	record/by_member.tsv: Rick Scott
+c1.cell.53.name	24	Keith Self	record/by_member.tsv: Keith Self
+c1.cell.53.ps	24	R-TX	record/by_member.tsv: Keith Self
+c1.cell.54.name	24	Brad Sherman	record/by_member.tsv: Brad Sherman
+c1.cell.54.ps	24	D-CA	record/by_member.tsv: Brad Sherman
+c1.cell.55.name	24	Greg Stanton	record/by_member.tsv: Greg Stanton
+c1.cell.55.ps	24	D-AZ	record/by_member.tsv: Greg Stanton
+c1.cell.56.name	24	Elise M. Stefanik	record/by_member.tsv: Elise M. Stefanik
+c1.cell.56.ps	24	R-NY	record/by_member.tsv: Elise M. Stefanik
+c1.cell.56.tag	23	2	rows.tsv drawn_on_card_2_as: Elise M. Stefanik
+c1.cell.57.name	24	Marlin A. Stutzman	record/by_member.tsv: Marlin A. Stutzman
+c1.cell.57.ps	24	R-IN	record/by_member.tsv: Marlin A. Stutzman
+c1.cell.58.name	24	Matt Van Epps	record/by_member.tsv: Matt Van Epps
+c1.cell.58.ps	24	R-TN	record/by_member.tsv: Matt Van Epps
+c1.cell.59.name	24	George Whitesides	record/by_member.tsv: George Whitesides
+c1.cell.59.ps	24	D-CA	record/by_member.tsv: George Whitesides
+c1.key.chips	23	CHIPS: for restricting chip exports by a bill / by own posts	chips_class
+c1.key.pause	23	PAUSE: against / a mention, no side / no post found	class_key
+c1.key.lead	23	Named on card 2, under its class: the 9 of the 59 with a position or a stated view on a pause, in the window or outside it.	D.position; n59; rows.tsv drawn_on_card_2_as
+c1.foot	23	Sources: the members' own posts on X; govinfo's bill status files and texts, saved Dec. 10, 2026; CNBC's captions of Sept. 29, 2026. Rows, code and sources: the repository linked with this picture.	sources.tsv
+c1.rule	23	The 59: members on two or more of five chip-export bills, or with five or more own posts on Nvidia, chips or export controls from Oct. 27 to Nov. 26, 2026, who are for restricting chip exports.	wide.two_or_more; n59; LIMITS.md point 1
+c1.notdrawn	23	Not drawn: 65 members on one chip-export bill each. Three of them are for a pause by an act or a post in the window: André Carson, Steve Cohen, Josh Hawley.	wide.not_drawn; wide.not_drawn_for_pause; record/chip_bills_by_member.tsv
+c2.h1	44	Of the 59 members of Congress for restricting chip exports, 9 have a position or a stated view on record on pausing data centers	D.position; n59
+c2.g1.hd	24	For a national pause with a condition: 2	D.national; record/line_d/SUMMARY.txt line D
+c2.r1.name	26	Elissa Slotkin	record/by_member.tsv: Elissa Slotkin
+c2.r1.meta	23	D-MI, Senate	record/by_member.tsv: Elissa Slotkin
+c2.r1.words	23	"three big pauses: ... new data centers until states have their own development framework"	quotes.tsv: P-2130452615414550706
+c2.r1.kind	23	Three own posts on X, Dec. 7 and 8, 2026, after the window; the words of the post of Dec. 8	sources.tsv: P-2130452615414550706
+c2.r1.cond	23	Its condition, in the post's words: "until states have their own development framework".	record/outside.tsv: Elissa Slotkin condition_or_limit
+c2.r2.name	26	Elizabeth Warren	record/by_member.tsv: Elizabeth Warren
+c2.r2.meta	23	D-MA, Senate	record/by_member.tsv: Elizabeth Warren
+c2.r2.words	23	"YOU DO A NATIONAL MORATORIUM UNTIL THE DATA CENTERS CAN ESTABLISH"	quotes.tsv: S-CNBC-CAPTIONS
+c2.r2.kind	23	A television interview, Sept. 29, 2026, before the window; the first eleven words of CNBC's captions	sources.tsv: S-CNBC-CAPTIONS
+c2.r2.cond	23	Its condition, in our words: until data centers show the local community they pay their full costs.	record/outside.tsv: Elizabeth Warren condition_or_limit
+c2.g2.hd	24	For a pause in one State: 1	D.one_state; record/line_d/SUMMARY.txt line D
+c2.r3.name	26	Patrick Ryan	record/by_member.tsv: Patrick Ryan
+c2.r3.meta	23	D-NY, House	record/by_member.tsv: Patrick Ryan
+c2.r3.words	23	"Thanks to Governor Hochul, New York has a temporary moratorium on new hyperscale data center development."	quotes.tsv: T-W06
+c2.r3.kind	23	The member's own newsletter, Oct. 13, 2026, before the window	sources.tsv: T-W06
+c2.r3.cond	23	One State's moratorium, and a temporary one; not a national moratorium.	record/outside.tsv: Patrick Ryan condition_or_limit
+c2.g3.hd	24	For pauses by States and localities with a condition: 1	D.states_localities; record/line_d/SUMMARY.txt line D
+c2.r4.name	26	John R. Moolenaar	record/by_member.tsv: John R. Moolenaar
+c2.r4.meta	23	R-MI, House	record/by_member.tsv: John R. Moolenaar
+c2.r4.words	23	"I support state and local governments instituting moratoriums on new data center construction"	quotes.tsv: T-W20
+c2.r4.kind	23	The member's campaign site, in the first person; no date on the page	sources.tsv: T-W20
+c2.r4.cond	23	Its condition: "until certain conditions are met to the community's satisfaction". Not a national moratorium.	record/outside.tsv: John R. Moolenaar condition_or_limit
+c2.g4.hd	24	Names a right of States to pause: 1	D.right; record/line_d/SUMMARY.txt line D
+c2.r5.name	26	Brian K. Fitzpatrick	record/by_member.tsv: Brian K. Fitzpatrick
+c2.r5.meta	23	R-PA, House	record/by_member.tsv: Brian K. Fitzpatrick
+c2.r5.words	23	"adopt statewide pauses on new data centers until the State passes real protections"	quotes.tsv: T-H.Res.1471
+c2.r5.kind	23	A resolution, H.Res. 1471, the member a cosponsor since Sept. 14, 2026, before the window	sources.tsv: T-H.Res.1471
+c2.r5.cond	23	A right of States; the words "national moratorium" are not in it.	record/outside.tsv: Brian K. Fitzpatrick condition_or_limit
+c2.g5.hd	24	Against a pause: 3	D.against; record/line_d/SUMMARY.txt line D
+c2.r6.name	26	Elise M. Stefanik	record/by_member.tsv: Elise M. Stefanik
+c2.r6.meta	23	R-NY, House	record/by_member.tsv: Elise M. Stefanik
+c2.r6.words	23	"hardworking New York families and workers will miss out on economic opportunities"	quotes.tsv: T-W21
+c2.r6.kind	23	An op-ed under the member's name (ALFA News), July 15, 2026, before the window	sources.tsv: T-W21
+c2.r6.cond	23	Said of one State's moratorium, New York's.	record/outside.tsv: Elise M. Stefanik condition_or_limit
+c2.r7.name	26	Michael Baumgartner	record/by_member.tsv: Michael Baumgartner
+c2.r7.meta	23	R-WA, House	record/by_member.tsv: Michael Baumgartner
+c2.r7.words	23	"rather than broad restrictions, blanket moratoria, or policies that impede responsible development"	quotes.tsv: T-H.R.9419
+c2.r7.kind	23	A bill the member sponsors, H.R. 9419, introduced June 24, 2026, before the window	sources.tsv: T-H.R.9419
+c2.r7.cond	23	A statement of policy in the bill (SEC. 3); the bill itself is on who pays for power and water.	record/outside.tsv: Michael Baumgartner condition_or_limit
+c2.r8.name	26	Richard McCormick	record/by_member.tsv: Richard McCormick
+c2.r8.meta	23	R-GA, House	record/by_member.tsv: Richard McCormick
+c2.r8.words	23	"Pause data center construction? That's a pause on jobs, local tax base and investment Georgia communities are counting on."	quotes.tsv: P-2115613475447697846
+c2.r8.kind	23	A post on X, Oct. 28, 2026, in the window	sources.tsv: P-2115613475447697846
+c2.r8.cond	23	No condition in the post.	quotes.tsv: P-2115613475447697846
+c2.g6.hd	24	Calls a moratorium one side of a false choice and is for building under conditions: 1	D.false_choice; record/line_d/SUMMARY.txt line D
+c2.r9.name	26	David McCormick	record/by_member.tsv: David McCormick
+c2.r9.meta	23	R-PA, Senate	record/by_member.tsv: David McCormick
+c2.r9.words	23	"But the choice is not between a moratorium and a runaway buildout that steamrolls communities. That false choice threatens America's future."	quotes.tsv: T-H12
+c2.r9.kind	23	An address, July 29, 2026, printed in a release on the member's official site, before the window	sources.tsv: T-H12
+c2.r9.cond	23	For building under conditions: "Developers should pay for their own power and transmission needs". No sentence says in so many words that the speaker opposes either moratorium.	record/outside.tsv: David McCormick condition_or_limit
+c2.none.hd	24	None of these found: 50	D.none; record/line_d/SUMMARY.txt line D
+c2.none.t	23	On the members' own releases and pages of 2026 as far as read; two sites not read in full (Richard Blumenthal, Jeanne Shaheen); interviews and other outlets read only where a lead pointed.	D.none; the limit word for word (LIMITS.md point 5)
+c2.foot1	23	The window: posts of Oct. 27 to Dec. 4, 2026, and the two moratorium bills (S. 4214, H.R. 9442). The other rows: outside it.	record/outside.tsv
+c2.foot2	23	Bills as govinfo's files held them on Dec. 10, 2026. Rosters frozen Dec. 10, 2026. Nothing is open on bills as of Dec. 10, 2026. Rows, code and sources: the repository linked with this picture.	sources.tsv; bills.not_read
+c2.three	23	Not among the 59, each on one chip-export bill (the Chip Security Act), for a pause by an act or a post in the window: André Carson D-IN and Steve Cohen D-TN, cosponsors of the moratorium bill H.R. 9442; Josh Hawley R-MO, a post of Nov. 11, 2026.	record/chip_bills_by_member.tsv; wide.not_drawn_for_pause
