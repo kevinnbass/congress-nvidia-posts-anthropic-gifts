@@ -1,0 +1,25 @@
+SENATE BANKING: THREE LINES OF GIFTS, AFTER TWO CORRECTIONS
+Every figure here is counted by make_cut.py from the tables named in sources.tsv. Counted by script; not checked by a person.
+
+THE 24 MEMBERS AND THE SECOND GROUP (the 24 without Tina Smith)
+  with a gift on any of the three lines: 19 of the 23; 20 of the 24
+  of the 23, with none: 4 (Mike Crapo; Thom Tillis; John Kennedy; Elizabeth Warren)
+  employees' line (people who list Anthropic as their employer): $1,093,940.00 to 17 senators, on 172 lines (the 23 and the 24 alike)
+     by the kind of committee the gift was made to: campaign committees $270,440.00 to 9; joint fundraising committees $693,500.00 to 11; leadership PACs $130,000.00 to 8
+  the PAC's line (Anthropic PBC Political Action Committee, C00946111; voids taken off): $26,500.00 to 11 senators (the 23 and the 24 alike)
+     to candidate committees $23,000.00 to 10; to a leadership PAC $3,500.00 (Katie Boyd Britt)
+  lobbyists' line (form LD-203 gifts in quarters when a lobbying filing for Anthropic names the lobbyist; 6 outside firms): $74,800.00 to 15 of the 23; $75,800.00 to 16 of the 24
+  the three lines together (never one sum under the company's name): $1,195,240.00 (the 23); $1,196,240.00 (the 24)
+  of the 23, with a gift on the employees' or the PAC's line: 18
+  of the 19: on the lobbyists' line alone 1 (Cynthia M. Lummis); with none on the employees' line 2 (Cynthia M. Lummis; Bernie Moreno); with employees' gifts all dated before 2025 2 (Ruben Gallego; Angela D. Alsobrooks)
+  the three smallest sums of the three lines together: Cynthia M. Lummis $2,000.00; Ruben Gallego $2,320.00; Angela D. Alsobrooks $3,520.00
+  the three lines, the 23, lines dated 2025-12-03 or later: $1,114,600.00 (93.3%)
+
+THE SAME MEASURES FOR THE SENATE AND FOR CONGRESS (the 533 members serving on Nov. 26, 2026)
+  any of the three lines: the Senate 78 of 100; senators not on the committee 58 of 76; the House 232 of 433; Congress 310 of 533
+  employees' line: the Senate 62 of 100; senators not on the committee 45 of 76; the House 150 of 433; Congress 212 of 533
+
+THE TWO LINES THIS CUT LEAVES OUT, WHICH THE PUBLISHED TABLES STILL HOLD (lines_left_out.tsv)
+  employees' line: $7,000.00 dated Sept. 20, 2026, earmarked through the conduit for Lisa Blunt Rochester for Senate; the conduit's report FEC-2033365 lists a refund of it the same day
+  the PAC's line: $3,500.00 dated Aug. 6, 2026 (report FEC-2013792); the PAC's report FEC-2055736 lists it as "Void" on Oct. 21, 2026
+  the published tables as they stand: employees $1,100,940.00 to 17 senators; the PAC $30,000.00 to 12 senators

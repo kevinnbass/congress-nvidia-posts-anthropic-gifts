@@ -1,0 +1,20 @@
+n	where	sentence	rests_on
+1	CARD	19 of the 23 senators who spoke at the Senate Banking hearing of Dec. 3 have a gift on at least one of three lines.	N.any23; N.spoke; H.date
+2	CARD	So do 58 of the other 76.	R.rest_any; R.rest_n
+3	CARD	20 of the committee's 24 members have a gift on at least one of the three lines.	N.any24; N.members
+4	CARD	From people who list Anthropic, PBC as their employer: $1,093,940.00 to 17 of the 23 who spoke.	L.emp_cents23; L.emp_n23; N.spoke
+5	CARD	From its PAC: $26,500.00 to 11 of the 23.	L.pac_cents23; L.pac_n23; N.spoke
+6	CARD	From lobbyists of outside firms, in the quarters when a filing for Anthropic names them: $74,800.00 to 15 of the 23.	L.lob_cents23; L.lob_n23; N.spoke
+7	CARD	A gift on any of the three lines: the 23 who spoke 19 of 23 (82.6%); the other 76 senators 58 of 76 (76.3%).	N.any23; N.spoke; R.com_any_pct; R.rest_any; R.rest_n; R.rest_any_pct
+8	CARD	A gift from people who list Anthropic, PBC as their employer: 17 of 23 (73.9%); the other 76 senators 45 of 76 (59.2%).	L.emp_n23; N.spoke; R.com_emp_pct; R.rest_emp; R.rest_n; R.rest_emp_pct
+9	CARD	Neither gap sets the 23 apart: with 23 senators, differences this size are within chance (exact test: p = 0.78 and p = 0.23).	N.spoke; T.p_any; T.p_emp
+10	CARD	The employees' gifts went to the senators' campaign committees $270,440.00 to 9, joint fundraising committees $693,500.00 to 11, leadership PACs $130,000.00 to 8.	K1.cents; K1.n; K2.cents; K2.n; K3.cents; K3.n
+11	CARD	4 of the 23 have no gift on any of the three lines: Mike Crapo, Thom Tillis, John Kennedy, Elizabeth Warren.	N.none23; N.spoke; N.none23_names
+12	CARD	Tina Smith has no speaker label and no name in the webcast captions.	N.nospeak_name; H.search_hits; H.control_hits
+13	CARD	Filings on file Nov. 26, 2026; refunds and voids read in reports filed through Dec. 9, 2026.	D.on_file; D.through
+14	TEXT claim.txt	Jensen Huang testified to Senate Banking on Dec. 3.	H.witness; H.date
+15	TEXT claim.txt	19 of the 23 senators who spoke at the Dec. 3 hearing have gifts on record from people who list Anthropic as their employer, its PAC, or lobbyists named in lobbying filings for it.	N.any23; N.spoke; H.date; L.emp_n23; L.pac_n23; L.lob_n23
+16	TEXT claim.txt	58 of the other 76 senators do too.	R.rest_any; R.rest_n
+17	TEXT claim_b.txt	Jensen Huang testified to Senate Banking on Dec. 3.	H.witness; H.date
+18	TEXT claim_b.txt	19 of the 23 senators who spoke at the Dec. 3 hearing have gifts on record from people who list Anthropic as their employer, its PAC, or lobbyists named in lobbying filings for it.	N.any23; N.spoke; H.date; L.emp_n23; L.pac_n23; L.lob_n23
+19	TEXT claim_b.txt	58 of the other 76 senators do too.	R.rest_any; R.rest_n

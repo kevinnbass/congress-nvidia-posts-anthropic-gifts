@@ -1,0 +1,6 @@
+member	term	hits_in_captions	kind	captions_sha256
+Tina Smith	SMITH	0	search	e3eec59b596762c8b0d1810a9bc44e39c1abca9ab8f04282b50bd18682983810
+Tina Smith	TINA	0	search	e3eec59b596762c8b0d1810a9bc44e39c1abca9ab8f04282b50bd18682983810
+Tina Smith	MINNESOTA	0	search	e3eec59b596762c8b0d1810a9bc44e39c1abca9ab8f04282b50bd18682983810
+Tina Smith	MINNE*	0	search	e3eec59b596762c8b0d1810a9bc44e39c1abca9ab8f04282b50bd18682983810
+Tim Scott	SCOTT	467	control (the chair)	e3eec59b596762c8b0d1810a9bc44e39c1abca9ab8f04282b50bd18682983810

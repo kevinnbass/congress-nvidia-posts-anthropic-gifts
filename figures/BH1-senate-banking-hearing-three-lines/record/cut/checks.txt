@@ -1,0 +1,29 @@
+PASS the line left out stands exactly once in the published employees' table, cell for cell
+PASS the nine added lines are lines of report FEC-2055736, and the published PAC table holds no line of that report
+PASS the roster lists 24 members, each a senator of the 533
+PASS the member the second group leaves out is on the roster once
+PASS every line of the three tables is keyed to one of the 533 members
+PASS no line of the employees' or the lobbyists' table is zero or negative
+PASS the kinds of committee on the lines of the 24 are the kinds this cut names
+PASS with any of the three lines: 19 of the 23, 20 of the 24; four of the 23 with none; 18 of the 23 with employees' or the PAC's
+PASS employees' line: $1,093,940.00 to 17 senators (the 23 and the 24)
+PASS the PAC's line: $26,500.00 to 11 senators (the 23 and the 24)
+PASS the PAC to candidate committees $23,000.00 to 10; to a leadership PAC $3,500.00 (Katie Boyd Britt)
+PASS lobbyists' line: $74,800.00 (the 23), $75,800.00 (the 24)
+PASS the three lines together: $1,195,240.00 (the 23), $1,196,240.00 (the 24)
+PASS the three lines, the 23, dated Dec. 3, 2025 or later: $1,114,600.00 (93.3%)
+PASS the published tables as they stand: employees $1,100,940.00 to 17, the PAC $30,000.00 to 12
+PASS Lisa Blunt Rochester: employees $5,000.00, the PAC $0.00, lobbyists $5,000.00 (the published tables: $12,000.00 and $3,500.00)
+PASS the employees' line by kind of committee adds to the line; the same for the 23 and the 24
+PASS no lobbyist line of the 24 names Anthropic itself as the registrant (all are of outside firms)
+PASS the 533 members: 100 senators and 433 House members
+PASS the 24 are among the 100 senators
+PASS all members: 310 of 533 with any of the three lines; 212 with an employee's gift (62 of 100 senators, 150 of 433 House members)
+PASS all members: the PAC $215,000.00, 93 gifts counted as its contribution lines less its other lines, to 87 members
+PASS Ro Khanna is outside the committee and keeps employees' gifts above zero with the take-back off ($55,800.00 less $3,500.00)
+PASS Edward J. Markey is outside the committee and keeps employees' gifts above zero with the take-back off ($37,500.00 less $1,500.00)
+PASS Doris O. Matsui is outside the committee and keeps employees' gifts above zero with the take-back off ($62,000.00 less $1,000.00)
+PASS the line left out is the conduit's receipt line of Sept. 20, 2026 ($7,000.00) in report FEC-2033365, earmarked for the senator's campaign committee
+PASS the same report lists a refund line of the same amount, the same day, to the same name, with the same number in its transaction id
+PASS the PAC's gift of Aug. 6, 2026 ($3,500.00) is line 102 of its report FEC-2013792, in the PAC table and in BR1's record alike
+PASS the PAC's line of Oct. 21, 2026 (-$3,500.00, purpose 'Void - Lisa Blunt Rochester For Senate') is line 103 of its report FEC-2055736, in the added lines and in BR1's record alike

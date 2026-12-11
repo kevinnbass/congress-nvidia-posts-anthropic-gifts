@@ -1,0 +1,56 @@
+key	value	what_it_counts
+F.members	24	members of the committee on the roster
+F.second_group	23	the 24 without Tina Smith
+F.any_23	19	of the 23, senators with a gift on any of the three lines
+F.any_24	20	of the 24, the same
+F.none_23	4	of the 23, senators with no gift on any of the three lines
+F.none_23_names	Mike Crapo; Thom Tillis; John Kennedy; Elizabeth Warren	their names, in roster order
+F.none_24_names	Mike Crapo; Thom Tillis; John Kennedy; Elizabeth Warren	of the 24, the senators with no gift on any of the three lines
+F.emp_usd	1093940.00	employees' line, the 23 (the 24 the same): the sum
+F.emp_senators	17	senators with a gift on it
+F.emp_lines	172	its lines
+F.emp_campaign_committee_usd	270440.00	employees' line, gifts made to a campaign committee: the sum
+F.emp_joint_fundraising_committee_usd	693500.00	employees' line, gifts made to a joint fundraising committee: the sum
+F.emp_leadership_PAC_usd	130000.00	employees' line, gifts made to a leadership PAC: the sum
+F.emp_campaign_committee_senators	9	senators with such a gift
+F.emp_joint_fundraising_committee_senators	11	senators with such a gift
+F.emp_leadership_PAC_senators	8	senators with such a gift
+F.pac_usd	26500.00	the PAC's line, the 23 (the 24 the same): the sum, voids taken off
+F.pac_senators	11	senators with a sum above zero on it
+F.pac_candidate_committee_usd	23000.00	the PAC's line to candidate committees
+F.pac_candidate_committee_senators	10	senators
+F.pac_leadership_pac_usd	3500.00	the PAC's line to a leadership PAC
+F.pac_leadership_pac_senators	Katie Boyd Britt	the senator
+F.lob_usd_23	74800.00	lobbyists' line, the 23: the sum
+F.lob_senators_23	15	senators with a gift on it
+F.lob_usd_24	75800.00	lobbyists' line, the 24: the sum
+F.lob_senators_24	16	senators with a gift on it
+F.lob_firms_24	6	outside firms named as registrant on the lines of the 24
+F.three_usd_23	1195240.00	the three lines together, the 23
+F.three_usd_24	1196240.00	the three lines together, the 24
+F.emp_or_pac_23	18	of the 23, senators with a gift on the employees' or the PAC's line
+F.lob_only_23	1	of the 23, senators whose only line is the lobbyists'
+F.lob_only_23_names	Cynthia M. Lummis	their names
+F.no_emp_23	2	of the 23 with a gift on some line, senators with none on the employees' line
+F.no_emp_23_names	Cynthia M. Lummis; Bernie Moreno	their names
+F.emp_before_2025_only_23	2	of the 23, senators whose gifts on the employees' line are all dated before 2025
+F.emp_before_2025_only_23_names	Ruben Gallego; Angela D. Alsobrooks	their names
+F.emp_2025_or_later_23	15	of the 23, senators with a gift on the employees' line dated 2025 or later
+F.smallest_three_23	Cynthia M. Lummis $2,000.00; Ruben Gallego $2,320.00; Angela D. Alsobrooks $3,520.00	of the 23 with a gift on some line, the three smallest sums of the three lines together
+F.late_usd_23	1114600.00	the three lines, the 23, lines dated 2025-12-03 or later
+F.late_pct_23	93.3	its share of the three lines together, percent
+F.published_emp_usd	1100940.00	employees' line in the published table as it stands (with the line this cut leaves out)
+F.published_emp_senators	17	senators
+F.published_pac_usd	30000.00	the PAC's line in the published table as it stands (without the nine later lines)
+F.published_pac_senators	12	senators
+F.senate_any	78	of 100 senators, with a gift on any of the three lines
+F.senate_emp	62	of 100 senators, with a gift on the employees' line
+F.rest_of_senate_members	76	senators not on the committee
+F.rest_of_senate_any	58	of them, with a gift on any of the three lines
+F.rest_of_senate_emp	45	of them, with a gift on the employees' line
+F.house_any	232	of 433 House members, with a gift on any of the three lines
+F.house_emp	150	of 433 House members, with a gift on the employees' line
+F.congress_any	310	of 533 members, with a gift on any of the three lines
+F.congress_emp	212	of 533 members, with a gift on the employees' line
+F.first_date_24	2023-03-31	the earliest date on a line of the 24
+F.last_date_24	2026-10-21	the latest date on a line of the 24

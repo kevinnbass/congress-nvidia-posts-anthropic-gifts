@@ -1,0 +1,143 @@
+element_id	part	drawn	text	rests_on
+kicker	kicker	yes	SENATE BANKING COMMITTEE · HEARING OF DEC. 3, 2026 · THE WITNESS: JENSEN HUANG	H.date; H.witness
+title	title	yes	19 of the 23 senators who spoke at the Senate Banking hearing of Dec. 3 have a gift on at least one of three lines. So do 58 of the other 76.	N.any23; N.spoke; H.date; R.rest_any; R.rest_n
+big.num	big	yes	19 of 23	N.any23; N.spoke
+big.label	big	yes	senators who spoke (20 of the committee's 24 members)	N.any24; N.members
+cmp.head	cmp	yes	The same measures: the 23 who spoke beside the 76 senators not on the committee	N.spoke; R.rest_n
+cmp.any.label	cmp	yes	A gift on any of the three lines	N.any23; R.rest_any
+cmp.any.com.who	cmp	yes	The 23 who spoke	N.spoke
+cmp.any.com.value	cmp	yes	19 of 23 (82.6%)	N.any23; N.spoke; R.com_any_pct
+cmp.any.rest.who	cmp	yes	The other 76 senators	R.rest_n
+cmp.any.rest.value	cmp	yes	58 of 76 (76.3%)	R.rest_any; R.rest_n; R.rest_any_pct
+cmp.emp.label	cmp	yes	A gift from people who list Anthropic, PBC as their employer	L.emp_n23; R.rest_emp
+cmp.emp.com.who	cmp	yes	The 23 who spoke	N.spoke
+cmp.emp.com.value	cmp	yes	17 of 23 (73.9%)	L.emp_n23; N.spoke; R.com_emp_pct
+cmp.emp.rest.who	cmp	yes	The other 76 senators	R.rest_n
+cmp.emp.rest.value	cmp	yes	45 of 76 (59.2%)	R.rest_emp; R.rest_n; R.rest_emp_pct
+cmp.test	cmp	yes	Neither gap sets the 23 apart: with 23 senators, differences this size are within chance (exact test: p = 0.78 and p = 0.23).	N.spoke; T.p_any; T.p_emp
+line.emp.what	line	yes	From people who list Anthropic, PBC as their employer	L.emp_cents23
+line.emp.sum	line	yes	$1,093,940.00	L.emp_cents23
+line.emp.count	line	yes	to 17 of the 23 who spoke	L.emp_n23; N.spoke
+line.pac.what	line	yes	From its PAC, Anthropic PBC Political Action Committee	L.pac_cents23
+line.pac.sum	line	yes	$26,500.00	L.pac_cents23
+line.pac.count	line	yes	to 11 of the 23	L.pac_n23; N.spoke
+line.lob.what	line	yes	From lobbyists of outside firms, in the quarters when a filing for Anthropic names them	L.lob_cents23
+line.lob.sum	line	yes	$74,800.00	L.lob_cents23
+line.lob.count	line	yes	to 15 of the 23	L.lob_n23; N.spoke
+tbl.cap	tbl	yes	The 23 who spoke, in the order of each one's first speaker label in the committee's webcast captions; each line's sum	N.spoke
+hd.name	hd	yes	Senator	
+hd.emp	hd	yes	Employees' gifts	L.emp_cents23
+hd.pac	hd	yes	The PAC	L.pac_cents23
+hd.lob	hd	yes	Lobbyists	L.lob_cents23
+hd2.name	hd2	yes	Senator	
+hd2.emp	hd2	yes	Employees' gifts	L.emp_cents23
+hd2.pac	hd2	yes	The PAC	L.pac_cents23
+hd2.lob	hd2	yes	Lobbyists	L.lob_cents23
+row.1.name	row	yes	Elizabeth Warren	M1.name; M1.spoke; M1.any
+row.1.emp	row	yes	none	M1.emp_cents
+row.1.pac	row	yes	none	M1.pac_cents
+row.1.lob	row	yes	none	M1.lob_cents
+row.2.name	row	yes	Tim Scott	M2.name; M2.spoke; M2.any
+row.2.emp	row	yes	$75,000.00	M2.emp_cents
+row.2.pac	row	yes	none	M2.pac_cents
+row.2.lob	row	yes	none	M2.lob_cents
+row.3.name	row	yes	Mike Crapo	M3.name; M3.spoke; M3.any
+row.3.emp	row	yes	none	M3.emp_cents
+row.3.pac	row	yes	none	M3.pac_cents
+row.3.lob	row	yes	none	M3.lob_cents
+row.4.name	row	yes	Jack Reed	M4.name; M4.spoke; M4.any
+row.4.emp	row	yes	$58,500.00	M4.emp_cents
+row.4.pac	row	yes	$3,500.00	M4.pac_cents
+row.4.lob	row	yes	none	M4.lob_cents
+row.5.name	row	yes	Mike Rounds	M5.name; M5.spoke; M5.any
+row.5.emp	row	yes	$161,600.00	M5.emp_cents
+row.5.pac	row	yes	$1,500.00	M5.pac_cents
+row.5.lob	row	yes	$4,500.00	M5.lob_cents
+row.6.name	row	yes	Mark R. Warner	M6.name; M6.spoke; M6.any
+row.6.emp	row	yes	$133,000.00	M6.emp_cents
+row.6.pac	row	yes	$2,500.00	M6.pac_cents
+row.6.lob	row	yes	$2,000.00	M6.lob_cents
+row.7.name	row	yes	Thom Tillis	M7.name; M7.spoke; M7.any
+row.7.emp	row	yes	none	M7.emp_cents
+row.7.pac	row	yes	none	M7.pac_cents
+row.7.lob	row	yes	none	M7.lob_cents
+row.8.name	row	yes	Chris Van Hollen	M8.name; M8.spoke; M8.any
+row.8.emp	row	yes	$84,000.00	M8.emp_cents
+row.8.pac	row	yes	none	M8.pac_cents
+row.8.lob	row	yes	none	M8.lob_cents
+row.9.name	row	yes	John Kennedy	M9.name; M9.spoke; M9.any
+row.9.emp	row	yes	none	M9.emp_cents
+row.9.pac	row	yes	none	M9.pac_cents
+row.9.lob	row	yes	none	M9.lob_cents
+row.10.name	row	yes	Catherine Cortez Masto	M10.name; M10.spoke; M10.any
+row.10.emp	row	yes	$10,000.00	M10.emp_cents
+row.10.pac	row	yes	none	M10.pac_cents
+row.10.lob	row	yes	$2,500.00	M10.lob_cents
+row.11.name	row	yes	Bill Hagerty	M11.name; M11.spoke; M11.any
+row.11.emp	row	yes	$7,000.00	M11.emp_cents
+row.11.pac	row	yes	$2,000.00	M11.pac_cents
+row.11.lob	row	yes	$12,000.00	M11.lob_cents
+row.12.name	row	yes	Raphael G. Warnock	M12.name; M12.spoke; M12.any
+row.12.emp	row	yes	$40,000.00	M12.emp_cents
+row.12.pac	row	yes	$2,500.00	M12.pac_cents
+row.12.lob	row	yes	none	M12.lob_cents
+row.13.name	row	yes	Cynthia M. Lummis	M13.name; M13.spoke; M13.any
+row.13.emp	row	yes	none	M13.emp_cents
+row.13.pac	row	yes	none	M13.pac_cents
+row.13.lob	row	yes	$2,000.00	M13.lob_cents
+row.14.name	row	yes	Andy Kim	M14.name; M14.spoke; M14.any
+row.14.emp	row	yes	$500.00	M14.emp_cents
+row.14.pac	row	yes	none	M14.pac_cents
+row.14.lob	row	yes	$8,000.00	M14.lob_cents
+row.15.name	row	yes	Katie Boyd Britt	M15.name; M15.spoke; M15.any
+row.15.emp	row	yes	$69,500.00	M15.emp_cents
+row.15.pac	row	yes	$3,500.00	M15.pac_cents
+row.15.lob	row	yes	$11,300.00	M15.lob_cents
+row.16.name	row	yes	Ruben Gallego	M16.name; M16.spoke; M16.any
+row.16.emp	row	yes	$320.00	M16.emp_cents
+row.16.pac	row	yes	none	M16.pac_cents
+row.16.lob	row	yes	$2,000.00	M16.lob_cents
+row.17.name	row	yes	Pete Ricketts	M17.name; M17.spoke; M17.any
+row.17.emp	row	yes	$234,500.00	M17.emp_cents
+row.17.pac	row	yes	$2,000.00	M17.pac_cents
+row.17.lob	row	yes	$1,000.00	M17.lob_cents
+row.18.name	row	yes	Lisa Blunt Rochester	M18.name; M18.spoke; M18.any
+row.18.emp	row	yes	$5,000.00	M18.emp_cents
+row.18.pac	row	yes	none	M18.pac_cents
+row.18.lob	row	yes	$5,000.00	M18.lob_cents
+row.19.name	row	yes	Jim Banks	M19.name; M19.spoke; M19.any
+row.19.emp	row	yes	$67,000.00	M19.emp_cents
+row.19.pac	row	yes	$2,500.00	M19.pac_cents
+row.19.lob	row	yes	$7,500.00	M19.lob_cents
+row.20.name	row	yes	Angela D. Alsobrooks	M20.name; M20.spoke; M20.any
+row.20.emp	row	yes	$20.00	M20.emp_cents
+row.20.pac	row	yes	none	M20.pac_cents
+row.20.lob	row	yes	$3,500.00	M20.lob_cents
+row.21.name	row	yes	Kevin Cramer	M21.name; M21.spoke; M21.any
+row.21.emp	row	yes	$57,000.00	M21.emp_cents
+row.21.pac	row	yes	$1,000.00	M21.pac_cents
+row.21.lob	row	yes	$1,000.00	M21.lob_cents
+row.22.name	row	yes	Bernie Moreno	M22.name; M22.spoke; M22.any
+row.22.emp	row	yes	none	M22.emp_cents
+row.22.pac	row	yes	$3,500.00	M22.pac_cents
+row.22.lob	row	yes	$5,000.00	M22.lob_cents
+row.23.name	row	yes	David McCormick	M23.name; M23.spoke; M23.any
+row.23.emp	row	yes	$91,000.00	M23.emp_cents
+row.23.pac	row	yes	$2,000.00	M23.pac_cents
+row.23.lob	row	yes	$7,500.00	M23.lob_cents
+row.24.name	row	yes	Tina Smith	M24.name; M24.spoke; M24.any
+row.24.emp	row	yes	none	M24.emp_cents
+row.24.pac	row	yes	none	M24.pac_cents
+row.24.lob	row	yes	$1,000.00	M24.lob_cents
+tbl.nospeak	tbl	yes	The 24th member: no speaker label and no name in the webcast captions	N.members; N.nospeak_name; H.search_hits
+against.head	against	yes	Where the employees' gifts went, by kind of committee: sum, and senators	K.total_cents
+kind.1.label	kind	yes	The senators' campaign committees	K1.kind
+kind.1.value	kind	yes	$270,440.00 to 9	K1.cents; K1.n
+kind.2.label	kind	yes	Joint fundraising committees	K2.kind
+kind.2.value	kind	yes	$693,500.00 to 11	K2.cents; K2.n
+kind.3.label	kind	yes	Leadership PACs	K3.kind
+kind.3.value	kind	yes	$130,000.00 to 8	K3.cents; K3.n
+against.none	against	yes	4 of the 23 with no gift on any of the three lines: Mike Crapo, Thom Tillis, John Kennedy, Elizabeth Warren.	N.none23; N.spoke; N.none23_names
+against.why	against	yes	A record of gifts shows who received them, not why anyone asked what they asked.	
+foot.dates	foot	yes	Filings on file Nov. 26, 2026; refunds and voids read in reports filed through Dec. 9, 2026. Gifts go to the senators' campaign committees, their joint fundraising committees and their leadership PACs; a gift to a joint fundraising committee is counted whole.	D.on_file; D.through
+foot.src	foot	yes	Sources: FEC filings and LD-203 reports, in the repository's tables after two corrections; the committee's webcast captions and roster.	H.segments
