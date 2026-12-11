@@ -1,0 +1,166 @@
+element_id	size_px_on_1500	text	red_words	rests_on
+1.set	24	1 of 3		the card's place in the set
+1.date	22	As filed through the third quarter of 2026; pages saved Dec. 10, 2026.		record/AR1_elements.tsv date
+1.h1	36	Anthropic's lobbyists and advisory council, by the past government posts the filings and its release list		record/AR1_elements.tsv h1
+1.f1.n	52	49		record.tsv A.lobbyists
+1.f1.t	22	lobbyists named on Anthropic's lobbying filings		record/AR1_elements.tsv band.1t
+1.f2.n	52	39		record.tsv A.with
+1.f2.t	22	of them list a past government post (a covered position)		record/AR1_elements.tsv band.2t
+1.f3.n	108	15		record.tsv A.picked
+1.f3.t	22	of those match a published word list of security, White House, department and committee posts		record/AR1_elements.tsv band.3t
+1.c.n	74	11		record.tsv C.members
+1.c.not	24	NOT LOBBYISTS		record/AR1_elements.tsv hd.R; LIMITS.md point 14
+1.c.t	22	members of Anthropic's National Security and Public Sector Advisory Council named in its release of Aug. 27, 2025		record.tsv C.members (what)
+1.col1	22	Intelligence and security		LIMITS.md point 11; build/rule_words.tsv group 1
+1.col2	22	The White House and the President's office		LIMITS.md point 11; build/rule_words.tsv group 2
+1.col3	22	Departments		LIMITS.md point 11; build/rule_words.tsv group 3
+1.col4	22	Committees		LIMITS.md point 11; build/rule_words.tsv group 4
+1.lab.L	22	LOBBYISTS NAMED ON ANTHROPIC'S LOBBYING FILINGS		record/AR1_elements.tsv hd.L
+1.key.L	22	circle		legend | a word of the list in the filing's words
+1.key.Lt	22	a word of the published list, in the filing's words		build/rule_words.tsv; record/hits.tsv
+1.key.R	22	ring		legend | matched inside a House committee's name
+1.key.Rt	22	ring: matched inside a House committee's name (the words are on card 2)		LIMITS.md (head) and point 8; record/hits.tsv
+1.L01.name	36	JACOBUS VREEBURG		record/rows.tsv lobbyist 152778
+1.L01.g1	30	circle		record/hits.tsv lines 12 (lobbyist 152778) | matched: NSC
+1.zero	22	0 matches by the list's spellings; three lobbyists' wordings name the House Homeland Security Committee or House Appropriations in shortened forms (VREEBURG, CROGHAN, AGRELLA).		record.tsv A.committee_words (its sentence after "In words:")
+1.L02.name	36	AMARYLLIS FOX KENNEDY		record/rows.tsv lobbyist 155100
+1.L02.g1	30	circle		record/hits.tsv lines 2, 3, 5, 6 (lobbyist 155100) | matched: CIA, Intelligence
+1.L02.g2	30	circle		record/hits.tsv lines 4 (lobbyist 155100) | matched: OMB
+1.L03.name	36	MARY CROGHAN		record/rows.tsv lobbyist 149822
+1.L03.g2	30	circle		record/hits.tsv lines 19 (lobbyist 149822) | matched: White House
+1.L03.g3	30	ring		record/hits.tsv lines 20 (lobbyist 149822) | matched: Homeland Security; inside a committee's name in the drawn words
+1.L04.name	36	LEAH HARRELSON GRAHAM		record/rows.tsv lobbyist 151130
+1.L04.g2	30	circle		record/hits.tsv lines 17, 18 (lobbyist 151130) | matched: White House
+1.L05.name	36	PATRICK CLIFTON		record/rows.tsv lobbyist 150286
+1.L05.g2	30	circle		record/hits.tsv lines 27 (lobbyist 150286) | matched: Executive Office of the President
+1.L06.name	36	CHRISTOPHER C COX		record/rows.tsv lobbyist 32310
+1.L06.g2	30	circle		record/hits.tsv lines 10, 11 (lobbyist 32310) | matched: Assistant to the President, White House
+1.L07.name	36	MICAH KETCHEL		record/rows.tsv lobbyist 152173
+1.L07.g1	30	circle		record/hits.tsv lines 22, 25 (lobbyist 152173) | matched: NSA
+1.L07.g2	30	circle		record/hits.tsv lines 21, 23, 24, 26 (lobbyist 152173) | matched: Assistant to the President, White House
+1.L08.name	36	AUSTIN AGRELLA		record/rows.tsv lobbyist 145627
+1.L08.g3	30	circle		record/hits.tsv lines 7 (lobbyist 145627) | matched: NTIA
+1.L09.name	36	RACHEL APPLETON		record/rows.tsv lobbyist 145616
+1.L09.g3	30	circle		record/hits.tsv lines 28, 29 (lobbyist 145616) | matched: Department of Justice, Drug Enforcement Administration
+1.L10.name	36	CARLOS TRUJILLO		record/rows.tsv lobbyist 114736
+1.L10.g3	30	circle		record/hits.tsv lines 8 (lobbyist 114736) | matched: Ambassador
+1.L11.name	36	JAMES CARTER		record/rows.tsv lobbyist 152567
+1.L11.g3	30	circle		record/hits.tsv lines 13 (lobbyist 152567) | matched: Treasury
+1.L13.name	36	CAROLINE FARR		record/rows.tsv lobbyist 154391
+1.L13.g3	30	circle		record/hits.tsv lines 9 (lobbyist 154391) | matched: Treasury
+1.lab.C	26	ANTHROPIC'S ADVISORY COUNCIL, NOT LOBBYISTS		record/AR1_elements.tsv hd.R
+1.C01.mark	24	square		the mark of a council member (as on card 3) | no word
+1.C01.name	38	Roy Blunt		record/council.tsv order 1
+1.C02.mark	24	square		the mark of a council member (as on card 3) | no word
+1.C02.name	38	David S. Cohen		record/council.tsv order 2
+1.C03.mark	24	square		the mark of a council member (as on card 3) | no word
+1.C03.name	38	Richard Fontaine		record/council.tsv order 3
+1.C04.mark	24	square		the mark of a council member (as on card 3) | no word
+1.C04.name	38	Christopher Fonzone		record/council.tsv order 4
+1.C05.mark	24	square		the mark of a council member (as on card 3) | no word
+1.C05.name	38	Lisa E. Gordon-Hagerty		record/council.tsv order 5
+1.C06.mark	24	square		the mark of a council member (as on card 3) | no word
+1.C06.name	38	Josh Hodges		record/council.tsv order 6
+1.C07.mark	24	square		the mark of a council member (as on card 3) | no word
+1.C07.name	38	Jill M. Hruby		record/council.tsv order 7
+1.C08.mark	24	square		the mark of a council member (as on card 3) | no word
+1.C08.name	38	Mike Kuiken		record/council.tsv order 8
+1.C09.mark	24	square		the mark of a council member (as on card 3) | no word
+1.C09.name	38	Dave Luber		record/council.tsv order 9
+1.C10.mark	24	square		the mark of a council member (as on card 3) | no word
+1.C10.name	38	Patrick M. Shanahan		record/council.tsv order 10
+1.C11.mark	24	square		the mark of a council member (as on card 3) | no word
+1.C11.name	38	Jon Tester		record/council.tsv order 11
+1.c.line	24	Not sorted by the word list. Each member's past post, in the release's words: card 3.		LIMITS.md (head); card 3
+1.foot	22	And 3 more picked, listed in the entry: two lobbyists of one firm whose filings carry the same words, word for word, and one matched only by letters inside a Senate subcommittee's name.		record/AR1_elements.tsv foot.2; record.tsv A.not_drawn
+2.set	24	2 of 3		the card's place in the set
+2.date	22	As filed through the third quarter of 2026; pages saved Dec. 10, 2026.		record/AR1_elements.tsv date
+2.h1	40	Lobbyists named on Anthropic's lobbying filings: the past post, in the filing's words		record/AR1_elements.tsv hd.L
+2.sub	26	In red, the words the list matched.		record/AR1_elements.tsv hd.L
+2.L01.mark	24	circle		the mark of a lobbyist (card 1) | no word
+2.L01.name	36	JACOBUS VREEBURG		record/rows.tsv lobbyist 152778
+2.L01.meta	22	FIERCE GOVERNMENT RELATIONS, from 2025 Q4:		record/AR1_elements.tsv L01.meta
+2.L01.words	24	"... NSC-Staff Officer ..."	NSC	record/AR1_elements.tsv L01.words; quotes.tsv lobbyist 152778; record/hits.tsv
+2.L02.mark	24	circle		the mark of a lobbyist (card 1) | no word
+2.L02.name	36	AMARYLLIS FOX KENNEDY		record/rows.tsv lobbyist 155100
+2.L02.meta	22	BALLARD PARTNERS, from 2026 Q3:		record/AR1_elements.tsv L02.meta
+2.L02.words	24	"Clandestine Service Officer, CIA 2003-2009; Deputy Director, National Intelligence 2025-2026; OMB Program Associate Director, Intelligence & International Affairs 2025-2026; President's Intelligence Advisory Board 2025-2026."	CIA | Intelligence | OMB | Intelligence | Intelligence	record/AR1_elements.tsv L02.words; quotes.tsv lobbyist 155100; record/hits.tsv
+2.L03.mark	24	circle		the mark of a lobbyist (card 1) | no word
+2.L03.name	36	MARY CROGHAN		record/rows.tsv lobbyist 149822
+2.L03.meta	22	Anthropic's own reports, from 2025 Q1:		record/AR1_elements.tsv L03.meta
+2.L03.words	24	"Project Mgr, Office of Cabinet Affairs/White House (Mar-Dec2020) ... Staff/Press Asst, Research/Press Asst, Staff, Cmte on Homeland Security (Apr2021-Aug2023) ..."	White House | Homeland Security	record/AR1_elements.tsv L03.words; quotes.tsv lobbyist 149822; record/hits.tsv
+2.L04.mark	24	circle		the mark of a lobbyist (card 1) | no word
+2.L04.name	36	LEAH HARRELSON GRAHAM		record/rows.tsv lobbyist 151130
+2.L04.meta	22	Anthropic's own reports, from 2025 Q2:		record/AR1_elements.tsv L04.meta
+2.L04.words	24	"... Deputy Associate Director, The White House (Jan 2003-Apr 2005); Assistant, The White House (Feb 2002-Jan 2003) ..."	White House | White House	record/AR1_elements.tsv L04.words; quotes.tsv lobbyist 151130; record/hits.tsv
+2.L05.mark	24	circle		the mark of a lobbyist (card 1) | no word
+2.L05.name	36	PATRICK CLIFTON		record/rows.tsv lobbyist 150286
+2.L05.meta	22	FIERCE GOVERNMENT RELATIONS, from 2025 Q4:		record/AR1_elements.tsv L05.meta
+2.L05.words	24	"Special Asst. to the President for Operations, Executive Office of the President, President Donald J. Trump (17-19)"	Executive Office of the President	record/AR1_elements.tsv L05.words; quotes.tsv lobbyist 150286; record/hits.tsv
+2.L06.mark	24	circle		the mark of a lobbyist (card 1) | no word
+2.L06.name	36	CHRISTOPHER C COX		record/rows.tsv lobbyist 32310
+2.L06.meta	22	NAVIGATORS GLOBAL LLC (FORMERLY DC NAVIGATORS, LLC), from 2026 Q1:		record/AR1_elements.tsv L06.meta
+2.L06.words	24	"Deputy Assistant to the President for Legislative Affairs, White House"	Assistant to the President | White House	record/AR1_elements.tsv L06.words; quotes.tsv lobbyist 32310; record/hits.tsv
+2.L07.mark	24	circle		the mark of a lobbyist (card 1) | no word
+2.L07.name	36	MICAH KETCHEL		record/rows.tsv lobbyist 152173
+2.L07.meta	22	BALLARD PARTNERS, from 2026 Q1:		record/AR1_elements.tsv L07.meta
+2.L07.words	24	"... Special Assistant to the President & Senior Advisor to the NSA, White House 2025 ..."	Assistant to the President | NSA | White House	record/AR1_elements.tsv L07.words; quotes.tsv lobbyist 152173; record/hits.tsv
+2.L08.mark	24	circle		the mark of a lobbyist (card 1) | no word
+2.L08.name	36	AUSTIN AGRELLA		record/rows.tsv lobbyist 145627
+2.L08.meta	22	AQUIA GROUP INC., from 2024 Q1:		record/AR1_elements.tsv L08.meta
+2.L08.words	24	"Leg Dir, Rep. Will Hurd (2015-2019) Congressional Liaison, NTIA (2019-2020) ..."	NTIA	record/AR1_elements.tsv L08.words; quotes.tsv lobbyist 145627; record/hits.tsv
+2.L09.mark	24	circle		the mark of a lobbyist (card 1) | no word
+2.L09.name	36	RACHEL APPLETON		record/rows.tsv lobbyist 145616
+2.L09.meta	22	Anthropic's own reports, from 2024 Q1:		record/AR1_elements.tsv L09.meta
+2.L09.words	24	"... Counsel, U.S. Department of Justice Office of Legislative Affairs (2021); Chief Policy Officer, U.S. Drug Enforcement Administration (2021-2022)"	Department of Justice | Drug Enforcement Administration	record/AR1_elements.tsv L09.words; quotes.tsv lobbyist 145616; record/hits.tsv
+2.L10.mark	24	circle		the mark of a lobbyist (card 1) | no word
+2.L10.name	36	CARLOS TRUJILLO		record/rows.tsv lobbyist 114736
+2.L10.meta	22	CONTINENTAL STRATEGY, LLC, from 2026 Q1:		record/AR1_elements.tsv L10.meta
+2.L10.words	24	"Former US OAS Ambassador"	Ambassador	record/AR1_elements.tsv L10.words; quotes.tsv lobbyist 114736; record/hits.tsv
+2.L11.mark	24	circle		the mark of a lobbyist (card 1) | no word
+2.L11.name	36	JAMES CARTER		record/rows.tsv lobbyist 152567
+2.L11.meta	22	NAVIGATORS GLOBAL LLC (FORMERLY DC NAVIGATORS, LLC), from 2026 Q1:		record/AR1_elements.tsv L11.meta
+2.L11.words	24	"... Deputy Assistant Secretary for Economic Policy, U.S. Department of Treasury"	Treasury	record/AR1_elements.tsv L11.words; quotes.tsv lobbyist 152567; record/hits.tsv
+2.L13.mark	24	circle		the mark of a lobbyist (card 1) | no word
+2.L13.name	36	CAROLINE FARR		record/rows.tsv lobbyist 154391
+2.L13.meta	22	CONTINENTAL STRATEGY, LLC, from 2026 Q3:		record/AR1_elements.tsv L13.meta
+2.L13.words	24	"Senior Advisor, Department of Treasury"	Treasury	record/AR1_elements.tsv L13.words; quotes.tsv lobbyist 154391; record/hits.tsv
+2.foot	22	A covered position is a past post the disclosure law requires a filing to list; it does not say what the person does for the client.		record/AR1_elements.tsv foot.1; LIMITS.md point 1
+3.set	24	3 of 3		the card's place in the set
+3.date	22	Named in its release of Aug. 27, 2025		record/AR1_elements.tsv hd.R; record.tsv C.members; sources.tsv REL
+3.h1	62	Anthropic's advisory council, not lobbyists		record/AR1_elements.tsv hd.R
+3.sub	26	The past post, in its release's words		record/AR1_elements.tsv hd.R
+3.C01.mark	24	square		the mark of a council member (card 1) | no word
+3.C01.name	48	Roy Blunt		record/council.tsv order 1
+3.C01.words	32	"Former U.S. Senator for Missouri and member of the Select Committee on Intelligence"		record/council.tsv order 1; quotes.tsv
+3.C02.mark	24	square		the mark of a council member (card 1) | no word
+3.C02.name	48	David S. Cohen		record/council.tsv order 2
+3.C02.words	32	"former Deputy Director of CIA"		record/council.tsv order 2; quotes.tsv
+3.C03.mark	24	square		the mark of a council member (card 1) | no word
+3.C03.name	48	Richard Fontaine		record/council.tsv order 3
+3.C03.words	32	"a former foreign policy advisor to the late Senator John McCain"		record/council.tsv order 3; quotes.tsv
+3.C04.mark	24	square		the mark of a council member (card 1) | no word
+3.C04.name	48	Christopher Fonzone		record/council.tsv order 4
+3.C04.words	32	"former General Counsel of ODNI"		record/council.tsv order 4; quotes.tsv
+3.C05.mark	24	square		the mark of a council member (card 1) | no word
+3.C05.name	48	Lisa E. Gordon-Hagerty		record/council.tsv order 5
+3.C05.words	32	"former Under Secretary of Energy for Nuclear Security"		record/council.tsv order 5; quotes.tsv
+3.C06.mark	24	square		the mark of a council member (card 1) | no word
+3.C06.name	48	Josh Hodges		record/council.tsv order 6
+3.C06.words	32	"formerly ... the Senior Director for Western Hemisphere Affairs at the National Security Council"		record/council.tsv order 6; quotes.tsv
+3.C07.mark	24	square		the mark of a council member (card 1) | no word
+3.C07.name	48	Jill M. Hruby		record/council.tsv order 7
+3.C07.words	32	"former Under Secretary of Energy for Nuclear Security"		record/council.tsv order 7; quotes.tsv
+3.C08.mark	24	square		the mark of a council member (card 1) | no word
+3.C08.name	48	Mike Kuiken		record/council.tsv order 8
+3.C08.words	32	"formerly National Security Advisor to Senate Majority Leader Chuck Schumer"		record/council.tsv order 8; quotes.tsv
+3.C09.mark	24	square		the mark of a council member (card 1) | no word
+3.C09.name	48	Dave Luber		record/council.tsv order 9
+3.C09.words	32	"former Director of Cybersecurity at the National Security Agency"		record/council.tsv order 9; quotes.tsv
+3.C10.mark	24	square		the mark of a council member (card 1) | no word
+3.C10.name	48	Patrick M. Shanahan		record/council.tsv order 10
+3.C10.words	32	"former Acting Secretary of Defense"		record/council.tsv order 10; quotes.tsv
+3.C11.mark	24	square		the mark of a council member (card 1) | no word
+3.C11.name	48	Jon Tester		record/council.tsv order 11
+3.C11.words	32	"former Chairman of the Appropriations Subcommittee on Defense"		record/council.tsv order 11; quotes.tsv
+3.foot	22	Sources: lda.gov; anthropic.com. Data, word list and code: github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts		record/AR1_elements.tsv foot.3; sources.tsv

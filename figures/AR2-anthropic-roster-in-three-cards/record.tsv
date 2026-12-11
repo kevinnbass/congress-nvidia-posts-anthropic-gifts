@@ -1,0 +1,17 @@
+id	value	what	source
+A.filings	80	filings whose client is Anthropic, 2023 to the third quarter of 2026	record/lda/LA-*.json
+A.lobbyists	49	lobbyists named on them, by lda.gov lobbyist id	record/rows.tsv
+A.with	39	of them, with a covered position entered on at least one filing	record/rows.tsv
+A.none	10	of them, with none entered on any filing	record/no_position.tsv
+A.picked	15	picked by the word list	record/rows.tsv; build/rule_words.tsv
+A.left	24	with a covered position, left out by the word list	record/left_out.tsv
+A.drawn	12	picked and drawn	record/rows.tsv
+A.not_drawn	3	picked, not drawn: two with the same words, word for word, as another lobbyist of the same registrant; one matched only by letters inside a subcommittee's name	record/rows.tsv
+N.filings	58	filings whose client is Nvidia, 2023 to the third quarter of 2026	record/lda/LN-*.json
+N.lobbyists	43	lobbyists named on them, by lda.gov lobbyist id	record/nvidia_rows.tsv
+N.with	31	of them, with a covered position entered on at least one filing	record/nvidia_rows.tsv
+N.picked	10	picked by the same word list	record/nvidia_rows.tsv; build/rule_words.tsv
+C.members	11	members of Anthropic's National Security and Public Sector Advisory Council named in its release of Aug. 27, 2025	record/council.tsv
+A.committee_words	0	hits on a committee of the list (intelligence, armed services, homeland security, foreign affairs or relations, appropriations, the China select committee) in any covered position. In words: 0 matches by the list's spellings; three lobbyists' wordings name the House Homeland Security Committee or House Appropriations in shortened forms (VREEBURG, CROGHAN, AGRELLA).	record/hits.tsv
+A.not_drawn_same	2	picked, not drawn: the same words, word for word, as another lobbyist of the same registrant	record/rows.tsv
+A.not_drawn_letters	1	picked, not drawn: matched only by letters inside a subcommittee's name	record/rows.tsv
