@@ -1,0 +1,6 @@
+giver	last_name_as_filed	first_name_as_filed	occupation_as_filed	employer_as_filed	received	refunded	days_received_to_refunded	received_P2030	received_G2030	refunded_P2030	refunded_G2030	receipt_lines	refund_lines	earmark_memo_on_the_receipts
+giver 1	Callahan	Andrew	Member of Technical Staff	Anthropic, PBC	2026-09-11	2026-09-22	11	3500.00	3500.00	3500.00	3500.00	2	2	yes
+giver 2	Maxwell	Timothy	Software Engineer	Anthropic, PBC	2026-09-11	2026-09-22	11	3500.00	3500.00	3500.00	3500.00	2	2	yes
+giver 3	Norell	Thomas	Member of Technical Staff	Anthropic, PBC	2026-09-13	2026-09-22	9	3500.00	3500.00	3500.00	3500.00	2	2	yes
+giver 4	Thompson	Madeleine	Computer Programmer	Anthropic, PBC	2026-09-13	2026-09-22	9	3500.00	3500.00	3500.00	3500.00	2	2	yes
+giver 5	Schiefer	Nicholas	Technical Staff	Anthropic, PBC	2026-09-24	2026-09-24	0	3500.00	3500.00	3500.00	3500.00	2	2	no

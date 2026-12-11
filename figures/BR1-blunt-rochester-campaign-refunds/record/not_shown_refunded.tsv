@@ -1,0 +1,4 @@
+what	filing_number	line_number_in_the_filing	form_type	transaction_id	payer	payee	date	amount	employer_as_filed	reports_of_the_receiving_committee_read	the_reports_cover_through	refund_lines_to_the_payer_there	control_refund_lines_of_any_payee_there
+the PAC to the campaign	2013792	102	SB23	23134225	Anthropic PBC Political Action Committee (C00946111)	Lisa Blunt Rochester For Senate	2026-08-06	3500.00		7	2026-09-30	0	25
+a giver to the leadership PAC	1966374	5	SA11AI	19781779	Bills, Steven	I Got Your Back PAC (C00633156)	2026-02-17	5000.00	Anthropic PBC	11	2026-11-23	0	0
+the PAC's later line to the campaign, a negative amount	2055736	103	SB23	23423369	Anthropic PBC Political Action Committee (C00946111)	Lisa Blunt Rochester For Senate	2026-10-21	-3500.00					

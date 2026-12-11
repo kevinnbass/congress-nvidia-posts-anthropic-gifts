@@ -1,0 +1,21 @@
+kind	filing_number	line_number_in_the_filing	form_type	transaction_id	back_reference	last_name	first_name	street	city	state	election	date	amount	aggregate	purpose	employer	occupation	memo_text
+received	2023503	132	SA11AI	20644654	20644654E	Callahan	Andrew	2648 International Blvd Ste 301	Oakland	CA	G2030	20260911	3500.00	0.00		Anthropic, PBC	Member of Technical Staff	* Earmarked Contribution: See Below
+received	2023503	130	SA11AI	20571852	20571852E	Callahan	Andrew	2648 International Blvd Ste 301	Oakland	CA	P2030	20260911	3500.00	0.00		Anthropic, PBC	Member of Technical Staff	* Earmarked Contribution: See Below
+received	2023503	826	SA11AI	20644655	20644655E	Maxwell	Timothy	3048 Mauricia Ave	Santa Clara	CA	G2030	20260911	3500.00	0.00		Anthropic, PBC	Software Engineer	* Earmarked Contribution: See Below
+received	2023503	824	SA11AI	20572521	20572521E	Maxwell	Timothy	3048 Mauricia Ave	Santa Clara	CA	P2030	20260911	3500.00	0.00		Anthropic, PBC	Software Engineer	* Earmarked Contribution: See Below
+received	2023503	946	SA11AI	20644656	20644656E	Norell	Thomas	119 S Western Ave Unit # 1	Chicago	IL	G2030	20260913	3500.00	0.00		Anthropic, PBC	Member of Technical Staff	* Earmarked Contribution: See Below
+received	2023503	944	SA11AI	20576367	20576367E	Norell	Thomas	119 S Western Ave Unit # 1	Chicago	IL	P2030	20260913	3500.00	0.00		Anthropic, PBC	Member of Technical Staff	* Earmarked Contribution: See Below
+received	2023503	1400	SA11AI	20644657	20644657E	Thompson	Madeleine	PO Box 14032	San Francisco	CA	G2030	20260913	3500.00	0.00		Anthropic, PBC	Computer Programmer	* Earmarked Contribution: See Below
+received	2023503	1398	SA11AI	20577342	20577342E	Thompson	Madeleine	PO Box 14032	San Francisco	CA	P2030	20260913	3500.00	0.00		Anthropic, PBC	Computer Programmer	* Earmarked Contribution: See Below
+received	2023503	9	SA11AI	20651004		Schiefer	Nicholas	2041 East St	Concord	CA	G2030	20260924	3500.00	0.00		Anthropic, PBC	Technical Staff	
+received	2023503	8	SA11AI	20651003		Schiefer	Nicholas	2041 East St	Concord	CA	P2030	20260924	3500.00	0.00		Anthropic, PBC	Technical Staff	
+refunded	2023503	1676	SB20A	500496829		Callahan	Andrew	2648 International Blvd Ste 301	Oakland	CA	G2030	20260922	3500.00	0.00	Refund			
+refunded	2023503	1675	SB20A	500496827		Callahan	Andrew	2648 International Blvd Ste 301	Oakland	CA	P2030	20260922	3500.00	0.00	Refund			
+refunded	2023503	1678	SB20A	500496831		Maxwell	Timothy	3048 Mauricia Ave	Santa Clara	CA	G2030	20260922	3500.00	0.00	Refund			
+refunded	2023503	1677	SB20A	500496830		Maxwell	Timothy	3048 Mauricia Ave	Santa Clara	CA	P2030	20260922	3500.00	0.00	Refund			
+refunded	2023503	1680	SB20A	500496835		Norell	Thomas	119 S Western Ave Unit # 1	Chicago	IL	G2030	20260922	3500.00	0.00	Refund			
+refunded	2023503	1679	SB20A	500496834		Norell	Thomas	119 S Western Ave Unit # 1	Chicago	IL	P2030	20260922	3500.00	0.00	Refund			
+refunded	2023503	1685	SB20A	500496838		Thompson	Madeleine	PO Box 14032	San Francisco	CA	G2030	20260922	3500.00	0.00	Refund			
+refunded	2023503	1684	SB20A	500496836		Thompson	Madeleine	PO Box 14032	San Francisco	CA	P2030	20260922	3500.00	0.00	Refund			
+refunded	2023503	1682	SB20A	500497952		Schiefer	Nicholas	2041 East St	Concord	CA	G2030	20260924	3500.00	0.00	Refund			
+refunded	2023503	1681	SB20A	500497951		Schiefer	Nicholas	2041 East St	Concord	CA	P2030	20260924	3500.00	0.00	Refund			

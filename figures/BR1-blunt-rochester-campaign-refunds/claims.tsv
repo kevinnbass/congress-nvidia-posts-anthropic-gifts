@@ -1,0 +1,15 @@
+n	text	sentence	rests_on
+1	CARD	Lisa Blunt Rochester for Senate's report lists $35,000 from five givers who list Anthropic, PBC as their employer, and lists the same $35,000 refunded within 0 to 11 days.	G.received_usd; G.givers; G.employer_cells; G.refunded_usd; G.days_min; G.days_max
+2	CARD	No filing gives a reason for the refunds.	G.refund_purposes; G.refund_memo_texts
+3	CARD	No line is over the limit: $3,500 per election; each line is one giver's $3,500 for one election.	L.limit; L.over; G.largest_line; G.smallest_line; G.lines_per_giver_and_election
+4	CARD	The refunds are the campaign's own, on its line 20(a), paid to the givers.	G.refund_forms; G.refund_lines
+5	CARD	What the reports on file do not show refunded: at the leadership PAC, $5,000 from a giver who lists Anthropic PBC (Feb. 17, 2026).	N.lpac_usd; N.lpac_date; N.lpac_employer; N.lpac_refund_lines; N.lpac_through
+6	CARD	Anthropic's PAC listed $3,500 to the campaign on Aug. 6, 2026 and listed it as "Void" on Oct. 21, 2026; the campaign's reports to Sept. 30, 2026 list no line from the PAC.	N.pac_usd; N.pac_date; N.pac_void_usd; N.pac_void_date; N.pac_void_purpose; C.lines_naming_the_pac; C.reports_through
+7	CARD	20 of 282 committees with such a giver report a refund to one; 44 lines, $132,000.	B.with_refund; B.with_giver; B.lines; B.usd
+8	CARD	The whole gifts of five givers refunded in one report: found once, here.	B.this_whole; B.five; B.five_which
+9	CLAIM	Lisa Blunt Rochester for Senate's July-September report lists $35,000 from five givers who list Anthropic, PBC as their employer.	R.report; G.received_usd; G.givers; G.employer_cells; R.from; R.through
+10	CLAIM	The same report lists all $35,000 refunded, 0 to 11 days from receipt.	G.refunded_usd; G.days_min; G.days_max
+11	CLAIM	No filing gives a reason for the refunds.	G.refund_purposes; G.refund_memo_texts
+12	CLAIM_B	Of 282 committees with a giver who lists Anthropic as employer, 20 report a refund to one.	B.with_giver; B.with_refund
+13	CLAIM_B	The whole gifts of five givers refunded in one report are found once: Lisa Blunt Rochester for Senate, $35,000, September 2026.	B.this_whole; B.five; G.refunded_usd; G1.received
+14	CLAIM_B	No filing gives a reason for the refunds.	G.refund_purposes; G.refund_memo_texts

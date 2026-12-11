@@ -1,0 +1,13 @@
+quotation	source_id	place_in_the_source	printed_in
+Void	FEC-2055736	line 103, the purpose cell ("Void - Lisa Blunt Rochester For Senate")	elements.tsv (stmt.pac); LIMITS.md
+Void - Lisa Blunt Rochester For Senate	FEC-2055736	line 103, the purpose cell	LIMITS.md
+Refund	FEC-2023503	the purpose cell of each of the 10 refund lines (record/lines_as_filed.tsv)	LIMITS.md
+Anthropic, PBC	FEC-2023503	the employer cell of each of the 10 receipt lines	LIMITS.md
+* Earmarked Contribution: See Below	FEC-2023503	the memo text of the receipt lines of givers 1 to 4	LIMITS.md
+Contribution Refund	FEC-2033365	the purpose cell of its refund lines (record/conduit_lines.tsv)	LIMITS.md
+Earmarked for LISA BLUNT ROCHESTER FOR SENATE (C00843391)	FEC-2033365	the memo text of the gift lines (record/conduit_lines.tsv)	LIMITS.md
+$3,500* per election	FEC-LIMITS	the chart "Contribution limits for 2025-2026 federal elections", Individual to Candidate committee (record/limit_page_lines.tsv, line 93)	LIMITS.md
+Contribution limits for 2025-2026 federal elections	FEC-LIMITS	the chart's heading (record/limit_page_lines.tsv, line 78)	quotes.tsv
+An earmarked contribution is considered made during the election cycle in which the contribution is actually made, regardless of the year in which the election is held.	FEC-LIMITS	record/limit_page_lines.tsv, line 205	LIMITS.md
+Anthropic PBC	FEC-1966374	line 5, the employer cell	LIMITS.md
+who list Anthropic, PBC as their employer	FEC-2023503	the card's phrase for the employer cell "Anthropic, PBC" of the 10 receipt lines	LIMITS.md

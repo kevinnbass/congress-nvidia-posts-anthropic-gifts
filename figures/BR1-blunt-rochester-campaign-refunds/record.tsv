@@ -1,0 +1,134 @@
+id	value	what	how
+G1.received	2026-09-11	giver 1: the date of both receipt lines	record/givers.tsv, column received
+G1.refunded	2026-09-22	giver 1: the date of both refund lines	record/givers.tsv, column refunded
+G1.days	11	giver 1: days from the receipt date to the refund date	refunded minus received, in days
+G1.occupation	Member of Technical Staff	giver 1: the occupation cell as filed	record/givers.tsv, column occupation_as_filed
+G1.P2030	3500.00	giver 1: received for election P2030	sum of the giver's receipt lines with election P2030
+G1.P2030.refunded	3500.00	giver 1: refunded for election P2030	sum of the giver's refund lines with election P2030
+G1.G2030	3500.00	giver 1: received for election G2030	sum of the giver's receipt lines with election G2030
+G1.G2030.refunded	3500.00	giver 1: refunded for election G2030	sum of the giver's refund lines with election G2030
+G2.received	2026-09-11	giver 2: the date of both receipt lines	record/givers.tsv, column received
+G2.refunded	2026-09-22	giver 2: the date of both refund lines	record/givers.tsv, column refunded
+G2.days	11	giver 2: days from the receipt date to the refund date	refunded minus received, in days
+G2.occupation	Software Engineer	giver 2: the occupation cell as filed	record/givers.tsv, column occupation_as_filed
+G2.P2030	3500.00	giver 2: received for election P2030	sum of the giver's receipt lines with election P2030
+G2.P2030.refunded	3500.00	giver 2: refunded for election P2030	sum of the giver's refund lines with election P2030
+G2.G2030	3500.00	giver 2: received for election G2030	sum of the giver's receipt lines with election G2030
+G2.G2030.refunded	3500.00	giver 2: refunded for election G2030	sum of the giver's refund lines with election G2030
+G3.received	2026-09-13	giver 3: the date of both receipt lines	record/givers.tsv, column received
+G3.refunded	2026-09-22	giver 3: the date of both refund lines	record/givers.tsv, column refunded
+G3.days	9	giver 3: days from the receipt date to the refund date	refunded minus received, in days
+G3.occupation	Member of Technical Staff	giver 3: the occupation cell as filed	record/givers.tsv, column occupation_as_filed
+G3.P2030	3500.00	giver 3: received for election P2030	sum of the giver's receipt lines with election P2030
+G3.P2030.refunded	3500.00	giver 3: refunded for election P2030	sum of the giver's refund lines with election P2030
+G3.G2030	3500.00	giver 3: received for election G2030	sum of the giver's receipt lines with election G2030
+G3.G2030.refunded	3500.00	giver 3: refunded for election G2030	sum of the giver's refund lines with election G2030
+G4.received	2026-09-13	giver 4: the date of both receipt lines	record/givers.tsv, column received
+G4.refunded	2026-09-22	giver 4: the date of both refund lines	record/givers.tsv, column refunded
+G4.days	9	giver 4: days from the receipt date to the refund date	refunded minus received, in days
+G4.occupation	Computer Programmer	giver 4: the occupation cell as filed	record/givers.tsv, column occupation_as_filed
+G4.P2030	3500.00	giver 4: received for election P2030	sum of the giver's receipt lines with election P2030
+G4.P2030.refunded	3500.00	giver 4: refunded for election P2030	sum of the giver's refund lines with election P2030
+G4.G2030	3500.00	giver 4: received for election G2030	sum of the giver's receipt lines with election G2030
+G4.G2030.refunded	3500.00	giver 4: refunded for election G2030	sum of the giver's refund lines with election G2030
+G5.received	2026-09-24	giver 5: the date of both receipt lines	record/givers.tsv, column received
+G5.refunded	2026-09-24	giver 5: the date of both refund lines	record/givers.tsv, column refunded
+G5.days	0	giver 5: days from the receipt date to the refund date	refunded minus received, in days
+G5.occupation	Technical Staff	giver 5: the occupation cell as filed	record/givers.tsv, column occupation_as_filed
+G5.P2030	3500.00	giver 5: received for election P2030	sum of the giver's receipt lines with election P2030
+G5.P2030.refunded	3500.00	giver 5: refunded for election P2030	sum of the giver's refund lines with election P2030
+G5.G2030	3500.00	giver 5: received for election G2030	sum of the giver's receipt lines with election G2030
+G5.G2030.refunded	3500.00	giver 5: refunded for election G2030	sum of the giver's refund lines with election G2030
+R.report	FEC-2023503	the campaign's report the card draws	F3N, 2026-07-01 to 2026-09-30
+R.from	2026-07-01	the first day the report covers	its cover line
+R.through	2026-09-30	the last day the report covers	its cover line
+R.form	F3N	the report's form type	its cover line
+G.givers	5	givers with a line whose employer cell begins ANTHROPIC	record/givers.tsv, rows
+G.employer_cells	Anthropic, PBC	the employer cells of those lines as filed	record/lines_as_filed.tsv
+G.receipt_lines	10	the receipt lines of those givers	record/lines_as_filed.tsv, kind received
+G.receipt_forms	SA11AI	form type of those lines	record/lines_as_filed.tsv
+G.received_usd	35000.00	the sum of those receipt lines	sum of amount, kind received
+G.refund_lines	10	refund lines to those givers	record/lines_as_filed.tsv, kind refunded
+G.refund_forms	SB20A	form type of the refund lines (SB20A: line 20(a))	record/lines_as_filed.tsv
+G.refund_purposes	Refund	the purpose cell of the refund lines as filed	record/lines_as_filed.tsv
+G.refunded_usd	35000.00	the sum of the refund lines to those givers	sum of amount, kind refunded
+G.refund_memo_texts	(empty)	memo text on the refund lines	record/lines_as_filed.tsv, column memo_text
+A.from	2026-09-01	the first day of the axis: the first day of the month of the 20 lines	month of the earliest date
+A.through	2026-09-30	the last day of the axis: the last day of the month of the 20 lines	month of the latest date
+A.months	1	months the 20 lines fall in	count of distinct months
+G.days_min	0	fewest days from receipt to refund	minimum of G1.days to G5.days
+G.days_max	11	most days from receipt to refund	maximum of G1.days to G5.days
+G.largest_line	3500.00	the largest of the 20 lines	maximum of amount
+G.smallest_line	3500.00	the smallest of the 20 lines	minimum of amount
+G.lines_per_giver_and_election	1	receipt lines per giver and election	count by (giver, election)
+G.elections	G2030;P2030	the election cells of the 20 lines	record/lines_as_filed.tsv, column election
+G.earmark_memo_givers	4	givers whose receipt lines carry the earmark memo	record/givers.tsv, column earmark_memo_on_the_receipts
+R.refund_lines_all	11	every refund line of the report (SB20A to SB20C, SB28A to SB28C)	record/report_refund_lines.tsv, rows
+R.refund_usd_all	35300.00	the sum of those lines	sum of amount
+R.largest_line_any	5000.00	the largest receipt or refund line of the report (SA11, SA12, SB20)	maximum of amount over those lines
+C.reports	7	saved reports of the campaign read	record/campaign_reports.tsv, rows
+C.reports_before	6	saved reports of the campaign that end before this report begins	record/campaign_reports.tsv
+C.reports_through	2026-09-30	the last day any of those reports covers	record/campaign_reports.tsv
+C.lines_of_the_five_all_reports	10	Schedule A lines of the five givers in all saved reports	record/campaign_reports.tsv
+C.most_per_giver_and_election	3500.00	most any of the five gave for one election, all saved reports	sum by giver and election
+C.refunds_to_anthropic_named_payee	0	refund lines to a payee whose name holds ANTHROPIC, all saved reports	record/campaign_reports.tsv
+C.lines_naming_the_pac	0	lines naming the PAC's id C00946111, all saved reports	record/campaign_reports.tsv
+C.sa11c_lines	178	control: SA11C lines (from other committees), all saved reports	record/campaign_reports.tsv
+N.pac_lines	2	the PAC's lines to the campaign (SB23), all its saved reports	its saved reports
+N.pac_through	2026-11-23	the last day the PAC's saved reports cover	cover lines
+N.pac_void_usd	-3500.00	the PAC's later line to the campaign: its amount as filed	FEC-2055736, line 103
+N.pac_void_date	2026-10-21	its date	FEC-2055736, line 103
+N.pac_void_purpose	Void - Lisa Blunt Rochester For Senate	its purpose cell as filed	FEC-2055736, line 103
+N.pac_void_report	FEC-2055736	the PAC's report that holds it	the filing that holds the line
+N.pac_void_from	2026-10-15	the first day that report covers	its cover line
+N.pac_void_through	2026-11-23	the last day that report covers	its cover line
+N.pac_report	FEC-2013792	the PAC's report that holds its line of Aug. 6, 2026	the filing that holds the line
+N.lpac_report	FEC-1966374	the leadership PAC's report that holds the line	the filing that holds the line
+N.pac_usd	3500.00	the PAC's line to the campaign, as the PAC reports it	FEC-2013792, line 102
+N.pac_date	2026-08-06	its date	FEC-2013792, line 102
+N.pac_refund_lines	0	refund lines of the campaign to a payee whose name holds ANTHROPIC	record/not_shown_refunded.tsv
+N.pac_sa16_lines	0	the PAC's lines of refunds received (SA16) naming the campaign, all its saved reports	its saved reports
+N.lpac_usd	5000.00	the leadership PAC's line of a giver who lists Anthropic PBC	FEC-1966374, line 5
+N.lpac_date	2026-02-17	its date	FEC-1966374, line 5
+N.lpac_employer	Anthropic PBC	its employer cell as filed	FEC-1966374, line 5
+N.lpac_refund_lines	0	the leadership PAC's refund lines to that giver, all its saved reports	record/not_shown_refunded.tsv
+N.lpac_through	2026-11-23	the last day its saved reports cover	cover lines
+L.page_sha256	eebc2eb07e65153eb898100c0ac77c575d7d65fc24cdf284695b650aefc97942	the saved copy of the FEC's contribution limits page	sha256 of the saved page
+L.limit	3500.00	the limit for an individual to a candidate committee, 2025-2026, per election	the page, first amount under Individual
+L.over	0	lines of the 20 over that limit	count of amount > L.limit
+K.report	FEC-2033365	the conduit's report for Sept. 1 to 30, 2026	its saved lines that name the committee
+K.sb28a_lines	32	its refund lines (SB28A) of gifts earmarked for this committee	record/conduit_lines.tsv, form SB28A
+K.sb28a_usd	7461.00	the sum of those lines (the size of each line)	sum of the amount cell, as a size
+K.sb28a_under_100	31	of those lines, lines under $100	count
+K.sb28a_largest	7000.00	the largest of those lines	maximum
+K.sixth_refund_line	14411940	the line number of that largest line in the report	record/conduit_lines.tsv
+K.sixth_refund_date	2026-09-20	its date	record/conduit_lines.tsv
+K.sixth_receipt_line	4504599	the line number of the sixth giver's receipt line (earmarked for this committee)	record/conduit_lines.tsv
+K.sixth_receipt_date	2026-09-20	its date	record/conduit_lines.tsv
+K.sixth_receipt_usd	7000.00	its amount	record/conduit_lines.tsv
+K.sixth_lines_in_the_campaigns_reports	0	lines of the sixth giver in the campaign's saved reports	count by name
+K.forwarded	2026-09-13	the dates of the conduit's forwarding lines (SB23) of the givers' gifts	record/conduit_lines.tsv, form SB23
+K.forwarded_givers	4	givers of the card with a forwarding line	record/conduit_lines.tsv
+K.forwarded_each	7000.00	the amount of each forwarding line	record/conduit_lines.tsv
+E.givers_with_other_lines	4	givers of the card with earmark lines for other committees in the conduit's three reports	record/conduit_givers_elsewhere.tsv
+E.fewest_other_lines	12	the fewest such lines of one giver	record/conduit_givers_elsewhere.tsv
+E.most_other_lines	44	the most such lines of one giver	record/conduit_givers_elsewhere.tsv
+E.refund_lines	0	refund lines (SB28A) of the givers of the card in those reports	record/conduit_givers_elsewhere.tsv
+B.committees	335	committees listed	record/base_rate_summary.tsv, row committees_listed
+B.filings	3192	filings read	record/base_rate_summary.tsv, row filings_read
+B.with_giver	282	committees with a giver who lists anthropic	record/base_rate_summary.tsv, row committees_with_a_giver_who_lists_anthropic
+B.with_refund	20	committees with a refund line to such a giver	record/base_rate_summary.tsv, row committees_with_a_refund_line_to_such_a_giver
+B.lines	44	refund lines to such givers	record/base_rate_summary.tsv, row refund_lines_to_such_givers
+B.usd	132000.00	refund usd to such givers	record/base_rate_summary.tsv, row refund_usd_to_such_givers
+B.whole_committees	2	committees with a whole gift refunded	record/base_rate_summary.tsv, row committees_with_a_whole_gift_refunded
+B.whole_givers	6	givers with the whole gift refunded	record/base_rate_summary.tsv, row givers_with_the_whole_gift_refunded
+B.five	1	committees with five or more whole gifts refunded	record/base_rate_summary.tsv, row committees_with_five_or_more_whole_gifts_refunded
+B.five_which	C00843391	those committees	record/base_rate_summary.tsv, row those_committees
+B.this_lines	10	this campaign's refund lines to such givers, in the base rate	record/base_rate_by_committee.tsv
+B.card_givers_refund_lines_elsewhere	2	refund lines to givers of the card at other committees, in the base rate	record/base_rate_refund_lines.tsv
+B.card_givers_refund_usd_elsewhere	4000.00	the sum of those lines	record/base_rate_refund_lines.tsv
+B.card_givers_with_refunds_elsewhere	2	givers of the card with such a line	record/base_rate_refund_lines.tsv
+B.this_whole	5	givers at this campaign with the whole gift refunded	record/base_rate_by_committee.tsv
+B.whole_elsewhere	C00734319:1	other committees with a whole gift refunded, and how many givers	record/base_rate_by_committee.tsv
+B.most_lines_elsewhere	7	the most refund lines to such givers at any other committee	record/base_rate_by_committee.tsv
+B.lpac_listed	yes	the leadership PAC is among the committees of the base rate	record/base_rate_by_committee.tsv

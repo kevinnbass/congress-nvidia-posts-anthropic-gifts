@@ -1,0 +1,54 @@
+element_id	part	drawn	text	rests_on
+kicker	kicker	yes	LISA BLUNT ROCHESTER FOR SENATE · ITS REPORT FOR JULY 1 TO SEPT. 30, 2026 (FEC-2023503), SCHEDULES A AND B	R.report; R.from; R.through
+title	title	yes	Lisa Blunt Rochester for Senate's report lists $35,000 from five givers who list Anthropic, PBC as their employer, and lists the same $35,000 refunded within 0 to 11 days.	G.received_usd; G.givers; G.employer_cells; G.refunded_usd; G.days_min; G.days_max
+big.num	the red number	yes	$35,000	G.refunded_usd
+big.label	the red number	yes	refunded: 10 of 10 lines	G.refund_lines; G.receipt_lines
+head.givers	column head	yes	FIVE GIVERS, NOT NAMED	G.givers
+axis.start	axis	yes	Sept. 1	A.from
+axis.month	axis	yes	SEPTEMBER 2026	A.from; A.through; A.months
+axis.end	axis	yes	Sept. 30	A.through
+head.amount	column head	yes	EACH LINE, AS FILED	G.elections
+row.1.giver	row	yes	Giver 1	G1.received
+row.1.occ	row	yes	Member of Technical Staff	G1.occupation
+row.1.rec	row	yes	received Sept. 11	G1.received
+row.1.ref	row	yes	refunded Sept. 22	G1.refunded
+row.1.days	row	yes	11 days	G1.days
+row.1.amtP	row	yes	$3,500 · P2030 (primary)	G1.P2030; G1.P2030.refunded; G.elections
+row.1.amtG	row	yes	$3,500 · G2030 (general)	G1.G2030; G1.G2030.refunded; G.elections
+row.2.giver	row	yes	Giver 2	G2.received
+row.2.occ	row	yes	Software Engineer	G2.occupation
+row.2.rec	row	yes	received Sept. 11	G2.received
+row.2.ref	row	yes	refunded Sept. 22	G2.refunded
+row.2.days	row	yes	11 days	G2.days
+row.2.amtP	row	yes	$3,500 · P2030 (primary)	G2.P2030; G2.P2030.refunded; G.elections
+row.2.amtG	row	yes	$3,500 · G2030 (general)	G2.G2030; G2.G2030.refunded; G.elections
+row.3.giver	row	yes	Giver 3	G3.received
+row.3.occ	row	yes	Member of Technical Staff	G3.occupation
+row.3.rec	row	yes	received Sept. 13	G3.received
+row.3.ref	row	yes	refunded Sept. 22	G3.refunded
+row.3.days	row	yes	9 days	G3.days
+row.3.amtP	row	yes	$3,500 · P2030 (primary)	G3.P2030; G3.P2030.refunded; G.elections
+row.3.amtG	row	yes	$3,500 · G2030 (general)	G3.G2030; G3.G2030.refunded; G.elections
+row.4.giver	row	yes	Giver 4	G4.received
+row.4.occ	row	yes	Computer Programmer	G4.occupation
+row.4.rec	row	yes	received Sept. 13	G4.received
+row.4.ref	row	yes	refunded Sept. 22	G4.refunded
+row.4.days	row	yes	9 days	G4.days
+row.4.amtP	row	yes	$3,500 · P2030 (primary)	G4.P2030; G4.P2030.refunded; G.elections
+row.4.amtG	row	yes	$3,500 · G2030 (general)	G4.G2030; G4.G2030.refunded; G.elections
+row.5.giver	row	yes	Giver 5	G5.received
+row.5.occ	row	yes	Technical Staff	G5.occupation
+row.5.both	row	yes	received and refunded Sept. 24	G5.received; G5.refunded
+row.5.days	row	yes	0 days	G5.days
+row.5.amtP	row	yes	$3,500 · P2030 (primary)	G5.P2030; G5.P2030.refunded; G.elections
+row.5.amtG	row	yes	$3,500 · G2030 (general)	G5.G2030; G5.G2030.refunded; G.elections
+stmt.reason	statement	yes	No filing gives a reason for the refunds.	G.refund_purposes; G.refund_memo_texts
+stmt.limit	statement	yes	No line is over the limit: $3,500 per election; each line is one giver's $3,500 for one election.	L.limit; L.over; G.largest_line; G.smallest_line; G.lines_per_giver_and_election
+stmt.own	statement	yes	The refunds are the campaign's own, on its line 20(a), paid to the givers.	G.refund_forms; G.refund_lines
+stmt.notshown	statement	yes	What the reports on file do not show refunded: at the leadership PAC, $5,000 from a giver who lists Anthropic PBC (Feb. 17, 2026).	N.lpac_usd; N.lpac_date; N.lpac_employer; N.lpac_refund_lines; N.lpac_through
+stmt.pac	statement, plain	yes	Anthropic's PAC listed $3,500 to the campaign on Aug. 6, 2026 and listed it as "Void" on Oct. 21, 2026; the campaign's reports to Sept. 30, 2026 list no line from the PAC.	N.pac_usd; N.pac_date; N.pac_void_usd; N.pac_void_date; N.pac_void_purpose; C.lines_naming_the_pac; C.reports_through
+base.label	the strip	yes	EVERY COMMITTEE WITH A GIVER WHO LISTS ANTHROPIC AS EMPLOYER, ONE SQUARE EACH (282, FROM 3,192 SAVED REPORTS OF 335 COMMITTEES) · FILLED: A REFUND LINE TO SUCH A GIVER · RED: THIS CAMPAIGN	B.with_giver; B.filings; B.committees; B.with_refund
+base.rate	the strip	yes	20 of 282 committees with such a giver report a refund to one; 44 lines, $132,000.	B.with_refund; B.with_giver; B.lines; B.usd
+base.whole	the strip	yes	The whole gifts of five givers refunded in one report: found once, here.	B.this_whole; B.five; B.five_which
+foot.src	foot	yes	Sources: the campaign's report FEC-2023503 (Schedules A and B) and its six earlier reports; the PAC's reports FEC-2013792 and FEC-2055736; the leadership PAC's report FEC-1966374; the FEC's contribution limits page; for the strip, 3,192 saved reports of 335 committees (fec.gov). Rows, code and sources: the repository linked with this picture.	R.report; C.reports_before; N.pac_report; N.pac_void_report; N.lpac_report; B.filings; B.committees
+foot.made	foot	yes	Made by scripts and AI models; not checked by a person.	
