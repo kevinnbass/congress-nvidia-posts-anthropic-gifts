@@ -1,0 +1,52 @@
+element_id	kind	text	x0	y0	x1	y1	font_size	fill	detail
+S.headline	text	15 of the 59 members of Congress for restricting chip exports posted for a limit on data centers or sceptically about them. Of the other 466 members who posted: 105.	150	120	2684	456	92	#161616	lines=3
+S.window	text	Own posts on X, Oct. 27 to Dec. 4, 2026.	150	478	1307	551	60	#4D4D4D	lines=1
+S.leg59.swatch	swatch	-	150	611	206	659	0	#1F4E79	-
+S.leg59	text	The 59 members of Congress for restricting chip exports	234	603	1825	674	58	#161616	lines=1
+S.leg466.swatch	swatch	-	150	692	206	740	0	#8DA8C3	-
+S.leg466	text	The other 466 members who posted	234	684	1254	755	58	#161616	lines=1
+S.rule	text	Share of each group, on one scale. A member counts in each class the member has a post of.	150	779	2271	838	48	#4D4D4D	lines=1
+S.tick0	text	0%	1201	878	1278	937	48	#4D4D4D	lines=1
+S.tick10	text	10%	1572	878	1669	937	48	#4D4D4D	lines=1
+S.tick20	text	20%	1947	878	2054	937	48	#4D4D4D	lines=1
+S.tick30	text	30%	2326	878	2433	937	48	#4D4D4D	lines=1
+P.block	panel	-	126	931	2874	1271	0	#EFEDE8	the pause row and the line under it, one block
+P.label	text	For a pause	150	949	475	1020	58	#161616	lines=1
+P.bar59	bar	0/59	1240	953	1240	1017	0	#1F4E79	px=0.000
+P.n59	text	0 of 59 (0%)	1262	950	1616	1021	58	#161616	lines=1
+P.bar466	bar	4/466	1240	1035	1273	1099	0	#8DA8C3	px=32.618
+P.n466	text	4 of 466 (1%)	1295	1032	1676	1103	58	#161616	lines=1
+S.under_pause	text	In their own posts of Oct. 27 to Dec. 4, 2026. By statements outside those posts, 4 of the 59 are for a pause of some kind, one of them in posts of Dec. 7 and 8, 2026.	180	1123	2818	1241	48	#161616	lines=2
+L.label	text	For a limit or condition, short of a pause	150	1323	1071	1465	58	#161616	lines=2
+L.bar59	bar	14/59	1240	1327	2142	1391	0	#1F4E79	px=901.695
+L.n59	text	14 of 59 (24%)	2164	1324	2579	1395	58	#161616	lines=1
+L.bar466	bar	87/466	1240	1409	1949	1473	0	#8DA8C3	px=709.442
+L.n466	text	87 of 466 (19%)	1971	1406	2422	1477	58	#161616	lines=1
+S.label	text	Sceptical, without asking for a rule	150	1525	1118	1596	58	#161616	lines=1
+S.bar59	bar	4/59	1240	1529	1498	1593	0	#1F4E79	px=257.627
+S.n59	text	4 of 59 (7%)	1520	1526	1869	1597	58	#161616	lines=1
+S.bar466	bar	29/466	1240	1611	1476	1675	0	#8DA8C3	px=236.481
+S.n466	text	29 of 466 (6%)	1498	1608	1927	1679	58	#161616	lines=1
+PLS.label	text	Any of those three	150	1727	667	1798	58	#161616	lines=1
+PLS.bar59	bar	15/59	1240	1731	2206	1795	0	#1F4E79	px=966.102
+PLS.n59	text	15 of 59 (25%)	2228	1728	2638	1799	58	#161616	lines=1
+PLS.bar466	bar	105/466	1240	1813	2096	1877	0	#8DA8C3	px=856.223
+PLS.n466	text	105 of 466 (23%)	2118	1810	2609	1881	58	#161616	lines=1
+A.label	text	Against a pause or a limit	150	1929	852	2000	58	#161616	lines=1
+A.bar59	bar	1/59	1240	1933	1304	1997	0	#1F4E79	px=64.407
+A.n59	text	1 of 59 (2%)	1326	1930	1664	2001	58	#161616	lines=1
+A.bar466	bar	0/466	1240	2015	1240	2079	0	#8DA8C3	px=0.000
+A.n466	text	0 of 466 (0%)	1262	2012	1657	2083	58	#161616	lines=1
+B.label	text	For the build-out with no condition	150	2131	1114	2202	58	#161616	lines=1
+B.bar59	bar	1/59	1240	2135	1304	2199	0	#1F4E79	px=64.407
+B.n59	text	1 of 59 (2%)	1326	2132	1664	2203	58	#161616	lines=1
+B.bar466	bar	3/466	1240	2217	1264	2281	0	#8DA8C3	px=24.464
+B.n466	text	3 of 466 (1%)	1286	2214	1665	2285	58	#161616	lines=1
+M.label	text	A mention with no side	150	2333	787	2404	58	#161616	lines=1
+M.bar59	bar	8/59	1240	2337	1755	2401	0	#1F4E79	px=515.254
+M.n59	text	8 of 59 (14%)	1777	2334	2155	2405	58	#161616	lines=1
+M.bar466	bar	18/466	1240	2419	1387	2483	0	#8DA8C3	px=146.781
+M.n466	text	18 of 466 (4%)	1409	2416	1828	2487	58	#161616	lines=1
+S.foot1	text	Own posts on X only (no reposts, releases, speeches or votes), Oct. 27 to Dec. 4, 2026; 525 of the 533 serving members have one or more.	150	2545	2779	2657	46	#4D4D4D	lines=2
+S.foot2	text	Classes by written rules; not checked by a person. A record of posts shows what was posted, not why.	150	2667	2381	2723	46	#4D4D4D	lines=1
+S.foot3	text	The 59: the roster of the entry HK1, by its written rule. The posts tables end at their cutoff of Dec. 4, 2026, 7:44 PM Eastern (the repository's METHODS.md); the newest post they hold is of 7:43 PM Eastern.	150	2733	2821	2845	46	#4D4D4D	lines=2

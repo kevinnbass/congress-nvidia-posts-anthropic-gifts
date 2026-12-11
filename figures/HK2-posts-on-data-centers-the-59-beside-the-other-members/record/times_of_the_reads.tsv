@@ -1,0 +1,12 @@
+step	sha256_of_the_file_whose_time_this_is	bytes	last_written_utc	seconds_after_the_rules_were_frozen	where_the_file_is
+the rules of the classes, frozen	b5eb3a3e6a5361e5a7fe8c0167fc378d396a4d67ae04847863591f1eedb24fd1	6713	2026-12-11T07:28:07Z	0	record/rules/ of this entry
+the time of freezing, written	b8ff747b7b87bbb75d2296b496d1a601cee6b4620c67db4ded44ca0a8e9da02b	21	2026-12-11T07:28:07Z	0	record/rules/ of this entry
+the queue of the first read, built (its key from queue number to post)	52ad050c922d85d95a454381c0a17f849cfde19d4676f7e9ca43ffdcc41a65fa	7087	2026-12-11T07:28:18Z	11	with the count's working files; not in the repository
+the classes of the first read, written	a9873de2a303bd5bf0b0777dd2b95b87a2fe1d4beed012a356595b9f6213cbcb	22356	2026-12-11T07:31:32Z	205	with the count's working files; not in the repository
+the queue of the second read, built (its key)	8b34f19807d3f36a2db14b3218330daf99770443a890df3d6dc4b879eefd0616	10689	2026-12-11T07:31:39Z	212	with the count's working files; not in the repository
+the classes of the second read, written	d283e2111b1478a4a46b4ac0837c1df79246d8756f225159dee42888682015eb	18246	2026-12-11T07:32:51Z	284	with the count's working files; not in the repository
+the settlements of the five differences, written	ae4e42734e91cee6e479ae5a115614daff9365e3d2b5f6e8a1e37e3306b11e86	1540	2026-12-11T07:33:37Z	330	with the count's working files; not in the repository
+the sample of 40 for the read apart, drawn	6d1226ffed87257535297732700cadbab459d51ad43a585164b3acbf67a9c547	7686	2026-12-11T07:35:11Z	424	with the count's working files; not in the repository
+the queue of the read apart (the sample of 40 without the classes), built	75b04ef1ef4fa59e718e77e07af5a09865d92961d9a6edcb6b14f5ea94a7d8e9	25217	2026-12-11T07:56:33Z	1706	with the count's working files; not in the repository
+the classes of the read apart, written	c5dfb3a5cfa2466be3e51cd0692c5ea4f706a53285942351381c08135c0a4078	377	2026-12-11T07:57:57Z	1790	with the count's working files; not in the repository
+the third read of the one post, written (in the word on the count)	433ddc078c75c0e3a1fedca2531a35ffc426db34b12889b2204b529053cb5985	6849	2026-12-11T08:09:11Z	2464	with the count's working files; not in the repository

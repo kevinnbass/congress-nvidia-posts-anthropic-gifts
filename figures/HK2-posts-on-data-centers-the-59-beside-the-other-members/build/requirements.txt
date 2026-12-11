@@ -1,0 +1,2 @@
+# Python 3.14.4 (the interpreter the bytes were made with); the standard library, with the system time zone database (zoneinfo, America/New_York)
+Pillow==12.1.1

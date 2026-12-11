@@ -1,0 +1,9 @@
+row	class	the_59	the_other_members	all_who_posted	share_59	share_other	fisher_two_sided_p	drawn
+P	for a pause	0 of 59	4 of 466	4 of 525	0%	1%	1	yes
+L	for a limit or condition, short of a pause	14 of 59	87 of 466	101 of 525	24%	19%	0.3806	yes
+S	sceptical, without asking for a rule	4 of 59	29 of 466	33 of 525	7%	6%	0.7786	yes
+PLS	any of those three	15 of 59	105 of 466	120 of 525	25%	23%	0.623	yes
+A	against a pause or a limit	1 of 59	0 of 466	1 of 525	2%	0%	0.1124	yes
+B	for the build-out with no condition	1 of 59	3 of 466	4 of 525	2%	1%	0.3802	yes
+M	a mention with no side	8 of 59	18 of 466	26 of 525	14%	4%	0.004868	yes
+ANY	any post naming data centers	19 of 59	109 of 466	128 of 525	32%	23%	0.1484	no

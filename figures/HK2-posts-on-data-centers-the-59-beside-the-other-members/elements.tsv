@@ -1,0 +1,49 @@
+element_id	kind	text	rests_on	emphasis
+S.headline	headline	15 of the 59 members of Congress for restricting chip exports posted for a limit on data centers or sceptically about them. Of the other 466 members who posted: 105.	PLS.K59;N_59;PLS.K466;N_OTHER	-
+S.window	sub-head	Own posts on X, Oct. 27 to Dec. 4, 2026.	FIRST_DAY;LAST_DAY	-
+S.leg59	legend	The 59 members of Congress for restricting chip exports	N_59	colour: the group the entry is about, darker (condition K2: the 59 beside the other members)
+S.leg466	legend	The other 466 members who posted	N_OTHER	-
+S.rule	note	Share of each group, on one scale. A member counts in each class the member has a post of.	N_59;N_OTHER	-
+S.tick0	scale	0%	N_59;N_OTHER	-
+S.tick10	scale	10%	N_59;N_OTHER	-
+S.tick20	scale	20%	N_59;N_OTHER	-
+S.tick30	scale	30%	N_59;N_OTHER	-
+P.label	row	For a pause	P.K59;P.K466	-
+P.bar59	bar	0 of 59	P.K59;N_59	colour: the group (legend)
+P.n59	count	0 of 59 (0%)	P.K59;N_59;P.PCT59	-
+P.bar466	bar	4 of 466	P.K466;N_OTHER	-
+P.n466	count	4 of 466 (1%)	P.K466;N_OTHER;P.PCT466	-
+S.under_pause	line under the pause row	In their own posts of Oct. 27 to Dec. 4, 2026. By statements outside those posts, 4 of the 59 are for a pause of some kind, one of them in posts of Dec. 7 and 8, 2026.	P.K59;LINE_D.PAUSE;LINE_D.national	-
+L.label	row	For a limit or condition, short of a pause	L.K59;L.K466	-
+L.bar59	bar	14 of 59	L.K59;N_59	colour: the group (legend)
+L.n59	count	14 of 59 (24%)	L.K59;N_59;L.PCT59	-
+L.bar466	bar	87 of 466	L.K466;N_OTHER	-
+L.n466	count	87 of 466 (19%)	L.K466;N_OTHER;L.PCT466	-
+S.label	row	Sceptical, without asking for a rule	S.K59;S.K466	-
+S.bar59	bar	4 of 59	S.K59;N_59	colour: the group (legend)
+S.n59	count	4 of 59 (7%)	S.K59;N_59;S.PCT59	-
+S.bar466	bar	29 of 466	S.K466;N_OTHER	-
+S.n466	count	29 of 466 (6%)	S.K466;N_OTHER;S.PCT466	-
+PLS.label	row	Any of those three	PLS.K59;PLS.K466	-
+PLS.bar59	bar	15 of 59	PLS.K59;N_59	colour: the group (legend)
+PLS.n59	count	15 of 59 (25%)	PLS.K59;N_59;PLS.PCT59	-
+PLS.bar466	bar	105 of 466	PLS.K466;N_OTHER	-
+PLS.n466	count	105 of 466 (23%)	PLS.K466;N_OTHER;PLS.PCT466	-
+A.label	row	Against a pause or a limit	A.K59;A.K466	-
+A.bar59	bar	1 of 59	A.K59;N_59	colour: the group (legend)
+A.n59	count	1 of 59 (2%)	A.K59;N_59;A.PCT59	-
+A.bar466	bar	0 of 466	A.K466;N_OTHER	-
+A.n466	count	0 of 466 (0%)	A.K466;N_OTHER;A.PCT466	-
+B.label	row	For the build-out with no condition	B.K59;B.K466	-
+B.bar59	bar	1 of 59	B.K59;N_59	colour: the group (legend)
+B.n59	count	1 of 59 (2%)	B.K59;N_59;B.PCT59	-
+B.bar466	bar	3 of 466	B.K466;N_OTHER	-
+B.n466	count	3 of 466 (1%)	B.K466;N_OTHER;B.PCT466	-
+M.label	row	A mention with no side	M.K59;M.K466	-
+M.bar59	bar	8 of 59	M.K59;N_59	colour: the group (legend)
+M.n59	count	8 of 59 (14%)	M.K59;N_59;M.PCT59	-
+M.bar466	bar	18 of 466	M.K466;N_OTHER	-
+M.n466	count	18 of 466 (4%)	M.K466;N_OTHER;M.PCT466	-
+S.foot1	foot	Own posts on X only (no reposts, releases, speeches or votes), Oct. 27 to Dec. 4, 2026; 525 of the 533 serving members have one or more.	N_BASE;N_SERVING;FIRST_DAY;LAST_DAY	-
+S.foot2	foot	Classes by written rules; not checked by a person. A record of posts shows what was posted, not why.	RULES_FROZEN_AT	-
+S.foot3	foot	The 59: the roster of the entry HK1, by its written rule. The posts tables end at their cutoff of Dec. 4, 2026, 7:44 PM Eastern (the repository's METHODS.md); the newest post they hold is of 7:43 PM Eastern.	N_59;TABLES_CUTOFF_EASTERN;TABLES_CUTOFF_UTC;NEWEST_POST_TIME_EASTERN;NEWEST_POST_UTC;NEWEST_BEFORE_CUTOFF_S	-
