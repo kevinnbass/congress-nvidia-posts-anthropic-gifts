@@ -1,0 +1,17 @@
+id	text	source
+CLAIM	14 of the 25 members of House Intelligence, the committee that heard Jensen Huang behind closed doors on Dec. 10, have money on file from people who list Anthropic as their employer, its PAC or lobbyists named on its filings (filings on file as of Nov. 26).	the claim of this figure, worded after the session of Dec. 10, 2026; sha256 of its UTF-8 bytes 0cb56c382b86bb22f77b7b7c7561da3a2b4c3366d6306f0ef52ce0bad585648f; its counts are N_ANY and N_VOTING of record.tsv
+K_SOLID	Solid red: money on file from at least one of the three.	this figure's key; "money on file" as in CLAIM
+K_OUTLINE	Outlined: none from any of the three.	this figure's key; Q_NONE_LABEL of record.tsv
+K_LARGE	Large amount: from people who list Anthropic as their employer.	this figure's key; Q_TRI_E of record.tsv
+K_PAC	PAC: Anthropic's PAC.	this figure's key; Q_LEG_P of record.tsv
+K_LOB	lobbyists: lobbyists named on its lobbying filings.	this figure's key; the L wording of record.tsv (Q_LEG_L, Q_TRI_L)
+CHIP_PAC	PAC	the chip label for P_anthropac_usd (see K_PAC)
+CHIP_LOB	lobbyists	the chip label for L_lobbyists_usd (see K_LOB)
+BLOCK_MAJ	{N_MAJ} Republicans	the majority block label; N_MAJ of record.tsv; every majority row has party R
+BLOCK_MIN	{N_MIN} Democrats	the minority block label; N_MIN of record.tsv; every minority row counted has party D
+SUM_E_LABEL	from people who list Anthropic as their employer	Q_TRI_E of record.tsv
+SUM_TO	to {n} of the {N_VOTING}	T_TRI_TO of record.tsv
+SUM_P	Anthropic's PAC: {P_SUM2} to {P_N}	P_SUM and P_N of record.tsv, the sum printed with its cents
+SUM_L	lobbyists named on its lobbying filings: {L_SUM2} to {L_N}	L_SUM and L_N of record.tsv, the sum printed with its cents
+ROSTER	Roster: the Clerk of the House, Dec. 7. Also on it, not among the {N_VOTING}: the delegate Stacey E. Plaskett (outside the study) and one vacancy.	Q_ROSTER_SOURCE, DELEGATE, Q_ROSTER_CLERK and N_VOTING of record.tsv
+SOURCES	Sources: the Clerk of the House; FEC and LD-203 filings; {Q_REPO}	Q_ROSTER_SOURCE, Q_MONEY_DATE and Q_REPO of record.tsv; sources.tsv S1 and S2

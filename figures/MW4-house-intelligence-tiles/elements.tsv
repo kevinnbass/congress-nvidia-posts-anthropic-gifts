@@ -1,0 +1,97 @@
+element_id	kind	text	source	side	seat	member	party	state	title	E	E_usd	P	P_usd	L	L_usd	table_row
+kicker	kicker	House Intelligence · Huang hearing, Dec. 10	T_MAST													
+hero	hero	14 of the 25	CLAIM (its opening words) <- N_ANY; N_VOTING													
+claim	claim	 members of House Intelligence, the committee that heard Jensen Huang behind closed doors on Dec. 10, have money on file from people who list Anthropic as their employer, its PAC or lobbyists named on its filings 	CLAIM (after the opening words, before the bracket)													
+claim_br	claim	(filings on file as of Nov. 26).	CLAIM (the bracket)													
+key.solid	key	Solid red: money on file from at least one of the three.	K_SOLID													
+key.outline	key	Outlined: none from any of the three.	K_OUTLINE													
+key.large	key	Large amount: from people who list Anthropic as their employer.	K_LARGE													
+key.pac	key	PAC: Anthropic's PAC.	K_PAC													
+key.lob	key	lobbyists: lobbyists named on its lobbying filings.	K_LOB													
+block_maj	label	15 Republicans	BLOCK_MAJ <- N_MAJ													
+maj01.tt	title	Chairman	table line 2 title	majority	1	"Eric A. ""Rick"" Crawford"	R	AR	Chairman	filled	45500.00	filled	1000.00	filled	3500.00	2
+maj01.nm	name	Crawford	table line 2 member (last word)	majority	1	"Eric A. ""Rick"" Crawford"	R	AR	Chairman	filled	45500.00	filled	1000.00	filled	3500.00	2
+maj01.gv	name	"Eric A. ""Rick"" · AR"	table line 2 member (before the last space), state	majority	1	"Eric A. ""Rick"" Crawford"	R	AR	Chairman	filled	45500.00	filled	1000.00	filled	3500.00	2
+maj01.E$	amount	$45,500	table line 2 E_employees_usd	majority	1	"Eric A. ""Rick"" Crawford"	R	AR	Chairman	filled	45500.00	filled	1000.00	filled	3500.00	2
+maj01.P$	chip	PAC $1,000	table line 2 P_anthropac_usd; label CHIP_PAC	majority	1	"Eric A. ""Rick"" Crawford"	R	AR	Chairman	filled	45500.00	filled	1000.00	filled	3500.00	2
+maj01.L$	chip	lobbyists $3,500	table line 2 L_lobbyists_usd; label CHIP_LOB	majority	1	"Eric A. ""Rick"" Crawford"	R	AR	Chairman	filled	45500.00	filled	1000.00	filled	3500.00	2
+maj12.nm	name	Cline	table line 13 member (last word)	majority	12	Ben Cline	R	VA		filled	37500.00	empty	0.00	empty	0.00	13
+maj12.gv	name	Ben · VA	table line 13 member (before the last space), state	majority	12	Ben Cline	R	VA		filled	37500.00	empty	0.00	empty	0.00	13
+maj12.E$	amount	$37,500	table line 13 E_employees_usd	majority	12	Ben Cline	R	VA		filled	37500.00	empty	0.00	empty	0.00	13
+maj07.nm	name	Hill	table line 8 member (last word)	majority	7	J. French Hill	R	AR		filled	34000.00	filled	1500.00	filled	11000.00	8
+maj07.gv	name	J. French · AR	table line 8 member (before the last space), state	majority	7	J. French Hill	R	AR		filled	34000.00	filled	1500.00	filled	11000.00	8
+maj07.E$	amount	$34,000	table line 8 E_employees_usd	majority	7	J. French Hill	R	AR		filled	34000.00	filled	1500.00	filled	11000.00	8
+maj07.P$	chip	PAC $1,500	table line 8 P_anthropac_usd; label CHIP_PAC	majority	7	J. French Hill	R	AR		filled	34000.00	filled	1500.00	filled	11000.00	8
+maj07.L$	chip	lobbyists $11,000	table line 8 L_lobbyists_usd; label CHIP_LOB	majority	7	J. French Hill	R	AR		filled	34000.00	filled	1500.00	filled	11000.00	8
+maj04.nm	name	LaHood	table line 5 member (last word)	majority	4	Darin LaHood	R	IL		filled	30500.00	filled	1500.00	filled	9500.00	5
+maj04.gv	name	Darin · IL	table line 5 member (before the last space), state	majority	4	Darin LaHood	R	IL		filled	30500.00	filled	1500.00	filled	9500.00	5
+maj04.E$	amount	$30,500	table line 5 E_employees_usd	majority	4	Darin LaHood	R	IL		filled	30500.00	filled	1500.00	filled	9500.00	5
+maj04.P$	chip	PAC $1,500	table line 5 P_anthropac_usd; label CHIP_PAC	majority	4	Darin LaHood	R	IL		filled	30500.00	filled	1500.00	filled	9500.00	5
+maj04.L$	chip	lobbyists $9,500	table line 5 L_lobbyists_usd; label CHIP_LOB	majority	4	Darin LaHood	R	IL		filled	30500.00	filled	1500.00	filled	9500.00	5
+maj15.nm	name	Fallon	table line 16 member (last word)	majority	15	Pat Fallon	R	TX		filled	8500.00	empty	0.00	filled	4500.00	16
+maj15.gv	name	Pat · TX	table line 16 member (before the last space), state	majority	15	Pat Fallon	R	TX		filled	8500.00	empty	0.00	filled	4500.00	16
+maj15.E$	amount	$8,500	table line 16 E_employees_usd	majority	15	Pat Fallon	R	TX		filled	8500.00	empty	0.00	filled	4500.00	16
+maj15.L$	chip	lobbyists $4,500	table line 16 L_lobbyists_usd; label CHIP_LOB	majority	15	Pat Fallon	R	TX		filled	8500.00	empty	0.00	filled	4500.00	16
+maj09.nm	name	Perry	table line 10 member (last word)	majority	9	Scott Perry	R	PA		filled	5357.14	empty	0.00	empty	0.00	10
+maj09.gv	name	Scott · PA	table line 10 member (before the last space), state	majority	9	Scott Perry	R	PA		filled	5357.14	empty	0.00	empty	0.00	10
+maj09.E$	amount	$5,357.14	table line 10 E_employees_usd	majority	9	Scott Perry	R	PA		filled	5357.14	empty	0.00	empty	0.00	10
+maj05.nm	name	Fitzpatrick	table line 6 member (last word)	majority	5	Brian K. Fitzpatrick	R	PA		filled	3500.00	empty	0.00	empty	0.00	6
+maj05.gv	name	Brian K. · PA	table line 6 member (before the last space), state	majority	5	Brian K. Fitzpatrick	R	PA		filled	3500.00	empty	0.00	empty	0.00	6
+maj05.E$	amount	$3,500	table line 6 E_employees_usd	majority	5	Brian K. Fitzpatrick	R	PA		filled	3500.00	empty	0.00	empty	0.00	6
+maj08.nm	name	Crenshaw	table line 9 member (last word)	majority	8	Dan Crenshaw	R	TX		filled	3500.00	empty	0.00	filled	500.00	9
+maj08.gv	name	Dan · TX	table line 9 member (before the last space), state	majority	8	Dan Crenshaw	R	TX		filled	3500.00	empty	0.00	filled	500.00	9
+maj08.E$	amount	$3,500	table line 9 E_employees_usd	majority	8	Dan Crenshaw	R	TX		filled	3500.00	empty	0.00	filled	500.00	9
+maj08.L$	chip	lobbyists $500	table line 9 L_lobbyists_usd; label CHIP_LOB	majority	8	Dan Crenshaw	R	TX		filled	3500.00	empty	0.00	filled	500.00	9
+maj13.nm	name	Steube	table line 14 member (last word)	majority	13	W. Gregory Steube	R	FL		filled	3500.00	empty	0.00	empty	0.00	14
+maj13.gv	name	W. Gregory · FL	table line 14 member (before the last space), state	majority	13	W. Gregory Steube	R	FL		filled	3500.00	empty	0.00	empty	0.00	14
+maj13.E$	amount	$3,500	table line 14 E_employees_usd	majority	13	W. Gregory Steube	R	FL		filled	3500.00	empty	0.00	empty	0.00	14
+maj14.nm	name	Tenney	table line 15 member (last word)	majority	14	Claudia Tenney	R	NY		empty	0.00	empty	0.00	filled	500.00	15
+maj14.gv	name	Claudia · NY	table line 15 member (before the last space), state	majority	14	Claudia Tenney	R	NY		empty	0.00	empty	0.00	filled	500.00	15
+maj14.L$	chip	lobbyists $500	table line 15 L_lobbyists_usd; label CHIP_LOB	majority	14	Claudia Tenney	R	NY		empty	0.00	empty	0.00	filled	500.00	15
+maj02.nm	name	Stefanik	table line 3 member (last word)	majority	2	Elise M. Stefanik	R	NY		empty	0.00	empty	0.00	empty	0.00	3
+maj02.gv	name	Elise M. · NY	table line 3 member (before the last space), state	majority	2	Elise M. Stefanik	R	NY		empty	0.00	empty	0.00	empty	0.00	3
+maj03.nm	name	Kelly	table line 4 member (last word)	majority	3	Trent Kelly	R	MS		empty	0.00	empty	0.00	empty	0.00	4
+maj03.gv	name	Trent · MS	table line 4 member (before the last space), state	majority	3	Trent Kelly	R	MS		empty	0.00	empty	0.00	empty	0.00	4
+maj06.nm	name	Scott	table line 7 member (last word)	majority	6	Austin Scott	R	GA		empty	0.00	empty	0.00	empty	0.00	7
+maj06.gv	name	Austin · GA	table line 7 member (before the last space), state	majority	6	Austin Scott	R	GA		empty	0.00	empty	0.00	empty	0.00	7
+maj10.nm	name	Jackson	table line 11 member (last word)	majority	10	Ronny Jackson	R	TX		empty	0.00	empty	0.00	empty	0.00	11
+maj10.gv	name	Ronny · TX	table line 11 member (before the last space), state	majority	10	Ronny Jackson	R	TX		empty	0.00	empty	0.00	empty	0.00	11
+maj11.nm	name	Wagner	table line 12 member (last word)	majority	11	Ann Wagner	R	MO		empty	0.00	empty	0.00	empty	0.00	12
+maj11.gv	name	Ann · MO	table line 12 member (before the last space), state	majority	11	Ann Wagner	R	MO		empty	0.00	empty	0.00	empty	0.00	12
+block_min	label	10 Democrats	BLOCK_MIN <- N_MIN													
+min01.tt	title	Ranking Member	table line 17 title	minority	1	James A. Himes	D	CT	Ranking Member	filled	29000.00	filled	2000.00	empty	0.00	17
+min01.nm	name	Himes	table line 17 member (last word)	minority	1	James A. Himes	D	CT	Ranking Member	filled	29000.00	filled	2000.00	empty	0.00	17
+min01.gv	name	James A. · CT	table line 17 member (before the last space), state	minority	1	James A. Himes	D	CT	Ranking Member	filled	29000.00	filled	2000.00	empty	0.00	17
+min01.E$	amount	$29,000	table line 17 E_employees_usd	minority	1	James A. Himes	D	CT	Ranking Member	filled	29000.00	filled	2000.00	empty	0.00	17
+min01.P$	chip	PAC $2,000	table line 17 P_anthropac_usd; label CHIP_PAC	minority	1	James A. Himes	D	CT	Ranking Member	filled	29000.00	filled	2000.00	empty	0.00	17
+min04.nm	name	Krishnamoorthi	table line 20 member (last word)	minority	4	Raja Krishnamoorthi	D	IL		filled	37035.00	empty	0.00	filled	500.00	20
+min04.gv	name	Raja · IL	table line 20 member (before the last space), state	minority	4	Raja Krishnamoorthi	D	IL		filled	37035.00	empty	0.00	filled	500.00	20
+min04.E$	amount	$37,035	table line 20 E_employees_usd	minority	4	Raja Krishnamoorthi	D	IL		filled	37035.00	empty	0.00	filled	500.00	20
+min04.L$	chip	lobbyists $500	table line 20 L_lobbyists_usd; label CHIP_LOB	minority	4	Raja Krishnamoorthi	D	IL		filled	37035.00	empty	0.00	filled	500.00	20
+min08.nm	name	Gottheimer	table line 24 member (last word)	minority	8	Josh Gottheimer	D	NJ		filled	24000.00	empty	0.00	empty	0.00	24
+min08.gv	name	Josh · NJ	table line 24 member (before the last space), state	minority	8	Josh Gottheimer	D	NJ		filled	24000.00	empty	0.00	empty	0.00	24
+min08.E$	amount	$24,000	table line 24 E_employees_usd	minority	8	Josh Gottheimer	D	NJ		filled	24000.00	empty	0.00	empty	0.00	24
+min06.nm	name	Bera	table line 22 member (last word)	minority	6	Ami Bera	D	CA		empty	0.00	filled	1500.00	filled	1000.00	22
+min06.gv	name	Ami · CA	table line 22 member (before the last space), state	minority	6	Ami Bera	D	CA		empty	0.00	filled	1500.00	filled	1000.00	22
+min06.P$	chip	PAC $1,500	table line 22 P_anthropac_usd; label CHIP_PAC	minority	6	Ami Bera	D	CA		empty	0.00	filled	1500.00	filled	1000.00	22
+min06.L$	chip	lobbyists $1,000	table line 22 L_lobbyists_usd; label CHIP_LOB	minority	6	Ami Bera	D	CA		empty	0.00	filled	1500.00	filled	1000.00	22
+min02.nm	name	Carson	table line 18 member (last word)	minority	2	André Carson	D	IN		empty	0.00	empty	0.00	empty	0.00	18
+min02.gv	name	André · IN	table line 18 member (before the last space), state	minority	2	André Carson	D	IN		empty	0.00	empty	0.00	empty	0.00	18
+min03.nm	name	Castro	table line 19 member (last word)	minority	3	Joaquin Castro	D	TX		empty	0.00	empty	0.00	empty	0.00	19
+min03.gv	name	Joaquin · TX	table line 19 member (before the last space), state	minority	3	Joaquin Castro	D	TX		empty	0.00	empty	0.00	empty	0.00	19
+min05.nm	name	Crow	table line 21 member (last word)	minority	5	Jason Crow	D	CO		empty	0.00	empty	0.00	empty	0.00	21
+min05.gv	name	Jason · CO	table line 21 member (before the last space), state	minority	5	Jason Crow	D	CO		empty	0.00	empty	0.00	empty	0.00	21
+min09.nm	name	Houlahan	table line 25 member (last word)	minority	9	Chrissy Houlahan	D	PA		empty	0.00	empty	0.00	empty	0.00	25
+min09.gv	name	Chrissy · PA	table line 25 member (before the last space), state	minority	9	Chrissy Houlahan	D	PA		empty	0.00	empty	0.00	empty	0.00	25
+min10.nm	name	Quigley	table line 26 member (last word)	minority	10	Mike Quigley	D	IL		empty	0.00	empty	0.00	empty	0.00	26
+min10.gv	name	Mike · IL	table line 26 member (before the last space), state	minority	10	Mike Quigley	D	IL		empty	0.00	empty	0.00	empty	0.00	26
+min11.nm	name	Cohen	table line 27 member (last word)	minority	11	Steve Cohen	D	TN		empty	0.00	empty	0.00	empty	0.00	27
+min11.gv	name	Steve · TN	table line 27 member (before the last space), state	minority	11	Steve Cohen	D	TN		empty	0.00	empty	0.00	empty	0.00	27
+sum.E	number	$261,892.14	E_SUM													
+sum.E.d	label	from people who list Anthropic as their employer	SUM_E_LABEL (Q_TRI_E)													
+sum.E.to	count	to 12 of the 25	SUM_TO <- E_N; N_VOTING													
+sum.P	number	Anthropic's PAC: $7,500.00 to 5	SUM_P <- P_SUM; P_N													
+sum.L	number	lobbyists named on its lobbying filings: $31,000.00 to 8	SUM_L <- L_SUM; L_N													
+fair	foot	A person's gift is that person's own money; employer as filed. A record shows dates and amounts, not a motive.	Q_FAIR													
+roster	foot	Roster: the Clerk of the House, Dec. 7. Also on it, not among the 25: the delegate Stacey E. Plaskett (outside the study) and one vacancy.	ROSTER <- N_VOTING													
+sources	sources	Sources: the Clerk of the House; FEC and LD-203 filings; github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts	SOURCES <- Q_REPO													
