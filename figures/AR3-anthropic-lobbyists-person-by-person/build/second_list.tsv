@@ -1,0 +1,7 @@
+group	pattern	acronyms_only_in_capitals
+WH	white house|executive office of the president|\bEEOP\b|\bEOP\b|ass(?:t|istant)\.? to the president|asst, president|cabinet affairs|deputy cabinet secretary|\bOMB\b|office of management and budget|president's intelligence advisory board|national security council|\bNSC\b	NSA NSC DIA EOP OMB BIS OAS DOD DHS
+INTEL	\bCIA\b|central intelligence|national intelligence|\bODNI\b|national security agency|\bDIA\b|\bNSA\b|select committee on intelligence|intelligence committee|\bHPSCI\b|\bSSCI\b|geospatial	NSA NSC DIA EOP OMB BIS OAS DOD DHS
+DEF	department of defense|\bDOD\b|\bUSDOD\b|secretary of defense|pentagon|armed services|\bHASC\b|\bSASC\b|cyber command	NSA NSC DIA EOP OMB BIS OAS DOD DHS
+STATE	state dep(?:t|artment)|department of state|\bUSUN\b|ambassador|\bOAS\b	NSA NSC DIA EOP OMB BIS OAS DOD DHS
+DHS	department of homeland security|\bDHS\b	NSA NSC DIA EOP OMB BIS OAS DOD DHS
+COMMERCE	(?<!energy and )(?<!energy & )\bcommerce\b|\bNTIA\b|\bBIS\b|industry and security	NSA NSC DIA EOP OMB BIS OAS DOD DHS

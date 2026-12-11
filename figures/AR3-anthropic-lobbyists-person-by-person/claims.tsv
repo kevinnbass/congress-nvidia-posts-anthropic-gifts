@@ -1,0 +1,21 @@
+n	sentence	rests_on
+1	Ballard Partners' report for Anthropic, July to September 2026: Amaryllis Fox Kennedy, marked new, filed as "... Deputy Director, National Intelligence 2025-2026 ..."	quotes.tsv POS.155100.62079cf1
+2	The same report lists "Director of National Intelligence (ODNI)".	quotes.tsv ENT.62079cf1.Director of
+3	Micah Ketchel, on every Ballard Partners filing for Anthropic, filed as "... Special Assistant to the President & Senior Advisor to the NSA, White House 2025 ..."	quotes.tsv POS.152173.62079cf1
+4	The same reports list "White House Office"; from the report for April to June on, "Natl Security Council (NSC)".	quotes.tsv ENT.62079cf1.White House; quotes.tsv ENT.62079cf1.Natl Securit
+5	Ballard Partners for Anthropic: client effective March 9, 2026, as filed April 10, 2026, on "Advocacy regarding DOW procurement."	quotes.tsv ISS.bed8a620; record/ballard_anthropic.tsv bed8a620
+6	Anthropic's page of March 5, 2026: "Yesterday (March 4) Anthropic received a letter from the Department of War ..."	quotes.tsv ANTH.0305
+7	So I had every filing for Anthropic pulled from the federal lobbying register and read: ten registrants, 68 quarterly reports since 2023.	record.tsv A.reports
+8	Ballard Partners filed it on April 10, 2026, with the client effective March 9.	record/ballard_anthropic.tsv bed8a620
+9	The issue, in the filing's words: "Advocacy regarding DOW procurement."	quotes.tsv ISS.8db3955e
+10	Now look at Anthropic's own page of March 5: "Yesterday (March 4) Anthropic received a letter from the Department of War ..."	quotes.tsv ANTH.0305
+11	Two dates: March 4 and March 9.	quotes.tsv ANTH.0305; record.tsv B.effective
+12	One is MICAH KETCHEL, filed as "Senior Advisor, State Dept. 2025; Special Assistant to the President & Senior Advisor to the NSA, White House 2025 ..."	quotes.tsv POS.152173.62079cf1
+13	The issue words change to "Advocacy regarding US policy regarding AI." And one lobbyist is marked new: AMARYLLIS FOX KENNEDY, filed as "... Deputy Director, National Intelligence 2025-2026 ..."	quotes.tsv ISS.62079cf1; quotes.tsv POS.155100.62079cf1
+14	Of the 68 reports, counted one per registrant and quarter, the amended one where there is one, this is the only one that lists the Director of National Intelligence.	record.tsv A.reports
+15	And the firm's own reports list it for one other client, KOREA ZINC COMPANY, LTD., in the two earlier quarters.	record.tsv F.odni_other_client
+16	Of the 420 client names on its filings this year, four have issue words like these, in the same quarters.	record.tsv F.client_names
+17	For SUPERMICRO: "... export control regulations affecting advanced computing hardware ..."	quotes.tsv CHIP.f5c25f4d.CPI
+18	For ADVANCED MICRO DEVICES, INC.: "... MI325 license applications." But its last filing was a termination report for April to June.	quotes.tsv CHIP.9eb22bae.MAN; record/chip_clients.tsv 9dfb2425
+19	Then SK AMERICAS, INC. and SOLIDIGM INC., on semiconductor and memory chip policy as filed.	quotes.tsv CHIP.1814834d.SCI; quotes.tsv CHIP.04932e84.MAN
+20	The filings for Anthropic show whom it pays: a firm whose newest lobbyist on the account is AMARYLLIS FOX KENNEDY, on the only report of the 68 that lists the Director of National Intelligence.	quotes.tsv POS.155100.62079cf1; record.tsv A.reports

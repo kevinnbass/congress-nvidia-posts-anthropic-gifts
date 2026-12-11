@@ -1,0 +1,115 @@
+element_id	kind	size_px_on_1500	text	red_words	red_basis	rests_on
+1.set	label	24	1 of 3			the card's place in the set
+1.date	label	22	As filed through the third quarter of 2026; pages saved December 10 and 11, 2026 (UTC).			sources.tsv (saved_utc)
+1.kick	label	24	ANTHROPIC'S LOBBYISTS, PERSON BY PERSON, AND ONE FIRM			the set
+1.h1	name	96	AMARYLLIS FOX KENNEDY			record/positions.tsv lobbyist 155100
+1.sub	record	30	Ballard Partners' report for ANTHROPIC, PBC, July to September 2026, posted October 15, 2026. Marked new on this report, as the filing marks it.			record/ballard_anthropic.tsv 62079cf1-23ea-4988-918e-c690b0f61217; record/positions.tsv marked_new
+1.lab.f	label	28	FILED AS			the covered position as filed
+1.filed	filed	66	"... Deputy Director, National Intelligence 2025-2026 ..."	National Intelligence	both sides: 1.filed (the filed post) / 1.odni (listed on the same report)	record/positions.tsv 62079cf1-23ea-4988-918e-c690b0f61217 drawn_cut; quotes.tsv POS.155100
+1.filed.n	label	28	The covered position, in the filing's words, cut to the part that names the post; "..." marks words left out.			record/positions.tsv parts_kept_holding
+1.lab.l	label	28	THE SAME REPORT LISTS			the houses and agencies listed on the same report
+1.odni	listed	66	"Director of National Intelligence (ODNI)"	National Intelligence	both sides: 1.filed (the filed post) / 1.odni (listed on the same report)	record/ballard_anthropic.tsv 62079cf1-23ea-4988-918e-c690b0f61217 houses_and_agencies_listed; quotes.tsv ENT
+1.also	listed	30	With: Defense, Dept of (DOD); Executive Office of the President (EOP); HOUSE OF REPRESENTATIVES; Natl Security Council (NSC); SENATE; White House Office.			record/ballard_anthropic.tsv 62079cf1-23ea-4988-918e-c690b0f61217 houses_and_agencies_listed
+1.one	count	150	1 of 68	1 of 68	a count: record.tsv A.reports_odni of A.reports	record.tsv A.reports_odni, A.reports
+1.one.t	count	32	The only report of 68 that lists the Director of National Intelligence (ODNI): the quarterly reports filed for Anthropic since 2023 by ten registrants, one per registrant and quarter, the amended one where there is one, as the register stood on December 10, 2026.			record.tsv A.reports, A.registrants, A.reports_odni; record/reports.tsv
+1.firm	firm_side	30	The same firm's 2026 reports list the Director of National Intelligence for one other client, KOREA ZINC COMPANY, LTD., for January to March and April to June, on reports that do not name this lobbyist. The firm names this lobbyist on 17 of its 1,169 filings of 2026, for 13 clients.			record.tsv F.odni_other_clients, F.odni_other_client, F.odni_other_quarters, F.odni_other_name_fox, F.FOX.filings, F.filings, F.FOX.clients; record/firm_reports.tsv; record/firm_side.tsv
+1.dates	dates	30	Official dates of service: not found. The post is printed as filed.			LIMITS.md (dates of service)
+1.press	press	30	The press on the departure (ICIJ, May 19, 2026): "... is stepping down this week from two key administration posts."			quotes.tsv ICIJ.0519; sources.tsv ICIJ-0519
+1.f1	required	22	A report lists the agencies a firm contacted for the client in the quarter. It does not say which lobbyist contacted which agency.			build/required_lines.tsv row 1
+1.f2	required	22	A covered position is a past post the disclosure law requires a filing to list; it does not say what the person does for the client.			build/required_lines.tsv row 2
+1.src	source	22	Source: lda.gov, filing 62079cf1-23ea-4988-918e-c690b0f61217; the 68 reports and the firm's 2026 filings in the entry's record; ICIJ, May 19, 2026.			record/ballard_anthropic.tsv; record/reports.tsv; record/firm_reports.tsv; sources.tsv
+2.set	label	24	2 of 3			the card's place in the set
+2.date	label	22	As filed through the third quarter of 2026; pages saved December 10 and 11, 2026 (UTC).			sources.tsv (saved_utc)
+2.kick	label	24	ANTHROPIC'S LOBBYISTS, PERSON BY PERSON, AND ONE FIRM			the set
+2.h1	name	96	MICAH KETCHEL			record/positions.tsv lobbyist 152173
+2.sub	record	28	On every Ballard Partners filing for ANTHROPIC, PBC from the registration on: the registration, posted April 10, 2026, and the reports for January to March, April to June and July to September 2026.			record/ballard_anthropic.tsv (all four rows); record/positions.tsv; record.tsv K.filings
+2.lab.f	label	28	FILED AS			the covered position as filed
+2.filed	filed	50	"Senior Advisor, State Dept. 2025; Special Assistant to the President & Senior Advisor to the NSA, White House 2025 ..."	White House	both sides: 2.filed (the filed post) / 2.e2 (listed on the same reports)	record/positions.tsv drawn_cut (152173, four filings); quotes.tsv POS.152173
+2.filed.n	label	24	The covered position, in the filing's words, cut to the two posts dated 2025; "..." marks words left out.			record/positions.tsv parts_kept_holding
+2.state	limits	30	The State Department, in the filed words, is on none of the three reports.			record/ballard_anthropic.tsv houses_and_agencies_listed (three reports; no State Department)
+2.nsa	firm_page	30	"NSA", as filed. The firm's own page words that post "Senior Advisor to the National Security Advisor".			quotes.tsv FIRM.KETCHEL.TEAM; sources.tsv BP-WEB-TEAM
+2.lab.l	label	28	THE SAME REPORTS LIST			the houses and agencies listed on the same reports
+2.q1	record	24	January to March			record/ballard_anthropic.tsv ca8b4015-a7ac-47e8-a198-9c6ffd429694
+2.q2	record	24	April to June			record/ballard_anthropic.tsv 8db3955e-600c-4e0a-8944-91a7878ae110
+2.q3	record	24	July to September			record/ballard_anthropic.tsv 62079cf1-23ea-4988-918e-c690b0f61217
+2.e1	listed	28	Executive Office of the President (EOP)			record/ballard_anthropic.tsv houses_and_agencies_listed
+2.e1.q1	mark	30	dot			record/ballard_anthropic.tsv ca8b4015-a7ac-47e8-a198-9c6ffd429694: "Executive Office of the President (EOP)" listed
+2.e1.q2	mark	30	dot			record/ballard_anthropic.tsv 8db3955e-600c-4e0a-8944-91a7878ae110: "Executive Office of the President (EOP)" listed
+2.e1.q3	mark	30	dot			record/ballard_anthropic.tsv 62079cf1-23ea-4988-918e-c690b0f61217: "Executive Office of the President (EOP)" listed
+2.e2	listed	28	White House Office	White House	both sides: 2.filed (the filed post) / 2.e2 (listed on the same reports)	record/ballard_anthropic.tsv houses_and_agencies_listed
+2.e2.q1	mark	30	dot			record/ballard_anthropic.tsv ca8b4015-a7ac-47e8-a198-9c6ffd429694: "White House Office" listed
+2.e2.q2	mark	30	dot			record/ballard_anthropic.tsv 8db3955e-600c-4e0a-8944-91a7878ae110: "White House Office" listed
+2.e2.q3	mark	30	dot			record/ballard_anthropic.tsv 62079cf1-23ea-4988-918e-c690b0f61217: "White House Office" listed
+2.e3	listed	28	HOUSE OF REPRESENTATIVES			record/ballard_anthropic.tsv houses_and_agencies_listed
+2.e3.q2	mark	30	dot			record/ballard_anthropic.tsv 8db3955e-600c-4e0a-8944-91a7878ae110: "HOUSE OF REPRESENTATIVES" listed
+2.e3.q3	mark	30	dot			record/ballard_anthropic.tsv 62079cf1-23ea-4988-918e-c690b0f61217: "HOUSE OF REPRESENTATIVES" listed
+2.e4	listed	28	Natl Security Council (NSC)			record/ballard_anthropic.tsv houses_and_agencies_listed
+2.e4.q2	mark	30	dot			record/ballard_anthropic.tsv 8db3955e-600c-4e0a-8944-91a7878ae110: "Natl Security Council (NSC)" listed
+2.e4.q3	mark	30	dot			record/ballard_anthropic.tsv 62079cf1-23ea-4988-918e-c690b0f61217: "Natl Security Council (NSC)" listed
+2.e5	listed	28	SENATE			record/ballard_anthropic.tsv houses_and_agencies_listed
+2.e5.q2	mark	30	dot			record/ballard_anthropic.tsv 8db3955e-600c-4e0a-8944-91a7878ae110: "SENATE" listed
+2.e5.q3	mark	30	dot			record/ballard_anthropic.tsv 62079cf1-23ea-4988-918e-c690b0f61217: "SENATE" listed
+2.e6	listed	28	Defense, Dept of (DOD)			record/ballard_anthropic.tsv houses_and_agencies_listed
+2.e6.q3	mark	30	dot			record/ballard_anthropic.tsv 62079cf1-23ea-4988-918e-c690b0f61217: "Defense, Dept of (DOD)" listed
+2.e7	listed	28	Director of National Intelligence (ODNI)			record/ballard_anthropic.tsv houses_and_agencies_listed
+2.e7.q3	mark	30	dot			record/ballard_anthropic.tsv 62079cf1-23ea-4988-918e-c690b0f61217: "Director of National Intelligence (ODNI)" listed
+2.order	record	22	Rows: in the order first listed, then in the order the report prints.			record/ballard_anthropic.tsv houses_and_agencies_listed (the order as printed)
+2.reg	record	24	The registration, posted April 10, 2026, lists no house or agency.			record/ballard_anthropic.tsv bed8a620-9864-40dc-b2f7-ad2983a33d9b houses_and_agencies_listed (empty)
+2.firm	firm_side	30	The firm's side: of its 1,000 reports of 2026 (one per client and quarter), the White House Office is on 44 of the 81 that name this lobbyist and on 231 of the 919 that do not. The firm names this lobbyist for 51 clients.			record/firm_side.tsv MICAH KETCHEL, White House Office; record.tsv F.reports, F.KETCHEL.clients; record/firm_reports.tsv
+2.dates	dates	28	Official dates of service: not found. The posts are printed as filed.			LIMITS.md (dates of service)
+2.f1	required	22	A report lists the agencies a firm contacted for the client in the quarter. It does not say which lobbyist contacted which agency.			build/required_lines.tsv row 1
+2.f2	required	22	A covered position is a past post the disclosure law requires a filing to list; it does not say what the person does for the client.			build/required_lines.tsv row 2
+2.src	source	22	Source: lda.gov, filings bed8a620, ca8b4015, 8db3955e, 62079cf1 and the firm's 2026 filings (full numbers in the entry's record); the firm's own page.			record/ballard_anthropic.tsv; record/firm_reports.tsv; sources.tsv
+3.set	label	24	3 of 3			the card's place in the set
+3.date	label	22	As filed through the third quarter of 2026; pages saved December 10 and 11, 2026 (UTC).			sources.tsv (saved_utc)
+3.kick	label	24	ANTHROPIC'S LOBBYISTS, PERSON BY PERSON, AND ONE FIRM			the set
+3.h1	title	52	BALLARD PARTNERS FOR ANTHROPIC: THE FILINGS IN ORDER			record/ballard_anthropic.tsv
+3.sub	record	26	The registration and the three reports Ballard Partners filed for ANTHROPIC, PBC, as filed.			record/ballard_anthropic.tsv; record.tsv B.filings
+3.d.lab1	label	24	ANTHROPIC'S OWN PAGE, MARCH 5, 2026			sources.tsv ANTH-0305
+3.d.q	company	28	"Yesterday (March 4) Anthropic received a letter from the Department of War confirming ... designated as a supply chain risk ..."			quotes.tsv ANTH.0305
+3.d.lab2	label	24	BALLARD PARTNERS' REGISTRATION			record/ballard_anthropic.tsv bed8a620-9864-40dc-b2f7-ad2983a33d9b
+3.d.eff	dates_pair	38	client effective March 9, 2026, as filed April 10, 2026			record.tsv B.effective, B.posted
+3.d.no	dates_pair	32	The filings give no reason.			LIMITS.md (the two dates)
+3.th0	label	22	FILING			column head
+3.th1	label	22	ISSUE, AS FILED			column head
+3.th2	label	22	INCOME, AS FILED			column head
+3.th3	label	22	HOUSES AND AGENCIES LISTED			column head
+3.th4	label	22	LOBBYIST MARKED NEW			column head
+3.r1.f	record	22	Registration; posted April 10, 2026			record/ballard_anthropic.tsv bed8a620-9864-40dc-b2f7-ad2983a33d9b
+3.r1.i	issue	22	"Advocacy regarding DOW procurement."			record/ballard_anthropic.tsv issue_words_as_filed; quotes.tsv ISS.bed8a620
+3.r1.m	income	24	none filed			record/ballard_anthropic.tsv income_as_filed bed8a620-9864-40dc-b2f7-ad2983a33d9b
+3.r1.a	listed	22	none filed			record/ballard_anthropic.tsv houses_and_agencies_listed bed8a620-9864-40dc-b2f7-ad2983a33d9b
+3.r1.n	record	22	BRIAN BALLARD, SYLVESTER LUKIS, MICAH KETCHEL			record/ballard_anthropic.tsv lobbyists_marked_new bed8a620-9864-40dc-b2f7-ad2983a33d9b
+3.r2.f	record	22	Report, January to March 2026; posted April 14, 2026			record/ballard_anthropic.tsv ca8b4015-a7ac-47e8-a198-9c6ffd429694
+3.r2.i	issue	22	"Advocacy regarding DOW procurement."			record/ballard_anthropic.tsv issue_words_as_filed; quotes.tsv ISS.ca8b4015
+3.r2.m	income	24	$130,000.00			record/ballard_anthropic.tsv income_as_filed ca8b4015-a7ac-47e8-a198-9c6ffd429694
+3.r2.a	listed	22	Executive Office of the President (EOP); White House Office			record/ballard_anthropic.tsv houses_and_agencies_listed ca8b4015-a7ac-47e8-a198-9c6ffd429694
+3.r2.n	record	22	none			record/ballard_anthropic.tsv lobbyists_marked_new ca8b4015-a7ac-47e8-a198-9c6ffd429694
+3.r3.f	record	22	Report, April to June 2026; posted July 14, 2026			record/ballard_anthropic.tsv 8db3955e-600c-4e0a-8944-91a7878ae110
+3.r3.i	issue	22	"Advocacy regarding DOW procurement."			record/ballard_anthropic.tsv issue_words_as_filed; quotes.tsv ISS.8db3955e
+3.r3.m	income	24	$380,000.00			record/ballard_anthropic.tsv income_as_filed 8db3955e-600c-4e0a-8944-91a7878ae110
+3.r3.a	listed	22	Executive Office of the President (EOP); HOUSE OF REPRESENTATIVES; Natl Security Council (NSC); SENATE; White House Office			record/ballard_anthropic.tsv houses_and_agencies_listed 8db3955e-600c-4e0a-8944-91a7878ae110
+3.r3.n	record	22	RICHARD HASELWOOD			record/ballard_anthropic.tsv lobbyists_marked_new 8db3955e-600c-4e0a-8944-91a7878ae110
+3.r4.f	record	22	Report, July to September 2026; posted October 15, 2026			record/ballard_anthropic.tsv 62079cf1-23ea-4988-918e-c690b0f61217
+3.r4.i	issue	22	"Advocacy regarding US policy regarding AI."			record/ballard_anthropic.tsv issue_words_as_filed; quotes.tsv ISS.62079cf1
+3.r4.m	income	24	$380,000.00			record/ballard_anthropic.tsv income_as_filed 62079cf1-23ea-4988-918e-c690b0f61217
+3.r4.a	listed	22	Defense, Dept of (DOD); Director of National Intelligence (ODNI); Executive Office of the President (EOP); HOUSE OF REPRESENTATIVES; Natl Security Council (NSC); SENATE; White House Office	Director of National Intelligence (ODNI)	said in words: 3.key (the line under the table that says what the red marks); record.tsv A.reports_odni, A.odni_filing	record/ballard_anthropic.tsv houses_and_agencies_listed 62079cf1-23ea-4988-918e-c690b0f61217
+3.r4.n	record	22	AMARYLLIS FOX KENNEDY			record/ballard_anthropic.tsv lobbyists_marked_new 62079cf1-23ea-4988-918e-c690b0f61217
+3.key	count	22	In red: the one report of the 68 filed for Anthropic since 2023 (one per registrant and quarter, the amended one where there is one) that lists the Director of National Intelligence (ODNI).			record.tsv A.reports, A.reports_odni, A.odni_filing; record/reports.tsv
+3.c.lab	record	26	THE SAME FIRM, THE SAME QUARTERS OF 2026: 4 OF ITS 420 CLIENT NAMES			record.tsv F.term_clients, F.client_names; record/issue_terms.tsv
+3.c.rule	record	22	The 4 whose issue words, as filed, hold a term of a fixed list run over all 1,169 of the firm's 2026 filings: semiconductor, chip, export control, license application and nine more (the list is in the record).			build/issue_terms.tsv; record/issue_terms.tsv; record.tsv F.terms, F.filings
+3.c1.name	record	26	SUPERMICRO			record/chip_clients.tsv SUPERMICRO; record/issue_terms.tsv
+3.c1.w	issue	25	"... export control regulations affecting advanced computing hardware ..."			record/chip_clients.tsv issue_words_as_filed; quotes.tsv CHIP
+3.c1.when	record	22	registration posted June 5, 2026; reports for April to June and July to September 2026			record/chip_clients.tsv SUPERMICRO (posted_day, quarter, filing_type)
+3.c2.name	record	26	ADVANCED MICRO DEVICES, INC.			record/chip_clients.tsv ADVANCED MICRO DEVICES, INC.; record/issue_terms.tsv
+3.c2.w	issue	25	"... MI325 license applications."			record/chip_clients.tsv issue_words_as_filed; quotes.tsv CHIP
+3.c2.when	record	22	reports for January to March and April to June 2026, the second marked a termination			record/chip_clients.tsv ADVANCED MICRO DEVICES, INC. (posted_day, quarter, filing_type)
+3.c3.name	record	26	SK AMERICAS, INC.			record/chip_clients.tsv SK AMERICAS, INC.; record/issue_terms.tsv
+3.c3.w	issue	25	"Semiconductor-related policies and developments."			record/chip_clients.tsv issue_words_as_filed; quotes.tsv CHIP
+3.c3.when	record	22	registration posted August 21, 2026; the report for July to September 2026			record/chip_clients.tsv SK AMERICAS, INC. (posted_day, quarter, filing_type)
+3.c4.name	record	26	SOLIDIGM INC.			record/chip_clients.tsv SOLIDIGM INC.; record/issue_terms.tsv
+3.c4.w	issue	25	"Domestic memory chip manufacturing policy and outbound investment compliance."			record/chip_clients.tsv issue_words_as_filed; quotes.tsv CHIP
+3.c4.when	record	22	registration posted October 14, 2026; the report for July to September 2026			record/chip_clients.tsv SOLIDIGM INC. (posted_day, quarter, filing_type)
+3.f1	required	22	A report lists the agencies a firm contacted for the client in the quarter. It does not say which lobbyist contacted which agency.			build/required_lines.tsv row 1
+3.f2	required	22	A covered position is a past post the disclosure law requires a filing to list; it does not say what the person does for the client.			build/required_lines.tsv row 2
+3.src	source	22	Source: lda.gov, Ballard Partners' filings for Anthropic and its 2026 filings for all clients; Anthropic's page of March 5, 2026.			record/ballard_anthropic.tsv; record/chip_clients.tsv; record/issue_terms.tsv; sources.tsv
