@@ -1,0 +1,44 @@
+element_id	text	drawn	font_px_on_1500	rests_on	emphasis	why
+kicker	MEMBERS OF CONGRESS ON BILLS ABOUT DATA CENTERS, BY PARTY	yes	26	pause.members; bars.members; protects.members	-	-
+title	Who is on a bill to pause new data centers	yes	60	pause.members; pause.bills	-	-
+party.D	Democrats	yes	44	base.D	-	-
+party.I	Independents	yes	44	base.I	-	-
+party.R	Republicans	yes	44	base.R	-	-
+pause.head	On a bill that imposes a pause: 23 members, 3 bills	yes	30	pause.members; pause.bills	-	-
+pause.D.n	21 of 259	yes	100	pause.D; base.D	pause.D	red: the largest party count on a bill that imposes a pause (the one story of the card)
+pause.D.pct	8.1%	yes	34	pause.D.pct	-	-
+pause.I.n	1 of 3	yes	100	pause.I; base.I	-	-
+pause.R.n	1 of 271	yes	100	pause.R; base.R	-	-
+pause.R.pct	0.4%	yes	34	pause.R.pct	-	-
+pause.neither	238 of the 259 Democrats are on none of the three.	yes	32	pause.D.on_none; base.D; pause.bills	-	-
+pause.small	The Republican is Josh Hawley, by a bill introduced Dec. 9, 2026: a pause of one year unless five conditions are met.	yes	24	pause.R; release.member; release.party; pause.bill3.introduced; release.pause_years; release.conditions	-	-
+bills.pause.1	S. 4214, March 25, 2026: Artificial Intelligence Data Center Moratorium Act	yes	22	pause.bill1.number; pause.bill1.title; pause.bill1.introduced	-	-
+bills.pause.2	H.R. 9442, June 24, 2026: Artificial Intelligence Data Center Moratorium Act	yes	22	pause.bill2.number; pause.bill2.title; pause.bill2.introduced	-	-
+bills.pause.3	S. 5889, Dec. 9, 2026: Moratorium on AI Data Centers Act	yes	22	pause.bill3.number; pause.bill3.title; pause.bill3.introduced	-	-
+bars.head	On a bill that bars or conditions building in one respect: 64 members, 9 bills	yes	30	bars.members; bars.bills	-	-
+bars.D.n	60 of 259	yes	72	bars.D; base.D	-	-
+bars.D.pct	23.2%	yes	30	bars.D.pct	-	-
+bars.I.n	0 of 3	yes	72	bars.I; base.I	-	-
+bars.R.n	4 of 271	yes	72	bars.R; base.R	-	-
+bars.R.pct	1.5%	yes	30	bars.R.pct	-	-
+bills.bars.1	S. 3682, Jan. 15, 2026: Power for the People Act of 2026	yes	22	bars.bill1.number; bars.bill1.title; bars.bill1.introduced	-	-
+bills.bars.2	S. 3852, Feb. 11, 2026: GRID Act	yes	22	bars.bill2.number; bars.bill2.title; bars.bill2.introduced	-	-
+bills.bars.3	H.R. 8241, April 9, 2026: Power for the People Act of 2026	yes	22	bars.bill3.number; bars.bill3.title; bars.bill3.introduced	-	-
+bills.bars.4	H.R. 9777, July 20, 2026: Protecting Ratepayers Act	yes	22	bars.bill4.number; bars.bill4.title; bars.bill4.introduced	-	-
+bills.bars.5	H.R. 9939, July 23, 2026: No AI Data Centers on Federal Lands Act	yes	22	bars.bill5.number; bars.bill5.title; bars.bill5.introduced	-	-
+bills.bars.6	S. 5658, Sept. 30, 2026: A bill to prohibit the construction of data centers on Federal land, and for other purposes.	yes	22	bars.bill6.number; bars.bill6.title; bars.bill6.introduced	-	-
+bills.bars.7	H.R. 11002, Nov. 11, 2026: Protecting Our Public Lands from Data Centers Act of 2026	yes	22	bars.bill7.number; bars.bill7.title; bars.bill7.introduced	-	-
+bills.bars.8	H.R. 11100, Nov. 19, 2026: Digital Infrastructure Security Act of 2026	yes	22	bars.bill8.number; bars.bill8.title; bars.bill8.introduced	-	-
+bills.bars.9	H.R. 11175, Dec. 1, 2026: Federal Data Center Bill of Rights Act	yes	22	bars.bill9.number; bars.bill9.title; bars.bill9.introduced	-	-
+protects.head	On a bill that protects a State's or a locality's power over data centers (no pause imposed): 11 members, 3 bills	yes	30	protects.members; protects.bills	-	-
+protects.D.n	2 of 259	yes	72	protects.D; base.D	-	-
+protects.D.pct	0.8%	yes	30	protects.D.pct	-	-
+protects.I.n	0 of 3	yes	72	protects.I; base.I	-	-
+protects.R.n	9 of 271	yes	72	protects.R; base.R	-	-
+protects.R.pct	3.3%	yes	30	protects.R.pct	-	-
+bills.protects.1	H.R. 9262, June 11, 2026: Local Control Protection Act	yes	22	protects.bill1.number; protects.bill1.title; protects.bill1.introduced	-	-
+bills.protects.2	H.Res. 1471, Aug. 3, 2026: Expressing the sense of the House of Representatives that every American and community impacted by the construction or operation of an artificial intelligence data center should have the right to transparency and local autonomy.	yes	22	protects.bill2.number; protects.bill2.title; protects.bill2.introduced	-	-
+bills.protects.3	H.R. 10119, Aug. 20, 2026: Protecting Local Control of Data Centers Act	yes	22	protects.bill3.number; protects.bill3.title; protects.bill3.introduced	-	-
+foot.rule	On a bill: sponsor or cosponsor of record, withdrawn cosponsors left out (a cosponsor is not a vote). A bill is a member's own act: posts and statements are not counted.	yes	23	base.all; bills.withdrawn_rows	-	-
+foot.read	Members serving on Nov. 26, 2026. Bills and cosponsors as govinfo's status files held them on Dec. 11, 2026 (newest act: Dec. 9, 2026). What each bill does is read from its text, by HK1's rule. Share: of the party's members.	yes	23	card.serving; card.read; card.newest_act	-	-
+foot.src	Sources: govinfo's bill status files; the figure HK1 of this repository; its members table; S. 5889's release and text.	yes	22	card.read; base.all; release.day	-	-

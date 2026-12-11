@@ -1,0 +1,2 @@
+playwright==1.62.0
+# build/check.py also needs pdftotext of Poppler (26.01.0 here) on the path, to read the held bill text

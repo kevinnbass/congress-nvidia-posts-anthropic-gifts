@@ -1,0 +1,6 @@
+quote_id	words	source_id	place_in_the_source	kind
+Q1	MORATORIUM on data centers	S6	the row of the post https://x.com/HawleyMO/status/2120540934287114356 (2026-11-11), its text	the member's own post, quoted as the member's own statement
+Q2	Today, U.S. Senator Josh Hawley (R-Mo.) introduced new legislation to impose a one-year moratorium on AI data centers unless they meet five stringent conditions.	S7	the release, its first paragraph	the member's own release, quoted as the member's own statement (the passage, not the page)
+Q3	The Moratorium on AI Data Centers Act would impose a one-year moratorium on the construction of new AI data centers or upgrade of existing AI data centers unless the AI data center meets the following requirements:	S7	the release, the paragraph before the five requirements	the member's own release, quoted as the member's own statement (the passage, not the page)
+Q4	the construction or upgrading of an AI data center, including a new AI data center or an existing AI data center, may not commence or proceed during the 1-year period beginning on the date of enactment of this Act.	S8	the text, section 3(a)	a bill's text, held whole
+Q5	The construction or upgrading of an AI data center may commence or proceed during the period described in subsection (a) if	S8	the text, section 3(b)	a bill's text, held whole
