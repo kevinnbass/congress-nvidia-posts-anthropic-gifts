@@ -1,0 +1,155 @@
+id	value	what	read_from
+N.serving	533	serving members of the 119th Congress in the members table	record/bases.tsv
+N.left	124	serving members with the left side: on a chip-export bill family, or on the roster of HK1 for restricting	record/left_side_124.tsv, rows
+N.left_bill	117	of them on one or more of the five chip-export bill families	record/left_side_124.tsv, column chip_export_bill_families
+N.left_posts_only	7	of them on the roster of HK1 by own posts and on no bill	record/left_side_124.tsv
+N.roster	59	of them on the roster of HK1 for restricting (the 59)	record/left_side_124.tsv, column on_the_roster_of_HK1_for_restricting
+N.no_roster	65	of them on a chip-export bill and on no roster	record/left_side_124.tsv
+N.other	409	the other serving members (without the left side)	record/bases.tsv; record/left_side_124.tsv
+N.a_all	23	members of kind a of the right side, all serving members	record/right_side.tsv, column kind
+N.a_left	3	members of kind a with the left side	record/right_side.tsv; record/left_side_124.tsv
+N.b_all	4	members of kind b of the right side, all serving members	record/right_side.tsv, column kind
+N.b_left	1	members of kind b with the left side	record/right_side.tsv; record/left_side_124.tsv
+N.c_all	4	members of kind c of the right side, all serving members	record/right_side.tsv, column kind
+N.c_left	4	members of kind c with the left side	record/right_side.tsv; record/left_side_124.tsv
+N.d_all	3	members of kind d of the right side, all serving members	record/right_side.tsv, column kind
+N.d_left	3	members of kind d with the left side	record/right_side.tsv; record/left_side_124.tsv
+N.a_other	20	members on a pause bill without the left side	record/right_side.tsv; record/left_side_124.tsv
+N.nine	9	members with both sides on the record	record/left_side_124.tsv; record/right_side.tsv (made again); record/the_nine.tsv
+N.nine_in59	5	of the nine on the roster of HK1 (among the 59)	record/the_nine.tsv, column among_the_59
+N.nine_out59	4	of the nine on a chip-export bill and on no roster	record/the_nine.tsv, column among_the_59
+N.two_kinds	2	of the nine with two kinds of the right side	record/right_side.tsv
+C.n15	15	members of the 59 with an own post classed P, L or S in the entry HK2	record/the_15.tsv, rows
+C.cost_baaja	7	of the 15: grid costs only, in a post backing the permitting law	record/the_15.tsv, column what_the_posts_ask_read_whole
+C.cost	10	of the 15: grid costs only	record/the_15.tsv, column what_the_posts_ask_read_whole
+C.critical	2	of the 15: critical, asking for no pause and no rein	record/the_15.tsv, column what_the_posts_ask_read_whole
+C.in_nine	3	of the 15 among the nine	record/the_15.tsv, column among_the_nine
+H2.PLS.59	15 of 59	the entry HK2, row PLS: the 59	record/hk2_rows.tsv
+H2.PLS.other	105 of 466	the entry HK2, row PLS: the other members who posted	record/hk2_rows.tsv
+H2.ANY.59	19 of 59	the entry HK2, row ANY: the 59	record/hk2_rows.tsv
+H2.ANY.other	109 of 466	the entry HK2, row ANY: the other members who posted	record/hk2_rows.tsv
+O.against	3	members with the left side on record against a pause (an own post classed A, or a statement outside the posts)	record/other_side_124.tsv
+O.rmc_A	8	own posts of Richard McCormick classed A (against a pause or a limit) in the entry HK2	record/other_side_124.tsv
+D.rows	9	rows drawn on the card	record/pairs.tsv, rows
+D.both_words	4	rows with both sides in the member's own words	record/pairs.tsv
+D.left_acts	5	rows with an act on the left	record/pairs.tsv, column left_kind
+D.right_acts	2	rows with an act on the right	record/pairs.tsv, column right_kind
+D.outside	2	rows whose right side is a statement outside the posts	record/pairs.tsv, column right_kind
+W.window	Oct. 27 to Dec. 4, 2026	the posts window of the entries HK1 and HK2	record/hk2_rows.tsv (the entry HK2)
+K1.member	Elissa Slotkin	card row 1: member	record/pairs.tsv, row Elissa Slotkin, column member
+K1.party	D	card row 1: party	record/pairs.tsv, row Elissa Slotkin, column party
+K1.state	MI	card row 1: state	record/pairs.tsv, row Elissa Slotkin, column state
+K1.chamber	Senate	card row 1: chamber	record/pairs.tsv, row Elissa Slotkin, column chamber
+K1.among_the_59	yes	card row 1: among_the_59	record/pairs.tsv, row Elissa Slotkin, column among_the_59
+K1.left_kind	own post on X, its text held by the entry HK1	card row 1: left_kind	record/pairs.tsv, row Elissa Slotkin, column left_kind
+K1.left_text	I am calling for three immediate pauses: ... any further sale of our chips to benefit the Chinese Communist Party	card row 1: left_text	record/pairs.tsv, row Elissa Slotkin, column left_text
+K1.left_day	Dec. 7, 2026	card row 1: left_day	record/pairs.tsv, row Elissa Slotkin, column left_day
+K1.left_address	https://x.com/ElissaSlotkin/status/2130120241036320868	card row 1: left_address	record/pairs.tsv, row Elissa Slotkin, column left_address
+K1.right_kind	own post on X, its text held by the entry HK1	card row 1: right_kind	record/pairs.tsv, row Elissa Slotkin, column right_kind
+K1.right_text	I am calling for three immediate pauses: ... data center construction in states where there is no statewide framework	card row 1: right_text	record/pairs.tsv, row Elissa Slotkin, column right_text
+K1.right_day	Dec. 7, 2026	card row 1: right_day	record/pairs.tsv, row Elissa Slotkin, column right_day
+K1.right_address	https://x.com/ElissaSlotkin/status/2130120241036320868	card row 1: right_address	record/pairs.tsv, row Elissa Slotkin, column right_address
+K2.member	Josh Hawley	card row 2: member	record/pairs.tsv, row Josh Hawley, column member
+K2.party	R	card row 2: party	record/pairs.tsv, row Josh Hawley, column party
+K2.state	MO	card row 2: state	record/pairs.tsv, row Josh Hawley, column state
+K2.chamber	Senate	card row 2: chamber	record/pairs.tsv, row Josh Hawley, column chamber
+K2.among_the_59	no	card row 2: among_the_59	record/pairs.tsv, row Josh Hawley, column among_the_59
+K2.left_kind	own post on X	card row 2: left_kind	record/pairs.tsv, row Josh Hawley, column left_kind
+K2.left_text	We ought to go the opposite direction and ban all AI chips to China	card row 2: left_text	record/pairs.tsv, row Josh Hawley, column left_text
+K2.left_day	Dec. 4, 2026	card row 2: left_day	record/pairs.tsv, row Josh Hawley, column left_day
+K2.left_address	https://x.com/HawleyMO/status/2128921471338594542	card row 2: left_address	record/pairs.tsv, row Josh Hawley, column left_address
+K2.right_kind	own post on X	card row 2: right_kind	record/pairs.tsv, row Josh Hawley, column right_kind
+K2.right_text	MORATORIUM on data centers	card row 2: right_text	record/pairs.tsv, row Josh Hawley, column right_text
+K2.right_day	Nov. 11, 2026	card row 2: right_day	record/pairs.tsv, row Josh Hawley, column right_day
+K2.right_address	https://x.com/HawleyMO/status/2120540934287114356	card row 2: right_address	record/pairs.tsv, row Josh Hawley, column right_address
+K3.member	Elizabeth Warren	card row 3: member	record/pairs.tsv, row Elizabeth Warren, column member
+K3.party	D	card row 3: party	record/pairs.tsv, row Elizabeth Warren, column party
+K3.state	MA	card row 3: state	record/pairs.tsv, row Elizabeth Warren, column state
+K3.chamber	Senate	card row 3: chamber	record/pairs.tsv, row Elizabeth Warren, column chamber
+K3.among_the_59	yes	card row 3: among_the_59	record/pairs.tsv, row Elizabeth Warren, column among_the_59
+K3.left_kind	own post on X	card row 3: left_kind	record/pairs.tsv, row Elizabeth Warren, column left_kind
+K3.left_text	We have legislation ready to go to stop advanced AI chips from fueling China's military.	card row 3: left_text	record/pairs.tsv, row Elizabeth Warren, column left_text
+K3.left_day	Nov. 9, 2026	card row 3: left_day	record/pairs.tsv, row Elizabeth Warren, column left_day
+K3.left_address	https://x.com/SenWarren/status/2119812871714734470	card row 3: left_address	record/pairs.tsv, row Elizabeth Warren, column left_address
+K3.right_kind	own post on X	card row 3: right_kind	record/pairs.tsv, row Elizabeth Warren, column right_kind
+K3.right_text	reining in Big Tech, data centers, and AI	card row 3: right_text	record/pairs.tsv, row Elizabeth Warren, column right_text
+K3.right_day	Nov. 17, 2026	card row 3: right_day	record/pairs.tsv, row Elizabeth Warren, column right_day
+K3.right_address	https://x.com/SenWarren/status/2122817915812761773	card row 3: right_address	record/pairs.tsv, row Elizabeth Warren, column right_address
+K4.member	Ruben Gallego	card row 4: member	record/pairs.tsv, row Ruben Gallego, column member
+K4.party	D	card row 4: party	record/pairs.tsv, row Ruben Gallego, column party
+K4.state	AZ	card row 4: state	record/pairs.tsv, row Ruben Gallego, column state
+K4.chamber	Senate	card row 4: chamber	record/pairs.tsv, row Ruben Gallego, column chamber
+K4.among_the_59	yes	card row 4: among_the_59	record/pairs.tsv, row Ruben Gallego, column among_the_59
+K4.left_kind	own post on X	card row 4: left_kind	record/pairs.tsv, row Ruben Gallego, column left_kind
+K4.left_text	Advanced AI chips that are on our export control list that should have Prevented them from falling in Chinese hands.	card row 4: left_text	record/pairs.tsv, row Ruben Gallego, column left_text
+K4.left_day	Nov. 12, 2026	card row 4: left_day	record/pairs.tsv, row Ruben Gallego, column left_day
+K4.left_address	https://x.com/RubenGallego/status/2120993073928753474	card row 4: left_address	record/pairs.tsv, row Ruben Gallego, column left_address
+K4.right_kind	own post on X	card row 4: right_kind	record/pairs.tsv, row Ruben Gallego, column right_kind
+K4.right_text	Rein in AI and Big Tech data centers.	card row 4: right_text	record/pairs.tsv, row Ruben Gallego, column right_text
+K4.right_day	Nov. 4, 2026	card row 4: right_day	record/pairs.tsv, row Ruben Gallego, column right_day
+K4.right_address	https://x.com/RubenGallego/status/2118035133060284475	card row 4: right_address	record/pairs.tsv, row Ruben Gallego, column right_address
+K5.member	Greg Landsman	card row 5: member	record/pairs.tsv, row Greg Landsman, column member
+K5.party	D	card row 5: party	record/pairs.tsv, row Greg Landsman, column party
+K5.state	OH	card row 5: state	record/pairs.tsv, row Greg Landsman, column state
+K5.chamber	House	card row 5: chamber	record/pairs.tsv, row Greg Landsman, column chamber
+K5.among_the_59	no	card row 5: among_the_59	record/pairs.tsv, row Greg Landsman, column among_the_59
+K5.left_kind	act (never in quotation marks)	card row 5: left_kind	record/pairs.tsv, row Greg Landsman, column left_kind
+K5.left_text	Cosponsor, Chip Security Act (H.R. 3447), Dec. 16, 2025	card row 5: left_text	record/pairs.tsv, row Greg Landsman, column left_text
+K5.left_day	Dec. 16, 2025	card row 5: left_day	record/pairs.tsv, row Greg Landsman, column left_day
+K5.left_address	-	card row 5: left_address	record/pairs.tsv, row Greg Landsman, column left_address
+K5.right_kind	own post on X	card row 5: right_kind	record/pairs.tsv, row Greg Landsman, column right_kind
+K5.right_text	Congress needs to rein in data centers and regulate AI now.	card row 5: right_text	record/pairs.tsv, row Greg Landsman, column right_text
+K5.right_day	Dec. 4, 2026	card row 5: right_day	record/pairs.tsv, row Greg Landsman, column right_day
+K5.right_address	https://x.com/RepGregLandsman/status/2128921820757954942	card row 5: right_address	record/pairs.tsv, row Greg Landsman, column right_address
+K6.member	John R. Moolenaar	card row 6: member	record/pairs.tsv, row John R. Moolenaar, column member
+K6.party	R	card row 6: party	record/pairs.tsv, row John R. Moolenaar, column party
+K6.state	MI	card row 6: state	record/pairs.tsv, row John R. Moolenaar, column state
+K6.chamber	House	card row 6: chamber	record/pairs.tsv, row John R. Moolenaar, column chamber
+K6.among_the_59	yes	card row 6: among_the_59	record/pairs.tsv, row John R. Moolenaar, column among_the_59
+K6.left_kind	act (never in quotation marks)	card row 6: left_kind	record/pairs.tsv, row John R. Moolenaar, column left_kind
+K6.left_text	Sponsor, GAIN AI Act (H.R. 5885), Oct. 31, 2025	card row 6: left_text	record/pairs.tsv, row John R. Moolenaar, column left_text
+K6.left_day	Oct. 31, 2025	card row 6: left_day	record/pairs.tsv, row John R. Moolenaar, column left_day
+K6.left_address	-	card row 6: left_address	record/pairs.tsv, row John R. Moolenaar, column left_address
+K6.right_kind	statement outside the posts, in the words the entry HK1 holds	card row 6: right_kind	record/pairs.tsv, row John R. Moolenaar, column right_kind
+K6.right_text	I support state and local governments instituting moratoriums on new data center construction until certain conditions are met to the community's satisfaction.	card row 6: right_text	record/pairs.tsv, row John R. Moolenaar, column right_text
+K6.right_day	Campaign site; no date on the page	card row 6: right_day	record/pairs.tsv, row John R. Moolenaar, column right_day
+K6.right_address	https://www.johnmoolenaarforcongress.com/issues-datacenters	card row 6: right_address	record/pairs.tsv, row John R. Moolenaar, column right_address
+K7.member	Patrick Ryan	card row 7: member	record/pairs.tsv, row Patrick Ryan, column member
+K7.party	D	card row 7: party	record/pairs.tsv, row Patrick Ryan, column party
+K7.state	NY	card row 7: state	record/pairs.tsv, row Patrick Ryan, column state
+K7.chamber	House	card row 7: chamber	record/pairs.tsv, row Patrick Ryan, column chamber
+K7.among_the_59	yes	card row 7: among_the_59	record/pairs.tsv, row Patrick Ryan, column among_the_59
+K7.left_kind	act (never in quotation marks)	card row 7: left_kind	record/pairs.tsv, row Patrick Ryan, column left_kind
+K7.left_text	Cosponsor, Chip Security Act (H.R. 3447), Sept. 14, 2026	card row 7: left_text	record/pairs.tsv, row Patrick Ryan, column left_text
+K7.left_day	Sept. 14, 2026	card row 7: left_day	record/pairs.tsv, row Patrick Ryan, column left_day
+K7.left_address	-	card row 7: left_address	record/pairs.tsv, row Patrick Ryan, column left_address
+K7.right_kind	statement outside the posts, in the words the entry HK1 holds	card row 7: right_kind	record/pairs.tsv, row Patrick Ryan, column right_kind
+K7.right_text	Thanks to Governor Hochul, New York has a temporary moratorium on new hyperscale data center development.	card row 7: right_text	record/pairs.tsv, row Patrick Ryan, column right_text
+K7.right_day	Newsletter, Oct. 13, 2026; one State	card row 7: right_day	record/pairs.tsv, row Patrick Ryan, column right_day
+K7.right_address	https://patryanuc.substack.com/p/the-patriot-weekly-october-13th-2026	card row 7: right_address	record/pairs.tsv, row Patrick Ryan, column right_address
+K8.member	André Carson	card row 8: member	record/pairs.tsv, row André Carson, column member
+K8.party	D	card row 8: party	record/pairs.tsv, row André Carson, column party
+K8.state	IN	card row 8: state	record/pairs.tsv, row André Carson, column state
+K8.chamber	House	card row 8: chamber	record/pairs.tsv, row André Carson, column chamber
+K8.among_the_59	no	card row 8: among_the_59	record/pairs.tsv, row André Carson, column among_the_59
+K8.left_kind	act (never in quotation marks)	card row 8: left_kind	record/pairs.tsv, row André Carson, column left_kind
+K8.left_text	Cosponsor, Chip Security Act (H.R. 3447), Aug. 22, 2025	card row 8: left_text	record/pairs.tsv, row André Carson, column left_text
+K8.left_day	Aug. 22, 2025	card row 8: left_day	record/pairs.tsv, row André Carson, column left_day
+K8.left_address	-	card row 8: left_address	record/pairs.tsv, row André Carson, column left_address
+K8.right_kind	act (never in quotation marks)	card row 8: right_kind	record/pairs.tsv, row André Carson, column right_kind
+K8.right_text	Cosponsor, Artificial Intelligence Data Center Moratorium Act (H.R. 9442), June 24, 2026	card row 8: right_text	record/pairs.tsv, row André Carson, column right_text
+K8.right_day	June 24, 2026	card row 8: right_day	record/pairs.tsv, row André Carson, column right_day
+K8.right_address	-	card row 8: right_address	record/pairs.tsv, row André Carson, column right_address
+K9.member	Steve Cohen	card row 9: member	record/pairs.tsv, row Steve Cohen, column member
+K9.party	D	card row 9: party	record/pairs.tsv, row Steve Cohen, column party
+K9.state	TN	card row 9: state	record/pairs.tsv, row Steve Cohen, column state
+K9.chamber	House	card row 9: chamber	record/pairs.tsv, row Steve Cohen, column chamber
+K9.among_the_59	no	card row 9: among_the_59	record/pairs.tsv, row Steve Cohen, column among_the_59
+K9.left_kind	act (never in quotation marks)	card row 9: left_kind	record/pairs.tsv, row Steve Cohen, column left_kind
+K9.left_text	Cosponsor, Chip Security Act (H.R. 3447), Sept. 8, 2025	card row 9: left_text	record/pairs.tsv, row Steve Cohen, column left_text
+K9.left_day	Sept. 8, 2025	card row 9: left_day	record/pairs.tsv, row Steve Cohen, column left_day
+K9.left_address	-	card row 9: left_address	record/pairs.tsv, row Steve Cohen, column left_address
+K9.right_kind	act (never in quotation marks)	card row 9: right_kind	record/pairs.tsv, row Steve Cohen, column right_kind
+K9.right_text	Cosponsor, Artificial Intelligence Data Center Moratorium Act (H.R. 9442), June 24, 2026	card row 9: right_text	record/pairs.tsv, row Steve Cohen, column right_text
+K9.right_day	June 24, 2026	card row 9: right_day	record/pairs.tsv, row Steve Cohen, column right_day
+K9.right_address	-	card row 9: right_address	record/pairs.tsv, row Steve Cohen, column right_address

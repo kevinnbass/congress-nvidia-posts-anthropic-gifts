@@ -1,0 +1,60 @@
+element_id	block	kind	size_px_on_1500	drawn	text	rests_on	typed_words
+h1	top	headline: the count in one sentence, its number drawn large	47	yes	9 members of Congress are on a chip-export bill, or post for restricting chip exports to China, and are also on record for pausing data centers at home or reining them in.	N.nine	members of Congress are on a chip-export bill, or post for restricting chip exports to China, and are also on record for pausing data centers at home or reining them in.
+sub	top	under the headline: the base, what a row holds	24	yes	Base: the 124 serving members on a chip-export bill, or on record posting for restricting chip exports to China. Each row: the member's own words, or the bill as the record prints it. A floor.	N.left	Base: the | serving members on a chip-export bill, or on record posting for restricting chip exports to China. | Each row: the member's own words, or the bill as the record prints it. A floor.
+head.left	heads	column head	26	yes	ON CHIPS FOR CHINA	-	ON CHIPS FOR CHINA
+head.right	heads	column head	26	yes	ON DATA CENTERS AT HOME	-	ON DATA CENTERS AT HOME
+r1.name	rows	the member	28	yes	Elissa Slotkin	K1.member	-
+r1.who	rows	party, state, chamber	23	yes	D-MI, Senate	K1.party; K1.state; K1.chamber	- |, 
+r1.left	rows	a passage of the member's own words, word for word	28	yes	"I am calling for three immediate pauses: ... any further sale of our chips to benefit the Chinese Communist Party"	K1.left_text	" | "
+r1.left_day	rows	the day (US Eastern), or the source and its day	23	yes	Dec. 7, 2026	K1.left_day	-
+r1.right	rows	a passage of the member's own words, word for word	28	yes	"I am calling for three immediate pauses: ... data center construction in states where there is no statewide framework"	K1.right_text	" | "
+r1.right_day	rows	the day (US Eastern), or the source and its day	23	yes	Dec. 7, 2026	K1.right_day	-
+r2.name	rows	the member	28	yes	Josh Hawley	K2.member	-
+r2.who	rows	party, state, chamber	23	yes	R-MO, Senate	K2.party; K2.state; K2.chamber	- |, 
+r2.left	rows	a passage of the member's own words, word for word	28	yes	"We ought to go the opposite direction and ban all AI chips to China"	K2.left_text	" | "
+r2.left_day	rows	the day (US Eastern), or the source and its day	23	yes	Dec. 4, 2026	K2.left_day	-
+r2.right	rows	a passage of the member's own words, word for word	28	yes	"MORATORIUM on data centers"	K2.right_text	" | "
+r2.right_day	rows	the day (US Eastern), or the source and its day	23	yes	Nov. 11, 2026	K2.right_day	-
+r3.name	rows	the member	28	yes	Elizabeth Warren	K3.member	-
+r3.who	rows	party, state, chamber	23	yes	D-MA, Senate	K3.party; K3.state; K3.chamber	- |, 
+r3.left	rows	a passage of the member's own words, word for word	28	yes	"We have legislation ready to go to stop advanced AI chips from fueling China's military."	K3.left_text	" | "
+r3.left_day	rows	the day (US Eastern), or the source and its day	23	yes	Nov. 9, 2026	K3.left_day	-
+r3.right	rows	a passage of the member's own words, word for word	28	yes	"reining in Big Tech, data centers, and AI"	K3.right_text	" | "
+r3.right_day	rows	the day (US Eastern), or the source and its day	23	yes	Nov. 17, 2026	K3.right_day	-
+r4.name	rows	the member	28	yes	Ruben Gallego	K4.member	-
+r4.who	rows	party, state, chamber	23	yes	D-AZ, Senate	K4.party; K4.state; K4.chamber	- |, 
+r4.left	rows	a passage of the member's own words, word for word	28	yes	"Advanced AI chips that are on our export control list that should have Prevented them from falling in Chinese hands."	K4.left_text	" | "
+r4.left_day	rows	the day (US Eastern), or the source and its day	23	yes	Nov. 12, 2026	K4.left_day	-
+r4.right	rows	a passage of the member's own words, word for word	28	yes	"Rein in AI and Big Tech data centers."	K4.right_text	" | "
+r4.right_day	rows	the day (US Eastern), or the source and its day	23	yes	Nov. 4, 2026	K4.right_day	-
+r5.name	rows	the member	28	yes	Greg Landsman	K5.member	-
+r5.who	rows	party, state, chamber	23	yes	D-OH, House	K5.party; K5.state; K5.chamber	- |, 
+r5.left	rows	an act, never in quotation marks	28	yes	Cosponsor of the Chip Security Act (H.R. 3447),	K5.left_text	| of the | ( | ),
+r5.left_day	rows	the day of the act	23	yes	Dec. 16, 2025	K5.left_day	-
+r5.right	rows	a passage of the member's own words, word for word	28	yes	"Congress needs to rein in data centers and regulate AI now."	K5.right_text	" | "
+r5.right_day	rows	the day (US Eastern), or the source and its day	23	yes	Dec. 4, 2026	K5.right_day	-
+r6.name	rows	the member	28	yes	John R. Moolenaar	K6.member	-
+r6.who	rows	party, state, chamber	23	yes	R-MI, House	K6.party; K6.state; K6.chamber	- |, 
+r6.left	rows	an act, never in quotation marks	28	yes	Sponsor of the GAIN AI Act (H.R. 5885),	K6.left_text	| of the | ( | ),
+r6.left_day	rows	the day of the act	23	yes	Oct. 31, 2025	K6.left_day	-
+r6.right	rows	a passage of the member's own words, word for word	28	yes	"I support state and local governments instituting moratoriums on new data center construction until certain conditions are met to the community's satisfaction."	K6.right_text	" | "
+r6.right_day	rows	the day (US Eastern), or the source and its day	23	yes	Campaign site; no date on the page	K6.right_day	-
+r7.name	rows	the member	28	yes	Patrick Ryan	K7.member	-
+r7.who	rows	party, state, chamber	23	yes	D-NY, House	K7.party; K7.state; K7.chamber	- |, 
+r7.left	rows	an act, never in quotation marks	28	yes	Cosponsor of the Chip Security Act (H.R. 3447),	K7.left_text	| of the | ( | ),
+r7.left_day	rows	the day of the act	23	yes	Sept. 14, 2026	K7.left_day	-
+r7.right	rows	a passage of the member's own words, word for word	28	yes	"Thanks to Governor Hochul, New York has a temporary moratorium on new hyperscale data center development."	K7.right_text	" | "
+r7.right_day	rows	the day (US Eastern), or the source and its day	23	yes	Newsletter, Oct. 13, 2026; one State	K7.right_day	-
+r8.name	rows	the member	28	yes	André Carson	K8.member	-
+r8.who	rows	party, state, chamber	23	yes	D-IN, House	K8.party; K8.state; K8.chamber	- |, 
+r8.left	rows	an act, never in quotation marks	28	yes	Cosponsor of the Chip Security Act (H.R. 3447),	K8.left_text	| of the | ( | ),
+r8.left_day	rows	the day of the act	23	yes	Aug. 22, 2025	K8.left_day	-
+r8.right	rows	an act, never in quotation marks	28	yes	Cosponsor of the Artificial Intelligence Data Center Moratorium Act (H.R. 9442),	K8.right_text	| of the | ( | ),
+r8.right_day	rows	the day of the act	23	yes	June 24, 2026	K8.right_day	-
+r9.name	rows	the member	28	yes	Steve Cohen	K9.member	-
+r9.who	rows	party, state, chamber	23	yes	D-TN, House	K9.party; K9.state; K9.chamber	- |, 
+r9.left	rows	an act, never in quotation marks	28	yes	Cosponsor of the Chip Security Act (H.R. 3447),	K9.left_text	| of the | ( | ),
+r9.left_day	rows	the day of the act	23	yes	Sept. 8, 2025	K9.left_day	-
+r9.right	rows	an act, never in quotation marks	28	yes	Cosponsor of the Artificial Intelligence Data Center Moratorium Act (H.R. 9442),	K9.right_text	| of the | ( | ),
+r9.right_day	rows	the day of the act	23	yes	June 24, 2026	K9.right_day	-
+foot	feet	the source line	23	yes	Source: own posts on X, a newsletter, a campaign site; the bill record of Congress. Every row in full: entry HK3, record/pairs.tsv.	-	Source: own posts on X, a newsletter, a campaign site; the bill record of Congress. Every row in full: entry HK3, record/pairs.tsv.

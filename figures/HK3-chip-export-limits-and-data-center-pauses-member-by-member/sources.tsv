@@ -1,0 +1,15 @@
+source_id	what	public_address	day_as_the_source_gives_it	what_it_gives_here
+RP	the repository's public posts tables (own posts on X of serving members)	data/posts/posts_all.tsv; data/posts/window2/posts_all.tsv	Oct. 27 to Dec. 4, 2026	the text, day and address of the own posts of record/pairs.tsv
+HK1	the entry HK1 of the repository (the roster; the chip-export acts; the statements outside the posts; posts after the window)	figures/HK1-*/	as published	record/left_side_124.tsv, right_side.tsv, outside_statements.tsv; the acts; the post of Dec. 7, 2026; the newsletter and campaign-site words
+HK2	the entry HK2 of the repository (the classes of the posts naming data centers; its counts)	figures/HK2-posts-on-data-centers-the-59-beside-the-other-members/	as published	record/right_side.tsv (kinds b and d), the_15.tsv, hk2_rows.tsv
+DB1	the entry DB1 of the repository (the members on bills on data centers, by class)	figures/DB1-data-center-bills-by-party/	status files read Dec. 11, 2026	record/right_side.tsv (kind a); what H.R. 9442 and S. 5889 do about a pause
+X-2130120241036320868	post on X by @ElissaSlotkin (Elissa Slotkin)	https://x.com/ElissaSlotkin/status/2130120241036320868	Dec. 7, 2026	the passage of record/pairs.tsv, left side
+X-2128921471338594542	post on X by @HawleyMO (Josh Hawley)	https://x.com/HawleyMO/status/2128921471338594542	Dec. 4, 2026	the passage of record/pairs.tsv, left side
+X-2120540934287114356	post on X by @HawleyMO (Josh Hawley)	https://x.com/HawleyMO/status/2120540934287114356	Nov. 11, 2026	the passage of record/pairs.tsv, right side
+X-2119812871714734470	post on X by @SenWarren (Elizabeth Warren)	https://x.com/SenWarren/status/2119812871714734470	Nov. 9, 2026	the passage of record/pairs.tsv, left side
+X-2122817915812761773	post on X by @SenWarren (Elizabeth Warren)	https://x.com/SenWarren/status/2122817915812761773	Nov. 17, 2026	the passage of record/pairs.tsv, right side
+X-2120993073928753474	post on X by @RubenGallego (Ruben Gallego)	https://x.com/RubenGallego/status/2120993073928753474	Nov. 12, 2026	the passage of record/pairs.tsv, left side
+X-2118035133060284475	post on X by @RubenGallego (Ruben Gallego)	https://x.com/RubenGallego/status/2118035133060284475	Nov. 4, 2026	the passage of record/pairs.tsv, right side
+X-2128921820757954942	post on X by @RepGregLandsman (Greg Landsman)	https://x.com/RepGregLandsman/status/2128921820757954942	Dec. 4, 2026	the passage of record/pairs.tsv, right side
+W-M001194	the member's campaign site (johnmoolenaarforcongress.com), first person (John R. Moolenaar), in the words the entry HK1 holds	https://www.johnmoolenaarforcongress.com/issues-datacenters	Campaign site; no date on the page	the passage of record/pairs.tsv, right side
+W-R000579	the member's own newsletter on Substack (The Patriot Weekly; the page does not say whether it is official or campaign) (Patrick Ryan), in the words the entry HK1 holds	https://patryanuc.substack.com/p/the-patriot-weekly-october-13th-2026	Newsletter, Oct. 13, 2026; one State	the passage of record/pairs.tsv, right side
