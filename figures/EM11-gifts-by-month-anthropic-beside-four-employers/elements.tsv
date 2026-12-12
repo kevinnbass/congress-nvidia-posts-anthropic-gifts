@@ -1,0 +1,48 @@
+element_id	kind	size_px_on_1500	drawn	text	rests_on
+big	large number	96	yes	$7.4 million	total_anthropic_millions
+h1	headline	38	yes	People who list Anthropic as their employer gave $7.4 million to sitting members of Congress since January 2025, more than the employees of Google, Microsoft, Goldman Sachs and Amazon together ($5.3 million).	total_anthropic_millions; total_four_millions
+sub	sub-head	34	yes	93% of the Anthropic dollars are dated 2026.	share_2026_anthropic
+key.a	legend	26	yes	Anthropic's employees	typed
+key.b	legend	26	yes	employees of Google, Microsoft, Goldman Sachs and Amazon, together	typed
+y.0	axis value	26	yes	$0	typed
+y.500000	axis value	26	yes	$0.5M	typed
+y.1000000	axis value	26	yes	$1M	typed
+y.1500000	axis value	26	yes	$1.5M	typed
+y.2000000	axis value	26	yes	$2M	typed
+x.2025-01	month	24	yes	Jan	typed
+x.2025-02	month	24	yes	Feb	typed
+x.2025-03	month	24	yes	Mar	typed
+x.2025-04	month	24	yes	Apr	typed
+x.2025-05	month	24	yes	May	typed
+x.2025-06	month	24	yes	Jun	typed
+x.2025-07	month	24	yes	Jul	typed
+x.2025-08	month	24	yes	Aug	typed
+x.2025-09	month	24	yes	Sep	typed
+x.2025-10	month	24	yes	Oct	typed
+x.2025-11	month	24	yes	Nov	typed
+x.2025-12	month	24	yes	Dec	typed
+x.year.2025	year	30	yes	2025	typed
+x.2026-01	month	24	yes	Jan	typed
+x.2026-02	month	24	yes	Feb	typed
+x.2026-03	month	24	yes	Mar	typed
+x.2026-04	month	24	yes	Apr	typed
+x.2026-05	month	24	yes	May	typed
+x.2026-06	month	24	yes	Jun	typed
+x.2026-07	month	24	yes	Jul	typed
+x.2026-08	month	24	yes	Aug	typed
+x.2026-09	month	24	yes	Sep	typed
+x.2026-10	month	24	yes	Oct	typed
+x.2026-11	month	24	yes	Nov	typed
+x.year.2026	year	30	yes	2026	typed
+val.2026-05	bar value	30	yes	$666,753	anthropic_whole_2026_05
+val.2026-06	bar value	30	yes	$798,975	anthropic_whole_2026_06
+val.2026-07	bar value	30	yes	$961,500	anthropic_whole_2026_07
+val.2026-08	bar value	30	yes	$599,420	anthropic_whole_2026_08
+val.2026-09	bar value	34	yes	$2,302,610	anthropic_whole_2026_09
+val.2026-10	bar value	30	yes	$859,283	anthropic_whole_2026_10
+nov.part	bar note	24	yes	to Nov. 22	newest_day
+mark.octnov	bar note	24	yes	Oct. and Nov. 2026: later reports can add gifts	typed
+year.2025	year total	32	yes	2025: $0.5 million	year_2025_millions
+year.2026	year total	32	yes	2026, to Nov. 22: $6.9 million	newest_day; year_2026_millions
+foot1	foot	24	yes	Source: the study's second count, corrected (gift lines matched across FEC filings; conduit reports through Nov. 23, 2026): $7,404,930.40 for Anthropic since January 2025. The study's main count (filings on file Nov. 26, 2026): $7,147,847.98 to 212 members, all years.	total_anthropic_exact; main_total_exact; main_members
+foot2	foot	24	yes	github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts	typed

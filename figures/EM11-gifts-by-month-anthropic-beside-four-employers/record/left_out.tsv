@@ -1,0 +1,3 @@
+company	member_key	net_dollars	lines	read_from
+google	scott	-1999.90	15	the corrected lines (sha256 7e2442e133fe3483c5ef51aaa8442a9251fd060ab58664f5ad1b79e2daad2d6d; made as record/lines_recipe.tsv gives), the lines of this company and member dated 2025-01-01 or later, summed
+microsoft	cruz	-1282.50	21	the corrected lines (sha256 7e2442e133fe3483c5ef51aaa8442a9251fd060ab58664f5ad1b79e2daad2d6d; made as record/lines_recipe.tsv gives), the lines of this company and member dated 2025-01-01 or later, summed

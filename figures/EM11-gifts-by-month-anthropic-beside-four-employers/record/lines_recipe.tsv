@@ -1,0 +1,8 @@
+step	file	sha256	rows	what	read_from
+input	data/controls/employee_lines/part-01.tsv	5cb37dabf87fa87a4abc97e7650347c77ccb96681fb683c135084abb3c55dcde	40000	the second count's lines as published	the repository's file named in column file
+input	data/controls/employee_lines/part-02.tsv	1bb71b61193417688a6192df4f9f494a2b78c0209d073b0d29c0daae3c89fc59	40000	the second count's lines as published	the repository's file named in column file
+input	data/controls/employee_lines/part-03.tsv	08ec68d414fc74bfe10a00f1265366fd51ffda88be88d9354c7eed6702cb55ba	40000	the second count's lines as published	the repository's file named in column file
+input	data/controls/employee_lines/part-04.tsv	9f6378aea2a6e2314db4a1fa970e79dc157ea4e27ae83880723d2969651aed37	600	the second count's lines as published	the repository's file named in column file
+taken out	figures/SD6-same-day-employer-bars/record/lines_went.tsv	e8d38110e86eddad9a22e5d3fde7b2218b22a04f2a71ef77c16a7e964edc91fc	333	rows the study held twice: each found once among the published lines and taken out	the repository's file named in column file
+put in	figures/SD6-same-day-employer-bars/record/lines_came.tsv	81ccf2b866bc6a23f67cbc54067d89ff70ff8142d2b26f2a7abea33852e569ec	8	rows restored: each absent from the published lines and put in	the repository's file named in column file
+result	the corrected lines, sorted, with the header, joined by newlines	7e2442e133fe3483c5ef51aaa8442a9251fd060ab58664f5ad1b79e2daad2d6d	120275	the published rows less the taken-out rows plus the put-in rows	build/count.py, from the three steps above

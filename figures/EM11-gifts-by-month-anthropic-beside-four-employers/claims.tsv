@@ -1,0 +1,20 @@
+n	text	sentence	rests_on	test
+1	short	People who list Anthropic as their employer gave $7.4 million to sitting members of Congress since January 2025, more than the employees of Google, Microsoft, Goldman Sachs and Amazon together ($5.3 million).	total_anthropic_millions; total_four_millions	more_than_the_four
+2	short	93% of the Anthropic dollars are dated 2026.	share_2026_anthropic	almost_all_in_one_year
+3	short_b	$2,302,610 in one month.	anthropic_whole_2026_09	none
+4	short_b	People who list Anthropic as their employer gave that to sitting members of Congress in September 2026.	anthropic_whole_2026_09	none
+5	short_b	In all of 2025: $0.5 million.	year_2025_millions	under_half_a_million_2025
+6	short_b	Since January 2025: $7.4 million, and 93% of the Anthropic dollars are dated 2026.	total_anthropic_millions; share_2026_anthropic	almost_all_in_one_year
+7	long	I went to the federal campaign filings, month by month: the gifts of people who list Anthropic as their employer to sitting members of Congress, since January of last year.	newest_anthropic_date	none
+8	long	Last year was a trickle.	year_2025_millions	under_half_a_million_2025
+9	long	Just under half a million dollars, for all twelve months.	year_2025_millions	under_half_a_million_2025
+10	long	And from May through October, every month topped half a million dollars on its own.	anthropic_whole_2026_05; anthropic_whole_2026_10	may_to_october_over_half_a_million
+11	long	September alone: $2,302,610.	anthropic_whole_2026_09	none
+12	long	More than the employees of Google gave in the whole period.	anthropic_whole_2026_09	september_over_google_all
+13	long	93% of the Anthropic dollars are dated 2026.	share_2026_anthropic	almost_all_in_one_year
+14	long	The employees of Google, Microsoft, Goldman Sachs and Amazon together gave $5.3 million over the same months, about half of it last year and half this year.	total_four_millions	four_about_half_2026
+15	long	A steady stream.	total_four_millions	four_level_across_years
+16	long	People who list Anthropic as their employer gave $7.4 million.	total_anthropic_millions	none
+17	long	Almost all of it in one year.	share_2026_anthropic	almost_all_in_one_year
+18	long	The grey bars hold about level across both years.	total_four_millions	four_level_across_years
+19	long	The red bars sit near the floor, then shoot up.	anthropic_whole_2026_09	red_near_floor_then_up

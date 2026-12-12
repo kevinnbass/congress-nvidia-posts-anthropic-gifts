@@ -1,0 +1,48 @@
+element_id	kind	size_px_on_1500	frame	read_from
+big	large number	96	${total_anthropic_millions} million	typed in this folder; its slots in braces are filled from record/cells.tsv
+h1	headline	38	People who list Anthropic as their employer gave ${total_anthropic_millions} million to sitting members of Congress since January 2025, more than the employees of Google, Microsoft, Goldman Sachs and Amazon together (${total_four_millions} million).	typed in this folder; its slots in braces are filled from record/cells.tsv
+sub	sub-head	34	{share_2026_anthropic}% of the Anthropic dollars are dated 2026.	typed in this folder; its slots in braces are filled from record/cells.tsv
+key.a	legend	26	Anthropic's employees	typed in this folder; its slots in braces are filled from record/cells.tsv
+key.b	legend	26	employees of Google, Microsoft, Goldman Sachs and Amazon, together	typed in this folder; its slots in braces are filled from record/cells.tsv
+y.0	axis value	26	$0	typed in this folder; its slots in braces are filled from record/cells.tsv
+y.500000	axis value	26	$0.5M	typed in this folder; its slots in braces are filled from record/cells.tsv
+y.1000000	axis value	26	$1M	typed in this folder; its slots in braces are filled from record/cells.tsv
+y.1500000	axis value	26	$1.5M	typed in this folder; its slots in braces are filled from record/cells.tsv
+y.2000000	axis value	26	$2M	typed in this folder; its slots in braces are filled from record/cells.tsv
+x.2025-01	month	24	Jan	typed in this folder; its slots in braces are filled from record/cells.tsv
+x.2025-02	month	24	Feb	typed in this folder; its slots in braces are filled from record/cells.tsv
+x.2025-03	month	24	Mar	typed in this folder; its slots in braces are filled from record/cells.tsv
+x.2025-04	month	24	Apr	typed in this folder; its slots in braces are filled from record/cells.tsv
+x.2025-05	month	24	May	typed in this folder; its slots in braces are filled from record/cells.tsv
+x.2025-06	month	24	Jun	typed in this folder; its slots in braces are filled from record/cells.tsv
+x.2025-07	month	24	Jul	typed in this folder; its slots in braces are filled from record/cells.tsv
+x.2025-08	month	24	Aug	typed in this folder; its slots in braces are filled from record/cells.tsv
+x.2025-09	month	24	Sep	typed in this folder; its slots in braces are filled from record/cells.tsv
+x.2025-10	month	24	Oct	typed in this folder; its slots in braces are filled from record/cells.tsv
+x.2025-11	month	24	Nov	typed in this folder; its slots in braces are filled from record/cells.tsv
+x.2025-12	month	24	Dec	typed in this folder; its slots in braces are filled from record/cells.tsv
+x.year.2025	year	30	2025	typed in this folder; its slots in braces are filled from record/cells.tsv
+x.2026-01	month	24	Jan	typed in this folder; its slots in braces are filled from record/cells.tsv
+x.2026-02	month	24	Feb	typed in this folder; its slots in braces are filled from record/cells.tsv
+x.2026-03	month	24	Mar	typed in this folder; its slots in braces are filled from record/cells.tsv
+x.2026-04	month	24	Apr	typed in this folder; its slots in braces are filled from record/cells.tsv
+x.2026-05	month	24	May	typed in this folder; its slots in braces are filled from record/cells.tsv
+x.2026-06	month	24	Jun	typed in this folder; its slots in braces are filled from record/cells.tsv
+x.2026-07	month	24	Jul	typed in this folder; its slots in braces are filled from record/cells.tsv
+x.2026-08	month	24	Aug	typed in this folder; its slots in braces are filled from record/cells.tsv
+x.2026-09	month	24	Sep	typed in this folder; its slots in braces are filled from record/cells.tsv
+x.2026-10	month	24	Oct	typed in this folder; its slots in braces are filled from record/cells.tsv
+x.2026-11	month	24	Nov	typed in this folder; its slots in braces are filled from record/cells.tsv
+x.year.2026	year	30	2026	typed in this folder; its slots in braces are filled from record/cells.tsv
+val.2026-05	bar value	30	${anthropic_whole_2026_05}	typed in this folder; its slots in braces are filled from record/cells.tsv
+val.2026-06	bar value	30	${anthropic_whole_2026_06}	typed in this folder; its slots in braces are filled from record/cells.tsv
+val.2026-07	bar value	30	${anthropic_whole_2026_07}	typed in this folder; its slots in braces are filled from record/cells.tsv
+val.2026-08	bar value	30	${anthropic_whole_2026_08}	typed in this folder; its slots in braces are filled from record/cells.tsv
+val.2026-09	bar value	34	${anthropic_whole_2026_09}	typed in this folder; its slots in braces are filled from record/cells.tsv
+val.2026-10	bar value	30	${anthropic_whole_2026_10}	typed in this folder; its slots in braces are filled from record/cells.tsv
+nov.part	bar note	24	to Nov. {newest_day}	typed in this folder; its slots in braces are filled from record/cells.tsv
+mark.octnov	bar note	24	Oct. and Nov. 2026: later reports can add gifts	typed in this folder; its slots in braces are filled from record/cells.tsv
+year.2025	year total	32	2025: ${year_2025_millions} million	typed in this folder; its slots in braces are filled from record/cells.tsv
+year.2026	year total	32	2026, to Nov. {newest_day}: ${year_2026_millions} million	typed in this folder; its slots in braces are filled from record/cells.tsv
+foot1	foot	24	Source: the study's second count, corrected (gift lines matched across FEC filings; conduit reports through Nov. 23, 2026): ${total_anthropic_exact} for Anthropic since January 2025. The study's main count (filings on file Nov. 26, 2026): ${main_total_exact} to {main_members} members, all years.	typed in this folder; its slots in braces are filled from record/cells.tsv
+foot2	foot	24	github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts	typed in this folder; its slots in braces are filled from record/cells.tsv
