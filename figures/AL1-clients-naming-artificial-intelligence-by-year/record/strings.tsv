@@ -1,0 +1,26 @@
+element_id	kind	size_px_on_1500	frame	read_from
+big	large number	150	{clients_2025} clients	typed in this folder; its slots in braces are filled from record/cells.tsv
+h1	headline	50	filed federal lobbying reports that name artificial intelligence or AI in 2025. In 2019: {clients_2019}. In 2016: {clients_2016}.	typed in this folder; its slots in braces are filled from record/cells.tsv
+rule	rule	30	Clients a year. Counted: the issue text names artificial intelligence or AI.	typed in this folder
+mark	date mark	36	First quarter of {anthropic_year}: a client named Anthropic first files	typed in this folder; its slots in braces are filled from record/cells.tsv
+val.2016	bar value	44	{clients_2016}	typed in this folder; its slots in braces are filled from record/cells.tsv
+val.2017	bar value	44	{clients_2017}	typed in this folder; its slots in braces are filled from record/cells.tsv
+val.2018	bar value	44	{clients_2018}	typed in this folder; its slots in braces are filled from record/cells.tsv
+val.2019	bar value	44	{clients_2019}	typed in this folder; its slots in braces are filled from record/cells.tsv
+val.2020	bar value	44	{clients_2020}	typed in this folder; its slots in braces are filled from record/cells.tsv
+val.2021	bar value	44	{clients_2021}	typed in this folder; its slots in braces are filled from record/cells.tsv
+val.2022	bar value	44	{clients_2022}	typed in this folder; its slots in braces are filled from record/cells.tsv
+val.2023	bar value	44	{clients_2023}	typed in this folder; its slots in braces are filled from record/cells.tsv
+val.2024	bar value	44	{clients_2024}	typed in this folder; its slots in braces are filled from record/cells.tsv
+val.2025	bar value	44	{clients_2025}	typed in this folder; its slots in braces are filled from record/cells.tsv
+x.2016	year	36	2016	typed in this folder
+x.2017	year	36	2017	typed in this folder
+x.2018	year	36	2018	typed in this folder
+x.2019	year	36	2019	typed in this folder
+x.2020	year	36	2020	typed in this folder
+x.2021	year	36	2021	typed in this folder
+x.2022	year	36	2022	typed in this folder
+x.2023	year	36	2023	typed in this folder
+x.2024	year	36	2024	typed in this folder
+x.2025	year	36	2025	typed in this folder
+foot	source	23	Source: federal lobbying reports (LD-2) as the register stood in {copy_month} {copy_year}, latest version of each. A client is a name as filed.	typed in this folder; its slots in braces are filled from record/cells.tsv

@@ -1,0 +1,33 @@
+year	quarter	filing_uuid	client_as_filed	words_around_the_match	the_letters_read_as	counted	read_from
+2019	1	13f92882-f4e7-45b5-9f9f-40ef9d87a993	GOOGLE CLIENT SERVICES LLC	computing Quantum computing AI principles	artificial intelligence	yes	S3
+2019	2	65fbb30e-d962-4675-b879-4ce1e3329d85	GOOGLE CLIENT SERVICES LLC	computing Quantum computing AI principles	artificial intelligence	yes	S3
+2019	2	e299954a-a06f-4380-b562-6fc0d84dde8a	AMERICAN ASSOCIATION OF COLLEGES OF PHARMACY	led by the AI/AN Health Partners group to	no: American Indian/Alaska Native	no	S3
+2019	3	42881a03-713b-4652-aafb-b556c9b55300	GOOGLE CLIENT SERVICES LLC	computing Quantum computing AI principles	artificial intelligence	yes	S3
+2019	4	bff68596-4897-4059-8c4a-0d6f2c2f32c3	GOOGLE CLIENT SERVICES LLC	computing Quantum computing AI principles	artificial intelligence	yes	S3
+2019	4	f93c75b7-a80f-40a9-bf54-05f0eafd3f83	AMERICAN ASSOCIATION OF COLLEGES OF PHARMACY	Indian/Alaska Natives (AI/AN) Partners coalition urging the	no: American Indian/Alaska Native	no	S3
+2020	2	38545b02-ce0e-424b-bea1-a2419ebd7e6a	AMERICAN ASSOCIATION OF COLLEGES OF PHARMACY	Udall) led by AI/AN Partners to ask for	no: American Indian/Alaska Native	no	S3
+2020	2	a07ef64f-7308-4c74-b809-ceb1b092cc1f	AMERICAN ACADEMY OF PEDIATRICS	pandemic response for AI/AN communities, Funding for Child	no: American Indian/Alaska Native	no	S3
+2020	3	75a61a8c-0b35-48f0-a5f4-59286c19d4d6	AMERICAN ACADEMY OF PEDIATRICS	pandemic response for AI/AN communities Child care supplemental	no: American Indian/Alaska Native	no	S3
+2020	4	18379b37-e96e-4ed8-a151-2de931d3a522	AMERICAN ACADEMY OF PEDIATRICS	pandemic response for AI/AN communities Child care supplemental	no: American Indian/Alaska Native	no	S3
+2021	1	28a7a5f8-b42d-4417-8994-53d26793849f	AMERICAN ASSOCIATION OF COLLEGES OF PHARMACY	signed onto a AI/AN partners letter to the	no: American Indian/Alaska Native	no	S3
+2021	2	3a8da899-c630-4b0d-8447-615955ae75c1	AMERICAN ACADEMY OF PEDIATRICS	pandemic response for AI/AN communities Maternal, Infant, and	no: American Indian/Alaska Native	no	S3
+2021	2	c1ee79d7-a4ad-49a4-ae94-2d357062048c	HARVARD UNIVERSITY--PRESIDENT AND FELLOWS OF HARVARD COLLEGE	for science, including artificial intelligence.	the words	yes	S3
+2021	3	0d88872e-92fa-4817-8a0b-62b5e7f302ac	THE INSTITUTE OF ELECTRICAL AND ELECTRONICS ENGINEERS	Radio Access Networks AI issues in general, House Caucus	artificial intelligence	yes	S3
+2021	3	50d313da-6e25-4bd8-aab5-9d866dae1fb9	AMERICAN ACADEMY OF PEDIATRICS	pandemic response for AI/AN communities Maternal, Infant, and	no: American Indian/Alaska Native	no	S3
+2021	3	6dca8d2a-a212-4fe0-a629-ccf5d3398d1e	HARVARD UNIVERSITY--PRESIDENT AND FELLOWS OF HARVARD COLLEGE	for science, including artificial intelligence.	the words	yes	S3
+2021	4	7a903c06-3e73-4e42-b1f8-74afe67cf913	HARVARD UNIVERSITY--PRESIDENT AND FELLOWS OF HARVARD COLLEGE	for science, including artificial intelligence and quantum science.	the words	yes	S3
+2021	4	8dceb9c6-303d-4fcc-94d3-a0b7e5c3ba59	AMERICAN ASSOCIATION OF COLLEGES OF PHARMACY	leadership led by AI/AN Health Partners. Thank you	no: American Indian/Alaska Native	no	S3
+2023	1	d08bbcf4-f281-4991-b05b-473a1d9f9f2e	RECORDING ACADEMY	the development of A.I. systems	artificial intelligence	yes	S3
+2023	1	ea4632c0-5e4e-4f1e-8d01-9b845c573ad1	INTUIT, INC. AND AFFILIATES (F.K.A. INTUIT, INC.)	A.I. and innovation to benefit consumers and small	artificial intelligence	yes	S3
+2023	2	1f9a96d9-e542-406a-99d6-3242ab6a4c1a	RECORDING ACADEMY	the development of A.I. systems	artificial intelligence	yes	S3
+2023	2	8688f655-4c12-419b-a904-f42b271111e9	INTUIT, INC. AND AFFILIATES (F.K.A. INTUIT, INC.)	A.I. and innovation to benefit consumers and small	artificial intelligence	yes	S3
+2023	3	432d1295-6a61-4972-bf58-8695c69ccbfe	INTUIT, INC. AND AFFILIATES (F.K.A. INTUIT, INC.)	A.I. and innovation to benefit consumers and small	artificial intelligence	yes	S3
+2023	3	4e9edf51-e7e1-4009-8aa8-2971cc33026d	RECORDING ACADEMY	the development of A.I. systems	artificial intelligence	yes	S3
+2023	4	1eebc735-2144-4e2a-9d05-9a0166fc3cc1	RECORDING ACADEMY	the development of A.I. systems	artificial intelligence	yes	S3
+2024	2	2c3a9504-f015-43f4-8de9-9fc2dddfedab	RECORDING ACADEMY	the development of A.I. systems	artificial intelligence	yes	S3
+2024	2	31d47c2f-22d4-4c4d-8766-80dc36a4a57a	FDD ACTION	(issues related to A.I.-Enabled Software Capabilities; Adversarial Capital	artificial intelligence	yes	S3
+2024	2	50a301a4-11ce-45da-9da9-bec306a13d52	BIGBEAR.AI	for regulation of A.I.	artificial intelligence	yes	S3
+2024	3	fae0a867-80c1-4bf4-9a5b-2ce242123c9f	ASSOCIATION OF AMERICAN RAILROADS	AI Traffic Act - bill in its entirety.	not settled: the title of an AI Traffic Act alone	no	S3
+2024	4	138aea37-1ed6-4234-8125-6aa9e05f3ca9	FDD ACTION	(issues related to A.I.-Enabled Software Capabilities; Adversarial Capital	artificial intelligence	yes	S3
+2024	4	31c0af9f-3f90-44b7-baf9-48ea68728110	ASSOCIATION OF AMERICAN RAILROADS	AI Traffic Act - bill in its entirety.	not settled: the title of an AI Traffic Act alone	no	S3
+2025	1	5b34d0c8-fea7-4f9d-b8fe-103f072ff7ca	RECORDING ACADEMY	the development of A.I. systems	artificial intelligence	yes	S3

@@ -1,0 +1,11 @@
+year	clients	reports	clients_by_the_two_words	reports_by_the_two_words	clients_on_any_report_of_the_public_tables	read_from
+2016	7	13	7	13	no table	record/reports.tsv, counted yes (S3)
+2017	34	86	31	80	no table	record/reports.tsv, counted yes (S3)
+2018	78	263	70	231	no table	record/reports.tsv, counted yes (S3)
+2019	126	448	105	375	127	record/reports.tsv, counted yes (S3)
+2020	175	615	151	527	181	record/reports.tsv, counted yes (S3)
+2021	171	638	143	534	172	record/reports.tsv, counted yes (S3)
+2022	197	772	159	625	204	record/reports.tsv, counted yes (S3)
+2023	556	1740	463	1420	559	record/reports.tsv, counted yes (S3)
+2024	807	3298	640	2660	817	record/reports.tsv, counted yes (S3)
+2025	994	3995	691	2872	1014	record/reports.tsv, counted yes (S3)

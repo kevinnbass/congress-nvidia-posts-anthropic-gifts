@@ -1,0 +1,26 @@
+element_id	kind	size_px_on_1500	text	rests_on
+big	large number	150	994 clients	clients_2025
+h1	headline	50	filed federal lobbying reports that name artificial intelligence or AI in 2025. In 2019: 126. In 2016: 7.	clients_2019; clients_2016
+rule	rule	30	Clients a year. Counted: the issue text names artificial intelligence or AI.	typed
+mark	date mark	36	First quarter of 2023: a client named Anthropic first files	anthropic_year
+val.2016	bar value	44	7	clients_2016
+val.2017	bar value	44	34	clients_2017
+val.2018	bar value	44	78	clients_2018
+val.2019	bar value	44	126	clients_2019
+val.2020	bar value	44	175	clients_2020
+val.2021	bar value	44	171	clients_2021
+val.2022	bar value	44	197	clients_2022
+val.2023	bar value	44	556	clients_2023
+val.2024	bar value	44	807	clients_2024
+val.2025	bar value	44	994	clients_2025
+x.2016	year	36	2016	typed
+x.2017	year	36	2017	typed
+x.2018	year	36	2018	typed
+x.2019	year	36	2019	typed
+x.2020	year	36	2020	typed
+x.2021	year	36	2021	typed
+x.2022	year	36	2022	typed
+x.2023	year	36	2023	typed
+x.2024	year	36	2024	typed
+x.2025	year	36	2025	typed
+foot	source	23	Source: federal lobbying reports (LD-2) as the register stood in April 2026, latest version of each. A client is a name as filed.	copy_month; copy_year

@@ -1,0 +1,59 @@
+id	value	what	read_from
+clients_2016	7	clients counted in 2016	record/bars.tsv, 2016, clients
+clients_2017	34	clients counted in 2017	record/bars.tsv, 2017, clients
+clients_2018	78	clients counted in 2018	record/bars.tsv, 2018, clients
+clients_2019	126	clients counted in 2019	record/bars.tsv, 2019, clients
+clients_2020	175	clients counted in 2020	record/bars.tsv, 2020, clients
+clients_2021	171	clients counted in 2021	record/bars.tsv, 2021, clients
+clients_2022	197	clients counted in 2022	record/bars.tsv, 2022, clients
+clients_2023	556	clients counted in 2023	record/bars.tsv, 2023, clients
+clients_2024	807	clients counted in 2024	record/bars.tsv, 2024, clients
+clients_2025	994	clients counted in 2025	record/bars.tsv, 2025, clients
+words_2016	7	clients of 2016 by the two words alone	record/bars.tsv, 2016, clients_by_the_two_words
+words_2017	31	clients of 2017 by the two words alone	record/bars.tsv, 2017, clients_by_the_two_words
+words_2018	70	clients of 2018 by the two words alone	record/bars.tsv, 2018, clients_by_the_two_words
+words_2019	105	clients of 2019 by the two words alone	record/bars.tsv, 2019, clients_by_the_two_words
+words_2020	151	clients of 2020 by the two words alone	record/bars.tsv, 2020, clients_by_the_two_words
+words_2021	143	clients of 2021 by the two words alone	record/bars.tsv, 2021, clients_by_the_two_words
+words_2022	159	clients of 2022 by the two words alone	record/bars.tsv, 2022, clients_by_the_two_words
+words_2023	463	clients of 2023 by the two words alone	record/bars.tsv, 2023, clients_by_the_two_words
+words_2024	640	clients of 2024 by the two words alone	record/bars.tsv, 2024, clients_by_the_two_words
+words_2025	691	clients of 2025 by the two words alone	record/bars.tsv, 2025, clients_by_the_two_words
+anthropic_year	2023	the year of the first report of a client named Anthropic	record/first_anthropic.tsv; record/reports.tsv
+anthropic_quarter	1	its quarter	record/first_anthropic.tsv; record/reports.tsv
+anthropic_day	April 20, 2023	the day it was posted	record/first_anthropic.tsv
+anthropic_registration_day	March 2, 2023	the day the first registration naming a client named Anthropic was posted	record/first_anthropic.tsv
+copy_first_day	April 9, 2026	the first day the copy of the register was taken	record/copy.tsv
+copy_last_day	April 13, 2026	the last day the copy of the register was taken	record/copy.tsv
+copy_newest_day	April 10, 2026	the day its newest filing was posted	record/copy.tsv
+copy_month	April	the month the copy was taken	record/copy.tsv
+copy_year	2026	the year the copy was taken	record/copy.tsv
+times_2019_to_2025	7.89	clients of 2025 divided by clients of 2019	record/bars.tsv
+tables_reports	11,640	reports of 2019 to 2025 in the two public tables	record/reports.tsv, in_the_public_tables S1 or S2
+tables_counted	11,486	of them, counted by the rule	record/reports.tsv
+tables_left	154	of them, left by the rule	record/reports.tsv
+tables_lack_counted	20	reports counted that the public tables lack	record/reports.tsv
+tables_lack_all	32	reports of 2019 to 2025 with the words or the letters that the public tables lack	record/reports.tsv
+read_aian	21	reports whose letters read: no: American Indian/Alaska Native	record/reports.tsv, the_letters_read_as
+read_amnesty	1	reports whose letters read: no: Amnesty International	record/reports.tsv, the_letters_read_as
+read_water	1	reports whose letters read: no: a water allocation	record/reports.tsv, the_letters_read_as
+read_traffic_act	2	reports whose letters read: not settled: the title of an AI Traffic Act alone	record/reports.tsv, the_letters_read_as
+clients_2024_with_the_traffic_act	808	clients of 2024 if the two reports that cite only an AI Traffic Act were counted	record/reports.tsv
+clients_2018_without_the_letters_of_the_american_medical_association	77	clients of 2018 without the reports of the American Medical Association that hold the letters alone	record/reports.tsv
+letters_alone_2016_2018	51	reports of 2016 to 2018 with the letters alone	record/letters_only_2016_2018.tsv
+letters_alone_2016_2018_counted	38	of them, counted	record/letters_only_2016_2018.tsv
+letters_alone_2016_2018_not	13	of them, not counted	record/letters_only_2016_2018.tsv
+any_version_2016	7	clients of 2016 on any version of a report	record/any_version.tsv
+any_version_2017	34	clients of 2017 on any version of a report	record/any_version.tsv
+any_version_2018	78	clients of 2018 on any version of a report	record/any_version.tsv
+any_version_2019	126	clients of 2019 on any version of a report	record/any_version.tsv
+any_version_2020	175	clients of 2020 on any version of a report	record/any_version.tsv
+any_version_2021	171	clients of 2021 on any version of a report	record/any_version.tsv
+any_version_2022	197	clients of 2022 on any version of a report	record/any_version.tsv
+any_version_2023	557	clients of 2023 on any version of a report	record/any_version.tsv
+any_version_2024	807	clients of 2024 on any version of a report	record/any_version.tsv
+any_version_2025	994	clients of 2025 on any version of a report	record/any_version.tsv
+all_clients_2019	13,304	clients on every report with activity, 2019, same fold	record/all_clients.tsv
+share_2019	0.95	the counted clients of 2019 in every 100 of them	record/bars.tsv; record/all_clients.tsv
+all_clients_2025	18,659	clients on every report with activity, 2025, same fold	record/all_clients.tsv
+share_2025	5.33	the counted clients of 2025 in every 100 of them	record/bars.tsv; record/all_clients.tsv

@@ -1,0 +1,11 @@
+year	clients_on_any_version	versions_counted	clients_only_on_an_earlier_version	read_from
+2016	7	13	none	S3
+2017	34	91	none	S3
+2018	78	282	none	S3
+2019	126	474	none	S3
+2020	175	655	none	S3
+2021	171	666	none	S3
+2022	197	826	none	S3
+2023	557	1814	WALMART	S3
+2024	807	3435	none	S3
+2025	994	4158	none	S3

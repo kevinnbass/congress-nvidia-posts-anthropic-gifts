@@ -1,0 +1,7 @@
+n	sentence	rests_on
+1	994 clients filed federal lobbying reports that name artificial intelligence or AI in 2025. In 2019: 126. In 2016: 7.	clients_2025; clients_2019; clients_2016
+2	In 2022, 197 clients had federal lobbying reports naming artificial intelligence or AI.	clients_2022
+3	In 2023, the year a client named Anthropic first files, 556.	clients_2023; anthropic_year
+4	In 2025, 994.	clients_2025
+5	A client named Anthropic first files in the first quarter of 2023.	anthropic_year; anthropic_quarter
+6	By the two words "artificial intelligence" alone: 105 clients in 2019 and 691 in 2025.	words_2019; words_2025

@@ -1,0 +1,8 @@
+year	table_reports	table_clients_by_the_tables_names	table_reports_counted_by_the_rule	table_reports_the_rule_leaves	reports_counted_that_the_tables_lack	reports_with_the_letters_that_the_tables_lack_not_counted	table_reports_whose_name_differs_in_the_copy	read_from
+2019	452	127	444	8	4	2	0	S1; S2; S3
+2020	625	181	615	10	0	4	0	S1; S2; S3
+2021	636	172	634	2	4	4	0	S1; S2; S3
+2022	792	204	772	20	0	0	0	S1; S2; S3
+2023	1747	559	1733	14	7	0	0	S1; S2; S3
+2024	3313	817	3294	19	4	2	4	S1; S2; S3
+2025	4075	1014	3994	81	1	0	8	S1; S2; S3

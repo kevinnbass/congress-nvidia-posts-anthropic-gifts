@@ -1,0 +1,5 @@
+day_posted	year	quarter	filing_type	kind	filing_uuid	client_as_filed	registrant	read_from
+2023-03-02	2023	1	RR	registration	824de74a-8545-4798-83dc-ff84b4621082	ANTHROPIC, PBC	AQUIA GROUP, LLC	S3
+2023-03-06	2023	1	RR	registration	f90cf8c2-deb6-4c57-b9e6-15ea79c961fb	AQUIA GROUP ON BEHALF OF ANTHROPIC, PBC	TOWER 19	S3
+2023-04-20	2023	1	Q1	quarterly report	d336367a-b4c0-4ef7-98a4-71f4cd844d76	ANTHROPIC, PBC	AQUIA GROUP, LLC	S3
+2023-04-21	2023	1	Q1	quarterly report	5db34ca2-7ffb-415d-8052-f58363d4dc50	AQUIA GROUP ON BEHALF OF ANTHROPIC, PBC	TOWER 19	S3
