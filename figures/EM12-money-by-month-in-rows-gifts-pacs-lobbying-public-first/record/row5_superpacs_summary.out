@@ -1,0 +1,48 @@
+INTO SUPER PACS (FEC type O), from individuals who list the employer, January 2025 to November 2026
+sources: the FEC API 513 lines; the committees' late reports on disk 57 lines in type O committees; held by both and counted once: 3; API lines from a late report that the disk scan did not find: 0
+anthropic      5,389,750.00 in 23 lines, 14 names, 9 committees | lines of 100,000 or more: 12, 5,199,900.00 | from the late reports: 64,300.00
+      the largest: 2026-05-04 1,000,000 AMODEI, DARIO to PUBLIC FIRST; 2026-06-08 999,900 LOFGREN, PETER to PUBLIC FIRST; 2026-09-30 750,000 BELL, MATT to PROJECT 218; 2026-05-05 500,000 DANIEL, ZIEGLER Z to DREAM NYC; 2026-06-11 500,000 KRAVEC, SHAUNA to PUBLIC FIRST; 2026-06-08 400,000 LEIKE, JAN to PUBLIC FIRST; 2026-06-10 250,000 JOSEPH, NICHOLAS to PUBLIC FIRST
+      without its largest line: 4,389,750.00; without its three largest: 2,639,850.00
+google         1,298,951.83 in 294 lines, 96 names, 35 committees | lines of 100,000 or more: 4, 1,050,000.00 | from the late reports: 420,928.00
+      the largest: 2026-10-16 400,000 Brin, Sergey to MAHA ACTION PAC; 2025-12-02 250,000 BILLS, STEVEN to SMP; 2026-06-10 250,000 WOOLVERTON, KATE to PUBLIC FIRST; 2026-09-17 150,000 DEAN, JEFF to EVERYDAY PEOPLE; 2026-04-03 50,000 CHATHAM, ANDREW to FAMILIES FOR AN AFFORDABLE SAN; 2026-08-25 50,000 CHATHAM, ANDREW to GROWUSA; 2025-12-12 20,000 UPSON, LINUS to FORWARD MAJORITY ACTION
+      without its largest line: 898,951.83; without its three largest: 398,951.83
+microsoft      137,030.25 in 94 lines, 34 names, 12 committees | lines of 100,000 or more: 0, 0.00 | from the late reports: 2,835.25
+      the largest: 2026-03-18 50,000 SMITH, BRAD to SMP; 2026-05-27 30,000 WERNER, KATHYRN to PLANNED PARENTHOOD ALLIANCE PA; 2026-05-27 30,000 WERNER, KATHYRN to PLANNED PARENTHOOD ALLIANCE PA; 2026-06-26 7,500 SMITH, BRAD to DEMOCRATS WORK FOR AMERICA, IN; 2025-01-07 5,000 O'NEAL, SARAH to SMP; 2025-02-07 5,000 O'NEAL, SARAH to SMP; 2026-10-07 1,035 Ayub, Salma to UNITY & JUSTICE FUND
+      without its largest line: 87,030.25; without its three largest: 27,030.25
+goldman_sachs  35,134.00 in 5 lines, 5 names, 5 committees | lines of 100,000 or more: 0, 0.00 | from the late reports: 0.00
+      the largest: 2025-01-17 20,000 GOLD, AMIR to UNITED DEMOCRACY PROJECT ('UDP; 2025-02-24 10,000 GLOVER, LITTLETON to AMERICA'S NEXT CHAPTER; 2025-10-20 5,000 KAPLAN, ROBERT S. to WITH HONOR FUND III, INC.; 2025-05-23 100 BABIC, MARY JEAN to NATIONAL GROUND GAME PAC; 2025-01-31 34 RICHARDS, JOHNNY to THE UNBOUND MAJORITY
+      without its largest line: 15,134.00; without its three largest: 134.00
+amazon         119,378.66 in 151 lines, 67 names, 25 committees | lines of 100,000 or more: 0, 0.00 | from the late reports: 57,834.60
+      the largest: 2026-06-02 50,000 KESSEL, STEVEN to MIND THE GAP, INC; 2026-10-05 50,000 Zapolsky, David to Project 218; 2026-07-23 1,500 MEHTA, DHARMA to FOR OUR VALUES PAC; 2025-07-13 1,000 CHRISTIAN, JUSTIN to NATIONAL GROUND GAME PAC; 2026-05-25 1,000 ENYEDI, ROBERT to SMP; 2026-10-04 1,000 Hasan, Adeel to UNITY & JUSTICE FUND; 2026-10-09 1,000 Ausman, James to Everyday People
+      without its largest line: 69,378.66; without its three largest: 17,878.66
+THE FOUR TOGETHER: 1,590,494.74; Anthropic over the four together: 3.4 times; Anthropic without its three largest lines over the four together: 1.7 times
+month         anthropic         google      microsoft  goldman_sachs         amazon  the four together
+2025-01               0            311          5,035         20,034              0             25,380
+2025-02               0          1,919          5,710         10,000            443             18,072
+2025-03               0            854            235              0          1,405              2,493
+2025-04               0            586            735              0             30              1,351
+2025-05               0            631            185            100            800              1,716
+2025-06               0          8,829            485              0            134              9,447
+2025-07               0            889            510              0          1,185              2,584
+2025-08               0            669            110              0            630              1,409
+2025-09               0          1,189            285              0            372              1,846
+2025-10               0         15,274            110          5,000            310             20,694
+2025-11               0          4,429          1,135              0            239              5,803
+2025-12          50,000        270,908            385              0            462            271,755
+2026-01          40,000            295            400              0             50                745
+2026-02         400,000         26,615             75              0              0             26,690
+2026-03           5,000            525         50,100              0             60             50,685
+2026-04               0         51,005             50              0            142             51,197
+2026-05       1,500,000          2,738         60,025              0          1,704             64,467
+2026-06       2,304,900        252,710          7,500              0         50,494            310,704
+2026-07             500            885             25              0          2,276              3,186
+2026-08          25,000         80,885            125              0            552             81,562
+2026-09       1,000,050        155,891            975              0            258            157,124
+2026-10          30,000        410,618          2,810              0         57,056            470,484
+2026-11          34,300         10,300             25              0            779             11,104
+2025             50,000        306,486         14,920         35,134          6,010            362,550
+2026          5,339,750        992,466        122,110              0        113,369          1,227,945
+months in which the Anthropic sum is above the four together: 2026-01, 2026-02, 2026-05, 2026-06, 2026-09, 2026-11
+first dated Anthropic line: 2025-12-12; newest dated line by employer: anthropic 2026-11-12; google 2026-11-15; microsoft 2026-11-05; goldman_sachs 2025-10-20; amazon 2026-11-20
+Anthropic, by committee: PUBLIC FIRST 3,154,900; PROJECT 218 925,000; DREAM NYC 790,000; SLF PAC 250,000; DEFENDING OUR VALUES PAC 105,000; JOBS AND DEMOCRACY PAC 100,000; SECURITY IS STRENGTH PAC 34,300; FAMILIES FOR AN AFFORDABLE SAN FRANC 30,000; EVERYDAY PEOPLE 550
+THE WIDER TEST (hybrid PACs other than ActBlue and WinRed, lines of 5,000 or more, the FEC API only, so through the pre-election reports): anthropic +170,000 = 5,559,750; google +570,000 = 1,868,952; microsoft +375,796 = 512,826; goldman_sachs +0 = 35,134; amazon +0 = 119,379 | the four together 2,536,291; Anthropic over them: 2.2 times

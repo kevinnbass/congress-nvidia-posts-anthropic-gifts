@@ -1,0 +1,191 @@
+element_id	kind	font_px_on_3000	text	value	rests_on	x_on_3000	y_on_3000	w_on_3000	h_on_3000
+h1	headline	60	Since January 2025, people who list Anthropic as their employer gave $7.4 million to sitting members of Congress and put $5.4 million into super PACs. Anthropic's own lobbying reports rose from $360,000 in the first quarter of 2025 to $2.1 million in the third quarter of 2026.		record/EM11/totals.tsv (anthropic, drawn); record/row5_superpacs_by_month.tsv (column anthropic, summed); record/panel3_five_by_quarter.tsv (rows 2025 Q1 and 2026 Q3, column anthropic)				
+r1.big	large number	108	$7.4 million		record/EM11/totals.tsv: employer anthropic, basis drawn, net_dollars, in millions to one decimal				
+r1.title	row title	44	People who list Anthropic as their employer gave $7.4 million to sitting members of Congress since January 2025, more than the employees of Google, Microsoft, Goldman Sachs and Amazon together ($5.3 million).		the headline of the entry EM11, word for word; record/EM11/totals.tsv: anthropic and the_four_together, basis drawn				
+r1.key.a	legend	42	Anthropic's employees		the legend of the entry EM11				
+r1.key.b	legend	42	employees of Google, Microsoft, Goldman Sachs and Amazon, together		the legend of the entry EM11				
+r1.y.0	axis value	40	$0		typed				
+r1.y.1000000	axis value	40	$1M		typed				
+r1.y.2000000	axis value	40	$2M		typed				
+r1.val.2026-09	bar value	44	$2,302,610		record/EM11/months.tsv: anthropic, 2026-09, basis drawn, to the dollar				
+r1.mark	note	40	Oct. and Nov. 2026: later reports can add gifts		the note of the entry EM11				
+r2.big	large number	108	$5.4 million		record/row5_superpacs_by_month.tsv: column anthropic, summed				
+r2.key.a	row title	44	People who list Anthropic as their employer put $5.4 million into super PACs since January 2025		record/row5_superpacs_by_month.tsv: column anthropic, summed				
+r2.key.b	row title	44	people who list Google, Microsoft, Goldman Sachs or Amazon, together: $1.6 million		record/row5_superpacs_by_month.tsv: column the_four_together, summed				
+r2.y.0	axis value	40	$0		typed				
+r2.y.1000000	axis value	40	$1M		typed				
+r2.y.2000000	axis value	40	$2M		typed				
+r2.val.2026-06	bar value	44	$2,304,900		record/row5_superpacs_by_month.tsv: row 2026-06, column anthropic				
+r2.mark	note	40	to Nov. 23		the reports read run through Nov. 23, 2026				
+r3.big	large number	108 and 44	$8.8 million in seven quarters		record/panel3_five_by_quarter.tsv: column anthropic, summed over the seven quarters				
+r3.title	row title	44	Anthropic's own lobbying reports: $360,000 in the first quarter of 2025, $2.1 million in the third quarter of 2026		record/panel3_five_by_quarter.tsv: rows 2025 Q1 and 2026 Q3, column anthropic				
+r3.key.a	legend	42	Anthropic's reports, by quarter		typed in this folder				
+r3.key.b	legend	42	each of the four, its own reports		typed in this folder				
+r3.y.0	axis value	40	$0		typed				
+r3.y.1000000	axis value	40	$1M		typed				
+r3.y.2000000	axis value	40	$2M		typed				
+r3.y.3000000	axis value	40	$3M		typed				
+r3.y.4000000	axis value	40	$4M		typed				
+r3.y.5000000	axis value	40	$5M		typed				
+r3.name.amazon	line label	42	Amazon		typed in this folder				
+r3.tot.amazon	line label	42	$31.0 million		record/panel3_five_by_quarter.tsv: column amazon, summed				
+r3.name.google	line label	42	Google		typed in this folder				
+r3.tot.google	line label	42	$22.8 million		record/panel3_five_by_quarter.tsv: column google, summed				
+r3.name.microsoft	line label	42	Microsoft		typed in this folder				
+r3.tot.microsoft	line label	42	$16.9 million		record/panel3_five_by_quarter.tsv: column microsoft, summed				
+r3.name.goldman_sachs	line label	42	Goldman Sachs		typed in this folder				
+r3.tot.goldman_sachs	line label	42	$6.5 million		record/panel3_five_by_quarter.tsv: column goldman_sachs, summed				
+x.2025-01	month	40	Jan		typed				
+x.2025-02	month	40	Feb		typed				
+x.2025-03	month	40	Mar		typed				
+x.2025-04	month	40	Apr		typed				
+x.2025-05	month	40	May		typed				
+x.2025-06	month	40	Jun		typed				
+x.2025-07	month	40	Jul		typed				
+x.2025-08	month	40	Aug		typed				
+x.2025-09	month	40	Sep		typed				
+x.2025-10	month	40	Oct		typed				
+x.2025-11	month	40	Nov		typed				
+x.2025-12	month	40	Dec		typed				
+x.2026-01	month	40	Jan		typed				
+x.2026-02	month	40	Feb		typed				
+x.2026-03	month	40	Mar		typed				
+x.2026-04	month	40	Apr		typed				
+x.2026-05	month	40	May		typed				
+x.2026-06	month	40	Jun		typed				
+x.2026-07	month	40	Jul		typed				
+x.2026-08	month	40	Aug		typed				
+x.2026-09	month	40	Sep		typed				
+x.2026-10	month	40	Oct		typed				
+x.2026-11	month	40	Nov		typed				
+x.year.2025	year	48	2025		typed				
+x.year.2026	year	48	2026		typed				
+foot1	foot	40	Each row has its own scale; no row is added to another. Row 1: the entry EM11 (gift lines of people who list each employer, to the 533 sitting members). Row 2: lines from individuals into committees the FEC classes as super PACs, employer as filed, memo lines not counted; reports through Nov. 23, 2026. Row 3: each company's own lobbying reports, latest version, expenses as filed; reports for Oct. to Dec. 2026 are not yet due.		typed in this folder				
+foot2	foot	40	github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts		typed in this folder				
+r1.anthropic.2025-01	bar, one month			52.00	record/EM11/months.tsv: basis drawn, employer anthropic, month 2025-01, net_dollars	290.0	1045.3	48.0	0.0
+r1.the_four_together.2025-01	bar, one month			147855.49	record/EM11/months.tsv: basis drawn, employer the_four_together, month 2025-01, net_dollars	252.0	1017.1	32.0	28.3
+r1.anthropic.2025-02	bar, one month			0.00	record/EM11/months.tsv: basis drawn, employer anthropic, month 2025-02, net_dollars	399.9	1045.3	48.0	0.0
+r1.the_four_together.2025-02	bar, one month			185066.85	record/EM11/months.tsv: basis drawn, employer the_four_together, month 2025-02, net_dollars	361.9	1009.9	32.0	35.4
+r1.anthropic.2025-03	bar, one month			24845.00	record/EM11/months.tsv: basis drawn, employer anthropic, month 2025-03, net_dollars	509.8	1040.6	48.0	4.8
+r1.the_four_together.2025-03	bar, one month			377370.32	record/EM11/months.tsv: basis drawn, employer the_four_together, month 2025-03, net_dollars	471.8	973.1	32.0	72.2
+r1.anthropic.2025-04	bar, one month			150.00	record/EM11/months.tsv: basis drawn, employer anthropic, month 2025-04, net_dollars	619.7	1045.3	48.0	0.0
+r1.the_four_together.2025-04	bar, one month			138989.44	record/EM11/months.tsv: basis drawn, employer the_four_together, month 2025-04, net_dollars	581.7	1018.7	32.0	26.6
+r1.anthropic.2025-05	bar, one month			7000.00	record/EM11/months.tsv: basis drawn, employer anthropic, month 2025-05, net_dollars	729.6	1044.0	48.0	1.3
+r1.the_four_together.2025-05	bar, one month			293695.12	record/EM11/months.tsv: basis drawn, employer the_four_together, month 2025-05, net_dollars	691.6	989.2	32.0	56.2
+r1.anthropic.2025-06	bar, one month			42650.00	record/EM11/months.tsv: basis drawn, employer anthropic, month 2025-06, net_dollars	839.5	1037.2	48.0	8.2
+r1.the_four_together.2025-06	bar, one month			216362.66	record/EM11/months.tsv: basis drawn, employer the_four_together, month 2025-06, net_dollars	801.5	1003.9	32.0	41.4
+r1.anthropic.2025-07	bar, one month			25010.00	record/EM11/months.tsv: basis drawn, employer anthropic, month 2025-07, net_dollars	949.4	1040.5	48.0	4.8
+r1.the_four_together.2025-07	bar, one month			102548.87	record/EM11/months.tsv: basis drawn, employer the_four_together, month 2025-07, net_dollars	911.4	1025.7	32.0	19.6
+r1.anthropic.2025-08	bar, one month			40160.00	record/EM11/months.tsv: basis drawn, employer anthropic, month 2025-08, net_dollars	1059.3	1037.7	48.0	7.7
+r1.the_four_together.2025-08	bar, one month			166778.82	record/EM11/months.tsv: basis drawn, employer the_four_together, month 2025-08, net_dollars	1021.3	1013.4	32.0	31.9
+r1.anthropic.2025-09	bar, one month			52000.00	record/EM11/months.tsv: basis drawn, employer anthropic, month 2025-09, net_dollars	1169.3	1035.4	48.0	9.9
+r1.the_four_together.2025-09	bar, one month			391147.76	record/EM11/months.tsv: basis drawn, employer the_four_together, month 2025-09, net_dollars	1131.3	970.5	32.0	74.8
+r1.anthropic.2025-10	bar, one month			217537.11	record/EM11/months.tsv: basis drawn, employer anthropic, month 2025-10, net_dollars	1279.2	1003.7	48.0	41.6
+r1.the_four_together.2025-10	bar, one month			146935.96	record/EM11/months.tsv: basis drawn, employer the_four_together, month 2025-10, net_dollars	1241.2	1017.2	32.0	28.1
+r1.anthropic.2025-11	bar, one month			66787.12	record/EM11/months.tsv: basis drawn, employer anthropic, month 2025-11, net_dollars	1389.1	1032.6	48.0	12.8
+r1.the_four_together.2025-11	bar, one month			196343.82	record/EM11/months.tsv: basis drawn, employer the_four_together, month 2025-11, net_dollars	1351.1	1007.8	32.0	37.6
+r1.anthropic.2025-12	bar, one month			18655.00	record/EM11/months.tsv: basis drawn, employer anthropic, month 2025-12, net_dollars	1499.0	1041.8	48.0	3.6
+r1.the_four_together.2025-12	bar, one month			222609.66	record/EM11/months.tsv: basis drawn, employer the_four_together, month 2025-12, net_dollars	1461.0	1002.8	32.0	42.6
+r1.anthropic.2026-01	bar, one month			120242.78	record/EM11/months.tsv: basis drawn, employer anthropic, month 2026-01, net_dollars	1608.9	1022.3	48.0	23.0
+r1.the_four_together.2026-01	bar, one month			167611.44	record/EM11/months.tsv: basis drawn, employer the_four_together, month 2026-01, net_dollars	1570.9	1013.3	32.0	32.1
+r1.anthropic.2026-02	bar, one month			171000.00	record/EM11/months.tsv: basis drawn, employer anthropic, month 2026-02, net_dollars	1718.8	1012.6	48.0	32.7
+r1.the_four_together.2026-02	bar, one month			245135.68	record/EM11/months.tsv: basis drawn, employer the_four_together, month 2026-02, net_dollars	1680.8	998.4	32.0	46.9
+r1.anthropic.2026-03	bar, one month			121250.00	record/EM11/months.tsv: basis drawn, employer anthropic, month 2026-03, net_dollars	1828.7	1022.1	48.0	23.2
+r1.the_four_together.2026-03	bar, one month			433800.47	record/EM11/months.tsv: basis drawn, employer the_four_together, month 2026-03, net_dollars	1790.7	962.4	32.0	83.0
+r1.anthropic.2026-04	bar, one month			149000.00	record/EM11/months.tsv: basis drawn, employer anthropic, month 2026-04, net_dollars	1938.7	1016.8	48.0	28.5
+r1.the_four_together.2026-04	bar, one month			248110.36	record/EM11/months.tsv: basis drawn, employer the_four_together, month 2026-04, net_dollars	1900.7	997.9	32.0	47.5
+r1.anthropic.2026-05	bar, one month			666752.86	record/EM11/months.tsv: basis drawn, employer anthropic, month 2026-05, net_dollars	2048.6	917.8	48.0	127.5
+r1.the_four_together.2026-05	bar, one month			246309.93	record/EM11/months.tsv: basis drawn, employer the_four_together, month 2026-05, net_dollars	2010.6	998.2	32.0	47.1
+r1.anthropic.2026-06	bar, one month			798974.94	record/EM11/months.tsv: basis drawn, employer anthropic, month 2026-06, net_dollars	2158.5	892.5	48.0	152.8
+r1.the_four_together.2026-06	bar, one month			222801.54	record/EM11/months.tsv: basis drawn, employer the_four_together, month 2026-06, net_dollars	2120.5	1002.7	32.0	42.6
+r1.anthropic.2026-07	bar, one month			961500.00	record/EM11/months.tsv: basis drawn, employer anthropic, month 2026-07, net_dollars	2268.4	861.4	48.0	183.9
+r1.the_four_together.2026-07	bar, one month			240158.93	record/EM11/months.tsv: basis drawn, employer the_four_together, month 2026-07, net_dollars	2230.4	999.4	32.0	45.9
+r1.anthropic.2026-08	bar, one month			599420.06	record/EM11/months.tsv: basis drawn, employer anthropic, month 2026-08, net_dollars	2378.3	930.7	48.0	114.7
+r1.the_four_together.2026-08	bar, one month			289918.96	record/EM11/months.tsv: basis drawn, employer the_four_together, month 2026-08, net_dollars	2340.3	989.9	32.0	55.5
+r1.anthropic.2026-09	bar, one month			2302610.43	record/EM11/months.tsv: basis drawn, employer anthropic, month 2026-09, net_dollars	2488.2	604.9	48.0	440.4
+r1.the_four_together.2026-09	bar, one month			324191.89	record/EM11/months.tsv: basis drawn, employer the_four_together, month 2026-09, net_dollars	2450.2	983.3	32.0	62.0
+r1.anthropic.2026-10	bar, one month			859283.10	record/EM11/months.tsv: basis drawn, employer anthropic, month 2026-10, net_dollars	2598.1	881.0	48.0	164.4
+r1.the_four_together.2026-10	bar, one month			295079.46	record/EM11/months.tsv: basis drawn, employer the_four_together, month 2026-10, net_dollars	2560.1	988.9	32.0	56.4
+r1.anthropic.2026-11	bar, one month			160050.00	record/EM11/months.tsv: basis drawn, employer anthropic, month 2026-11, net_dollars	2708.0	1014.7	48.0	30.6
+r1.the_four_together.2026-11	bar, one month			38035.35	record/EM11/months.tsv: basis drawn, employer the_four_together, month 2026-11, net_dollars	2670.0	1038.1	32.0	7.3
+r2.anthropic.2025-01	bar, one month			0.00	record/row5_superpacs_by_month.tsv: month 2025-01, column anthropic	290.0	1822.7	48.0	0.0
+r2.the_four_together.2025-01	bar, one month			25380.00	record/row5_superpacs_by_month.tsv: month 2025-01, column the_four_together	252.0	1817.8	32.0	4.9
+r2.anthropic.2025-02	bar, one month			0.00	record/row5_superpacs_by_month.tsv: month 2025-02, column anthropic	399.9	1822.7	48.0	0.0
+r2.the_four_together.2025-02	bar, one month			18072.11	record/row5_superpacs_by_month.tsv: month 2025-02, column the_four_together	361.9	1819.2	32.0	3.5
+r2.anthropic.2025-03	bar, one month			0.00	record/row5_superpacs_by_month.tsv: month 2025-03, column anthropic	509.8	1822.7	48.0	0.0
+r2.the_four_together.2025-03	bar, one month			2493.42	record/row5_superpacs_by_month.tsv: month 2025-03, column the_four_together	471.8	1822.2	32.0	0.5
+r2.anthropic.2025-04	bar, one month			0.00	record/row5_superpacs_by_month.tsv: month 2025-04, column anthropic	619.7	1822.7	48.0	0.0
+r2.the_four_together.2025-04	bar, one month			1350.75	record/row5_superpacs_by_month.tsv: month 2025-04, column the_four_together	581.7	1822.4	32.0	0.3
+r2.anthropic.2025-05	bar, one month			0.00	record/row5_superpacs_by_month.tsv: month 2025-05, column anthropic	729.6	1822.7	48.0	0.0
+r2.the_four_together.2025-05	bar, one month			1716.00	record/row5_superpacs_by_month.tsv: month 2025-05, column the_four_together	691.6	1822.3	32.0	0.3
+r2.anthropic.2025-06	bar, one month			0.00	record/row5_superpacs_by_month.tsv: month 2025-06, column anthropic	839.5	1822.7	48.0	0.0
+r2.the_four_together.2025-06	bar, one month			9447.47	record/row5_superpacs_by_month.tsv: month 2025-06, column the_four_together	801.5	1820.9	32.0	1.8
+r2.anthropic.2025-07	bar, one month			0.00	record/row5_superpacs_by_month.tsv: month 2025-07, column anthropic	949.4	1822.7	48.0	0.0
+r2.the_four_together.2025-07	bar, one month			2583.64	record/row5_superpacs_by_month.tsv: month 2025-07, column the_four_together	911.4	1822.2	32.0	0.5
+r2.anthropic.2025-08	bar, one month			0.00	record/row5_superpacs_by_month.tsv: month 2025-08, column anthropic	1059.3	1822.7	48.0	0.0
+r2.the_four_together.2025-08	bar, one month			1408.99	record/row5_superpacs_by_month.tsv: month 2025-08, column the_four_together	1021.3	1822.4	32.0	0.3
+r2.anthropic.2025-09	bar, one month			0.00	record/row5_superpacs_by_month.tsv: month 2025-09, column anthropic	1169.3	1822.7	48.0	0.0
+r2.the_four_together.2025-09	bar, one month			1845.78	record/row5_superpacs_by_month.tsv: month 2025-09, column the_four_together	1131.3	1822.3	32.0	0.4
+r2.anthropic.2025-10	bar, one month			0.00	record/row5_superpacs_by_month.tsv: month 2025-10, column anthropic	1279.2	1822.7	48.0	0.0
+r2.the_four_together.2025-10	bar, one month			20693.78	record/row5_superpacs_by_month.tsv: month 2025-10, column the_four_together	1241.2	1818.7	32.0	4.0
+r2.anthropic.2025-11	bar, one month			0.00	record/row5_superpacs_by_month.tsv: month 2025-11, column anthropic	1389.1	1822.7	48.0	0.0
+r2.the_four_together.2025-11	bar, one month			5802.78	record/row5_superpacs_by_month.tsv: month 2025-11, column the_four_together	1351.1	1821.6	32.0	1.1
+r2.anthropic.2025-12	bar, one month			50000.00	record/row5_superpacs_by_month.tsv: month 2025-12, column anthropic	1499.0	1813.1	48.0	9.6
+r2.the_four_together.2025-12	bar, one month			271754.86	record/row5_superpacs_by_month.tsv: month 2025-12, column the_four_together	1461.0	1770.7	32.0	52.0
+r2.anthropic.2026-01	bar, one month			40000.00	record/row5_superpacs_by_month.tsv: month 2026-01, column anthropic	1608.9	1815.0	48.0	7.7
+r2.the_four_together.2026-01	bar, one month			744.53	record/row5_superpacs_by_month.tsv: month 2026-01, column the_four_together	1570.9	1822.5	32.0	0.1
+r2.anthropic.2026-02	bar, one month			400000.00	record/row5_superpacs_by_month.tsv: month 2026-02, column anthropic	1718.8	1746.2	48.0	76.5
+r2.the_four_together.2026-02	bar, one month			26689.78	record/row5_superpacs_by_month.tsv: month 2026-02, column the_four_together	1680.8	1817.6	32.0	5.1
+r2.anthropic.2026-03	bar, one month			5000.00	record/row5_superpacs_by_month.tsv: month 2026-03, column anthropic	1828.7	1821.7	48.0	1.0
+r2.the_four_together.2026-03	bar, one month			50684.78	record/row5_superpacs_by_month.tsv: month 2026-03, column the_four_together	1790.7	1813.0	32.0	9.7
+r2.anthropic.2026-04	bar, one month			0.00	record/row5_superpacs_by_month.tsv: month 2026-04, column anthropic	1938.7	1822.7	48.0	0.0
+r2.the_four_together.2026-04	bar, one month			51196.73	record/row5_superpacs_by_month.tsv: month 2026-04, column the_four_together	1900.7	1812.9	32.0	9.8
+r2.anthropic.2026-05	bar, one month			1500000.00	record/row5_superpacs_by_month.tsv: month 2026-05, column anthropic	2048.6	1535.7	48.0	286.9
+r2.the_four_together.2026-05	bar, one month			64466.58	record/row5_superpacs_by_month.tsv: month 2026-05, column the_four_together	2010.6	1810.3	32.0	12.3
+r2.anthropic.2026-06	bar, one month			2304900.00	record/row5_superpacs_by_month.tsv: month 2026-06, column anthropic	2158.5	1381.8	48.0	440.9
+r2.the_four_together.2026-06	bar, one month			310703.80	record/row5_superpacs_by_month.tsv: month 2026-06, column the_four_together	2120.5	1763.2	32.0	59.4
+r2.anthropic.2026-07	bar, one month			500.00	record/row5_superpacs_by_month.tsv: month 2026-07, column anthropic	2268.4	1822.6	48.0	0.1
+r2.the_four_together.2026-07	bar, one month			3185.73	record/row5_superpacs_by_month.tsv: month 2026-07, column the_four_together	2230.4	1822.1	32.0	0.6
+r2.anthropic.2026-08	bar, one month			25000.00	record/row5_superpacs_by_month.tsv: month 2026-08, column anthropic	2378.3	1817.9	48.0	4.8
+r2.the_four_together.2026-08	bar, one month			81561.78	record/row5_superpacs_by_month.tsv: month 2026-08, column the_four_together	2340.3	1807.1	32.0	15.6
+r2.anthropic.2026-09	bar, one month			1000050.00	record/row5_superpacs_by_month.tsv: month 2026-09, column anthropic	2488.2	1631.4	48.0	191.3
+r2.the_four_together.2026-09	bar, one month			157123.60	record/row5_superpacs_by_month.tsv: month 2026-09, column the_four_together	2450.2	1792.6	32.0	30.1
+r2.anthropic.2026-10	bar, one month			30000.00	record/row5_superpacs_by_month.tsv: month 2026-10, column anthropic	2598.1	1816.9	48.0	5.7
+r2.the_four_together.2026-10	bar, one month			470484.10	record/row5_superpacs_by_month.tsv: month 2026-10, column the_four_together	2560.1	1732.7	32.0	90.0
+r2.anthropic.2026-11	bar, one month			34300.00	record/row5_superpacs_by_month.tsv: month 2026-11, column anthropic	2708.0	1816.1	48.0	6.6
+r2.the_four_together.2026-11	bar, one month			11103.75	record/row5_superpacs_by_month.tsv: month 2026-11, column the_four_together	2670.0	1820.5	32.0	2.1
+r3.anthropic.2025 Q1	bar, one quarter (its three months)			360000	record/panel3_five_by_quarter.tsv: quarter 2025 Q1, column anthropic	248.0	2556.2	313.7	35.8
+r3.anthropic.2025 Q2	bar, one quarter (its three months)			920000	record/panel3_five_by_quarter.tsv: quarter 2025 Q2, column anthropic	577.7	2500.5	313.7	91.5
+r3.anthropic.2025 Q3	bar, one quarter (its three months)			1010000	record/panel3_five_by_quarter.tsv: quarter 2025 Q3, column anthropic	907.5	2491.5	313.7	100.5
+r3.anthropic.2025 Q4	bar, one quarter (its three months)			840000	record/panel3_five_by_quarter.tsv: quarter 2025 Q4, column anthropic	1237.2	2508.4	313.7	83.6
+r3.anthropic.2026 Q1	bar, one quarter (its three months)			1560000	record/panel3_five_by_quarter.tsv: quarter 2026 Q1, column anthropic	1567.0	2436.8	313.7	155.2
+r3.anthropic.2026 Q2	bar, one quarter (its three months)			1970000	record/panel3_five_by_quarter.tsv: quarter 2026 Q2, column anthropic	1896.7	2396.1	313.7	195.9
+r3.anthropic.2026 Q3	bar, one quarter (its three months)			2110000	record/panel3_five_by_quarter.tsv: quarter 2026 Q3, column anthropic	2226.4	2382.1	313.7	209.9
+r3.google.2025 Q1	step line, one quarter			3010000	record/panel3_five_by_quarter.tsv: quarter 2025 Q1, column google	240.0	2292.6	329.7	0.0
+r3.google.2025 Q2	step line, one quarter			3170000	record/panel3_five_by_quarter.tsv: quarter 2025 Q2, column google	569.7	2276.7	329.7	0.0
+r3.google.2025 Q3	step line, one quarter			3570000	record/panel3_five_by_quarter.tsv: quarter 2025 Q3, column google	899.5	2236.9	329.7	0.0
+r3.google.2025 Q4	step line, one quarter			3350000	record/panel3_five_by_quarter.tsv: quarter 2025 Q4, column google	1229.2	2258.8	329.7	0.0
+r3.google.2026 Q1	step line, one quarter			2860000	record/panel3_five_by_quarter.tsv: quarter 2026 Q1, column google	1559.0	2307.5	329.7	0.0
+r3.google.2026 Q2	step line, one quarter			3570000	record/panel3_five_by_quarter.tsv: quarter 2026 Q2, column google	1888.7	2236.9	329.7	0.0
+r3.google.2026 Q3	step line, one quarter			3230000	record/panel3_five_by_quarter.tsv: quarter 2026 Q3, column google	2218.4	2270.7	329.7	0.0
+r3.microsoft.2025 Q1	step line, one quarter			2350000	record/panel3_five_by_quarter.tsv: quarter 2025 Q1, column microsoft	240.0	2358.3	329.7	0.0
+r3.microsoft.2025 Q2	step line, one quarter			2570000	record/panel3_five_by_quarter.tsv: quarter 2025 Q2, column microsoft	569.7	2336.4	329.7	0.0
+r3.microsoft.2025 Q3	step line, one quarter			2020000	record/panel3_five_by_quarter.tsv: quarter 2025 Q3, column microsoft	899.5	2391.1	329.7	0.0
+r3.microsoft.2025 Q4	step line, one quarter			2420000	record/panel3_five_by_quarter.tsv: quarter 2025 Q4, column microsoft	1229.2	2351.3	329.7	0.0
+r3.microsoft.2026 Q1	step line, one quarter			2390000	record/panel3_five_by_quarter.tsv: quarter 2026 Q1, column microsoft	1559.0	2354.3	329.7	0.0
+r3.microsoft.2026 Q2	step line, one quarter			2690000	record/panel3_five_by_quarter.tsv: quarter 2026 Q2, column microsoft	1888.7	2324.4	329.7	0.0
+r3.microsoft.2026 Q3	step line, one quarter			2440000	record/panel3_five_by_quarter.tsv: quarter 2026 Q3, column microsoft	2218.4	2349.3	329.7	0.0
+r3.goldman_sachs.2025 Q1	step line, one quarter			1100000	record/panel3_five_by_quarter.tsv: quarter 2025 Q1, column goldman_sachs	240.0	2482.6	329.7	0.0
+r3.goldman_sachs.2025 Q2	step line, one quarter			560000	record/panel3_five_by_quarter.tsv: quarter 2025 Q2, column goldman_sachs	569.7	2536.3	329.7	0.0
+r3.goldman_sachs.2025 Q3	step line, one quarter			640000	record/panel3_five_by_quarter.tsv: quarter 2025 Q3, column goldman_sachs	899.5	2528.3	329.7	0.0
+r3.goldman_sachs.2025 Q4	step line, one quarter			1660000	record/panel3_five_by_quarter.tsv: quarter 2025 Q4, column goldman_sachs	1229.2	2426.9	329.7	0.0
+r3.goldman_sachs.2026 Q1	step line, one quarter			1250000	record/panel3_five_by_quarter.tsv: quarter 2026 Q1, column goldman_sachs	1559.0	2467.7	329.7	0.0
+r3.goldman_sachs.2026 Q2	step line, one quarter			640000	record/panel3_five_by_quarter.tsv: quarter 2026 Q2, column goldman_sachs	1888.7	2528.3	329.7	0.0
+r3.goldman_sachs.2026 Q3	step line, one quarter			630000	record/panel3_five_by_quarter.tsv: quarter 2026 Q3, column goldman_sachs	2218.4	2529.3	329.7	0.0
+r3.amazon.2025 Q1	step line, one quarter			4380000	record/panel3_five_by_quarter.tsv: quarter 2025 Q1, column amazon	240.0	2156.3	329.7	0.0
+r3.amazon.2025 Q2	step line, one quarter			4460000	record/panel3_five_by_quarter.tsv: quarter 2025 Q2, column amazon	569.7	2148.4	329.7	0.0
+r3.amazon.2025 Q3	step line, one quarter			4350000	record/panel3_five_by_quarter.tsv: quarter 2025 Q3, column amazon	899.5	2159.3	329.7	0.0
+r3.amazon.2025 Q4	step line, one quarter			4590000	record/panel3_five_by_quarter.tsv: quarter 2025 Q4, column amazon	1229.2	2135.4	329.7	0.0
+r3.amazon.2026 Q1	step line, one quarter			4380000	record/panel3_five_by_quarter.tsv: quarter 2026 Q1, column amazon	1559.0	2156.3	329.7	0.0
+r3.amazon.2026 Q2	step line, one quarter			4360000	record/panel3_five_by_quarter.tsv: quarter 2026 Q2, column amazon	1888.7	2158.3	329.7	0.0
+r3.amazon.2026 Q3	step line, one quarter			4490000	record/panel3_five_by_quarter.tsv: quarter 2026 Q3, column amazon	2218.4	2145.4	329.7	0.0

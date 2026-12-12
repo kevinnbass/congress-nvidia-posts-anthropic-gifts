@@ -1,0 +1,5 @@
+switch	value	allowed_values	what_the_reader_sees
+headline	short	short | long	The headline of picture A. short: the gifts to members, the money into super PACs and the lobbying from its first quarter to its last. long: the gifts, the lobbying and the first gift of Anthropic's PAC to a sitting member (with company_pac_row in).
+company_pac_row	out	out | in	out: three rows (gifts to members; money into super PACs; lobbying). in: a fourth row, the companies' own PACs' gifts to the 533 serving members, Anthropic's PAC (red) beside the four PACs together (grey), third, before lobbying.
+row3_form	b	b | a	b: Anthropic's red bar for each quarter, and each of Google, Microsoft, Goldman Sachs and Amazon as its own grey step line, flat across each quarter, ending in its name and its seven-quarter total. a: Anthropic's red bars alone.
+row4_place	apart	apart | in	apart: Public First in a second picture on the same months, figure_b.png. in: Public First as the last row of figure.png (no table of lines), and no figure_b.png. Not with company_pac_row in.

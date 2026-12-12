@@ -1,0 +1,69 @@
+element_id	kind	size_px_on_1500	picture	shown_when	frame	read_from
+h1	headline	30	a	headline=short	Since January 2025, people who list Anthropic as their employer gave {r1_total_m} to sitting members of Congress and put {s_total_m} into super PACs. Anthropic's own lobbying reports rose from {r3_q1_2025} in the first quarter of 2025 to {r3_q3_2026_m} in the third quarter of 2026.	record/EM11/totals.tsv (anthropic, drawn); record/row5_superpacs_by_month.tsv (column anthropic, summed); record/panel3_five_by_quarter.tsv (rows 2025 Q1 and 2026 Q3, column anthropic)
+h1.long	headline	28	a	headline=long	People who list Anthropic as their employer gave {r1_total_m} to sitting members of Congress since January 2025; Anthropic's own lobbying reports went from {r3_q1_2025} in the first quarter of 2025 to {r3_q3_2026_m} in the third quarter of 2026; its PAC made its first gift to a sitting member on June 29, 2026.	record/EM11/totals.tsv (anthropic, drawn); record/panel3_five_by_quarter.tsv (rows 2025 Q1 and 2026 Q3, column anthropic); the PAC's first gift: the first dated line of Anthropic's PAC in the line table behind record/panel2_pac_gifts_by_month.tsv
+r1.big	large number	54	a		{r1_total_m}	record/EM11/totals.tsv: employer anthropic, basis drawn, net_dollars, in millions to one decimal
+r1.title	row title	22	a		People who list Anthropic as their employer gave {r1_total_m} to sitting members of Congress since January 2025, more than the employees of Google, Microsoft, Goldman Sachs and Amazon together ({r1_four_m}).	the headline of the entry EM11, word for word; record/EM11/totals.tsv: anthropic and the_four_together, basis drawn
+r1.key.a	legend	21	a		Anthropic's employees	the legend of the entry EM11
+r1.key.b	legend	21	a		employees of Google, Microsoft, Goldman Sachs and Amazon, together	the legend of the entry EM11
+r1.val.2026-09	bar value	22	a		{r1_2026_09}	record/EM11/months.tsv: anthropic, 2026-09, basis drawn, to the dollar
+r1.mark	note	20	a		Oct. and Nov. 2026: later reports can add gifts	the note of the entry EM11
+r2.big	large number	54	a		{s_total_m}	record/row5_superpacs_by_month.tsv: column anthropic, summed
+r2.key.a	row title	22	a		People who list Anthropic as their employer put {s_total_m} into super PACs since January 2025	record/row5_superpacs_by_month.tsv: column anthropic, summed
+r2.key.b	row title	22	a		people who list Google, Microsoft, Goldman Sachs or Amazon, together: {s_four_m}	record/row5_superpacs_by_month.tsv: column the_four_together, summed
+r2.val.2026-06	bar value	22	a		{s_2026_06}	record/row5_superpacs_by_month.tsv: row 2026-06, column anthropic
+r2.mark	note	20	a		to Nov. 23	the reports read run through Nov. 23, 2026
+r2p.big	large number	54	a	company_pac_row=in	{r2_total}	record/panel2_pac_gifts_by_month.tsv: column anthropic, summed
+r2p.key.a	row title	22	a	company_pac_row=in	Anthropic's PAC: {r2_total} to sitting members since its first gift on June 29, 2026	record/panel2_pac_gifts_by_month.tsv: column anthropic, summed
+r2p.key.b	row title	22	a	company_pac_row=in	the PACs of Google, Microsoft, Goldman Sachs and Amazon, together: {r2_four_m} since January 2025	record/panel2_pac_gifts_by_month.tsv: column the_four_together, summed
+r2p.val.2026-09	bar value	22	a	company_pac_row=in	{r2_2026_09}	record/panel2_pac_gifts_by_month.tsv: row 2026-09, column anthropic
+r2p.mark	note	20	a	company_pac_row=in	to Nov. 23	the reports read run through Nov. 23, 2026
+r3.big	large number	54	a		{r3_total_m} in seven quarters	record/panel3_five_by_quarter.tsv: column anthropic, summed over the seven quarters
+r3.title	row title	22	a		Anthropic's own lobbying reports: {r3_q1_2025} in the first quarter of 2025, {r3_q3_2026_m} in the third quarter of 2026	record/panel3_five_by_quarter.tsv: rows 2025 Q1 and 2026 Q3, column anthropic
+r3.key.a	legend	21	a		Anthropic's reports, by quarter	typed in this folder
+r3.key.b	legend	21	a	row3_form=b	each of the four, its own reports	typed in this folder
+r3.name.amazon	line label	21	a	row3_form=b	Amazon	typed in this folder
+r3.tot.amazon	line label	21	a	row3_form=b	{r3_amazon_m}	record/panel3_five_by_quarter.tsv: column amazon, summed
+r3.name.google	line label	21	a	row3_form=b	Google	typed in this folder
+r3.tot.google	line label	21	a	row3_form=b	{r3_google_m}	record/panel3_five_by_quarter.tsv: column google, summed
+r3.name.microsoft	line label	21	a	row3_form=b	Microsoft	typed in this folder
+r3.tot.microsoft	line label	21	a	row3_form=b	{r3_microsoft_m}	record/panel3_five_by_quarter.tsv: column microsoft, summed
+r3.name.goldman_sachs	line label	21	a	row3_form=b	Goldman Sachs	typed in this folder
+r3.tot.goldman_sachs	line label	21	a	row3_form=b	{r3_goldman_sachs_m}	record/panel3_five_by_quarter.tsv: column goldman_sachs, summed
+foot1	foot	20	a	company_pac_row=out	Each row has its own scale; no row is added to another. Row 1: the entry EM11 (gift lines of people who list each employer, to the 533 sitting members). Row 2: lines from individuals into committees the FEC classes as super PACs, employer as filed, memo lines not counted; reports through Nov. 23, 2026. Row 3: each company's own lobbying reports, latest version, expenses as filed; reports for Oct. to Dec. 2026 are not yet due.	typed in this folder
+foot1.p	foot	20	a	company_pac_row=in	Each row has its own scale; no row is added to another. Row 1: the entry EM11. Row 2: lines from individuals into super PACs, employer as filed, memo lines not counted. Row 3: the PACs' own FEC reports, gifts to committees of the 533 serving members, net of voids and refunds. Reports through Nov. 23, 2026. Row 4: each company's own lobbying reports, latest version, expenses as filed.	typed in this folder
+foot2	foot	20	a		github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts	typed in this folder
+b.h1	headline	34	b		Anthropic announced {b_ann_total_m} in donations to Public First Action, a nonprofit: {b_ann_1_m} on {b_ann_1_day} and {b_ann_2_m} on {b_ann_2_day}, 2026	record/row4_public_first.tsv: the two rows announced by Anthropic, column dollars and day
+b.big.ann	large number	64	ab4		{b_ann_total_m}	record/row4_public_first.tsv: the two rows announced by Anthropic, column dollars, summed
+b.cap.ann	caption	22	ab4		announced by Anthropic (no filing shows the money paid), to Public First Action, a nonprofit	record/row4_public_first.tsv: column kind and column to of the two announced rows
+b.big.filed	large number	64	ab4		{b_filed_total}	record/row4_public_first.tsv: the six filed lines, column dollars, summed
+b.cap.filed	caption	22	ab4		six filed lines into the super PAC Public First, from people who list Anthropic PBC as employer	record/row4_public_first.tsv: the six filed lines, columns from and to
+b.ann.2026-02	bar label	22	ab4		announced	typed in this folder
+b.ann.2026-02.day	bar label	22	ab4		{b_ann_1_day}, 2026	record/row4_public_first.tsv: column day
+b.ann.2026-02.v	bar label	22	ab4		{b_ann_1_m}	record/row4_public_first.tsv: column dollars
+b.ann.2026-07	bar label	22	ab4		announced	typed in this folder
+b.ann.2026-07.day	bar label	22	ab4		{b_ann_2_day}, 2026	record/row4_public_first.tsv: column day
+b.ann.2026-07.v	bar label	22	ab4		{b_ann_2_m}	record/row4_public_first.tsv: column dollars
+b.val.2026-05	bar value	22	ab4		{b_filed_2026_05}	record/row4_public_first_by_month.tsv: row 2026-05
+b.val.2026-06	bar value	22	ab4		{b_filed_2026_06}	record/row4_public_first_by_month.tsv: row 2026-06
+b.tab.title	table	25	b		The six filed lines, as the committee's report prints them (FEC filing 2020830, April 1 to June 30, 2026):	record/row4_public_first.tsv: column line_or_record
+b.tab.part	table	25	b		These six lines are {b_filed_total} of the {s_total} that people who list Anthropic as their employer put into super PACs since January 2025 (the first picture, row 2).	record/row4_public_first.tsv: the six filed lines, summed; record/row5_superpacs_by_month.tsv: column anthropic, summed
+b.foot1	foot	20	b		Announced: Anthropic's statements of Feb. 12 and July 21, 2026; no filing shows the money paid; a 501(c)(4) files no list of donors. Filed: Public First (FEC committee C00930503), amended report for April 1 to June 30, 2026; its four reports on file through Nov. 23, 2026 hold no other line from a person who lists Anthropic. The two amounts are never added.	record/row4_public_first.tsv; the test of the committee's four reports
+b.foot2	foot	20	b		github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts	typed in this folder
+b.tab.0.name	table	24	b		{b_line_0_name}	record/row4_public_first.tsv: filed line 1, column from (the name as filed)
+b.tab.0.day	table	24	b		{b_line_0_day}	record/row4_public_first.tsv: filed line 1, column day
+b.tab.0.amount	table	24	b		{b_line_0_amount}	record/row4_public_first.tsv: filed line 1, column dollars
+b.tab.1.name	table	24	b		{b_line_1_name}	record/row4_public_first.tsv: filed line 2, column from (the name as filed)
+b.tab.1.day	table	24	b		{b_line_1_day}	record/row4_public_first.tsv: filed line 2, column day
+b.tab.1.amount	table	24	b		{b_line_1_amount}	record/row4_public_first.tsv: filed line 2, column dollars
+b.tab.2.name	table	24	b		{b_line_2_name}	record/row4_public_first.tsv: filed line 3, column from (the name as filed)
+b.tab.2.day	table	24	b		{b_line_2_day}	record/row4_public_first.tsv: filed line 3, column day
+b.tab.2.amount	table	24	b		{b_line_2_amount}	record/row4_public_first.tsv: filed line 3, column dollars
+b.tab.3.name	table	24	b		{b_line_3_name}	record/row4_public_first.tsv: filed line 4, column from (the name as filed)
+b.tab.3.day	table	24	b		{b_line_3_day}	record/row4_public_first.tsv: filed line 4, column day
+b.tab.3.amount	table	24	b		{b_line_3_amount}	record/row4_public_first.tsv: filed line 4, column dollars
+b.tab.4.name	table	24	b		{b_line_4_name}	record/row4_public_first.tsv: filed line 5, column from (the name as filed)
+b.tab.4.day	table	24	b		{b_line_4_day}	record/row4_public_first.tsv: filed line 5, column day
+b.tab.4.amount	table	24	b		{b_line_4_amount}	record/row4_public_first.tsv: filed line 5, column dollars
+b.tab.5.name	table	24	b		{b_line_5_name}	record/row4_public_first.tsv: filed line 6, column from (the name as filed)
+b.tab.5.day	table	24	b		{b_line_5_day}	record/row4_public_first.tsv: filed line 6, column day
+b.tab.5.amount	table	24	b		{b_line_5_amount}	record/row4_public_first.tsv: filed line 6, column dollars

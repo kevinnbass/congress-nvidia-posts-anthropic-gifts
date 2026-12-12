@@ -1,0 +1,70 @@
+element_id	kind	font_px_on_3000	text	value	rests_on	x_on_3000	y_on_3000	w_on_3000	h_on_3000
+b.h1	headline	68	Anthropic announced $40 million in donations to Public First Action, a nonprofit: $20 million on Feb. 12 and $20 million on July 21, 2026		record/row4_public_first.tsv: the two rows announced by Anthropic, column dollars and day				
+b.big.ann	large number	128	$40 million		record/row4_public_first.tsv: the two rows announced by Anthropic, column dollars, summed				
+b.cap.ann	caption	44	announced by Anthropic (no filing shows the money paid), to Public First Action, a nonprofit		record/row4_public_first.tsv: column kind and column to of the two announced rows				
+b.big.filed	large number	128	$3,154,900		record/row4_public_first.tsv: the six filed lines, column dollars, summed				
+b.cap.filed	caption	44	six filed lines into the super PAC Public First, from people who list Anthropic PBC as employer		record/row4_public_first.tsv: the six filed lines, columns from and to				
+b.y.0	axis value	40	$0		typed				
+b.y.5000000	axis value	40	$5M		typed				
+b.y.10000000	axis value	40	$10M		typed				
+b.y.15000000	axis value	40	$15M		typed				
+b.y.20000000	axis value	40	$20M		typed				
+b.ann.2026-02	bar label	44	announced		typed in this folder				
+b.ann.2026-02.day	bar label	44	Feb. 12, 2026		record/row4_public_first.tsv: column day				
+b.ann.2026-02.v	bar label	44	$20 million		record/row4_public_first.tsv: column dollars				
+b.ann.2026-07	bar label	44	announced		typed in this folder				
+b.ann.2026-07.day	bar label	44	July 21, 2026		record/row4_public_first.tsv: column day				
+b.ann.2026-07.v	bar label	44	$20 million		record/row4_public_first.tsv: column dollars				
+b.val.2026-05	bar value	44	$1,000,000		record/row4_public_first_by_month.tsv: row 2026-05				
+b.val.2026-06	bar value	44	$2,154,900		record/row4_public_first_by_month.tsv: row 2026-06				
+b.tab.title	table	50	The six filed lines, as the committee's report prints them (FEC filing 2020830, April 1 to June 30, 2026):		record/row4_public_first.tsv: column line_or_record				
+b.tab.0.name	table	48	Amodei, Dario		record/row4_public_first.tsv: filed line 1, column from (the name as filed)				
+b.tab.0.day	table	48	May 4, 2026		record/row4_public_first.tsv: filed line 1, column day				
+b.tab.0.amount	table	48	$1,000,000		record/row4_public_first.tsv: filed line 1, column dollars				
+b.tab.1.name	table	48	Leike, Jan		record/row4_public_first.tsv: filed line 2, column from (the name as filed)				
+b.tab.1.day	table	48	June 8, 2026		record/row4_public_first.tsv: filed line 2, column day				
+b.tab.1.amount	table	48	$400,000		record/row4_public_first.tsv: filed line 2, column dollars				
+b.tab.2.name	table	48	Lofgren, Peter		record/row4_public_first.tsv: filed line 3, column from (the name as filed)				
+b.tab.2.day	table	48	June 8, 2026		record/row4_public_first.tsv: filed line 3, column day				
+b.tab.2.amount	table	48	$999,900		record/row4_public_first.tsv: filed line 3, column dollars				
+b.tab.3.name	table	48	Joseph, Nicholas		record/row4_public_first.tsv: filed line 4, column from (the name as filed)				
+b.tab.3.day	table	48	June 10, 2026		record/row4_public_first.tsv: filed line 4, column day				
+b.tab.3.amount	table	48	$250,000		record/row4_public_first.tsv: filed line 4, column dollars				
+b.tab.4.name	table	48	Kravec, Shauna		record/row4_public_first.tsv: filed line 5, column from (the name as filed)				
+b.tab.4.day	table	48	June 11, 2026		record/row4_public_first.tsv: filed line 5, column day				
+b.tab.4.amount	table	48	$500,000		record/row4_public_first.tsv: filed line 5, column dollars				
+b.tab.5.name	table	48	Jermyn, Adam		record/row4_public_first.tsv: filed line 6, column from (the name as filed)				
+b.tab.5.day	table	48	June 22, 2026		record/row4_public_first.tsv: filed line 6, column day				
+b.tab.5.amount	table	48	$5,000		record/row4_public_first.tsv: filed line 6, column dollars				
+b.tab.part	table	50	These six lines are $3,154,900 of the $5,389,750 that people who list Anthropic as their employer put into super PACs since January 2025 (the first picture, row 2).		record/row4_public_first.tsv: the six filed lines, summed; record/row5_superpacs_by_month.tsv: column anthropic, summed				
+x.2025-01	month	40	Jan		typed				
+x.2025-02	month	40	Feb		typed				
+x.2025-03	month	40	Mar		typed				
+x.2025-04	month	40	Apr		typed				
+x.2025-05	month	40	May		typed				
+x.2025-06	month	40	Jun		typed				
+x.2025-07	month	40	Jul		typed				
+x.2025-08	month	40	Aug		typed				
+x.2025-09	month	40	Sep		typed				
+x.2025-10	month	40	Oct		typed				
+x.2025-11	month	40	Nov		typed				
+x.2025-12	month	40	Dec		typed				
+x.2026-01	month	40	Jan		typed				
+x.2026-02	month	40	Feb		typed				
+x.2026-03	month	40	Mar		typed				
+x.2026-04	month	40	Apr		typed				
+x.2026-05	month	40	May		typed				
+x.2026-06	month	40	Jun		typed				
+x.2026-07	month	40	Jul		typed				
+x.2026-08	month	40	Aug		typed				
+x.2026-09	month	40	Sep		typed				
+x.2026-10	month	40	Oct		typed				
+x.2026-11	month	40	Nov		typed				
+x.year.2025	year	48	2025		typed				
+x.year.2026	year	48	2026		typed				
+b.foot1	foot	40	Announced: Anthropic's statements of Feb. 12 and July 21, 2026; no filing shows the money paid; a 501(c)(4) files no list of donors. Filed: Public First (FEC committee C00930503), amended report for April 1 to June 30, 2026; its four reports on file through Nov. 23, 2026 hold no other line from a person who lists Anthropic. The two amounts are never added.		record/row4_public_first.tsv; the test of the committee's four reports				
+b.foot2	foot	40	github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts		typed in this folder				
+b.announced.2026-02	outlined bar: announced, not a filing			20000000.00	record/row4_public_first_by_month.tsv: month 2026-02, column announced_by_anthropic_for_the_nonprofit	1693.8	851.6	60.0	1684.4
+b.filed.2026-05	filled bar: filed lines			1000000.00	record/row4_public_first_by_month.tsv: month 2026-05, column filed_lines_into_the_super_pac_from_people_who_list_anthropic	2019.6	2455.4	68.0	84.6
+b.filed.2026-06	filled bar: filed lines			2154900.00	record/row4_public_first_by_month.tsv: month 2026-06, column filed_lines_into_the_super_pac_from_people_who_list_anthropic	2129.5	2357.6	68.0	182.4
+b.announced.2026-07	outlined bar: announced, not a filing			20000000.00	record/row4_public_first_by_month.tsv: month 2026-07, column announced_by_anthropic_for_the_nonprofit	2243.4	851.6	60.0	1684.4

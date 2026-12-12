@@ -1,0 +1,87 @@
+employer	committee_id	committee_name	dollars	read_from
+anthropic	C00930503	PUBLIC FIRST	3154900.00	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed
+anthropic	C00871368	PROJECT 218	925000.00	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed; one spelling of the committee's name (lines print 2)
+anthropic	C00928069	DREAM NYC	790000.00	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed
+anthropic	C00571703	SLF PAC	250000.00	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed
+anthropic	C00928390	DEFENDING OUR VALUES PAC	105000.00	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed
+anthropic	C00928374	JOBS AND DEMOCRACY PAC	100000.00	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed
+anthropic	C00573733	Security Is Strength PAC	34300.00	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed
+anthropic	C00923813	FAMILIES FOR AN AFFORDABLE SAN FRANCISCO	30000.00	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed
+anthropic	C00720029	EVERYDAY PEOPLE	550.00	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed; one spelling of the committee's name (lines print 2)
+google	C00960799	MAHA ACTION PAC	400000.00	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed
+google	C00484642	SMP	250900.00	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed
+google	C00930503	PUBLIC FIRST	250000.00	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed
+google	C00720029	EVERYDAY PEOPLE	159360.00	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed; one spelling of the committee's name (lines print 2)
+google	C00923813	FAMILIES FOR AN AFFORDABLE SAN FRANCISCO	50000.00	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed
+google	C00958744	GROWUSA	50000.00	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed
+google	C00631549	FORWARD MAJORITY ACTION	20500.00	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed
+google	C00871368	PROJECT 218	20000.00	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed; one spelling of the committee's name (lines print 2)
+google	C00881011	UNITY & JUSTICE FUND	19140.75	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed
+google	C00854059	ONE GIANT LEAP PAC	17500.00	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed
+google	C00922096	ADVANCE PROGRESS	15000.00	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed
+google	C00919373	FIGHTING FOR MICHIGAN PAC	10000.00	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed
+google	C00933564	COMMONWEALTH TOGETHER PAC	10000.00	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed
+google	C00897314	SF SOLIDARITY PAC	5236.58	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed
+google	C00892984	NATIONAL GROUND GAME PAC	3512.50	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed
+google	C00853523	VOTE PLANNED PARENTHOOD NORTHERN CALIFORNIA, A PROJECT OF PLANNED PARENTHOOD NORTHERN CALIFORNIA (CA) ACTION FUND	2500.00	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed
+google	C00829721	EARLY VOTE ACTION PAC	2156.00	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed; one spelling of the committee's name (lines print 2)
+google	C00486845	LCV VICTORY FUND	1650.00	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed; one spelling of the committee's name (lines print 2)
+google	C00695346	FIELD TEAM 6 FEC	1515.00	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed
+google	C00835041	FORWARD BLUE	1250.00	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed; one spelling of the committee's name (lines print 2)
+google	C00872549	BATTLEGROUND CALIFORNIA	1166.67	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed
+google	C00913087	BATTLEGROUND ALLIANCE PAC	1166.67	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed
+google	C00650432	DEMOCRATS WORK FOR AMERICA, INC	1000.00	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed; one spelling of the committee's name (lines print 2)
+google	C00909994	FIELD TEAM 6, INC.	1000.00	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed; one spelling of the committee's name (lines print 2)
+google	C00850032	DEPROGRAM AMERICA	730.00	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed
+google	C00859355	BATTLEGROUND NEW YORK	666.66	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed
+google	C00661264	CTC ACTION	600.00	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed
+google	C00767749	ZINC COLLECTIVE PAC	561.00	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed
+google	C00949487	GUARDRAILS ALLIANCE	500.00	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed
+google	C00897926	PROGRESSIVE PROMISE	270.00	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed
+google	C00548461	CLIMATE HAWKS VOTE POLITICAL ACTION	250.00	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed
+google	C00752691	ONE FOR ALL COMMITTEE	250.00	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed
+google	C00919332	REVOLUTIONARY CHANGE PAC	250.00	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed
+google	C00707844	EDF ACTION VOTES	220.00	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed; one spelling of the committee's name (lines print 2)
+google	C00895193	RETIRED DEMS 2026	100.00	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed
+microsoft	C00484642	SMP	61800.00	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed
+microsoft	C00742080	PLANNED PARENTHOOD ALLIANCE PAC , SERVING WA, AK, ID, HI, IN, KY	61000.00	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed
+microsoft	C00650432	DEMOCRATS WORK FOR AMERICA, INC	7500.00	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed; one spelling of the committee's name (lines print 2)
+microsoft	C00881011	UNITY & JUSTICE FUND	2035.25	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed
+microsoft	C00897314	SF SOLIDARITY PAC	1600.00	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed
+microsoft	C00871368	PROJECT 218	750.00	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed; one spelling of the committee's name (lines print 2)
+microsoft	C00850032	DEPROGRAM AMERICA	550.00	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed
+microsoft	C00829721	EARLY VOTE ACTION PAC	500.00	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed; one spelling of the committee's name (lines print 2)
+microsoft	C00884510	BATTLEGROUND DEMOCRATS	420.00	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed
+microsoft	C00765529	MINOCQUA BREWING COMPANY SUPERPAC	350.00	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed
+microsoft	C00860163	DEMOCRATS 2024	275.00	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed; one spelling of the committee's name (lines print 2)
+microsoft	C00640300	ACTIVATE AMERICA	250.00	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed
+goldman_sachs	C00799031	UNITED DEMOCRACY PROJECT ('UDP')	20000.00	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed
+goldman_sachs	C00893990	AMERICA'S NEXT CHAPTER	10000.00	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed
+goldman_sachs	C00898890	WITH HONOR FUND III, INC.	5000.00	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed
+goldman_sachs	C00892984	NATIONAL GROUND GAME PAC	100.00	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed
+goldman_sachs	C00887901	THE UNBOUND MAJORITY	34.00	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed
+amazon	C00683649	MIND THE GAP, INC	50000.00	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed
+amazon	C00871368	PROJECT 218	50000.00	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed; one spelling of the committee's name (lines print 2)
+amazon	C00892984	NATIONAL GROUND GAME PAC	2800.00	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed
+amazon	C00881011	UNITY & JUSTICE FUND	2621.50	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed
+amazon	C00829721	EARLY VOTE ACTION PAC	2354.92	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed; one spelling of the committee's name (lines print 2)
+amazon	C00720029	EVERYDAY PEOPLE	2250.00	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed; one spelling of the committee's name (lines print 2)
+amazon	C00944157	FOR OUR VALUES PAC	1500.00	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed
+amazon	C00835041	FORWARD BLUE	1380.40	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed; one spelling of the committee's name (lines print 2)
+amazon	C00484642	SMP	1300.00	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed
+amazon	C00897314	SF SOLIDARITY PAC	1104.11	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed
+amazon	C00724203	SOMOS PAC	750.00	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed
+amazon	C00619759	CREATIVE MAJORITY POLITICAL ACTION COMMITTEE	700.00	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed
+amazon	C00833848	BLAC PAC	600.00	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed
+amazon	C00887182	PLANNED PARENTHOOD VOTES NORTH CAROLINA	518.13	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed
+amazon	C00747121	RED SENATE	400.00	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed
+amazon	C00887323	THE PROGRESS COALITION	275.00	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed
+amazon	C00503789	DGA Action	250.00	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed
+amazon	C00914234	PARKSPAC	250.00	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed
+amazon	C00894071	LOVE AMERICA UPHOLD FREEDOM PAC	123.01	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed
+amazon	C00748582	REALLY AMERICAN PAC	100.00	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed
+amazon	C00707844	EDF ACTION VOTES	40.00	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed; one spelling of the committee's name (lines print 2)
+amazon	C00959320	MOUNTAIN WEST LEADERSHIP PAC	23.00	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed
+amazon	C00918201	STOP NEWSOM PAC	22.08	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed
+amazon	C00833566	CONSTITUTIONAL CONSERVATIVES FUND	12.71	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed
+amazon	C00777334	LIBERTY CHAMPIONS	3.80	row5_superpacs_lines.tsv, the lines of the employer and committee id, summed
