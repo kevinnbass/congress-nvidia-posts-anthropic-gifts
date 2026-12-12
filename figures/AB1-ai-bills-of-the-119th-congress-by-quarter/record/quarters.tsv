@@ -1,0 +1,9 @@
+quarter	democratic	republican	independent	ai_bills	all_bills_and_joint_resolutions	ai_bills_per_100	division	whole	read_from
+2025-Q1	6	11	0	17	3846	0.44	100 x 17 / 3846	yes	record/ai_bills.tsv and record/all_bills.tsv, column introduced
+2025-Q2	8	16	0	24	2771	0.87	100 x 24 / 2771	yes	record/ai_bills.tsv and record/all_bills.tsv, column introduced
+2025-Q3	11	19	0	30	2202	1.36	100 x 30 / 2202	yes	record/ai_bills.tsv and record/all_bills.tsv, column introduced
+2025-Q4	24	17	0	41	1907	2.15	100 x 41 / 1907	yes	record/ai_bills.tsv and record/all_bills.tsv, column introduced
+2026-Q1	21	15	1	37	2009	1.84	100 x 37 / 2009	yes	record/ai_bills.tsv and record/all_bills.tsv, column introduced
+2026-Q2	28	26	1	55	2153	2.55	100 x 55 / 2153	yes	record/ai_bills.tsv and record/all_bills.tsv, column introduced
+2026-Q3	38	27	1	66	1847	3.57	100 x 66 / 1847	yes	record/ai_bills.tsv and record/all_bills.tsv, column introduced
+2026-Q4	11	7	0	18	799	2.25	100 x 18 / 799	no: to 2026-12-04	record/ai_bills.tsv and record/all_bills.tsv, column introduced

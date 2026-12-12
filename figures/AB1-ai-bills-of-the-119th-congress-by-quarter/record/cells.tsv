@@ -1,0 +1,83 @@
+id	value	what	read_from
+ai_bills	288	the AI bills: bills and joint resolutions whose title or official title names AI, by the rule	record/ai_bills.tsv, its rows
+democratic	147	AI bills with a Democratic sponsor	record/ai_bills.tsv, column party
+republican	138	AI bills with a Republican sponsor	record/ai_bills.tsv, column party
+independent	3	AI bills with an Independent sponsor	record/ai_bills.tsv, column party
+year_2025	112	AI bills introduced in 2025	record/ai_bills.tsv, column introduced
+year_2026	176	AI bills introduced in 2026, to the last day	record/ai_bills.tsv, column introduced
+democratic_2025	49	AI bills of 2025 with a Democratic sponsor	record/ai_bills.tsv, columns party and introduced
+republican_2025	63	AI bills of 2025 with a Republican sponsor	record/ai_bills.tsv, columns party and introduced
+democratic_2026	98	AI bills of 2026 with a Democratic sponsor	record/ai_bills.tsv, columns party and introduced
+republican_2026	75	AI bills of 2026 with a Republican sponsor	record/ai_bills.tsv, columns party and introduced
+last_day	Dec. 4	the newest introduced date in the record, 2026-12-04	record/all_bills.tsv, column introduced
+all_bills	17,534	all bills and joint resolutions	record/all_bills.tsv, its rows
+all_democratic	8,476	all bills and joint resolutions with a Democratic sponsor	record/all_bills.tsv, column party
+all_republican	8,962	all bills and joint resolutions with a Republican sponsor	record/all_bills.tsv, column party
+democratic_per_100	1.73	100 x 147 / 8476	record/ai_bills.tsv; record/all_bills.tsv
+republican_per_100	1.54	100 x 138 / 8962	record/ai_bills.tsv; record/all_bills.tsv
+all_first_quarter	3,846	all bills and joint resolutions of January to March 2025	record/quarters.tsv, 2025-Q1
+all_third_quarter	1,847	all bills and joint resolutions of July to September 2026	record/quarters.tsv, 2026-Q3
+per_100_first_quarter	0.4	100 x 17 / 3846, to one decimal	record/quarters.tsv, 2025-Q1
+per_100_third_quarter	3.6	100 x 66 / 1847, to one decimal	record/quarters.tsv, 2026-Q3
+beyond_referral	40	AI bills whose latest action is more than a referral	record/ai_bills.tsv, column latest_action
+passed_the_house	7	AI bills of the House whose latest action is their receipt in the Senate	record/ai_bills.tsv, column latest_action
+distinct_titles	240	distinct titles of the AI bills, a closing "of 2025" or "of 2026" dropped	record/ai_bills.tsv, column title
+titles_in_both_chambers	44	distinct titles that stand on a House bill and a Senate bill, the year dropped	record/ai_bills.tsv, column title
+bills_of_those_titles	90	AI bills that carry those titles	record/ai_bills.tsv, column title
+titles_word_for_word_in_both	39	the same with the title compared word for word, year included	record/ai_bills.tsv, column title
+bills_of_those_word_for_word	79	AI bills that carry those titles	record/ai_bills.tsv, column title
+names_ai_outright	278	AI bills whose titles say artificial intelligence or AI	record/ai_bills.tsv, columns title and official_title
+outright_democratic	139	of those, Democratic	record/ai_bills.tsv
+outright_republican	136	of those, Republican	record/ai_bills.tsv
+outright_first_quarter	16	of those, January to March 2025	record/ai_bills.tsv
+outright_third_quarter	65	of those, July to September 2026	record/ai_bills.tsv
+close_cases	35	bills and joint resolutions left out as close cases	record/read_and_left_out.tsv, column ruling
+with_close_cases	323	the count with every close case let in	record/ai_bills.tsv; record/read_and_left_out.tsv
+wide_democratic	164	of those, Democratic	record/ai_bills.tsv; record/read_and_left_out.tsv
+wide_republican	156	of those, Republican	record/ai_bills.tsv; record/read_and_left_out.tsv
+wide_first_quarter	21	of those, January to March 2025	record/ai_bills.tsv; record/read_and_left_out.tsv
+wide_third_quarter	69	of those, July to September 2026	record/ai_bills.tsv; record/read_and_left_out.tsv
+resolutions_apart	12	simple and concurrent resolutions that name AI, counted apart	record/read_and_left_out.tsv, column ruling
+read_and_left_out	470	measures read and left out, the resolutions among them	record/read_and_left_out.tsv, its rows
+in_the_summary_only	43	measures found by the summary alone: it names AI and their two titles do not	record/read_and_left_out.tsv, column found_by
+in_a_summary	56	all measures whose summary names AI and whose two titles do not	record/read_and_left_out.tsv, columns summary_names_ai and ruling
+in_a_summary_read_by_title	13	of those, already read for a word in a title	record/read_and_left_out.tsv, columns summary_names_ai, found_by and ruling
+close_cases_law	1	close cases that became law	record/read_and_left_out.tsv, columns ruling and public_law
+data_centers_left_out	46	measures left out that name data centers in a title and not AI	record/read_and_left_out.tsv, columns title and official_title
+data_center_bills	70	bills and resolutions in the bills table of the figure DB1	record/data_center_bills_beside_this_class.tsv, its rows
+data_center_bills_in_this_class	11	of those, AI bills of this count	record/data_center_bills_beside_this_class.tsv, column in_this_class
+data_center_bills_by_title	58	of those, a title names data centers	record/data_center_bills_beside_this_class.tsv, column names_data_centers
+data_center_bills_by_text	9	of those, let in there on their text	record/data_center_bills_beside_this_class.tsv, column names_data_centers
+data_center_bills_not_named	3	of those, read there and found not to name data centers	record/data_center_bills_beside_this_class.tsv, column names_data_centers
+q2025q1	17	AI bills of the quarter 2025-Q1	record/quarters.tsv, 2025-Q1
+q2025q2	24	AI bills of the quarter 2025-Q2	record/quarters.tsv, 2025-Q2
+q2025q3	30	AI bills of the quarter 2025-Q3	record/quarters.tsv, 2025-Q3
+q2025q4	41	AI bills of the quarter 2025-Q4	record/quarters.tsv, 2025-Q4
+q2026q1	37	AI bills of the quarter 2026-Q1	record/quarters.tsv, 2026-Q1
+q2026q2	55	AI bills of the quarter 2026-Q2	record/quarters.tsv, 2026-Q2
+q2026q3	66	AI bills of the quarter 2026-Q3	record/quarters.tsv, 2026-Q3
+q2026q4	18	AI bills of the quarter 2026-Q4	record/quarters.tsv, 2026-Q4
+m2025_01	4	AI bills of January 2025	record/months.tsv, 2025-01
+m2025_02	6	AI bills of February 2025	record/months.tsv, 2025-02
+m2025_03	7	AI bills of March 2025	record/months.tsv, 2025-03
+m2025_04	5	AI bills of April 2025	record/months.tsv, 2025-04
+m2025_05	10	AI bills of May 2025	record/months.tsv, 2025-05
+m2025_06	9	AI bills of June 2025	record/months.tsv, 2025-06
+m2025_07	10	AI bills of July 2025	record/months.tsv, 2025-07
+m2025_08	4	AI bills of August 2025	record/months.tsv, 2025-08
+m2025_09	16	AI bills of September 2025	record/months.tsv, 2025-09
+m2025_10	6	AI bills of October 2025	record/months.tsv, 2025-10
+m2025_11	10	AI bills of November 2025	record/months.tsv, 2025-11
+m2025_12	25	AI bills of December 2025	record/months.tsv, 2025-12
+m2026_01	10	AI bills of January 2026	record/months.tsv, 2026-01
+m2026_02	8	AI bills of February 2026	record/months.tsv, 2026-02
+m2026_03	19	AI bills of March 2026	record/months.tsv, 2026-03
+m2026_04	13	AI bills of April 2026	record/months.tsv, 2026-04
+m2026_05	6	AI bills of May 2026	record/months.tsv, 2026-05
+m2026_06	36	AI bills of June 2026	record/months.tsv, 2026-06
+m2026_07	31	AI bills of July 2026	record/months.tsv, 2026-07
+m2026_08	13	AI bills of August 2026	record/months.tsv, 2026-08
+m2026_09	22	AI bills of September 2026	record/months.tsv, 2026-09
+m2026_10	8	AI bills of October 2026	record/months.tsv, 2026-10
+m2026_11	8	AI bills of November 2026	record/months.tsv, 2026-11
+m2026_12	2	AI bills of December 2026	record/months.tsv, 2026-12

@@ -1,0 +1,25 @@
+month	democratic	republican	independent	ai_bills	all_bills_and_joint_resolutions	ai_bills_per_100	division	whole	read_from
+2025-01	0	4	0	4	1269	0.32	100 x 4 / 1269	yes	record/ai_bills.tsv and record/all_bills.tsv, column introduced
+2025-02	3	3	0	6	1367	0.44	100 x 6 / 1367	yes	record/ai_bills.tsv and record/all_bills.tsv, column introduced
+2025-03	3	4	0	7	1210	0.58	100 x 7 / 1210	yes	record/ai_bills.tsv and record/all_bills.tsv, column introduced
+2025-04	3	2	0	5	945	0.53	100 x 5 / 945	yes	record/ai_bills.tsv and record/all_bills.tsv, column introduced
+2025-05	4	6	0	10	922	1.08	100 x 10 / 922	yes	record/ai_bills.tsv and record/all_bills.tsv, column introduced
+2025-06	1	8	0	9	904	1.00	100 x 9 / 904	yes	record/ai_bills.tsv and record/all_bills.tsv, column introduced
+2025-07	5	5	0	10	1010	0.99	100 x 10 / 1010	yes	record/ai_bills.tsv and record/all_bills.tsv, column introduced
+2025-08	2	2	0	4	300	1.33	100 x 4 / 300	yes	record/ai_bills.tsv and record/all_bills.tsv, column introduced
+2025-09	4	12	0	16	892	1.79	100 x 16 / 892	yes	record/ai_bills.tsv and record/all_bills.tsv, column introduced
+2025-10	2	4	0	6	376	1.60	100 x 6 / 376	yes	record/ai_bills.tsv and record/all_bills.tsv, column introduced
+2025-11	3	7	0	10	621	1.61	100 x 10 / 621	yes	record/ai_bills.tsv and record/all_bills.tsv, column introduced
+2025-12	19	6	0	25	910	2.75	100 x 25 / 910	yes	record/ai_bills.tsv and record/all_bills.tsv, column introduced
+2026-01	5	5	0	10	559	1.79	100 x 10 / 559	yes	record/ai_bills.tsv and record/all_bills.tsv, column introduced
+2026-02	6	2	0	8	648	1.23	100 x 8 / 648	yes	record/ai_bills.tsv and record/all_bills.tsv, column introduced
+2026-03	10	8	1	19	802	2.37	100 x 19 / 802	yes	record/ai_bills.tsv and record/all_bills.tsv, column introduced
+2026-04	6	7	0	13	728	1.79	100 x 13 / 728	yes	record/ai_bills.tsv and record/all_bills.tsv, column introduced
+2026-05	3	3	0	6	622	0.96	100 x 6 / 622	yes	record/ai_bills.tsv and record/all_bills.tsv, column introduced
+2026-06	19	16	1	36	803	4.48	100 x 36 / 803	yes	record/ai_bills.tsv and record/all_bills.tsv, column introduced
+2026-07	18	13	0	31	718	4.32	100 x 31 / 718	yes	record/ai_bills.tsv and record/all_bills.tsv, column introduced
+2026-08	8	5	0	13	383	3.39	100 x 13 / 383	yes	record/ai_bills.tsv and record/all_bills.tsv, column introduced
+2026-09	12	9	1	22	746	2.95	100 x 22 / 746	yes	record/ai_bills.tsv and record/all_bills.tsv, column introduced
+2026-10	5	3	0	8	325	2.46	100 x 8 / 325	yes	record/ai_bills.tsv and record/all_bills.tsv, column introduced
+2026-11	4	4	0	8	361	2.22	100 x 8 / 361	yes	record/ai_bills.tsv and record/all_bills.tsv, column introduced
+2026-12	2	0	0	2	113	1.77	100 x 2 / 113	no: to 2026-12-04	record/ai_bills.tsv and record/all_bills.tsv, column introduced

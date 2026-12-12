@@ -1,0 +1,26 @@
+element_id	kind	size_px_on_1500	text	rests_on
+big	large number	226	288	ai_bills
+h1	headline	60	AI bills in this Congress. 17 in the first quarter of 2025. 66 in the third quarter of 2026.	q2025q1; q2026q3
+sub	rule line	31	An AI bill here: a bill or joint resolution whose title names artificial intelligence, a chatbot, a deepfake or another form of AI.	typed
+key.d	legend	36	Democratic sponsor: 147	democratic
+key.r	legend	36	Republican sponsor: 138	republican
+share	note	38	Of every 100 bills of any kind, 0.4 were AI bills in the first quarter of 2025 (17 of 3,846) and 3.6 in the third quarter of 2026 (66 of 1,847).	per_100_first_quarter; q2025q1; all_first_quarter; per_100_third_quarter; q2026q3; all_third_quarter
+foot	foot	26	Source: the bill record of the 119th Congress (govinfo.gov), saved Dec. 8, 2026. Counted: bills whose titles name AI. The 3 bills of an Independent sponsor are the grey tips.	independent
+year.2025	year	46	2025	typed
+val.2025-Q1	value	88	17	q2025q1
+x.2025-Q1	quarter	31	Jan.-Mar.	typed
+val.2025-Q2	value	60	24	q2025q2
+x.2025-Q2	quarter	31	Apr.-June	typed
+val.2025-Q3	value	60	30	q2025q3
+x.2025-Q3	quarter	31	July-Sept.	typed
+val.2025-Q4	value	60	41	q2025q4
+x.2025-Q4	quarter	31	Oct.-Dec.	typed
+year.2026	year	46	2026	typed
+val.2026-Q1	value	60	37	q2026q1
+x.2026-Q1	quarter	31	Jan.-Mar.	typed
+val.2026-Q2	value	60	55	q2026q2
+x.2026-Q2	quarter	31	Apr.-June	typed
+val.2026-Q3	value	88	66	q2026q3
+x.2026-Q3	quarter	31	July-Sept.	typed
+val.2026-Q4	value	60	18	q2026q4
+x.2026-Q4	quarter	31	to Dec. 4	last_day

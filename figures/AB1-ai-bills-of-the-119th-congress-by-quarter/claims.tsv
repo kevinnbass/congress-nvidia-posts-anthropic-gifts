@@ -1,0 +1,19 @@
+n	text	sentence	rests_on	test
+1	headline	288 AI bills in this Congress. 17 in the first quarter of 2025. 66 in the third quarter of 2026.	q2025q1; q2026q3; ai_bills	lowest_and_highest_whole_quarter
+2	picture	Of every 100 bills of any kind, 0.4 were AI bills in the first quarter of 2025 (17 of 3,846) and 3.6 in the third quarter of 2026 (66 of 1,847).	per_100_first_quarter; q2025q1; all_first_quarter; per_100_third_quarter; q2026q3; all_third_quarter	shares_are_the_divisions
+3	claim	Congress filed 17 AI bills in the first quarter of 2025 and 66 in the third quarter of 2026.	q2025q1; q2026q3	lowest_and_highest_whole_quarter
+4	claim	That makes 288 in this Congress, to Dec. 4.	ai_bills; last_day	none
+5	claim	The two parties are near even: 147 have a Democratic sponsor, 138 a Republican.	democratic; republican	near_even
+6	claim_b	Congress filed 3,846 bills of every kind in the first quarter of 2025 and 1,847 in the third quarter of 2026.	all_first_quarter; all_third_quarter	down_and_up
+7	claim_b	AI bills went the other way: 17, then 66.	q2025q1; q2026q3	down_and_up
+8	claim_b	Of every 100 bills, 0.4 were AI bills in the first of those quarters and 3.6 in the second.	per_100_first_quarter; per_100_third_quarter	none
+9	medium	It opens on the first day, in January of last year. A bill about what Medicare pays for items that involve artificial intelligence.	record/ai_bills.tsv	first_day_medicare
+10	medium	That whole quarter, Congress filed 17 AI bills.	q2025q1	none
+11	medium	Now read the titles from the third quarter of this year. The AI Kill Switch Act. The AI Emergency Button Act. The AI Tax and Work Protection Act. The Ban Artificial Superintelligence Act.	record/ai_bills.tsv	titles_of_the_third_quarter
+12	medium	In that one quarter, Congress filed 66.	q2026q3	none
+13	medium	It filed fewer than half as many bills of every kind as in that first quarter.	all_first_quarter; all_third_quarter	half_of_all_bills
+14	medium	By then Congress was filing nearly four times as many AI bills a quarter as at the start.	q2025q1; q2026q3	nearly_four_times
+15	medium	The two parties are near even. Democrats sponsored 147 AI bills in this Congress, Republicans 138.	democratic; republican	near_even
+16	first line	Congress has filed 288 AI bills in under two years.	ai_bills	under_two_years
+17	first line	Congress filed 66 AI bills in a single quarter.	q2026q3	none
+18	first line	Congress is filing half as many bills as it did in early 2025, and nearly four times as many AI bills.	all_first_quarter; all_third_quarter; q2025q1; q2026q3	half_of_all_bills

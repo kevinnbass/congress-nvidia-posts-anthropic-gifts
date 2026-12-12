@@ -1,0 +1,75 @@
+view	element_id	kind	size_px_on_1500	frame	read_from
+both	big	large number	226	{ai_bills}	typed in this folder; its slots in braces are filled from record/cells.tsv
+quarter	h1	headline	60	AI bills in this Congress. {q2025q1} in the first quarter of 2025. {q2026q3} in the third quarter of 2026.	typed in this folder; its slots in braces are filled from record/cells.tsv
+month	h1	headline	60	AI bills in this Congress. {m2025_01} in January 2025. {m2026_06} in June 2026.	typed in this folder; its slots in braces are filled from record/cells.tsv
+both	sub	rule line	31	An AI bill here: a bill or joint resolution whose title names artificial intelligence, a chatbot, a deepfake or another form of AI.	typed in this folder; its slots in braces are filled from record/cells.tsv
+both	key.d	legend	36	Democratic sponsor: {democratic}	typed in this folder; its slots in braces are filled from record/cells.tsv
+both	key.r	legend	36	Republican sponsor: {republican}	typed in this folder; its slots in braces are filled from record/cells.tsv
+quarter	share	note	38	Of every 100 bills of any kind, {per_100_first_quarter} were AI bills in the first quarter of 2025 ({q2025q1} of {all_first_quarter}) and {per_100_third_quarter} in the third quarter of 2026 ({q2026q3} of {all_third_quarter}).	typed in this folder; its slots in braces are filled from record/cells.tsv
+both	foot	foot	26	Source: the bill record of the 119th Congress (govinfo.gov), saved Dec. 8, 2026. Counted: bills whose titles name AI. The {independent} bills of an Independent sponsor are the grey tips.	typed in this folder; its slots in braces are filled from record/cells.tsv
+both	year.2025	year	46	2025	typed in this folder; its slots in braces are filled from record/cells.tsv
+quarter	val.2025-Q1	value	88	{q2025q1}	typed in this folder; its slots in braces are filled from record/cells.tsv
+quarter	x.2025-Q1	quarter	31	Jan.-Mar.	typed in this folder; its slots in braces are filled from record/cells.tsv
+quarter	val.2025-Q2	value	60	{q2025q2}	typed in this folder; its slots in braces are filled from record/cells.tsv
+quarter	x.2025-Q2	quarter	31	Apr.-June	typed in this folder; its slots in braces are filled from record/cells.tsv
+quarter	val.2025-Q3	value	60	{q2025q3}	typed in this folder; its slots in braces are filled from record/cells.tsv
+quarter	x.2025-Q3	quarter	31	July-Sept.	typed in this folder; its slots in braces are filled from record/cells.tsv
+quarter	val.2025-Q4	value	60	{q2025q4}	typed in this folder; its slots in braces are filled from record/cells.tsv
+quarter	x.2025-Q4	quarter	31	Oct.-Dec.	typed in this folder; its slots in braces are filled from record/cells.tsv
+month	val.2025-01	value	42	{m2025_01}	typed in this folder; its slots in braces are filled from record/cells.tsv
+month	x.2025-01	month	23	Jan.	typed in this folder; its slots in braces are filled from record/cells.tsv
+month	val.2025-02	value	36	{m2025_02}	typed in this folder; its slots in braces are filled from record/cells.tsv
+month	x.2025-02	month	23	Feb.	typed in this folder; its slots in braces are filled from record/cells.tsv
+month	val.2025-03	value	36	{m2025_03}	typed in this folder; its slots in braces are filled from record/cells.tsv
+month	x.2025-03	month	23	Mar.	typed in this folder; its slots in braces are filled from record/cells.tsv
+month	val.2025-04	value	36	{m2025_04}	typed in this folder; its slots in braces are filled from record/cells.tsv
+month	x.2025-04	month	23	Apr.	typed in this folder; its slots in braces are filled from record/cells.tsv
+month	val.2025-05	value	36	{m2025_05}	typed in this folder; its slots in braces are filled from record/cells.tsv
+month	x.2025-05	month	23	May	typed in this folder; its slots in braces are filled from record/cells.tsv
+month	val.2025-06	value	36	{m2025_06}	typed in this folder; its slots in braces are filled from record/cells.tsv
+month	x.2025-06	month	23	June	typed in this folder; its slots in braces are filled from record/cells.tsv
+month	val.2025-07	value	36	{m2025_07}	typed in this folder; its slots in braces are filled from record/cells.tsv
+month	x.2025-07	month	23	July	typed in this folder; its slots in braces are filled from record/cells.tsv
+month	val.2025-08	value	36	{m2025_08}	typed in this folder; its slots in braces are filled from record/cells.tsv
+month	x.2025-08	month	23	Aug.	typed in this folder; its slots in braces are filled from record/cells.tsv
+month	val.2025-09	value	36	{m2025_09}	typed in this folder; its slots in braces are filled from record/cells.tsv
+month	x.2025-09	month	23	Sept.	typed in this folder; its slots in braces are filled from record/cells.tsv
+month	val.2025-10	value	36	{m2025_10}	typed in this folder; its slots in braces are filled from record/cells.tsv
+month	x.2025-10	month	23	Oct.	typed in this folder; its slots in braces are filled from record/cells.tsv
+month	val.2025-11	value	36	{m2025_11}	typed in this folder; its slots in braces are filled from record/cells.tsv
+month	x.2025-11	month	23	Nov.	typed in this folder; its slots in braces are filled from record/cells.tsv
+month	val.2025-12	value	36	{m2025_12}	typed in this folder; its slots in braces are filled from record/cells.tsv
+month	x.2025-12	month	23	Dec.	typed in this folder; its slots in braces are filled from record/cells.tsv
+both	year.2026	year	46	2026	typed in this folder; its slots in braces are filled from record/cells.tsv
+quarter	val.2026-Q1	value	60	{q2026q1}	typed in this folder; its slots in braces are filled from record/cells.tsv
+quarter	x.2026-Q1	quarter	31	Jan.-Mar.	typed in this folder; its slots in braces are filled from record/cells.tsv
+quarter	val.2026-Q2	value	60	{q2026q2}	typed in this folder; its slots in braces are filled from record/cells.tsv
+quarter	x.2026-Q2	quarter	31	Apr.-June	typed in this folder; its slots in braces are filled from record/cells.tsv
+quarter	val.2026-Q3	value	88	{q2026q3}	typed in this folder; its slots in braces are filled from record/cells.tsv
+quarter	x.2026-Q3	quarter	31	July-Sept.	typed in this folder; its slots in braces are filled from record/cells.tsv
+quarter	val.2026-Q4	value	60	{q2026q4}	typed in this folder; its slots in braces are filled from record/cells.tsv
+quarter	x.2026-Q4	quarter	31	to {last_day}	typed in this folder; its slots in braces are filled from record/cells.tsv
+month	val.2026-01	value	36	{m2026_01}	typed in this folder; its slots in braces are filled from record/cells.tsv
+month	x.2026-01	month	23	Jan.	typed in this folder; its slots in braces are filled from record/cells.tsv
+month	val.2026-02	value	36	{m2026_02}	typed in this folder; its slots in braces are filled from record/cells.tsv
+month	x.2026-02	month	23	Feb.	typed in this folder; its slots in braces are filled from record/cells.tsv
+month	val.2026-03	value	36	{m2026_03}	typed in this folder; its slots in braces are filled from record/cells.tsv
+month	x.2026-03	month	23	Mar.	typed in this folder; its slots in braces are filled from record/cells.tsv
+month	val.2026-04	value	36	{m2026_04}	typed in this folder; its slots in braces are filled from record/cells.tsv
+month	x.2026-04	month	23	Apr.	typed in this folder; its slots in braces are filled from record/cells.tsv
+month	val.2026-05	value	36	{m2026_05}	typed in this folder; its slots in braces are filled from record/cells.tsv
+month	x.2026-05	month	23	May	typed in this folder; its slots in braces are filled from record/cells.tsv
+month	val.2026-06	value	42	{m2026_06}	typed in this folder; its slots in braces are filled from record/cells.tsv
+month	x.2026-06	month	23	June	typed in this folder; its slots in braces are filled from record/cells.tsv
+month	val.2026-07	value	36	{m2026_07}	typed in this folder; its slots in braces are filled from record/cells.tsv
+month	x.2026-07	month	23	July	typed in this folder; its slots in braces are filled from record/cells.tsv
+month	val.2026-08	value	36	{m2026_08}	typed in this folder; its slots in braces are filled from record/cells.tsv
+month	x.2026-08	month	23	Aug.	typed in this folder; its slots in braces are filled from record/cells.tsv
+month	val.2026-09	value	36	{m2026_09}	typed in this folder; its slots in braces are filled from record/cells.tsv
+month	x.2026-09	month	23	Sept.	typed in this folder; its slots in braces are filled from record/cells.tsv
+month	val.2026-10	value	36	{m2026_10}	typed in this folder; its slots in braces are filled from record/cells.tsv
+month	x.2026-10	month	23	Oct.	typed in this folder; its slots in braces are filled from record/cells.tsv
+month	val.2026-11	value	36	{m2026_11}	typed in this folder; its slots in braces are filled from record/cells.tsv
+month	x.2026-11	month	23	Nov.	typed in this folder; its slots in braces are filled from record/cells.tsv
+month	val.2026-12	value	36	{m2026_12}	typed in this folder; its slots in braces are filled from record/cells.tsv
+month	x.2026-12	month	23	Dec. 1-4	typed in this folder; its slots in braces are filled from record/cells.tsv
