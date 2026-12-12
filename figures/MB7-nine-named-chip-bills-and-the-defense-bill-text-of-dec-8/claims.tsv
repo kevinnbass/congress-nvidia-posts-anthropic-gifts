@@ -1,0 +1,47 @@
+n	where	sentence	rests_on
+1	the entry	4 of the 5 chip and AI trade acts named in lobbying reports filed for Anthropic are in the defense bill text the House posted on Dec. 8, by title or in a version.	A.in; A.n; DB.text_day
+2	the entry	The 5 acts are 9 bills: by title 2 acts (3 bills), without the name 2 acts (4 bills), not by name 1 act (2 bills); 7 of the 9 bills are in the text.	A.n; D.named; A.title; B.title; A.noname; B.noname; A.not; B.not; B.in
+3	the entry	Lobbying reports filed for Anthropic name 9 of the 34 bills on the list and 9 of the 23 chip and AI trade measures of this Congress; the other 14 are not named.	D.named; L.n; D.n; D.other
+4	the entry	10 reports filed for Anthropic name one of the 9 by number: 4 in-house, 6 by 2 outside firms, 2025 Q4 to 2026 Q3.	AF.n; D.named; AF.own_n; AF.outside_n; AF.firms_n; AF.quarters
+5	the entry	Of the 49 namings in those reports, 0 carry a word of support or opposition.	N.n; N.position_words
+6	the entry	The reports read run 2025 Q1 to 2026 Q3, searched Dec. 8, 2026; none names H.R. 11244.	RR.first; RR.last; RR.searched_washington; H.bill; L.has_hr11244
+7	the entry	Each of the 9 bills is named in the reports of 5 to 36 clients, Anthropic among them.	D.named; K.min; K.max
+8	the entry	The text is H.R. 11244, numbered on the House floor page on Dec. 8, 2026.	H.bill; H.numbered
+9	the entry	On Dec. 10, 2026, roll call 350 on H. Res. 1691, On Ordering the Previous Question, Passed, 212 to 210.	H.r350.day; H.r350.roll; H.r350.legis; H.r350.question; H.r350.result; H.r350.yeas; H.r350.nays
+10	the entry	The same day, roll call 351 on H. Res. 1691, On Agreeing to the Resolution, Failed, 197 to 224 (read Dec. 11, 2026).	H.r351.roll; H.r351.legis; H.r351.question; H.r351.result; H.r351.yeas; H.r351.nays; H.read_washington
+11	the entry	Of the 14 measures the reports do not name, none has a title in the text: 104 title forms searched, none found.	O2.n; O2.forms; O2.forms_found
+12	the entry	One is in it without its name: H.R. 8287, as Sec. 10322(e): 302 of the subsection's 673 runs (44.9%) stand in section 3 of the bill as introduced; with enumerators taken off both, 72.6%.	O2.class_a_bills; O2.class_a_n; SH.hr8287.part; SH.hr8287.version; SH.hr8287.in_bill; SH.hr8287.part_runs; SH.hr8287.pct; SH.hr8287.enumerators_off.pct
+13	the entry	For three more (H.R. 8306, S. 3374, H.R. 6879) a provision has a counterpart in Sec. 10321 in shared words.	O2.class_b_n; O2.class_b_bills; O2.class_b
+14	the entry	Three more (H.R. 6058, S. 5400, H.R. 6275) share a subject with a section, in other words.	O2.class_c_n; O2.class_c_bills; O2.class_c
+15	the entry	Seven were not found (H.R. 6207, S. 3301, H.R. 6322, S. 1473, H.R. 6996, S. 321, S.Res. 598).	O2.class_d_n; O2.class_d_bills; O2.class_d
+16	the entry	By act, 1 of the 11 acts the 14 make is in the text.	O2.acts_in; O2.acts_n; O2.n
+17	the entry	S. 5252 is in the text under its own long title (Subtitle B, Secs. 10311 to 10316), changed: 1601 of the subtitle's 3368 runs (47.5%) stand in the bill as introduced.	s5252.number; DB.subtitle_B; SH.s5252.in_bill; SH.s5252.part_runs; SH.s5252.pct
+18	the entry	898 of the subtitle's runs (26.7%) stand in H.R. 8283, a House bill outside the 23.	SH.hr8283.in_bill; SH.hr8283.pct; NT.number; D.n
+19	the entry	Of the 2749 runs of Sec. 10323, 447 (16.3%) stand in the House committee's text of H.R. 8170, 338 (12.3%) in the bill as introduced and 508 (18.5%) in S. 4281.	SH.hr8170.part; SH.hr8170.part_runs; SH.hr8170.committee.in_bill; SH.hr8170.committee.pct; hr8170.number; SH.hr8170.in_bill; SH.hr8170.pct; SH.s4281.in_bill; SH.s4281.pct; s4281.number
+20	the entry	226 of the 1745 runs of Sec. 10321 (13.0%) stand in H.R. 5885.	SH.hr5885.in_bill; SH.hr5885.part_runs; SH.hr5885.part; SH.hr5885.pct; hr5885.number
+21	the entry	The reports read, 56 filings of 2025 Q1 to 2026 Q3, name none of the 14 by number.	RR.filings; RR.first; RR.last; D.other
+22	the entry	The text is 4,110 pages, stamped December 8, 2026 (5:30 p.m.).	DB.pages; DB.text_stamp
+23	short text	4 of the 5 chip and AI trade acts named in lobbying reports filed for Anthropic are in the defense bill text the House posted on Dec. 8, by title or in a version.	A.in; A.n; DB.text_day
+24	short text	That is 7 of the 9 bills.	B.in; D.named
+25	short text	On Dec. 10 the rule to take up that bill failed in the House, 197 to 224.	H.r351.day; H.r351.legis; H.r351.result; H.r351.yeas; H.r351.nays
+26	long text	Lobbying reports filed for Anthropic name nine chip and AI trade bills.	D.named; AF.n
+27	long text	Seven of them are in the House's defense bill text of December 8, by title or in a version.	B.in; DB.text_day
+28	long text	I went to the reports and to every page of that text, and what I found was five acts.	A.n; DB.pages
+29	long text	Four of them are inside.	A.in
+30	long text	Section 10301 gives a subtitle its short title: "Chip Security Act".	DB.subtitle_A; DB.s1705.title_printed
+31	long text	Five reports filed for Anthropic name the Senate bill of that name.	AF.s1705.reports; s1705.short_title
+32	long text	But the subtitle stands in the House committee's form, not the Senate's.	DB.s1705.summary
+33	long text	The next subtitle carries a long title: "Blocking Large-Scale Adversarial Distillation Efforts Act of 2026".	DB.subtitle_B; DB.s5252.title_printed
+34	long text	That is the title of S. 5252, the BLADE Act.	s5252.number; s5252.short_title; DB.s5252.title_printed
+35	long text	Of the reports filed for Anthropic, one names it: the in-house report for the third quarter of 2026.	AF.s5252.reports; AF.s5252.filers; AF.s5252.quarters
+36	long text	It is changed: its 50 percent rule and its waiver for the President are not in the text.	A.blade.words; SC.s5252.rows; SC.s5252.C73; SC.s5252.C80
+37	long text	The AI OVERWATCH Act is in the text without its name, in the form of a July amendment.	A.overwatch.kind; A.overwatch.words; hr6875.short_title
+38	long text	Reports filed for Anthropic name both of the act's bills.	A.overwatch.bills; AF.s4456.reports; AF.hr6875.reports
+39	long text	And the MATCH Act is in without its name, narrowed.	A.match.kind; A.match.words; hr8170.short_title
+40	long text	The GAIN AI Act is not in by name.	A.gain_ai.kind; A.gain_ai.name
+41	long text	But two of its provisions are, in the AI OVERWATCH section.	A.gain_ai.words; A.gain_ai.provisions_in; A.overwatch.where
+42	long text	Four of the five acts named in reports filed for Anthropic are in the defense bill text.	A.in; A.n
+43	long text	Three of those four are the acts of the post above.	Q.post_acts_in; Q.post_acts_n; A.in
+44	long text	The bill has a number now: H.R. 11244.	H.bill; H.numbered
+45	long text	On December 10 the House voted on the rule to take it up.	H.r351.day; H.r351.legis
+46	long text	The rule failed, 197 to 224.	H.r351.result; H.r351.yeas; H.r351.nays

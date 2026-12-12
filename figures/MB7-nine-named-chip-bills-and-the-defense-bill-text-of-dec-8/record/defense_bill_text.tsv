@@ -1,0 +1,13 @@
+item	value	read_from_sha256
+address	https://docs.house.gov/billsthisweek/20261207/NDAA27_HR_xml.pdf	a540dbf42388d6ed03cf9031f8af3168cb626ac1522b4209c9e2f1f9af2d22a6 (the text; not in the repository; its address is the first row)
+stamp_as_printed_on_each_page	December 8, 2026 (5:30 p.m.)	a540dbf42388d6ed03cf9031f8af3168cb626ac1522b4209c9e2f1f9af2d22a6 (the text; not in the repository; its address is the first row)
+day	2026-12-08	a540dbf42388d6ed03cf9031f8af3168cb626ac1522b4209c9e2f1f9af2d22a6 (the text; not in the repository; its address is the first row)
+pages	4110	a540dbf42388d6ed03cf9031f8af3168cb626ac1522b4209c9e2f1f9af2d22a6 (the text; not in the repository; its address is the first row)
+saved_utc	2026-12-09T20:12:22Z	a540dbf42388d6ed03cf9031f8af3168cb626ac1522b4209c9e2f1f9af2d22a6 (the text; not in the repository; its address is the first row)
+bytes	11705485	a540dbf42388d6ed03cf9031f8af3168cb626ac1522b4209c9e2f1f9af2d22a6 (the text; not in the repository; its address is the first row)
+pdf_sha256	a540dbf42388d6ed03cf9031f8af3168cb626ac1522b4209c9e2f1f9af2d22a6	a540dbf42388d6ed03cf9031f8af3168cb626ac1522b4209c9e2f1f9af2d22a6 (the text; not in the repository; its address is the first row)
+text_layer	pdftotext -layout (no OCR)	a540dbf42388d6ed03cf9031f8af3168cb626ac1522b4209c9e2f1f9af2d22a6 (the text; not in the repository; its address is the first row)
+text_layer_sha256	952ef2d81914b1f18f30818be7e3161e5b64999fffa130dcbb3ff26b2c834aa1	a540dbf42388d6ed03cf9031f8af3168cb626ac1522b4209c9e2f1f9af2d22a6 (the text; not in the repository; its address is the first row)
+title_of_the_chip_sections	TITLE CIII—FOREIGN AFFAIRS MATTERS	a540dbf42388d6ed03cf9031f8af3168cb626ac1522b4209c9e2f1f9af2d22a6 (the text; not in the repository; its address is the first row)
+subtitle_A_sections	10301 10302 10303 10304 10305 10306	a540dbf42388d6ed03cf9031f8af3168cb626ac1522b4209c9e2f1f9af2d22a6 (the text; not in the repository; its address is the first row)
+subtitle_B_sections	10311 10312 10313 10314 10315 10316	a540dbf42388d6ed03cf9031f8af3168cb626ac1522b4209c9e2f1f9af2d22a6 (the text; not in the repository; its address is the first row)

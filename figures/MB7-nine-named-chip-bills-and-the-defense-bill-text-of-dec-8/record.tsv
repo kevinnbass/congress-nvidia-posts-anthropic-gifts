@@ -1,0 +1,344 @@
+id	kind	value	printed	what	source
+hr3447.number	text	H.R. 3447	H.R. 3447	the bill's number	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+hr3447.short_title	text	Chip Security Act	Chip Security Act	the short title as the record prints it	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+hr3447.sponsor	text	Rep. Huizenga, Bill [R-MI-4]	Rep. Huizenga, Bill [R-MI-4]	the sponsor as the record prints it	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+hr3447.surname	text	Rep. Huizenga, Bill [R-MI-4]	Huizenga	the sponsor's surname	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+hr3447.introduced	date	2025-05-15	May 15, 2025	introduced	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+hr3447.furthest	text	ordered	ordered	the furthest station of its own record	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+hr3447.furthest_date	date	2026-03-26	March 26, 2026	the day of that station	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+hr5885.number	text	H.R. 5885	H.R. 5885	the bill's number	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+hr5885.short_title	text	GAIN AI Act of 2025	GAIN AI Act of 2025	the short title as the record prints it	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+hr5885.sponsor	text	Rep. Moolenaar, John R. [R-MI-2]	Rep. Moolenaar, John R. [R-MI-2]	the sponsor as the record prints it	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+hr5885.surname	text	Rep. Moolenaar, John R. [R-MI-2]	Moolenaar	the sponsor's surname	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+hr5885.introduced	date	2025-10-31	Oct. 31, 2025	introduced	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+hr5885.furthest	text	referred	referred	the furthest station of its own record	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+hr5885.furthest_date	date	2025-10-31	Oct. 31, 2025	the day of that station	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+hr6875.number	text	H.R. 6875	H.R. 6875	the bill's number	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+hr6875.short_title	text	AI OVERWATCH Act	AI OVERWATCH Act	the short title as the record prints it	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+hr6875.sponsor	text	Rep. Mast, Brian J. [R-FL-21]	Rep. Mast, Brian J. [R-FL-21]	the sponsor as the record prints it	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+hr6875.surname	text	Rep. Mast, Brian J. [R-FL-21]	Mast	the sponsor's surname	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+hr6875.introduced	date	2025-12-18	Dec. 18, 2025	introduced	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+hr6875.furthest	text	ordered	ordered	the furthest station of its own record	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+hr6875.furthest_date	date	2026-01-21	Jan. 21, 2026	the day of that station	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+hr8170.number	text	H.R. 8170	H.R. 8170	the bill's number	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+hr8170.short_title	text	MATCH Act	MATCH Act	the short title as the record prints it	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+hr8170.sponsor	text	Rep. Baumgartner, Michael [R-WA-5]	Rep. Baumgartner, Michael [R-WA-5]	the sponsor as the record prints it	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+hr8170.surname	text	Rep. Baumgartner, Michael [R-WA-5]	Baumgartner	the sponsor's surname	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+hr8170.introduced	date	2026-04-02	April 2, 2026	introduced	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+hr8170.furthest	text	ordered	ordered	the furthest station of its own record	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+hr8170.furthest_date	date	2026-04-22	April 22, 2026	the day of that station	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+s1705.number	text	S. 1705	S. 1705	the bill's number	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+s1705.short_title	text	Chip Security Act	Chip Security Act	the short title as the record prints it	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+s1705.sponsor	text	Sen. Cotton, Tom [R-AR]	Sen. Cotton, Tom [R-AR]	the sponsor as the record prints it	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+s1705.surname	text	Sen. Cotton, Tom [R-AR]	Cotton	the sponsor's surname	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+s1705.introduced	date	2025-05-08	May 8, 2025	introduced	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+s1705.furthest	text	referred	referred	the furthest station of its own record	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+s1705.furthest_date	date	2025-05-08	May 8, 2025	the day of that station	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+s3150.number	text	S. 3150	S. 3150	the bill's number	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+s3150.short_title	text	GAIN AI Act of 2025	GAIN AI Act of 2025	the short title as the record prints it	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+s3150.sponsor	text	Sen. Banks, Jim [R-IN]	Sen. Banks, Jim [R-IN]	the sponsor as the record prints it	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+s3150.surname	text	Sen. Banks, Jim [R-IN]	Banks	the sponsor's surname	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+s3150.introduced	date	2025-11-06	Nov. 6, 2025	introduced	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+s3150.furthest	text	referred	referred	the furthest station of its own record	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+s3150.furthest_date	date	2025-11-06	Nov. 6, 2025	the day of that station	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+s4281.number	text	S. 4281	S. 4281	the bill's number	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+s4281.short_title	text	Multilateral Alignment of Technology Controls on Hardware (MATCH) Act	Multilateral Alignment of Technology Controls on Hardware (MATCH) Act	the short title as the record prints it	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+s4281.sponsor	text	Sen. Ricketts, Pete [R-NE]	Sen. Ricketts, Pete [R-NE]	the sponsor as the record prints it	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+s4281.surname	text	Sen. Ricketts, Pete [R-NE]	Ricketts	the sponsor's surname	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+s4281.introduced	date	2026-04-13	April 13, 2026	introduced	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+s4281.furthest	text	referred	referred	the furthest station of its own record	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+s4281.furthest_date	date	2026-04-13	April 13, 2026	the day of that station	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+s4456.number	text	S. 4456	S. 4456	the bill's number	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+s4456.short_title	text	AI OVERWATCH Act	AI OVERWATCH Act	the short title as the record prints it	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+s4456.sponsor	text	Sen. Banks, Jim [R-IN]	Sen. Banks, Jim [R-IN]	the sponsor as the record prints it	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+s4456.surname	text	Sen. Banks, Jim [R-IN]	Banks	the sponsor's surname	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+s4456.introduced	date	2026-04-30	April 30, 2026	introduced	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+s4456.furthest	text	referred	referred	the furthest station of its own record	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+s4456.furthest_date	date	2026-04-30	April 30, 2026	the day of that station	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+s5252.number	text	S. 5252	S. 5252	the bill's number	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+s5252.short_title	text	BLADE Act	BLADE Act	the short title as the record prints it	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+s5252.sponsor	text	Sen. Hagerty, Bill [R-TN]	Sen. Hagerty, Bill [R-TN]	the sponsor as the record prints it	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+s5252.surname	text	Sen. Hagerty, Bill [R-TN]	Hagerty	the sponsor's surname	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+s5252.introduced	date	2026-08-05	Aug. 5, 2026	introduced	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+s5252.furthest	text	referred	referred	the furthest station of its own record	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+s5252.furthest_date	date	2026-08-05	Aug. 5, 2026	the day of that station	the bill record of the 119th Congress (govinfo.gov BILLSTATUS), record/bills.tsv
+AF.hr3447.reports	number	3	3	reports filed for Anthropic that name the bill by number	record/filings.tsv and record/namings.tsv (the reports filed for Anthropic that name one of the nine by number)
+AF.hr3447.quarters	quarter	2026 Q2 to 2026 Q3	2026 Q2 to 2026 Q3	the quarters of the first and the last of those reports	record/filings.tsv and record/namings.tsv (the reports filed for Anthropic that name one of the nine by number)
+AF.hr3447.first_q	quarter	2026 Q2	2026 Q2	the quarter of the first of those reports	record/filings.tsv and record/namings.tsv (the reports filed for Anthropic that name one of the nine by number)
+AF.hr3447.last_q	quarter	2026 Q3	2026 Q3	the quarter of the last of those reports	record/filings.tsv and record/namings.tsv (the reports filed for Anthropic that name one of the nine by number)
+AF.hr3447.filers	text	AQUIA GROUP INC.: 2026 Q3; FIERCE GOVERNMENT RELATIONS: 2026 Q2 2026 Q3	Aquia Group Inc. 2026 Q3; Fierce Government Relations 2026 Q2, Q3	the filers of those reports, Anthropic in-house first, with the quarters of each	record/filings.tsv and record/namings.tsv (the reports filed for Anthropic that name one of the nine by number)
+AF.hr3447.in_house	text	no	no	named in an in-house report	record/filings.tsv and record/namings.tsv (the reports filed for Anthropic that name one of the nine by number)
+AF.hr5885.reports	number	1	1	reports filed for Anthropic that name the bill by number	record/filings.tsv and record/namings.tsv (the reports filed for Anthropic that name one of the nine by number)
+AF.hr5885.quarters	quarter	2025 Q4 to 2025 Q4	2025 Q4	the quarters of the first and the last of those reports	record/filings.tsv and record/namings.tsv (the reports filed for Anthropic that name one of the nine by number)
+AF.hr5885.first_q	quarter	2025 Q4	2025 Q4	the quarter of the first of those reports	record/filings.tsv and record/namings.tsv (the reports filed for Anthropic that name one of the nine by number)
+AF.hr5885.last_q	quarter	2025 Q4	2025 Q4	the quarter of the last of those reports	record/filings.tsv and record/namings.tsv (the reports filed for Anthropic that name one of the nine by number)
+AF.hr5885.filers	text	ANTHROPIC: 2025 Q4	Anthropic (in-house) 2025 Q4	the filers of those reports, Anthropic in-house first, with the quarters of each	record/filings.tsv and record/namings.tsv (the reports filed for Anthropic that name one of the nine by number)
+AF.hr5885.in_house	text	yes	yes	named in an in-house report	record/filings.tsv and record/namings.tsv (the reports filed for Anthropic that name one of the nine by number)
+AF.hr6875.reports	number	8	8	reports filed for Anthropic that name the bill by number	record/filings.tsv and record/namings.tsv (the reports filed for Anthropic that name one of the nine by number)
+AF.hr6875.quarters	quarter	2026 Q1 to 2026 Q3	2026 Q1 to 2026 Q3	the quarters of the first and the last of those reports	record/filings.tsv and record/namings.tsv (the reports filed for Anthropic that name one of the nine by number)
+AF.hr6875.first_q	quarter	2026 Q1	2026 Q1	the quarter of the first of those reports	record/filings.tsv and record/namings.tsv (the reports filed for Anthropic that name one of the nine by number)
+AF.hr6875.last_q	quarter	2026 Q3	2026 Q3	the quarter of the last of those reports	record/filings.tsv and record/namings.tsv (the reports filed for Anthropic that name one of the nine by number)
+AF.hr6875.filers	text	ANTHROPIC: 2026 Q1 2026 Q2 2026 Q3; AQUIA GROUP INC.: 2026 Q1 2026 Q2 2026 Q3; FIERCE GOVERNMENT RELATIONS: 2026 Q2 2026 Q3	Anthropic (in-house) 2026 Q1, Q2, Q3; Aquia Group Inc. 2026 Q1, Q2, Q3; Fierce Government Relations 2026 Q2, Q3	the filers of those reports, Anthropic in-house first, with the quarters of each	record/filings.tsv and record/namings.tsv (the reports filed for Anthropic that name one of the nine by number)
+AF.hr6875.in_house	text	yes	yes	named in an in-house report	record/filings.tsv and record/namings.tsv (the reports filed for Anthropic that name one of the nine by number)
+AF.hr8170.reports	number	5	5	reports filed for Anthropic that name the bill by number	record/filings.tsv and record/namings.tsv (the reports filed for Anthropic that name one of the nine by number)
+AF.hr8170.quarters	quarter	2026 Q2 to 2026 Q3	2026 Q2 to 2026 Q3	the quarters of the first and the last of those reports	record/filings.tsv and record/namings.tsv (the reports filed for Anthropic that name one of the nine by number)
+AF.hr8170.first_q	quarter	2026 Q2	2026 Q2	the quarter of the first of those reports	record/filings.tsv and record/namings.tsv (the reports filed for Anthropic that name one of the nine by number)
+AF.hr8170.last_q	quarter	2026 Q3	2026 Q3	the quarter of the last of those reports	record/filings.tsv and record/namings.tsv (the reports filed for Anthropic that name one of the nine by number)
+AF.hr8170.filers	text	ANTHROPIC: 2026 Q2 2026 Q3; AQUIA GROUP INC.: 2026 Q3; FIERCE GOVERNMENT RELATIONS: 2026 Q2 2026 Q3	Anthropic (in-house) 2026 Q2, Q3; Aquia Group Inc. 2026 Q3; Fierce Government Relations 2026 Q2, Q3	the filers of those reports, Anthropic in-house first, with the quarters of each	record/filings.tsv and record/namings.tsv (the reports filed for Anthropic that name one of the nine by number)
+AF.hr8170.in_house	text	yes	yes	named in an in-house report	record/filings.tsv and record/namings.tsv (the reports filed for Anthropic that name one of the nine by number)
+AF.s1705.reports	number	5	5	reports filed for Anthropic that name the bill by number	record/filings.tsv and record/namings.tsv (the reports filed for Anthropic that name one of the nine by number)
+AF.s1705.quarters	quarter	2026 Q2 to 2026 Q3	2026 Q2 to 2026 Q3	the quarters of the first and the last of those reports	record/filings.tsv and record/namings.tsv (the reports filed for Anthropic that name one of the nine by number)
+AF.s1705.first_q	quarter	2026 Q2	2026 Q2	the quarter of the first of those reports	record/filings.tsv and record/namings.tsv (the reports filed for Anthropic that name one of the nine by number)
+AF.s1705.last_q	quarter	2026 Q3	2026 Q3	the quarter of the last of those reports	record/filings.tsv and record/namings.tsv (the reports filed for Anthropic that name one of the nine by number)
+AF.s1705.filers	text	ANTHROPIC: 2026 Q2 2026 Q3; AQUIA GROUP INC.: 2026 Q3; FIERCE GOVERNMENT RELATIONS: 2026 Q2 2026 Q3	Anthropic (in-house) 2026 Q2, Q3; Aquia Group Inc. 2026 Q3; Fierce Government Relations 2026 Q2, Q3	the filers of those reports, Anthropic in-house first, with the quarters of each	record/filings.tsv and record/namings.tsv (the reports filed for Anthropic that name one of the nine by number)
+AF.s1705.in_house	text	yes	yes	named in an in-house report	record/filings.tsv and record/namings.tsv (the reports filed for Anthropic that name one of the nine by number)
+AF.s3150.reports	number	1	1	reports filed for Anthropic that name the bill by number	record/filings.tsv and record/namings.tsv (the reports filed for Anthropic that name one of the nine by number)
+AF.s3150.quarters	quarter	2025 Q4 to 2025 Q4	2025 Q4	the quarters of the first and the last of those reports	record/filings.tsv and record/namings.tsv (the reports filed for Anthropic that name one of the nine by number)
+AF.s3150.first_q	quarter	2025 Q4	2025 Q4	the quarter of the first of those reports	record/filings.tsv and record/namings.tsv (the reports filed for Anthropic that name one of the nine by number)
+AF.s3150.last_q	quarter	2025 Q4	2025 Q4	the quarter of the last of those reports	record/filings.tsv and record/namings.tsv (the reports filed for Anthropic that name one of the nine by number)
+AF.s3150.filers	text	FIERCE GOVERNMENT RELATIONS: 2025 Q4	Fierce Government Relations 2025 Q4	the filers of those reports, Anthropic in-house first, with the quarters of each	record/filings.tsv and record/namings.tsv (the reports filed for Anthropic that name one of the nine by number)
+AF.s3150.in_house	text	no	no	named in an in-house report	record/filings.tsv and record/namings.tsv (the reports filed for Anthropic that name one of the nine by number)
+AF.s4281.reports	number	4	4	reports filed for Anthropic that name the bill by number	record/filings.tsv and record/namings.tsv (the reports filed for Anthropic that name one of the nine by number)
+AF.s4281.quarters	quarter	2026 Q2 to 2026 Q3	2026 Q2 to 2026 Q3	the quarters of the first and the last of those reports	record/filings.tsv and record/namings.tsv (the reports filed for Anthropic that name one of the nine by number)
+AF.s4281.first_q	quarter	2026 Q2	2026 Q2	the quarter of the first of those reports	record/filings.tsv and record/namings.tsv (the reports filed for Anthropic that name one of the nine by number)
+AF.s4281.last_q	quarter	2026 Q3	2026 Q3	the quarter of the last of those reports	record/filings.tsv and record/namings.tsv (the reports filed for Anthropic that name one of the nine by number)
+AF.s4281.filers	text	ANTHROPIC: 2026 Q3; AQUIA GROUP INC.: 2026 Q3; FIERCE GOVERNMENT RELATIONS: 2026 Q2 2026 Q3	Anthropic (in-house) 2026 Q3; Aquia Group Inc. 2026 Q3; Fierce Government Relations 2026 Q2, Q3	the filers of those reports, Anthropic in-house first, with the quarters of each	record/filings.tsv and record/namings.tsv (the reports filed for Anthropic that name one of the nine by number)
+AF.s4281.in_house	text	yes	yes	named in an in-house report	record/filings.tsv and record/namings.tsv (the reports filed for Anthropic that name one of the nine by number)
+AF.s4456.reports	number	2	2	reports filed for Anthropic that name the bill by number	record/filings.tsv and record/namings.tsv (the reports filed for Anthropic that name one of the nine by number)
+AF.s4456.quarters	quarter	2026 Q2 to 2026 Q3	2026 Q2 to 2026 Q3	the quarters of the first and the last of those reports	record/filings.tsv and record/namings.tsv (the reports filed for Anthropic that name one of the nine by number)
+AF.s4456.first_q	quarter	2026 Q2	2026 Q2	the quarter of the first of those reports	record/filings.tsv and record/namings.tsv (the reports filed for Anthropic that name one of the nine by number)
+AF.s4456.last_q	quarter	2026 Q3	2026 Q3	the quarter of the last of those reports	record/filings.tsv and record/namings.tsv (the reports filed for Anthropic that name one of the nine by number)
+AF.s4456.filers	text	FIERCE GOVERNMENT RELATIONS: 2026 Q2 2026 Q3	Fierce Government Relations 2026 Q2, Q3	the filers of those reports, Anthropic in-house first, with the quarters of each	record/filings.tsv and record/namings.tsv (the reports filed for Anthropic that name one of the nine by number)
+AF.s4456.in_house	text	no	no	named in an in-house report	record/filings.tsv and record/namings.tsv (the reports filed for Anthropic that name one of the nine by number)
+AF.s5252.reports	number	1	1	reports filed for Anthropic that name the bill by number	record/filings.tsv and record/namings.tsv (the reports filed for Anthropic that name one of the nine by number)
+AF.s5252.quarters	quarter	2026 Q3 to 2026 Q3	2026 Q3	the quarters of the first and the last of those reports	record/filings.tsv and record/namings.tsv (the reports filed for Anthropic that name one of the nine by number)
+AF.s5252.first_q	quarter	2026 Q3	2026 Q3	the quarter of the first of those reports	record/filings.tsv and record/namings.tsv (the reports filed for Anthropic that name one of the nine by number)
+AF.s5252.last_q	quarter	2026 Q3	2026 Q3	the quarter of the last of those reports	record/filings.tsv and record/namings.tsv (the reports filed for Anthropic that name one of the nine by number)
+AF.s5252.filers	text	ANTHROPIC: 2026 Q3	Anthropic (in-house) 2026 Q3	the filers of those reports, Anthropic in-house first, with the quarters of each	record/filings.tsv and record/namings.tsv (the reports filed for Anthropic that name one of the nine by number)
+AF.s5252.in_house	text	yes	yes	named in an in-house report	record/filings.tsv and record/namings.tsv (the reports filed for Anthropic that name one of the nine by number)
+AF.n	number	10	10	reports filed for Anthropic that name one of the nine by number	record/filings.tsv and record/namings.tsv (the reports filed for Anthropic that name one of the nine by number)
+AF.own_n	number	4	4	of them filed by Anthropic in-house	record/filings.tsv and record/namings.tsv (the reports filed for Anthropic that name one of the nine by number)
+AF.outside_n	number	6	6	of them filed by outside firms	record/filings.tsv and record/namings.tsv (the reports filed for Anthropic that name one of the nine by number)
+AF.firms_n	number	2	2	outside firms among the filers	record/filings.tsv and record/namings.tsv (the reports filed for Anthropic that name one of the nine by number)
+AF.quarters	quarter	2025 Q4 to 2026 Q3	2025 Q4 to 2026 Q3	the quarters of the first and the last of those reports	record/filings.tsv and record/namings.tsv (the reports filed for Anthropic that name one of the nine by number)
+AF.outside_only	text	H.R. 3447; S. 3150; S. 4456	H.R. 3447; S. 3150; S. 4456	bills of the nine named only in an outside firm's report	record/filings.tsv and record/namings.tsv (the reports filed for Anthropic that name one of the nine by number)
+AF.outside_only_n	number	3	3	how many	record/filings.tsv and record/namings.tsv (the reports filed for Anthropic that name one of the nine by number)
+N.n	number	49	49	namings (bill, report, activity) in the reports filed for Anthropic	record/namings.tsv
+N.position_words	number	0	0	namings whose words as filed carry a word of support or opposition	record/namings.tsv, column words_as_filed
+RR.first	quarter	2025 Q1	2025 Q1	the first quarter of the reports read	record/reports_read.tsv
+RR.last	quarter	2026 Q3	2026 Q3	the last quarter of the reports read (reports of 2026 Q4 not on file when read)	record/reports_read.tsv
+BR.to	date	2026-12-04	Dec. 4, 2026	the newest action in the bill record as fetched (the day the bills' own steps reach)	the bill record of the 119th Congress, fetched 2026-12-08 (the entry MB1 records the same day)
+RR.searched	date	2026-12-09	Dec. 9, 2026	the day the reports were searched (UTC)	record/clients_by_bill.tsv (lda.gov searches of 2026-12-09)
+RR.from_utc	time	2026-12-08T23:12:10Z	2026-12-08T23:12Z	the first time of the searches and the saved reports (UTC)	sources.tsv, column day_or_time_read, the sources A*, P* and K1
+RR.to_utc	time	2026-12-09T04:38:47Z	2026-12-09T04:38Z	the last time of the searches and the saved reports (UTC)	sources.tsv, column day_or_time_read, the sources A*, P* and K1
+RR.searched_washington	date	2026-12-08	Dec. 8, 2026	the day the reports were searched, in Washington	sources.tsv, column day_or_time_read, the sources A*, P* and K1
+K.hr3447.clients	number	36	36	clients whose reports name the bill by number, Anthropic among them	record/clients_by_bill.tsv
+K.hr5885.clients	number	20	20	clients whose reports name the bill by number, Anthropic among them	record/clients_by_bill.tsv
+K.hr6875.clients	number	30	30	clients whose reports name the bill by number, Anthropic among them	record/clients_by_bill.tsv
+K.hr8170.clients	number	36	36	clients whose reports name the bill by number, Anthropic among them	record/clients_by_bill.tsv
+K.s1705.clients	number	35	35	clients whose reports name the bill by number, Anthropic among them	record/clients_by_bill.tsv
+K.s3150.clients	number	16	16	clients whose reports name the bill by number, Anthropic among them	record/clients_by_bill.tsv
+K.s4281.clients	number	18	18	clients whose reports name the bill by number, Anthropic among them	record/clients_by_bill.tsv
+K.s4456.clients	number	13	13	clients whose reports name the bill by number, Anthropic among them	record/clients_by_bill.tsv
+K.s5252.clients	number	5	5	clients whose reports name the bill by number, Anthropic among them	record/clients_by_bill.tsv
+K.min	number	5	5	fewest clients a bill	record/clients_by_bill.tsv
+K.max	number	36	36	most clients a bill	record/clients_by_bill.tsv
+D.n	number	23	23	this Congress's chip and AI trade measures (bills and resolutions)	record/denominator.tsv
+D.named	number	9	9	of them named by number in the reports	record/denominator.tsv
+D.other	number	14	14	of them not named by number in the reports	record/denominator.tsv
+L.n	number	34	34	bills the reports filed for Anthropic name by number, 2025 Q1 to 2026 Q3	record/list_of_34.tsv
+L.has_hr11244	text	no	no	H.R. 11244 among the bills the reports name	record/list_of_34.tsv
+O.n	number	14	14	measures of the 23 that the reports do not name	record/title_scan_of_the_23.tsv
+O.forms	number	17	17	title forms tested on the text for them	record/title_scan_of_the_23.tsv
+O.tested	number	13	13	of them with a title tested	record/title_scan_of_the_23.tsv
+O.found	number	0	0	of them with a title found in the text	record/title_scan_of_the_23.tsv
+O.ordered	number	7	7	of the 14, ordered to be reported by a committee	record/denominator_steps.tsv
+O.passed	text	S. 1473 2026-05-20	S. 1473, May 20, 2026	of the 14, passed a chamber	record/denominator_steps.tsv
+NN.ordered	number	3	3	of the nine, ordered to be reported by a committee	record/denominator_steps.tsv
+NN.passed	number	0	0	of the nine, passed a chamber	record/denominator_steps.tsv
+NT.number	text	H.R. 8283	H.R. 8283	a House bill that carries the official title of one of the nine but for one word	record/near_title.tsv
+NT.of_the_nine	text	S. 5252	S. 5252	the bill of the nine	record/near_title.tsv
+NT.named_by_number	text	no	no	named by number in the reports read	record/near_title.tsv
+O2.n	number	14	14	the measures of the 23 the reports do not name	record/the_14.tsv
+O2.forms	number	104	104	title forms of the 14 searched in the text	record/title_forms_of_the_14.tsv
+O2.forms_found	number	0	0	of them found in the text	record/title_forms_of_the_14.tsv
+O2.class_a	text	in the text without its name	in the text without its name	a class of the 14, as the check of the rows names it	record/the_14.tsv
+O2.class_a_n	number	1	1	how many of the 14 are in it	record/the_14.tsv
+O2.class_a_bills	text	H.R. 8287	H.R. 8287	which	record/the_14.tsv
+O2.class_b	text	a provision has a counterpart in Sec. 10321 in shared words	a provision has a counterpart in Sec. 10321 in shared words	a class of the 14, as the check of the rows names it	record/the_14.tsv
+O2.class_b_n	number	3	3	how many of the 14 are in it	record/the_14.tsv
+O2.class_b_bills	text	H.R. 8306; S. 3374; H.R. 6879	H.R. 8306, S. 3374, H.R. 6879	which	record/the_14.tsv
+O2.class_c	text	the same subject as a section, in other words	the same subject as a section, in other words	a class of the 14, as the check of the rows names it	record/the_14.tsv
+O2.class_c_n	number	3	3	how many of the 14 are in it	record/the_14.tsv
+O2.class_c_bills	text	H.R. 6058; S. 5400; H.R. 6275	H.R. 6058, S. 5400, H.R. 6275	which	record/the_14.tsv
+O2.class_d	text	not found	not found	a class of the 14, as the check of the rows names it	record/the_14.tsv
+O2.class_d_n	number	7	7	how many of the 14 are in it	record/the_14.tsv
+O2.class_d_bills	text	H.R. 6207; S. 3301; H.R. 6322; S. 1473; H.R. 6996; S. 321; S.Res. 598	H.R. 6207, S. 3301, H.R. 6322, S. 1473, H.R. 6996, S. 321, S.Res. 598	which	record/the_14.tsv
+O2.acts_n	number	11	11	acts the 14 make (bills that share a title are one act)	record/the_14.tsv
+O2.acts_in	number	1	1	of them in the class "in the text without its name"	record/the_14.tsv
+O2.in.title	text	Semiconductor Controls Effectiveness Act of 2026	Semiconductor Controls Effectiveness Act of 2026	its title	record/the_14.tsv
+SH.s5252.part	text	Subtitle B	Subtitle B	the part of the text	record/second_comparison_shares.tsv
+SH.s5252.version	text	as introduced in the Senate	as introduced in the Senate	the version of the bill	record/second_comparison_shares.tsv
+SH.s5252.part_runs	number	3368	3368	runs of 8 words of the part	record/second_comparison_shares.tsv
+SH.s5252.in_bill	number	1601	1601	of them in the bill	record/second_comparison_shares.tsv
+SH.s5252.pct	number	47.5	47.5%	the share of the part	record/second_comparison_shares.tsv
+SH.hr8283.part	text	Subtitle B	Subtitle B	the part of the text	record/second_comparison_shares.tsv
+SH.hr8283.version	text	as introduced in the House	as introduced in the House	the version of the bill	record/second_comparison_shares.tsv
+SH.hr8283.part_runs	number	3368	3368	runs of 8 words of the part	record/second_comparison_shares.tsv
+SH.hr8283.in_bill	number	898	898	of them in the bill	record/second_comparison_shares.tsv
+SH.hr8283.pct	number	26.7	26.7%	the share of the part	record/second_comparison_shares.tsv
+SH.hr8170.part	text	Sec. 10323	Sec. 10323	the part of the text	record/second_comparison_shares.tsv
+SH.hr8170.version	text	as introduced in the House	as introduced in the House	the version of the bill	record/second_comparison_shares.tsv
+SH.hr8170.part_runs	number	2749	2749	runs of 8 words of the part	record/second_comparison_shares.tsv
+SH.hr8170.in_bill	number	338	338	of them in the bill	record/second_comparison_shares.tsv
+SH.hr8170.pct	number	12.3	12.3%	the share of the part	record/second_comparison_shares.tsv
+SH.hr8170.committee.part	text	Sec. 10323	Sec. 10323	the part of the text	record/second_comparison_shares.tsv
+SH.hr8170.committee.version	text	the House Foreign Affairs Committee's substitute, markup of 2026-04-22	the House Foreign Affairs Committee's substitute, markup of 2026-04-22	the version of the bill	record/second_comparison_shares.tsv
+SH.hr8170.committee.part_runs	number	2749	2749	runs of 8 words of the part	record/second_comparison_shares.tsv
+SH.hr8170.committee.in_bill	number	447	447	of them in the bill	record/second_comparison_shares.tsv
+SH.hr8170.committee.pct	number	16.3	16.3%	the share of the part	record/second_comparison_shares.tsv
+SH.s4281.part	text	Sec. 10323	Sec. 10323	the part of the text	record/second_comparison_shares.tsv
+SH.s4281.version	text	as introduced in the Senate	as introduced in the Senate	the version of the bill	record/second_comparison_shares.tsv
+SH.s4281.part_runs	number	2749	2749	runs of 8 words of the part	record/second_comparison_shares.tsv
+SH.s4281.in_bill	number	508	508	of them in the bill	record/second_comparison_shares.tsv
+SH.s4281.pct	number	18.5	18.5%	the share of the part	record/second_comparison_shares.tsv
+SH.hr5885.part	text	Sec. 10321	Sec. 10321	the part of the text	record/second_comparison_shares.tsv
+SH.hr5885.version	text	as introduced in the House	as introduced in the House	the version of the bill	record/second_comparison_shares.tsv
+SH.hr5885.part_runs	number	1745	1745	runs of 8 words of the part	record/second_comparison_shares.tsv
+SH.hr5885.in_bill	number	226	226	of them in the bill	record/second_comparison_shares.tsv
+SH.hr5885.pct	number	13.0	13.0%	the share of the part	record/second_comparison_shares.tsv
+SH.hr8287.part	text	Sec. 10322(e) alone	Sec. 10322(e) alone	the part of the text	record/second_comparison_shares.tsv
+SH.hr8287.version	text	as introduced in the House, section 3 alone	as introduced in the House, section 3 alone	the version of the bill	record/second_comparison_shares.tsv
+SH.hr8287.part_runs	number	673	673	runs of 8 words of the part	record/second_comparison_shares.tsv
+SH.hr8287.in_bill	number	302	302	of them in the bill	record/second_comparison_shares.tsv
+SH.hr8287.pct	number	44.9	44.9%	the share of the part	record/second_comparison_shares.tsv
+SH.hr8287.enumerators_off.part	text	Sec. 10322(e) alone	Sec. 10322(e) alone	the part of the text	record/second_comparison_shares.tsv
+SH.hr8287.enumerators_off.version	text	as introduced in the House, section 3 alone	as introduced in the House, section 3 alone	the version of the bill	record/second_comparison_shares.tsv
+SH.hr8287.enumerators_off.part_runs	number	639	639	runs of 8 words of the part	record/second_comparison_shares.tsv
+SH.hr8287.enumerators_off.in_bill	number	464	464	of them in the bill	record/second_comparison_shares.tsv
+SH.hr8287.enumerators_off.pct	number	72.6	72.6%	the share of the part	record/second_comparison_shares.tsv
+SC.s5252.rows	text	C56-C91	C56 to C91	its rows in the second comparison	record/second_comparison_rows_of_the_three_bills.tsv
+SC.s5252.n	number	36	36	how many	record/second_comparison_rows_of_the_three_bills.tsv
+SC.hr8170.committee.rows	text	C117-C149	C117 to C149	its rows in the second comparison	record/second_comparison_rows_of_the_three_bills.tsv
+SC.hr8170.committee.n	number	33	33	how many	record/second_comparison_rows_of_the_three_bills.tsv
+SC.hr8170.introduced.rows	text	C150-C168	C150 to C168	its rows in the second comparison	record/second_comparison_rows_of_the_three_bills.tsv
+SC.hr8170.introduced.n	number	19	19	how many	record/second_comparison_rows_of_the_three_bills.tsv
+SC.hr5885.rows	text	C169-C188	C169 to C188	its rows in the second comparison	record/second_comparison_rows_of_the_three_bills.tsv
+SC.hr5885.n	number	20	20	how many	record/second_comparison_rows_of_the_three_bills.tsv
+SC.hr8170.committee.day	date	2026-04-22	April 22, 2026	the day of the House Foreign Affairs markup whose text was read	record/second_comparison_rows_of_the_three_bills.tsv
+SC.s5252.C57	text	short title, short form (NOT IN IT)	short title, short form	a provision of S. 5252 not in the subtitle	record/second_comparison_rows_of_the_three_bills.tsv
+SC.s5252.C73	text	subsidiaries held 50 percent or more (NOT IN IT)	subsidiaries held 50 percent or more	a provision of S. 5252 not in the subtitle	record/second_comparison_rows_of_the_three_bills.tsv
+SC.s5252.C80	text	waiver by the President (NOT IN IT)	waiver by the President	a provision of S. 5252 not in the subtitle	record/second_comparison_rows_of_the_three_bills.tsv
+RR.filings	number	56	56	filings among the reports read, by and for Anthropic	record/reports_read.tsv, column filings
+DB.text_day	date	2026-12-08	Dec. 8, 2026	the day printed on every page of the defense bill text the House posted	record/defense_bill_text.tsv
+DB.text_stamp	text	December 8, 2026 (5:30 p.m.)	December 8, 2026 (5:30 p.m.)	the stamp as printed on each page	record/defense_bill_text.tsv
+DB.pages	number	4110	4,110	pages of the text	record/defense_bill_text.tsv
+DB.subtitle_A	text	10301 10302 10303 10304 10305 10306	Subtitle A, Secs. 10301 to 10306	the sections of Subtitle A of Title CIII	record/defense_bill_text.tsv
+DB.subtitle_B	text	10311 10312 10313 10314 10315 10316	Subtitle B, Secs. 10311 to 10316	the sections of Subtitle B of Title CIII	record/defense_bill_text.tsv
+DB.hr3447.title_printed	quotation	This subtitle may be cited as the "Chip Security Act".	This subtitle may be cited as the "Chip Security Act".	the sentence of the text that gives the short title	record/defense_bill_titles.tsv
+DB.hr3447.where	text	Subtitle A, Secs. 10301 to 10306	Subtitle A, Secs. 10301 to 10306	where in the text	record/defense_bill_sections.tsv (from the comparison tables and the text)
+DB.hr3447.relation	text	In, under its own name	In, under its own name	the relation, in the comparison's words	record/defense_bill_sections.tsv (from the comparison tables and the text)
+DB.hr3447.summary	text	In, under its own name (Subtitle A, 10301-10306), in the House committee's form: one year, not 180 days; a mechanism that verifies non-diversion, with location verification one option of four; a waiver and limits that S. 1705 lacks; the location-and-end-user record word for word.	In, under its own name (Subtitle A, 10301-10306), in the House committee's form: one year, not 180 days; a mechanism that verifies non-diversion, with location verification one option of four; a waiver and limits that S. 1705 lacks; the location-and-end-user record word for word.	the comparison's summary line, whole	record/defense_bill_sections.tsv (from the comparison tables and the text)
+DB.hr5885.title_printed	quotation	none (0 hits for every form)	none (0 hits for every form)	the sentence of the text that gives the short title	record/defense_bill_titles.tsv
+DB.hr5885.where	text	Sec. 10321	Sec. 10321	where in the text	record/defense_bill_sections.tsv (from the comparison tables and the text)
+DB.hr5885.relation	text	Not under its name	Not under its name	the relation, in the comparison's words	record/defense_bill_sections.tsv (from the comparison tables and the text)
+DB.hr5885.summary	text	Not under its name; its supply test survives as one license certification in 10321 and its memory-bandwidth line word for word; the right of first refusal, the denial rule and the pricing test are not in it.	Not under its name; its supply test survives as one license certification in 10321 and its memory-bandwidth line word for word; the right of first refusal, the denial rule and the pricing test are not in it.	the comparison's summary line, whole	record/defense_bill_sections.tsv (from the comparison tables and the text)
+DB.hr6875.title_printed	quotation	none (0 hits for every form)	none (0 hits for every form)	the sentence of the text that gives the short title	record/defense_bill_titles.tsv
+DB.hr6875.where	text	Sec. 10321	Sec. 10321	where in the text	record/defense_bill_sections.tsv (from the comparison tables and the text)
+DB.hr6875.relation	text	In without its name	In without its name	the relation, in the comparison's words	record/defense_bill_sections.tsv (from the comparison tables and the text)
+DB.hr6875.summary	text	In without its name (10321), in the form of the July 13 amendment: license requirement, no general license, 15-day notice, the 50 percent cap and the ban at 21,000 are in; the April termination of licenses already granted, the temporary ban, the 30-day review, the joint resolution and the intelligence certifications are not.	In without its name (10321), in the form of the July 13 amendment: license requirement, no general license, 15-day notice, the 50 percent cap and the ban at 21,000 are in; the April termination of licenses already granted, the temporary ban, the 30-day review, the joint resolution and the intelligence certifications are not.	the comparison's summary line, whole	record/defense_bill_sections.tsv (from the comparison tables and the text)
+DB.hr8170.title_printed	quotation	none (0 hits for every form)	none (0 hits for every form)	the sentence of the text that gives the short title	record/defense_bill_titles.tsv
+DB.hr8170.where	text	Sec. 10323	Sec. 10323	where in the text	record/defense_bill_sections.tsv (from the comparison tables and the text)
+DB.hr8170.relation	text	In without its name	In without its name	the relation, in the comparison's words	record/defense_bill_sections.tsv (from the comparison tables and the text)
+DB.hr8170.summary	text	In without its name (10323), narrowed: "all" immersion machines, the 75 percent test and zero de minimis are in (two of them in other words); the named firms, all of 3B993 and cryogenic etch and cobalt deposition as listed items are not; a five-year sunset is new.	In without its name (10323), narrowed: "all" immersion machines, the 75 percent test and zero de minimis are in (two of them in other words); the named firms, all of 3B993 and cryogenic etch and cobalt deposition as listed items are not; a five-year sunset is new.	the comparison's summary line, whole	record/defense_bill_sections.tsv (from the comparison tables and the text)
+DB.s1705.title_printed	quotation	This subtitle may be cited as the "Chip Security Act".	This subtitle may be cited as the "Chip Security Act".	the sentence of the text that gives the short title	record/defense_bill_titles.tsv
+DB.s1705.where	text	Subtitle A, Secs. 10301 to 10306	Subtitle A, Secs. 10301 to 10306	where in the text	record/defense_bill_sections.tsv (from the comparison tables and the text)
+DB.s1705.relation	text	In, under its own name	In, under its own name	the relation, in the comparison's words	record/defense_bill_sections.tsv (from the comparison tables and the text)
+DB.s1705.summary	text	In, under its own name (Subtitle A, 10301-10306), in the House committee's form: one year, not 180 days; a mechanism that verifies non-diversion, with location verification one option of four; a waiver and limits that S. 1705 lacks; the location-and-end-user record word for word.	In, under its own name (Subtitle A, 10301-10306), in the House committee's form: one year, not 180 days; a mechanism that verifies non-diversion, with location verification one option of four; a waiver and limits that S. 1705 lacks; the location-and-end-user record word for word.	the comparison's summary line, whole	record/defense_bill_sections.tsv (from the comparison tables and the text)
+DB.s3150.title_printed	quotation	none (0 hits for every form)	none (0 hits for every form)	the sentence of the text that gives the short title	record/defense_bill_titles.tsv
+DB.s3150.where	text	Sec. 10321	Sec. 10321	where in the text	record/defense_bill_sections.tsv (from the comparison tables and the text)
+DB.s3150.relation	text	Not under its name	Not under its name	the relation, in the comparison's words	record/defense_bill_sections.tsv (from the comparison tables and the text)
+DB.s3150.summary	text	Not under its name; its supply test survives as one license certification in 10321 and its memory-bandwidth line word for word; the right of first refusal, the denial rule and the pricing test are not in it.	Not under its name; its supply test survives as one license certification in 10321 and its memory-bandwidth line word for word; the right of first refusal, the denial rule and the pricing test are not in it.	the comparison's summary line, whole	record/defense_bill_sections.tsv (from the comparison tables and the text)
+DB.s4281.title_printed	quotation	none (0 hits for every form)	none (0 hits for every form)	the sentence of the text that gives the short title	record/defense_bill_titles.tsv
+DB.s4281.where	text	Sec. 10323	Sec. 10323	where in the text	record/defense_bill_sections.tsv (from the comparison tables and the text)
+DB.s4281.relation	text	In without its name	In without its name	the relation, in the comparison's words	record/defense_bill_sections.tsv (from the comparison tables and the text)
+DB.s4281.summary	text	In without its name (10323), narrowed: "all" immersion machines, the 75 percent test and zero de minimis are in (two of them in other words); the named firms, all of 3B993 and cryogenic etch and cobalt deposition as listed items are not; a five-year sunset is new.	In without its name (10323), narrowed: "all" immersion machines, the 75 percent test and zero de minimis are in (two of them in other words); the named firms, all of 3B993 and cryogenic etch and cobalt deposition as listed items are not; a five-year sunset is new.	the comparison's summary line, whole	record/defense_bill_sections.tsv (from the comparison tables and the text)
+DB.s4456.title_printed	quotation	none (0 hits for every form)	none (0 hits for every form)	the sentence of the text that gives the short title	record/defense_bill_titles.tsv
+DB.s4456.where	text	Sec. 10321	Sec. 10321	where in the text	record/defense_bill_sections.tsv (from the comparison tables and the text)
+DB.s4456.relation	text	In without its name	In without its name	the relation, in the comparison's words	record/defense_bill_sections.tsv (from the comparison tables and the text)
+DB.s4456.summary	text	In without its name (10321), in the form of the July 13 amendment: license requirement, no general license, 15-day notice, the 50 percent cap and the ban at 21,000 are in; the April termination of licenses already granted, the temporary ban, the 30-day review, the joint resolution and the intelligence certifications are not.	In without its name (10321), in the form of the July 13 amendment: license requirement, no general license, 15-day notice, the 50 percent cap and the ban at 21,000 are in; the April termination of licenses already granted, the temporary ban, the 30-day review, the joint resolution and the intelligence certifications are not.	the comparison's summary line, whole	record/defense_bill_sections.tsv (from the comparison tables and the text)
+DB.s5252.title_printed	quotation	This subtitle may be cited as the "Blocking Large-Scale Adversarial Distillation Efforts Act of 2026".	This subtitle may be cited as the "Blocking Large-Scale Adversarial Distillation Efforts Act of 2026".	the sentence of the text that gives the short title	record/defense_bill_titles.tsv
+DB.s5252.where	text	Subtitle B, Secs. 10311 to 10316	Subtitle B, Secs. 10311 to 10316	where in the text	record/defense_bill_sections.tsv (from the comparison tables and the text)
+DB.s5252.relation	text	none in the first comparison	none in the first comparison	the relation, in the comparison's words	record/defense_bill_sections.tsv (from the comparison tables and the text)
+DB.s5252.summary	text	none in the first comparison	none in the first comparison	the comparison's summary line, whole	record/defense_bill_sections.tsv (from the comparison tables and the text)
+A.chip_security.name	text	Chip Security Act	Chip Security Act	the act	record/acts.tsv
+A.chip_security.bills	text	S. 1705; H.R. 3447	S. 1705; H.R. 3447	its bills	record/acts.tsv
+A.chip_security.kind	text	its title and a compared version	By title	how it is in the text of Dec. 8 (the word drawn)	record/acts.tsv, from record/nine_bills_on_dec_8.tsv column in_the_dec_8_text_by
+A.chip_security.red	text	yes	yes	drawn in red: in the text by title or in a version	record/acts.tsv
+A.chip_security.where	text	Subtitle A, Secs. 10301 to 10306	Subtitle A, Secs. 10301 to 10306	where in the text	record/acts.tsv
+A.chip_security.words	text	in the House committee's form: one year, not 180 days	in the House committee's form: one year, not 180 days	the row's words: the comparison's, or those of the sentence under the headline	record/acts.tsv
+A.overwatch.name	text	AI OVERWATCH Act	AI OVERWATCH Act	the act	record/acts.tsv
+A.overwatch.bills	text	S. 4456; H.R. 6875	S. 4456; H.R. 6875	its bills	record/acts.tsv
+A.overwatch.kind	text	a compared version, without the name	Without its name	how it is in the text of Dec. 8 (the word drawn)	record/acts.tsv, from record/nine_bills_on_dec_8.tsv column in_the_dec_8_text_by
+A.overwatch.red	text	yes	yes	drawn in red: in the text by title or in a version	record/acts.tsv
+A.overwatch.where	text	Sec. 10321	Sec. 10321	where in the text	record/acts.tsv
+A.overwatch.words	text	in the form of the July 13 amendment	in the form of the July 13 amendment	the row's words: the comparison's, or those of the sentence under the headline	record/acts.tsv
+A.match.name	text	MATCH Act	MATCH Act	the act	record/acts.tsv
+A.match.bills	text	S. 4281; H.R. 8170	S. 4281; H.R. 8170	its bills	record/acts.tsv
+A.match.kind	text	a compared version, narrowed, without the name	Without its name	how it is in the text of Dec. 8 (the word drawn)	record/acts.tsv, from record/nine_bills_on_dec_8.tsv column in_the_dec_8_text_by
+A.match.red	text	yes	yes	drawn in red: in the text by title or in a version	record/acts.tsv
+A.match.where	text	Sec. 10323	Sec. 10323	where in the text	record/acts.tsv
+A.match.words	text	narrowed	narrowed	the row's words: the comparison's, or those of the sentence under the headline	record/acts.tsv
+A.blade.name	text	BLADE Act	BLADE Act	the act	record/acts.tsv
+A.blade.bills	text	S. 5252	S. 5252	its bills	record/acts.tsv
+A.blade.kind	text	its title (its long title), changed	By title	how it is in the text of Dec. 8 (the word drawn)	record/acts.tsv, from record/nine_bills_on_dec_8.tsv column in_the_dec_8_text_by
+A.blade.red	text	yes	yes	drawn in red: in the text by title or in a version	record/acts.tsv
+A.blade.where	text	Subtitle B, Secs. 10311 to 10316	Subtitle B, Secs. 10311 to 10316	where in the text	record/acts.tsv
+A.blade.words	text	changed	changed	the row's words: the comparison's, or those of the sentence under the headline	record/acts.tsv
+A.gain_ai.name	text	GAIN AI Act	GAIN AI Act	the act	record/acts.tsv
+A.gain_ai.bills	text	S. 3150; H.R. 5885	S. 3150; H.R. 5885	its bills	record/acts.tsv
+A.gain_ai.kind	text	not by name; two provisions	Not by name	how it is in the text of Dec. 8 (the word drawn)	record/acts.tsv, from record/nine_bills_on_dec_8.tsv column in_the_dec_8_text_by
+A.gain_ai.red	text	no	no	drawn in red: in the text by title or in a version	record/acts.tsv
+A.gain_ai.where	text	Sec. 10321	Sec. 10321	where in the text	record/acts.tsv
+A.gain_ai.words	text	two of its provisions are in Sec. 10321	two of its provisions are in Sec. 10321	the row's words: the comparison's, or those of the sentence under the headline	record/acts.tsv
+A.gain_ai.provisions_in	number	2	2	provisions of S. 3150 the comparison finds in the text (C37 IN IT IN OTHER WORDS; C40 IN THE DEFENSE TEXT AS WRITTEN)	record/defense_bill_comparison_rows.tsv
+A.gain_ai.provisions_compared	number	6	6	provisions of S. 3150 compared	record/defense_bill_comparison_rows.tsv
+B.in	number	7	7	bills of the nine in the text by title or in a compared version	record/nine_bills_on_dec_8.tsv and record/acts.tsv
+B.title	number	3	3	bills of the nine with their title in the text	record/nine_bills_on_dec_8.tsv and record/acts.tsv
+B.noname	number	4	4	bills of the nine in the text in a compared version, without the name	record/nine_bills_on_dec_8.tsv and record/acts.tsv
+B.not	number	2	2	bills of the nine not in the text by name	record/nine_bills_on_dec_8.tsv and record/acts.tsv
+A.n	number	5	5	acts the nine bills make	record/nine_bills_on_dec_8.tsv and record/acts.tsv
+A.in	number	4	4	acts in the text by title or in a version	record/nine_bills_on_dec_8.tsv and record/acts.tsv
+A.title	number	2	2	acts in the text by title	record/nine_bills_on_dec_8.tsv and record/acts.tsv
+A.noname	number	2	2	acts in the text without the name	record/nine_bills_on_dec_8.tsv and record/acts.tsv
+A.not	number	1	1	acts not in the text by name	record/nine_bills_on_dec_8.tsv and record/acts.tsv
+H.bill	text	H.R. 11244	H.R. 11244	the number of the defense bill text on the House floor page	record/house_status.tsv (the Clerk of the House, roll call XML; the House floor page of the week of Dec. 7, 2026)
+H.bill_title	text	Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027	Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027	its title on that page	record/house_status.tsv (the Clerk of the House, roll call XML; the House floor page of the week of Dec. 7, 2026)
+H.numbered	date	2026-12-08	Dec. 8, 2026	the day of the floor page's update 'Bill number added'	record/house_status.tsv (the Clerk of the House, roll call XML; the House floor page of the week of Dec. 7, 2026)
+H.r351.roll	number	351	351	roll call	record/house_status.tsv (the Clerk of the House, roll call XML; the House floor page of the week of Dec. 7, 2026)
+H.r351.day	date	10-Dec-2026	Dec. 10, 2026	the day of the vote	record/house_status.tsv (the Clerk of the House, roll call XML; the House floor page of the week of Dec. 7, 2026)
+H.r351.legis	text	H RES 1691	H. Res. 1691	the measure voted on	record/house_status.tsv (the Clerk of the House, roll call XML; the House floor page of the week of Dec. 7, 2026)
+H.r351.question	text	On Agreeing to the Resolution	On Agreeing to the Resolution	the question	record/house_status.tsv (the Clerk of the House, roll call XML; the House floor page of the week of Dec. 7, 2026)
+H.r351.result	text	Failed	Failed	the result	record/house_status.tsv (the Clerk of the House, roll call XML; the House floor page of the week of Dec. 7, 2026)
+H.r351.yeas	number	197	197	yeas	record/house_status.tsv (the Clerk of the House, roll call XML; the House floor page of the week of Dec. 7, 2026)
+H.r351.nays	number	224	224	nays	record/house_status.tsv (the Clerk of the House, roll call XML; the House floor page of the week of Dec. 7, 2026)
+H.r351.read	date	2026-12-12T00:50:39Z	Dec. 12, 2026	the day the page was read (UTC)	record/house_status.tsv (the Clerk of the House, roll call XML; the House floor page of the week of Dec. 7, 2026)
+H.r350.roll	number	350	350	roll call	record/house_status.tsv (the Clerk of the House, roll call XML; the House floor page of the week of Dec. 7, 2026)
+H.r350.day	date	10-Dec-2026	Dec. 10, 2026	the day of the vote	record/house_status.tsv (the Clerk of the House, roll call XML; the House floor page of the week of Dec. 7, 2026)
+H.r350.legis	text	H RES 1691	H. Res. 1691	the measure voted on	record/house_status.tsv (the Clerk of the House, roll call XML; the House floor page of the week of Dec. 7, 2026)
+H.r350.question	text	On Ordering the Previous Question	On Ordering the Previous Question	the question	record/house_status.tsv (the Clerk of the House, roll call XML; the House floor page of the week of Dec. 7, 2026)
+H.r350.result	text	Passed	Passed	the result	record/house_status.tsv (the Clerk of the House, roll call XML; the House floor page of the week of Dec. 7, 2026)
+H.r350.yeas	number	212	212	yeas	record/house_status.tsv (the Clerk of the House, roll call XML; the House floor page of the week of Dec. 7, 2026)
+H.r350.nays	number	210	210	nays	record/house_status.tsv (the Clerk of the House, roll call XML; the House floor page of the week of Dec. 7, 2026)
+H.r350.read	date	2026-12-12T00:50:42Z	Dec. 12, 2026	the day the page was read (UTC)	record/house_status.tsv (the Clerk of the House, roll call XML; the House floor page of the week of Dec. 7, 2026)
+H.votes_on_it	text	351 10-Dec H RES 1691; 350 10-Dec H RES 1691	351 10-Dec H RES 1691; 350 10-Dec H RES 1691	the Clerk's list of 2026 votes: every vote on H.R. 11244 or H. Res. 1691	record/house_status.tsv (the Clerk of the House, roll call XML; the House floor page of the week of Dec. 7, 2026)
+H.newest_roll	number	355	355	the newest roll call on the Clerk's list when read	record/house_status.tsv (the Clerk of the House, roll call XML; the House floor page of the week of Dec. 7, 2026)
+H.oldest_roll	number	347	347	the oldest roll call on the Clerk's list as read	record/house_status.tsv (the Clerk of the House, roll call XML; the House floor page of the week of Dec. 7, 2026)
+H.list_days	text	10-Dec; 11-Dec	Dec. 10 and 11, 2026	the days of the votes on the Clerk's list as read	record/house_status.tsv (the Clerk of the House, roll call XML; the House floor page of the week of Dec. 7, 2026)
+H.from_utc	time	2026-12-12T00:50:35Z	2026-12-12T00:50Z	the first time the House's pages were read (UTC)	record/house_status.tsv (the Clerk of the House, roll call XML; the House floor page of the week of Dec. 7, 2026)
+H.to_utc	time	2026-12-12T00:52:26Z	2026-12-12T00:52Z	the last time the House's pages were read (UTC)	record/house_status.tsv (the Clerk of the House, roll call XML; the House floor page of the week of Dec. 7, 2026)
+H.read_washington	date	2026-12-11	Dec. 11, 2026	the day the House's pages were read, in Washington	record/house_status.tsv (the Clerk of the House, roll call XML; the House floor page of the week of Dec. 7, 2026)
+H.index_read	date	2026-12-12T00:50:35Z	Dec. 12, 2026	the day the Clerk's list was read (UTC)	record/house_status.tsv (the Clerk of the House, roll call XML; the House floor page of the week of Dec. 7, 2026)
+Q.post_acts	text	Chip Security Act; AI OVERWATCH Act; MATCH Act	Chip Security Act; AI OVERWATCH Act; MATCH Act	the acts the post the long text is quoted under names	x.com post 2130818534032670996 (its own words)
+Q.post_acts_n	number	3	3	how many	the same
+Q.post_acts_in	number	3	3	of them in the text by title or in a version	the same, with record/acts.tsv
