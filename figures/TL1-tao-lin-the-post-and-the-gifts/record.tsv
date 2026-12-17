@@ -1,0 +1,81 @@
+id	value	what	how
+G.usd	286074.12	study dollars of the 68 entries	sum of study_usd, record/gifts_as_filed.tsv
+G.usd_drawn	$286,074	the same, rounded to the dollar	G.usd
+G.filing_usd	286074.23	filing dollars of the same 68 entries	sum of filing_usd, record/gifts_as_filed.tsv
+G.filing_usd_drawn	$286,074	the same, rounded to the dollar	G.filing_usd
+G.cents	0.11	filing dollars less study dollars	G.filing_usd less G.usd
+G.entries	68	entries of the study	rows of record/gifts_as_filed.tsv
+G.study_ids	65	distinct gift ids of the study, a convention of its bookkeeping and no count of payments	distinct study_gift_id
+G.recipients	40	members and candidate with a linked committee among the 68 entries	rows of record/recipients.tsv
+G.members	39	members of Congress in those rows	standing member
+G.candidates	1	candidates in those rows	standing candidate
+G.candidate_usd	7000.00	study dollars to the candidate's committee	sum of study_usd
+G.member_usd	279074.12	study dollars to committees linked to members	sum of study_usd
+G.first	2025-07-26	first gift date	smallest date
+G.last	2026-10-15	last gift date	largest date
+G.largest	25500.00	the largest total, to committees linked to Ted Budd	row 1 of record/recipients.tsv
+P.R.usd	149574.12	study dollars to committees linked to Republicans	sum of study_usd
+P.R.usd_drawn	$149,574	the same, rounded to the dollar	P.R.usd
+P.R.recipients	18	Republicans with a linked committee among the 68 entries	rows of record/recipients.tsv
+P.R.own	92787.12	study dollars in the study's column for the own committees of those Republicans	sum of own_committees_study_usd
+P.D.usd	136500.00	study dollars to committees linked to Democrats	sum of study_usd
+P.D.usd_drawn	$136,500	the same, rounded to the dollar	P.D.usd
+P.D.recipients	22	Democrats with a linked committee among the 68 entries	rows of record/recipients.tsv
+P.D.own	136500.00	study dollars in the study's column for the own committees of those Democrats	sum of own_committees_study_usd
+K.1.usd	174453.78	study dollars to a campaign committee	sum of study_usd
+K.1.entries	51	entries to a campaign committee	rows
+K.2.usd	21833.34	study dollars to a leadership PAC	sum of study_usd
+K.2.entries	6	entries to a leadership PAC	rows
+K.3.usd	89787.00	study dollars to a joint fundraising committee	sum of study_usd
+K.3.entries	11	entries to a joint fundraising committee	rows
+W.own	229287.12	study dollars in the study's column for the recipients' own committees	sum of own_committees_study_usd
+W.other	13500.00	study dollars in the study's column for party and other committees	sum of attributed_elsewhere_study_usd
+W.neither	43287.00	study dollars the frozen study matched to neither column	sum of matched_to_neither_study_usd
+W.budd_own	12000.00	study dollars in the column for the own committees of Ted Budd	row 1 of record/recipients.tsv
+W.budd_other	13500.00	the rest of that total	G.largest less W.budd_own
+J.rows	22	lines of later shares of joint committees	rows of record/joint_shares.tsv
+J.usd	75787.11	filing dollars of those lines, no part of any total here	sum of usd, record/joint_shares.tsv
+J.own	58787.11	of those, lines of a member's campaign or leadership PAC	kind
+J.other	17000.00	of those, lines of a party or other committee	kind
+J.joint	99787.11	filing dollars of the entries that came through a joint committee	sum of filing_usd
+J.no_row	24000.00	of those, dollars with no row in the table of later shares	J.joint less J.usd
+N.roa	3	entries filed as Roa Lin, Tao	name_as_filed
+N.lin	65	entries filed as Lin, Tao	name_as_filed
+O.entries	25	entries filed from outside California	state_as_filed
+O.usd	98500.00	study dollars of those entries	sum of study_usd
+O.ma_usd	53500.00	of those, filed from Massachusetts	sum of study_usd
+O.ma_entries	16	entries filed from Massachusetts	rows
+O.fl_usd	45000.00	of those, filed from Florida	sum of study_usd
+O.fl_entries	9	entries filed from Florida	rows
+L.read	64	entries read again at a line of a committee's filing	rows of record/filing_lines_read.tsv
+L.read_equal	64	of those, lines that equal the entry	equal yes
+L.rest_lines	3	lines of the payment platforms and of a 48-hour notice read for the other entries	rows of record/platform_and_notice_lines.tsv
+L.rest	4	entries those lines stand for	entries
+T.tied_7000	17	rows of the card at $7,000	rows of record/recipients.tsv
+E.entries	3	study entries whose payment platform and receiving committee list different employers	rows of record/two_employers.tsv
+E.payments	2	platform payments behind those entries	distinct platform_transaction_id
+E.usd	14287.00	study dollars of those entries	sum of study_usd
+E.usd_drawn	$14,287	the same, rounded to the dollar	E.usd
+E.filing_usd	14287.11	filing dollars of those payments	platform_payment_usd, each payment once
+E.usd_without	271787.12	study dollars of the 68 entries without those	G.usd less E.usd
+R.givers	124	donors listing Anthropic in the full study, frozen Nov. 26, 2026	rows of record/frozen_nov26_givers_by_dollars.tsv
+R.all_usd	7512226.98	study dollars of all those donors, frozen Nov. 26, 2026, not a corrected sum	sum of study_usd
+R.rank	6	the place of Tao Lin among those donors by study dollars	donors with more, plus one
+R.rank_drawn	6th	the same, as drawn	R.rank
+R.next_usd	284300.00	study dollars of the donor one place below	record/frozen_nov26_givers_by_dollars.tsv
+R.next	Carson Denison	that donor	record/frozen_nov26_givers_by_dollars.tsv
+R.dates_givers	105	donors with a gift between Lin's first and last gift dates	study_usd_in_lin_gift_dates over 0
+R.dates_rank	6th	the place among those, gifts of those dates alone	donors with more, plus one
+R.members_givers	98	donors with a gift to a committee linked to a serving member, all dates	study_usd_to_serving_members over 0
+R.members_rank	7th	the place among those, such gifts alone	donors with more, plus one
+R.rank_without	7th	the place without the entries of record/two_employers.tsv, every other donor as now	donors with more than E.usd_without, plus one
+R.markov_usd	461000.00	study dollars of Todor Markov, frozen	record/frozen_nov26_givers_by_dollars.tsv
+R.markov_after	454000.00	the same less the refund of $7,000	record/lines_beside_the_count.tsv
+S.members	533	serving members the study covers	record/study_scope.tsv
+S.candidates	2	candidates the study covers	record/study_scope.tsv
+S.first	2022-10-30	first gift date in the study	record/study_scope.tsv
+S.last	2026-10-29	last gift date in the study	record/study_scope.tsv
+X.nh_usd	10000.00	filing dollars of the gift to the New Hampshire Democratic Party, outside the count	record/lines_beside_the_count.tsv
+Q.post	If we don't slow down AI, almost all humans will be obsoleted from almost all jobs in the next 3 years. These are not the same!	the words of the post, without the handle it answers	record/post.tsv
+Q.sentence	If we don't slow down AI, almost all humans will be obsoleted from almost all jobs in the next 3 years.	the sentence under the highlight	record/post.tsv
+Q.when_utc	2026-12-14T17:40:19Z	when it was posted	record/post.tsv

@@ -1,0 +1,41 @@
+place	recipient	standing	party	chamber	study_usd	filing_usd	own_committees_study_usd	entries	first_date	last_date
+1	Ted Budd	member	R	Senate	25500.00	25500.00	12000.00	2	2026-06-03	2026-09-14
+2	Mike Rounds	member	R	Senate	14000.00	14000.00	14000.00	4	2025-07-26	2026-05-13
+3	Julia Letlow	member	R	House	12000.00	12000.00	0.00	1	2026-10-01	2026-10-01
+4	Raja Krishnamoorthi	member	D	House	10500.00	10500.00	10500.00	3	2025-08-21	2026-05-21
+5	Mike Johnson	member	R	House	10000.00	10000.00	10000.00	4	2025-11-03	2025-11-03
+6	Kevin Mullin	member	D	House	8500.00	8500.00	8500.00	2	2026-08-30	2026-08-30
+7	James E. Risch	member	R	Senate	8500.00	8500.00	0.00	1	2026-09-04	2026-09-04
+8	Adam B. Schiff	member	D	Senate	8500.00	8500.00	8500.00	2	2025-11-24	2026-09-03
+9	Tim Scott	member	R	Senate	8500.00	8500.00	0.00	1	2026-07-13	2026-07-13
+10	Jay Obernolte	member	R	House	7287.12	7287.12	7287.12	4	2025-11-03	2025-11-03
+11	Robert J. Wittman	member	R	House	7287.00	7287.11	0.00	1	2025-10-30	2025-10-30
+12	Donald S. Beyer, Jr.	member	D	House	7000.00	7000.00	7000.00	2	2026-05-16	2026-05-16
+13	Cory A. Booker	member	D	Senate	7000.00	7000.00	7000.00	1	2025-10-28	2025-10-28
+14	Katie Boyd Britt	member	R	Senate	7000.00	7000.00	0.00	1	2026-03-02	2026-03-02
+15	Margaret Wood Hassan	member	D	Senate	7000.00	7000.00	7000.00	2	2026-09-10	2026-09-10
+16	John W. Hickenlooper	member	D	Senate	7000.00	7000.00	7000.00	2	2025-10-28	2025-10-28
+17	Bill Huizenga	member	R	House	7000.00	7000.00	7000.00	2	2026-05-20	2026-05-20
+18	Michael Lawler	member	R	House	7000.00	7000.00	7000.00	1	2026-07-13	2026-07-13
+19	Ted Lieu	member	D	House	7000.00	7000.00	7000.00	2	2025-09-24	2025-09-24
+20	Gregory W. Meeks	member	D	House	7000.00	7000.00	7000.00	2	2025-10-28	2025-10-28
+21	John R. Moolenaar	member	R	House	7000.00	7000.00	7000.00	1	2026-05-16	2026-05-16
+22	Frank Pallone, Jr.	member	D	House	7000.00	7000.00	7000.00	2	2025-10-11	2025-10-11
+23	Patrick Ryan	member	D	House	7000.00	7000.00	7000.00	1	2026-05-20	2026-05-20
+24	Brian Schatz	member	D	Senate	7000.00	7000.00	7000.00	2	2026-05-21	2026-05-21
+25	Dan Sullivan	member	R	Senate	7000.00	7000.00	7000.00	1	2026-05-03	2026-05-03
+26	Jill N. Tokuda	member	D	House	7000.00	7000.00	7000.00	2	2025-10-25	2025-10-25
+27	Mark R. Warner	member	D	Senate	7000.00	7000.00	7000.00	2	2026-05-21	2026-05-21
+28	Scott Wiener	candidate	D	House	7000.00	7000.00	7000.00	2	2025-10-21	2025-10-21
+29	Jerry Moran	member	R	Senate	6000.00	6000.00	6000.00	1	2026-04-17	2026-04-17
+30	Richard Blumenthal	member	D	Senate	5000.00	5000.00	5000.00	1	2025-10-25	2025-10-25
+31	Shelley Moore Capito	member	R	Senate	5000.00	5000.00	5000.00	2	2026-04-27	2026-04-27
+32	Ro Khanna	member	D	House	4000.00	4000.00	4000.00	2	2025-09-16	2025-09-16
+33	Greg Casar	member	D	House	3500.00	3500.00	3500.00	1	2026-08-21	2026-08-21
+34	Tom Cotton	member	R	Senate	3500.00	3500.00	3500.00	1	2026-05-13	2026-05-13
+35	Steven Horsford	member	D	House	3500.00	3500.00	3500.00	1	2026-10-15	2026-10-15
+36	Celeste Maloy	member	R	House	3500.00	3500.00	3500.00	1	2026-06-18	2026-06-18
+37	Nathaniel Moran	member	R	House	3500.00	3500.00	3500.00	1	2026-05-21	2026-05-21
+38	Chris Pappas	member	D	House	3500.00	3500.00	3500.00	1	2026-09-21	2026-09-21
+39	Jon Ossoff	member	D	Senate	3000.00	3000.00	3000.00	2	2026-05-21	2026-09-18
+40	Martin Heinrich	member	D	Senate	2500.00	2500.00	2500.00	1	2025-07-26	2025-07-26

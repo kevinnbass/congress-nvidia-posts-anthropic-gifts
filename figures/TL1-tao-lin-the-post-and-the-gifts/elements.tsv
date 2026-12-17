@@ -1,0 +1,184 @@
+element_id	kind	text	rests_on
+kicker	text	TAO LIN: THE POST AND THE GIFTS / GIFT DATES JULY 26, 2025 – OCT. 15, 2026	G.first; G.last
+post.label	text	X, @taoroalin, Dec. 14, 2026, 11:40 AM Central	record/post.tsv account, posted_central
+post.reply	text	Reply about jobs lost to automation	record/post.tsv reply_to_is
+post.crop	picture	If we don't slow down AI, almost all humans will be obsoleted from almost all jobs in the next 3 years. These are not the same!	post_crop.png; Q.post
+post.highlight	mark	If we don't slow down AI, almost all humans will be obsoleted from almost all jobs in the next 3 years.	record/post.tsv highlight_boxes; Q.sentence
+title	text	Tao Lin gave $286,074 to committees tied to both parties.	G.usd_drawn; P.R.usd; P.D.usd; record/identity.tsv
+employer	text	Employer on the filings: Anthropic	record/gifts_as_filed.tsv employer_as_filed; record/two_employers.tsv
+big.num	text	$286,074	G.usd; G.filing_usd_drawn
+big.label	text	to committees linked to 39 members of Congress and one candidate	G.members; G.candidates
+big.dates	text	Gift dates: July 26, 2025 to Oct. 15, 2026	G.first; G.last
+big.rank	text	6th by dollars among 124 donors listing Anthropic in the full study	R.rank; R.givers; record/frozen_nov26_givers_by_dollars.tsv
+col.1.head	text	By member or candidate, largest first	record/recipients.tsv place
+col.1.right	text	Gross dollars	record/recipients.tsv study_usd
+col.2.head	text	By member or candidate, 21 to 40	record/recipients.tsv place
+col.2.right	text	Gross dollars	record/recipients.tsv study_usd
+r.1.name	text	Ted Budd	record/recipients.tsv place 1
+r.1.pc	text	R, Senate	record/recipients.tsv place 1
+r.1.usd	text	$25,500	record/recipients.tsv place 1, study_usd
+r.1.bar	mark	25500.00	record/recipients.tsv place 1, study_usd; scale 0 to G.largest
+r.2.name	text	Mike Rounds	record/recipients.tsv place 2
+r.2.pc	text	R, Senate	record/recipients.tsv place 2
+r.2.usd	text	$14,000	record/recipients.tsv place 2, study_usd
+r.2.bar	mark	14000.00	record/recipients.tsv place 2, study_usd; scale 0 to G.largest
+r.3.name	text	Julia Letlow	record/recipients.tsv place 3
+r.3.pc	text	R, House	record/recipients.tsv place 3
+r.3.usd	text	$12,000	record/recipients.tsv place 3, study_usd
+r.3.bar	mark	12000.00	record/recipients.tsv place 3, study_usd; scale 0 to G.largest
+r.4.name	text	Raja Krishnamoorthi	record/recipients.tsv place 4
+r.4.pc	text	D, House	record/recipients.tsv place 4
+r.4.usd	text	$10,500	record/recipients.tsv place 4, study_usd
+r.4.bar	mark	10500.00	record/recipients.tsv place 4, study_usd; scale 0 to G.largest
+r.5.name	text	Mike Johnson	record/recipients.tsv place 5
+r.5.pc	text	R, House	record/recipients.tsv place 5
+r.5.usd	text	$10,000	record/recipients.tsv place 5, study_usd
+r.5.bar	mark	10000.00	record/recipients.tsv place 5, study_usd; scale 0 to G.largest
+r.6.name	text	Kevin Mullin	record/recipients.tsv place 6
+r.6.pc	text	D, House	record/recipients.tsv place 6
+r.6.usd	text	$8,500	record/recipients.tsv place 6, study_usd
+r.6.bar	mark	8500.00	record/recipients.tsv place 6, study_usd; scale 0 to G.largest
+r.7.name	text	James E. Risch	record/recipients.tsv place 7
+r.7.pc	text	R, Senate	record/recipients.tsv place 7
+r.7.usd	text	$8,500	record/recipients.tsv place 7, study_usd
+r.7.bar	mark	8500.00	record/recipients.tsv place 7, study_usd; scale 0 to G.largest
+r.8.name	text	Adam B. Schiff	record/recipients.tsv place 8
+r.8.pc	text	D, Senate	record/recipients.tsv place 8
+r.8.usd	text	$8,500	record/recipients.tsv place 8, study_usd
+r.8.bar	mark	8500.00	record/recipients.tsv place 8, study_usd; scale 0 to G.largest
+r.9.name	text	Tim Scott	record/recipients.tsv place 9
+r.9.pc	text	R, Senate	record/recipients.tsv place 9
+r.9.usd	text	$8,500	record/recipients.tsv place 9, study_usd
+r.9.bar	mark	8500.00	record/recipients.tsv place 9, study_usd; scale 0 to G.largest
+r.10.name	text	Jay Obernolte	record/recipients.tsv place 10
+r.10.pc	text	R, House	record/recipients.tsv place 10
+r.10.usd	text	$7,287	record/recipients.tsv place 10, study_usd
+r.10.bar	mark	7287.12	record/recipients.tsv place 10, study_usd; scale 0 to G.largest
+r.11.name	text	Robert J. Wittman	record/recipients.tsv place 11
+r.11.sign	text	†	record/two_employers.tsv; E.entries
+r.11.pc	text	R, House	record/recipients.tsv place 11
+r.11.usd	text	$7,287	record/recipients.tsv place 11, study_usd
+r.11.bar	mark	7287.00	record/recipients.tsv place 11, study_usd; scale 0 to G.largest
+r.12.name	text	Donald S. Beyer, Jr.	record/recipients.tsv place 12
+r.12.pc	text	D, House	record/recipients.tsv place 12
+r.12.usd	text	$7,000	record/recipients.tsv place 12, study_usd
+r.12.bar	mark	7000.00	record/recipients.tsv place 12, study_usd; scale 0 to G.largest
+r.13.name	text	Cory A. Booker	record/recipients.tsv place 13
+r.13.pc	text	D, Senate	record/recipients.tsv place 13
+r.13.usd	text	$7,000	record/recipients.tsv place 13, study_usd
+r.13.bar	mark	7000.00	record/recipients.tsv place 13, study_usd; scale 0 to G.largest
+r.14.name	text	Katie Boyd Britt	record/recipients.tsv place 14
+r.14.pc	text	R, Senate	record/recipients.tsv place 14
+r.14.usd	text	$7,000	record/recipients.tsv place 14, study_usd
+r.14.bar	mark	7000.00	record/recipients.tsv place 14, study_usd; scale 0 to G.largest
+r.15.name	text	Margaret Wood Hassan	record/recipients.tsv place 15
+r.15.pc	text	D, Senate	record/recipients.tsv place 15
+r.15.usd	text	$7,000	record/recipients.tsv place 15, study_usd
+r.15.bar	mark	7000.00	record/recipients.tsv place 15, study_usd; scale 0 to G.largest
+r.16.name	text	John W. Hickenlooper	record/recipients.tsv place 16
+r.16.pc	text	D, Senate	record/recipients.tsv place 16
+r.16.usd	text	$7,000	record/recipients.tsv place 16, study_usd
+r.16.bar	mark	7000.00	record/recipients.tsv place 16, study_usd; scale 0 to G.largest
+r.17.name	text	Bill Huizenga	record/recipients.tsv place 17
+r.17.pc	text	R, House	record/recipients.tsv place 17
+r.17.usd	text	$7,000	record/recipients.tsv place 17, study_usd
+r.17.bar	mark	7000.00	record/recipients.tsv place 17, study_usd; scale 0 to G.largest
+r.18.name	text	Michael Lawler	record/recipients.tsv place 18
+r.18.pc	text	R, House	record/recipients.tsv place 18
+r.18.usd	text	$7,000	record/recipients.tsv place 18, study_usd
+r.18.bar	mark	7000.00	record/recipients.tsv place 18, study_usd; scale 0 to G.largest
+r.19.name	text	Ted Lieu	record/recipients.tsv place 19
+r.19.sign	text	†	record/two_employers.tsv; E.entries
+r.19.pc	text	D, House	record/recipients.tsv place 19
+r.19.usd	text	$7,000	record/recipients.tsv place 19, study_usd
+r.19.bar	mark	7000.00	record/recipients.tsv place 19, study_usd; scale 0 to G.largest
+r.20.name	text	Gregory W. Meeks	record/recipients.tsv place 20
+r.20.pc	text	D, House	record/recipients.tsv place 20
+r.20.usd	text	$7,000	record/recipients.tsv place 20, study_usd
+r.20.bar	mark	7000.00	record/recipients.tsv place 20, study_usd; scale 0 to G.largest
+r.21.name	text	John R. Moolenaar	record/recipients.tsv place 21
+r.21.pc	text	R, House	record/recipients.tsv place 21
+r.21.usd	text	$7,000	record/recipients.tsv place 21, study_usd
+r.21.bar	mark	7000.00	record/recipients.tsv place 21, study_usd; scale 0 to G.largest
+r.22.name	text	Frank Pallone, Jr.	record/recipients.tsv place 22
+r.22.pc	text	D, House	record/recipients.tsv place 22
+r.22.usd	text	$7,000	record/recipients.tsv place 22, study_usd
+r.22.bar	mark	7000.00	record/recipients.tsv place 22, study_usd; scale 0 to G.largest
+r.23.name	text	Patrick Ryan	record/recipients.tsv place 23
+r.23.pc	text	D, House	record/recipients.tsv place 23
+r.23.usd	text	$7,000	record/recipients.tsv place 23, study_usd
+r.23.bar	mark	7000.00	record/recipients.tsv place 23, study_usd; scale 0 to G.largest
+r.24.name	text	Brian Schatz	record/recipients.tsv place 24
+r.24.pc	text	D, Senate	record/recipients.tsv place 24
+r.24.usd	text	$7,000	record/recipients.tsv place 24, study_usd
+r.24.bar	mark	7000.00	record/recipients.tsv place 24, study_usd; scale 0 to G.largest
+r.25.name	text	Dan Sullivan	record/recipients.tsv place 25
+r.25.pc	text	R, Senate	record/recipients.tsv place 25
+r.25.usd	text	$7,000	record/recipients.tsv place 25, study_usd
+r.25.bar	mark	7000.00	record/recipients.tsv place 25, study_usd; scale 0 to G.largest
+r.26.name	text	Jill N. Tokuda	record/recipients.tsv place 26
+r.26.pc	text	D, House	record/recipients.tsv place 26
+r.26.usd	text	$7,000	record/recipients.tsv place 26, study_usd
+r.26.bar	mark	7000.00	record/recipients.tsv place 26, study_usd; scale 0 to G.largest
+r.27.name	text	Mark R. Warner	record/recipients.tsv place 27
+r.27.pc	text	D, Senate	record/recipients.tsv place 27
+r.27.usd	text	$7,000	record/recipients.tsv place 27, study_usd
+r.27.bar	mark	7000.00	record/recipients.tsv place 27, study_usd; scale 0 to G.largest
+r.28.name	text	Scott Wiener	record/recipients.tsv place 28
+r.28.role	text	candidate	record/recipients.tsv place 28, standing
+r.28.pc	text	D, House	record/recipients.tsv place 28
+r.28.usd	text	$7,000	record/recipients.tsv place 28, study_usd
+r.28.bar	mark	7000.00	record/recipients.tsv place 28, study_usd; scale 0 to G.largest
+r.29.name	text	Jerry Moran	record/recipients.tsv place 29
+r.29.pc	text	R, Senate	record/recipients.tsv place 29
+r.29.usd	text	$6,000	record/recipients.tsv place 29, study_usd
+r.29.bar	mark	6000.00	record/recipients.tsv place 29, study_usd; scale 0 to G.largest
+r.30.name	text	Richard Blumenthal	record/recipients.tsv place 30
+r.30.pc	text	D, Senate	record/recipients.tsv place 30
+r.30.usd	text	$5,000	record/recipients.tsv place 30, study_usd
+r.30.bar	mark	5000.00	record/recipients.tsv place 30, study_usd; scale 0 to G.largest
+r.31.name	text	Shelley Moore Capito	record/recipients.tsv place 31
+r.31.pc	text	R, Senate	record/recipients.tsv place 31
+r.31.usd	text	$5,000	record/recipients.tsv place 31, study_usd
+r.31.bar	mark	5000.00	record/recipients.tsv place 31, study_usd; scale 0 to G.largest
+r.32.name	text	Ro Khanna	record/recipients.tsv place 32
+r.32.pc	text	D, House	record/recipients.tsv place 32
+r.32.usd	text	$4,000	record/recipients.tsv place 32, study_usd
+r.32.bar	mark	4000.00	record/recipients.tsv place 32, study_usd; scale 0 to G.largest
+r.33.name	text	Greg Casar	record/recipients.tsv place 33
+r.33.pc	text	D, House	record/recipients.tsv place 33
+r.33.usd	text	$3,500	record/recipients.tsv place 33, study_usd
+r.33.bar	mark	3500.00	record/recipients.tsv place 33, study_usd; scale 0 to G.largest
+r.34.name	text	Tom Cotton	record/recipients.tsv place 34
+r.34.pc	text	R, Senate	record/recipients.tsv place 34
+r.34.usd	text	$3,500	record/recipients.tsv place 34, study_usd
+r.34.bar	mark	3500.00	record/recipients.tsv place 34, study_usd; scale 0 to G.largest
+r.35.name	text	Steven Horsford	record/recipients.tsv place 35
+r.35.pc	text	D, House	record/recipients.tsv place 35
+r.35.usd	text	$3,500	record/recipients.tsv place 35, study_usd
+r.35.bar	mark	3500.00	record/recipients.tsv place 35, study_usd; scale 0 to G.largest
+r.36.name	text	Celeste Maloy	record/recipients.tsv place 36
+r.36.pc	text	R, House	record/recipients.tsv place 36
+r.36.usd	text	$3,500	record/recipients.tsv place 36, study_usd
+r.36.bar	mark	3500.00	record/recipients.tsv place 36, study_usd; scale 0 to G.largest
+r.37.name	text	Nathaniel Moran	record/recipients.tsv place 37
+r.37.pc	text	R, House	record/recipients.tsv place 37
+r.37.usd	text	$3,500	record/recipients.tsv place 37, study_usd
+r.37.bar	mark	3500.00	record/recipients.tsv place 37, study_usd; scale 0 to G.largest
+r.38.name	text	Chris Pappas	record/recipients.tsv place 38
+r.38.pc	text	D, House	record/recipients.tsv place 38
+r.38.usd	text	$3,500	record/recipients.tsv place 38, study_usd
+r.38.bar	mark	3500.00	record/recipients.tsv place 38, study_usd; scale 0 to G.largest
+r.39.name	text	Jon Ossoff	record/recipients.tsv place 39
+r.39.pc	text	D, Senate	record/recipients.tsv place 39
+r.39.usd	text	$3,000	record/recipients.tsv place 39, study_usd
+r.39.bar	mark	3000.00	record/recipients.tsv place 39, study_usd; scale 0 to G.largest
+r.40.name	text	Martin Heinrich	record/recipients.tsv place 40
+r.40.pc	text	D, Senate	record/recipients.tsv place 40
+r.40.usd	text	$2,500	record/recipients.tsv place 40, study_usd
+r.40.bar	mark	2500.00	record/recipients.tsv place 40, study_usd; scale 0 to G.largest
+parties.R	text	Committees linked to 18 Republicans, $149,574.	P.R.usd; P.R.recipients
+parties.D	text	Committees linked to 22 Democrats, $136,500.	P.D.usd; P.D.recipients
+foot.what	text	Personal contributions filed with Anthropic as employer. Includes campaigns, leadership PACs and joint fundraisers.	K.1.usd; K.2.usd; K.3.usd
+foot.two	text	† For the $14,287 marked, the payment platforms listed Anthropic. The receiving committees listed other employers.	E.payments; E.usd; record/two_employers.tsv
+foot.src	text	Filings on file Nov. 26, 2026, for the gifts. Sources: X's embed of the post; FEC filings, as counted in congress-nvidia-posts-anthropic-gifts.	record/post.tsv; record/gifts_as_filed.tsv; record/study_scope.tsv

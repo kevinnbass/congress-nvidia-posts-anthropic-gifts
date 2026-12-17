@@ -1,0 +1,4 @@
+entry	recipient	date	study_usd	platform_filing	platform_line_number	platform_transaction_id	platform_payment_usd	platform_employer	committee_filing	committee_filing_sha256	committee_line_number	committee_transaction_id	committee_date	committee_usd	committee_employer	committee_occupation
+7	Ted Lieu	2025-09-24	3500.00	FEC-1953256	13619767	SA11AI_742474998	7000.00	ANTHROPIC	FEC-1921411	42f08576a79842198932dd1c7936e555f4614eea227c4f3a724fdc5795782bd7	106	5963524	2025-09-24	3500.00	Concord USA	Jr. Programmer
+8	Ted Lieu	2025-09-24	3500.00	FEC-1953256	13619767	SA11AI_742474998	7000.00	ANTHROPIC	FEC-1921411	42f08576a79842198932dd1c7936e555f4614eea227c4f3a724fdc5795782bd7	108	5963525	2025-09-24	3500.00	Concord USA	Jr. Programmer
+21	Robert J. Wittman	2025-10-30	7287.00	FEC-1942656	7854014	A09C162D70DBE4D43836	7287.11	Anthropic PBC	FEC-1943157	5ce28d46b4d792cb8d703f4ad8f72c70f6f853cacb0c736b4df8e2aa512e06fd	24	SA11A.103236	2025-10-30	7287.11	REDWOOD RESEARCH	SOFTWARE ENGINEER

@@ -1,0 +1,11 @@
+n	sentence	rests_on
+1	Tao Lin gave $286,074 to committees tied to both parties.	G.usd; P.R.usd; P.D.usd; record/identity.tsv
+2	The $286,074 went to committees linked to 39 members of Congress and one candidate, Scott Wiener, according to filings listing Anthropic as employer.	G.usd; G.members; G.candidates; record/gifts_as_filed.tsv employer_as_filed; record/two_employers.tsv
+3	The gifts are dated July 26, 2025 to Oct. 15, 2026.	G.first; G.last
+4	Committees linked to 18 Republicans, $149,574. Committees linked to 22 Democrats, $136,500.	P.R.usd; P.R.recipients; P.D.usd; P.D.recipients
+5	The largest total is $25,500, to Ted Budd's joint fundraiser; in the study's column for Budd's own committees stand $12,000.	G.largest; W.budd_own
+6	On Dec. 14, 2026, at 11:40 AM Central, the X account @taoroalin, under the name Tao Lin, posted: "If we don't slow down AI, almost all humans will be obsoleted from almost all jobs in the next 3 years. These are not the same!"	Q.post; Q.when_utc; record/post.tsv
+7	The post is a reply to a post about jobs lost to automation.	record/post.tsv reply_to_is
+8	Two platform payments, which are three study entries and $14,287, were filed with Anthropic as employer by the payment platforms and with other employers by the receiving committees: Ted Lieu's campaign and Robert J. Wittman's joint committee.	E.payments; E.entries; E.usd; record/two_employers.tsv
+9	In the full study, frozen Nov. 26, 2026 and with candidates counted, Tao Lin stands 6th by dollars among 124 donors listing Anthropic.	R.rank; R.givers; record/frozen_nov26_givers_by_dollars.tsv
+10	The study holds 68 entries for Tao Lin: $286,074.12 in study dollars and $286,074.23 in filing dollars.	G.entries; G.usd; G.filing_usd

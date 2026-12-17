@@ -1,0 +1,5 @@
+n	quotation	source_id	place	printed_in
+1	If we don't slow down AI, almost all humans will be obsoleted from almost all jobs in the next 3 years. These are not the same!	POST	the whole post after the handle it answers	post_crop.png on the card; elements.tsv; claims.tsv; LIMITS.md (its sentence)
+2	my livelihood as a software engineer maybe being obsoleted soon	REPLIED	excerpt from its opening sentence	record/post.tsv, as the ground of the label on the reply
+3	permanently unable to find work	PALISADE	excerpt from the description of the episode From Inside AI: Tao Lin; the publisher's words	record/identity.tsv
+4	Refunded in the subsequent period.	FEC-2007359	line 169, memo	LIMITS.md; record/lines_beside_the_count.tsv

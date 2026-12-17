@@ -1,0 +1,4 @@
+entries	line_of	filing	filing_sha256	line_number	form_type	committee_id	transaction_id	last_name	first_name	date	usd	employer	occupation
+7,8	the payment platform ActBlue	FEC-1953256	4592e3169cc4982b0f3b47ad567a08bcc90aca465e7eb8af59dc24c4e24da6b6	13619767	SA11AI	C00401224	SA11AI_742474998	LIN	TAO	2025-09-24	7000.00	ANTHROPIC	MEMBER OF TECHNICAL STAFF
+21	the payment platform WinRed	FEC-1942656	81edbd0023e27526bb192a0c3fe147a1b1f3b7c9d33c05c1a8097a15cdea228b	7854014	SA11AI	C00694323	A09C162D70DBE4D43836	Lin	Tao	2025-10-30	7287.11	Anthropic PBC	MEMBER OF TECHNICAL STAFF
+68	the committee's 48-hour notice	FEC-2029674	c9d1bf697ab5510327153fb1e004dd13bc4017c0167782d8011fa284e2a8f667	7	F65	C00668228	11517846	Lin	Tao	2026-10-15	3500.00	Anthropic PBC	Technical Staffer
