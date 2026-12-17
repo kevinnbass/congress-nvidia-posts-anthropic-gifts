@@ -1,0 +1,115 @@
+basis	company	measure	value	unit	calculation_or_source
+main	Anthropic	net_dollars	7404930.40	USD	record/averages.tsv line 2 column net_dollars
+main	Anthropic	donors	96	donor keys	record/averages.tsv line 2 column donors
+main	Anthropic	average	77134.69	USD per donor	record/averages.tsv line 2 column average
+main	Anthropic	median	14750.00	USD per donor	record/averages.tsv line 2 column median
+main	Google	net_dollars	2083180.15	USD	record/averages.tsv line 3 column net_dollars
+main	Google	donors	2520	donor keys	record/averages.tsv line 3 column donors
+main	Google	average	826.66	USD per donor	record/averages.tsv line 3 column average
+main	Google	median	100.00	USD per donor	record/averages.tsv line 3 column median
+main	Microsoft	net_dollars	1446461.11	USD	record/averages.tsv line 4 column net_dollars
+main	Microsoft	donors	1875	donor keys	record/averages.tsv line 4 column donors
+main	Microsoft	average	771.45	USD per donor	record/averages.tsv line 4 column average
+main	Microsoft	median	62.50	USD per donor	record/averages.tsv line 4 column median
+main	Amazon	net_dollars	856031.01	USD	record/averages.tsv line 5 column net_dollars
+main	Amazon	donors	4131	donor keys	record/averages.tsv line 5 column donors
+main	Amazon	average	207.22	USD per donor	record/averages.tsv line 5 column average
+main	Amazon	median	25.00	USD per donor	record/averages.tsv line 5 column median
+main	Apple	net_dollars	744345.74	USD	record/averages.tsv line 6 column net_dollars
+main	Apple	donors	1870	donor keys	record/averages.tsv line 6 column donors
+main	Apple	average	398.05	USD per donor	record/averages.tsv line 6 column average
+main	Apple	median	50.00	USD per donor	record/averages.tsv line 6 column median
+main	Meta	net_dollars	636233.34	USD	record/averages.tsv line 7 column net_dollars
+main	Meta	donors	1086	donor keys	record/averages.tsv line 7 column donors
+main	Meta	average	585.85	USD per donor	record/averages.tsv line 7 column average
+main	Meta	median	66.68	USD per donor	record/averages.tsv line 7 column median
+main	OpenAI	net_dollars	331850.63	USD	record/averages.tsv line 8 column net_dollars
+main	OpenAI	donors	74	donor keys	record/averages.tsv line 8 column donors
+main	OpenAI	average	4484.47	USD per donor	record/averages.tsv line 8 column average
+main	OpenAI	median	250.00	USD per donor	record/averages.tsv line 8 column median
+main	Nvidia	net_dollars	289483.13	USD	record/averages.tsv line 9 column net_dollars
+main	Nvidia	donors	352	donor keys	record/averages.tsv line 9 column donors
+main	Nvidia	average	822.40	USD per donor	record/averages.tsv line 9 column average
+main	Nvidia	median	100.00	USD per donor	record/averages.tsv line 9 column median
+main	Broadcom	net_dollars	236491.54	USD	record/averages.tsv line 10 column net_dollars
+main	Broadcom	donors	327	donor keys	record/averages.tsv line 10 column donors
+main	Broadcom	average	723.22	USD per donor	record/averages.tsv line 10 column average
+main	Broadcom	median	100.00	USD per donor	record/averages.tsv line 10 column median
+main	Intel	net_dollars	196101.30	USD	record/averages.tsv line 11 column net_dollars
+main	Intel	donors	667	donor keys	record/averages.tsv line 11 column donors
+main	Intel	average	294.00	USD per donor	record/averages.tsv line 11 column average
+main	Intel	median	50.00	USD per donor	record/averages.tsv line 11 column median
+main	Qualcomm	net_dollars	190305.30	USD	record/averages.tsv line 12 column net_dollars
+main	Qualcomm	donors	215	donor keys	record/averages.tsv line 12 column donors
+main	Qualcomm	average	885.14	USD per donor	record/averages.tsv line 12 column average
+main	Qualcomm	median	80.00	USD per donor	record/averages.tsv line 12 column median
+main	AMD	net_dollars	114223.43	USD	record/averages.tsv line 13 column net_dollars
+main	AMD	donors	194	donor keys	record/averages.tsv line 13 column donors
+main	AMD	average	588.78	USD per donor	record/averages.tsv line 13 column average
+main	AMD	median	50.00	USD per donor	record/averages.tsv line 13 column median
+main	Micron	net_dollars	26272.21	USD	record/averages.tsv line 14 column net_dollars
+main	Micron	donors	92	donor keys	record/averages.tsv line 14 column donors
+main	Micron	average	285.57	USD per donor	record/averages.tsv line 14 column average
+main	Micron	median	50.00	USD per donor	record/averages.tsv line 14 column median
+main	pooled 12 (all but Anthropic)	net_dollars	7150978.89	USD	record/averages.tsv line 15 column net_dollars
+main	pooled 12 (all but Anthropic)	donors	13403	donor keys	record/averages.tsv line 15 column donors
+main	pooled 12 (all but Anthropic)	average	533.54	USD per donor	record/averages.tsv line 15 column average
+main	pooled 12 (all but Anthropic)	median	50.00	USD per donor	record/averages.tsv line 15 column median
+second	Anthropic	net_dollars	7404930.40	USD	record/averages.tsv line 16 column net_dollars
+second	Anthropic	donors	96	donor keys	record/averages.tsv line 16 column donors
+second	Anthropic	average	77134.69	USD per donor	record/averages.tsv line 16 column average
+second	Anthropic	median	14750.00	USD per donor	record/averages.tsv line 16 column median
+second	Google	net_dollars	2083180.15	USD	record/averages.tsv line 17 column net_dollars
+second	Google	donors	2520	donor keys	record/averages.tsv line 17 column donors
+second	Google	average	826.66	USD per donor	record/averages.tsv line 17 column average
+second	Google	median	100.00	USD per donor	record/averages.tsv line 17 column median
+second	Microsoft	net_dollars	1446461.11	USD	record/averages.tsv line 18 column net_dollars
+second	Microsoft	donors	1875	donor keys	record/averages.tsv line 18 column donors
+second	Microsoft	average	771.45	USD per donor	record/averages.tsv line 18 column average
+second	Microsoft	median	62.50	USD per donor	record/averages.tsv line 18 column median
+second	Amazon	net_dollars	856031.01	USD	record/averages.tsv line 19 column net_dollars
+second	Amazon	donors	4131	donor keys	record/averages.tsv line 19 column donors
+second	Amazon	average	207.22	USD per donor	record/averages.tsv line 19 column average
+second	Amazon	median	25.00	USD per donor	record/averages.tsv line 19 column median
+second	Apple	net_dollars	735569.41	USD	record/averages.tsv line 20 column net_dollars
+second	Apple	donors	1870	donor keys	record/averages.tsv line 20 column donors
+second	Apple	average	393.35	USD per donor	record/averages.tsv line 20 column average
+second	Apple	median	50.00	USD per donor	record/averages.tsv line 20 column median
+second	Meta	net_dollars	619658.34	USD	record/averages.tsv line 21 column net_dollars
+second	Meta	donors	1086	donor keys	record/averages.tsv line 21 column donors
+second	Meta	average	570.59	USD per donor	record/averages.tsv line 21 column average
+second	Meta	median	66.68	USD per donor	record/averages.tsv line 21 column median
+second	OpenAI	net_dollars	331850.63	USD	record/averages.tsv line 22 column net_dollars
+second	OpenAI	donors	74	donor keys	record/averages.tsv line 22 column donors
+second	OpenAI	average	4484.47	USD per donor	record/averages.tsv line 22 column average
+second	OpenAI	median	250.00	USD per donor	record/averages.tsv line 22 column median
+second	Nvidia	net_dollars	287256.13	USD	record/averages.tsv line 23 column net_dollars
+second	Nvidia	donors	352	donor keys	record/averages.tsv line 23 column donors
+second	Nvidia	average	816.07	USD per donor	record/averages.tsv line 23 column average
+second	Nvidia	median	100.00	USD per donor	record/averages.tsv line 23 column median
+second	Broadcom	net_dollars	233966.54	USD	record/averages.tsv line 24 column net_dollars
+second	Broadcom	donors	326	donor keys	record/averages.tsv line 24 column donors
+second	Broadcom	average	717.69	USD per donor	record/averages.tsv line 24 column average
+second	Broadcom	median	100.00	USD per donor	record/averages.tsv line 24 column median
+second	Intel	net_dollars	195751.30	USD	record/averages.tsv line 25 column net_dollars
+second	Intel	donors	667	donor keys	record/averages.tsv line 25 column donors
+second	Intel	average	293.48	USD per donor	record/averages.tsv line 25 column average
+second	Intel	median	50.00	USD per donor	record/averages.tsv line 25 column median
+second	Qualcomm	net_dollars	190305.30	USD	record/averages.tsv line 26 column net_dollars
+second	Qualcomm	donors	215	donor keys	record/averages.tsv line 26 column donors
+second	Qualcomm	average	885.14	USD per donor	record/averages.tsv line 26 column average
+second	Qualcomm	median	80.00	USD per donor	record/averages.tsv line 26 column median
+second	AMD	net_dollars	114171.38	USD	record/averages.tsv line 27 column net_dollars
+second	AMD	donors	194	donor keys	record/averages.tsv line 27 column donors
+second	AMD	average	588.51	USD per donor	record/averages.tsv line 27 column average
+second	AMD	median	50.00	USD per donor	record/averages.tsv line 27 column median
+second	Micron	net_dollars	26272.21	USD	record/averages.tsv line 28 column net_dollars
+second	Micron	donors	92	donor keys	record/averages.tsv line 28 column donors
+second	Micron	average	285.57	USD per donor	record/averages.tsv line 28 column average
+second	Micron	median	50.00	USD per donor	record/averages.tsv line 28 column median
+second	pooled 12 (all but Anthropic)	net_dollars	7120473.51	USD	record/averages.tsv line 29 column net_dollars
+second	pooled 12 (all but Anthropic)	donors	13402	donor keys	record/averages.tsv line 29 column donors
+second	pooled 12 (all but Anthropic)	average	531.30	USD per donor	record/averages.tsv line 29 column average
+second	pooled 12 (all but Anthropic)	median	50.00	USD per donor	record/averages.tsv line 29 column median
+main	Anthropic / pooled 12	ratio of means	144.57	times	record/averages.tsv lines 2 and 15, divide each net_dollars by its donors, then divide the unrounded means
+second	Anthropic / pooled 12	ratio of means	145.18	times	record/averages.tsv lines 16 and 29, divide each net_dollars by its donors, then divide the unrounded means

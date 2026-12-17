@@ -1,0 +1,22 @@
+employer	as_drawn	of_87	n_87	pct_87	of_446	n_446	pct_446	gap_points	gap_points_rounded
+anthropic	Anthropic	74	87	85.06	134	446	30.04	55.01	55
+microsoft	Microsoft	41	87	47.13	93	446	20.85	26.27	26
+openai	OpenAI	26	87	29.89	32	446	7.17	22.71	23
+google	Google	45	87	51.72	130	446	29.15	22.58	23
+apple	Apple	25	87	28.74	68	446	15.25	13.49	13
+comcast	Comcast	24	87	27.59	66	446	14.80	12.79	13
+amazon	Amazon	27	87	31.03	85	446	19.06	11.98	12
+goldman_sachs	Goldman Sachs	20	87	22.99	57	446	12.78	10.21	10
+meta	Meta	23	87	26.44	73	446	16.37	10.07	10
+att	AT&T	21	87	24.14	68	446	15.25	8.89	9
+qualcomm	Qualcomm	12	87	13.79	23	446	5.16	8.64	9
+jpmorgan_chase	JPMorgan Chase	23	87	26.44	89	446	19.96	6.48	6
+boeing	Boeing	14	87	16.09	48	446	10.76	5.33	5
+pfizer	Pfizer	9	87	10.34	25	446	5.61	4.74	5
+lockheed_martin	Lockheed Martin	14	87	16.09	52	446	11.66	4.43	4
+walmart	Walmart	14	87	16.09	52	446	11.66	4.43	4
+nvidia	Nvidia	12	87	13.79	43	446	9.64	4.15	4
+broadcom	Broadcom	8	87	9.20	25	446	5.61	3.59	4
+micron	Micron	1	87	1.15	4	446	0.90	0.25	0
+intel	Intel	8	87	9.20	40	446	8.97	0.23	0
+amd	AMD	4	87	4.60	20	446	4.48	0.11	0

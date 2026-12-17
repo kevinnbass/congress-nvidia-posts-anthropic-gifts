@@ -1,0 +1,1537 @@
+card	element_id	kind	text	value	rests_on
+1	c1.kicker	text	AnthroPAC and personal gifts	-	scope
+1	c1.title	text	84% of AnthroPAC recipients also had personal gifts, compared with 30% of other members.	-	record.tsv A.pct, B.pct
+1	c1.a.label	text	73 of the 87 AnthroPAC recipients	-	record.tsv A, P
+1	c1.a.pct	text	84%	-	record.tsv A.pct
+1	c1.b.label	text	135 of the other 446 members	-	record.tsv B, O
+1	c1.b.pct	text	30%	-	record.tsv B.pct
+1	c1.counted	text	One square per member. Red: committees tied to the member got personal gifts from people who listed Anthropic as employer.	-	record/members.tsv personal
+1	c1.foot	text	533 members serving Nov. 26, 2026. Personal gifts since Jan. 1, 2025, Nov. 26 table. AnthroPAC through Nov. 23, 2026, net of voids and refunds. Committees tied to a member: campaigns, leadership PACs, joint fundraisers. Source: FEC.	-	record.tsv N; scope
+1	c1.A.001	square	-	red	record/members.tsv mcclain
+1	c1.A.002	square	-	red	record/members.tsv wittman
+1	c1.A.003	square	-	red	record/members.tsv davis
+1	c1.A.004	square	-	red	record/members.tsv lee
+1	c1.A.005	square	-	red	record/members.tsv tran
+1	c1.A.006	square	-	red	record/members.tsv lieu
+1	c1.A.007	square	-	red	record/members.tsv padilla
+1	c1.A.008	square	-	red	record/members.tsv hagerty
+1	c1.A.009	square	-	red	record/members.tsv cramer
+1	c1.A.010	square	-	red	record/members.tsv sheehy
+1	c1.A.011	square	-	red	record/members.tsv heinrich
+1	c1.A.012	square	-	red	record/members.tsv rounds
+1	c1.A.013	square	-	red	record/members.tsv husted
+1	c1.A.014	square	-	red	record/members.tsv himes
+1	c1.A.015	square	-	red	record/members.tsv schatz
+1	c1.A.016	square	-	red	record/members.tsv banks
+1	c1.A.017	square	-	red	record/members.tsv crawford
+1	c1.A.018	square	-	red	record/members.tsv mast
+1	c1.A.019	square	-	red	record/members.tsv pallone
+1	c1.A.020	square	-	red	record/members.tsv meeks
+1	c1.A.021	square	-	red	record/members.tsv warner
+1	c1.A.022	square	-	red	record/members.tsv blumenthal
+1	c1.A.023	square	-	red	record/members.tsv cotton
+1	c1.A.024	square	-	red	record/members.tsv obernolte
+1	c1.A.025	square	-	red	record/members.tsv coons
+1	c1.A.026	square	-	red	record/members.tsv schiff
+1	c1.A.027	square	-	red	record/members.tsv kelly
+1	c1.A.028	square	-	red	record/members.tsv murray
+1	c1.A.029	square	-	red	record/members.tsv rivet
+1	c1.A.030	square	-	red	record/members.tsv guthrie
+1	c1.A.031	square	-	red	record/members.tsv lofgren
+1	c1.A.032	square	-	red	record/members.tsv mullin
+1	c1.A.033	square	-	red	record/members.tsv smith
+1	c1.A.034	square	-	red	record/members.tsv trahan
+1	c1.A.035	square	-	red	record/members.tsv reed
+1	c1.A.036	square	-	red	record/members.tsv aguilar
+1	c1.A.037	square	-	red	record/members.tsv britt
+1	c1.A.038	square	-	red	record/members.tsv lee-fl
+1	c1.A.039	square	-	red	record/members.tsv amo
+1	c1.A.040	square	-	red	record/members.tsv moody
+1	c1.A.041	square	-	red	record/members.tsv pfluger
+1	c1.A.042	square	-	red	record/members.tsv capito
+1	c1.A.043	square	-	red	record/members.tsv ricketts
+1	c1.A.044	square	-	red	record/members.tsv liccardo
+1	c1.A.045	square	-	red	record/members.tsv moran
+1	c1.A.046	square	-	red	record/members.tsv harrigan
+1	c1.A.047	square	-	red	record/members.tsv rogers
+1	c1.A.048	square	-	red	record/members.tsv huizenga
+1	c1.A.049	square	-	red	record/members.tsv budd
+1	c1.A.050	square	-	red	record/members.tsv emmer
+1	c1.A.051	square	-	red	record/members.tsv mccormick
+1	c1.A.052	square	-	red	record/members.tsv fong
+1	c1.A.053	square	-	red	record/members.tsv reschenthaler
+1	c1.A.054	square	-	red	record/members.tsv lahood
+1	c1.A.055	square	-	red	record/members.tsv kaptur
+1	c1.A.056	square	-	red	record/members.tsv carter
+1	c1.A.057	square	-	red	record/members.tsv cuellar
+1	c1.A.058	square	-	red	record/members.tsv gonzalez
+1	c1.A.059	square	-	red	record/members.tsv lujan
+1	c1.A.060	square	-	red	record/members.tsv fry
+1	c1.A.061	square	-	red	record/members.tsv houchin
+1	c1.A.062	square	-	red	record/members.tsv risch
+1	c1.A.063	square	-	red	record/members.tsv hern
+1	c1.A.064	square	-	red	record/members.tsv hill
+1	c1.A.065	square	-	red	record/members.tsv barrett
+1	c1.A.066	square	-	red	record/members.tsv knott
+1	c1.A.067	square	-	red	record/members.tsv gooden
+1	c1.A.068	square	-	red	record/members.tsv balderson
+1	c1.A.069	square	-	red	record/members.tsv schmitt
+1	c1.A.070	square	-	red	record/members.tsv hudson
+1	c1.A.071	square	-	red	record/members.tsv panetta
+1	c1.A.072	square	-	red	record/members.tsv letlow
+1	c1.A.073	square	-	red	record/members.tsv warnock
+1	c1.A.074	square	-	grey	record/members.tsv baumgartner
+1	c1.A.075	square	-	grey	record/members.tsv bera
+1	c1.A.076	square	-	grey	record/members.tsv bilirakis
+1	c1.A.077	square	-	grey	record/members.tsv cantwell
+1	c1.A.078	square	-	grey	record/members.tsv conaway
+1	c1.A.079	square	-	grey	record/members.tsv franklin
+1	c1.A.080	square	-	grey	record/members.tsv menendez
+1	c1.A.081	square	-	grey	record/members.tsv moore-ut
+1	c1.A.082	square	-	grey	record/members.tsv moreno
+1	c1.A.083	square	-	grey	record/members.tsv nunn
+1	c1.A.084	square	-	grey	record/members.tsv onder
+1	c1.A.085	square	-	grey	record/members.tsv ruiz
+1	c1.A.086	square	-	grey	record/members.tsv schumer
+1	c1.A.087	square	-	grey	record/members.tsv scott-fl
+1	c1.B.001	square	-	red	record/members.tsv ocasiocortez
+1	c1.B.002	square	-	red	record/members.tsv omar
+1	c1.B.003	square	-	red	record/members.tsv khanna
+1	c1.B.004	square	-	red	record/members.tsv hawley
+1	c1.B.005	square	-	red	record/members.tsv meng
+1	c1.B.006	square	-	red	record/members.tsv booker
+1	c1.B.007	square	-	red	record/members.tsv gray
+1	c1.B.008	square	-	red	record/members.tsv perez
+1	c1.B.009	square	-	red	record/members.tsv hassan
+1	c1.B.010	square	-	red	record/members.tsv crockett
+1	c1.B.011	square	-	red	record/members.tsv mcbride
+1	c1.B.012	square	-	red	record/members.tsv krishnamoorthi
+1	c1.B.013	square	-	red	record/members.tsv grassley
+1	c1.B.014	square	-	red	record/members.tsv tokuda
+1	c1.B.015	square	-	red	record/members.tsv moolenaar
+1	c1.B.016	square	-	red	record/members.tsv fitzpatrick
+1	c1.B.017	square	-	red	record/members.tsv ryan
+1	c1.B.018	square	-	red	record/members.tsv stanton
+1	c1.B.019	square	-	red	record/members.tsv barrasso
+1	c1.B.020	square	-	red	record/members.tsv johnson-la
+1	c1.B.021	square	-	red	record/members.tsv hickenlooper
+1	c1.B.022	square	-	red	record/members.tsv morelle
+1	c1.B.023	square	-	red	record/members.tsv beyer
+1	c1.B.024	square	-	red	record/members.tsv jeffries
+1	c1.B.025	square	-	red	record/members.tsv ossoff
+1	c1.B.026	square	-	red	record/members.tsv goldman-ny
+1	c1.B.027	square	-	red	record/members.tsv moulton
+1	c1.B.028	square	-	red	record/members.tsv gillen
+1	c1.B.029	square	-	red	record/members.tsv horsford
+1	c1.B.030	square	-	red	record/members.tsv landsman
+1	c1.B.031	square	-	red	record/members.tsv riley
+1	c1.B.032	square	-	red	record/members.tsv vasquez
+1	c1.B.033	square	-	red	record/members.tsv vindman
+1	c1.B.034	square	-	red	record/members.tsv clarke
+1	c1.B.035	square	-	red	record/members.tsv foushee
+1	c1.B.036	square	-	red	record/members.tsv gottheimer
+1	c1.B.037	square	-	red	record/members.tsv matsui
+1	c1.B.038	square	-	red	record/members.tsv auchincloss
+1	c1.B.039	square	-	red	record/members.tsv baldwin
+1	c1.B.040	square	-	red	record/members.tsv castor
+1	c1.B.041	square	-	red	record/members.tsv deluzio
+1	c1.B.042	square	-	red	record/members.tsv cornyn
+1	c1.B.043	square	-	red	record/members.tsv crenshaw
+1	c1.B.044	square	-	red	record/members.tsv slotkin
+1	c1.B.045	square	-	red	record/members.tsv bluntrochester
+1	c1.B.046	square	-	red	record/members.tsv degette
+1	c1.B.047	square	-	red	record/members.tsv duckworth
+1	c1.B.048	square	-	red	record/members.tsv masto
+1	c1.B.049	square	-	red	record/members.tsv rosen
+1	c1.B.050	square	-	red	record/members.tsv king
+1	c1.B.051	square	-	red	record/members.tsv foster
+1	c1.B.052	square	-	red	record/members.tsv kennedy-ut
+1	c1.B.053	square	-	red	record/members.tsv thune
+1	c1.B.054	square	-	red	record/members.tsv markey
+1	c1.B.055	square	-	red	record/members.tsv welch
+1	c1.B.056	square	-	red	record/members.tsv fletcher
+1	c1.B.057	square	-	red	record/members.tsv cassidy
+1	c1.B.058	square	-	red	record/members.tsv massie
+1	c1.B.059	square	-	red	record/members.tsv simon
+1	c1.B.060	square	-	red	record/members.tsv tonko
+1	c1.B.061	square	-	red	record/members.tsv lankford
+1	c1.B.062	square	-	red	record/members.tsv pappas
+1	c1.B.063	square	-	red	record/members.tsv moran-ks
+1	c1.B.064	square	-	red	record/members.tsv sullivan
+1	c1.B.065	square	-	red	record/members.tsv lalota
+1	c1.B.066	square	-	red	record/members.tsv kean
+1	c1.B.067	square	-	red	record/members.tsv kim-ca
+1	c1.B.068	square	-	red	record/members.tsv luna
+1	c1.B.069	square	-	red	record/members.tsv mackenzie
+1	c1.B.070	square	-	red	record/members.tsv perry
+1	c1.B.071	square	-	red	record/members.tsv salazar
+1	c1.B.072	square	-	red	record/members.tsv sanders
+1	c1.B.073	square	-	red	record/members.tsv fallon
+1	c1.B.074	square	-	red	record/members.tsv clark
+1	c1.B.075	square	-	red	record/members.tsv kim
+1	c1.B.076	square	-	red	record/members.tsv correa
+1	c1.B.077	square	-	red	record/members.tsv goodlander
+1	c1.B.078	square	-	red	record/members.tsv fleischmann
+1	c1.B.079	square	-	red	record/members.tsv maloy
+1	c1.B.080	square	-	red	record/members.tsv lawler
+1	c1.B.081	square	-	red	record/members.tsv whitesides
+1	c1.B.082	square	-	red	record/members.tsv delaney
+1	c1.B.083	square	-	red	record/members.tsv garbarino
+1	c1.B.084	square	-	red	record/members.tsv yakym
+1	c1.B.085	square	-	red	record/members.tsv craig
+1	c1.B.086	square	-	red	record/members.tsv millermeeks
+1	c1.B.087	square	-	red	record/members.tsv scott
+1	c1.B.088	square	-	red	record/members.tsv cruz
+1	c1.B.089	square	-	red	record/members.tsv wyden
+1	c1.B.090	square	-	red	record/members.tsv wicker
+1	c1.B.091	square	-	red	record/members.tsv wahab
+1	c1.B.092	square	-	red	record/members.tsv jayapal
+1	c1.B.093	square	-	red	record/members.tsv soto
+1	c1.B.094	square	-	red	record/members.tsv mcclellan
+1	c1.B.095	square	-	red	record/members.tsv dean
+1	c1.B.096	square	-	red	record/members.tsv balint
+1	c1.B.097	square	-	red	record/members.tsv harris
+1	c1.B.098	square	-	red	record/members.tsv casar
+1	c1.B.099	square	-	red	record/members.tsv vanhollen
+1	c1.B.100	square	-	red	record/members.tsv jordan
+1	c1.B.101	square	-	red	record/members.tsv frost
+1	c1.B.102	square	-	red	record/members.tsv cleaver
+1	c1.B.103	square	-	red	record/members.tsv moskowitz
+1	c1.B.104	square	-	red	record/members.tsv figures
+1	c1.B.105	square	-	red	record/members.tsv magaziner
+1	c1.B.106	square	-	red	record/members.tsv sykes
+1	c1.B.107	square	-	red	record/members.tsv delbene
+1	c1.B.108	square	-	red	record/members.tsv fitzgerald
+1	c1.B.109	square	-	red	record/members.tsv steube
+1	c1.B.110	square	-	red	record/members.tsv fischer
+1	c1.B.111	square	-	red	record/members.tsv cline
+1	c1.B.112	square	-	red	record/members.tsv dingell
+1	c1.B.113	square	-	red	record/members.tsv salinas
+1	c1.B.114	square	-	red	record/members.tsv peters
+1	c1.B.115	square	-	red	record/members.tsv strickland
+1	c1.B.116	square	-	red	record/members.tsv graham
+1	c1.B.117	square	-	red	record/members.tsv griffith
+1	c1.B.118	square	-	red	record/members.tsv hinson
+1	c1.B.119	square	-	red	record/members.tsv shreve
+1	c1.B.120	square	-	red	record/members.tsv gillibrand
+1	c1.B.121	square	-	red	record/members.tsv ross
+1	c1.B.122	square	-	red	record/members.tsv schrier
+1	c1.B.123	square	-	red	record/members.tsv lee-pa
+1	c1.B.124	square	-	red	record/members.tsv pressley
+1	c1.B.125	square	-	red	record/members.tsv ramirez
+1	c1.B.126	square	-	red	record/members.tsv tlaib
+1	c1.B.127	square	-	red	record/members.tsv bynum
+1	c1.B.128	square	-	red	record/members.tsv clyburn
+1	c1.B.129	square	-	red	record/members.tsv hayes
+1	c1.B.130	square	-	red	record/members.tsv mrvan
+1	c1.B.131	square	-	red	record/members.tsv pou
+1	c1.B.132	square	-	red	record/members.tsv suozzi
+1	c1.B.133	square	-	red	record/members.tsv moore
+1	c1.B.134	square	-	red	record/members.tsv ansari
+1	c1.B.135	square	-	red	record/members.tsv marshall
+1	c1.B.136	square	-	grey	record/members.tsv adams
+1	c1.B.137	square	-	grey	record/members.tsv aderholt
+1	c1.B.138	square	-	grey	record/members.tsv alford
+1	c1.B.139	square	-	grey	record/members.tsv allen
+1	c1.B.140	square	-	grey	record/members.tsv alsobrooks
+1	c1.B.141	square	-	grey	record/members.tsv amodei
+1	c1.B.142	square	-	grey	record/members.tsv armstrong
+1	c1.B.143	square	-	grey	record/members.tsv arrington
+1	c1.B.144	square	-	grey	record/members.tsv babin
+1	c1.B.145	square	-	grey	record/members.tsv bacon
+1	c1.B.146	square	-	grey	record/members.tsv baird
+1	c1.B.147	square	-	grey	record/members.tsv barr
+1	c1.B.148	square	-	grey	record/members.tsv barragan
+1	c1.B.149	square	-	grey	record/members.tsv bean
+1	c1.B.150	square	-	grey	record/members.tsv beatty
+1	c1.B.151	square	-	grey	record/members.tsv begich
+1	c1.B.152	square	-	grey	record/members.tsv bell
+1	c1.B.153	square	-	grey	record/members.tsv bennet
+1	c1.B.154	square	-	grey	record/members.tsv bentz
+1	c1.B.155	square	-	grey	record/members.tsv bergman
+1	c1.B.156	square	-	grey	record/members.tsv bice
+1	c1.B.157	square	-	grey	record/members.tsv biggs
+1	c1.B.158	square	-	grey	record/members.tsv biggs-sc
+1	c1.B.159	square	-	grey	record/members.tsv bishop
+1	c1.B.160	square	-	grey	record/members.tsv blackburn
+1	c1.B.161	square	-	grey	record/members.tsv blair
+1	c1.B.162	square	-	grey	record/members.tsv boebert
+1	c1.B.163	square	-	grey	record/members.tsv bonamici
+1	c1.B.164	square	-	grey	record/members.tsv boozman
+1	c1.B.165	square	-	grey	record/members.tsv bost
+1	c1.B.166	square	-	grey	record/members.tsv boyle
+1	c1.B.167	square	-	grey	record/members.tsv brecheen
+1	c1.B.168	square	-	grey	record/members.tsv bresnahan
+1	c1.B.169	square	-	grey	record/members.tsv brown
+1	c1.B.170	square	-	grey	record/members.tsv brownley
+1	c1.B.171	square	-	grey	record/members.tsv buchanan
+1	c1.B.172	square	-	grey	record/members.tsv budzinski
+1	c1.B.173	square	-	grey	record/members.tsv burchett
+1	c1.B.174	square	-	grey	record/members.tsv burlison
+1	c1.B.175	square	-	grey	record/members.tsv calvert
+1	c1.B.176	square	-	grey	record/members.tsv cammack
+1	c1.B.177	square	-	grey	record/members.tsv carbajal
+1	c1.B.178	square	-	grey	record/members.tsv carey
+1	c1.B.179	square	-	grey	record/members.tsv carson
+1	c1.B.180	square	-	grey	record/members.tsv carter-ga
+1	c1.B.181	square	-	grey	record/members.tsv carter-tx
+1	c1.B.182	square	-	grey	record/members.tsv case
+1	c1.B.183	square	-	grey	record/members.tsv casten
+1	c1.B.184	square	-	grey	record/members.tsv castro
+1	c1.B.185	square	-	grey	record/members.tsv chu
+1	c1.B.186	square	-	grey	record/members.tsv ciscomani
+1	c1.B.187	square	-	grey	record/members.tsv cisneros
+1	c1.B.188	square	-	grey	record/members.tsv cloud
+1	c1.B.189	square	-	grey	record/members.tsv clyde
+1	c1.B.190	square	-	grey	record/members.tsv cohen
+1	c1.B.191	square	-	grey	record/members.tsv cole
+1	c1.B.192	square	-	grey	record/members.tsv coleman
+1	c1.B.193	square	-	grey	record/members.tsv collins
+1	c1.B.194	square	-	grey	record/members.tsv collins-ga
+1	c1.B.195	square	-	grey	record/members.tsv comer
+1	c1.B.196	square	-	grey	record/members.tsv costa
+1	c1.B.197	square	-	grey	record/members.tsv courtney
+1	c1.B.198	square	-	grey	record/members.tsv crane
+1	c1.B.199	square	-	grey	record/members.tsv crank
+1	c1.B.200	square	-	grey	record/members.tsv crapo
+1	c1.B.201	square	-	grey	record/members.tsv crow
+1	c1.B.202	square	-	grey	record/members.tsv curtis
+1	c1.B.203	square	-	grey	record/members.tsv daines
+1	c1.B.204	square	-	grey	record/members.tsv davids
+1	c1.B.205	square	-	grey	record/members.tsv davidson
+1	c1.B.206	square	-	grey	record/members.tsv davis-il
+1	c1.B.207	square	-	grey	record/members.tsv delauro
+1	c1.B.208	square	-	grey	record/members.tsv desaulnier
+1	c1.B.209	square	-	grey	record/members.tsv desjarlais
+1	c1.B.210	square	-	grey	record/members.tsv dexter
+1	c1.B.211	square	-	grey	record/members.tsv diazbalart
+1	c1.B.212	square	-	grey	record/members.tsv doggett
+1	c1.B.213	square	-	grey	record/members.tsv donalds
+1	c1.B.214	square	-	grey	record/members.tsv downing
+1	c1.B.215	square	-	grey	record/members.tsv dunn
+1	c1.B.216	square	-	grey	record/members.tsv durbin
+1	c1.B.217	square	-	grey	record/members.tsv edwards
+1	c1.B.218	square	-	grey	record/members.tsv elfreth
+1	c1.B.219	square	-	grey	record/members.tsv ellzey
+1	c1.B.220	square	-	grey	record/members.tsv ernst
+1	c1.B.221	square	-	grey	record/members.tsv escobar
+1	c1.B.222	square	-	grey	record/members.tsv espaillat
+1	c1.B.223	square	-	grey	record/members.tsv estes
+1	c1.B.224	square	-	grey	record/members.tsv evans
+1	c1.B.225	square	-	grey	record/members.tsv evans-co
+1	c1.B.226	square	-	grey	record/members.tsv ezell
+1	c1.B.227	square	-	grey	record/members.tsv fedorchak
+1	c1.B.228	square	-	grey	record/members.tsv feenstra
+1	c1.B.229	square	-	grey	record/members.tsv fernandez
+1	c1.B.230	square	-	grey	record/members.tsv fetterman
+1	c1.B.231	square	-	grey	record/members.tsv fields
+1	c1.B.232	square	-	grey	record/members.tsv fine
+1	c1.B.233	square	-	grey	record/members.tsv finstad
+1	c1.B.234	square	-	grey	record/members.tsv fischbach
+1	c1.B.235	square	-	grey	record/members.tsv flood
+1	c1.B.236	square	-	grey	record/members.tsv foxx
+1	c1.B.237	square	-	grey	record/members.tsv frankel
+1	c1.B.238	square	-	grey	record/members.tsv friedman
+1	c1.B.239	square	-	grey	record/members.tsv fulcher
+1	c1.B.240	square	-	grey	record/members.tsv fuller
+1	c1.B.241	square	-	grey	record/members.tsv gallagher
+1	c1.B.242	square	-	grey	record/members.tsv gallego
+1	c1.B.243	square	-	grey	record/members.tsv garamendi
+1	c1.B.244	square	-	grey	record/members.tsv garcia
+1	c1.B.245	square	-	grey	record/members.tsv garcia-ca
+1	c1.B.246	square	-	grey	record/members.tsv garcia-tx
+1	c1.B.247	square	-	grey	record/members.tsv gill
+1	c1.B.248	square	-	grey	record/members.tsv gimenez
+1	c1.B.249	square	-	grey	record/members.tsv golden
+1	c1.B.250	square	-	grey	record/members.tsv goldman
+1	c1.B.251	square	-	grey	record/members.tsv gomez
+1	c1.B.252	square	-	grey	record/members.tsv gosar
+1	c1.B.253	square	-	grey	record/members.tsv graves
+1	c1.B.254	square	-	grey	record/members.tsv green
+1	c1.B.255	square	-	grey	record/members.tsv grijalva
+1	c1.B.256	square	-	grey	record/members.tsv grothman
+1	c1.B.257	square	-	grey	record/members.tsv guest
+1	c1.B.258	square	-	grey	record/members.tsv hageman
+1	c1.B.259	square	-	grey	record/members.tsv hamadeh
+1	c1.B.260	square	-	grey	record/members.tsv harder
+1	c1.B.261	square	-	grey	record/members.tsv haridopolos
+1	c1.B.262	square	-	grey	record/members.tsv harris-nc
+1	c1.B.263	square	-	grey	record/members.tsv harshbarger
+1	c1.B.264	square	-	grey	record/members.tsv higgins
+1	c1.B.265	square	-	grey	record/members.tsv hirono
+1	c1.B.266	square	-	grey	record/members.tsv hoeven
+1	c1.B.267	square	-	grey	record/members.tsv houlahan
+1	c1.B.268	square	-	grey	record/members.tsv hoyer
+1	c1.B.269	square	-	grey	record/members.tsv hoyle
+1	c1.B.270	square	-	grey	record/members.tsv huffman
+1	c1.B.271	square	-	grey	record/members.tsv hunt
+1	c1.B.272	square	-	grey	record/members.tsv hurd
+1	c1.B.273	square	-	grey	record/members.tsv hydesmith
+1	c1.B.274	square	-	grey	record/members.tsv issa
+1	c1.B.275	square	-	grey	record/members.tsv ivey
+1	c1.B.276	square	-	grey	record/members.tsv jack
+1	c1.B.277	square	-	grey	record/members.tsv jackson
+1	c1.B.278	square	-	grey	record/members.tsv jackson-tx
+1	c1.B.279	square	-	grey	record/members.tsv jacobs
+1	c1.B.280	square	-	grey	record/members.tsv james
+1	c1.B.281	square	-	grey	record/members.tsv johnson
+1	c1.B.282	square	-	grey	record/members.tsv johnson-ga
+1	c1.B.283	square	-	grey	record/members.tsv johnson-sd
+1	c1.B.284	square	-	grey	record/members.tsv johnson-tx
+1	c1.B.285	square	-	grey	record/members.tsv joyce
+1	c1.B.286	square	-	grey	record/members.tsv joyce-pa
+1	c1.B.287	square	-	grey	record/members.tsv justice
+1	c1.B.288	square	-	grey	record/members.tsv kaine
+1	c1.B.289	square	-	grey	record/members.tsv kamlagerdove
+1	c1.B.290	square	-	grey	record/members.tsv keating
+1	c1.B.291	square	-	grey	record/members.tsv kelly-il
+1	c1.B.292	square	-	grey	record/members.tsv kelly-ms
+1	c1.B.293	square	-	grey	record/members.tsv kelly-pa
+1	c1.B.294	square	-	grey	record/members.tsv kennedy
+1	c1.B.295	square	-	grey	record/members.tsv kennedy-ny
+1	c1.B.296	square	-	grey	record/members.tsv kiggans
+1	c1.B.297	square	-	grey	record/members.tsv kiley
+1	c1.B.298	square	-	grey	record/members.tsv klobuchar
+1	c1.B.299	square	-	grey	record/members.tsv kustoff
+1	c1.B.300	square	-	grey	record/members.tsv lacruz
+1	c1.B.301	square	-	grey	record/members.tsv langworthy
+1	c1.B.302	square	-	grey	record/members.tsv larsen
+1	c1.B.303	square	-	grey	record/members.tsv larson
+1	c1.B.304	square	-	grey	record/members.tsv latimer
+1	c1.B.305	square	-	grey	record/members.tsv latta
+1	c1.B.306	square	-	grey	record/members.tsv lee-ut
+1	c1.B.307	square	-	grey	record/members.tsv levin
+1	c1.B.308	square	-	grey	record/members.tsv loudermilk
+1	c1.B.309	square	-	grey	record/members.tsv lucas
+1	c1.B.310	square	-	grey	record/members.tsv lummis
+1	c1.B.311	square	-	grey	record/members.tsv luttrell
+1	c1.B.312	square	-	grey	record/members.tsv lynch
+1	c1.B.313	square	-	grey	record/members.tsv mace
+1	c1.B.314	square	-	grey	record/members.tsv malliotakis
+1	c1.B.315	square	-	grey	record/members.tsv mann
+1	c1.B.316	square	-	grey	record/members.tsv mannion
+1	c1.B.317	square	-	grey	record/members.tsv mcbath
+1	c1.B.318	square	-	grey	record/members.tsv mccaul
+1	c1.B.319	square	-	grey	record/members.tsv mcclintock
+1	c1.B.320	square	-	grey	record/members.tsv mccollum
+1	c1.B.321	square	-	grey	record/members.tsv mcconnell
+1	c1.B.322	square	-	grey	record/members.tsv mccormick-ga
+1	c1.B.323	square	-	grey	record/members.tsv mcdowell
+1	c1.B.324	square	-	grey	record/members.tsv mcgarvey
+1	c1.B.325	square	-	grey	record/members.tsv mcgovern
+1	c1.B.326	square	-	grey	record/members.tsv mcguire
+1	c1.B.327	square	-	grey	record/members.tsv mciver
+1	c1.B.328	square	-	grey	record/members.tsv mejia
+1	c1.B.329	square	-	grey	record/members.tsv menefee
+1	c1.B.330	square	-	grey	record/members.tsv merkley
+1	c1.B.331	square	-	grey	record/members.tsv messmer
+1	c1.B.332	square	-	grey	record/members.tsv meuser
+1	c1.B.333	square	-	grey	record/members.tsv mfume
+1	c1.B.334	square	-	grey	record/members.tsv miller
+1	c1.B.335	square	-	grey	record/members.tsv miller-il
+1	c1.B.336	square	-	grey	record/members.tsv miller-oh
+1	c1.B.337	square	-	grey	record/members.tsv mills
+1	c1.B.338	square	-	grey	record/members.tsv min
+1	c1.B.339	square	-	grey	record/members.tsv moore-nc
+1	c1.B.340	square	-	grey	record/members.tsv moore-wi
+1	c1.B.341	square	-	grey	record/members.tsv moore-wv
+1	c1.B.342	square	-	grey	record/members.tsv morrison
+1	c1.B.343	square	-	grey	record/members.tsv murkowski
+1	c1.B.344	square	-	grey	record/members.tsv murphy
+1	c1.B.345	square	-	grey	record/members.tsv murphy-nc
+1	c1.B.346	square	-	grey	record/members.tsv nadler
+1	c1.B.347	square	-	grey	record/members.tsv neal
+1	c1.B.348	square	-	grey	record/members.tsv neguse
+1	c1.B.349	square	-	grey	record/members.tsv nehls
+1	c1.B.350	square	-	grey	record/members.tsv newhouse
+1	c1.B.351	square	-	grey	record/members.tsv norcross
+1	c1.B.352	square	-	grey	record/members.tsv norman
+1	c1.B.353	square	-	grey	record/members.tsv ogles
+1	c1.B.354	square	-	grey	record/members.tsv olszewski
+1	c1.B.355	square	-	grey	record/members.tsv owens
+1	c1.B.356	square	-	grey	record/members.tsv palmer
+1	c1.B.357	square	-	grey	record/members.tsv patronis
+1	c1.B.358	square	-	grey	record/members.tsv paul
+1	c1.B.359	square	-	grey	record/members.tsv pelosi
+1	c1.B.360	square	-	grey	record/members.tsv peters-mi
+1	c1.B.361	square	-	grey	record/members.tsv pettersen
+1	c1.B.362	square	-	grey	record/members.tsv pingree
+1	c1.B.363	square	-	grey	record/members.tsv pocan
+1	c1.B.364	square	-	grey	record/members.tsv quigley
+1	c1.B.365	square	-	grey	record/members.tsv randall
+1	c1.B.366	square	-	grey	record/members.tsv raskin
+1	c1.B.367	square	-	grey	record/members.tsv rivas
+1	c1.B.368	square	-	grey	record/members.tsv rogers-ky
+1	c1.B.369	square	-	grey	record/members.tsv rose
+1	c1.B.370	square	-	grey	record/members.tsv rouzer
+1	c1.B.371	square	-	grey	record/members.tsv roy
+1	c1.B.372	square	-	grey	record/members.tsv rulli
+1	c1.B.373	square	-	grey	record/members.tsv rutherford
+1	c1.B.374	square	-	grey	record/members.tsv sanchez
+1	c1.B.375	square	-	grey	record/members.tsv scalise
+1	c1.B.376	square	-	grey	record/members.tsv scanlon
+1	c1.B.377	square	-	grey	record/members.tsv schakowsky
+1	c1.B.378	square	-	grey	record/members.tsv schmidt
+1	c1.B.379	square	-	grey	record/members.tsv schneider
+1	c1.B.380	square	-	grey	record/members.tsv scholten
+1	c1.B.381	square	-	grey	record/members.tsv schultz
+1	c1.B.382	square	-	grey	record/members.tsv schweikert
+1	c1.B.383	square	-	grey	record/members.tsv scott-ga
+1	c1.B.384	square	-	grey	record/members.tsv scott-va
+1	c1.B.385	square	-	grey	record/members.tsv self
+1	c1.B.386	square	-	grey	record/members.tsv sessions
+1	c1.B.387	square	-	grey	record/members.tsv sewell
+1	c1.B.388	square	-	grey	record/members.tsv shaheen
+1	c1.B.389	square	-	grey	record/members.tsv sherman
+1	c1.B.390	square	-	grey	record/members.tsv simpson
+1	c1.B.391	square	-	grey	record/members.tsv smith-mn
+1	c1.B.392	square	-	grey	record/members.tsv smith-mo
+1	c1.B.393	square	-	grey	record/members.tsv smith-ne
+1	c1.B.394	square	-	grey	record/members.tsv smith-nj
+1	c1.B.395	square	-	grey	record/members.tsv smucker
+1	c1.B.396	square	-	grey	record/members.tsv sorensen
+1	c1.B.397	square	-	grey	record/members.tsv spartz
+1	c1.B.398	square	-	grey	record/members.tsv stansbury
+1	c1.B.399	square	-	grey	record/members.tsv stauber
+1	c1.B.400	square	-	grey	record/members.tsv stefanik
+1	c1.B.401	square	-	grey	record/members.tsv steil
+1	c1.B.402	square	-	grey	record/members.tsv stevens
+1	c1.B.403	square	-	grey	record/members.tsv strong
+1	c1.B.404	square	-	grey	record/members.tsv stutzman
+1	c1.B.405	square	-	grey	record/members.tsv subramanyam
+1	c1.B.406	square	-	grey	record/members.tsv takano
+1	c1.B.407	square	-	grey	record/members.tsv taylor
+1	c1.B.408	square	-	grey	record/members.tsv tenney
+1	c1.B.409	square	-	grey	record/members.tsv thanedar
+1	c1.B.410	square	-	grey	record/members.tsv thompson
+1	c1.B.411	square	-	grey	record/members.tsv thompson-ca
+1	c1.B.412	square	-	grey	record/members.tsv thompson-pa
+1	c1.B.413	square	-	grey	record/members.tsv tiffany
+1	c1.B.414	square	-	grey	record/members.tsv tillis
+1	c1.B.415	square	-	grey	record/members.tsv timmons
+1	c1.B.416	square	-	grey	record/members.tsv titus
+1	c1.B.417	square	-	grey	record/members.tsv torres
+1	c1.B.418	square	-	grey	record/members.tsv torres-ny
+1	c1.B.419	square	-	grey	record/members.tsv tuberville
+1	c1.B.420	square	-	grey	record/members.tsv turner
+1	c1.B.421	square	-	grey	record/members.tsv underwood
+1	c1.B.422	square	-	grey	record/members.tsv valadao
+1	c1.B.423	square	-	grey	record/members.tsv vandrew
+1	c1.B.424	square	-	grey	record/members.tsv vanduyne
+1	c1.B.425	square	-	grey	record/members.tsv vanepps
+1	c1.B.426	square	-	grey	record/members.tsv vanorden
+1	c1.B.427	square	-	grey	record/members.tsv vargas
+1	c1.B.428	square	-	grey	record/members.tsv veasey
+1	c1.B.429	square	-	grey	record/members.tsv velazquez
+1	c1.B.430	square	-	grey	record/members.tsv wagner
+1	c1.B.431	square	-	grey	record/members.tsv walberg
+1	c1.B.432	square	-	grey	record/members.tsv walkinshaw
+1	c1.B.433	square	-	grey	record/members.tsv warren
+1	c1.B.434	square	-	grey	record/members.tsv waters
+1	c1.B.435	square	-	grey	record/members.tsv weber
+1	c1.B.436	square	-	grey	record/members.tsv webster
+1	c1.B.437	square	-	grey	record/members.tsv westerman
+1	c1.B.438	square	-	grey	record/members.tsv whitehouse
+1	c1.B.439	square	-	grey	record/members.tsv wied
+1	c1.B.440	square	-	grey	record/members.tsv williams
+1	c1.B.441	square	-	grey	record/members.tsv williams-tx
+1	c1.B.442	square	-	grey	record/members.tsv wilson
+1	c1.B.443	square	-	grey	record/members.tsv wilson-sc
+1	c1.B.444	square	-	grey	record/members.tsv womack
+1	c1.B.445	square	-	grey	record/members.tsv young
+1	c1.B.446	square	-	grey	record/members.tsv zinke
+2	c2.kicker	text	21 employers compared	-	record/employers.tsv
+2	c2.title	text	Anthropic had the largest gap of 21 employers, at 55 percentage points.	-	record/employers.tsv gap_points
+2	c2.key.87	text	share of the 87 members AnthroPAC gave to	-	record.tsv P
+2	c2.key.446	text	share of the other 446	-	record.tsv O
+2	c2.key.gap	text	gap	-	record/employers.tsv
+2	c2.r01.name	text	Anthropic	-	record/employers.tsv anthropic
+2	c2.r01.gap	text	+55 points	-	record/employers.tsv anthropic gap_points_rounded
+2	c2.r01.m446	dot	-	red 30.04	record/employers.tsv anthropic pct_446
+2	c2.r01.m87	dot	-	red 85.06	record/employers.tsv anthropic pct_87
+2	c2.r02.name	text	Microsoft	-	record/employers.tsv microsoft
+2	c2.r02.gap	text	+26	-	record/employers.tsv microsoft gap_points_rounded
+2	c2.r02.m446	dot	-	grey 20.85	record/employers.tsv microsoft pct_446
+2	c2.r02.m87	dot	-	ink 47.13	record/employers.tsv microsoft pct_87
+2	c2.r03.name	text	OpenAI	-	record/employers.tsv openai
+2	c2.r03.gap	text	+23	-	record/employers.tsv openai gap_points_rounded
+2	c2.r03.m446	dot	-	grey 7.17	record/employers.tsv openai pct_446
+2	c2.r03.m87	dot	-	ink 29.89	record/employers.tsv openai pct_87
+2	c2.r04.name	text	Google	-	record/employers.tsv google
+2	c2.r04.gap	text	+23	-	record/employers.tsv google gap_points_rounded
+2	c2.r04.m446	dot	-	grey 29.15	record/employers.tsv google pct_446
+2	c2.r04.m87	dot	-	ink 51.72	record/employers.tsv google pct_87
+2	c2.r05.name	text	Apple	-	record/employers.tsv apple
+2	c2.r05.gap	text	+13	-	record/employers.tsv apple gap_points_rounded
+2	c2.r05.m446	dot	-	grey 15.25	record/employers.tsv apple pct_446
+2	c2.r05.m87	dot	-	ink 28.74	record/employers.tsv apple pct_87
+2	c2.r06.name	text	Comcast	-	record/employers.tsv comcast
+2	c2.r06.gap	text	+13	-	record/employers.tsv comcast gap_points_rounded
+2	c2.r06.m446	dot	-	grey 14.80	record/employers.tsv comcast pct_446
+2	c2.r06.m87	dot	-	ink 27.59	record/employers.tsv comcast pct_87
+2	c2.r07.name	text	Amazon	-	record/employers.tsv amazon
+2	c2.r07.gap	text	+12	-	record/employers.tsv amazon gap_points_rounded
+2	c2.r07.m446	dot	-	grey 19.06	record/employers.tsv amazon pct_446
+2	c2.r07.m87	dot	-	ink 31.03	record/employers.tsv amazon pct_87
+2	c2.r08.name	text	Goldman Sachs	-	record/employers.tsv goldman_sachs
+2	c2.r08.gap	text	+10	-	record/employers.tsv goldman_sachs gap_points_rounded
+2	c2.r08.m446	dot	-	grey 12.78	record/employers.tsv goldman_sachs pct_446
+2	c2.r08.m87	dot	-	ink 22.99	record/employers.tsv goldman_sachs pct_87
+2	c2.r09.name	text	Meta	-	record/employers.tsv meta
+2	c2.r09.gap	text	+10	-	record/employers.tsv meta gap_points_rounded
+2	c2.r09.m446	dot	-	grey 16.37	record/employers.tsv meta pct_446
+2	c2.r09.m87	dot	-	ink 26.44	record/employers.tsv meta pct_87
+2	c2.r10.name	text	AT&T	-	record/employers.tsv att
+2	c2.r10.gap	text	+9	-	record/employers.tsv att gap_points_rounded
+2	c2.r10.m446	dot	-	grey 15.25	record/employers.tsv att pct_446
+2	c2.r10.m87	dot	-	ink 24.14	record/employers.tsv att pct_87
+2	c2.r11.name	text	Qualcomm	-	record/employers.tsv qualcomm
+2	c2.r11.gap	text	+9	-	record/employers.tsv qualcomm gap_points_rounded
+2	c2.r11.m446	dot	-	grey 5.16	record/employers.tsv qualcomm pct_446
+2	c2.r11.m87	dot	-	ink 13.79	record/employers.tsv qualcomm pct_87
+2	c2.r12.name	text	JPMorgan Chase	-	record/employers.tsv jpmorgan_chase
+2	c2.r12.gap	text	+6	-	record/employers.tsv jpmorgan_chase gap_points_rounded
+2	c2.r12.m446	dot	-	grey 19.96	record/employers.tsv jpmorgan_chase pct_446
+2	c2.r12.m87	dot	-	ink 26.44	record/employers.tsv jpmorgan_chase pct_87
+2	c2.r13.name	text	Boeing	-	record/employers.tsv boeing
+2	c2.r13.gap	text	+5	-	record/employers.tsv boeing gap_points_rounded
+2	c2.r13.m446	dot	-	grey 10.76	record/employers.tsv boeing pct_446
+2	c2.r13.m87	dot	-	ink 16.09	record/employers.tsv boeing pct_87
+2	c2.r14.name	text	Pfizer	-	record/employers.tsv pfizer
+2	c2.r14.gap	text	+5	-	record/employers.tsv pfizer gap_points_rounded
+2	c2.r14.m446	dot	-	grey 5.61	record/employers.tsv pfizer pct_446
+2	c2.r14.m87	dot	-	ink 10.34	record/employers.tsv pfizer pct_87
+2	c2.r15.name	text	Lockheed Martin	-	record/employers.tsv lockheed_martin
+2	c2.r15.gap	text	+4	-	record/employers.tsv lockheed_martin gap_points_rounded
+2	c2.r15.m446	dot	-	grey 11.66	record/employers.tsv lockheed_martin pct_446
+2	c2.r15.m87	dot	-	ink 16.09	record/employers.tsv lockheed_martin pct_87
+2	c2.r16.name	text	Walmart	-	record/employers.tsv walmart
+2	c2.r16.gap	text	+4	-	record/employers.tsv walmart gap_points_rounded
+2	c2.r16.m446	dot	-	grey 11.66	record/employers.tsv walmart pct_446
+2	c2.r16.m87	dot	-	ink 16.09	record/employers.tsv walmart pct_87
+2	c2.r17.name	text	Nvidia	-	record/employers.tsv nvidia
+2	c2.r17.gap	text	+4	-	record/employers.tsv nvidia gap_points_rounded
+2	c2.r17.m446	dot	-	grey 9.64	record/employers.tsv nvidia pct_446
+2	c2.r17.m87	dot	-	ink 13.79	record/employers.tsv nvidia pct_87
+2	c2.r18.name	text	Broadcom	-	record/employers.tsv broadcom
+2	c2.r18.gap	text	+4	-	record/employers.tsv broadcom gap_points_rounded
+2	c2.r18.m446	dot	-	grey 5.61	record/employers.tsv broadcom pct_446
+2	c2.r18.m87	dot	-	ink 9.20	record/employers.tsv broadcom pct_87
+2	c2.r19.name	text	Micron	-	record/employers.tsv micron
+2	c2.r19.gap	text	0	-	record/employers.tsv micron gap_points_rounded
+2	c2.r19.m446	dot	-	grey 0.90	record/employers.tsv micron pct_446
+2	c2.r19.m87	dot	-	ink 1.15	record/employers.tsv micron pct_87
+2	c2.r20.name	text	Intel	-	record/employers.tsv intel
+2	c2.r20.gap	text	0	-	record/employers.tsv intel gap_points_rounded
+2	c2.r20.m446	dot	-	grey 8.97	record/employers.tsv intel pct_446
+2	c2.r20.m87	dot	-	ink 9.20	record/employers.tsv intel pct_87
+2	c2.r21.name	text	AMD	-	record/employers.tsv amd
+2	c2.r21.gap	text	0	-	record/employers.tsv amd gap_points_rounded
+2	c2.r21.m446	dot	-	grey 4.48	record/employers.tsv amd pct_446
+2	c2.r21.m87	dot	-	ink 4.60	record/employers.tsv amd pct_87
+2	c2.axis.0	text	0%	-	axis
+2	c2.axis.25	text	25%	-	axis
+2	c2.axis.50	text	50%	-	axis
+2	c2.axis.75	text	75%	-	axis
+2	c2.axis.100	text	100%	-	axis
+2	c2.counted	text	Share of members whose committees got at least $1,000 in total from people listing the same employer.	-	record/employers.tsv
+2	c2.foot	text	533 members serving Nov. 26, 2026. Matched filings since Jan. 1, 2025, archive through Dec. 3, 2026; coverage varies. AnthroPAC through Nov. 23, 2026, net of voids and refunds. Source: FEC.	-	scope
+3	c3.kicker	text	Who gave first	-	record/who_gave_first.tsv
+3	c3.title	text	Personal donors gave first for 66 of the 73 members who had both.	-	record.tsv F1, F2
+3	c3.big	text	66 of 73	-	record.tsv F1, A
+3	c3.big.label	text	7 PAC first. Median for all 73: 192 days	-	record.tsv F2, A, MED
+3	c3.pacfirst	text	AnthroPAC first (7)	-	record.tsv F2
+3	c3.axis.2025-01	text	2025	-	axis: Jan. 1 of the year
+3	c3.axis.2026-01	text	2026	-	axis: Jan. 1 of the year
+3	c3.r01.name	text	Lisa C. McClain	-	record/who_gave_first.tsv row 1
+3	c3.r01.dot	dot	-	red 2025-03-29	record/who_gave_first.tsv row 1 first_personal_date
+3	c3.r01.sq	dot	-	ink 2026-08-06	record/who_gave_first.tsv row 1 first_anthropac_date
+3	c3.r02.name	text	Robert J. Wittman	-	record/who_gave_first.tsv row 2
+3	c3.r02.dot	dot	-	red 2025-03-29	record/who_gave_first.tsv row 2 first_personal_date
+3	c3.r02.sq	dot	-	ink 2026-08-06	record/who_gave_first.tsv row 2 first_anthropac_date
+3	c3.r03.name	text	Donald G. Davis	-	record/who_gave_first.tsv row 3
+3	c3.r03.dot	dot	-	red 2025-04-23	record/who_gave_first.tsv row 3 first_personal_date
+3	c3.r03.sq	dot	-	ink 2026-09-25	record/who_gave_first.tsv row 3 first_anthropac_date
+3	c3.r04.name	text	Derek Tran	-	record/who_gave_first.tsv row 4
+3	c3.r04.dot	dot	-	red 2025-04-23	record/who_gave_first.tsv row 4 first_personal_date
+3	c3.r04.sq	dot	-	ink 2026-09-25	record/who_gave_first.tsv row 4 first_anthropac_date
+3	c3.r05.name	text	Susie Lee	-	record/who_gave_first.tsv row 5
+3	c3.r05.dot	dot	-	red 2025-04-23	record/who_gave_first.tsv row 5 first_personal_date
+3	c3.r05.sq	dot	-	ink 2026-10-21	record/who_gave_first.tsv row 5 first_anthropac_date
+3	c3.r06.name	text	Ted Lieu	-	record/who_gave_first.tsv row 6
+3	c3.r06.dot	dot	-	red 2025-06-13	record/who_gave_first.tsv row 6 first_personal_date
+3	c3.r06.sq	dot	-	ink 2026-09-25	record/who_gave_first.tsv row 6 first_anthropac_date
+3	c3.r07.name	text	Alex Padilla	-	record/who_gave_first.tsv row 7
+3	c3.r07.dot	dot	-	red 2025-06-13	record/who_gave_first.tsv row 7 first_personal_date
+3	c3.r07.sq	dot	-	ink 2026-10-21	record/who_gave_first.tsv row 7 first_anthropac_date
+3	c3.r08.name	text	Bill Hagerty	-	record/who_gave_first.tsv row 8
+3	c3.r08.dot	dot	-	red 2025-06-25	record/who_gave_first.tsv row 8 first_personal_date
+3	c3.r08.sq	dot	-	ink 2026-09-25	record/who_gave_first.tsv row 8 first_anthropac_date
+3	c3.r09.name	text	Kevin Cramer	-	record/who_gave_first.tsv row 9
+3	c3.r09.dot	dot	-	red 2025-06-27	record/who_gave_first.tsv row 9 first_personal_date
+3	c3.r09.sq	dot	-	ink 2026-07-07	record/who_gave_first.tsv row 9 first_anthropac_date
+3	c3.r10.name	text	Tim Sheehy	-	record/who_gave_first.tsv row 10
+3	c3.r10.dot	dot	-	red 2025-07-16	record/who_gave_first.tsv row 10 first_personal_date
+3	c3.r10.sq	dot	-	ink 2026-09-25	record/who_gave_first.tsv row 10 first_anthropac_date
+3	c3.r11.name	text	Mike Rounds	-	record/who_gave_first.tsv row 11
+3	c3.r11.dot	dot	-	red 2025-07-26	record/who_gave_first.tsv row 11 first_personal_date
+3	c3.r11.sq	dot	-	ink 2026-07-07	record/who_gave_first.tsv row 11 first_anthropac_date
+3	c3.r12.name	text	Martin Heinrich	-	record/who_gave_first.tsv row 12
+3	c3.r12.dot	dot	-	red 2025-07-26	record/who_gave_first.tsv row 12 first_personal_date
+3	c3.r12.sq	dot	-	ink 2026-09-25	record/who_gave_first.tsv row 12 first_anthropac_date
+3	c3.r13.name	text	Jon Husted	-	record/who_gave_first.tsv row 13
+3	c3.r13.dot	dot	-	red 2025-08-05	record/who_gave_first.tsv row 13 first_personal_date
+3	c3.r13.sq	dot	-	ink 2026-08-06	record/who_gave_first.tsv row 13 first_anthropac_date
+3	c3.r14.name	text	Brian Schatz	-	record/who_gave_first.tsv row 14
+3	c3.r14.dot	dot	-	red 2025-08-28	record/who_gave_first.tsv row 14 first_personal_date
+3	c3.r14.sq	dot	-	ink 2026-08-06	record/who_gave_first.tsv row 14 first_anthropac_date
+3	c3.r15.name	text	James A. Himes	-	record/who_gave_first.tsv row 15
+3	c3.r15.dot	dot	-	red 2025-08-28	record/who_gave_first.tsv row 15 first_personal_date
+3	c3.r15.sq	dot	-	ink 2026-09-25	record/who_gave_first.tsv row 15 first_anthropac_date
+3	c3.r16.name	text	Jim Banks	-	record/who_gave_first.tsv row 16
+3	c3.r16.dot	dot	-	red 2025-09-04	record/who_gave_first.tsv row 16 first_personal_date
+3	c3.r16.sq	dot	-	ink 2026-08-25	record/who_gave_first.tsv row 16 first_anthropac_date
+3	c3.r17.name	text	Eric A. "Rick" Crawford	-	record/who_gave_first.tsv row 17
+3	c3.r17.dot	dot	-	red 2025-09-11	record/who_gave_first.tsv row 17 first_personal_date
+3	c3.r17.sq	dot	-	ink 2026-07-07	record/who_gave_first.tsv row 17 first_anthropac_date
+3	c3.r18.name	text	Brian J. Mast	-	record/who_gave_first.tsv row 18
+3	c3.r18.dot	dot	-	red 2025-10-06	record/who_gave_first.tsv row 18 first_personal_date
+3	c3.r18.sq	dot	-	ink 2026-07-07	record/who_gave_first.tsv row 18 first_anthropac_date
+3	c3.r19.name	text	Frank Pallone, Jr.	-	record/who_gave_first.tsv row 19
+3	c3.r19.dot	dot	-	red 2025-10-09	record/who_gave_first.tsv row 19 first_personal_date
+3	c3.r19.sq	dot	-	ink 2026-09-25	record/who_gave_first.tsv row 19 first_anthropac_date
+3	c3.r20.name	text	Gregory W. Meeks	-	record/who_gave_first.tsv row 20
+3	c3.r20.dot	dot	-	red 2025-10-10	record/who_gave_first.tsv row 20 first_personal_date
+3	c3.r20.sq	dot	-	ink 2026-06-29	record/who_gave_first.tsv row 20 first_anthropac_date
+3	c3.r21.name	text	Mark R. Warner	-	record/who_gave_first.tsv row 21
+3	c3.r21.dot	dot	-	red 2025-10-10	record/who_gave_first.tsv row 21 first_personal_date
+3	c3.r21.sq	dot	-	ink 2026-07-07	record/who_gave_first.tsv row 21 first_anthropac_date
+3	c3.r22.name	text	Richard Blumenthal	-	record/who_gave_first.tsv row 22
+3	c3.r22.dot	dot	-	red 2025-10-25	record/who_gave_first.tsv row 22 first_personal_date
+3	c3.r22.sq	dot	-	ink 2026-09-25	record/who_gave_first.tsv row 22 first_anthropac_date
+3	c3.r23.name	text	Tom Cotton	-	record/who_gave_first.tsv row 23
+3	c3.r23.dot	dot	-	red 2025-10-25	record/who_gave_first.tsv row 23 first_personal_date
+3	c3.r23.sq	dot	-	ink 2026-09-30	record/who_gave_first.tsv row 23 first_anthropac_date
+3	c3.r24.name	text	Jay Obernolte	-	record/who_gave_first.tsv row 24
+3	c3.r24.dot	dot	-	red 2025-11-03	record/who_gave_first.tsv row 24 first_personal_date
+3	c3.r24.sq	dot	-	ink 2026-06-29	record/who_gave_first.tsv row 24 first_anthropac_date
+3	c3.r25.name	text	Christopher A. Coons	-	record/who_gave_first.tsv row 25
+3	c3.r25.dot	dot	-	red 2025-11-18	record/who_gave_first.tsv row 25 first_personal_date
+3	c3.r25.sq	dot	-	ink 2026-07-07	record/who_gave_first.tsv row 25 first_anthropac_date
+3	c3.r26.name	text	Adam B. Schiff	-	record/who_gave_first.tsv row 26
+3	c3.r26.dot	dot	-	red 2025-11-24	record/who_gave_first.tsv row 26 first_personal_date
+3	c3.r26.sq	dot	-	ink 2026-08-06	record/who_gave_first.tsv row 26 first_anthropac_date
+3	c3.r27.name	text	Mark Kelly	-	record/who_gave_first.tsv row 27
+3	c3.r27.dot	dot	-	red 2025-12-03	record/who_gave_first.tsv row 27 first_personal_date
+3	c3.r27.sq	dot	-	ink 2026-09-25	record/who_gave_first.tsv row 27 first_anthropac_date
+3	c3.r28.name	text	Patty Murray	-	record/who_gave_first.tsv row 28
+3	c3.r28.dot	dot	-	red 2025-12-12	record/who_gave_first.tsv row 28 first_personal_date
+3	c3.r28.sq	dot	-	ink 2026-06-29	record/who_gave_first.tsv row 28 first_anthropac_date
+3	c3.r29.name	text	Kristen McDonald Rivet	-	record/who_gave_first.tsv row 29
+3	c3.r29.dot	dot	-	red 2026-01-19	record/who_gave_first.tsv row 29 first_personal_date
+3	c3.r29.sq	dot	-	ink 2026-09-30	record/who_gave_first.tsv row 29 first_anthropac_date
+3	c3.r30.name	text	Brett Guthrie	-	record/who_gave_first.tsv row 30
+3	c3.r30.dot	dot	-	red 2026-01-26	record/who_gave_first.tsv row 30 first_personal_date
+3	c3.r30.sq	dot	-	ink 2026-08-06	record/who_gave_first.tsv row 30 first_anthropac_date
+3	c3.r31.name	text	Lori Trahan	-	record/who_gave_first.tsv row 31
+3	c3.r31.dot	dot	-	red 2026-02-07	record/who_gave_first.tsv row 31 first_personal_date
+3	c3.r31.sq	dot	-	ink 2026-08-06	record/who_gave_first.tsv row 31 first_anthropac_date
+3	c3.r32.name	text	Zoe Lofgren	-	record/who_gave_first.tsv row 32
+3	c3.r32.dot	dot	-	red 2026-02-07	record/who_gave_first.tsv row 32 first_personal_date
+3	c3.r32.sq	dot	-	ink 2026-09-25	record/who_gave_first.tsv row 32 first_anthropac_date
+3	c3.r33.name	text	Adam Smith	-	record/who_gave_first.tsv row 33
+3	c3.r33.dot	dot	-	red 2026-02-07	record/who_gave_first.tsv row 33 first_personal_date
+3	c3.r33.sq	dot	-	ink 2026-09-25	record/who_gave_first.tsv row 33 first_anthropac_date
+3	c3.r34.name	text	Kevin Mullin	-	record/who_gave_first.tsv row 34
+3	c3.r34.dot	dot	-	red 2026-02-07	record/who_gave_first.tsv row 34 first_personal_date
+3	c3.r34.sq	dot	-	ink 2026-09-30	record/who_gave_first.tsv row 34 first_anthropac_date
+3	c3.r35.name	text	Jack Reed	-	record/who_gave_first.tsv row 35
+3	c3.r35.dot	dot	-	red 2026-02-17	record/who_gave_first.tsv row 35 first_personal_date
+3	c3.r35.sq	dot	-	ink 2026-09-25	record/who_gave_first.tsv row 35 first_anthropac_date
+3	c3.r36.name	text	Pete Aguilar	-	record/who_gave_first.tsv row 36
+3	c3.r36.dot	dot	-	red 2026-02-24	record/who_gave_first.tsv row 36 first_personal_date
+3	c3.r36.sq	dot	-	ink 2026-09-25	record/who_gave_first.tsv row 36 first_anthropac_date
+3	c3.r37.name	text	Katie Boyd Britt	-	record/who_gave_first.tsv row 37
+3	c3.r37.dot	dot	-	red 2026-03-02	record/who_gave_first.tsv row 37 first_personal_date
+3	c3.r37.sq	dot	-	ink 2026-09-25	record/who_gave_first.tsv row 37 first_anthropac_date
+3	c3.r38.name	text	Laurel M. Lee	-	record/who_gave_first.tsv row 38
+3	c3.r38.dot	dot	-	red 2026-03-03	record/who_gave_first.tsv row 38 first_personal_date
+3	c3.r38.sq	dot	-	ink 2026-08-06	record/who_gave_first.tsv row 38 first_anthropac_date
+3	c3.r39.name	text	Gabe Amo	-	record/who_gave_first.tsv row 39
+3	c3.r39.dot	dot	-	red 2026-03-04	record/who_gave_first.tsv row 39 first_personal_date
+3	c3.r39.sq	dot	-	ink 2026-08-25	record/who_gave_first.tsv row 39 first_anthropac_date
+3	c3.r40.name	text	Ashley Moody	-	record/who_gave_first.tsv row 40
+3	c3.r40.dot	dot	-	red 2026-03-11	record/who_gave_first.tsv row 40 first_personal_date
+3	c3.r40.sq	dot	-	ink 2026-08-25	record/who_gave_first.tsv row 40 first_anthropac_date
+3	c3.r41.name	text	August Pfluger	-	record/who_gave_first.tsv row 41
+3	c3.r41.dot	dot	-	red 2026-03-13	record/who_gave_first.tsv row 41 first_personal_date
+3	c3.r41.sq	dot	-	ink 2026-09-25	record/who_gave_first.tsv row 41 first_anthropac_date
+3	c3.r42.name	text	Shelley Moore Capito	-	record/who_gave_first.tsv row 42
+3	c3.r42.dot	dot	-	red 2026-04-13	record/who_gave_first.tsv row 42 first_personal_date
+3	c3.r42.sq	dot	-	ink 2026-08-25	record/who_gave_first.tsv row 42 first_anthropac_date
+3	c3.r43.name	text	Pete Ricketts	-	record/who_gave_first.tsv row 43
+3	c3.r43.dot	dot	-	red 2026-05-01	record/who_gave_first.tsv row 43 first_personal_date
+3	c3.r43.sq	dot	-	ink 2026-09-25	record/who_gave_first.tsv row 43 first_anthropac_date
+3	c3.r44.name	text	Sam T. Liccardo	-	record/who_gave_first.tsv row 44
+3	c3.r44.dot	dot	-	red 2026-05-06	record/who_gave_first.tsv row 44 first_personal_date
+3	c3.r44.sq	dot	-	ink 2026-09-25	record/who_gave_first.tsv row 44 first_anthropac_date
+3	c3.r45.name	text	Nathaniel Moran	-	record/who_gave_first.tsv row 45
+3	c3.r45.dot	dot	-	red 2026-05-07	record/who_gave_first.tsv row 45 first_personal_date
+3	c3.r45.sq	dot	-	ink 2026-09-30	record/who_gave_first.tsv row 45 first_anthropac_date
+3	c3.r46.name	text	Mike Rogers	-	record/who_gave_first.tsv row 46
+3	c3.r46.dot	dot	-	red 2026-05-18	record/who_gave_first.tsv row 46 first_personal_date
+3	c3.r46.sq	dot	-	ink 2026-07-07	record/who_gave_first.tsv row 46 first_anthropac_date
+3	c3.r47.name	text	Pat Harrigan	-	record/who_gave_first.tsv row 47
+3	c3.r47.dot	dot	-	red 2026-05-18	record/who_gave_first.tsv row 47 first_personal_date
+3	c3.r47.sq	dot	-	ink 2026-09-25	record/who_gave_first.tsv row 47 first_anthropac_date
+3	c3.r48.name	text	Bill Huizenga	-	record/who_gave_first.tsv row 48
+3	c3.r48.dot	dot	-	red 2026-05-20	record/who_gave_first.tsv row 48 first_personal_date
+3	c3.r48.sq	dot	-	ink 2026-06-29	record/who_gave_first.tsv row 48 first_anthropac_date
+3	c3.r49.name	text	Ted Budd	-	record/who_gave_first.tsv row 49
+3	c3.r49.dot	dot	-	red 2026-06-01	record/who_gave_first.tsv row 49 first_personal_date
+3	c3.r49.sq	dot	-	ink 2026-09-25	record/who_gave_first.tsv row 49 first_anthropac_date
+3	c3.r50.name	text	Tom Emmer	-	record/who_gave_first.tsv row 50
+3	c3.r50.dot	dot	-	red 2026-06-08	record/who_gave_first.tsv row 50 first_personal_date
+3	c3.r50.sq	dot	-	ink 2026-08-06	record/who_gave_first.tsv row 50 first_anthropac_date
+3	c3.r51.name	text	David McCormick	-	record/who_gave_first.tsv row 51
+3	c3.r51.dot	dot	-	red 2026-06-16	record/who_gave_first.tsv row 51 first_personal_date
+3	c3.r51.sq	dot	-	ink 2026-09-25	record/who_gave_first.tsv row 51 first_anthropac_date
+3	c3.r52.name	text	Vince Fong	-	record/who_gave_first.tsv row 52
+3	c3.r52.dot	dot	-	red 2026-06-28	record/who_gave_first.tsv row 52 first_personal_date
+3	c3.r52.sq	dot	-	ink 2026-09-18	record/who_gave_first.tsv row 52 first_anthropac_date
+3	c3.r53.name	text	Guy Reschenthaler	-	record/who_gave_first.tsv row 53
+3	c3.r53.dot	dot	-	red 2026-06-30	record/who_gave_first.tsv row 53 first_personal_date
+3	c3.r53.sq	dot	-	ink 2026-09-25	record/who_gave_first.tsv row 53 first_anthropac_date
+3	c3.r54.name	text	Darin LaHood	-	record/who_gave_first.tsv row 54
+3	c3.r54.dot	dot	-	red 2026-07-16	record/who_gave_first.tsv row 54 first_personal_date
+3	c3.r54.sq	dot	-	ink 2026-09-30	record/who_gave_first.tsv row 54 first_anthropac_date
+3	c3.r55.name	text	Marcy Kaptur	-	record/who_gave_first.tsv row 55
+3	c3.r55.dot	dot	-	red 2026-08-11	record/who_gave_first.tsv row 55 first_personal_date
+3	c3.r55.sq	dot	-	ink 2026-09-30	record/who_gave_first.tsv row 55 first_anthropac_date
+3	c3.r56.name	text	Troy A. Carter	-	record/who_gave_first.tsv row 56
+3	c3.r56.dot	dot	-	red 2026-08-13	record/who_gave_first.tsv row 56 first_personal_date
+3	c3.r56.sq	dot	-	ink 2026-09-25	record/who_gave_first.tsv row 56 first_anthropac_date
+3	c3.r57.name	text	Henry Cuellar	-	record/who_gave_first.tsv row 57
+3	c3.r57.dot	dot	-	red 2026-08-25	record/who_gave_first.tsv row 57 first_personal_date
+3	c3.r57.sq	dot	-	ink 2026-09-25	record/who_gave_first.tsv row 57 first_anthropac_date
+3	c3.r58.name	text	Vicente Gonzalez	-	record/who_gave_first.tsv row 58
+3	c3.r58.dot	dot	-	red 2026-08-25	record/who_gave_first.tsv row 58 first_personal_date
+3	c3.r58.sq	dot	-	ink 2026-09-30	record/who_gave_first.tsv row 58 first_anthropac_date
+3	c3.r59.name	text	Ben Ray Luján	-	record/who_gave_first.tsv row 59
+3	c3.r59.dot	dot	-	red 2026-08-27	record/who_gave_first.tsv row 59 first_personal_date
+3	c3.r59.sq	dot	-	ink 2026-09-25	record/who_gave_first.tsv row 59 first_anthropac_date
+3	c3.r60.name	text	Russell Fry	-	record/who_gave_first.tsv row 60
+3	c3.r60.dot	dot	-	red 2026-08-31	record/who_gave_first.tsv row 60 first_personal_date
+3	c3.r60.sq	dot	-	ink 2026-09-25	record/who_gave_first.tsv row 60 first_anthropac_date
+3	c3.r61.name	text	J. French Hill	-	record/who_gave_first.tsv row 61
+3	c3.r61.dot	dot	-	red 2026-09-10	record/who_gave_first.tsv row 61 first_personal_date
+3	c3.r61.sq	dot	-	ink 2026-09-30	record/who_gave_first.tsv row 61 first_anthropac_date
+3	c3.r62.name	text	Brad Knott	-	record/who_gave_first.tsv row 62
+3	c3.r62.dot	dot	-	red 2026-09-14	record/who_gave_first.tsv row 62 first_personal_date
+3	c3.r62.sq	dot	-	ink 2026-09-25	record/who_gave_first.tsv row 62 first_anthropac_date
+3	c3.r63.name	text	Lance Gooden	-	record/who_gave_first.tsv row 63
+3	c3.r63.dot	dot	-	red 2026-09-17	record/who_gave_first.tsv row 63 first_personal_date
+3	c3.r63.sq	dot	-	ink 2026-09-25	record/who_gave_first.tsv row 63 first_anthropac_date
+3	c3.r64.name	text	Eric Schmitt	-	record/who_gave_first.tsv row 64
+3	c3.r64.dot	dot	-	red 2026-09-23	record/who_gave_first.tsv row 64 first_personal_date
+3	c3.r64.sq	dot	-	ink 2026-09-25	record/who_gave_first.tsv row 64 first_anthropac_date
+3	c3.r65.name	text	Richard Hudson	-	record/who_gave_first.tsv row 65
+3	c3.r65.dot	dot	-	red 2026-09-28	record/who_gave_first.tsv row 65 first_personal_date
+3	c3.r65.sq	dot	-	ink 2026-09-30	record/who_gave_first.tsv row 65 first_anthropac_date
+3	c3.r66.name	text	Jimmy Panetta	-	record/who_gave_first.tsv row 66
+3	c3.r66.dot	dot	-	red 2026-09-30	record/who_gave_first.tsv row 66 first_personal_date
+3	c3.r66.sq	dot	-	ink 2026-10-21	record/who_gave_first.tsv row 66 first_anthropac_date
+3	c3.r67.name	text	Erin Houchin	-	record/who_gave_first.tsv row 67
+3	c3.r67.dot	dot	-	red 2026-09-03	record/who_gave_first.tsv row 67 first_personal_date
+3	c3.r67.sq	dot	-	ink 2026-08-06	record/who_gave_first.tsv row 67 first_anthropac_date
+3	c3.r68.name	text	James E. Risch	-	record/who_gave_first.tsv row 68
+3	c3.r68.dot	dot	-	red 2026-09-04	record/who_gave_first.tsv row 68 first_personal_date
+3	c3.r68.sq	dot	-	ink 2026-08-27	record/who_gave_first.tsv row 68 first_anthropac_date
+3	c3.r69.name	text	Kevin Hern	-	record/who_gave_first.tsv row 69
+3	c3.r69.dot	dot	-	red 2026-09-09	record/who_gave_first.tsv row 69 first_personal_date
+3	c3.r69.sq	dot	-	ink 2026-08-06	record/who_gave_first.tsv row 69 first_anthropac_date
+3	c3.r70.name	text	Tom Barrett	-	record/who_gave_first.tsv row 70
+3	c3.r70.dot	dot	-	red 2026-09-14	record/who_gave_first.tsv row 70 first_personal_date
+3	c3.r70.sq	dot	-	ink 2026-06-29	record/who_gave_first.tsv row 70 first_anthropac_date
+3	c3.r71.name	text	Troy Balderson	-	record/who_gave_first.tsv row 71
+3	c3.r71.dot	dot	-	red 2026-09-23	record/who_gave_first.tsv row 71 first_personal_date
+3	c3.r71.sq	dot	-	ink 2026-08-06	record/who_gave_first.tsv row 71 first_anthropac_date
+3	c3.r72.name	text	Julia Letlow	-	record/who_gave_first.tsv row 72
+3	c3.r72.dot	dot	-	red 2026-10-01	record/who_gave_first.tsv row 72 first_personal_date
+3	c3.r72.sq	dot	-	ink 2026-08-06	record/who_gave_first.tsv row 72 first_anthropac_date
+3	c3.r73.name	text	Raphael G. Warnock	-	record/who_gave_first.tsv row 73
+3	c3.r73.dot	dot	-	red 2026-10-06	record/who_gave_first.tsv row 73 first_personal_date
+3	c3.r73.sq	dot	-	ink 2026-09-25	record/who_gave_first.tsv row 73 first_anthropac_date
+3	c3.counted	text	First gifts to linked committees. Red dots show people who listed Anthropic as employer. Black squares show each first PAC payment that stood.	-	record/who_gave_first.tsv; record.tsv D1
+3	c3.d1	text	June 29, 2026	-	record.tsv D1: the red line
+3	c3.foot	text	533 members serving Nov. 26, 2026. Personal gifts since Jan. 1, 2025, Nov. 26 table. AnthroPAC through Nov. 23, 2026, net of voids and refunds. Source: FEC.	-	scope
+4	c4.kicker	text	A dated snapshot	-	record/dollars_in_the_table.tsv
+4	c4.title	text	AnthroPAC recipients were 16% of members and accounted for 56% of personal gift dollars in the Nov. 26 table.	-	record.tsv P.pct, G.pct
+4	c4.bar1.label	text	Members: 87 of 533	-	record.tsv P, N
+4	c4.bar1.pct	text	16%	-	record.tsv P.pct
+4	c4.bar2.label	text	Dollars: $3,959,021 of $7,125,313, before refund corrections	-	record.tsv G.pick, G.all
+4	c4.bar2.pct	text	56%	-	record.tsv G.pct
+4	c4.bar1	bar	-	red 16.32	record.tsv P, N
+4	c4.bar2	bar	-	red 55.56	record.tsv G.pick, G.all
+4	c4.counted	text	Red: AnthroPAC recipients. Dollars: personal gifts since Jan. 1, 2025 from people who listed Anthropic as employer to committees tied to members.	-	record/dollars_in_the_table.tsv
+4	c4.foot	text	533 members serving Nov. 26, 2026. Dollars as recorded in the Nov. 26 table, four refunds not taken out. AnthroPAC through Nov. 23, 2026, net of voids and refunds. Source: FEC.	-	scope
+5	c5.kicker	text	Three markers	-	record/markers.tsv
+5	c5.title	text	Personal gifts went to 25% of members with none of these three markers and 93% with all three.	-	record/markers.tsv
+5	c5.col0.name	text	None	-	record/markers.tsv
+5	c5.col0.pct	text	25%	-	record.tsv T0.pct
+5	c5.col0.n	text	51 of 204	-	record.tsv T0.has, T0
+5	c5.col0.bar	bar	-	red 25.00	record/markers.tsv
+5	c5.col1.name	text	One	-	record/markers.tsv
+5	c5.col1.pct	text	32%	-	record.tsv T1.pct
+5	c5.col1.n	text	64 of 203	-	record.tsv T1.has, T1
+5	c5.col1.bar	bar	-	red 31.53	record/markers.tsv
+5	c5.col2.name	text	Two	-	record/markers.tsv
+5	c5.col2.pct	text	65%	-	record.tsv T2.pct
+5	c5.col2.n	text	56 of 86	-	record.tsv T2.has, T2
+5	c5.col2.bar	bar	-	red 65.12	record/markers.tsv
+5	c5.col3.name	text	All three	-	record/markers.tsv
+5	c5.col3.pct	text	93%	-	record.tsv T3.pct
+5	c5.col3.n	text	37 of 40	-	record.tsv T3.has, T3
+5	c5.col3.bar	bar	-	red 92.50	record/markers.tsv
+5	c5.markers	text	The three markers: AnthroPAC support; a gift from a lobbyist named for Anthropic, through June 2026; sponsoring or cosponsoring a bill named in Anthropic's lobbying reports.	-	record/members.tsv markers
+5	c5.counted	text	Share of members whose committees got personal gifts from people who listed Anthropic as employer.	-	record/markers.tsv
+5	c5.foot	text	533 members serving Nov. 26, 2026. Personal gifts since Jan. 1, 2025, Nov. 26 table. AnthroPAC through Nov. 23, 2026, net of voids and refunds. Lobbyist gifts Jan. 2025 through June 2026. Omnibus bills: sponsors only. Sources: FEC, LDA, Congress.gov.	-	scope
+6	c6.kicker	text	AnthroPAC's donor list	-	record/givers.tsv
+6	c6.title	text	48 personal donors matched names on AnthroPAC's donor list.	-	record.tsv GV.f, GV.pct
+6	c6.bar.label	text	Share of personal gift dollars, names matched: $5,837,219 of $7,125,313, before refund corrections	-	record.tsv G.all
+6	c6.bar.pct	text	82%	-	record.tsv GV.pct
+6	c6.bar.rest	text	18%	-	record.tsv GV.pct
+6	c6.bar	bar	-	red 81.92	record.tsv GV.usd, G.all
+6	c6.people.label	text	The 87 personal donors, one square each	-	record.tsv GV
+6	c6.people.f	text	48 matched names on the list	-	record.tsv GV.f
+6	c6.people.o	text	39 did not	-	record.tsv GV.o
+6	c6.F.001	square	-	red	record/givers.tsv row 1
+6	c6.F.002	square	-	red	record/givers.tsv row 2
+6	c6.F.003	square	-	red	record/givers.tsv row 3
+6	c6.F.004	square	-	red	record/givers.tsv row 4
+6	c6.F.005	square	-	red	record/givers.tsv row 5
+6	c6.F.006	square	-	red	record/givers.tsv row 6
+6	c6.F.007	square	-	red	record/givers.tsv row 7
+6	c6.F.008	square	-	red	record/givers.tsv row 8
+6	c6.F.009	square	-	red	record/givers.tsv row 9
+6	c6.F.010	square	-	red	record/givers.tsv row 10
+6	c6.F.011	square	-	red	record/givers.tsv row 11
+6	c6.F.012	square	-	red	record/givers.tsv row 12
+6	c6.F.013	square	-	red	record/givers.tsv row 13
+6	c6.F.014	square	-	red	record/givers.tsv row 14
+6	c6.F.015	square	-	red	record/givers.tsv row 15
+6	c6.F.016	square	-	red	record/givers.tsv row 16
+6	c6.F.017	square	-	red	record/givers.tsv row 17
+6	c6.F.018	square	-	red	record/givers.tsv row 18
+6	c6.F.019	square	-	red	record/givers.tsv row 19
+6	c6.F.020	square	-	red	record/givers.tsv row 20
+6	c6.F.021	square	-	red	record/givers.tsv row 21
+6	c6.F.022	square	-	red	record/givers.tsv row 22
+6	c6.F.023	square	-	red	record/givers.tsv row 23
+6	c6.F.024	square	-	red	record/givers.tsv row 24
+6	c6.F.025	square	-	red	record/givers.tsv row 25
+6	c6.F.026	square	-	red	record/givers.tsv row 26
+6	c6.F.027	square	-	red	record/givers.tsv row 27
+6	c6.F.028	square	-	red	record/givers.tsv row 28
+6	c6.F.029	square	-	red	record/givers.tsv row 29
+6	c6.F.030	square	-	red	record/givers.tsv row 30
+6	c6.F.031	square	-	red	record/givers.tsv row 31
+6	c6.F.032	square	-	red	record/givers.tsv row 32
+6	c6.F.033	square	-	red	record/givers.tsv row 33
+6	c6.F.034	square	-	red	record/givers.tsv row 34
+6	c6.F.035	square	-	red	record/givers.tsv row 35
+6	c6.F.036	square	-	red	record/givers.tsv row 36
+6	c6.F.037	square	-	red	record/givers.tsv row 37
+6	c6.F.038	square	-	red	record/givers.tsv row 38
+6	c6.F.039	square	-	red	record/givers.tsv row 39
+6	c6.F.040	square	-	red	record/givers.tsv row 40
+6	c6.F.041	square	-	red	record/givers.tsv row 41
+6	c6.F.042	square	-	red	record/givers.tsv row 42
+6	c6.F.043	square	-	red	record/givers.tsv row 43
+6	c6.F.044	square	-	red	record/givers.tsv row 44
+6	c6.F.045	square	-	red	record/givers.tsv row 45
+6	c6.F.046	square	-	red	record/givers.tsv row 46
+6	c6.F.047	square	-	red	record/givers.tsv row 47
+6	c6.F.048	square	-	red	record/givers.tsv row 48
+6	c6.O.049	square	-	ink	record/givers.tsv row 49
+6	c6.O.050	square	-	ink	record/givers.tsv row 50
+6	c6.O.051	square	-	ink	record/givers.tsv row 51
+6	c6.O.052	square	-	ink	record/givers.tsv row 52
+6	c6.O.053	square	-	ink	record/givers.tsv row 53
+6	c6.O.054	square	-	ink	record/givers.tsv row 54
+6	c6.O.055	square	-	ink	record/givers.tsv row 55
+6	c6.O.056	square	-	ink	record/givers.tsv row 56
+6	c6.O.057	square	-	ink	record/givers.tsv row 57
+6	c6.O.058	square	-	ink	record/givers.tsv row 58
+6	c6.O.059	square	-	ink	record/givers.tsv row 59
+6	c6.O.060	square	-	ink	record/givers.tsv row 60
+6	c6.O.061	square	-	ink	record/givers.tsv row 61
+6	c6.O.062	square	-	ink	record/givers.tsv row 62
+6	c6.O.063	square	-	ink	record/givers.tsv row 63
+6	c6.O.064	square	-	ink	record/givers.tsv row 64
+6	c6.O.065	square	-	ink	record/givers.tsv row 65
+6	c6.O.066	square	-	ink	record/givers.tsv row 66
+6	c6.O.067	square	-	ink	record/givers.tsv row 67
+6	c6.O.068	square	-	ink	record/givers.tsv row 68
+6	c6.O.069	square	-	ink	record/givers.tsv row 69
+6	c6.O.070	square	-	ink	record/givers.tsv row 70
+6	c6.O.071	square	-	ink	record/givers.tsv row 71
+6	c6.O.072	square	-	ink	record/givers.tsv row 72
+6	c6.O.073	square	-	ink	record/givers.tsv row 73
+6	c6.O.074	square	-	ink	record/givers.tsv row 74
+6	c6.O.075	square	-	ink	record/givers.tsv row 75
+6	c6.O.076	square	-	ink	record/givers.tsv row 76
+6	c6.O.077	square	-	ink	record/givers.tsv row 77
+6	c6.O.078	square	-	ink	record/givers.tsv row 78
+6	c6.O.079	square	-	ink	record/givers.tsv row 79
+6	c6.O.080	square	-	ink	record/givers.tsv row 80
+6	c6.O.081	square	-	ink	record/givers.tsv row 81
+6	c6.O.082	square	-	ink	record/givers.tsv row 82
+6	c6.O.083	square	-	ink	record/givers.tsv row 83
+6	c6.O.084	square	-	ink	record/givers.tsv row 84
+6	c6.O.085	square	-	ink	record/givers.tsv row 85
+6	c6.O.086	square	-	ink	record/givers.tsv row 86
+6	c6.O.087	square	-	ink	record/givers.tsv row 87
+6	c6.counted	text	Personal gifts from people who listed Anthropic as employer to committees tied to members. We matched names after grouping five pairs of name variants.	-	record/givers.tsv
+6	c6.foot	text	533 members serving Nov. 26, 2026. Personal gifts since Jan. 1, 2025, Nov. 26 table. AnthroPAC through Nov. 23, 2026, net of voids and refunds. The donor list: AnthroPAC's own reports. Source: FEC.	-	scope
+7	c7.kicker	text	The other way round	-	record/members.tsv
+7	c7.title	text	AnthroPAC later backed 39% of members with earlier personal gifts and 9% of those without.	-	record.tsv W.pct, WO.pct
+7	c7.a.label	text	52 of the 135 members with earlier personal gifts	-	record.tsv W.p, W
+7	c7.a.pct	text	39%	-	record.tsv W.pct
+7	c7.b.label	text	35 of the other 398 members	-	record.tsv WO.p, WO
+7	c7.b.pct	text	9%	-	record.tsv WO.pct
+7	c7.counted	text	Red: AnthroPAC gave. Earlier: a gift from people who listed Anthropic as employer to committees tied to the member, Jan. 1, 2025 through June 28, 2026.	-	record.tsv D1
+7	c7.foot	text	533 members serving Nov. 26, 2026. AnthroPAC's first payment: June 29, 2026; through Nov. 23, 2026, net of voids and refunds. Committees tied to a member: campaigns, leadership PACs, joint fundraisers. Source: FEC.	-	scope
+7	c7.A.001	square	-	red	record/members.tsv huizenga
+7	c7.A.002	square	-	red	record/members.tsv meeks
+7	c7.A.003	square	-	red	record/members.tsv murray
+7	c7.A.004	square	-	red	record/members.tsv obernolte
+7	c7.A.005	square	-	red	record/members.tsv coons
+7	c7.A.006	square	-	red	record/members.tsv cramer
+7	c7.A.007	square	-	red	record/members.tsv crawford
+7	c7.A.008	square	-	red	record/members.tsv mast
+7	c7.A.009	square	-	red	record/members.tsv rogers
+7	c7.A.010	square	-	red	record/members.tsv rounds
+7	c7.A.011	square	-	red	record/members.tsv warner
+7	c7.A.012	square	-	red	record/members.tsv emmer
+7	c7.A.013	square	-	red	record/members.tsv guthrie
+7	c7.A.014	square	-	red	record/members.tsv husted
+7	c7.A.015	square	-	red	record/members.tsv lee-fl
+7	c7.A.016	square	-	red	record/members.tsv mcclain
+7	c7.A.017	square	-	red	record/members.tsv schatz
+7	c7.A.018	square	-	red	record/members.tsv schiff
+7	c7.A.019	square	-	red	record/members.tsv trahan
+7	c7.A.020	square	-	red	record/members.tsv wittman
+7	c7.A.021	square	-	red	record/members.tsv amo
+7	c7.A.022	square	-	red	record/members.tsv banks
+7	c7.A.023	square	-	red	record/members.tsv capito
+7	c7.A.024	square	-	red	record/members.tsv moody
+7	c7.A.025	square	-	red	record/members.tsv fong
+7	c7.A.026	square	-	red	record/members.tsv aguilar
+7	c7.A.027	square	-	red	record/members.tsv blumenthal
+7	c7.A.028	square	-	red	record/members.tsv britt
+7	c7.A.029	square	-	red	record/members.tsv budd
+7	c7.A.030	square	-	red	record/members.tsv davis
+7	c7.A.031	square	-	red	record/members.tsv hagerty
+7	c7.A.032	square	-	red	record/members.tsv harrigan
+7	c7.A.033	square	-	red	record/members.tsv heinrich
+7	c7.A.034	square	-	red	record/members.tsv himes
+7	c7.A.035	square	-	red	record/members.tsv kelly
+7	c7.A.036	square	-	red	record/members.tsv liccardo
+7	c7.A.037	square	-	red	record/members.tsv lieu
+7	c7.A.038	square	-	red	record/members.tsv lofgren
+7	c7.A.039	square	-	red	record/members.tsv mccormick
+7	c7.A.040	square	-	red	record/members.tsv pallone
+7	c7.A.041	square	-	red	record/members.tsv pfluger
+7	c7.A.042	square	-	red	record/members.tsv reed
+7	c7.A.043	square	-	red	record/members.tsv ricketts
+7	c7.A.044	square	-	red	record/members.tsv sheehy
+7	c7.A.045	square	-	red	record/members.tsv smith
+7	c7.A.046	square	-	red	record/members.tsv tran
+7	c7.A.047	square	-	red	record/members.tsv cotton
+7	c7.A.048	square	-	red	record/members.tsv moran
+7	c7.A.049	square	-	red	record/members.tsv mullin
+7	c7.A.050	square	-	red	record/members.tsv rivet
+7	c7.A.051	square	-	red	record/members.tsv lee
+7	c7.A.052	square	-	red	record/members.tsv padilla
+7	c7.A.053	square	-	grey	record/members.tsv auchincloss
+7	c7.A.054	square	-	grey	record/members.tsv baldwin
+7	c7.A.055	square	-	grey	record/members.tsv barrasso
+7	c7.A.056	square	-	grey	record/members.tsv beyer
+7	c7.A.057	square	-	grey	record/members.tsv bluntrochester
+7	c7.A.058	square	-	grey	record/members.tsv booker
+7	c7.A.059	square	-	grey	record/members.tsv cassidy
+7	c7.A.060	square	-	grey	record/members.tsv castor
+7	c7.A.061	square	-	grey	record/members.tsv clark
+7	c7.A.062	square	-	grey	record/members.tsv clarke
+7	c7.A.063	square	-	grey	record/members.tsv cornyn
+7	c7.A.064	square	-	grey	record/members.tsv correa
+7	c7.A.065	square	-	grey	record/members.tsv crenshaw
+7	c7.A.066	square	-	grey	record/members.tsv crockett
+7	c7.A.067	square	-	grey	record/members.tsv degette
+7	c7.A.068	square	-	grey	record/members.tsv delaney
+7	c7.A.069	square	-	grey	record/members.tsv deluzio
+7	c7.A.070	square	-	grey	record/members.tsv duckworth
+7	c7.A.071	square	-	grey	record/members.tsv fallon
+7	c7.A.072	square	-	grey	record/members.tsv fitzpatrick
+7	c7.A.073	square	-	grey	record/members.tsv fleischmann
+7	c7.A.074	square	-	grey	record/members.tsv fletcher
+7	c7.A.075	square	-	grey	record/members.tsv foster
+7	c7.A.076	square	-	grey	record/members.tsv foushee
+7	c7.A.077	square	-	grey	record/members.tsv garbarino
+7	c7.A.078	square	-	grey	record/members.tsv gillen
+7	c7.A.079	square	-	grey	record/members.tsv goldman-ny
+7	c7.A.080	square	-	grey	record/members.tsv goodlander
+7	c7.A.081	square	-	grey	record/members.tsv gottheimer
+7	c7.A.082	square	-	grey	record/members.tsv grassley
+7	c7.A.083	square	-	grey	record/members.tsv gray
+7	c7.A.084	square	-	grey	record/members.tsv hassan
+7	c7.A.085	square	-	grey	record/members.tsv hawley
+7	c7.A.086	square	-	grey	record/members.tsv hickenlooper
+7	c7.A.087	square	-	grey	record/members.tsv horsford
+7	c7.A.088	square	-	grey	record/members.tsv jeffries
+7	c7.A.089	square	-	grey	record/members.tsv johnson-la
+7	c7.A.090	square	-	grey	record/members.tsv kean
+7	c7.A.091	square	-	grey	record/members.tsv kennedy-ut
+7	c7.A.092	square	-	grey	record/members.tsv khanna
+7	c7.A.093	square	-	grey	record/members.tsv kim
+7	c7.A.094	square	-	grey	record/members.tsv kim-ca
+7	c7.A.095	square	-	grey	record/members.tsv king
+7	c7.A.096	square	-	grey	record/members.tsv krishnamoorthi
+7	c7.A.097	square	-	grey	record/members.tsv lalota
+7	c7.A.098	square	-	grey	record/members.tsv landsman
+7	c7.A.099	square	-	grey	record/members.tsv lankford
+7	c7.A.100	square	-	grey	record/members.tsv lawler
+7	c7.A.101	square	-	grey	record/members.tsv luna
+7	c7.A.102	square	-	grey	record/members.tsv mackenzie
+7	c7.A.103	square	-	grey	record/members.tsv maloy
+7	c7.A.104	square	-	grey	record/members.tsv markey
+7	c7.A.105	square	-	grey	record/members.tsv massie
+7	c7.A.106	square	-	grey	record/members.tsv masto
+7	c7.A.107	square	-	grey	record/members.tsv matsui
+7	c7.A.108	square	-	grey	record/members.tsv mcbride
+7	c7.A.109	square	-	grey	record/members.tsv meng
+7	c7.A.110	square	-	grey	record/members.tsv moolenaar
+7	c7.A.111	square	-	grey	record/members.tsv moran-ks
+7	c7.A.112	square	-	grey	record/members.tsv morelle
+7	c7.A.113	square	-	grey	record/members.tsv moulton
+7	c7.A.114	square	-	grey	record/members.tsv ocasiocortez
+7	c7.A.115	square	-	grey	record/members.tsv omar
+7	c7.A.116	square	-	grey	record/members.tsv ossoff
+7	c7.A.117	square	-	grey	record/members.tsv pappas
+7	c7.A.118	square	-	grey	record/members.tsv perez
+7	c7.A.119	square	-	grey	record/members.tsv perry
+7	c7.A.120	square	-	grey	record/members.tsv riley
+7	c7.A.121	square	-	grey	record/members.tsv rosen
+7	c7.A.122	square	-	grey	record/members.tsv ryan
+7	c7.A.123	square	-	grey	record/members.tsv salazar
+7	c7.A.124	square	-	grey	record/members.tsv sanders
+7	c7.A.125	square	-	grey	record/members.tsv simon
+7	c7.A.126	square	-	grey	record/members.tsv slotkin
+7	c7.A.127	square	-	grey	record/members.tsv stanton
+7	c7.A.128	square	-	grey	record/members.tsv sullivan
+7	c7.A.129	square	-	grey	record/members.tsv thune
+7	c7.A.130	square	-	grey	record/members.tsv tokuda
+7	c7.A.131	square	-	grey	record/members.tsv tonko
+7	c7.A.132	square	-	grey	record/members.tsv vasquez
+7	c7.A.133	square	-	grey	record/members.tsv vindman
+7	c7.A.134	square	-	grey	record/members.tsv welch
+7	c7.A.135	square	-	grey	record/members.tsv whitesides
+7	c7.B.001	square	-	red	record/members.tsv barrett
+7	c7.B.002	square	-	red	record/members.tsv moore-ut
+7	c7.B.003	square	-	red	record/members.tsv balderson
+7	c7.B.004	square	-	red	record/members.tsv hern
+7	c7.B.005	square	-	red	record/members.tsv houchin
+7	c7.B.006	square	-	red	record/members.tsv letlow
+7	c7.B.007	square	-	red	record/members.tsv risch
+7	c7.B.008	square	-	red	record/members.tsv bilirakis
+7	c7.B.009	square	-	red	record/members.tsv cantwell
+7	c7.B.010	square	-	red	record/members.tsv carter
+7	c7.B.011	square	-	red	record/members.tsv conaway
+7	c7.B.012	square	-	red	record/members.tsv cuellar
+7	c7.B.013	square	-	red	record/members.tsv franklin
+7	c7.B.014	square	-	red	record/members.tsv fry
+7	c7.B.015	square	-	red	record/members.tsv gooden
+7	c7.B.016	square	-	red	record/members.tsv knott
+7	c7.B.017	square	-	red	record/members.tsv lujan
+7	c7.B.018	square	-	red	record/members.tsv moreno
+7	c7.B.019	square	-	red	record/members.tsv reschenthaler
+7	c7.B.020	square	-	red	record/members.tsv ruiz
+7	c7.B.021	square	-	red	record/members.tsv schmitt
+7	c7.B.022	square	-	red	record/members.tsv schumer
+7	c7.B.023	square	-	red	record/members.tsv scott-fl
+7	c7.B.024	square	-	red	record/members.tsv warnock
+7	c7.B.025	square	-	red	record/members.tsv baumgartner
+7	c7.B.026	square	-	red	record/members.tsv bera
+7	c7.B.027	square	-	red	record/members.tsv gonzalez
+7	c7.B.028	square	-	red	record/members.tsv hill
+7	c7.B.029	square	-	red	record/members.tsv hudson
+7	c7.B.030	square	-	red	record/members.tsv kaptur
+7	c7.B.031	square	-	red	record/members.tsv lahood
+7	c7.B.032	square	-	red	record/members.tsv menendez
+7	c7.B.033	square	-	red	record/members.tsv nunn
+7	c7.B.034	square	-	red	record/members.tsv onder
+7	c7.B.035	square	-	red	record/members.tsv panetta
+7	c7.B.036	square	-	grey	record/members.tsv adams
+7	c7.B.037	square	-	grey	record/members.tsv aderholt
+7	c7.B.038	square	-	grey	record/members.tsv alford
+7	c7.B.039	square	-	grey	record/members.tsv allen
+7	c7.B.040	square	-	grey	record/members.tsv alsobrooks
+7	c7.B.041	square	-	grey	record/members.tsv amodei
+7	c7.B.042	square	-	grey	record/members.tsv ansari
+7	c7.B.043	square	-	grey	record/members.tsv armstrong
+7	c7.B.044	square	-	grey	record/members.tsv arrington
+7	c7.B.045	square	-	grey	record/members.tsv babin
+7	c7.B.046	square	-	grey	record/members.tsv bacon
+7	c7.B.047	square	-	grey	record/members.tsv baird
+7	c7.B.048	square	-	grey	record/members.tsv balint
+7	c7.B.049	square	-	grey	record/members.tsv barr
+7	c7.B.050	square	-	grey	record/members.tsv barragan
+7	c7.B.051	square	-	grey	record/members.tsv bean
+7	c7.B.052	square	-	grey	record/members.tsv beatty
+7	c7.B.053	square	-	grey	record/members.tsv begich
+7	c7.B.054	square	-	grey	record/members.tsv bell
+7	c7.B.055	square	-	grey	record/members.tsv bennet
+7	c7.B.056	square	-	grey	record/members.tsv bentz
+7	c7.B.057	square	-	grey	record/members.tsv bergman
+7	c7.B.058	square	-	grey	record/members.tsv bice
+7	c7.B.059	square	-	grey	record/members.tsv biggs
+7	c7.B.060	square	-	grey	record/members.tsv biggs-sc
+7	c7.B.061	square	-	grey	record/members.tsv bishop
+7	c7.B.062	square	-	grey	record/members.tsv blackburn
+7	c7.B.063	square	-	grey	record/members.tsv blair
+7	c7.B.064	square	-	grey	record/members.tsv boebert
+7	c7.B.065	square	-	grey	record/members.tsv bonamici
+7	c7.B.066	square	-	grey	record/members.tsv boozman
+7	c7.B.067	square	-	grey	record/members.tsv bost
+7	c7.B.068	square	-	grey	record/members.tsv boyle
+7	c7.B.069	square	-	grey	record/members.tsv brecheen
+7	c7.B.070	square	-	grey	record/members.tsv bresnahan
+7	c7.B.071	square	-	grey	record/members.tsv brown
+7	c7.B.072	square	-	grey	record/members.tsv brownley
+7	c7.B.073	square	-	grey	record/members.tsv buchanan
+7	c7.B.074	square	-	grey	record/members.tsv budzinski
+7	c7.B.075	square	-	grey	record/members.tsv burchett
+7	c7.B.076	square	-	grey	record/members.tsv burlison
+7	c7.B.077	square	-	grey	record/members.tsv bynum
+7	c7.B.078	square	-	grey	record/members.tsv calvert
+7	c7.B.079	square	-	grey	record/members.tsv cammack
+7	c7.B.080	square	-	grey	record/members.tsv carbajal
+7	c7.B.081	square	-	grey	record/members.tsv carey
+7	c7.B.082	square	-	grey	record/members.tsv carson
+7	c7.B.083	square	-	grey	record/members.tsv carter-ga
+7	c7.B.084	square	-	grey	record/members.tsv carter-tx
+7	c7.B.085	square	-	grey	record/members.tsv casar
+7	c7.B.086	square	-	grey	record/members.tsv case
+7	c7.B.087	square	-	grey	record/members.tsv casten
+7	c7.B.088	square	-	grey	record/members.tsv castro
+7	c7.B.089	square	-	grey	record/members.tsv chu
+7	c7.B.090	square	-	grey	record/members.tsv ciscomani
+7	c7.B.091	square	-	grey	record/members.tsv cisneros
+7	c7.B.092	square	-	grey	record/members.tsv cleaver
+7	c7.B.093	square	-	grey	record/members.tsv cline
+7	c7.B.094	square	-	grey	record/members.tsv cloud
+7	c7.B.095	square	-	grey	record/members.tsv clyburn
+7	c7.B.096	square	-	grey	record/members.tsv clyde
+7	c7.B.097	square	-	grey	record/members.tsv cohen
+7	c7.B.098	square	-	grey	record/members.tsv cole
+7	c7.B.099	square	-	grey	record/members.tsv coleman
+7	c7.B.100	square	-	grey	record/members.tsv collins
+7	c7.B.101	square	-	grey	record/members.tsv collins-ga
+7	c7.B.102	square	-	grey	record/members.tsv comer
+7	c7.B.103	square	-	grey	record/members.tsv costa
+7	c7.B.104	square	-	grey	record/members.tsv courtney
+7	c7.B.105	square	-	grey	record/members.tsv craig
+7	c7.B.106	square	-	grey	record/members.tsv crane
+7	c7.B.107	square	-	grey	record/members.tsv crank
+7	c7.B.108	square	-	grey	record/members.tsv crapo
+7	c7.B.109	square	-	grey	record/members.tsv crow
+7	c7.B.110	square	-	grey	record/members.tsv cruz
+7	c7.B.111	square	-	grey	record/members.tsv curtis
+7	c7.B.112	square	-	grey	record/members.tsv daines
+7	c7.B.113	square	-	grey	record/members.tsv davids
+7	c7.B.114	square	-	grey	record/members.tsv davidson
+7	c7.B.115	square	-	grey	record/members.tsv davis-il
+7	c7.B.116	square	-	grey	record/members.tsv dean
+7	c7.B.117	square	-	grey	record/members.tsv delauro
+7	c7.B.118	square	-	grey	record/members.tsv delbene
+7	c7.B.119	square	-	grey	record/members.tsv desaulnier
+7	c7.B.120	square	-	grey	record/members.tsv desjarlais
+7	c7.B.121	square	-	grey	record/members.tsv dexter
+7	c7.B.122	square	-	grey	record/members.tsv diazbalart
+7	c7.B.123	square	-	grey	record/members.tsv dingell
+7	c7.B.124	square	-	grey	record/members.tsv doggett
+7	c7.B.125	square	-	grey	record/members.tsv donalds
+7	c7.B.126	square	-	grey	record/members.tsv downing
+7	c7.B.127	square	-	grey	record/members.tsv dunn
+7	c7.B.128	square	-	grey	record/members.tsv durbin
+7	c7.B.129	square	-	grey	record/members.tsv edwards
+7	c7.B.130	square	-	grey	record/members.tsv elfreth
+7	c7.B.131	square	-	grey	record/members.tsv ellzey
+7	c7.B.132	square	-	grey	record/members.tsv ernst
+7	c7.B.133	square	-	grey	record/members.tsv escobar
+7	c7.B.134	square	-	grey	record/members.tsv espaillat
+7	c7.B.135	square	-	grey	record/members.tsv estes
+7	c7.B.136	square	-	grey	record/members.tsv evans
+7	c7.B.137	square	-	grey	record/members.tsv evans-co
+7	c7.B.138	square	-	grey	record/members.tsv ezell
+7	c7.B.139	square	-	grey	record/members.tsv fedorchak
+7	c7.B.140	square	-	grey	record/members.tsv feenstra
+7	c7.B.141	square	-	grey	record/members.tsv fernandez
+7	c7.B.142	square	-	grey	record/members.tsv fetterman
+7	c7.B.143	square	-	grey	record/members.tsv fields
+7	c7.B.144	square	-	grey	record/members.tsv figures
+7	c7.B.145	square	-	grey	record/members.tsv fine
+7	c7.B.146	square	-	grey	record/members.tsv finstad
+7	c7.B.147	square	-	grey	record/members.tsv fischbach
+7	c7.B.148	square	-	grey	record/members.tsv fischer
+7	c7.B.149	square	-	grey	record/members.tsv fitzgerald
+7	c7.B.150	square	-	grey	record/members.tsv flood
+7	c7.B.151	square	-	grey	record/members.tsv foxx
+7	c7.B.152	square	-	grey	record/members.tsv frankel
+7	c7.B.153	square	-	grey	record/members.tsv friedman
+7	c7.B.154	square	-	grey	record/members.tsv frost
+7	c7.B.155	square	-	grey	record/members.tsv fulcher
+7	c7.B.156	square	-	grey	record/members.tsv fuller
+7	c7.B.157	square	-	grey	record/members.tsv gallagher
+7	c7.B.158	square	-	grey	record/members.tsv gallego
+7	c7.B.159	square	-	grey	record/members.tsv garamendi
+7	c7.B.160	square	-	grey	record/members.tsv garcia
+7	c7.B.161	square	-	grey	record/members.tsv garcia-ca
+7	c7.B.162	square	-	grey	record/members.tsv garcia-tx
+7	c7.B.163	square	-	grey	record/members.tsv gill
+7	c7.B.164	square	-	grey	record/members.tsv gillibrand
+7	c7.B.165	square	-	grey	record/members.tsv gimenez
+7	c7.B.166	square	-	grey	record/members.tsv golden
+7	c7.B.167	square	-	grey	record/members.tsv goldman
+7	c7.B.168	square	-	grey	record/members.tsv gomez
+7	c7.B.169	square	-	grey	record/members.tsv gosar
+7	c7.B.170	square	-	grey	record/members.tsv graham
+7	c7.B.171	square	-	grey	record/members.tsv graves
+7	c7.B.172	square	-	grey	record/members.tsv green
+7	c7.B.173	square	-	grey	record/members.tsv griffith
+7	c7.B.174	square	-	grey	record/members.tsv grijalva
+7	c7.B.175	square	-	grey	record/members.tsv grothman
+7	c7.B.176	square	-	grey	record/members.tsv guest
+7	c7.B.177	square	-	grey	record/members.tsv hageman
+7	c7.B.178	square	-	grey	record/members.tsv hamadeh
+7	c7.B.179	square	-	grey	record/members.tsv harder
+7	c7.B.180	square	-	grey	record/members.tsv haridopolos
+7	c7.B.181	square	-	grey	record/members.tsv harris
+7	c7.B.182	square	-	grey	record/members.tsv harris-nc
+7	c7.B.183	square	-	grey	record/members.tsv harshbarger
+7	c7.B.184	square	-	grey	record/members.tsv hayes
+7	c7.B.185	square	-	grey	record/members.tsv higgins
+7	c7.B.186	square	-	grey	record/members.tsv hinson
+7	c7.B.187	square	-	grey	record/members.tsv hirono
+7	c7.B.188	square	-	grey	record/members.tsv hoeven
+7	c7.B.189	square	-	grey	record/members.tsv houlahan
+7	c7.B.190	square	-	grey	record/members.tsv hoyer
+7	c7.B.191	square	-	grey	record/members.tsv hoyle
+7	c7.B.192	square	-	grey	record/members.tsv huffman
+7	c7.B.193	square	-	grey	record/members.tsv hunt
+7	c7.B.194	square	-	grey	record/members.tsv hurd
+7	c7.B.195	square	-	grey	record/members.tsv hydesmith
+7	c7.B.196	square	-	grey	record/members.tsv issa
+7	c7.B.197	square	-	grey	record/members.tsv ivey
+7	c7.B.198	square	-	grey	record/members.tsv jack
+7	c7.B.199	square	-	grey	record/members.tsv jackson
+7	c7.B.200	square	-	grey	record/members.tsv jackson-tx
+7	c7.B.201	square	-	grey	record/members.tsv jacobs
+7	c7.B.202	square	-	grey	record/members.tsv james
+7	c7.B.203	square	-	grey	record/members.tsv jayapal
+7	c7.B.204	square	-	grey	record/members.tsv johnson
+7	c7.B.205	square	-	grey	record/members.tsv johnson-ga
+7	c7.B.206	square	-	grey	record/members.tsv johnson-sd
+7	c7.B.207	square	-	grey	record/members.tsv johnson-tx
+7	c7.B.208	square	-	grey	record/members.tsv jordan
+7	c7.B.209	square	-	grey	record/members.tsv joyce
+7	c7.B.210	square	-	grey	record/members.tsv joyce-pa
+7	c7.B.211	square	-	grey	record/members.tsv justice
+7	c7.B.212	square	-	grey	record/members.tsv kaine
+7	c7.B.213	square	-	grey	record/members.tsv kamlagerdove
+7	c7.B.214	square	-	grey	record/members.tsv keating
+7	c7.B.215	square	-	grey	record/members.tsv kelly-il
+7	c7.B.216	square	-	grey	record/members.tsv kelly-ms
+7	c7.B.217	square	-	grey	record/members.tsv kelly-pa
+7	c7.B.218	square	-	grey	record/members.tsv kennedy
+7	c7.B.219	square	-	grey	record/members.tsv kennedy-ny
+7	c7.B.220	square	-	grey	record/members.tsv kiggans
+7	c7.B.221	square	-	grey	record/members.tsv kiley
+7	c7.B.222	square	-	grey	record/members.tsv klobuchar
+7	c7.B.223	square	-	grey	record/members.tsv kustoff
+7	c7.B.224	square	-	grey	record/members.tsv lacruz
+7	c7.B.225	square	-	grey	record/members.tsv langworthy
+7	c7.B.226	square	-	grey	record/members.tsv larsen
+7	c7.B.227	square	-	grey	record/members.tsv larson
+7	c7.B.228	square	-	grey	record/members.tsv latimer
+7	c7.B.229	square	-	grey	record/members.tsv latta
+7	c7.B.230	square	-	grey	record/members.tsv lee-pa
+7	c7.B.231	square	-	grey	record/members.tsv lee-ut
+7	c7.B.232	square	-	grey	record/members.tsv levin
+7	c7.B.233	square	-	grey	record/members.tsv loudermilk
+7	c7.B.234	square	-	grey	record/members.tsv lucas
+7	c7.B.235	square	-	grey	record/members.tsv lummis
+7	c7.B.236	square	-	grey	record/members.tsv luttrell
+7	c7.B.237	square	-	grey	record/members.tsv lynch
+7	c7.B.238	square	-	grey	record/members.tsv mace
+7	c7.B.239	square	-	grey	record/members.tsv magaziner
+7	c7.B.240	square	-	grey	record/members.tsv malliotakis
+7	c7.B.241	square	-	grey	record/members.tsv mann
+7	c7.B.242	square	-	grey	record/members.tsv mannion
+7	c7.B.243	square	-	grey	record/members.tsv marshall
+7	c7.B.244	square	-	grey	record/members.tsv mcbath
+7	c7.B.245	square	-	grey	record/members.tsv mccaul
+7	c7.B.246	square	-	grey	record/members.tsv mcclellan
+7	c7.B.247	square	-	grey	record/members.tsv mcclintock
+7	c7.B.248	square	-	grey	record/members.tsv mccollum
+7	c7.B.249	square	-	grey	record/members.tsv mcconnell
+7	c7.B.250	square	-	grey	record/members.tsv mccormick-ga
+7	c7.B.251	square	-	grey	record/members.tsv mcdowell
+7	c7.B.252	square	-	grey	record/members.tsv mcgarvey
+7	c7.B.253	square	-	grey	record/members.tsv mcgovern
+7	c7.B.254	square	-	grey	record/members.tsv mcguire
+7	c7.B.255	square	-	grey	record/members.tsv mciver
+7	c7.B.256	square	-	grey	record/members.tsv mejia
+7	c7.B.257	square	-	grey	record/members.tsv menefee
+7	c7.B.258	square	-	grey	record/members.tsv merkley
+7	c7.B.259	square	-	grey	record/members.tsv messmer
+7	c7.B.260	square	-	grey	record/members.tsv meuser
+7	c7.B.261	square	-	grey	record/members.tsv mfume
+7	c7.B.262	square	-	grey	record/members.tsv miller
+7	c7.B.263	square	-	grey	record/members.tsv miller-il
+7	c7.B.264	square	-	grey	record/members.tsv miller-oh
+7	c7.B.265	square	-	grey	record/members.tsv millermeeks
+7	c7.B.266	square	-	grey	record/members.tsv mills
+7	c7.B.267	square	-	grey	record/members.tsv min
+7	c7.B.268	square	-	grey	record/members.tsv moore
+7	c7.B.269	square	-	grey	record/members.tsv moore-nc
+7	c7.B.270	square	-	grey	record/members.tsv moore-wi
+7	c7.B.271	square	-	grey	record/members.tsv moore-wv
+7	c7.B.272	square	-	grey	record/members.tsv morrison
+7	c7.B.273	square	-	grey	record/members.tsv moskowitz
+7	c7.B.274	square	-	grey	record/members.tsv mrvan
+7	c7.B.275	square	-	grey	record/members.tsv murkowski
+7	c7.B.276	square	-	grey	record/members.tsv murphy
+7	c7.B.277	square	-	grey	record/members.tsv murphy-nc
+7	c7.B.278	square	-	grey	record/members.tsv nadler
+7	c7.B.279	square	-	grey	record/members.tsv neal
+7	c7.B.280	square	-	grey	record/members.tsv neguse
+7	c7.B.281	square	-	grey	record/members.tsv nehls
+7	c7.B.282	square	-	grey	record/members.tsv newhouse
+7	c7.B.283	square	-	grey	record/members.tsv norcross
+7	c7.B.284	square	-	grey	record/members.tsv norman
+7	c7.B.285	square	-	grey	record/members.tsv ogles
+7	c7.B.286	square	-	grey	record/members.tsv olszewski
+7	c7.B.287	square	-	grey	record/members.tsv owens
+7	c7.B.288	square	-	grey	record/members.tsv palmer
+7	c7.B.289	square	-	grey	record/members.tsv patronis
+7	c7.B.290	square	-	grey	record/members.tsv paul
+7	c7.B.291	square	-	grey	record/members.tsv pelosi
+7	c7.B.292	square	-	grey	record/members.tsv peters
+7	c7.B.293	square	-	grey	record/members.tsv peters-mi
+7	c7.B.294	square	-	grey	record/members.tsv pettersen
+7	c7.B.295	square	-	grey	record/members.tsv pingree
+7	c7.B.296	square	-	grey	record/members.tsv pocan
+7	c7.B.297	square	-	grey	record/members.tsv pou
+7	c7.B.298	square	-	grey	record/members.tsv pressley
+7	c7.B.299	square	-	grey	record/members.tsv quigley
+7	c7.B.300	square	-	grey	record/members.tsv ramirez
+7	c7.B.301	square	-	grey	record/members.tsv randall
+7	c7.B.302	square	-	grey	record/members.tsv raskin
+7	c7.B.303	square	-	grey	record/members.tsv rivas
+7	c7.B.304	square	-	grey	record/members.tsv rogers-ky
+7	c7.B.305	square	-	grey	record/members.tsv rose
+7	c7.B.306	square	-	grey	record/members.tsv ross
+7	c7.B.307	square	-	grey	record/members.tsv rouzer
+7	c7.B.308	square	-	grey	record/members.tsv roy
+7	c7.B.309	square	-	grey	record/members.tsv rulli
+7	c7.B.310	square	-	grey	record/members.tsv rutherford
+7	c7.B.311	square	-	grey	record/members.tsv salinas
+7	c7.B.312	square	-	grey	record/members.tsv sanchez
+7	c7.B.313	square	-	grey	record/members.tsv scalise
+7	c7.B.314	square	-	grey	record/members.tsv scanlon
+7	c7.B.315	square	-	grey	record/members.tsv schakowsky
+7	c7.B.316	square	-	grey	record/members.tsv schmidt
+7	c7.B.317	square	-	grey	record/members.tsv schneider
+7	c7.B.318	square	-	grey	record/members.tsv scholten
+7	c7.B.319	square	-	grey	record/members.tsv schrier
+7	c7.B.320	square	-	grey	record/members.tsv schultz
+7	c7.B.321	square	-	grey	record/members.tsv schweikert
+7	c7.B.322	square	-	grey	record/members.tsv scott
+7	c7.B.323	square	-	grey	record/members.tsv scott-ga
+7	c7.B.324	square	-	grey	record/members.tsv scott-va
+7	c7.B.325	square	-	grey	record/members.tsv self
+7	c7.B.326	square	-	grey	record/members.tsv sessions
+7	c7.B.327	square	-	grey	record/members.tsv sewell
+7	c7.B.328	square	-	grey	record/members.tsv shaheen
+7	c7.B.329	square	-	grey	record/members.tsv sherman
+7	c7.B.330	square	-	grey	record/members.tsv shreve
+7	c7.B.331	square	-	grey	record/members.tsv simpson
+7	c7.B.332	square	-	grey	record/members.tsv smith-mn
+7	c7.B.333	square	-	grey	record/members.tsv smith-mo
+7	c7.B.334	square	-	grey	record/members.tsv smith-ne
+7	c7.B.335	square	-	grey	record/members.tsv smith-nj
+7	c7.B.336	square	-	grey	record/members.tsv smucker
+7	c7.B.337	square	-	grey	record/members.tsv sorensen
+7	c7.B.338	square	-	grey	record/members.tsv soto
+7	c7.B.339	square	-	grey	record/members.tsv spartz
+7	c7.B.340	square	-	grey	record/members.tsv stansbury
+7	c7.B.341	square	-	grey	record/members.tsv stauber
+7	c7.B.342	square	-	grey	record/members.tsv stefanik
+7	c7.B.343	square	-	grey	record/members.tsv steil
+7	c7.B.344	square	-	grey	record/members.tsv steube
+7	c7.B.345	square	-	grey	record/members.tsv stevens
+7	c7.B.346	square	-	grey	record/members.tsv strickland
+7	c7.B.347	square	-	grey	record/members.tsv strong
+7	c7.B.348	square	-	grey	record/members.tsv stutzman
+7	c7.B.349	square	-	grey	record/members.tsv subramanyam
+7	c7.B.350	square	-	grey	record/members.tsv suozzi
+7	c7.B.351	square	-	grey	record/members.tsv sykes
+7	c7.B.352	square	-	grey	record/members.tsv takano
+7	c7.B.353	square	-	grey	record/members.tsv taylor
+7	c7.B.354	square	-	grey	record/members.tsv tenney
+7	c7.B.355	square	-	grey	record/members.tsv thanedar
+7	c7.B.356	square	-	grey	record/members.tsv thompson
+7	c7.B.357	square	-	grey	record/members.tsv thompson-ca
+7	c7.B.358	square	-	grey	record/members.tsv thompson-pa
+7	c7.B.359	square	-	grey	record/members.tsv tiffany
+7	c7.B.360	square	-	grey	record/members.tsv tillis
+7	c7.B.361	square	-	grey	record/members.tsv timmons
+7	c7.B.362	square	-	grey	record/members.tsv titus
+7	c7.B.363	square	-	grey	record/members.tsv tlaib
+7	c7.B.364	square	-	grey	record/members.tsv torres
+7	c7.B.365	square	-	grey	record/members.tsv torres-ny
+7	c7.B.366	square	-	grey	record/members.tsv tuberville
+7	c7.B.367	square	-	grey	record/members.tsv turner
+7	c7.B.368	square	-	grey	record/members.tsv underwood
+7	c7.B.369	square	-	grey	record/members.tsv valadao
+7	c7.B.370	square	-	grey	record/members.tsv vandrew
+7	c7.B.371	square	-	grey	record/members.tsv vanduyne
+7	c7.B.372	square	-	grey	record/members.tsv vanepps
+7	c7.B.373	square	-	grey	record/members.tsv vanhollen
+7	c7.B.374	square	-	grey	record/members.tsv vanorden
+7	c7.B.375	square	-	grey	record/members.tsv vargas
+7	c7.B.376	square	-	grey	record/members.tsv veasey
+7	c7.B.377	square	-	grey	record/members.tsv velazquez
+7	c7.B.378	square	-	grey	record/members.tsv wagner
+7	c7.B.379	square	-	grey	record/members.tsv wahab
+7	c7.B.380	square	-	grey	record/members.tsv walberg
+7	c7.B.381	square	-	grey	record/members.tsv walkinshaw
+7	c7.B.382	square	-	grey	record/members.tsv warren
+7	c7.B.383	square	-	grey	record/members.tsv waters
+7	c7.B.384	square	-	grey	record/members.tsv weber
+7	c7.B.385	square	-	grey	record/members.tsv webster
+7	c7.B.386	square	-	grey	record/members.tsv westerman
+7	c7.B.387	square	-	grey	record/members.tsv whitehouse
+7	c7.B.388	square	-	grey	record/members.tsv wicker
+7	c7.B.389	square	-	grey	record/members.tsv wied
+7	c7.B.390	square	-	grey	record/members.tsv williams
+7	c7.B.391	square	-	grey	record/members.tsv williams-tx
+7	c7.B.392	square	-	grey	record/members.tsv wilson
+7	c7.B.393	square	-	grey	record/members.tsv wilson-sc
+7	c7.B.394	square	-	grey	record/members.tsv womack
+7	c7.B.395	square	-	grey	record/members.tsv wyden
+7	c7.B.396	square	-	grey	record/members.tsv yakym
+7	c7.B.397	square	-	grey	record/members.tsv young
+7	c7.B.398	square	-	grey	record/members.tsv zinke

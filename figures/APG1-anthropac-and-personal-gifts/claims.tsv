@@ -1,0 +1,8 @@
+card	claim	rests_on
+1	AnthroPAC gave to committees tied to 87 members of Congress; 73 of the 87 (84%) also had personal gifts from people who listed Anthropic as employer, against 135 of the other 446 (30%).	record.tsv P, A, A.pct, B, O, B.pct
+2	With $1,000 or more in all since 2025, the gap between the share of the 87 and the share of the other 446 is 55 points for Anthropic; the next is 26 points (Microsoft).	record/employers.tsv
+3	Of the 73 members with both, personal donors came first for 66, AnthroPAC for 7.	record.tsv F1, F2
+4	The Nov. 26 table attributes 56% of personal gift dollars since 2025 to the 87 members, who represent 16% of the study.	record.tsv G.pct, P.pct
+5	Personal gifts reached 51 of 204 members with none of three markers (25%) and 37 of 40 with all three (93%).	record/markers.tsv
+6	48 of 87 personal donors matched names on AnthroPAC's donor list; the gifts of the 48 are $5,837,219 of $7,125,313 (82%) of the personal gift dollars in the Nov. 26 table, before refund corrections.	record/givers.tsv
+7	AnthroPAC later backed 52 of the 135 members with personal gifts dated Jan. 1, 2025 through June 28, 2026 (39%), and 35 of the other 398 (9%).	record.tsv W, W.p, WO, WO.p

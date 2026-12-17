@@ -1,0 +1,25 @@
+question	quantity	value
+3	employer anthropic	74 picks, expected 45.3, ratio 1.63, OR 10.76, z 7.7, p 2.6e-15; members reached 208
+3	employer openai	22 picks, expected 11.6, ratio 1.90, OR 4.00, z 4.1, p 9.3e-05; members reached 51
+4	Anthropic, first gift of a giver to the member: same day	3 gifts, shuffle 1.8 (sd 1.4), p 0.266, p corrected for the 7 windows 0.683
+4	Anthropic, first gift of a giver to the member: 1-7 before	20 gifts, shuffle 17.1 (sd 3.9), p 0.268, p corrected for the 7 windows 0.733
+4	Anthropic, first gift of a giver to the member: 1-7 after	11 gifts, shuffle 17.1 (sd 5.0), p 0.905, p corrected for the 7 windows 1
+4	Anthropic, first gift of a giver to the member: 1-14 before	46 gifts, shuffle 37.5 (sd 7.2), p 0.137, p corrected for the 7 windows 0.476
+4	Anthropic, first gift of a giver to the member: 1-14 after	28 gifts, shuffle 29.2 (sd 6.7), p 0.595, p corrected for the 7 windows 0.975
+4	Anthropic, first gift of a giver to the member: 1-30 after	85 gifts, shuffle 56.4 (sd 10.5), p 0.00435, p corrected for the 7 windows 0.0353
+4	month after: where the excess sits	28.5 gifts over the shuffle in all; most from Mike Rounds +7.7, Lori Trahan +6.4, Raphael G. Warnock +3.9, Gabe Amo +3.8, Patty Murray +3.8
+4	month after, each member counted once	27 picks drew any first gift, shuffle 22.3, p 0.0715
+4	Anthropic first gifts; only picks with every window reported: 1-30 after	44 gifts, shuffle 33.0 (sd 7.4), p 0.0758, p corrected for the 7 windows 0.331
+5	people who fund the PAC	166
+5	funders: giver-member pairs that are PAC picks	375 of 753 (49.8%); members alike give 24.0%; giver's mean share 49.7%
+5	others: giver-member pairs that are PAC picks	99 of 202 (49.0%); members alike give 23.9%; giver's mean share 36.6%
+5	funders minus others, share of a giver's members who are picks	+13.1 points; shuffle +11.5; one-sided p 0.39, two-sided 0.79
+6	named bills / serving lead sponsors	34 / 25
+6	lead sponsors with employee money: count	19 of 25 (76.0%)
+6	lead sponsors with employee money: expected among members alike	13.2 (sd 2.0); ratio 1.44; odds ratio 4.16; one-sided p 0.0032
+6	members given money by lobbyists named for Anthropic since 2025	186
+6	members with lobbyist money who have employee money: count	105 of 186 (56.5%)
+6	members with lobbyist money who have employee money: expected among members alike	88.0 (sd 4.5); ratio 1.19; odds ratio 2.31; one-sided p 0.00011
+1	PAC picks with employee money since 2025: expected among members alike	45.2 (sd 3.7); ratio 1.62; odds ratio 9.65; one-sided p 1.7e-14
+2	median days from first employee gift to first PAC gift	192
+2	employee first / same day / PAC first / no employee money	66 / 0 / 7 / 14

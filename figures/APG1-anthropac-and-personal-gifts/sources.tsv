@@ -1,0 +1,20 @@
+source_id	what	where	sha256_of_the_copy_read
+REPO-MEMBERS	the 533 serving members	data/members/members.tsv in this repository	0d5968a0f4c92d5fcf0c8488ec67c3f04d985fb862991c5129c43716a2717b2b
+REPO-CONTROLS	each member's fundraising and gifts by employer	data/controls/controls_by_member.tsv in this repository	15e4e08b5a717ffd64abda28e2d09a5b6e95735d5f24d1b8cb30f8d16fd50ed5
+REPO-PAC	AnthroPAC's payments through its reports to Oct. 14, 2026, frozen	data/money/anthropac_gifts.tsv in this repository	09ec25ca32b28dd71f272e5f94dc1483260969a9c7bc41bf92b8d274108ca37c
+REPO-GIFTS	personal gifts from people who listed Anthropic as employer, frozen Nov. 26, 2026	data/money/frozen_employee_gifts.tsv in this repository	4b8c42a28924a692ee10769dc1851f2083369a5ac38f8b4dc737f970d160a6d7
+REPO-LOBBYISTS	gifts from lobbyists named for Anthropic	data/money/anthropic_lobbyist_gifts.tsv in this repository	094483200eb018163985e066a89c0ae394ac9e594c1bd9a57388115710c28c77
+REPO-LINES-part-01	gifts from people who listed 21 employers	data/controls/employee_lines/part-01.tsv in this repository	5cb37dabf87fa87a4abc97e7650347c77ccb96681fb683c135084abb3c55dcde
+REPO-LINES-part-02	gifts from people who listed 21 employers	data/controls/employee_lines/part-02.tsv in this repository	1bb71b61193417688a6192df4f9f494a2b78c0209d073b0d29c0daae3c89fc59
+REPO-LINES-part-03	gifts from people who listed 21 employers	data/controls/employee_lines/part-03.tsv in this repository	08ec68d414fc74bfe10a00f1265366fd51ffda88be88d9354c7eed6702cb55ba
+REPO-LINES-part-04	gifts from people who listed 21 employers	data/controls/employee_lines/part-04.tsv in this repository	9f6378aea2a6e2314db4a1fa970e79dc157ea4e27ae83880723d2969651aed37
+REPO-SD6-WENT	lines taken out of the employer lines	figures/SD6-same-day-employer-bars/record/lines_went.tsv in this repository	e8d38110e86eddad9a22e5d3fde7b2218b22a04f2a71ef77c16a7e964edc91fc
+REPO-SD6-CAME	lines put into the employer lines	figures/SD6-same-day-employer-bars/record/lines_came.tsv in this repository	81ccf2b866bc6a23f67cbc54067d89ff70ff8142d2b26f2a7abea33852e569ec
+REPO-BILLS	the 34 bills named in Anthropic lobbying reports, with the sponsor of each	figures/C1-cotton-three-listed-bills/record/bills_named_34.tsv in this repository	cf3e6e7a1735602864071308b0f49914c19ed1d500f674282519cda8b755113d
+BILLSTATUS	cosponsor rows of the 34 bills, govinfo BILLSTATUS bulk data for the 119th Congress, read Dec. 8, 2026; cut into record/cosponsors_of_the_named_bills.tsv	https://www.govinfo.gov/bulkdata/BILLSTATUS/119	d8656e8950e025dee4437185ac0606fe35e0d74ae2b6faa31b468d2850a6ef88
+FEC-2055736	AnthroPAC's report for Oct. 15 to Nov. 23, 2026, filed Dec. 3, 2026; its nine SB23 lines are record/pac_report_2055736_lines.tsv	https://docquery.fec.gov/dcdev/posted/2055736.fec	35667b3e198d5247f732025b46d3a21a798029eaf03b0594efeb16ec5b1955fd
+FEC-REFUNDS	the four refund lines of record/refunds_in_the_denominator.tsv	https://docquery.fec.gov/dcdev/posted/<filing number>.fec for FEC-2033365, FEC-2055012, FEC-2054947 and FEC-2053904	-
+BLIND	the blind recount of Dec. 17, 2026: its results table, from which record/blind_count_lines.tsv is taken word for word	not in the repository	6fe9ecef3e0e6a7f8281c66599afae22e71bce673519905b332dbe67488e62eb
+BLIND-EMPLOYERS	the blind recount's table of 21 employers, gifts of $1,000 or more	record/blind_count_employers_1000.tsv	41c928161d0a47829b87a90bee062a06271e6a90ccffbafb8921c89055a83a8b
+BLIND-GIVERS	the blind recount's table of the personal givers: AnthroPAC donor or not	record/blind_count_givers.tsv	480e3e36e6157c7c02e631ee4515fc70e9a68f3d5853c917958de170a09d6fe6
+BLIND-SPELLINGS	five pairs of donor names grouped in the independent count	record/name_spellings_joined.tsv	579f746f0d7ed001bbbcdc8cac2d46aa5441a6f8b0127f7c7af6f28fb6c9ce0f
