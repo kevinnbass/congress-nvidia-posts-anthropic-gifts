@@ -1,0 +1,16 @@
+figure	what	as_the_tables_print_it	members_as_printed	without_the_gift	members_without	tables
+senate_banking_main_all_years	Senate Banking Committee, the 24 members: gifts of givers who list Anthropic as their employer, main count, all years	1100940.00	17	1093940.00	17	data/money/frozen_employee_gifts.tsv; data/members/committee_rosters.tsv
+senate_banking_main_since_2026	the same, gifts dated Jan. 1, 2026 or later (the first line of the note PN1)	1043600.00	14	1036600.00	14	the same tables
+senate_banking_main_to_campaign_committees	the same, all years, gifts made to campaign committees	277440.00	10	270440.00	9	the same tables, kind = campaign committee
+senate_banking_second_count_since_2026	Senate Banking Committee, the second count (made the same way for every employer), gifts dated Jan. 1, 2026 or later	1049200.00	16	1042200.00	16	data/money/employee_lines.tsv
+senate_banking_second_count_since_2025	the same, gifts dated 2025 or later	1106200.00	17	1099200.00	17	data/money/employee_lines.tsv
+all_members_main_all_years	all members of Congress, main count, all years	7147847.98	212	7140847.98	212	data/money/frozen_employee_gifts.tsv
+all_members_second_count_since_2025	all members of Congress, second count, gifts dated 2025 or later	7550361.08	215	7543361.08	215	data/money/employee_lines.tsv
+the_senator_main_all_years	Lisa Blunt Rochester, main count, all years	12000.00	1	5000.00	1	data/money/frozen_employee_gifts.tsv
+committee_SSCM_main_all_years	Senate Committee on Commerce, Science, and Transportation, main count, all years	1067223.00	19	1060223.00	19	data/committees/MA1-all-committees
+committee_SSEV_main_all_years	Senate Committee on Environment and Public Works, main count, all years	1026940.00	14	1019940.00	14	data/committees/MA1-all-committees
+committee_SSHR_main_all_years	Senate Committee on Health, Education, Labor, and Pensions, main count, all years	712530.00	17	705530.00	17	data/committees/MA1-all-committees
+month_one_above_0_to_under_10000	the study, Oct. 27 to Nov. 26, 2026: members with gifts above $0 and under $10,000 who posted criticism	15 of 72		16 of 73		expected/analysis_w1/member_table.tsv
+month_one_10000_to_under_50000	the study, Oct. 27 to Nov. 26, 2026: members with gifts of $10,000 to under $50,000 who posted criticism	25 of 92		24 of 91		expected/analysis_w1/member_table.tsv
+hearing_week_above_0_to_under_10000	the study, hearing week: members with gifts above $0 and under $10,000 who posted criticism	15 of 72		16 of 73		expected/analysis_w2/member_table.tsv
+hearing_week_10000_to_under_50000	the study, hearing week: members with gifts of $10,000 to under $50,000 who posted criticism	21 of 90		20 of 89		expected/analysis_w2/member_table.tsv

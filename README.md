@@ -244,6 +244,7 @@ A dated note sets the lines of a post beside this repository's tables where the 
 | Note | Folder |
 |---|---|
 | The comparison post of Dec. 3, 2026 (Anthropic and Nvidia, Senate Banking, since January 2026), line by line beside the tables | [figures/PN1-note-on-the-comparison-post-of-dec-3/](figures/PN1-note-on-the-comparison-post-of-dec-3/) |
+| A gift refunded on Sept. 20, 2026 and a gift of Anthropic's PAC listed as void on Oct. 21, 2026 (Lisa Blunt Rochester for Senate): what each changes in the tables; with three later refunds for other members, named | [figures/PN2-note-on-a-refunded-gift-and-a-voided-gift/](figures/PN2-note-on-a-refunded-gift-and-a-voided-gift/) |
 
 ## Reproduce
 

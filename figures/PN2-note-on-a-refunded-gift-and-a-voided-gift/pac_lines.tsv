@@ -1,0 +1,4 @@
+figure	what	dollars_as_printed	gifts_as_printed	members_as_printed	dollars_with_the_later_report	gifts_with	members_with	tables
+pac_senate_banking	Senate Banking Committee, the 24 members: gifts of Anthropic's PAC	30000.00	12	12	26500.00	11	11	data/money/anthropac_gifts.tsv; data/members/committee_rosters.tsv
+pac_the_senator	Lisa Blunt Rochester: gifts of Anthropic's PAC	3500.00	1	1	0.00	0	0	data/money/anthropac_gifts.tsv
+pac_all_members	all members of Congress: gifts of Anthropic's PAC	220750.00	94	89	215000.00	93	87	data/money/anthropac_gifts.tsv
