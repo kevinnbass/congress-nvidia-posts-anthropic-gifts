@@ -250,6 +250,7 @@ A dated note sets the lines of a post beside this repository's tables where the 
 |---|---|
 | The comparison post of Dec. 3, 2026 (Anthropic and Nvidia, Senate Banking, since January 2026), line by line beside the tables | [figures/PN1-note-on-the-comparison-post-of-dec-3/](figures/PN1-note-on-the-comparison-post-of-dec-3/) |
 | A gift refunded on Sept. 20, 2026 and a gift of Anthropic's PAC listed as void on Oct. 21, 2026 (Lisa Blunt Rochester for Senate): what each changes in the tables; with three later refunds for other members, named | [figures/PN2-note-on-a-refunded-gift-and-a-voided-gift/](figures/PN2-note-on-a-refunded-gift-and-a-voided-gift/) |
+| The members table as corrected on Dec. 18, 2026: four refunded gifts taken out or reduced ($13,000.00), 43 gifts first filed in reports received Nov. 29 to Dec. 9, 2026 added ($312,200.00), three people each under one key; $7,447,047.98 in 1,358 lines. The frozen table stays unchanged | [figures/PN3-note-on-the-members-table-corrected-on-dec-18/](figures/PN3-note-on-the-members-table-corrected-on-dec-18/) |
 
 ## Reproduce
 

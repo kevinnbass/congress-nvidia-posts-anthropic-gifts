@@ -4,7 +4,7 @@ b2596aa2fcc89fc629ef146ac417e7f3bdb472f5872833133109b03c0a83f39f  .gitignore
 9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411  LICENSE
 a559eaee4d5e653b02a21f9b5934420e5fc84745d284eea6f6590a0032849704  METHODS.md
 da9ee0223c65fbfd630a6e3b59f8d8778b6f63d7d76b9be7b0852ed1c2c2884a  PLAN-NEXT-WINDOWS.md
-dc6c8aa18c4687a51c91901b878eaf4c287191881d6f967cf5e619a2b8ab9e41  README.md
+9e2e1d4aa9bf53bcbbcb419487e52e9992799cab0ece68228945613cccce98e8  README.md
 77095dbe174d6f48df30a5c4b5b9f0a71972fac09a2693a1511dd41c4d52c645  cards/README.md
 1d801339b4d5b2a29cdaada2af81f10ff90773b2656db67c041e5ffc62ef1bf3  cards/both/a1-staircase.html
 310fa95882960c5c73a127fae271c23c643f6a4c2db89e9b8d57affb99eef59e  cards/both/a1-staircase.png
@@ -2884,6 +2884,16 @@ ca194e62cb6da8c2418ab292b280617b79e32e91deb743232b0b768203581565  figures/PN2-no
 bebdb325e19befd2bfea675617d3df3a23b3be50bfdd21d94617eecca2276eb2  figures/PN2-note-on-a-refunded-gift-and-a-voided-gift/record/pac_report_2055736_lines.tsv
 16a120fe3a05e5ef63f70534aa40e95315e642677ec193ef7b70e631b8341689  figures/PN2-note-on-a-refunded-gift-and-a-voided-gift/record/take_backs_for_other_members.tsv
 0cf47fb013b7711bec39d7d4de70200ff087a0781fedc37e6de432df3ba6ce38  figures/PN2-note-on-a-refunded-gift-and-a-voided-gift/record/where_the_two_gifts_are_printed.tsv
+114a09ce72cbb4948c795dc6a4606de6711e6dcee297dd4196e4c7ebef042ae4  figures/PN3-note-on-the-members-table-corrected-on-dec-18/MANIFEST.sha256
+47fb6fa96ae81c9a6f1d477c65f6d5b766f6c7e9eb82932a48ced6561b8ad487  figures/PN3-note-on-the-members-table-corrected-on-dec-18/NOTE.md
+12a2e79c3b475a736f676ff12c5ea75813f1f3a70947c46076f0859609530915  figures/PN3-note-on-the-members-table-corrected-on-dec-18/build_corrected.py
+dbcf6285a36fc94e725718b94ecacea72003e00b25811633e56838eac7815978  figures/PN3-note-on-the-members-table-corrected-on-dec-18/corrections.tsv
+51c04345f18d64855807933a39adf72dc45670139dd8ee45ab23f8b71a721ff8  figures/PN3-note-on-the-members-table-corrected-on-dec-18/employee_gifts.tsv
+e3adf8369368387949ebbde84771812a154e9633b7e5570197cdc1cbd19f7018  figures/PN3-note-on-the-members-table-corrected-on-dec-18/inputs/late_lines_held_as_notices.tsv
+e14af9f8a2a97cc95dd44bc25e0196edd17b78057021aa71285e5e3cfd12962c  figures/PN3-note-on-the-members-table-corrected-on-dec-18/inputs/late_member_lines.tsv
+9e1020d6533a4836ac439c76f4e34338f46e69c5b802ef9372798c936c35ecff  figures/PN3-note-on-the-members-table-corrected-on-dec-18/inputs/person_keys.tsv
+723fbe384b970b2e911a6908de4a700c8ee459c84140602742a4673181febaf7  figures/PN3-note-on-the-members-table-corrected-on-dec-18/inputs/refunds.tsv
+e435e748c6d1269f66acad3927ffaea13b654afa605a9852e83455a18451ff00  figures/PN3-note-on-the-members-table-corrected-on-dec-18/member_totals.tsv
 9e91480872f862bc19fd3fd63f0abfe3b1cd0091cd84a37744f84e98fb9ddb8d  figures/SAFE-AI-Act-draft-authors-card/CHECKS.md
 35bd57fa2d76adb776c936318c0a2e33e42b9b58461646c7165291ad140bdd99  figures/SAFE-AI-Act-draft-authors-card/LIMITS.md
 8163ad3123273b13739dc89800771e61919e2e98ff2fb9799899c79afeffebc3  figures/SAFE-AI-Act-draft-authors-card/MANIFEST.sha256
