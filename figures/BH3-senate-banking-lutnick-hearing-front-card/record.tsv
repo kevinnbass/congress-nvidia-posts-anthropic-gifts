@@ -1,0 +1,180 @@
+id	value	what	how	read_from_sha256
+H.date	2026-12-17	the hearing's day	record/who_spoke.tsv belongs to the committee's webcast of this day	a863191274aa7cdbb5ef7618e281764d65f3ff0538ec26d755a1b21c4f7678bc
+H.witness	Howard Lutnick	the one witness, the Secretary of Commerce	the committee's hearing page (the Dec. 17 set's record)	a863191274aa7cdbb5ef7618e281764d65f3ff0538ec26d755a1b21c4f7678bc
+M1.name	Tim Scott	member 1 of the card, in the order of record/who_spoke.tsv	record/who_spoke.tsv, column senator	a863191274aa7cdbb5ef7618e281764d65f3ff0538ec26d755a1b21c4f7678bc
+M1.spoke	1	member 1: 1 when the member spoke	record/who_spoke.tsv, column spoke	a863191274aa7cdbb5ef7618e281764d65f3ff0538ec26d755a1b21c4f7678bc
+M1.emp_cents	7500000	member 1: gifts from people who list Anthropic as their employer	record/hearing_ties.tsv, employees_usd	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M1.pac_cents	0	member 1: gifts from AnthroPAC	record/hearing_ties.tsv, anthropac_usd	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M1.lob_cents	0	member 1: gifts from lobbyists named on filings for Anthropic	record/hearing_ties.tsv, lobbyist_usd	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M1.any	1	member 1: 1 when a gift stands on any of the three lines	from the three rows above	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M2.name	Elizabeth Warren	member 2 of the card, in the order of record/who_spoke.tsv	record/who_spoke.tsv, column senator	a863191274aa7cdbb5ef7618e281764d65f3ff0538ec26d755a1b21c4f7678bc
+M2.spoke	1	member 2: 1 when the member spoke	record/who_spoke.tsv, column spoke	a863191274aa7cdbb5ef7618e281764d65f3ff0538ec26d755a1b21c4f7678bc
+M2.emp_cents	0	member 2: gifts from people who list Anthropic as their employer	record/hearing_ties.tsv, employees_usd	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M2.pac_cents	0	member 2: gifts from AnthroPAC	record/hearing_ties.tsv, anthropac_usd	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M2.lob_cents	0	member 2: gifts from lobbyists named on filings for Anthropic	record/hearing_ties.tsv, lobbyist_usd	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M2.any	0	member 2: 1 when a gift stands on any of the three lines	from the three rows above	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M3.name	Mike Crapo	member 3 of the card, in the order of record/who_spoke.tsv	record/who_spoke.tsv, column senator	a863191274aa7cdbb5ef7618e281764d65f3ff0538ec26d755a1b21c4f7678bc
+M3.spoke	1	member 3: 1 when the member spoke	record/who_spoke.tsv, column spoke	a863191274aa7cdbb5ef7618e281764d65f3ff0538ec26d755a1b21c4f7678bc
+M3.emp_cents	0	member 3: gifts from people who list Anthropic as their employer	record/hearing_ties.tsv, employees_usd	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M3.pac_cents	0	member 3: gifts from AnthroPAC	record/hearing_ties.tsv, anthropac_usd	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M3.lob_cents	0	member 3: gifts from lobbyists named on filings for Anthropic	record/hearing_ties.tsv, lobbyist_usd	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M3.any	0	member 3: 1 when a gift stands on any of the three lines	from the three rows above	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M4.name	Jack Reed	member 4 of the card, in the order of record/who_spoke.tsv	record/who_spoke.tsv, column senator	a863191274aa7cdbb5ef7618e281764d65f3ff0538ec26d755a1b21c4f7678bc
+M4.spoke	1	member 4: 1 when the member spoke	record/who_spoke.tsv, column spoke	a863191274aa7cdbb5ef7618e281764d65f3ff0538ec26d755a1b21c4f7678bc
+M4.emp_cents	5850000	member 4: gifts from people who list Anthropic as their employer	record/hearing_ties.tsv, employees_usd	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M4.pac_cents	350000	member 4: gifts from AnthroPAC	record/hearing_ties.tsv, anthropac_usd	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M4.lob_cents	0	member 4: gifts from lobbyists named on filings for Anthropic	record/hearing_ties.tsv, lobbyist_usd	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M4.any	1	member 4: 1 when a gift stands on any of the three lines	from the three rows above	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M5.name	Mike Rounds	member 5 of the card, in the order of record/who_spoke.tsv	record/who_spoke.tsv, column senator	a863191274aa7cdbb5ef7618e281764d65f3ff0538ec26d755a1b21c4f7678bc
+M5.spoke	1	member 5: 1 when the member spoke	record/who_spoke.tsv, column spoke	a863191274aa7cdbb5ef7618e281764d65f3ff0538ec26d755a1b21c4f7678bc
+M5.emp_cents	16160000	member 5: gifts from people who list Anthropic as their employer	record/hearing_ties.tsv, employees_usd	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M5.pac_cents	150000	member 5: gifts from AnthroPAC	record/hearing_ties.tsv, anthropac_usd	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M5.lob_cents	450000	member 5: gifts from lobbyists named on filings for Anthropic	record/hearing_ties.tsv, lobbyist_usd	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M5.any	1	member 5: 1 when a gift stands on any of the three lines	from the three rows above	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M6.name	Mark R. Warner	member 6 of the card, in the order of record/who_spoke.tsv	record/who_spoke.tsv, column senator	a863191274aa7cdbb5ef7618e281764d65f3ff0538ec26d755a1b21c4f7678bc
+M6.spoke	1	member 6: 1 when the member spoke	record/who_spoke.tsv, column spoke	a863191274aa7cdbb5ef7618e281764d65f3ff0538ec26d755a1b21c4f7678bc
+M6.emp_cents	13300000	member 6: gifts from people who list Anthropic as their employer	record/hearing_ties.tsv, employees_usd	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M6.pac_cents	250000	member 6: gifts from AnthroPAC	record/hearing_ties.tsv, anthropac_usd	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M6.lob_cents	200000	member 6: gifts from lobbyists named on filings for Anthropic	record/hearing_ties.tsv, lobbyist_usd	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M6.any	1	member 6: 1 when a gift stands on any of the three lines	from the three rows above	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M7.name	Thom Tillis	member 7 of the card, in the order of record/who_spoke.tsv	record/who_spoke.tsv, column senator	a863191274aa7cdbb5ef7618e281764d65f3ff0538ec26d755a1b21c4f7678bc
+M7.spoke	1	member 7: 1 when the member spoke	record/who_spoke.tsv, column spoke	a863191274aa7cdbb5ef7618e281764d65f3ff0538ec26d755a1b21c4f7678bc
+M7.emp_cents	0	member 7: gifts from people who list Anthropic as their employer	record/hearing_ties.tsv, employees_usd	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M7.pac_cents	0	member 7: gifts from AnthroPAC	record/hearing_ties.tsv, anthropac_usd	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M7.lob_cents	0	member 7: gifts from lobbyists named on filings for Anthropic	record/hearing_ties.tsv, lobbyist_usd	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M7.any	0	member 7: 1 when a gift stands on any of the three lines	from the three rows above	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M8.name	Chris Van Hollen	member 8 of the card, in the order of record/who_spoke.tsv	record/who_spoke.tsv, column senator	a863191274aa7cdbb5ef7618e281764d65f3ff0538ec26d755a1b21c4f7678bc
+M8.spoke	1	member 8: 1 when the member spoke	record/who_spoke.tsv, column spoke	a863191274aa7cdbb5ef7618e281764d65f3ff0538ec26d755a1b21c4f7678bc
+M8.emp_cents	8400000	member 8: gifts from people who list Anthropic as their employer	record/hearing_ties.tsv, employees_usd	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M8.pac_cents	0	member 8: gifts from AnthroPAC	record/hearing_ties.tsv, anthropac_usd	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M8.lob_cents	0	member 8: gifts from lobbyists named on filings for Anthropic	record/hearing_ties.tsv, lobbyist_usd	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M8.any	1	member 8: 1 when a gift stands on any of the three lines	from the three rows above	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M9.name	John Kennedy	member 9 of the card, in the order of record/who_spoke.tsv	record/who_spoke.tsv, column senator	a863191274aa7cdbb5ef7618e281764d65f3ff0538ec26d755a1b21c4f7678bc
+M9.spoke	1	member 9: 1 when the member spoke	record/who_spoke.tsv, column spoke	a863191274aa7cdbb5ef7618e281764d65f3ff0538ec26d755a1b21c4f7678bc
+M9.emp_cents	0	member 9: gifts from people who list Anthropic as their employer	record/hearing_ties.tsv, employees_usd	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M9.pac_cents	0	member 9: gifts from AnthroPAC	record/hearing_ties.tsv, anthropac_usd	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M9.lob_cents	0	member 9: gifts from lobbyists named on filings for Anthropic	record/hearing_ties.tsv, lobbyist_usd	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M9.any	0	member 9: 1 when a gift stands on any of the three lines	from the three rows above	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M10.name	Catherine Cortez Masto	member 10 of the card, in the order of record/who_spoke.tsv	record/who_spoke.tsv, column senator	a863191274aa7cdbb5ef7618e281764d65f3ff0538ec26d755a1b21c4f7678bc
+M10.spoke	1	member 10: 1 when the member spoke	record/who_spoke.tsv, column spoke	a863191274aa7cdbb5ef7618e281764d65f3ff0538ec26d755a1b21c4f7678bc
+M10.emp_cents	1000000	member 10: gifts from people who list Anthropic as their employer	record/hearing_ties.tsv, employees_usd	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M10.pac_cents	0	member 10: gifts from AnthroPAC	record/hearing_ties.tsv, anthropac_usd	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M10.lob_cents	250000	member 10: gifts from lobbyists named on filings for Anthropic	record/hearing_ties.tsv, lobbyist_usd	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M10.any	1	member 10: 1 when a gift stands on any of the three lines	from the three rows above	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M11.name	Bill Hagerty	member 11 of the card, in the order of record/who_spoke.tsv	record/who_spoke.tsv, column senator	a863191274aa7cdbb5ef7618e281764d65f3ff0538ec26d755a1b21c4f7678bc
+M11.spoke	1	member 11: 1 when the member spoke	record/who_spoke.tsv, column spoke	a863191274aa7cdbb5ef7618e281764d65f3ff0538ec26d755a1b21c4f7678bc
+M11.emp_cents	700000	member 11: gifts from people who list Anthropic as their employer	record/hearing_ties.tsv, employees_usd	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M11.pac_cents	200000	member 11: gifts from AnthroPAC	record/hearing_ties.tsv, anthropac_usd	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M11.lob_cents	1200000	member 11: gifts from lobbyists named on filings for Anthropic	record/hearing_ties.tsv, lobbyist_usd	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M11.any	1	member 11: 1 when a gift stands on any of the three lines	from the three rows above	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M12.name	Tina Smith	member 12 of the card, in the order of record/who_spoke.tsv	record/who_spoke.tsv, column senator	a863191274aa7cdbb5ef7618e281764d65f3ff0538ec26d755a1b21c4f7678bc
+M12.spoke	1	member 12: 1 when the member spoke	record/who_spoke.tsv, column spoke	a863191274aa7cdbb5ef7618e281764d65f3ff0538ec26d755a1b21c4f7678bc
+M12.emp_cents	0	member 12: gifts from people who list Anthropic as their employer	record/hearing_ties.tsv, employees_usd	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M12.pac_cents	0	member 12: gifts from AnthroPAC	record/hearing_ties.tsv, anthropac_usd	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M12.lob_cents	100000	member 12: gifts from lobbyists named on filings for Anthropic	record/hearing_ties.tsv, lobbyist_usd	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M12.any	1	member 12: 1 when a gift stands on any of the three lines	from the three rows above	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M13.name	Cynthia M. Lummis	member 13 of the card, in the order of record/who_spoke.tsv	record/who_spoke.tsv, column senator	a863191274aa7cdbb5ef7618e281764d65f3ff0538ec26d755a1b21c4f7678bc
+M13.spoke	1	member 13: 1 when the member spoke	record/who_spoke.tsv, column spoke	a863191274aa7cdbb5ef7618e281764d65f3ff0538ec26d755a1b21c4f7678bc
+M13.emp_cents	0	member 13: gifts from people who list Anthropic as their employer	record/hearing_ties.tsv, employees_usd	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M13.pac_cents	0	member 13: gifts from AnthroPAC	record/hearing_ties.tsv, anthropac_usd	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M13.lob_cents	200000	member 13: gifts from lobbyists named on filings for Anthropic	record/hearing_ties.tsv, lobbyist_usd	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M13.any	1	member 13: 1 when a gift stands on any of the three lines	from the three rows above	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M14.name	Raphael G. Warnock	member 14 of the card, in the order of record/who_spoke.tsv	record/who_spoke.tsv, column senator	a863191274aa7cdbb5ef7618e281764d65f3ff0538ec26d755a1b21c4f7678bc
+M14.spoke	1	member 14: 1 when the member spoke	record/who_spoke.tsv, column spoke	a863191274aa7cdbb5ef7618e281764d65f3ff0538ec26d755a1b21c4f7678bc
+M14.emp_cents	4000000	member 14: gifts from people who list Anthropic as their employer	record/hearing_ties.tsv, employees_usd	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M14.pac_cents	250000	member 14: gifts from AnthroPAC	record/hearing_ties.tsv, anthropac_usd	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M14.lob_cents	0	member 14: gifts from lobbyists named on filings for Anthropic	record/hearing_ties.tsv, lobbyist_usd	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M14.any	1	member 14: 1 when a gift stands on any of the three lines	from the three rows above	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M15.name	Katie Boyd Britt	member 15 of the card, in the order of record/who_spoke.tsv	record/who_spoke.tsv, column senator	a863191274aa7cdbb5ef7618e281764d65f3ff0538ec26d755a1b21c4f7678bc
+M15.spoke	1	member 15: 1 when the member spoke	record/who_spoke.tsv, column spoke	a863191274aa7cdbb5ef7618e281764d65f3ff0538ec26d755a1b21c4f7678bc
+M15.emp_cents	6950000	member 15: gifts from people who list Anthropic as their employer	record/hearing_ties.tsv, employees_usd	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M15.pac_cents	350000	member 15: gifts from AnthroPAC	record/hearing_ties.tsv, anthropac_usd	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M15.lob_cents	1130000	member 15: gifts from lobbyists named on filings for Anthropic	record/hearing_ties.tsv, lobbyist_usd	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M15.any	1	member 15: 1 when a gift stands on any of the three lines	from the three rows above	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M16.name	Andy Kim	member 16 of the card, in the order of record/who_spoke.tsv	record/who_spoke.tsv, column senator	a863191274aa7cdbb5ef7618e281764d65f3ff0538ec26d755a1b21c4f7678bc
+M16.spoke	1	member 16: 1 when the member spoke	record/who_spoke.tsv, column spoke	a863191274aa7cdbb5ef7618e281764d65f3ff0538ec26d755a1b21c4f7678bc
+M16.emp_cents	50000	member 16: gifts from people who list Anthropic as their employer	record/hearing_ties.tsv, employees_usd	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M16.pac_cents	0	member 16: gifts from AnthroPAC	record/hearing_ties.tsv, anthropac_usd	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M16.lob_cents	800000	member 16: gifts from lobbyists named on filings for Anthropic	record/hearing_ties.tsv, lobbyist_usd	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M16.any	1	member 16: 1 when a gift stands on any of the three lines	from the three rows above	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M17.name	Pete Ricketts	member 17 of the card, in the order of record/who_spoke.tsv	record/who_spoke.tsv, column senator	a863191274aa7cdbb5ef7618e281764d65f3ff0538ec26d755a1b21c4f7678bc
+M17.spoke	1	member 17: 1 when the member spoke	record/who_spoke.tsv, column spoke	a863191274aa7cdbb5ef7618e281764d65f3ff0538ec26d755a1b21c4f7678bc
+M17.emp_cents	23450000	member 17: gifts from people who list Anthropic as their employer	record/hearing_ties.tsv, employees_usd	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M17.pac_cents	200000	member 17: gifts from AnthroPAC	record/hearing_ties.tsv, anthropac_usd	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M17.lob_cents	100000	member 17: gifts from lobbyists named on filings for Anthropic	record/hearing_ties.tsv, lobbyist_usd	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M17.any	1	member 17: 1 when a gift stands on any of the three lines	from the three rows above	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M18.name	Ruben Gallego	member 18 of the card, in the order of record/who_spoke.tsv	record/who_spoke.tsv, column senator	a863191274aa7cdbb5ef7618e281764d65f3ff0538ec26d755a1b21c4f7678bc
+M18.spoke	1	member 18: 1 when the member spoke	record/who_spoke.tsv, column spoke	a863191274aa7cdbb5ef7618e281764d65f3ff0538ec26d755a1b21c4f7678bc
+M18.emp_cents	32000	member 18: gifts from people who list Anthropic as their employer	record/hearing_ties.tsv, employees_usd	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M18.pac_cents	0	member 18: gifts from AnthroPAC	record/hearing_ties.tsv, anthropac_usd	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M18.lob_cents	200000	member 18: gifts from lobbyists named on filings for Anthropic	record/hearing_ties.tsv, lobbyist_usd	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M18.any	1	member 18: 1 when a gift stands on any of the three lines	from the three rows above	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M19.name	Jim Banks	member 19 of the card, in the order of record/who_spoke.tsv	record/who_spoke.tsv, column senator	a863191274aa7cdbb5ef7618e281764d65f3ff0538ec26d755a1b21c4f7678bc
+M19.spoke	1	member 19: 1 when the member spoke	record/who_spoke.tsv, column spoke	a863191274aa7cdbb5ef7618e281764d65f3ff0538ec26d755a1b21c4f7678bc
+M19.emp_cents	6700000	member 19: gifts from people who list Anthropic as their employer	record/hearing_ties.tsv, employees_usd	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M19.pac_cents	250000	member 19: gifts from AnthroPAC	record/hearing_ties.tsv, anthropac_usd	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M19.lob_cents	750000	member 19: gifts from lobbyists named on filings for Anthropic	record/hearing_ties.tsv, lobbyist_usd	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M19.any	1	member 19: 1 when a gift stands on any of the three lines	from the three rows above	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M20.name	Lisa Blunt Rochester	member 20 of the card, in the order of record/who_spoke.tsv	record/who_spoke.tsv, column senator	a863191274aa7cdbb5ef7618e281764d65f3ff0538ec26d755a1b21c4f7678bc
+M20.spoke	1	member 20: 1 when the member spoke	record/who_spoke.tsv, column spoke	a863191274aa7cdbb5ef7618e281764d65f3ff0538ec26d755a1b21c4f7678bc
+M20.emp_cents	500000	member 20: gifts from people who list Anthropic as their employer	record/hearing_ties.tsv, employees_usd	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M20.pac_cents	0	member 20: gifts from AnthroPAC	record/hearing_ties.tsv, anthropac_usd	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M20.lob_cents	500000	member 20: gifts from lobbyists named on filings for Anthropic	record/hearing_ties.tsv, lobbyist_usd	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M20.any	1	member 20: 1 when a gift stands on any of the three lines	from the three rows above	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M21.name	Kevin Cramer	member 21 of the card, in the order of record/who_spoke.tsv	record/who_spoke.tsv, column senator	a863191274aa7cdbb5ef7618e281764d65f3ff0538ec26d755a1b21c4f7678bc
+M21.spoke	1	member 21: 1 when the member spoke	record/who_spoke.tsv, column spoke	a863191274aa7cdbb5ef7618e281764d65f3ff0538ec26d755a1b21c4f7678bc
+M21.emp_cents	5700000	member 21: gifts from people who list Anthropic as their employer	record/hearing_ties.tsv, employees_usd	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M21.pac_cents	100000	member 21: gifts from AnthroPAC	record/hearing_ties.tsv, anthropac_usd	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M21.lob_cents	100000	member 21: gifts from lobbyists named on filings for Anthropic	record/hearing_ties.tsv, lobbyist_usd	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M21.any	1	member 21: 1 when a gift stands on any of the three lines	from the three rows above	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M22.name	Angela D. Alsobrooks	member 22 of the card, in the order of record/who_spoke.tsv	record/who_spoke.tsv, column senator	a863191274aa7cdbb5ef7618e281764d65f3ff0538ec26d755a1b21c4f7678bc
+M22.spoke	1	member 22: 1 when the member spoke	record/who_spoke.tsv, column spoke	a863191274aa7cdbb5ef7618e281764d65f3ff0538ec26d755a1b21c4f7678bc
+M22.emp_cents	2000	member 22: gifts from people who list Anthropic as their employer	record/hearing_ties.tsv, employees_usd	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M22.pac_cents	0	member 22: gifts from AnthroPAC	record/hearing_ties.tsv, anthropac_usd	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M22.lob_cents	350000	member 22: gifts from lobbyists named on filings for Anthropic	record/hearing_ties.tsv, lobbyist_usd	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M22.any	1	member 22: 1 when a gift stands on any of the three lines	from the three rows above	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M23.name	Bernie Moreno	member 23 of the card, in the order of record/who_spoke.tsv	record/who_spoke.tsv, column senator	a863191274aa7cdbb5ef7618e281764d65f3ff0538ec26d755a1b21c4f7678bc
+M23.spoke	1	member 23: 1 when the member spoke	record/who_spoke.tsv, column spoke	a863191274aa7cdbb5ef7618e281764d65f3ff0538ec26d755a1b21c4f7678bc
+M23.emp_cents	0	member 23: gifts from people who list Anthropic as their employer	record/hearing_ties.tsv, employees_usd	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M23.pac_cents	350000	member 23: gifts from AnthroPAC	record/hearing_ties.tsv, anthropac_usd	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M23.lob_cents	500000	member 23: gifts from lobbyists named on filings for Anthropic	record/hearing_ties.tsv, lobbyist_usd	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M23.any	1	member 23: 1 when a gift stands on any of the three lines	from the three rows above	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M24.name	David McCormick	member 24 of the card, in the order of record/who_spoke.tsv	record/who_spoke.tsv, column senator	a863191274aa7cdbb5ef7618e281764d65f3ff0538ec26d755a1b21c4f7678bc
+M24.spoke	1	member 24: 1 when the member spoke	record/who_spoke.tsv, column spoke	a863191274aa7cdbb5ef7618e281764d65f3ff0538ec26d755a1b21c4f7678bc
+M24.emp_cents	9100000	member 24: gifts from people who list Anthropic as their employer	record/hearing_ties.tsv, employees_usd	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M24.pac_cents	200000	member 24: gifts from AnthroPAC	record/hearing_ties.tsv, anthropac_usd	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M24.lob_cents	750000	member 24: gifts from lobbyists named on filings for Anthropic	record/hearing_ties.tsv, lobbyist_usd	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+M24.any	1	member 24: 1 when a gift stands on any of the three lines	from the three rows above	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+N.members	24	members of the committee	rows of record/who_spoke.tsv	a863191274aa7cdbb5ef7618e281764d65f3ff0538ec26d755a1b21c4f7678bc
+N.spoke	24	members who spoke	record/who_spoke.tsv, spoke = yes	a863191274aa7cdbb5ef7618e281764d65f3ff0538ec26d755a1b21c4f7678bc
+N.nospeak	0	members who did not speak	record/who_spoke.tsv, spoke != yes	a863191274aa7cdbb5ef7618e281764d65f3ff0538ec26d755a1b21c4f7678bc
+N.any	20	speakers with a gift on any of the three lines	M<k>.any over the speakers	a863191274aa7cdbb5ef7618e281764d65f3ff0538ec26d755a1b21c4f7678bc | 4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+N.none	4	speakers with no gift on any line	M<k>.any = 0 over the speakers	a863191274aa7cdbb5ef7618e281764d65f3ff0538ec26d755a1b21c4f7678bc | 4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+N.none_names	Elizabeth Warren; Mike Crapo; Thom Tillis; John Kennedy	their names, in speaking order	as above	a863191274aa7cdbb5ef7618e281764d65f3ff0538ec26d755a1b21c4f7678bc | 4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+L.emp_cents	109394000	sum on the emp line over the speakers	record/hearing_ties.tsv	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+L.emp_n	17	speakers with a gift on the emp line	record/hearing_ties.tsv	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+L.pac_cents	2650000	sum on the pac line over the speakers	record/hearing_ties.tsv	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+L.pac_n	11	speakers with a gift on the pac line	record/hearing_ties.tsv	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+L.lob_cents	7580000	sum on the lob line over the speakers	record/hearing_ties.tsv	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+L.lob_n	16	speakers with a gift on the lob line	record/hearing_ties.tsv	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+R.rest_n	76	senators not on the committee	record/senators_corrected.tsv, on_senate_banking = no	a04bdc4d10735c5de459406183399044001e4222f270d44df0d6a82f79e3d802
+R.rest_any	58	of them, with a gift on any of the three lines	any_of_the_three = yes	a04bdc4d10735c5de459406183399044001e4222f270d44df0d6a82f79e3d802
+R.rest_emp	45	of them, with a gift from people who list Anthropic as their employer	employees_usd > 0	a04bdc4d10735c5de459406183399044001e4222f270d44df0d6a82f79e3d802
+R.com_any_pct	83.3	share, speakers with any	N.any / N.spoke	a863191274aa7cdbb5ef7618e281764d65f3ff0538ec26d755a1b21c4f7678bc | 4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+R.com_emp_pct	70.8	share, speakers with employees' gifts	L.emp_n / N.spoke	a863191274aa7cdbb5ef7618e281764d65f3ff0538ec26d755a1b21c4f7678bc | 4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+R.rest_any_pct	76.3	share, other senators with any	R.rest_any / R.rest_n	a04bdc4d10735c5de459406183399044001e4222f270d44df0d6a82f79e3d802
+R.rest_emp_pct	59.2	share, other senators with employees' gifts	R.rest_emp / R.rest_n	a04bdc4d10735c5de459406183399044001e4222f270d44df0d6a82f79e3d802
+T.p_any	0.579608	Fisher's exact test, two-sided, any line: speakers beside the other senators	exact fractions (make_card.py)	a863191274aa7cdbb5ef7618e281764d65f3ff0538ec26d755a1b21c4f7678bc | 4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae | a04bdc4d10735c5de459406183399044001e4222f270d44df0d6a82f79e3d802
+T.p_emp	0.344663	the same test on the employees' line	exact fractions (make_card.py)	a863191274aa7cdbb5ef7618e281764d65f3ff0538ec26d755a1b21c4f7678bc | 4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae | a04bdc4d10735c5de459406183399044001e4222f270d44df0d6a82f79e3d802
+K1.kind	campaign committee	kind of committee	record/by_kind_of_committee.tsv	d7e2a882c1050b9f0e2dce5cb9aaa4cba539f16901ea79ffc7e2f9315c0e6295
+K1.cents	27044000	employees' gifts to that kind	record/by_kind_of_committee.tsv, usd	d7e2a882c1050b9f0e2dce5cb9aaa4cba539f16901ea79ffc7e2f9315c0e6295
+K1.n	9	senators with such gifts	record/by_kind_of_committee.tsv, senators	d7e2a882c1050b9f0e2dce5cb9aaa4cba539f16901ea79ffc7e2f9315c0e6295
+K2.kind	joint fundraising committee	kind of committee	record/by_kind_of_committee.tsv	d7e2a882c1050b9f0e2dce5cb9aaa4cba539f16901ea79ffc7e2f9315c0e6295
+K2.cents	69350000	employees' gifts to that kind	record/by_kind_of_committee.tsv, usd	d7e2a882c1050b9f0e2dce5cb9aaa4cba539f16901ea79ffc7e2f9315c0e6295
+K2.n	11	senators with such gifts	record/by_kind_of_committee.tsv, senators	d7e2a882c1050b9f0e2dce5cb9aaa4cba539f16901ea79ffc7e2f9315c0e6295
+K3.kind	leadership PAC	kind of committee	record/by_kind_of_committee.tsv	d7e2a882c1050b9f0e2dce5cb9aaa4cba539f16901ea79ffc7e2f9315c0e6295
+K3.cents	13000000	employees' gifts to that kind	record/by_kind_of_committee.tsv, usd	d7e2a882c1050b9f0e2dce5cb9aaa4cba539f16901ea79ffc7e2f9315c0e6295
+K3.n	8	senators with such gifts	record/by_kind_of_committee.tsv, senators	d7e2a882c1050b9f0e2dce5cb9aaa4cba539f16901ea79ffc7e2f9315c0e6295
+K.total_cents	109394000	sum of the kinds; equals L.emp_cents	record/by_kind_of_committee.tsv	d7e2a882c1050b9f0e2dce5cb9aaa4cba539f16901ea79ffc7e2f9315c0e6295
+N.any23	20	the same value under the name build.py reads	see N.any and L.emp_n	a863191274aa7cdbb5ef7618e281764d65f3ff0538ec26d755a1b21c4f7678bc | 4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae
+L.emp_n23	17	the same value under the name build.py reads	see N.any and L.emp_n	a863191274aa7cdbb5ef7618e281764d65f3ff0538ec26d755a1b21c4f7678bc | 4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae

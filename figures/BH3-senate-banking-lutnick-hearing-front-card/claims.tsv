@@ -1,0 +1,7 @@
+n	where	sentence	rests_on
+1	CARD	20 of the 24 senators who spoke at the Senate Banking hearing of Dec. 17 have a gift on any of three lines.	N.any; N.spoke; H.date
+2	CARD	So do 58 of the other 76.	R.rest_any; R.rest_n
+3	CARD	From people who list Anthropic, PBC as their employer: $1,093,940.00 to 17 of the 24 who spoke.	L.emp_cents; L.emp_n; N.spoke
+4	CARD	From its PAC: $26,500.00 to 11 of the 24.	L.pac_cents; L.pac_n; N.spoke
+5	CARD	From lobbyists named on filings for Anthropic: $75,800.00 to 16 of the 24.	L.lob_cents; L.lob_n; N.spoke
+6	CARD	No gift on any of the three lines: Elizabeth Warren, Mike Crapo, Thom Tillis, John Kennedy.	N.none_names
