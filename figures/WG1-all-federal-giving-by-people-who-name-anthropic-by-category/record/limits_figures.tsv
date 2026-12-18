@@ -1,0 +1,12 @@
+figure	usd	people	from
+other_lines	241488.00	19	wide_final.out, same people, lines naming no employer or another
+whole	17759382.54	300	wide_final.out, WHOLE
+leads	472457.00	11	wide_final.out, leads, never added
+before_2025	32435.00		wide_final.out, dated before 2025 (apart)
+refunds_out	186850.00	43	wide_final.out, refunded money taken out (column people: cases)
+late_in	1265669.61	320	wide_final.out, late lines (column people: lines); dated 2026-10-02 to 2026-11-23
+members_refunds_out	13000.00		wide_final.tsv members, refunded money taken out
+members_late_in	326200.00		wide_final.tsv members, first filed in the late reports
+state	4572888.86	53	wide_125.out, state, named apart
+em13_members	7404930.40	96	em13_averages.tsv, basis main, Anthropic
+members_row	7444762.98	94	categories.tsv members

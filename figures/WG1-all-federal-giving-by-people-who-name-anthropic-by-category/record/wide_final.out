@@ -1,0 +1,21 @@
+GIFTS DATED 2025 ON, lines naming Anthropic, refunds out | record donors | outside the record | late reports | all: lines givers usd
+members | 7112312.98 | 6250.00 | 326200.00 | 1349 94 7444762.98
+members_other_lines | 26143.00 | 0.00 | 0.00 | 6 5 26143.00
+candidates | 1513425.66 | 120791.00 | 707075.00 | 830 131 2341291.66
+party | 872406.00 | 2000.00 | 60484.62 | 76 23 934890.62
+joint_other | 367989.00 | 38500.00 | 72800.00 | 47 28 479289.00
+company_pac | 197727.00 | 217938.61 | 11156.97 | 579 166 426822.58
+other_pacs | 357241.68 | 8850.00 | 22920.02 | 90 32 389011.70
+super_hybrid | 3868900.00 | 1541300.00 | 64850.00 | 45 25 5475050.00
+other | 0.00 | 450.00 | 183.00 | 9 6 633.00
+ALL FEDERAL on the line | 14316145.32 (117) | 1936079.61 (164) | 1265669.61 (64) | 3031 299 17517894.54
+same people, lines naming no employer or another: 62 19 241488.00
+WHOLE: 3093 300 17759382.54
+leads, never added: (40, 11, Decimal('472457.00'))
+dated before 2025 (apart): 26 32435.00
+refunded money taken out: 43 -186850.00 {('record donors', 'candidates'): 28, ('record donors', 'members_other_lines'): 1, ('record donors', 'members'): 4, ('outside the record', 'candidates'): 8, ('record donors', 'joint_other'): 1, ('outside the record', 'joint_other'): 1}
+conduit PAC copies and one refunded gift left out: 88000.00
+late lines whose name has two or more people outside the record in the same state: 1 [(('DUMAS, MAX', 'POUGHKEEPSIE', 'NY'), True)]
+late lines: 320 1265669.61 {'a record donor': 287, 'listed outside the record': 8, 'new': 25} dates 2026-10-02 2026-11-23
+shares of the on-the-line whole: members 42.5%, super and hybrid PACs 31.3%
+control: record side 14590068.32 14590068.32 | outside 1936079.61 1936079.61 | late 1265669.61 1265669.61 | refunds 186850.00 PASS

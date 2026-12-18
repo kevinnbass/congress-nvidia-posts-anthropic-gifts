@@ -1,0 +1,15 @@
+table_read	sha256	rows	copied_as	how
+wide_final_by_donor.tsv	d53911a271c15c1b87ae49a3fd6fc9d8caee656da07be2be4387212530e3ea83	13	owner_rows_by_category_and_basis.tsv	rows of the person, byte for byte
+refunds_taken_out.tsv	e59e8f78c4f4c7e05b36ee6e092c4d8ce84f3e10f7935e8e784d2edadb728a0c	1	owner_rows_refunds_taken_out.tsv	rows of the person, byte for byte
+donors_full.tsv	96bf43220b99782202d789a3761afb4b38c04bd01fc94590318dab73e9886d5c	1	owner_row_donor_totals.tsv	row of the person, columns person_key, name, counted_usd, state_usd, identity_confidence (its other columns are earlier sums of the study, not the final table)
+CATEGORY_MAP.tsv	88bc3e860a6af6df1b4a674953848ef7b6a35c93df4fe48c5d987849bc62a263	9	category_map.tsv	whole file, byte for byte
+RULING.md	353449741300f316f61de064049648ba46c30f9a4fb3cefe81ca3fca8a0a3c30	1	dates.tsv	the dates words (the phrase "in filings received to ..." of its newest section that gives one)
+wide_all_lines_outside.tsv	4e9e250f4ed839f36048f0bc8f76faa68d4269c1d1bfc2417c5bc3f18d13753d	0	(none: no row of this person)	read for rows of the person
+person_alias.tsv	9e1020d6533a4836ac439c76f4e34338f46e69c5b802ef9372798c936c35ecff	0	(none: no row of this person)	read for rows of the person
+outside_alias.tsv	6a0763bcace2aaf79313ff97871879636eb0038d08fa6ad3c915bade8e0ab701	0	(none: no row of this person)	read for rows of the person
+late_destinations_read.tsv	3785f9db9f1bef09e487c82a85f70f728b2101500ef2df8465ba6b9cc17e0206	0	(none: no row of this person)	read for rows of the person
+donor_gifts.tsv	ef14c16c1855cfda50853ff97f12f52751f6c9f36bc3479056ff66fc97c620c6	68	lines_counted_to_members_and_candidates.tsv	rows of the person; columns filing_path left out
+donor_other_federal.tsv	e5f5c273de3b7cc8fb1138db874a13a382c2a6dd381fde70ffa2af01fb50d80a	38	lines_other_federal.tsv	rows of the person; columns network_link left out
+late_lines_kept.tsv	d941e807ef1625bfd3a9857319732c409109aa502acca77fbfc3b4bfa106af04	1	lines_late_first_filed_after_the_earlier_files.tsv	rows of the person; no column left out
+conduit_pac_lines.tsv	425594747514c2587f1d28d8fb9838090cfa3a9d1a6d1580cb80b2f3ec98a344	1	owner_rows_conduit_lines.tsv	rows of the person, byte for byte
+member_lines_not_counted.csv	9c23c0f03fd321a1a3a7f7fab3ca65d25352d274a3061f6d213e90a1f00ebea4	4	lines_member_committees_not_counted.csv	rows of the person whose transaction is one of the counted lines at members' committees naming no employer or another, byte for byte

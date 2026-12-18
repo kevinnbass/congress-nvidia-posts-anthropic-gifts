@@ -1,0 +1,16 @@
+category | 2025 on: lines donors usd | all dates on file: lines donors usd
+members | 1294 92 7125312.98 | 1317 98 7147847.98
+members_other_lines | 34 13 165643.00 | 36 15 172243.00
+candidates | 554 75 1664975.66 | 555 75 1668275.66
+party | 66 20 872406.00 | 66 20 872406.00
+joint_other | 36 23 437789.00 | 36 23 437789.00
+company_pac | 140 54 197727.00 | 140 54 197727.00
+other_pacs | 79 26 367241.68 | 79 26 367241.68
+super_hybrid | 54 18 3970400.00 | 54 18 3970400.00
+other | 1 1 -512.00 | 1 1 -512.00
+ALL FEDERAL (leads apart) | 2258 121 14800983.32 | 2284 124 14833418.32
+lead only, never added: 41 12 475757.00
+control counted: 7512226.98 7512226.98 other federal: 7321191.34 7321191.34 PASS
+state (donors_full.state_usd), named apart: 4572888.86 53 donors
+dates: counted 2022-10-30 2026-10-29 | other federal 2023-03-01 2026-10-14
+donors with any added line: 124

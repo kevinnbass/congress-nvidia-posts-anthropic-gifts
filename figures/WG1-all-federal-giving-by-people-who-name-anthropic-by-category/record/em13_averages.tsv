@@ -1,0 +1,29 @@
+basis	company	net_dollars	donors	average	median	lines_used
+main	Anthropic	7404930.40	96	77134.69	14750.00	corrected
+main	Google	2083180.15	2520	826.66	100.00	corrected
+main	Microsoft	1446461.11	1875	771.45	62.50	corrected
+main	Amazon	856031.01	4131	207.22	25.00	corrected
+main	Apple	744345.74	1870	398.05	50.00	first count
+main	Meta	636233.34	1086	585.85	66.68	first count
+main	OpenAI	331850.63	74	4484.47	250.00	first count
+main	Nvidia	289483.13	352	822.40	100.00	first count
+main	Broadcom	236491.54	327	723.22	100.00	first count
+main	Intel	196101.30	667	294.00	50.00	first count
+main	Qualcomm	190305.30	215	885.14	80.00	first count
+main	AMD	114223.43	194	588.78	50.00	first count
+main	Micron	26272.21	92	285.57	50.00	first count
+main	pooled 12 (all but Anthropic)	7150978.89	13403	533.54	50.00	corrected 3, first count 9
+second	Anthropic	7404930.40	96	77134.69	14750.00	corrected
+second	Google	2083180.15	2520	826.66	100.00	corrected
+second	Microsoft	1446461.11	1875	771.45	62.50	corrected
+second	Amazon	856031.01	4131	207.22	25.00	corrected
+second	Apple	735569.41	1870	393.35	50.00	corrected
+second	Meta	619658.34	1086	570.59	66.68	corrected
+second	OpenAI	331850.63	74	4484.47	250.00	first count
+second	Nvidia	287256.13	352	816.07	100.00	corrected
+second	Broadcom	233966.54	326	717.69	100.00	corrected
+second	Intel	195751.30	667	293.48	50.00	corrected
+second	Qualcomm	190305.30	215	885.14	80.00	first count
+second	AMD	114171.38	194	588.51	50.00	corrected
+second	Micron	26272.21	92	285.57	50.00	first count
+second	pooled 12 (all but Anthropic)	7120473.51	13402	531.30	50.00	corrected 9, first count 3

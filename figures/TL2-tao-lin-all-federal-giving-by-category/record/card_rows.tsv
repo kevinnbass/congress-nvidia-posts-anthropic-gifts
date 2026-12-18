@@ -1,0 +1,9 @@
+order	category	name_on_card	usd	usd_names_anthropic	usd_matched_by_name_and_zip	lines	recipients	recipient_unit	usd_in_earlier_card	usd_scott_wiener	first_date	last_date
+1	members	Members of Congress	279074.12	279074.12	0.00	66	39	members	279074.12	0.00	2025-07-26	2026-10-15
+2	members_other_lines	Members of Congress, lines that name another employer or none	13000.00	0.00	13000.00	4	3	committees	0.00	0.00	2025-03-24	2026-07-07
+3	party	Party committees	69300.00	69300.00	0.00	6	4	committees	0.00	0.00	2026-02-08	2026-11-02
+4	candidates	Candidates not in Congress	61000.00	61000.00	0.00	18	14	candidates	7000.00	7000.00	2025-10-20	2026-10-13
+5	joint_other	Joint fundraising committees not tied to one member	12000.00	12000.00	0.00	2	1	committees	0.00	0.00	2026-09-30	2026-09-30
+6	other_pacs	Other PACs	10000.00	5000.00	5000.00	3	2	committees	0.00	0.00	2025-03-18	2026-05-03
+7	super_hybrid	Super PACs and hybrid PACs	8500.00	8500.00	0.00	2	2	committees	0.00	0.00	2026-03-23	2026-08-16
+8	company_pac	AnthroPAC	5000.00	5000.00	0.00	1	1	committees	0.00	0.00	2026-05-31	2026-05-31

@@ -1,0 +1,125 @@
+"""WG1: the study owner's table recounted from the lines in record/ (rule A35: the entry carries the table and its lines).
+For each category, gifts dated Jan. 1, 2025 or later, lines that name Anthropic as employer, refunded money out: lines, people (a person whose
+net in the category is above zero), dollars; the same three for the conduit row (two categories together); and every line of the
+super PAC row. The selection is the owner's: record lines (donor_gifts.tsv, donor_other_federal.tsv, keys joined by
+person_alias.tsv), lines of people outside the record (wide_all_lines_outside.tsv, kept; a person filed under two names joined by
+outside_alias.tsv), lines first filed in the late reports (late_lines_kept.tsv; a destination read at the filing set by
+late_destinations_read.tsv), the refunded money (refunds_taken_out.tsv, the rows taken out), and the earmarked lines at a conduit PAC
+(conduit_pac_lines.tsv: out, or moved to the lines of members' committees not in the Members row).
+Usage: imported by build/check.py; python3 -I -B build/recount.py prints the recount."""
+import csv, re, collections
+from decimal import Decimal as D
+from pathlib import Path
+
+E = Path(__file__).resolve().parent.parent
+STRICT = re.compile(r'\b(ANTHROPIC|ANTROPIC|ANTRHOPIC)', re.I)
+CATMAP = {'candidate who does not serve (non-member)': 'candidates', 'party committee': 'party',
+          'joint fundraising committee not in the member sets': 'joint_other', 'PAC (leadership PAC)': 'other_pacs',
+          'super PAC': 'super_hybrid', 'hybrid PAC': 'super_hybrid', 'other (not in the committee master)': 'other',
+          'member or candidate-set committee (line not counted)': 'members_other_lines'}
+REFUND = 'refunded money the tables still held, taken out'
+CONDUIT_PACS = ('C00679191', 'C00767749')   # as the owner's script names them
+REFUND_OFF = 'refunded money on a line naming no employer or another, taken out'
+def tsv(p): return list(csv.DictReader(open(p, encoding='utf-8', newline=''), delimiter='\t'))
+
+
+def of_key(r):
+    c = r['category']
+    if c == 'PAC': return 'company_pac' if r['recipient_name'].upper().startswith('ANTHROPIC PBC POLITICAL ACTION') else 'other_pacs'
+    return CATMAP[c]
+
+
+def lines(rec=None):
+    """Every line on the basis of the card: (part, category, giver id, usd, is_refund, line detail)."""
+    rec = Path(rec or E / 'record')
+    alias = {r['key_in_the_record']: r['counted_under'] for r in tsv(rec / 'person_alias.tsv')}
+    oal = {}   # people outside the record filed under two names (name|city|state as filed -> the one they count under)
+    if (rec / 'outside_alias.tsv').exists():
+        oal = {tuple(r['giver_as_filed'].split('|')): tuple(r['counted_under'].split('|')) for r in tsv(rec / 'outside_alias.tsv')}
+    def og(t): t = tuple(x.upper().strip() for x in t); return ('o',) + oal.get(t, t)
+    dest = {}  # late lines whose destination the filing states: (filing, line) -> category
+    if (rec / 'late_destinations_read.tsv').exists():
+        dest = {(r['filing'], r['line']): r['category'] for r in tsv(rec / 'late_destinations_read.tsv')}
+    L = []
+    for r in tsv(rec / 'donor_gifts.tsv'):
+        if r['date'] >= '2025-01-01':
+            L.append(('record', 'candidates' if r['is_candidate'] == 'yes' else 'members', alias.get(r['person_key'], r['person_key']), D(r['usd']), False,
+                      (r['name_as_filed'], r['date'], r['committee_id'], r['committee'], r['employer_as_filed'], r['filing_file'], r['filing_tran'], 'donor_gifts.tsv')))
+    cpl = {}   # earmarked lines at a conduit PAC: a copy or a refunded gift is out; a gift with no line at the named member's committee moves
+    if (rec / 'conduit_pac_lines.tsv').exists():
+        cpl = {(r['person_key'], r['date'], r['transaction']): r['verdict'] for r in tsv(rec / 'conduit_pac_lines.tsv')}
+    for r in tsv(rec / 'donor_other_federal.tsv'):
+        pk = alias.get(r['person_key'], r['person_key'])
+        v = cpl.get((pk, r['date'], r['tran_id'])) if r['recipient_id'] in CONDUIT_PACS else None
+        if v and v.startswith('out'): continue
+        if r['date'] >= '2025-01-01' and r['identity_class'] != 'lead only' and STRICT.search(r['employer_as_filed']):
+            L.append(('record', 'members_other_lines' if v else of_key(r), alias.get(r['person_key'], r['person_key']), D(r['other_usd'] or '0'), False,
+                      (r['name_as_filed'], r['date'], r['recipient_id'], r['recipient_name'], r['employer_as_filed'], r['file_num'], r['sub_id'] or r['tran_id'], 'donor_other_federal.tsv')))
+    for r in tsv(rec / 'wide_all_lines_outside.tsv'):
+        if r['kept_or_why_dropped'] == 'kept' and r['date'] >= '2025-01-01':
+            g = og((r['name'], r['city'], r['state']))
+            L.append(('outside', 'other' if r['cat'] == 'conduit_unresolved' else r['cat'], g, D(r['amount']), False,
+                      (r['name'], r['date'], r['recipient'], r['recipient_name'], r['employer'], r['file_num'], r['ptr'], 'wide_all_lines_outside.tsv')))
+    for r in tsv(rec / 'late_lines_kept.tsv'):
+        if r['date'] >= '2025-01-01':
+            g = alias.get(r['giver'], r['giver']) if r['giver_kind'] == 'a record donor' else og(r['giver'].split('|'))
+            L.append(('late', dest.get((r['filing'], r['line']), r['category']), g, D(r['usd']), False,
+                      (r['name_as_filed'], r['date'], r['recipient_id'], '', r['employer_as_filed'], r['filing'], f"line {r['line']}", 'late_lines_kept.tsv')))
+    for r in tsv(rec / 'refunds_taken_out.tsv'):
+        if r['basis'] == REFUND:   # a refund on a line naming no employer, and a refunded lead, touch no total of this card
+            g = alias.get(r['giver'], r['giver']) if r['part'] == 'record donors' else og(r['giver'].split('|'))
+            L.append(('record' if r['part'] == 'record donors' else 'outside', r['category'], g, -D(r['usd']), True,
+                      ('', '', r['committee_id'], '', '', '', '', 'refunds_taken_out.tsv')))
+    return L
+
+
+def roll(L, cats):
+    ls = [l for l in L if l[1] in cats]
+    net = collections.defaultdict(lambda: D(0))
+    for l in ls: net[l[2]] += l[3]
+    return sum(1 for l in ls if not l[4]), sum(1 for v in net.values() if v > 0), sum((l[3] for l in ls), D(0))
+
+
+def table(rec=None):
+    L = lines(rec)
+    cats = sorted({l[1] for l in L})
+    T = {c: roll(L, {c}) for c in cats}
+    T['conduit'] = roll(L, {'members_other_lines', 'other'})
+    T['total'] = roll(L, set(cats))
+    return T, L
+
+
+def super_lines(L):
+    """The lines of the super PAC row, largest first (a refund would stand as its own negative line; there is none)."""
+    S = [l for l in L if l[1] == 'super_hybrid']
+    return sorted(S, key=lambda l: (-l[3], l[5][1], l[5][0]))
+
+
+def name_pairs(L):
+    """Names that may be one person each: two people of the count (net above zero in some row) with the same last name and the same
+    first word of the first name, as filed (another town, or a longer name). None is proven; each counts as filed. Returns
+    [(person, rows), (person, rows)] for each pair, and the rows in which both members of a pair stand."""
+    net = collections.defaultdict(lambda: D(0))
+    for l in L: net[(l[2], l[1])] += l[3]
+    rows = collections.defaultdict(set)
+    for (g, c), v in net.items():
+        if v > 0: rows[g].add(c)
+    def nk(g):
+        name = g[1] if isinstance(g, tuple) else g.replace(',', ', ')
+        last, _, first = name.partition(',')
+        return (re.sub(r'[^A-Z]', '', last.upper()), (first.strip().split() or [''])[0].upper())
+    grp = collections.defaultdict(list)
+    for g in rows: grp[nk(g)].append(g)
+    out = []
+    for k in sorted(grp):
+        gs = sorted(grp[k], key=str)
+        if len(gs) > 1: out.append(([(g, sorted(rows[g])) for g in gs], sorted(set.intersection(*[rows[g] for g in gs]))))
+    return out
+
+
+if __name__ == '__main__':
+    T, L = table()
+    for k, v in T.items(): print(k, v[0], v[1], f'{v[2]:.2f}')
+    P = name_pairs(L)
+    print(f'names that may be one person each (same last name and first name as filed, another town or a longer name; none proven): {len(P)} pairs; pairs standing twice in one row: {sum(1 for _, both in P if both)}')
+    for ps, both in P: print('  ' + ' / '.join(f"{'|'.join(g[1:]) if isinstance(g, tuple) else g} ({', '.join(r)})" for g, r in ps) + (f'  BOTH IN {both}' if both else ''))
