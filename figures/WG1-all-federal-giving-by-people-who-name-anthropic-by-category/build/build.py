@@ -56,7 +56,7 @@ def compose():
       f'since Jan. 1, 2025. Less than half went to committees linked to members of Congress.', f'categories total usd {total:.2f}, givers {givers} (about {ab}); members {mem:.2f} < half')
     a('big.num', 'text', usd(total), 'categories total usd')
     a('big.label', 'text', f'from about {ab} people', f'categories total givers {givers}')
-    a('big.sub', 'text', 'federal gifts dated Jan. 1, 2025 or later, every category', 'record/wide_final.tsv: the three parts, period 2025 on, basis on the line and refunded money taken out')
+    a('big.sub', 'text', 'federal gifts dated Jan. 1, 2025 or later, every category', 'record/wide_final.tsv: the three parts, period 2025 on, basis on the line, refunded money taken out and a campaign\'s share of a gift to its joint committee held on a second line taken out')
     a('rows.head', 'text', 'BY CATEGORY, LARGEST FIRST · BARS ON ONE SCALE', 'record/categories.tsv order')
     a('rows.right', 'text', 'DOLLARS · SHARE OF THE WHOLE · PEOPLE', 'record/categories.tsv usd, share_pct, givers')
     a('rows.note', 'text', 'A person can stand in several rows.', 'record/categories.tsv givers counted per row')
@@ -277,6 +277,15 @@ def texts(out):
         wr.append(f'{txt}\t{ctx}\t{el}\t{S[el]}')
     (out / 'walkthrough_numbers.tsv').write_text('\n'.join(wr) + '\n', encoding='utf-8')
     ol, st, em, mr, ld = LF['other_lines'], LF['state'], LF['em13_members'], LF['members_row'], LF['leads']
+    SH = list(csv.DictReader(open(E / 'record/shares_held_twice.tsv', encoding='utf-8', newline=''), delimiter='\t'))
+    sh_tot = sum((D(r['usd_out']) for r in SH), D(0))
+    assert sh_tot == D(LF['shares_out']['usd']) and len(SH) == int(LF['shares_out']['people']), 'the seven shares differ from the printed totals'
+    lv, cc = D(LF['levin_out']['usd']), D(LF['conduit_copy_out']['usd'])
+    kept_less = D(LF['late_lines_sum']['usd']) - D(LF['late_in']['usd'])
+    late_less = f" (one campaign's share of {usd(kept_less)} held twice taken out of one of those lines)" if kept_less else ''
+    shares_bullet = (f"- The entry as first published (commit 4e5aa067b7f4) overstated the whole by {usd(sh_tot + lv + cc)}, in three kinds: {word(len(SH))} campaigns' shares of gifts to joint committees, "
+                     f"held twice ({usd(sh_tot)}; record/shares_held_twice.tsv); {word(int(LF['levin_out']['people']))} late lines on a state party's Levin account, not federal money ({usd(lv)}; record/late_lines_levin_account.tsv); "
+                     f"{word(int(LF['conduit_copy_out']['people']))} conduit {'line' if int(LF['conduit_copy_out']['people']) == 1 else 'lines'} in the record beside the committee's own line of the same gift, out whole or in part ({usd(cc)}; record/conduit_copies_in_the_record.tsv). LIMITS.md item 11 gives the figures before and after.")
     notes = [
         'What cuts against, first.',
         f"- The count is of people who name Anthropic as employer on the line, not of the company. A person's gift is that person's own money.",
@@ -288,7 +297,8 @@ def texts(out):
         f"- State gifts are held apart: {usd(st['usd'])} from {st['people']} donors of the record, not all states searchable. Not in the total.",
         f"- The same people's lines that name no employer or another employer: {usd(ol['usd'])}, apart and not in the total. Leads, never added: {usd(ld['usd'])}.",
         f"- {S['foot.1']} {S['foot.3']}",
-        f"- Refunded money taken out: {usd(LF['refunds_out']['usd'])} in {LF['refunds_out']['people']} cases; gifts first filed in the late reports put in: {usd(LF['late_in']['usd'])} in {LF['late_in']['people']} lines. Fifteen conduit refund lines that name no committee are matched to no gift (the owner's ruling).",
+        f"- Refunded money taken out: {usd(LF['refunds_out']['usd'])} in {LF['refunds_out']['people']} cases; gifts first filed in the late reports put in: {usd(LF['late_in']['usd'])} in {LF['late_in']['people']} lines{late_less}. Fifteen conduit refund lines that name no committee are matched to no gift (the owner's ruling).",
+        shares_bullet,
         "- People outside the study's record are told apart by name, city and state as filed only.",
     ]
     (out / 'NOTES_DRAFT.txt').write_text('\n'.join(notes) + '\n', encoding='utf-8')

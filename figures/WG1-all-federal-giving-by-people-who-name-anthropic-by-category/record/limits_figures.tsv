@@ -1,12 +1,19 @@
 figure	usd	people	from
 other_lines	241488.00	19	wide_final.out, same people, lines naming no employer or another
-whole	17759382.54	300	wide_final.out, WHOLE
+whole	17723854.92	300	wide_final.out, WHOLE
 leads	472457.00	11	wide_final.out, leads, never added
 before_2025	32435.00		wide_final.out, dated before 2025 (apart)
 refunds_out	186850.00	43	wide_final.out, refunded money taken out (column people: cases)
-late_in	1265669.61	320	wide_final.out, late lines (column people: lines); dated 2026-10-02 to 2026-11-23
+late_in	1247784.99	314	wide_final.out, ALL FEDERAL on the line, late part (column people: the late lines kept, from the line late lines); dated 2026-10-02 to 2026-11-23
+late_lines_sum	1251284.99	314	wide_final.out, late lines: the kept lines added, before the share taken out of one of them (column people: lines)
+shares_out	24500.00	7	wide_final.out, shares of joint-committee gifts held twice, taken out (column people: notice lines)
+shares_late_left_out	14000.00	4	wide_final.out, the same: late lines left out (column people: lines)
+shares_late_kept_line	3500.00		wide_final.out, the same: taken out of a kept late line
+shares_record_side	7000.00		wide_final.out, the same: taken out of the record side
+levin_out	384.62	2	wide_final.out, late lines on Schedule L (a state party Levin account), left out (column people: lines)
+conduit_copy_out	10643.00	3	wide_final.out, a conduit's own line held beside the committee's line of the same gift, left out (column people: lines)
 members_refunds_out	13000.00		wide_final.tsv members, refunded money taken out
-members_late_in	326200.00		wide_final.tsv members, first filed in the late reports
+members_late_in	312200.00		wide_final.tsv members, first filed in the late reports
 state	4572888.86	53	wide_125.out, state, named apart
 em13_members	7404930.40	96	em13_averages.tsv, basis main, Anthropic
-members_row	7444762.98	94	categories.tsv members
+members_row	7430762.98	94	categories.tsv members

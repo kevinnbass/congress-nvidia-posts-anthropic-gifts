@@ -46,6 +46,7 @@ BROWN,THOMAS	record donors	2025 on	super_hybrid	names Anthropic on the line	1	25
 BURNS,COLLIN	record donors	2025 on	members	names Anthropic on the line	2	7000.00
 BURNS,COLLIN	record donors	2025 on	party	names Anthropic on the line	1	5000.00
 CALLAHAN,ANDREW	first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	members	names Anthropic on the line	3	3000.00
+CALLAHAN,ANDREW	first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	candidates	a campaign's share of a gift to its joint committee, held on a second line, taken out	1	-3500.00
 CALLAHAN,ANDREW	first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	candidates	names Anthropic on the line	9	21500.00
 CALLAHAN,ANDREW	record donors	2025 on	members	names Anthropic on the line	27	226500.00
 CALLAHAN,ANDREW	record donors	2025 on	candidates	names Anthropic on the line	8	28000.00
@@ -105,7 +106,7 @@ EHRLICH,JACOB	record donors	2025 on	company_pac	names Anthropic on the line	1	50
 ESCAMILLA,MIGUEL	record donors	2025 on	members	names Anthropic on the line	1	25.00
 EVANS,MONTY	first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	members	names Anthropic on the line	2	20000.00
 EVANS,MONTY	record donors	2025 on	members	names Anthropic on the line	8	56500.00
-EVANS,MONTY	record donors	2025 on	members_other_lines	names Anthropic on the line	1	7000.00
+EVANS,MONTY	record donors	2025 on	members_other_lines	names Anthropic on the line	1	3500.00
 EVANS,MONTY	record donors	2025 on	members_other_lines	same person, line names no employer or another	1	3500.00
 EVANS,MONTY	record donors	2025 on	candidates	names Anthropic on the line	3	10500.00
 EVANS,MONTY	record donors	2025 on	candidates	same person, line names no employer or another	2	3500.00
@@ -246,7 +247,6 @@ LEE,RAPHAEL	record donors	2025 on	super_hybrid	names Anthropic on the line	1	150
 LEE,ZAKERY	first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	company_pac	names Anthropic on the line	1	624.99
 LEE,ZAKERY	record donors	2025 on	members	names Anthropic on the line	1	5000.00
 LEE,ZAKERY	record donors	2025 on	company_pac	names Anthropic on the line	2	3749.00
-LEIKE,JAN	first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	members	names Anthropic on the line	1	3500.00
 LEIKE,JAN	first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	candidates	names Anthropic on the line	3	10500.00
 LEIKE,JAN	first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	party	names Anthropic on the line	1	10000.00
 LEIKE,JAN	record donors	2025 on	members	names Anthropic on the line	26	115500.00
@@ -257,7 +257,6 @@ LEIKE,JAN	record donors	2025 on	joint_other	names Anthropic on the line	1	2600.0
 LEIKE,JAN	record donors	2025 on	company_pac	names Anthropic on the line	4	5000.00
 LEIKE,JAN	record donors	2025 on	other_pacs	names Anthropic on the line	5	25000.00
 LEIKE,JAN	record donors	2025 on	super_hybrid	names Anthropic on the line	3	600000.00
-LEWENSTEIN,JOEL	first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	party	names Anthropic on the line	2	384.62
 LEWENSTEIN,JOEL	record donors	2025 on	candidates	names Anthropic on the line	1	1000.00
 LIBRANDE,JORDAN	first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	company_pac	names Anthropic on the line	1	624.99
 LIBRANDE,JORDAN	record donors	2025 on	members	names Anthropic on the line	7	51500.00
@@ -277,7 +276,7 @@ LIN,TAO	record donors	2025 on	other_pacs	lead only (never added)	1	5000.00
 LIN,TAO	record donors	2025 on	other_pacs	names Anthropic on the line	1	5000.00
 LIN,TAO	record donors	2025 on	other_pacs	same person, line names no employer or another	2	5000.00
 LIN,TAO	record donors	2025 on	super_hybrid	names Anthropic on the line	2	8500.00
-LOFGREN,PETER	first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	members	names Anthropic on the line	7	60500.00
+LOFGREN,PETER	first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	members	names Anthropic on the line	6	57000.00
 LOFGREN,PETER	first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	other_pacs	names Anthropic on the line	1	3960.01
 LOFGREN,PETER	record donors	2025 on	members	names Anthropic on the line	118	713623.00
 LOFGREN,PETER	record donors	2025 on	members_other_lines	same person, line names no employer or another	4	25500.00
@@ -290,6 +289,7 @@ LOFGREN,PETER	record donors	2025 on	company_pac	names Anthropic on the line	1	50
 LOFGREN,PETER	record donors	2025 on	other_pacs	names Anthropic on the line	9	45000.00
 LOFGREN,PETER	record donors	2025 on	super_hybrid	names Anthropic on the line	3	1009900.00
 LUCY,MICHAEL	record donors	2025 on	members	names Anthropic on the line	15	86900.00
+LUCY,MICHAEL	record donors	2025 on	joint_other	a campaign's share of a gift to its joint committee, held on a second line, taken out	2	-7000.00
 LUCY,MICHAEL	record donors	2025 on	joint_other	names Anthropic on the line	2	12000.00
 LUCY,MICHAEL	record donors	2025 on	company_pac	names Anthropic on the line	1	5000.00
 LUCY,MICHAEL	record donors	2025 on	other_pacs	names Anthropic on the line	1	5000.00
@@ -301,7 +301,7 @@ MARKOV,TODOR	record donors	2025 on	members	names Anthropic on the line	93	457500
 MARKOV,TODOR	record donors	2025 on	members	refunded money the tables still held, taken out	1	-7000.00
 MARKOV,TODOR	record donors	2025 on	members_other_lines	lead only (never added)	2	3700.00
 MARKOV,TODOR	record donors	2025 on	candidates	lead only (never added)	3	7200.00
-MARKOV,TODOR	record donors	2025 on	candidates	names Anthropic on the line	59	206500.00
+MARKOV,TODOR	record donors	2025 on	candidates	names Anthropic on the line	58	203000.00
 MARKOV,TODOR	record donors	2025 on	candidates	same person, line names no employer or another	1	3300.00
 MARKOV,TODOR	record donors	2025 on	party	names Anthropic on the line	9	123300.00
 MARKOV,TODOR	record donors	2025 on	joint_other	names Anthropic on the line	3	20500.00
@@ -378,7 +378,7 @@ SACHAN,KSHITIJ	record donors	2025 on	members_other_lines	names Anthropic on the 
 SACHAN,KSHITIJ	record donors	2025 on	candidates	names Anthropic on the line	10	35000.00
 SACHAN,KSHITIJ	record donors	2025 on	candidates	refunded money the tables still held, taken out	1	-3500.00
 SACHAN,KSHITIJ	record donors	2025 on	party	names Anthropic on the line	1	8500.00
-SAUNDERS,WILLIAM	first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	members	names Anthropic on the line	6	26000.00
+SAUNDERS,WILLIAM	first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	members	names Anthropic on the line	5	22500.00
 SAUNDERS,WILLIAM	first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	candidates	names Anthropic on the line	162	580500.00
 SAUNDERS,WILLIAM	first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	party	names Anthropic on the line	1	10000.00
 SAUNDERS,WILLIAM	first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	joint_other	names Anthropic on the line	1	44300.00
@@ -406,7 +406,6 @@ SMITH,PAUL	record donors	2025 on	members	names Anthropic on the line	1	100.00
 SOHLDICKSTEIN,JASCHA	first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	members	names Anthropic on the line	4	42000.00
 SOHLDICKSTEIN,JASCHA	first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	company_pac	names Anthropic on the line	1	624.00
 SOHLDICKSTEIN,JASCHA	record donors	2025 on	members	names Anthropic on the line	10	66000.00
-SOHLDICKSTEIN,JASCHA	record donors	2025 on	members_other_lines	names Anthropic on the line	1	3643.00
 SOHLDICKSTEIN,JASCHA	record donors	2025 on	candidates	names Anthropic on the line	6	21000.00
 SOHLDICKSTEIN,JASCHA	record donors	2025 on	candidates	refunded money the tables still held, taken out	1	-3500.00
 SOHLDICKSTEIN,JASCHA	record donors	2025 on	company_pac	names Anthropic on the line	6	2496.00
@@ -460,7 +459,7 @@ WONNACOTT,ANDREW	record donors	2025 on	other_pacs	names Anthropic on the line	1	
 WORTH,LURA	record donors	before 2025	members	names Anthropic on the line	1	250.00
 WRIGHT,BENJAMIN	record donors	2025 on	candidates	names Anthropic on the line	4	11000.00
 WRIGHT,BENJAMIN	record donors	2025 on	candidates	refunded money the tables still held, taken out	1	-3500.00
-ZIEGLER,DANIEL	first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	members	names Anthropic on the line	6	60000.00
+ZIEGLER,DANIEL	first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	members	names Anthropic on the line	5	56500.00
 ZIEGLER,DANIEL	first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	candidates	names Anthropic on the line	2	7000.00
 ZIEGLER,DANIEL	first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	super_hybrid	names Anthropic on the line	1	30000.00
 ZIEGLER,DANIEL	record donors	2025 on	members	names Anthropic on the line	93	546000.00

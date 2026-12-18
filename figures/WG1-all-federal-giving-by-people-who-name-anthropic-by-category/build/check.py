@@ -32,12 +32,13 @@ BANNED = [r"\bAnthropic gave\b", r"\bAnthropic's money\b", r'\bon its behalf\b',
           r'\bcoordinat', r'\bsteer', r'\barrang', r'\bdecided\b', r'\bthe most\b', r'\bhe\b', r'\bshe\b', r'\bhis\b', r'\bher\b', r'\bhim\b',
           r'\bthey\b', r'\btheir\b', r'\bthem\b', r'\bKevin\b', '[\u2018\u2019\u201c\u201d]', r'\bdonated\b']
 ON, REFUND = 'names Anthropic on the line', 'refunded money the tables still held, taken out'
+SHARE = "a campaign's share of a gift to its joint committee, held on a second line, taken out"
 
 
 def t_recount(cat, wide, out, T):
     """categories.tsv against the owner's table (dollars), its printed totals (lines, people, dollars) and the recount of the lines."""
     f = []
-    w = [r for r in wide if r['period'] == '2025 on' and r['basis'] in (ON, REFUND)]
+    w = [r for r in wide if r['period'] == '2025 on' and r['basis'] in (ON, REFUND, SHARE)]
     C = {r['owner_category']: r for r in cat if r['key'] not in ('total', 'conduit')}
     s = D(0)
     for k, r in C.items():

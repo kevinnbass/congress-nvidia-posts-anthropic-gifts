@@ -1,11 +1,11 @@
 part	period	category	basis	lines	givers	usd
 record donors	2025 on	members	names Anthropic on the line	1294	89	7125312.98
 record donors	2025 on	members	refunded money the tables still held, taken out	4	4	-13000.00
-record donors	2025 on	members_other_lines	names Anthropic on the line	6	5	26143.00
+record donors	2025 on	members_other_lines	names Anthropic on the line	5	4	19000.00
 record donors	2025 on	members_other_lines	same person, line names no employer or another	31	11	148000.00
 record donors	2025 on	members_other_lines	refunded money on a line naming no employer or another, taken out	1	1	-50.00
 record donors	2025 on	members_other_lines	lead only (never added)	18	7	57200.00
-record donors	2025 on	candidates	names Anthropic on the line	531	75	1604425.66
+record donors	2025 on	candidates	names Anthropic on the line	530	75	1600925.66
 record donors	2025 on	candidates	refunded money the tables still held, taken out	26	25	-91000.00
 record donors	2025 on	candidates	same person, line names no employer or another	23	10	60550.00
 record donors	2025 on	candidates	refunded money on a line naming no employer or another, taken out	2	2	-7000.00
@@ -13,6 +13,7 @@ record donors	2025 on	candidates	lead only (never added)	11	6	26200.00
 record donors	2025 on	party	names Anthropic on the line	66	20	872406.00
 record donors	2025 on	joint_other	names Anthropic on the line	33	21	412289.00
 record donors	2025 on	joint_other	refunded money the tables still held, taken out	1	1	-44300.00
+record donors	2025 on	joint_other	a campaign's share of a gift to its joint committee, held on a second line, taken out	2	1	-7000.00
 record donors	2025 on	joint_other	same person, line names no employer or another	3	3	25500.00
 record donors	2025 on	company_pac	names Anthropic on the line	140	54	197727.00
 record donors	2025 on	other_pacs	names Anthropic on the line	76	26	357241.68
@@ -36,9 +37,10 @@ outside the record	2025 on	company_pac	names Anthropic on the line	418	112	21793
 outside the record	2025 on	other_pacs	names Anthropic on the line	9	3	8850.00
 outside the record	2025 on	super_hybrid	names Anthropic on the line	9	7	1541300.00
 outside the record	2025 on	other	names Anthropic on the line	2	1	450.00
-first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	members	names Anthropic on the line	47	21	326200.00
+first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	members	names Anthropic on the line	43	20	312200.00
 first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	candidates	names Anthropic on the line	220	33	707075.00
-first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	party	names Anthropic on the line	9	8	60484.62
+first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	candidates	a campaign's share of a gift to its joint committee, held on a second line, taken out	1	1	-3500.00
+first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	party	names Anthropic on the line	7	7	60100.00
 first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	joint_other	names Anthropic on the line	7	5	72800.00
 first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	company_pac	names Anthropic on the line	21	21	11156.97
 first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	other_pacs	names Anthropic on the line	5	4	22920.02

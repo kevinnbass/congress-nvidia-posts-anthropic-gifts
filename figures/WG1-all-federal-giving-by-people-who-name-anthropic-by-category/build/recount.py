@@ -4,8 +4,14 @@ net in the category is above zero), dollars; the same three for the conduit row 
 super PAC row. The selection is the owner's: record lines (donor_gifts.tsv, donor_other_federal.tsv, keys joined by
 person_alias.tsv), lines of people outside the record (wide_all_lines_outside.tsv, kept; a person filed under two names joined by
 outside_alias.tsv), lines first filed in the late reports (late_lines_kept.tsv; a destination read at the filing set by
-late_destinations_read.tsv), the refunded money (refunds_taken_out.tsv, the rows taken out), and the earmarked lines at a conduit PAC
-(conduit_pac_lines.tsv: out, or moved to the lines of members' committees not in the Members row).
+late_destinations_read.tsv), the refunded money (refunds_taken_out.tsv, the rows taken out), the earmarked lines at a conduit PAC
+(conduit_pac_lines.tsv: out, or moved to the lines of members' committees not in the Members row), and the campaigns' shares of gifts to
+their joint committees that the tables also held at the joint committee (shares_held_twice.tsv: a late line that repeats a notice
+line of the record is not in late_lines_kept.tsv; a share on a line that stays, kept late line or record lines, is taken out as a
+negative line of its part and category, counted as no line); and a conduit's line in the record beside the committee's own line of
+the same gift (conduit_copies_in_the_record.tsv: left out whole, or the part the committee's line holds taken out as a negative line,
+counted as no line). Lines on a state party's Levin account are not in late_lines_kept.tsv
+(late_lines_levin_account.tsv lists them).
 Usage: imported by build/check.py; python3 -I -B build/recount.py prints the recount."""
 import csv, re, collections
 from decimal import Decimal as D
@@ -48,13 +54,26 @@ def lines(rec=None):
     cpl = {}   # earmarked lines at a conduit PAC: a copy or a refunded gift is out; a gift with no line at the named member's committee moves
     if (rec / 'conduit_pac_lines.tsv').exists():
         cpl = {(r['person_key'], r['date'], r['transaction']): r['verdict'] for r in tsv(rec / 'conduit_pac_lines.tsv')}
+    ccr = set()   # a conduit's line in the record beside the committee's own line of the same gift: left out
+    if (rec / 'conduit_copies_in_the_record.tsv').exists():
+        ccr = {(r['person_key'], r['date'], r['tran_id'], r['recipient_id']): r for r in tsv(rec / 'conduit_copies_in_the_record.tsv')}
+    seen_cc = set()
     for r in tsv(rec / 'donor_other_federal.tsv'):
+        cc = ccr.get((r['person_key'], r['date'], r['tran_id'], r['recipient_id']))
+        if cc:
+            seen_cc.add((r['person_key'], r['date'], r['tran_id'], r['recipient_id']))
+            if D(cc.get('usd_out') or cc.get('usd')) != D(r['other_usd'] or '0') and STRICT.search(r['employer_as_filed']) and r['date'] >= '2025-01-01':
+                pk0 = alias.get(r['person_key'], r['person_key'])
+                L.append(('record', of_key(r), pk0, -D(cc['usd_out']), True,
+                          (r['name_as_filed'], r['date'], r['recipient_id'], r['recipient_name'], r['employer_as_filed'], r['file_num'], r['tran_id'], 'conduit_copies_in_the_record.tsv')))
+            else: continue   # the whole line is the copy: left out
         pk = alias.get(r['person_key'], r['person_key'])
         v = cpl.get((pk, r['date'], r['tran_id'])) if r['recipient_id'] in CONDUIT_PACS else None
         if v and v.startswith('out'): continue
         if r['date'] >= '2025-01-01' and r['identity_class'] != 'lead only' and STRICT.search(r['employer_as_filed']):
             L.append(('record', 'members_other_lines' if v else of_key(r), alias.get(r['person_key'], r['person_key']), D(r['other_usd'] or '0'), False,
                       (r['name_as_filed'], r['date'], r['recipient_id'], r['recipient_name'], r['employer_as_filed'], r['file_num'], r['sub_id'] or r['tran_id'], 'donor_other_federal.tsv')))
+    if set(ccr) - seen_cc: raise SystemExit(f'conduit_copies_in_the_record.tsv: lines not found in donor_other_federal.tsv: {sorted(set(ccr) - seen_cc)}')
     for r in tsv(rec / 'wide_all_lines_outside.tsv'):
         if r['kept_or_why_dropped'] == 'kept' and r['date'] >= '2025-01-01':
             g = og((r['name'], r['city'], r['state']))
@@ -65,6 +84,18 @@ def lines(rec=None):
             g = alias.get(r['giver'], r['giver']) if r['giver_kind'] == 'a record donor' else og(r['giver'].split('|'))
             L.append(('late', dest.get((r['filing'], r['line']), r['category']), g, D(r['usd']), False,
                       (r['name_as_filed'], r['date'], r['recipient_id'], '', r['employer_as_filed'], r['filing'], f"line {r['line']}", 'late_lines_kept.tsv')))
+    late_at = {(r['filing'], r['line']): (alias.get(r['giver'], r['giver']) if r['giver_kind'] == 'a record donor' else og(r['giver'].split('|')))
+               for r in tsv(rec / 'late_lines_kept.tsv')}
+    if (rec / 'shares_held_twice.tsv').exists():
+        for r in tsv(rec / 'shares_held_twice.tsv'):
+            if r['part_out'] == 'record donors': part, g = 'record', alias.get(r['person_key'], r['person_key'])
+            elif r['part_out'].startswith('first filed'):
+                g = late_at.get((r['second_filing'], r['second_line']))
+                if g is None: continue   # the late line is left out of late_lines_kept.tsv: nothing stands to take the share from
+                part = 'late'
+            else: raise SystemExit(f"shares_held_twice.tsv: part {r['part_out']!r} not known")
+            L.append((part, r['category_out'], g, -D(r['usd_out']), True,
+                      ('', r['notice_date'], r['joint_committee_id'], r['joint_committee_name'], '', r['notice_filing'], r['notice_transaction'], 'shares_held_twice.tsv')))
     for r in tsv(rec / 'refunds_taken_out.tsv'):
         if r['basis'] == REFUND:   # a refund on a line naming no employer, and a refunded lead, touch no total of this card
             g = alias.get(r['giver'], r['giver']) if r['part'] == 'record donors' else og(r['giver'].split('|'))
