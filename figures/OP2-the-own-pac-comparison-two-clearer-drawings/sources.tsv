@@ -1,0 +1,4 @@
+source_id	what	where	sha256_of_the_copy_read
+OP1-PER-COMPANY-CORRECTED	the statistic for each company with a PAC, on the corrected employee lines (the cells drawn: all tied committees, variant A, measure M1)	figures/OP1-each-companys-employees-beside-its-own-pac/record/per_company_corrected.tsv in this repository	8bc027fe36a6f2bbef96db3f593f2ae0370386a56563d077f967b890e97712bb
+OP1-CARD-ROWS	the 16 ranked companies and the three shown and not ranked, as drawn on the OP1 card	figures/OP1-each-companys-employees-beside-its-own-pac/record/card_rows.tsv in this repository	4cc6c140c256014835b387965cf8f1bbb584593c3fafb57fa6e6108d0f810399
+OP1-ENTRY	the OP1 entry: its own sources (members, tied committees, employee lines, each PAC's FEC reports, the FEC committee master) and its record	figures/OP1-each-companys-employees-beside-its-own-pac/ in this repository (MANIFEST.tsv)	9ed682859c66bd24ef75de3db2eaec4ff29bce5095a1009d6a27460790201ea0

@@ -1,0 +1,3 @@
+path_here	copied_from	sha256	bytes
+record/per_company_corrected.tsv	figures/OP1-each-companys-employees-beside-its-own-pac/record/per_company_corrected.tsv (the published OP1 entry, byte for byte)	8bc027fe36a6f2bbef96db3f593f2ae0370386a56563d077f967b890e97712bb	16884
+record/card_rows.tsv	figures/OP1-each-companys-employees-beside-its-own-pac/record/card_rows.tsv (the published OP1 entry, byte for byte)	4cc6c140c256014835b387965cf8f1bbb584593c3fafb57fa6e6108d0f810399	1801
