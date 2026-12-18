@@ -1,0 +1,7 @@
+company	basis	recipients	with_1000	others	others_with_1000	gap_points
+goldman_sachs	as counted	163	38	370	39	12.772343
+intel	as counted	67	9	466	39	5.063737
+lockheed_martin	as counted	326	43	207	23	2.079073
+goldman_sachs	if matched by name	164	38	369	39	12.601626
+intel	if matched by name	68	9	465	39	4.848197
+lockheed_martin	if matched by name	328	43	205	23	1.890244

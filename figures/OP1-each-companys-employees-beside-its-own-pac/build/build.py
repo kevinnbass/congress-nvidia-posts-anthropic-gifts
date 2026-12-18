@@ -1,0 +1,295 @@
+"""Draws the card from elements.tsv: figure.html (the fonts written into it), then opens it in Chrome through Playwright for Python and tests the
+layout; with --render it also writes figure.png (the page at scale 2: 3000 pixels wide) and layout.tsv.
+Every text and every mark of the card is a row of elements.tsv; the page draws each once and the test reads each back.
+Tests, at the size of a picture shown 390 pixels wide: every text at least 9 px; no text outside the margin; no two texts overlapping; no text wider
+than its box; the title at most 3 lines, the line of what is counted at most 3, the foot at most 5; no break inside a date, a count or a share; every
+text read back equal to its row of elements.tsv, and no text drawn that has no row; every mark read back: one for each row, none more, in its color,
+dots of one size, each dot at its share on its track; all tracks one width and one left edge (one scale), to one pixel of the picture.
+--plant <name> plants a fault, which its own test must then refuse: small, margin, overlap, title_long, text, extra_text, mark_more, mark_less,
+row_missing, mark_color, mark_size, dot, gap_text, track_short.
+Usage: python3 -I -B build/build.py --outdir <folder> [--render | --measure | --html-only] [--chrome <path>] [--plant <name>]
+Refuses a file that exists; removes nothing. Exit codes: 0 done; 1 a test failed; 3 no browser."""
+import argparse
+import re
+import sys
+from base64 import b64encode
+from html import escape
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+E = HERE.parent
+W, H = 1500, 1500
+MARGIN = 44
+NOTE_X = 560       # the notes of the rows shown and not ranked start here, inside the row, right of their dots
+PAPER, INK, MUTED, GREY, SOFT = '#f6f3ec', '#1c1d1b', '#4f524a', '#cdc7ba', '#8f8a7f'
+RED = '#c8102e'
+COL = {'red': RED, 'ink': INK, 'grey': GREY, 'muted': SOFT}
+
+
+def tsv(p):
+    lines = Path(p).read_text(encoding='utf-8').rstrip('\n').split('\n')
+    h = lines[0].split('\t')
+    return [dict(zip(h, ln.split('\t'))) for ln in lines[1:]]
+
+
+def fonts():
+    out = []
+    for w, n in ((400, 'Inter-Regular.otf'), (700, 'Inter-Bold.otf'), (800, 'Inter-ExtraBold.otf')):
+        b = b64encode((HERE / 'fonts' / n).read_bytes()).decode()
+        out.append(f'@font-face{{font-family:"Card Inter";font-weight:{w};src:url(data:font/otf;base64,{b}) format("opentype");font-display:block}}')
+    return '\n'.join(out)
+
+
+NOBREAK = re.compile(r'(?:Jan|Feb|March|April|May|June|July|Aug|Sept|Oct|Nov|Dec)\.? (?:[0-9]{4}|[0-9]{1,2}(?![0-9])(?:, [0-9]{4})?)|\$[0-9,]+ or more|[0-9]+ percentage points|[0-9]+ members|[0-9]+ of [0-9]+')
+
+
+def txt(s):
+    out, i = [], 0
+    for m in NOBREAK.finditer(s):
+        out.append(escape(s[i:m.start()]))
+        out.append(f'<span class="nb">{escape(m.group(0))}</span>')
+        i = m.end()
+    out.append(escape(s[i:]))
+    return ''.join(out)
+
+
+def load():
+    rows = tsv(E / 'elements.tsv')
+    return {e['element_id']: e['text'] for e in rows if e['kind'] == 'text'}, [e for e in rows if e['kind'] != 'text']
+
+
+def at(value):
+    c, x = value.split(' ')
+    return c, float(x)
+
+
+def page(S, K):
+    t = lambda k, cls='': f'<div class="t {cls}" data-el="{k}">{txt(S[k])}</div>'  # noqa: E731
+    sp = lambda k, cls='': f'<span class="{cls}" data-el="{k}">{txt(S[k])}</span>'  # noqa: E731
+    marks = {m['element_id']: m for m in K}
+
+    def dots(r, join):
+        a, b = at(marks[r + '.moth']['value']), at(marks[r + '.mown']['value'])
+        lo, hi = min(a[1], b[1]), max(a[1], b[1])
+        return (f'<div class="et" data-track="x"><i class="join {join}" style="left:{lo:.4f}%;width:{hi - lo:.4f}%"></i>'
+                f'<i data-mk="{r}.moth" class="dot{" o" if a[0] == "red" else ""} {a[0]}" style="left:{a[1]:.4f}%"></i>'
+                f'<i data-mk="{r}.mown" class="dot {b[0]}" style="left:{b[1]:.4f}%"></i></div>')
+    n = len([k for k in S if re.fullmatch(r'r\d\d\.name', k)])
+    rows = []
+    for i in range(1, n + 1):
+        r = f'r{i:02d}'
+        first = i == 1
+        rows.append(f'<div class="er{" first" if first else ""}" data-row="{r}">{t(r + ".name", "en")}{dots(r, "red" if first else "grey")}{t(r + ".gap", "eg" + (" red" if first else ""))}</div>')
+    axis = ''.join(f'<span class="ax" data-el="axis.{x}" style="left:{x}%">{escape(S["axis." + str(x)])}</span>' for x in (0, 25, 50, 75, 100))
+    rows.append(f'<div class="er axr" data-box="1"><div class="en"></div><div class="et">{axis}</div><div class="eg"></div></div>')
+    un = []
+    for j in range(1, 10):
+        u = f'u{j:02d}'
+        if u + '.name' not in S:
+            break
+        if u + '.mown' in marks:
+            un.append(f'<div class="er nr" data-row="{u}" data-box="1">{t(u + ".name", "en")}{dots(u, "grey")}<div class="eg"></div>{t(u + ".note", "note")}</div>')
+        else:
+            un.append(f'<div class="er nr" data-row="{u}" data-box="1">{t(u + ".name", "en")}<div class="et"></div><div class="eg"></div>{t(u + ".note", "note")}</div>')
+    key = (f'<div class="key"><span class="kd"><i class="dot k red"></i><i class="dot k ink"></i></span>{sp("key.own")}'
+           f'<span class="kd"><i class="dot k o red"></i><i class="dot k grey"></i></span>{sp("key.other")}<span class="kgap">{sp("key.gap")}</span></div>')
+    body = (f'<div class="draw">{key}{"".join(rows)}<div class="nrbox">{t("nr.label", "nrl")}{"".join(un)}{t("nopac", "nrl np")}</div></div>')
+    head = f'<div>{t("kicker", "kicker")}{t("title", "title")}{t("counted", "counted")}</div>'
+    return (f'<!doctype html><html lang="en"><head><meta charset="utf-8"><style>\n{fonts()}\n{CSS}\n</style></head><body><div class="wrap">\n'
+            f'{head}\n{body}\n<div><div class="foot" data-box="1">{sp("foot")}</div></div>\n</div></body></html>')
+
+
+CSS = f"""*{{box-sizing:border-box;margin:0;padding:0}}
+html,body{{width:{W}px;height:{H}px;background:{PAPER};color:{INK};font-family:"Card Inter";overflow:hidden}}
+.wrap{{width:{W}px;height:{H}px;padding:30px 56px 26px;display:flex;flex-direction:column;justify-content:space-between}}
+.kicker{{font-size:40px;font-weight:800;color:{RED};line-height:1.1;letter-spacing:-.5px}}
+.title{{font-size:60px;font-weight:800;line-height:1.05;letter-spacing:-1.6px;margin-top:8px;text-wrap:balance}}
+.counted{{margin-top:8px;font-size:36px;font-weight:700;line-height:1.14;letter-spacing:-.6px}}
+.foot{{font-size:35px;color:#33352f;line-height:1.14;letter-spacing:-.6px;margin-top:8px}}
+.nb{{white-space:nowrap}}
+.red{{color:{RED}}}
+i.red{{background:{RED}}} i.ink{{background:{INK}}} i.grey{{background:{GREY}}} i.muted{{background:{SOFT}}}
+.key{{display:flex;align-items:center;gap:12px;font-size:35px;color:{MUTED};letter-spacing:-.6px;margin-bottom:6px;white-space:nowrap}}
+.kd{{display:inline-flex;gap:6px}} .kgap{{margin-left:auto}}
+.dot{{position:absolute;top:50%;width:24px;height:24px;margin:-12px 0 0 -12px;border-radius:50%;display:block}}
+.dot.o{{background:{PAPER}!important;border:6px solid}} .dot.o.red{{border-color:{RED}}}
+.dot.k{{position:static;margin:0;display:inline-block}}
+.er{{display:flex;align-items:center;height:37px}} .er.first{{height:70px}}
+.en{{width:330px;flex:0 0 330px;font-size:35px;font-weight:700;letter-spacing:-.6px;white-space:nowrap}}
+.er.first .en{{font-size:44px;font-weight:800;color:{RED}}}
+.et{{position:relative;flex:1 1 auto;height:100%}}
+.join{{position:absolute;top:50%;height:8px;margin-top:-4px;display:block}}
+.eg{{width:300px;flex:0 0 300px;text-align:right;font-size:35px;font-weight:700;letter-spacing:-.6px;white-space:nowrap}}
+.er.first .eg{{font-size:52px;font-weight:800;letter-spacing:-1.5px}}
+.axr{{height:42px}} .ax{{position:absolute;top:2px;transform:translateX(-50%);font-size:35px;color:{MUTED};white-space:nowrap}}
+.nrbox{{margin-top:6px;border-top:2px solid {GREY};padding-top:8px}}
+.nrl{{font-size:35px;color:{MUTED};letter-spacing:-.6px}} .np{{margin-top:4px}}
+.er.nr .en{{font-weight:400;color:{MUTED}}}
+.er.nr{{position:relative}}
+.note{{position:absolute;left:{NOTE_X}px;top:50%;transform:translateY(-50%);font-size:35px;font-weight:400;color:{MUTED};letter-spacing:-.6px;white-space:nowrap}}"""
+
+PLANT_JS = {
+    'definition_below_chart': "document.querySelector('.draw').after(document.querySelector('.counted'))",
+    'small': "document.querySelector('.counted').style.fontSize = '24px'",
+    'margin': "document.querySelector('.kicker').style.marginLeft = '-60px'",
+    'overlap': "document.querySelector('.foot').style.marginTop = '-60px'",
+    'title_long': "document.querySelector('.title').style.fontSize = '120px'",
+    'text': "const e = [...document.querySelectorAll('[data-el]')].find(e => /[0-9]/.test(e.textContent)); e.replaceChildren(e.textContent.replace(/[0-9]/, d => String((+d + 1) % 10)))",
+    'extra_text': "const e = document.querySelector('.counted').cloneNode(true); e.dataset.el = e.dataset.el + '.x'; document.querySelector('.counted').after(e)",
+    'mark_more': "const m = document.querySelector('[data-mk]'); m.after(m.cloneNode(true))",
+    'mark_less': "const m = [...document.querySelectorAll('[data-mk]')].pop(); m.remove()",
+    'row_missing': "document.querySelector('[data-row=r05]').remove()",
+    'mark_color': "const m = document.querySelector('[data-mk=\"r03.mown\"]'); m.className = m.className.replace('ink', 'red')",
+    'mark_size': "document.querySelector('[data-mk=\"r07.mown\"]').style.width = '34px'",
+    'dot': "const d = document.querySelector('[data-mk=\"r04.mown\"]'); d.style.left = (parseFloat(d.style.left) + 3) + '%'",
+    'gap_text': "const g = document.querySelector('[data-el=\"r02.gap\"]'); g.replaceChildren('+32')",
+    'track_short': "const t = document.querySelectorAll('[data-track]'), e = t[6]; e.style.flex = '0 0 ' + (e.getBoundingClientRect().width * 0.9) + 'px'",
+}
+
+MEASURE_JS = r"""() => {
+  const out = {texts: [], nb: [], marks: [], page: [document.documentElement.scrollWidth, document.documentElement.scrollHeight]};
+  for (const el of document.querySelectorAll('[data-el]')) {
+    const r = document.createRange(); r.selectNodeContents(el);
+    const L = [];
+    for (const q of r.getClientRects()) { if (q.width < 0.5 || q.height < 0.5) continue;
+      const hit = L.find(a => Math.abs((a.y0 + a.y1) / 2 - (q.top + q.bottom) / 2) < q.height * 0.4);
+      if (hit) { hit.x0 = Math.min(hit.x0, q.left); hit.x1 = Math.max(hit.x1, q.right); hit.y0 = Math.min(hit.y0, q.top); hit.y1 = Math.max(hit.y1, q.bottom); }
+      else L.push({x0: q.left, x1: q.right, y0: q.top, y1: q.bottom}); }
+    const c = (el.closest('[data-box]') || el.parentElement).getBoundingClientRect();
+    out.texts.push({el: el.dataset.el, fs: parseFloat(getComputedStyle(el).fontSize), lines: L, text: el.textContent, box: [c.left, c.right]});
+  }
+  for (const s of document.querySelectorAll('.nb')) out.nb.push({text: s.textContent, el: s.closest('[data-el]').dataset.el,
+    parts: [...s.getClientRects()].filter(q => q.width > 0.5).length});
+  for (const m of document.querySelectorAll('[data-mk]')) { const q = m.getBoundingClientRect(), tr = m.closest('[data-track]');
+    const t = tr ? tr.getBoundingClientRect() : null, cs = getComputedStyle(m);
+    out.marks.push({id: m.dataset.mk, color: (m.classList.contains('o') ? cs.borderTopColor : cs.backgroundColor), w: q.width, h: q.height,
+      x0: q.left, x1: q.right, y0: q.top, y1: q.bottom, track: t ? [t.left, t.top, t.width, t.height] : null}); }
+  out.tracks = [...document.querySelectorAll('[data-track]')].map(e => { const q = e.getBoundingClientRect(); return [q.left, q.width]; });
+  return out;
+}"""
+
+FLOOR = 9
+LINES = {'title': 3, 'counted': 3, 'foot': 5}
+
+
+def rgb(h):
+    return 'rgb(%d, %d, %d)' % tuple(int(h[i:i + 2], 16) for i in (1, 3, 5))
+
+
+def faults_of(m, S, K):
+    F, k390 = [], 390 / W
+    order = [t['el'] for t in m['texts']]
+    if ('title' not in order or 'counted' not in order or 'key.own' not in order or
+            order.index('counted') != order.index('title') + 1 or order.index('counted') > order.index('key.own')):
+        F.append('definition must follow the title and precede the chart')
+    for t in m['texts']:
+        if t['fs'] * k390 + 1e-6 < FLOOR:
+            F.append(f'size {t["el"]}: {t["fs"] * k390:.2f} px at 390, under {FLOOR}')
+        for L in t['lines']:
+            if L['x0'] < MARGIN - 0.5 or L['x1'] > W - MARGIN + 0.5 or L['y0'] < 14 or L['y1'] > H - 14:
+                F.append(f'outside {t["el"]}')
+            if L['x1'] > t['box'][1] + 1.5 or L['x0'] < t['box'][0] - 1.5:
+                F.append(f'cut {t["el"]}: wider than its box')
+    al = [(t['el'], dict(L, y0=L['y0'] + 0.2 * t['fs'], y1=L['y1'] - 0.03 * t['fs'])) for t in m['texts'] for L in t['lines']]
+    for i in range(len(al)):
+        for j in range(i + 1, len(al)):
+            (a, A), (b, B) = al[i], al[j]
+            if a != b and min(A['x1'], B['x1']) - max(A['x0'], B['x0']) > 1 and min(A['y1'], B['y1']) - max(A['y0'], B['y0']) > 4:
+                F.append(f'overlap {a} / {b}')
+    # texts against dots: no letter over a dot
+    for q in m['marks']:
+        for a, L in al:
+            if min(q['x1'], L['x1']) - max(q['x0'], L['x0']) > 1 and min(q['y1'], L['y1']) - max(q['y0'], L['y0']) > 1:
+                F.append(f'overlap mark {q["id"]} / {a}')
+    for t in m['texts']:
+        if t['el'] in LINES and len(t['lines']) > LINES[t['el']]:
+            F.append(f'lines {t["el"]}: {len(t["lines"])}')
+    F += [f'break inside "{s["text"]}" ({s["el"]})' for s in m['nb'] if s['parts'] != 1]
+    got = {t['el']: t['text'] for t in m['texts']}
+    F += [f'read-back {k}: not its row of elements.tsv' for k in sorted(set(S) | set(got)) if S.get(k) != got.get(k)]
+    want = {k['element_id']: k for k in K}
+    have = {}
+    for q in m['marks']:
+        have.setdefault(q['id'], []).append(q)
+    for k in sorted(set(want) | set(have)):
+        if len(have.get(k, [])) != 1 or k not in want:
+            F.append(f'marks {k}: drawn {len(have.get(k, []))} times for {1 if k in want else 0} rows')
+    sizes = set()
+    for k, qs in have.items():
+        if k not in want or len(qs) != 1:
+            continue
+        q, e = qs[0], want[k]
+        col, val = at(e['value'])
+        if q['color'] != rgb(COL[col]):
+            F.append(f'mark color {k}: {q["color"]} for {col}')
+        sizes.add((round(q['w'], 1), round(q['h'], 1)))
+        x0, _, w0, _ = q['track']
+        if abs((q['x0'] + q['x1']) / 2 - (x0 + val / 100 * w0)) > 0.6:
+            F.append(f'dot {k}: not at {e["value"]}')
+    if len(sizes) > 1:
+        F.append(f'mark size: {sorted(sizes)}')
+    tr = m['tracks']
+    if max(x[1] for x in tr) - min(x[1] for x in tr) > 0.5 or max(x[0] for x in tr) - min(x[0] for x in tr) > 0.5:
+        F.append(f'tracks: not one scale (left edges {sorted(set(round(x[0], 1) for x in tr))}, widths {sorted(set(round(x[1], 1) for x in tr))})')
+    if m['page'] != [W, H]:
+        F.append(f'page scrolls to {m["page"]}')
+    return F
+
+
+def draw(html, out, chrome, S, K, render=True, plant=''):
+    try:
+        from playwright.sync_api import sync_playwright
+    except ImportError:
+        print('build: Playwright for Python is not installed')
+        sys.exit(3)
+    if not Path(chrome).exists():
+        print(f'build: no browser at {chrome}')
+        sys.exit(3)
+    with sync_playwright() as pw:
+        b = pw.chromium.launch(executable_path=chrome, args=['--font-render-hinting=none', '--disable-lcd-text', '--force-color-profile=srgb'])
+        p = b.new_page(viewport={'width': W, 'height': H}, device_scale_factor=2)
+        p.goto(Path(html).resolve().as_uri())
+        p.evaluate('document.fonts.ready.then(() => true)')
+        if plant:
+            p.evaluate('() => { ' + PLANT_JS[plant] + ' }')
+        m = p.evaluate(MEASURE_JS)
+        F = faults_of(m, S, K)
+        lay = ['element\tfont_px_on_the_page\tpx_at_390\tlines\tx\ty']
+        lay += [f'{t["el"]}\t{t["fs"]}\t{t["fs"] * 390 / W:.2f}\t{len(t["lines"])}\t{t["lines"][0]["x0"]:.1f}\t{t["lines"][0]["y0"]:.1f}' for t in m['texts'] if t['lines']]
+        (out / 'layout.tsv').write_text('\n'.join(lay) + '\n', encoding='utf-8')
+        if render:
+            p.screenshot(path=str(out / ('faulty.png' if F else 'figure.png')), full_page=False)
+        b.close()
+    return F, m
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--outdir', required=True)
+    g = ap.add_mutually_exclusive_group()
+    for o in ('--render', '--measure', '--html-only'):
+        g.add_argument(o, action='store_true')
+    ap.add_argument('--chrome', default='/usr/bin/google-chrome')
+    ap.add_argument('--plant', default='', choices=[''] + sorted(PLANT_JS))
+    a = ap.parse_args()
+    S, K = load()
+    out = Path(a.outdir)
+    out.mkdir(parents=True, exist_ok=True)
+    for n in ('figure.html', 'figure.png', 'layout.tsv'):
+        if (out / n).exists():
+            sys.exit(f'build: {n} exists')
+    (out / 'figure.html').write_text(page(S, K), encoding='utf-8')
+    if a.html_only:
+        print(f'build: wrote figure.html ({len(S)} texts, {len(K)} marks); no browser opened')
+        return 0
+    F, m = draw(out / 'figure.html', out, a.chrome, S, K, render=a.render, plant=a.plant)
+    for f in F:
+        print('FAULT', f)
+    small = min(t['fs'] for t in m['texts'])
+    print(f'build: {"FAIL" if F else "PASS"} ({len(m["texts"])} texts read back, {len(m["marks"])} marks; at 390 pixels wide the smallest text is {small * 390 / W:.2f} px'
+          + ('; figure written)' if a.render and not F else ')'))
+    return 1 if F else 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())

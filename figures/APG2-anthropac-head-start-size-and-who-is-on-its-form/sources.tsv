@@ -1,0 +1,14 @@
+source_id	what	where	sha256_of_the_copy_read
+DATED	the dated comparison of the 73 members, Dec. 17, 2026, copied unchanged	record/timing_73.tsv	08709aaf0d95d9d4fe566416309237f22575163aa2e8e9db93444ac13131ce68
+LIMITCHECK	the limit check by member, Dec. 17, 2026, copied unchanged	record/member_check.tsv	7021c4ca096ed7f84fdf1e3819029994a5104c40127a5dc2cc5f4601160b2cc1
+ALLOC	the 28 joint fundraiser allocation examples with the filing lines	record/allocations_added.tsv	d52b89ce75fdaa8101f4704c40d8ca3fb04967575d437bd6fbd308ae16e1ac9e
+STRATA	the comparison by chamber, party and earlier dollars	record/comparison_135.tsv	679e64efe53c207f0ac043a4870ab18fced3d94b1b4952f79b368fc30918dbf5
+FOUR	the four committee comparisons: receipts from AnthroPAC and refunds in the recipients' reports, Dec. 17, 2026, copied unchanged	record/four_committee_comparisons.tsv	6a92781477c92f78e814adbd69af7e769578c5856ce004aaad89ff7a9bd48a25
+APG1	the 533 members of the entry APG1 (figures/APG1-anthropac-and-personal-gifts/record/members.tsv)	record/apg1_members.tsv	e2d5999ecd3e108513eee712e55c832ece19743b2ba3c79e39e692d5cc09e6ff
+ORIG-FEC_FORM1_1957481	the FEC's own HTML view of AnthroPAC's Form 1, FEC-1957481, saved 2026-12-18T00:16:00Z from https://docquery.fec.gov/cgi-bin/forms/C00946111/1957481/	record/originals/fec_form1_1957481.html	2ab5bc17270fb50dda3f11b3898d40acfdfd8b888db86721e6c35f4e95e54740
+ORIG-LDA_CONTRIBUTIONS_LOBBYIST_151129	the lobbyist's contribution reports (LD-203) as served by lda.gov, saved 2026-12-18T00:25:02Z from https://lda.gov/api/v1/contributions/?lobbyist_id=151129	record/originals/lda_contributions_lobbyist_151129.json	341aea19efe3c7f3924f7315054bace6e631ced4afceed5c8d9cc8f4294fdb54
+ORIG-LDA_REPORT_2026Q1_PRINT	lda.gov's print view of Anthropic's lobbying report for the first quarter of 2026, saved 2026-12-18T00:54:33Z from https://lda.gov/filings/public/filing/90cc74f3-1bd5-40c1-bba0-8d6e00fbb200/print/	record/originals/lda_report_2026q1_print.html	62df7c19c583a5820b64601fcddfc5981c1753e74a06fd2aaed3191194049313
+TRANSFER-DATES	Dates of the 28 source examples. Filing numbers, lines and file hashes are in the table.	record/allocation_dates.tsv	7310352d3657e0291d5f40a6ae2eb9b770ac159d51c3d088e3a240d895e9e5c2
+PAGES	All original lines of Form 1 and the quarterly lobbying report	record/originals/pages.tsv	dbfcc5470a9721efdb41ef871832e78ecf665a1bfa2367f4ad64ffc0b007ed2b
+ORIG-LDA_CONTRIBUTIONS_LOBBYIST_152656	Brian Peters’s midyear LD-203 report, including the comments from https://lda.gov/api/v1/contributions/?lobbyist_id=152656	record/originals/lda_contributions_lobbyist_152656.json	42ed347d41cb257ca53252136ce76a68e455c05d3653575a08c6b8477aa36607
+ORIG-1976505	AnthroPAC’s April 2026 report, payroll receipt on line 14 from https://docquery.fec.gov/dcdev/posted/1976505.fec	record/originals/1976505.fec	1306191e012872b8fc7dc7e5e2269a0e26a23cf310355f6d4042bb212203ac13

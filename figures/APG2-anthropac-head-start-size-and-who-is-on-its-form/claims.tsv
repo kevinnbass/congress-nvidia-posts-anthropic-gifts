@@ -1,0 +1,6 @@
+card	claim	rests_on
+1	41 of 73 members had personal gifts before AnthroPAC registered.	record.tsv G1, B73; record/head_start.tsv
+2	The study counts $215,000 from AnthroPAC to its 87 recipients. Personal gifts to the same members came to $3,959,021.	record.tsv PAC.r, P, PERS.r; record/size.tsv
+3	For 58 of 66 members, campaign records date at least $3,500 from one donor before AnthroPAC's first payment to the member.	record.tsv C58, C66; record/gifts_of_3500.tsv
+4	AnthroPAC's assistant treasurer matches an Anthropic in-house lobbyist by name.	record/crops/crops.tsv; record/originals/originals.tsv
+4	7 gifts, $5,750. AnthroPAC later paid committees tied to 5 of the 7 members, 40 to 337 days later.	record/lobbyist_gifts.tsv

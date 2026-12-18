@@ -1,0 +1,6 @@
+file	address	fetched_utc	sha256	what
+fec_form1_1957481.html	https://docquery.fec.gov/cgi-bin/forms/C00946111/1957481/	2026-12-18T00:16:00Z	2ab5bc17270fb50dda3f11b3898d40acfdfd8b888db86721e6c35f4e95e54740	the FEC's own HTML view of AnthroPAC's Form 1, FEC-1957481
+lda_contributions_lobbyist_151129.json	https://lda.gov/api/v1/contributions/?lobbyist_id=151129	2026-12-18T00:25:02Z	341aea19efe3c7f3924f7315054bace6e631ced4afceed5c8d9cc8f4294fdb54	the lobbyist's contribution reports (LD-203) as served by lda.gov
+lda_report_2026q1_print.html	https://lda.gov/filings/public/filing/90cc74f3-1bd5-40c1-bba0-8d6e00fbb200/print/	2026-12-18T00:54:33Z	62df7c19c583a5820b64601fcddfc5981c1753e74a06fd2aaed3191194049313	lda.gov's print view of Anthropic's lobbying report for the first quarter of 2026
+lda_contributions_lobbyist_152656.json	https://lda.gov/api/v1/contributions/?lobbyist_id=152656	2026-12-18T00:25:00Z	42ed347d41cb257ca53252136ce76a68e455c05d3653575a08c6b8477aa36607	Brian Peters’s midyear LD-203 report, including the comments
+1976505.fec	https://docquery.fec.gov/dcdev/posted/1976505.fec	2026-12-18T00:43:32Z	1306191e012872b8fc7dc7e5e2269a0e26a23cf310355f6d4042bb212203ac13	AnthroPAC’s April 2026 report, payroll receipt on line 14

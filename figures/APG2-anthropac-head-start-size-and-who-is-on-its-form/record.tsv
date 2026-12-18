@@ -1,0 +1,37 @@
+id	card	what	value	how
+N	all	members serving Nov. 26, 2026	533	rows of record/apg1_members.tsv
+B73	1	members whose committees got both	73	rows of record/timing_73.tsv
+REG	1	AnthroPAC registered (Form 1, item 2)	2026-04-03	record/originals/fec_form1_1957481.html
+D1	1	AnthroPAC's first payments	2026-06-29	earliest first_pac of record/timing_73.tsv
+G1	1	first personal gift before registration	41	record/head_start.tsv group G1
+G2	1	after registration, before the first payments	11	group G2
+G3	1	after the first payments, before AnthroPAC first paid the member	14	group G3
+G4	1	AnthroPAC first	7	group G4
+P	2	AnthroPAC recipients	87	record/apg1_members.tsv anthropac = yes
+PAC.usd	2	AnthroPAC net to the 87	215000.00	record/size.tsv
+PAC.r	2	the same, to the dollar	215,000	PAC.usd rounded
+PERS.usd	2	personal gifts to committees tied to the same recipients	3959020.98	record/size.tsv: equal for the 87 and the 73
+PERS.r	2	the same, to the dollar	3,959,021	PERS.usd rounded
+NONE	2	recipients without personal gifts	14	record/size.tsv
+SCALE	2	the one scale of both bars, dollars	4000000	drawn
+C66	3	members where personal gifts came first	66	record/gifts_of_3500.tsv
+C40	3	$3,500 or more from one donor across elections, Nov. 26 table	40	block A
+C18	3	a $3,500 joint-fundraiser share in the campaign report	18	block B
+C58	3	with either	58	blocks A and B
+C8	3	neither	8	block C
+L7	4	the lobbyist's reported personal gifts	7	record/lobbyist_gifts.tsv
+L.usd	4	the total, dollars	5,750	record/lobbyist_gifts.tsv usd
+L5	4	members AnthroPAC later paid	5	days not -
+LMIN	4	fewest days	40	record/lobbyist_gifts.tsv
+LMAX	4	most days	337	record/lobbyist_gifts.tsv
+PB	LIMITS	personal dollars before the first AnthroPAC payment to the member, percent	70.5	record/size.tsv
+PS	LIMITS	on the same date, percent	0.7	record/size.tsv
+PA	LIMITS	later, percent	28.7	record/size.tsv
+CMP.f	LIMITS	with the $3,500 evidence by June 28, 2026, later paid	36 of 78	record/comparison_135.tsv
+CMP.o	LIMITS	the others, later paid	16 of 57	record/comparison_135.tsv
+ALT.P	LIMITS	recipients on AnthroPAC's own reports alone	88	record/four_committee_comparisons.tsv: members whose only net comes back on the recipient refunds
+ALT.usd	LIMITS	AnthroPAC dollars on its own reports alone	220,000	PAC.usd plus the refunds in the recipients' reports
+ALT.pers	LIMITS	personal gifts to those recipients	3,984,020.98	record/apg1_members.tsv
+ALT.both	LIMITS	members with both kinds of money on that count	74	record/apg1_members.tsv
+ALT.same	LIMITS	members whose first personal gift falls on the date of the PAC payment	1	record/four_committee_comparisons.tsv
+CMP.alike	LIMITS	members in groups with both kinds	36	record/comparison_135.tsv

@@ -1,0 +1,95 @@
+what	members	usd	source	source_line
+AnthroPAC net to the 87 recipients	87	215000.00	record/apg1_members.tsv, anthropac_net_usd where anthropac = yes	-
+personal gifts to the 87 recipients	87	3959020.98	record/apg1_members.tsv, personal_usd_since_2025 where anthropac = yes	-
+personal gifts to the 73 with both	73	3959020.98	record/timing_73.tsv, dollars_before + dollars_same_day + dollars_after	2-74
+personal gifts to the other 14 recipients	14	0.00	record/apg1_members.tsv: baumgartner, bera, bilirakis, cantwell, conaway, franklin, menendez, moore-ut, moreno, nunn, onder, ruiz, schumer, scott-fl	-
+personal dollars before the first AnthroPAC payment to the member	73	2792650.92	record/timing_73.tsv dollars_before	2-74
+personal dollars on the date of that payment	73	28500.00	record/timing_73.tsv dollars_same_day	2-74
+personal dollars after it	73	1137870.06	record/timing_73.tsv dollars_after	2-74
+one recipient: aguilar	1	3500.00 net AnthroPAC; 30000.00 personal	record/apg1_members.tsv	4
+one recipient: amo	1	3500.00 net AnthroPAC; 29250.00 personal	record/apg1_members.tsv	8
+one recipient: balderson	1	3500.00 net AnthroPAC; 30000.00 personal	record/apg1_members.tsv	17
+one recipient: banks	1	2500.00 net AnthroPAC; 67000.00 personal	record/apg1_members.tsv	20
+one recipient: barrett	1	2500.00 net AnthroPAC; 50000.00 personal	record/apg1_members.tsv	24
+one recipient: baumgartner	1	1500.00 net AnthroPAC; 0.00 personal	record/apg1_members.tsv	25
+one recipient: bera	1	1500.00 net AnthroPAC; 0.00 personal	record/apg1_members.tsv	32
+one recipient: bilirakis	1	3500.00 net AnthroPAC; 0.00 personal	record/apg1_members.tsv	38
+one recipient: blumenthal	1	3500.00 net AnthroPAC; 107000.00 personal	record/apg1_members.tsv	42
+one recipient: britt	1	3500.00 net AnthroPAC; 69500.00 personal	record/apg1_members.tsv	52
+one recipient: budd	1	2500.00 net AnthroPAC; 86000.00 personal	record/apg1_members.tsv	56
+one recipient: cantwell	1	3500.00 net AnthroPAC; 0.00 personal	record/apg1_members.tsv	63
+one recipient: capito	1	3500.00 net AnthroPAC; 104000.00 personal	record/apg1_members.tsv	64
+one recipient: carter	1	2500.00 net AnthroPAC; 44500.00 personal	record/apg1_members.tsv	68
+one recipient: conaway	1	1250.00 net AnthroPAC; 0.00 personal	record/apg1_members.tsv	93
+one recipient: coons	1	2500.00 net AnthroPAC; 33000.00 personal	record/apg1_members.tsv	94
+one recipient: cotton	1	2500.00 net AnthroPAC; 106000.00 personal	record/apg1_members.tsv	98
+one recipient: cramer	1	1000.00 net AnthroPAC; 57000.00 personal	record/apg1_members.tsv	101
+one recipient: crawford	1	1000.00 net AnthroPAC; 45500.00 personal	record/apg1_members.tsv	105
+one recipient: cuellar	1	2500.00 net AnthroPAC; 41000.00 personal	record/apg1_members.tsv	110
+one recipient: davis	1	1250.00 net AnthroPAC; 10600.00 personal	record/apg1_members.tsv	115
+one recipient: emmer	1	3500.00 net AnthroPAC; 50330.58 personal	record/apg1_members.tsv	137
+one recipient: fong	1	3500.00 net AnthroPAC; 7000.00 personal	record/apg1_members.tsv	161
+one recipient: franklin	1	2500.00 net AnthroPAC; 0.00 personal	record/apg1_members.tsv	166
+one recipient: fry	1	2500.00 net AnthroPAC; 35000.00 personal	record/apg1_members.tsv	169
+one recipient: gonzalez	1	1500.00 net AnthroPAC; 7000.00 personal	record/apg1_members.tsv	187
+one recipient: gooden	1	1000.00 net AnthroPAC; 17000.00 personal	record/apg1_members.tsv	188
+one recipient: guthrie	1	3500.00 net AnthroPAC; 147413.22 personal	record/apg1_members.tsv	201
+one recipient: hagerty	1	2000.00 net AnthroPAC; 7000.00 personal	record/apg1_members.tsv	203
+one recipient: harrigan	1	2500.00 net AnthroPAC; 7000.00 personal	record/apg1_members.tsv	207
+one recipient: heinrich	1	3500.00 net AnthroPAC; 7500.00 personal	record/apg1_members.tsv	214
+one recipient: hern	1	1000.00 net AnthroPAC; 50000.00 personal	record/apg1_members.tsv	215
+one recipient: hill	1	1500.00 net AnthroPAC; 34000.00 personal	record/apg1_members.tsv	218
+one recipient: himes	1	2000.00 net AnthroPAC; 29000.00 personal	record/apg1_members.tsv	219
+one recipient: houchin	1	1000.00 net AnthroPAC; 18400.00 personal	record/apg1_members.tsv	224
+one recipient: hudson	1	2500.00 net AnthroPAC; 50000.00 personal	record/apg1_members.tsv	228
+one recipient: huizenga	1	3500.00 net AnthroPAC; 30000.00 personal	record/apg1_members.tsv	230
+one recipient: husted	1	2500.00 net AnthroPAC; 108500.00 personal	record/apg1_members.tsv	233
+one recipient: kaptur	1	1500.00 net AnthroPAC; 4500.00 personal	record/apg1_members.tsv	255
+one recipient: kelly	1	3500.00 net AnthroPAC; 19160.00 personal	record/apg1_members.tsv	258
+one recipient: knott	1	1000.00 net AnthroPAC; 25500.00 personal	record/apg1_members.tsv	272
+one recipient: lahood	1	1500.00 net AnthroPAC; 30500.00 personal	record/apg1_members.tsv	276
+one recipient: lee	1	1250.00 net AnthroPAC; 29100.00 personal	record/apg1_members.tsv	286
+one recipient: lee-fl	1	3500.00 net AnthroPAC; 47000.00 personal	record/apg1_members.tsv	287
+one recipient: letlow	1	1000.00 net AnthroPAC; 36000.00 personal	record/apg1_members.tsv	290
+one recipient: liccardo	1	2000.00 net AnthroPAC; 43500.00 personal	record/apg1_members.tsv	292
+one recipient: lieu	1	3500.00 net AnthroPAC; 84000.00 personal	record/apg1_members.tsv	293
+one recipient: lofgren	1	2000.00 net AnthroPAC; 30500.00 personal	record/apg1_members.tsv	294
+one recipient: lujan	1	3500.00 net AnthroPAC; 84500.00 personal	record/apg1_members.tsv	297
+one recipient: mast	1	2500.00 net AnthroPAC; 57000.00 personal	record/apg1_members.tsv	312
+one recipient: mcclain	1	1000.00 net AnthroPAC; 47000.00 personal	record/apg1_members.tsv	318
+one recipient: mccormick	1	2000.00 net AnthroPAC; 91000.00 personal	record/apg1_members.tsv	323
+one recipient: meeks	1	2500.00 net AnthroPAC; 53000.00 personal	record/apg1_members.tsv	330
+one recipient: menendez	1	1500.00 net AnthroPAC; 0.00 personal	record/apg1_members.tsv	333
+one recipient: moody	1	2000.00 net AnthroPAC; 125000.00 personal	record/apg1_members.tsv	345
+one recipient: moore-ut	1	2500.00 net AnthroPAC; 0.00 personal	record/apg1_members.tsv	349
+one recipient: moran	1	2500.00 net AnthroPAC; 60500.00 personal	record/apg1_members.tsv	352
+one recipient: moreno	1	3500.00 net AnthroPAC; 0.00 personal	record/apg1_members.tsv	355
+one recipient: mullin	1	2000.00 net AnthroPAC; 39000.00 personal	record/apg1_members.tsv	360
+one recipient: murray	1	3500.00 net AnthroPAC; 49500.00 personal	record/apg1_members.tsv	364
+one recipient: nunn	1	2500.00 net AnthroPAC; 0.00 personal	record/apg1_members.tsv	372
+one recipient: obernolte	1	3500.00 net AnthroPAC; 102257.18 personal	record/apg1_members.tsv	373
+one recipient: onder	1	2500.00 net AnthroPAC; 0.00 personal	record/apg1_members.tsv	378
+one recipient: padilla	1	3500.00 net AnthroPAC; 65050.00 personal	record/apg1_members.tsv	381
+one recipient: pallone	1	2500.00 net AnthroPAC; 68300.00 personal	record/apg1_members.tsv	382
+one recipient: panetta	1	1500.00 net AnthroPAC; 3500.00 personal	record/apg1_members.tsv	384
+one recipient: pfluger	1	2500.00 net AnthroPAC; 5000.00 personal	record/apg1_members.tsv	394
+one recipient: reed	1	3500.00 net AnthroPAC; 58500.00 personal	record/apg1_members.tsv	403
+one recipient: reschenthaler	1	3500.00 net AnthroPAC; 30000.00 personal	record/apg1_members.tsv	404
+one recipient: ricketts	1	2000.00 net AnthroPAC; 234500.00 personal	record/apg1_members.tsv	405
+one recipient: risch	1	5000.00 net AnthroPAC; 63000.00 personal	record/apg1_members.tsv	407
+one recipient: rivet	1	1500.00 net AnthroPAC; 24000.00 personal	record/apg1_members.tsv	409
+one recipient: rogers	1	2500.00 net AnthroPAC; 45000.00 personal	record/apg1_members.tsv	410
+one recipient: rounds	1	1500.00 net AnthroPAC; 161600.00 personal	record/apg1_members.tsv	415
+one recipient: ruiz	1	1250.00 net AnthroPAC; 0.00 personal	record/apg1_members.tsv	418
+one recipient: schatz	1	3500.00 net AnthroPAC; 62500.00 personal	record/apg1_members.tsv	429
+one recipient: schiff	1	3500.00 net AnthroPAC; 99500.00 personal	record/apg1_members.tsv	430
+one recipient: schmitt	1	1000.00 net AnthroPAC; 60123.00 personal	record/apg1_members.tsv	432
+one recipient: schumer	1	3500.00 net AnthroPAC; 0.00 personal	record/apg1_members.tsv	437
+one recipient: scott-fl	1	2500.00 net AnthroPAC; 0.00 personal	record/apg1_members.tsv	440
+one recipient: sheehy	1	3500.00 net AnthroPAC; 52000.00 personal	record/apg1_members.tsv	447
+one recipient: smith	1	2000.00 net AnthroPAC; 65000.00 personal	record/apg1_members.tsv	453
+one recipient: trahan	1	3500.00 net AnthroPAC; 43500.00 personal	record/apg1_members.tsv	493
+one recipient: tran	1	1500.00 net AnthroPAC; 31650.00 personal	record/apg1_members.tsv	494
+one recipient: warner	1	2500.00 net AnthroPAC; 133000.00 personal	record/apg1_members.tsv	513
+one recipient: warnock	1	2500.00 net AnthroPAC; 40000.00 personal	record/apg1_members.tsv	514
+one recipient: wittman	1	3500.00 net AnthroPAC; 39287.00 personal	record/apg1_members.tsv	529

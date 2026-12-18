@@ -1,0 +1,229 @@
+company	committees	variant	measure	first_recipients	first_with	first_others	first_others_with	first_gap	first_mark	blind_recipients	blind_with	blind_others	blind_others_with	blind_gap	blind_mark	cells_that_differ	gap_difference_points
+anthropic	all tied committees	A	M1	87	74	446	134	55.01	-	87	74	446	134	55.0	-	none	+0.0
+anthropic	all tied committees	A	M2	87	74	446	141	53.44	-	87	74	446	141	53.4	-	none	+0.0
+anthropic	all tied committees	B	M1	87	74	446	134	55.01	-	87	74	446	134	55.0	-	none	+0.0
+anthropic	all tied committees	B	M2	87	74	446	141	53.44	-	87	74	446	141	53.4	-	none	+0.0
+anthropic	all tied committees	C	M1	87	74	446	134	55.01	-	87	74	446	134	55.0	-	none	+0.0
+anthropic	all tied committees	C	M2	87	74	446	141	53.44	-	87	74	446	141	53.4	-	none	+0.0
+anthropic	campaign committees only	A	M1	76	64	457	144	52.70	-	78	66	455	142	53.4	-	recipients,with,others,others_with	-0.7
+anthropic	campaign committees only	A	M2	76	64	457	151	51.17	-	78	66	455	149	51.9	-	recipients,with,others,others_with	-0.7
+anthropic	campaign committees only	B	M1	76	64	457	144	52.70	-	78	66	455	142	53.4	-	recipients,with,others,others_with	-0.7
+anthropic	campaign committees only	B	M2	76	64	457	151	51.17	-	78	66	455	149	51.9	-	recipients,with,others,others_with	-0.7
+anthropic	campaign committees only	C	M1	76	64	457	144	52.70	-	78	66	455	142	53.4	-	recipients,with,others,others_with	-0.7
+anthropic	campaign committees only	C	M2	76	64	457	151	51.17	-	78	66	455	149	51.9	-	recipients,with,others,others_with	-0.7
+microsoft	all tied committees	A	M1	191	74	342	60	21.20	-	185	72	348	62	21.1	-	recipients,with,others,others_with	+0.1
+microsoft	all tied committees	A	M2	191	111	342	148	14.84	-	185	108	348	151	15.0	-	recipients,with,others,others_with	-0.2
+microsoft	all tied committees	B	M1	45	21	488	113	23.51	-	32	15	501	119	23.1	-	recipients,with,others,others_with	+0.4
+microsoft	all tied committees	B	M2	45	29	488	230	17.31	-	32	21	501	238	18.1	-	recipients,with,others,others_with	-0.8
+microsoft	all tied committees	C	M1	94	49	439	85	32.77	-	90	48	443	86	33.9	-	recipients,with,others,others_with	-1.1
+microsoft	all tied committees	C	M2	94	67	439	192	27.54	-	90	65	443	194	28.4	-	recipients,with,others,others_with	-0.9
+microsoft	campaign committees only	A	M1	151	59	382	75	19.44	-	146	58	387	76	20.1	-	recipients,with,others,others_with	-0.7
+microsoft	campaign committees only	A	M2	151	84	382	175	9.82	-	146	82	387	177	10.4	-	recipients,with,others,others_with	-0.6
+microsoft	campaign committees only	B	M1	32	12	501	122	13.15	-	22	9	511	125	16.4	-	recipients,with,others,others_with	-3.2
+microsoft	campaign committees only	B	M2	32	18	501	241	8.15	-	22	13	511	246	11.0	-	recipients,with,others,others_with	-2.8
+microsoft	campaign committees only	C	M1	92	47	441	87	31.36	-	88	45	445	89	31.1	-	recipients,with,others,others_with	+0.3
+microsoft	campaign committees only	C	M2	92	58	441	201	17.47	-	88	55	445	204	16.7	-	recipients,with,others,others_with	+0.8
+google	all tied committees	A	M1	262	109	271	67	16.88	-	245	104	288	72	17.4	-	recipients,with,others,others_with	-0.5
+google	all tied committees	A	M2	262	163	271	119	18.30	-	245	153	288	129	17.7	-	recipients,with,others,others_with	+0.6
+google	all tied committees	B	M1	108	46	425	130	12.00	-	72	28	461	148	6.8	-	recipients,with,others,others_with	+5.2
+google	all tied committees	B	M2	108	68	425	214	12.61	-	72	40	461	242	3.1	-	recipients,with,others,others_with	+9.5
+google	all tied committees	C	M1	88	53	445	123	32.59	-	118	63	415	113	26.2	-	recipients,with,others,others_with	+6.4
+google	all tied committees	C	M2	88	69	445	213	30.54	-	118	85	415	197	24.6	-	recipients,with,others,others_with	+5.9
+google	campaign committees only	A	M1	228	101	305	75	19.71	-	215	98	318	78	21.1	-	recipients,with,others,others_with	-1.4
+google	campaign committees only	A	M2	228	145	305	137	18.68	-	215	138	318	144	18.9	-	recipients,with,others,others_with	-0.2
+google	campaign committees only	B	M1	84	36	449	140	11.68	-	60	24	473	152	7.9	-	recipients,with,others,others_with	+3.8
+google	campaign committees only	B	M2	84	52	449	230	10.68	-	60	35	473	247	6.1	-	recipients,with,others,others_with	+4.6
+google	campaign committees only	C	M1	97	58	436	118	32.73	-	88	52	445	124	31.2	-	recipients,with,others,others_with	+1.5
+google	campaign committees only	C	M2	97	68	436	214	21.02	-	88	62	445	220	21.0	-	recipients,with,others,others_with	+0.0
+comcast	all tied committees	A	M1	257	60	276	30	12.48	-	254	60	279	30	12.9	-	recipients,others	-0.4
+comcast	all tied committees	A	M2	257	121	276	83	17.01	-	254	121	279	83	17.9	-	recipients,others	-0.9
+comcast	all tied committees	B	M1	121	35	412	55	15.58	-	103	28	430	62	12.8	-	recipients,with,others,others_with	+2.8
+comcast	all tied committees	B	M2	121	70	412	134	25.33	-	103	59	430	145	23.6	-	recipients,with,others,others_with	+1.7
+comcast	all tied committees	C	M1	87	41	446	49	36.14	-	87	38	446	52	32.0	-	with,others_with	+4.1
+comcast	all tied committees	C	M2	87	56	446	148	31.18	-	87	55	446	149	29.8	-	with,others_with	+1.4
+comcast	campaign committees only	A	M1	201	50	332	40	12.83	-	198	50	335	40	13.3	-	recipients,others	-0.5
+comcast	campaign committees only	A	M2	201	96	332	108	15.23	-	198	96	335	108	16.2	-	recipients,others	-1.0
+comcast	campaign committees only	B	M1	92	23	441	67	9.81	-	81	19	452	71	7.7	-	recipients,with,others,others_with	+2.1
+comcast	campaign committees only	B	M2	92	49	441	155	18.11	-	81	43	452	161	17.5	-	recipients,with,others,others_with	+0.6
+comcast	campaign committees only	C	M1	129	44	404	46	22.72	-	127	44	406	46	23.3	-	recipients,others	-0.6
+comcast	campaign committees only	C	M2	129	71	404	133	22.12	-	127	71	406	133	23.1	-	recipients,others	-1.0
+amazon	all tied committees	A	M1	261	66	272	46	8.38	-	261	66	272	46	8.4	-	none	-0.0
+amazon	all tied committees	A	M2	261	166	272	173	-0.00	-	261	166	272	173	-0.0	-	none	+0.0
+amazon	all tied committees	B	M1	49	11	484	101	1.58	-	49	11	484	101	1.6	-	none	-0.0
+amazon	all tied committees	B	M2	49	35	484	304	8.62	-	49	35	484	304	8.6	-	none	+0.0
+amazon	all tied committees	C	M1	88	36	445	76	23.83	-	88	36	445	76	23.8	-	none	+0.0
+amazon	all tied committees	C	M2	88	67	445	272	15.01	-	88	67	445	272	15.0	-	none	+0.0
+amazon	campaign committees only	A	M1	213	56	320	56	8.79	-	213	56	320	56	8.8	-	none	-0.0
+amazon	campaign committees only	A	M2	213	133	320	206	-1.93	-	213	133	320	206	-1.9	-	none	-0.0
+amazon	campaign committees only	B	M1	47	11	486	101	2.62	-	47	11	486	101	2.6	-	none	+0.0
+amazon	campaign committees only	B	M2	47	34	486	305	9.58	-	47	34	486	305	9.6	-	none	-0.0
+amazon	campaign committees only	C	M1	100	40	433	72	23.37	-	100	40	433	72	23.4	-	none	-0.0
+amazon	campaign committees only	C	M2	100	73	433	266	11.57	-	100	73	433	266	11.6	-	none	-0.0
+goldman_sachs	all tied committees	A	M1	163	38	370	39	12.77	-	162	38	371	39	12.9	-	recipients,others	-0.1
+goldman_sachs	all tied committees	A	M2	163	59	370	68	17.82	-	162	59	371	68	18.1	-	recipients,others	-0.3
+goldman_sachs	all tied committees	B	M1	59	14	474	63	10.44	-	52	12	481	65	9.6	-	recipients,with,others,others_with	+0.8
+goldman_sachs	all tied committees	B	M2	59	21	474	106	13.23	-	52	20	481	107	16.2	-	recipients,with,others,others_with	-3.0
+goldman_sachs	all tied committees	C	M1	87	30	446	47	23.94	-	92	30	441	47	22.0	-	recipients,others	+1.9
+goldman_sachs	all tied committees	C	M2	87	41	446	86	27.84	-	92	43	441	84	27.7	-	recipients,with,others,others_with	+0.1
+goldman_sachs	campaign committees only	A	M1	151	36	382	41	13.11	-	149	36	384	41	13.5	-	recipients,others	-0.4
+goldman_sachs	campaign committees only	A	M2	151	56	382	71	18.50	-	149	56	384	71	19.1	-	recipients,others	-0.6
+goldman_sachs	campaign committees only	B	M1	53	11	480	66	7.00	-	45	9	488	68	6.1	-	recipients,with,others,others_with	+0.9
+goldman_sachs	campaign committees only	B	M2	53	18	480	109	11.25	-	45	16	488	111	12.8	-	recipients,with,others,others_with	-1.6
+goldman_sachs	campaign committees only	C	M1	99	31	434	46	20.71	-	96	31	437	46	21.8	-	recipients,others	-1.1
+goldman_sachs	campaign committees only	C	M2	99	46	434	81	27.80	-	96	46	437	81	29.4	-	recipients,others	-1.6
+meta	all tied committees	A	M1	96	31	437	65	17.42	-	85	29	448	67	19.2	-	recipients,with,others,others_with	-1.8
+meta	all tied committees	A	M2	96	48	437	143	17.28	-	85	44	448	147	19.0	-	recipients,with,others,others_with	-1.7
+meta	all tied committees	B	M1	25	6	508	90	6.28	-	0	0	533	96	nan	cannot move	recipients,with,others,others_with,mark	+nan
+meta	all tied committees	B	M2	25	10	508	181	4.37	-	0	0	533	191	nan	cannot move	recipients,with,others,others_with,mark	+nan
+meta	all tied committees	C	M1	96	31	437	65	17.42	-	85	29	448	67	19.2	-	recipients,with,others,others_with	-1.8
+meta	all tied committees	C	M2	96	48	437	143	17.28	-	85	44	448	147	19.0	-	recipients,with,others,others_with	-1.7
+meta	campaign committees only	A	M1	93	31	440	65	18.56	-	81	29	452	67	21.0	-	recipients,with,others,others_with	-2.4
+meta	campaign committees only	A	M2	93	47	440	144	17.81	-	81	43	452	148	20.3	-	recipients,with,others,others_with	-2.5
+meta	campaign committees only	B	M1	24	5	509	91	2.96	-	0	0	533	96	nan	cannot move	recipients,with,others,others_with,mark	+nan
+meta	campaign committees only	B	M2	24	9	509	182	1.74	-	0	0	533	191	nan	cannot move	recipients,with,others,others_with,mark	+nan
+meta	campaign committees only	C	M1	93	31	440	65	18.56	-	81	29	452	67	21.0	-	recipients,with,others,others_with	-2.4
+meta	campaign committees only	C	M2	93	47	440	144	17.81	-	81	43	452	148	20.3	-	recipients,with,others,others_with	-2.5
+att	all tied committees	A	M1	329	57	204	33	1.15	-	322	54	211	36	-0.3	-	recipients,with,others,others_with	+1.4
+att	all tied committees	A	M2	329	185	204	112	1.33	-	322	182	211	115	2.0	-	recipients,with,others,others_with	-0.7
+att	all tied committees	B	M1	171	27	362	63	-1.61	-	145	23	388	67	-1.4	-	recipients,with,others,others_with	-0.2
+att	all tied committees	B	M2	171	102	362	195	5.78	-	145	87	388	210	5.9	-	recipients,with,others,others_with	-0.1
+att	all tied committees	C	M1	94	24	439	66	10.50	-	87	24	446	66	12.8	-	recipients,others	-2.3
+att	all tied committees	C	M2	94	55	439	242	3.39	-	87	53	446	244	6.2	-	recipients,with,others,others_with	-2.8
+att	campaign committees only	A	M1	308	52	225	38	-0.01	-	301	49	232	41	-1.4	-	recipients,with,others,others_with	+1.4
+att	campaign committees only	A	M2	308	170	225	127	-1.25	-	301	166	232	131	-1.3	-	recipients,with,others,others_with	+0.1
+att	campaign committees only	B	M1	161	25	372	65	-1.95	-	136	21	397	69	-1.9	-	recipients,with,others,others_with	-0.1
+att	campaign committees only	B	M2	161	96	372	201	5.60	-	136	81	397	216	5.2	-	recipients,with,others,others_with	+0.4
+att	campaign committees only	C	M1	98	26	435	64	11.82	-	91	25	442	65	12.8	-	recipients,with,others,others_with	-1.0
+att	campaign committees only	C	M2	98	57	435	240	2.99	-	91	52	442	245	1.7	-	recipients,with,others,others_with	+1.3
+qualcomm	all tied committees	A	M1	28	8	505	27	23.22	-	21	8	512	27	32.8	-	recipients,others	-9.6
+qualcomm	all tied committees	A	M2	28	12	505	96	23.85	-	21	10	512	98	28.5	-	recipients,with,others,others_with	-4.6
+qualcomm	all tied committees	B	M1	12	3	521	32	18.86	cannot move	3	2	530	33	60.4	cannot move	recipients,with,others,others_with	-41.5
+qualcomm	all tied committees	B	M2	12	5	521	103	21.90	cannot move	3	2	530	106	46.7	cannot move	recipients,with,others,others_with	-24.8
+qualcomm	all tied committees	C	M1	28	8	505	27	23.22	-	21	8	512	27	32.8	-	recipients,others	-9.6
+qualcomm	all tied committees	C	M2	28	12	505	96	23.85	-	21	10	512	98	28.5	-	recipients,with,others,others_with	-4.6
+qualcomm	campaign committees only	A	M1	22	7	511	28	26.34	-	16	7	517	28	38.3	cannot move	recipients,others,mark	-12.0
+qualcomm	campaign committees only	A	M2	22	10	511	98	26.28	-	16	9	517	99	37.1	cannot move	recipients,with,others,others_with,mark	-10.8
+qualcomm	campaign committees only	B	M1	9	2	524	33	15.92	cannot move	3	2	530	33	60.4	cannot move	recipients,others	-44.5
+qualcomm	campaign committees only	B	M2	9	3	524	105	13.30	cannot move	3	2	530	106	46.7	cannot move	recipients,with,others,others_with	-33.4
+qualcomm	campaign committees only	C	M1	22	7	511	28	26.34	-	16	7	517	28	38.3	cannot move	recipients,others,mark	-12.0
+qualcomm	campaign committees only	C	M2	22	10	511	98	26.28	-	16	9	517	99	37.1	cannot move	recipients,with,others,others_with,mark	-10.8
+jpmorgan_chase	all tied committees	A	M1	179	45	354	67	6.21	-	178	45	355	67	6.4	-	recipients,others	-0.2
+jpmorgan_chase	all tied committees	A	M2	179	83	354	149	4.28	-	178	83	355	149	4.7	-	recipients,others	-0.4
+jpmorgan_chase	all tied committees	B	M1	42	9	491	103	0.45	-	32	6	501	106	-2.4	-	recipients,with,others,others_with	+2.9
+jpmorgan_chase	all tied committees	B	M2	42	21	491	211	7.03	-	32	17	501	215	10.2	-	recipients,with,others,others_with	-3.2
+jpmorgan_chase	all tied committees	C	M1	92	32	441	80	16.64	-	90	31	443	81	16.2	-	recipients,with,others,others_with	+0.4
+jpmorgan_chase	all tied committees	C	M2	92	53	441	179	17.02	-	90	52	443	180	17.1	-	recipients,with,others,others_with	-0.1
+jpmorgan_chase	campaign committees only	A	M1	153	39	380	73	6.28	-	153	40	380	72	7.2	-	with,others_with	-0.9
+jpmorgan_chase	campaign committees only	A	M2	153	71	380	161	4.04	-	153	72	380	160	5.0	-	with,others_with	-1.0
+jpmorgan_chase	campaign committees only	B	M1	34	6	499	106	-3.60	-	25	4	508	108	-5.3	-	recipients,with,others,others_with	+1.7
+jpmorgan_chase	campaign committees only	B	M2	34	16	499	216	3.77	-	25	13	508	219	8.9	-	recipients,with,others,others_with	-5.1
+jpmorgan_chase	campaign committees only	C	M1	117	37	416	75	13.60	-	113	36	420	76	13.8	-	recipients,with,others,others_with	-0.2
+jpmorgan_chase	campaign committees only	C	M2	117	58	416	174	7.75	-	113	57	420	175	8.8	-	recipients,with,others,others_with	-1.1
+boeing	all tied committees	A	M1	306	37	227	25	1.08	-	305	37	228	25	1.2	-	recipients,others	-0.1
+boeing	all tied committees	A	M2	306	164	227	134	-5.44	-	305	163	228	135	-5.8	-	recipients,with,others,others_with	+0.4
+boeing	all tied committees	B	M1	134	15	399	47	-0.59	-	127	15	406	47	0.2	-	recipients,others	-0.8
+boeing	all tied committees	B	M2	134	71	399	227	-3.91	-	127	69	406	229	-2.1	-	recipients,with,others,others_with	-1.8
+boeing	all tied committees	C	M1	99	29	434	33	21.69	-	97	28	436	34	21.1	-	recipients,with,others,others_with	+0.6
+boeing	all tied committees	C	M2	99	63	434	235	9.49	-	97	61	436	237	8.5	-	recipients,with,others,others_with	+1.0
+boeing	campaign committees only	A	M1	287	36	246	26	1.97	-	286	36	247	26	2.1	-	recipients,others	-0.1
+boeing	campaign committees only	A	M2	287	153	246	145	-5.63	-	286	152	247	146	-6.0	-	recipients,with,others,others_with	+0.4
+boeing	campaign committees only	B	M1	112	8	421	54	-5.68	-	106	8	427	54	-5.1	-	recipients,others	-0.6
+boeing	campaign committees only	B	M2	112	56	421	242	-7.48	-	106	54	427	244	-6.2	-	recipients,with,others,others_with	-1.3
+boeing	campaign committees only	C	M1	87	26	446	36	21.81	-	90	25	443	37	19.4	-	recipients,with,others,others_with	+2.4
+boeing	campaign committees only	C	M2	87	53	446	245	5.99	-	90	55	443	243	6.3	-	recipients,with,others,others_with	-0.3
+pfizer	all tied committees	A	M1	201	12	332	22	-0.66	-	196	11	337	23	-1.2	-	recipients,with,others,others_with	+0.5
+pfizer	all tied committees	A	M2	201	56	332	87	1.66	-	196	55	337	88	1.9	-	recipients,with,others,others_with	-0.2
+pfizer	all tied committees	B	M1	68	4	465	30	-0.57	-	49	2	484	32	-2.5	-	recipients,with,others,others_with	+1.9
+pfizer	all tied committees	B	M2	68	25	465	118	11.39	-	49	19	484	124	13.2	-	recipients,with,others,others_with	-1.8
+pfizer	all tied committees	C	M1	95	6	438	28	-0.08	-	95	6	438	28	-0.1	-	none	+0.0
+pfizer	all tied committees	C	M2	95	29	438	114	4.50	-	95	29	438	114	4.5	-	none	+0.0
+pfizer	campaign committees only	A	M1	176	10	357	24	-1.04	-	170	9	363	25	-1.6	-	recipients,with,others,others_with	+0.6
+pfizer	campaign committees only	A	M2	176	50	357	93	2.36	-	170	49	363	94	2.9	-	recipients,with,others,others_with	-0.5
+pfizer	campaign committees only	B	M1	57	3	476	31	-1.25	-	40	1	493	33	-4.2	-	recipients,with,others,others_with	+3.0
+pfizer	campaign committees only	B	M2	57	20	476	123	9.25	-	40	13	493	130	6.1	-	recipients,with,others,others_with	+3.2
+pfizer	campaign committees only	C	M1	88	5	445	29	-0.84	-	87	5	446	29	-0.8	-	recipients,others	-0.0
+pfizer	campaign committees only	C	M2	88	25	445	118	1.89	-	87	24	446	119	0.9	-	recipients,with,others,others_with	+1.0
+lockheed_martin	all tied committees	A	M1	326	44	207	23	2.39	-	324	44	209	23	2.6	-	recipients,others	-0.2
+lockheed_martin	all tied committees	A	M2	326	154	207	89	4.24	-	324	153	209	90	4.2	-	recipients,with,others,others_with	+0.0
+lockheed_martin	all tied committees	B	M1	188	24	345	43	0.30	-	144	18	389	49	-0.1	-	recipients,with,others,others_with	+0.4
+lockheed_martin	all tied committees	B	M2	188	81	345	162	-3.87	-	144	65	389	178	-0.6	-	recipients,with,others,others_with	-3.3
+lockheed_martin	all tied committees	C	M1	88	26	445	41	20.33	-	93	26	440	41	18.6	-	recipients,others	+1.7
+lockheed_martin	all tied committees	C	M2	88	49	445	194	12.09	-	93	49	440	194	8.6	-	recipients,others	+3.5
+lockheed_martin	campaign committees only	A	M1	304	41	229	26	2.13	-	299	41	234	26	2.6	-	recipients,others	-0.5
+lockheed_martin	campaign committees only	A	M2	304	136	229	107	-1.99	-	299	134	234	109	-1.8	-	recipients,with,others,others_with	-0.2
+lockheed_martin	campaign committees only	B	M1	158	15	375	52	-4.37	-	125	14	408	53	-1.8	-	recipients,with,others,others_with	-2.6
+lockheed_martin	campaign committees only	B	M2	158	61	375	182	-9.93	-	125	53	408	190	-4.2	-	recipients,with,others,others_with	-5.7
+lockheed_martin	campaign committees only	C	M1	94	26	439	41	18.32	-	124	32	409	35	17.2	-	recipients,with,others,others_with	+1.1
+lockheed_martin	campaign committees only	C	M2	94	52	439	191	11.81	-	124	70	409	173	14.2	-	recipients,with,others,others_with	-2.4
+walmart	all tied committees	A	M1	344	39	189	27	-2.95	-	344	39	189	27	-2.9	-	none	-0.1
+walmart	all tied committees	A	M2	344	211	189	117	-0.57	-	344	211	189	117	-0.6	-	none	+0.0
+walmart	all tied committees	B	M1	118	13	415	53	-1.75	-	113	12	420	54	-2.2	-	recipients,with,others,others_with	+0.5
+walmart	all tied committees	B	M2	118	76	415	252	3.68	-	113	73	420	255	3.9	-	recipients,with,others,others_with	-0.2
+walmart	all tied committees	C	M1	105	19	428	47	7.11	-	107	20	426	46	7.9	-	recipients,with,others,others_with	-0.8
+walmart	all tied committees	C	M2	105	73	428	255	9.94	-	107	74	426	254	9.5	-	recipients,with,others,others_with	+0.4
+walmart	campaign committees only	A	M1	304	33	229	33	-3.56	-	304	33	229	33	-3.6	-	none	+0.0
+walmart	campaign committees only	A	M2	304	181	229	147	-4.65	-	304	181	229	147	-4.7	-	none	+0.0
+walmart	campaign committees only	B	M1	101	8	432	58	-5.51	-	98	8	435	58	-5.2	-	recipients,others	-0.3
+walmart	campaign committees only	B	M2	101	61	432	267	-1.41	-	98	59	435	269	-1.6	-	recipients,with,others,others_with	+0.2
+walmart	campaign committees only	C	M1	96	15	437	51	3.95	-	87	16	446	50	7.2	-	recipients,with,others,others_with	-3.2
+walmart	campaign committees only	C	M2	96	64	437	264	6.25	-	87	59	446	269	7.5	-	recipients,with,others,others_with	-1.2
+nvidia	all tied committees	A	M1	0	0	533	55	nan	cannot move	0	0	533	55	nan	cannot move	none	+nan
+nvidia	all tied committees	A	M2	0	0	533	147	nan	cannot move	0	0	533	147	nan	cannot move	none	+nan
+nvidia	all tied committees	B	M1	0	0	533	55	nan	cannot move	0	0	533	55	nan	cannot move	none	+nan
+nvidia	all tied committees	B	M2	0	0	533	147	nan	cannot move	0	0	533	147	nan	cannot move	none	+nan
+nvidia	all tied committees	C	M1	0	0	533	55	nan	cannot move	0	0	533	55	nan	cannot move	none	+nan
+nvidia	all tied committees	C	M2	0	0	533	147	nan	cannot move	0	0	533	147	nan	cannot move	none	+nan
+nvidia	campaign committees only	A	M1	0	0	533	55	nan	cannot move	0	0	533	55	nan	cannot move	none	+nan
+nvidia	campaign committees only	A	M2	0	0	533	147	nan	cannot move	0	0	533	147	nan	cannot move	none	+nan
+nvidia	campaign committees only	B	M1	0	0	533	55	nan	cannot move	0	0	533	55	nan	cannot move	none	+nan
+nvidia	campaign committees only	B	M2	0	0	533	147	nan	cannot move	0	0	533	147	nan	cannot move	none	+nan
+nvidia	campaign committees only	C	M1	0	0	533	55	nan	cannot move	0	0	533	55	nan	cannot move	none	+nan
+nvidia	campaign committees only	C	M2	0	0	533	147	nan	cannot move	0	0	533	147	nan	cannot move	none	+nan
+broadcom	all tied committees	A	M1	42	7	491	26	11.37	-	42	7	491	26	11.4	-	none	-0.0
+broadcom	all tied committees	A	M2	42	22	491	128	26.31	-	42	22	491	128	26.3	-	none	+0.0
+broadcom	all tied committees	B	M1	34	3	499	30	2.81	-	34	3	499	30	2.8	-	none	+0.0
+broadcom	all tied committees	B	M2	34	17	499	133	23.35	-	34	17	499	133	23.3	-	none	+0.1
+broadcom	all tied committees	C	M1	42	7	491	26	11.37	-	42	7	491	26	11.4	-	none	-0.0
+broadcom	all tied committees	C	M2	42	22	491	128	26.31	-	42	22	491	128	26.3	-	none	+0.0
+broadcom	campaign committees only	A	M1	33	5	500	28	9.55	-	33	5	500	28	9.6	-	none	-0.0
+broadcom	campaign committees only	A	M2	33	17	500	133	24.92	-	33	17	500	133	24.9	-	none	+0.0
+broadcom	campaign committees only	B	M1	26	2	507	31	1.58	-	26	2	507	31	1.6	-	none	-0.0
+broadcom	campaign committees only	B	M2	26	13	507	137	22.98	-	26	13	507	137	23.0	-	none	-0.0
+broadcom	campaign committees only	C	M1	33	5	500	28	9.55	-	33	5	500	28	9.6	-	none	-0.0
+broadcom	campaign committees only	C	M2	33	17	500	133	24.92	-	33	17	500	133	24.9	-	none	+0.0
+micron	all tied committees	A	M1	45	2	488	3	3.83	cannot move	45	2	488	3	3.8	cannot move	none	+0.0
+micron	all tied committees	A	M2	45	9	488	50	9.75	-	45	9	488	50	9.8	-	none	-0.1
+micron	all tied committees	B	M1	26	2	507	3	7.10	cannot move	25	2	508	3	7.4	cannot move	recipients,others	-0.3
+micron	all tied committees	B	M2	26	5	507	54	8.58	-	25	5	508	54	9.4	-	recipients,others	-0.8
+micron	all tied committees	C	M1	45	2	488	3	3.83	cannot move	45	2	488	3	3.8	cannot move	none	+0.0
+micron	all tied committees	C	M2	45	9	488	50	9.75	-	45	9	488	50	9.8	-	none	-0.1
+micron	campaign committees only	A	M1	44	2	489	3	3.93	cannot move	44	2	489	3	3.9	cannot move	none	+0.0
+micron	campaign committees only	A	M2	44	9	489	50	10.23	-	44	9	489	50	10.2	-	none	+0.0
+micron	campaign committees only	B	M1	25	2	508	3	7.41	cannot move	25	2	508	3	7.4	cannot move	none	+0.0
+micron	campaign committees only	B	M2	25	5	508	54	9.37	-	25	5	508	54	9.4	-	none	-0.0
+micron	campaign committees only	C	M1	44	2	489	3	3.93	cannot move	44	2	489	3	3.9	cannot move	none	+0.0
+micron	campaign committees only	C	M2	44	9	489	50	10.23	-	44	9	489	50	10.2	-	none	+0.0
+intel	all tied committees	A	M1	67	9	466	39	5.06	-	49	6	484	42	3.6	-	recipients,with,others,others_with	+1.5
+intel	all tied committees	A	M2	67	40	466	121	33.74	-	49	26	484	135	25.2	-	recipients,with,others,others_with	+8.5
+intel	all tied committees	B	M1	26	5	507	43	10.75	-	5	1	528	47	11.1	cannot move	recipients,with,others,others_with,mark	-0.3
+intel	all tied committees	B	M2	26	17	507	144	36.98	-	5	2	528	159	9.9	cannot move	recipients,with,others,others_with,mark	+27.1
+intel	all tied committees	C	M1	67	9	466	39	5.06	-	49	6	484	42	3.6	-	recipients,with,others,others_with	+1.5
+intel	all tied committees	C	M2	67	40	466	121	33.74	-	49	26	484	135	25.2	-	recipients,with,others,others_with	+8.5
+intel	campaign committees only	A	M1	60	8	473	40	4.88	-	44	5	489	43	2.6	-	recipients,with,others,others_with	+2.3
+intel	campaign committees only	A	M2	60	34	473	127	29.82	-	44	22	489	139	21.6	-	recipients,with,others,others_with	+8.2
+intel	campaign committees only	B	M1	23	5	510	43	13.31	-	5	1	528	47	11.1	cannot move	recipients,with,others,others_with,mark	+2.2
+intel	campaign committees only	B	M2	23	15	510	146	36.59	-	5	2	528	159	9.9	cannot move	recipients,with,others,others_with,mark	+26.7
+intel	campaign committees only	C	M1	60	8	473	40	4.88	-	44	5	489	43	2.6	-	recipients,with,others,others_with	+2.3
+intel	campaign committees only	C	M2	60	34	473	127	29.82	-	44	22	489	139	21.6	-	recipients,with,others,others_with	+8.2
+amd	all tied committees	A	M1	13	2	520	22	11.15	cannot move	6	1	527	23	12.3	cannot move	recipients,with,others,others_with	-1.2
+amd	all tied committees	A	M2	13	3	520	79	7.88	cannot move	6	2	527	80	18.2	cannot move	recipients,with,others,others_with	-10.3
+amd	all tied committees	B	M1	10	1	523	23	5.60	cannot move	1	0	532	24	-4.5	cannot move	recipients,with,others,others_with	+10.1
+amd	all tied committees	B	M2	10	2	523	80	4.70	cannot move	1	1	532	81	84.8	cannot move	recipients,with,others,others_with	-80.1
+amd	all tied committees	C	M1	13	2	520	22	11.15	cannot move	6	1	527	23	12.3	cannot move	recipients,with,others,others_with	-1.2
+amd	all tied committees	C	M2	13	3	520	79	7.88	cannot move	6	2	527	80	18.2	cannot move	recipients,with,others,others_with	-10.3
+amd	campaign committees only	A	M1	10	2	523	22	15.79	cannot move	2	1	531	23	45.7	cannot move	recipients,with,others,others_with	-29.9
+amd	campaign committees only	A	M2	10	2	523	80	4.70	cannot move	2	1	531	81	34.7	cannot move	recipients,with,others,others_with	-30.0
+amd	campaign committees only	B	M1	9	1	524	23	6.72	cannot move	0	0	533	24	nan	cannot move	recipients,with,others,others_with	+nan
+amd	campaign committees only	B	M2	9	1	524	81	-4.35	cannot move	0	0	533	82	nan	cannot move	recipients,with,others,others_with	+nan
+amd	campaign committees only	C	M1	10	2	523	22	15.79	cannot move	2	1	531	23	45.7	cannot move	recipients,with,others,others_with	-29.9
+amd	campaign committees only	C	M2	10	2	523	80	4.70	cannot move	2	1	531	81	34.7	cannot move	recipients,with,others,others_with	-30.0

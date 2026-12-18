@@ -1,0 +1,67 @@
+member_key	member	before_first_PAC	block	source	source_line
+banks	Jim Banks	campaign rows	A	record/member_check.tsv	6
+blumenthal	Richard Blumenthal	campaign rows	A	record/member_check.tsv	9
+capito	Shelley Moore Capito	campaign rows	A	record/member_check.tsv	14
+carter	Troy A. Carter	campaign rows	A	record/member_check.tsv	15
+cotton	Tom Cotton	campaign rows	A	record/member_check.tsv	23
+cramer	Kevin Cramer	campaign rows	A	record/member_check.tsv	24
+crawford	"Eric A. ""Rick"" Crawford"	campaign rows	A	record/member_check.tsv	25
+cuellar	Henry Cuellar	campaign rows	A	record/member_check.tsv	28
+davis	Donald G. Davis	campaign rows	A	record/member_check.tsv	29
+fong	Vince Fong	campaign rows	A	record/member_check.tsv	39
+gonzalez	Vicente Gonzalez	campaign rows	A	record/member_check.tsv	46
+guthrie	Brett Guthrie	campaign rows	A	record/member_check.tsv	52
+harrigan	Pat Harrigan	campaign rows	A	record/member_check.tsv	54
+himes	James A. Himes	campaign rows	A	record/member_check.tsv	60
+huizenga	Bill Huizenga	campaign rows	A	record/member_check.tsv	63
+husted	Jon Husted	campaign rows	A	record/member_check.tsv	64
+kaptur	Marcy Kaptur	campaign rows	A	record/member_check.tsv	67
+kelly	Mark Kelly	campaign rows	A	record/member_check.tsv	69
+lee	Susie Lee	campaign rows	A	record/member_check.tsv	82
+lee-fl	Laurel M. Lee	campaign rows	A	record/member_check.tsv	83
+liccardo	Sam T. Liccardo	campaign rows	A	record/member_check.tsv	84
+lieu	Ted Lieu	campaign rows	A	record/member_check.tsv	85
+lujan	Ben Ray Luján	campaign rows	A	record/member_check.tsv	87
+mast	Brian J. Mast	campaign rows	A	record/member_check.tsv	93
+meeks	Gregory W. Meeks	campaign rows	A	record/member_check.tsv	99
+moody	Ashley Moody	campaign rows	A	record/member_check.tsv	101
+moran	Nathaniel Moran	campaign rows	A	record/member_check.tsv	103
+mullin	Kevin Mullin	campaign rows	A	record/member_check.tsv	107
+obernolte	Jay Obernolte	campaign rows	A	record/member_check.tsv	109
+pallone	Frank Pallone, Jr.	campaign rows	A	record/member_check.tsv	114
+panetta	Jimmy Panetta	campaign rows	A	record/member_check.tsv	115
+reed	Jack Reed	campaign rows	A	record/member_check.tsv	120
+ricketts	Pete Ricketts	campaign rows	A	record/member_check.tsv	122
+rivet	Kristen McDonald Rivet	campaign rows	A	record/member_check.tsv	124
+rogers	Mike Rogers	campaign rows	A	record/member_check.tsv	125
+rounds	Mike Rounds	campaign rows	A	record/member_check.tsv	127
+schatz	Brian Schatz	campaign rows	A	record/member_check.tsv	131
+smith	Adam Smith	campaign rows	A	record/member_check.tsv	137
+tran	Derek Tran	campaign rows	A	record/member_check.tsv	144
+warner	Mark R. Warner	campaign rows	A	record/member_check.tsv	147
+aguilar	Pete Aguilar	allocation	B	record/member_check.tsv	2
+budd	Ted Budd	allocation	B	record/member_check.tsv	13
+coons	Christopher A. Coons	allocation	B	record/member_check.tsv	20
+emmer	Tom Emmer	allocation	B	record/member_check.tsv	34
+fry	Russell Fry	allocation	B	record/member_check.tsv	42
+gooden	Lance Gooden	allocation	B	record/member_check.tsv	47
+hagerty	Bill Hagerty	allocation	B	record/member_check.tsv	53
+hill	J. French Hill	allocation	B	record/member_check.tsv	59
+hudson	Richard Hudson	allocation	B	record/member_check.tsv	62
+lahood	Darin LaHood	allocation	B	record/member_check.tsv	77
+lofgren	Zoe Lofgren	allocation	B	record/member_check.tsv	86
+mcclain	Lisa C. McClain	allocation	B	record/member_check.tsv	97
+mccormick	David McCormick	allocation	B	record/member_check.tsv	98
+pfluger	August Pfluger	allocation	B	record/member_check.tsv	119
+reschenthaler	Guy Reschenthaler	allocation	B	record/member_check.tsv	121
+schiff	Adam B. Schiff	allocation	B	record/member_check.tsv	132
+schmitt	Eric Schmitt	allocation	B	record/member_check.tsv	133
+wittman	Robert J. Wittman	allocation	B	record/member_check.tsv	150
+amo	Gabe Amo	unresolved or below	C	record/member_check.tsv	3
+britt	Katie Boyd Britt	unresolved or below	C	record/member_check.tsv	12
+heinrich	Martin Heinrich	unresolved or below	C	record/member_check.tsv	57
+knott	Brad Knott	unresolved or below	C	record/member_check.tsv	75
+murray	Patty Murray	unresolved or below	C	record/member_check.tsv	108
+padilla	Alex Padilla	unresolved or below	C	record/member_check.tsv	113
+sheehy	Tim Sheehy	unresolved or below	C	record/member_check.tsv	134
+trahan	Lori Trahan	unresolved or below	C	record/member_check.tsv	143

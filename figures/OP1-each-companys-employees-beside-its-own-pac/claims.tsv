@@ -1,0 +1,6 @@
+claim	rests_on
+Anthropic had the largest gap among 16 companies at 55 percentage points.	record/card_rows.tsv (place 1 to 16, gap_points); record/per_company_corrected.tsv
+The study counts 87 members AnthroPAC gave to; 74 of the 87 (85%) received at least $1,000 in total from people who listed Anthropic as employer, against 134 of the other 446 (30%).	record/per_company_corrected.tsv anthropic, all tied committees, A, M1
+The next gaps: Qualcomm 23 points (8 of 28 against 27 of 505), Microsoft 21 (74 of 191 against 60 of 342), each against that company's own PAC.	record/card_rows.tsv places 2 and 3
+AMD and Micron fall below the threshold for ranking. AMD’s PAC reached 13 members. Micron employees gave at least $1,000 to five. Nvidia’s PAC made no payments to a member in this period.	record/card_rows.tsv shown, not ranked; record/rules.md rule 8
+The FEC committee search found no qualifying company PAC for Apple or OpenAI.	record/company_search.tsv and sources.tsv FEC-COMMITTEE-MASTER

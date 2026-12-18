@@ -1,0 +1,235 @@
+card	element_id	kind	text	value	rests_on
+1	c1.kicker	text	Personal gifts came first	-	record/head_start.tsv
+1	c1.title	text	41 of 73 members had personal gifts before AnthroPAC registered.	-	record.tsv G1, B73
+1	c1.G1.n	text	41	-	record.tsv G1
+1	c1.G1.label	text	before AnthroPAC registered	-	record/head_start.tsv group G1
+1	c1.G1.01	square	-	red	record/head_start.tsv mcclain 2025-03-29 2026-08-06
+1	c1.G1.02	square	-	red	record/head_start.tsv wittman 2025-03-29 2026-08-06
+1	c1.G1.03	square	-	red	record/head_start.tsv davis 2025-04-23 2026-09-25
+1	c1.G1.04	square	-	red	record/head_start.tsv lee 2025-04-23 2026-10-21
+1	c1.G1.05	square	-	red	record/head_start.tsv tran 2025-04-23 2026-09-25
+1	c1.G1.06	square	-	red	record/head_start.tsv lieu 2025-06-13 2026-09-25
+1	c1.G1.07	square	-	red	record/head_start.tsv padilla 2025-06-13 2026-10-21
+1	c1.G1.08	square	-	red	record/head_start.tsv hagerty 2025-06-25 2026-09-25
+1	c1.G1.09	square	-	red	record/head_start.tsv cramer 2025-06-27 2026-07-07
+1	c1.G1.10	square	-	red	record/head_start.tsv sheehy 2025-07-16 2026-09-25
+1	c1.G1.11	square	-	red	record/head_start.tsv heinrich 2025-07-26 2026-09-25
+1	c1.G1.12	square	-	red	record/head_start.tsv rounds 2025-07-26 2026-07-07
+1	c1.G1.13	square	-	red	record/head_start.tsv husted 2025-08-05 2026-08-06
+1	c1.G1.14	square	-	red	record/head_start.tsv himes 2025-08-28 2026-09-25
+1	c1.G1.15	square	-	red	record/head_start.tsv schatz 2025-08-28 2026-08-06
+1	c1.G1.16	square	-	red	record/head_start.tsv banks 2025-09-04 2026-08-25
+1	c1.G1.17	square	-	red	record/head_start.tsv crawford 2025-09-11 2026-07-07
+1	c1.G1.18	square	-	red	record/head_start.tsv mast 2025-10-06 2026-07-07
+1	c1.G1.19	square	-	red	record/head_start.tsv pallone 2025-10-09 2026-09-25
+1	c1.G1.20	square	-	red	record/head_start.tsv meeks 2025-10-10 2026-06-29
+1	c1.G1.21	square	-	red	record/head_start.tsv warner 2025-10-10 2026-07-07
+1	c1.G1.22	square	-	red	record/head_start.tsv blumenthal 2025-10-25 2026-09-25
+1	c1.G1.23	square	-	red	record/head_start.tsv cotton 2025-10-25 2026-09-30
+1	c1.G1.24	square	-	red	record/head_start.tsv obernolte 2025-11-03 2026-06-29
+1	c1.G1.25	square	-	red	record/head_start.tsv coons 2025-11-18 2026-07-07
+1	c1.G1.26	square	-	red	record/head_start.tsv schiff 2025-11-24 2026-08-06
+1	c1.G1.27	square	-	red	record/head_start.tsv kelly 2025-12-03 2026-09-25
+1	c1.G1.28	square	-	red	record/head_start.tsv murray 2025-12-12 2026-06-29
+1	c1.G1.29	square	-	red	record/head_start.tsv rivet 2026-01-19 2026-09-30
+1	c1.G1.30	square	-	red	record/head_start.tsv guthrie 2026-01-26 2026-08-06
+1	c1.G1.31	square	-	red	record/head_start.tsv lofgren 2026-02-07 2026-09-25
+1	c1.G1.32	square	-	red	record/head_start.tsv mullin 2026-02-07 2026-09-30
+1	c1.G1.33	square	-	red	record/head_start.tsv smith 2026-02-07 2026-09-25
+1	c1.G1.34	square	-	red	record/head_start.tsv trahan 2026-02-07 2026-08-06
+1	c1.G1.35	square	-	red	record/head_start.tsv reed 2026-02-17 2026-09-25
+1	c1.G1.36	square	-	red	record/head_start.tsv aguilar 2026-02-24 2026-09-25
+1	c1.G1.37	square	-	red	record/head_start.tsv britt 2026-03-02 2026-09-25
+1	c1.G1.38	square	-	red	record/head_start.tsv lee-fl 2026-03-03 2026-08-06
+1	c1.G1.39	square	-	red	record/head_start.tsv amo 2026-03-04 2026-08-25
+1	c1.G1.40	square	-	red	record/head_start.tsv moody 2026-03-11 2026-08-25
+1	c1.G1.41	square	-	red	record/head_start.tsv pfluger 2026-03-13 2026-09-25
+1	c1.G2.n	text	11	-	record.tsv G2
+1	c1.G2.label	text	after it registered, before its first payments	-	record/head_start.tsv group G2
+1	c1.G2.01	square	-	red	record/head_start.tsv capito 2026-04-13 2026-08-25
+1	c1.G2.02	square	-	red	record/head_start.tsv ricketts 2026-05-01 2026-09-25
+1	c1.G2.03	square	-	red	record/head_start.tsv liccardo 2026-05-06 2026-09-25
+1	c1.G2.04	square	-	red	record/head_start.tsv moran 2026-05-07 2026-09-30
+1	c1.G2.05	square	-	red	record/head_start.tsv harrigan 2026-05-18 2026-09-25
+1	c1.G2.06	square	-	red	record/head_start.tsv rogers 2026-05-18 2026-07-07
+1	c1.G2.07	square	-	red	record/head_start.tsv huizenga 2026-05-20 2026-06-29
+1	c1.G2.08	square	-	red	record/head_start.tsv budd 2026-06-01 2026-09-25
+1	c1.G2.09	square	-	red	record/head_start.tsv emmer 2026-06-08 2026-08-06
+1	c1.G2.10	square	-	red	record/head_start.tsv mccormick 2026-06-16 2026-09-25
+1	c1.G2.11	square	-	red	record/head_start.tsv fong 2026-06-28 2026-09-18
+1	c1.G3.n	text	14	-	record.tsv G3
+1	c1.G3.label	text	later, but before AnthroPAC first paid the member	-	record/head_start.tsv group G3
+1	c1.G3.01	square	-	red	record/head_start.tsv reschenthaler 2026-06-30 2026-09-25
+1	c1.G3.02	square	-	red	record/head_start.tsv lahood 2026-07-16 2026-09-30
+1	c1.G3.03	square	-	red	record/head_start.tsv kaptur 2026-08-11 2026-09-30
+1	c1.G3.04	square	-	red	record/head_start.tsv carter 2026-08-13 2026-09-25
+1	c1.G3.05	square	-	red	record/head_start.tsv cuellar 2026-08-25 2026-09-25
+1	c1.G3.06	square	-	red	record/head_start.tsv gonzalez 2026-08-25 2026-09-30
+1	c1.G3.07	square	-	red	record/head_start.tsv lujan 2026-08-27 2026-09-25
+1	c1.G3.08	square	-	red	record/head_start.tsv fry 2026-08-31 2026-09-25
+1	c1.G3.09	square	-	red	record/head_start.tsv hill 2026-09-10 2026-09-30
+1	c1.G3.10	square	-	red	record/head_start.tsv knott 2026-09-14 2026-09-25
+1	c1.G3.11	square	-	red	record/head_start.tsv gooden 2026-09-17 2026-09-25
+1	c1.G3.12	square	-	red	record/head_start.tsv schmitt 2026-09-23 2026-09-25
+1	c1.G3.13	square	-	red	record/head_start.tsv hudson 2026-09-28 2026-09-30
+1	c1.G3.14	square	-	red	record/head_start.tsv panetta 2026-09-30 2026-10-21
+1	c1.G4.n	text	7	-	record.tsv G4
+1	c1.G4.label	text	AnthroPAC first	-	record/head_start.tsv group G4
+1	c1.G4.01	square	-	ink	record/head_start.tsv houchin 2026-09-03 2026-08-06
+1	c1.G4.02	square	-	ink	record/head_start.tsv risch 2026-09-04 2026-08-27
+1	c1.G4.03	square	-	ink	record/head_start.tsv hern 2026-09-09 2026-08-06
+1	c1.G4.04	square	-	ink	record/head_start.tsv barrett 2026-09-14 2026-06-29
+1	c1.G4.05	square	-	ink	record/head_start.tsv balderson 2026-09-23 2026-08-06
+1	c1.G4.06	square	-	ink	record/head_start.tsv letlow 2026-10-01 2026-08-06
+1	c1.G4.07	square	-	ink	record/head_start.tsv warnock 2026-10-06 2026-09-25
+1	c1.reg	text	AnthroPAC registered April 3, 2026	-	record.tsv REG
+1	c1.d1	text	First AnthroPAC payments June 29, 2026	-	record.tsv D1
+1	c1.counted	text	One square per member whose committees got both. Red: gifts from people who listed Anthropic as employer came first. Black: AnthroPAC came first.	-	record/head_start.tsv
+1	c1.foot	text	533 members serving Nov. 26, 2026. Personal gifts since Jan. 1, 2025, Nov. 26 table. AnthroPAC through Nov. 23, 2026, net of voids and refunds. Committees tied to a member: campaigns, leadership PACs, joint fundraisers. Source: FEC.	-	scope
+2	c2.kicker	text	The PAC is the small part	-	record/size.tsv
+2	c2.title	text	The study counts $215,000 from AnthroPAC to its 87 recipients. Personal gifts to the same members came to $3,959,021.	-	record.tsv PAC.r, P, PERS.r
+2	c2.bar1.label	text	AnthroPAC to committees tied to the 87 recipients, as the study counts	-	record.tsv P
+2	c2.bar1.val	text	$215,000	-	record.tsv PAC.r
+2	c2.bar2.label	text	Personal gifts to committees tied to the same 87	-	record.tsv P
+2	c2.bar2.val	text	$3,959,021	-	record.tsv PERS.r
+2	c2.bar2.note	text	before refund corrections	-	record/size.tsv
+2	c2.bar1	bar	-	ink 5.3750	record.tsv PAC.usd, SCALE
+2	c2.bar2	bar	-	red 98.9755	record.tsv PERS.usd, SCALE
+2	c2.axis.0	text	$0	-	record.tsv SCALE: one scale for both bars
+2	c2.axis.1	text	$1 million	-	record.tsv SCALE: one scale for both bars
+2	c2.axis.2	text	$2 million	-	record.tsv SCALE: one scale for both bars
+2	c2.axis.3	text	$3 million	-	record.tsv SCALE: one scale for both bars
+2	c2.axis.4	text	$4 million	-	record.tsv SCALE: one scale for both bars
+2	c2.counted	text	Both bars on one scale. Personal gifts: people who listed Anthropic as employer; all of those dollars went to the 73 recipients with both kinds of money; the other 14 had none.	-	record/size.tsv
+2	c2.foot	text	533 members serving Nov. 26, 2026. Personal gifts since Jan. 1, 2025, Nov. 26 table. AnthroPAC through Nov. 23, 2026, net of voids and refunds. Committees tied to a member: campaigns, leadership PACs, joint fundraisers. Source: FEC.	-	scope
+3	c3.kicker	text	Personal gifts before AnthroPAC	-	record/gifts_of_3500.tsv
+3	c3.title	text	For 58 of 66 members, campaign records date at least $3,500 from one donor before AnthroPAC's first payment to the member.	-	record.tsv C58, C66
+3	c3.big	text	58 of 66	-	record.tsv C58, C66
+3	c3.A.label	text	40: $3,500 or more from one donor across elections, in the Nov. 26 table	-	record.tsv C40
+3	c3.B.label	text	18 more with a $3,500 fundraiser share the campaign dated before the PAC paid	-	record.tsv C18
+3	c3.C.label	text	8: below $3,500 or unresolved	-	record.tsv C8
+3	c3.A.01	square	-	red	record/gifts_of_3500.tsv banks campaign rows
+3	c3.A.02	square	-	red	record/gifts_of_3500.tsv blumenthal campaign rows
+3	c3.A.03	square	-	red	record/gifts_of_3500.tsv capito campaign rows
+3	c3.A.04	square	-	red	record/gifts_of_3500.tsv carter campaign rows
+3	c3.A.05	square	-	red	record/gifts_of_3500.tsv cotton campaign rows
+3	c3.A.06	square	-	red	record/gifts_of_3500.tsv cramer campaign rows
+3	c3.A.07	square	-	red	record/gifts_of_3500.tsv crawford campaign rows
+3	c3.A.08	square	-	red	record/gifts_of_3500.tsv cuellar campaign rows
+3	c3.A.09	square	-	red	record/gifts_of_3500.tsv davis campaign rows
+3	c3.A.10	square	-	red	record/gifts_of_3500.tsv fong campaign rows
+3	c3.A.11	square	-	red	record/gifts_of_3500.tsv gonzalez campaign rows
+3	c3.A.12	square	-	red	record/gifts_of_3500.tsv guthrie campaign rows
+3	c3.A.13	square	-	red	record/gifts_of_3500.tsv harrigan campaign rows
+3	c3.A.14	square	-	red	record/gifts_of_3500.tsv himes campaign rows
+3	c3.A.15	square	-	red	record/gifts_of_3500.tsv huizenga campaign rows
+3	c3.A.16	square	-	red	record/gifts_of_3500.tsv husted campaign rows
+3	c3.A.17	square	-	red	record/gifts_of_3500.tsv kaptur campaign rows
+3	c3.A.18	square	-	red	record/gifts_of_3500.tsv kelly campaign rows
+3	c3.A.19	square	-	red	record/gifts_of_3500.tsv lee campaign rows
+3	c3.A.20	square	-	red	record/gifts_of_3500.tsv lee-fl campaign rows
+3	c3.A.21	square	-	red	record/gifts_of_3500.tsv liccardo campaign rows
+3	c3.A.22	square	-	red	record/gifts_of_3500.tsv lieu campaign rows
+3	c3.A.23	square	-	red	record/gifts_of_3500.tsv lujan campaign rows
+3	c3.A.24	square	-	red	record/gifts_of_3500.tsv mast campaign rows
+3	c3.A.25	square	-	red	record/gifts_of_3500.tsv meeks campaign rows
+3	c3.A.26	square	-	red	record/gifts_of_3500.tsv moody campaign rows
+3	c3.A.27	square	-	red	record/gifts_of_3500.tsv moran campaign rows
+3	c3.A.28	square	-	red	record/gifts_of_3500.tsv mullin campaign rows
+3	c3.A.29	square	-	red	record/gifts_of_3500.tsv obernolte campaign rows
+3	c3.A.30	square	-	red	record/gifts_of_3500.tsv pallone campaign rows
+3	c3.A.31	square	-	red	record/gifts_of_3500.tsv panetta campaign rows
+3	c3.A.32	square	-	red	record/gifts_of_3500.tsv reed campaign rows
+3	c3.A.33	square	-	red	record/gifts_of_3500.tsv ricketts campaign rows
+3	c3.A.34	square	-	red	record/gifts_of_3500.tsv rivet campaign rows
+3	c3.A.35	square	-	red	record/gifts_of_3500.tsv rogers campaign rows
+3	c3.A.36	square	-	red	record/gifts_of_3500.tsv rounds campaign rows
+3	c3.A.37	square	-	red	record/gifts_of_3500.tsv schatz campaign rows
+3	c3.A.38	square	-	red	record/gifts_of_3500.tsv smith campaign rows
+3	c3.A.39	square	-	red	record/gifts_of_3500.tsv tran campaign rows
+3	c3.A.40	square	-	red	record/gifts_of_3500.tsv warner campaign rows
+3	c3.B.01	square	-	red	record/gifts_of_3500.tsv aguilar allocation
+3	c3.B.02	square	-	red	record/gifts_of_3500.tsv budd allocation
+3	c3.B.03	square	-	red	record/gifts_of_3500.tsv coons allocation
+3	c3.B.04	square	-	red	record/gifts_of_3500.tsv emmer allocation
+3	c3.B.05	square	-	red	record/gifts_of_3500.tsv fry allocation
+3	c3.B.06	square	-	red	record/gifts_of_3500.tsv gooden allocation
+3	c3.B.07	square	-	red	record/gifts_of_3500.tsv hagerty allocation
+3	c3.B.08	square	-	red	record/gifts_of_3500.tsv hill allocation
+3	c3.B.09	square	-	red	record/gifts_of_3500.tsv hudson allocation
+3	c3.B.10	square	-	red	record/gifts_of_3500.tsv lahood allocation
+3	c3.B.11	square	-	red	record/gifts_of_3500.tsv lofgren allocation
+3	c3.B.12	square	-	red	record/gifts_of_3500.tsv mcclain allocation
+3	c3.B.13	square	-	red	record/gifts_of_3500.tsv mccormick allocation
+3	c3.B.14	square	-	red	record/gifts_of_3500.tsv pfluger allocation
+3	c3.B.15	square	-	red	record/gifts_of_3500.tsv reschenthaler allocation
+3	c3.B.16	square	-	red	record/gifts_of_3500.tsv schiff allocation
+3	c3.B.17	square	-	red	record/gifts_of_3500.tsv schmitt allocation
+3	c3.B.18	square	-	red	record/gifts_of_3500.tsv wittman allocation
+3	c3.C.01	square	-	grey	record/gifts_of_3500.tsv amo unresolved or below
+3	c3.C.02	square	-	grey	record/gifts_of_3500.tsv britt unresolved or below
+3	c3.C.03	square	-	grey	record/gifts_of_3500.tsv heinrich unresolved or below
+3	c3.C.04	square	-	grey	record/gifts_of_3500.tsv knott unresolved or below
+3	c3.C.05	square	-	grey	record/gifts_of_3500.tsv murray unresolved or below
+3	c3.C.06	square	-	grey	record/gifts_of_3500.tsv padilla unresolved or below
+3	c3.C.07	square	-	grey	record/gifts_of_3500.tsv sheehy unresolved or below
+3	c3.C.08	square	-	grey	record/gifts_of_3500.tsv trahan unresolved or below
+3	c3.note	text	An individual can give a candidate $3,500 per election.	-	the FEC chart of 2025-26 limits
+3	c3.counted	text	Each square represents a member whose committees got personal gifts first from people listing Anthropic as employer. Gift dates can precede transfers.	-	record/gifts_of_3500.tsv
+3	c3.foot	text	533 members serving Nov. 26, 2026. Personal gifts since Jan. 1, 2025, Nov. 26 table. AnthroPAC through Nov. 23, 2026, net of voids and refunds. Committees tied to a member: campaigns, leadership PACs, joint fundraisers. Source: FEC.	-	scope
+4	c4.kicker	text	Who is on the PAC's form	-	record/crops/crops.tsv
+4	c4.title	text	AnthroPAC's assistant treasurer matches an Anthropic in-house lobbyist by name.	-	record/crops/crops.tsv; record/lobbyist_gifts.tsv
+4	c4.doc1.label	text	AnthroPAC's Form 1, FEC-1957481, April 3, 2026	-	record/crops/crops.tsv form1_officers
+4	c4.doc2.label	text	Anthropic's lobbying report, first quarter of 2026, filed April 20, 2026	-	record/crops/crops.tsv lda_*
+4	c4.crop.form1_officers	crop	-	e5dd1b73598ab253a8a858d946cb47ca2dfad209e37553df2e4e8eb5bfe24126	record/crops/crops.tsv form1_officers
+4	c4.hl.form1_officers.1	highlight	-	pink form1_officers 1	record/crops/crops.tsv form1_officers highlight 1
+4	c4.hl.form1_officers.2	highlight	-	pink form1_officers 2	record/crops/crops.tsv form1_officers highlight 2
+4	c4.hl.form1_officers.3	highlight	-	pink form1_officers 3	record/crops/crops.tsv form1_officers highlight 3
+4	c4.crop.lda_registrant	crop	-	151cfc404ab8979acdb04e605610307b7941d945959184bcfdb024fc640e5d01	record/crops/crops.tsv lda_registrant
+4	c4.hl.lda_registrant.1	highlight	-	pink lda_registrant 1	record/crops/crops.tsv lda_registrant highlight 1
+4	c4.crop.lda_period	crop	-	006a6b2f238dea3e5659915b9c160a5d6cb0cc8a3d3ac124baf3e71f52519102	record/crops/crops.tsv lda_period
+4	c4.hl.lda_period.1	highlight	-	pink lda_period 1	record/crops/crops.tsv lda_period highlight 1
+4	c4.crop.lda_lobbyists	crop	-	f2c20f3c7051dadfc1d05b0b53a0ab3b99e161cc19bf64a8964bbfffc67c683c	record/crops/crops.tsv lda_lobbyists
+4	c4.hl.lda_lobbyists.1	highlight	-	pink lda_lobbyists 1	record/crops/crops.tsv lda_lobbyists highlight 1
+4	c4.hl.lda_lobbyists.2	highlight	-	pink lda_lobbyists 2	record/crops/crops.tsv lda_lobbyists highlight 2
+4	c4.nomiddle	text	Form 1 gives no middle name or common identifier.	-	record/originals/fec_form1_1957481.html
+4	c4.flow.head	text	Personal gift (red) and first PAC payment (black) to committees tied to each member	-	record/lobbyist_gifts.tsv
+4	c4.r1.name	text	Thomas H. Kean, Jr.	-	record/lobbyist_gifts.tsv kean
+4	c4.r1.usd	text	$1,500	-	record/lobbyist_gifts.tsv kean usd
+4	c4.r1.days	text	no payment	-	record/lobbyist_gifts.tsv kean days
+4	c4.r1.gift	dot	-	red 2025-09-26	record/lobbyist_gifts.tsv kean gift_date
+4	c4.r2.name	text	Guy Reschenthaler	-	record/lobbyist_gifts.tsv reschenthaler
+4	c4.r2.usd	text	$750	-	record/lobbyist_gifts.tsv reschenthaler usd
+4	c4.r2.days	text	337 days	-	record/lobbyist_gifts.tsv reschenthaler days
+4	c4.r2.gift	dot	-	red 2025-10-23	record/lobbyist_gifts.tsv reschenthaler gift_date
+4	c4.r2.pac	dot	-	ink 2026-09-25	record/lobbyist_gifts.tsv reschenthaler anthropac_first_date
+4	c4.r3.name	text	August Pfluger	-	record/lobbyist_gifts.tsv pfluger
+4	c4.r3.usd	text	$500	-	record/lobbyist_gifts.tsv pfluger usd
+4	c4.r3.days	text	310 days	-	record/lobbyist_gifts.tsv pfluger days
+4	c4.r3.gift	dot	-	red 2025-11-19	record/lobbyist_gifts.tsv pfluger gift_date
+4	c4.r3.pac	dot	-	ink 2026-09-25	record/lobbyist_gifts.tsv pfluger anthropac_first_date
+4	c4.r4.name	text	Brett Guthrie	-	record/lobbyist_gifts.tsv guthrie
+4	c4.r4.usd	text	$500	-	record/lobbyist_gifts.tsv guthrie usd
+4	c4.r4.days	text	241 days	-	record/lobbyist_gifts.tsv guthrie days
+4	c4.r4.gift	dot	-	red 2025-12-08	record/lobbyist_gifts.tsv guthrie gift_date
+4	c4.r4.pac	dot	-	ink 2026-08-06	record/lobbyist_gifts.tsv guthrie anthropac_first_date
+4	c4.r5.name	text	Jon Husted	-	record/lobbyist_gifts.tsv husted
+4	c4.r5.usd	text	$500	-	record/lobbyist_gifts.tsv husted usd
+4	c4.r5.days	text	140 days	-	record/lobbyist_gifts.tsv husted days
+4	c4.r5.gift	dot	-	red 2026-03-19	record/lobbyist_gifts.tsv husted gift_date
+4	c4.r5.pac	dot	-	ink 2026-08-06	record/lobbyist_gifts.tsv husted anthropac_first_date
+4	c4.r6.name	text	Jay Obernolte	-	record/lobbyist_gifts.tsv obernolte
+4	c4.r6.usd	text	$500	-	record/lobbyist_gifts.tsv obernolte usd
+4	c4.r6.days	text	40 days	-	record/lobbyist_gifts.tsv obernolte days
+4	c4.r6.gift	dot	-	red 2026-05-20	record/lobbyist_gifts.tsv obernolte gift_date
+4	c4.r6.pac	dot	-	ink 2026-06-29	record/lobbyist_gifts.tsv obernolte anthropac_first_date
+4	c4.r7.name	text	Jim Jordan	-	record/lobbyist_gifts.tsv jordan
+4	c4.r7.usd	text	$1,500	-	record/lobbyist_gifts.tsv jordan usd
+4	c4.r7.days	text	no payment	-	record/lobbyist_gifts.tsv jordan days
+4	c4.r7.gift	dot	-	red 2026-05-26	record/lobbyist_gifts.tsv jordan gift_date
+4	c4.axis.2025-10-01	text	Oct. 2025	-	axis: the first of the month
+4	c4.axis.2026-04-01	text	April 2026	-	axis: the first of the month
+4	c4.axis.2026-10-01	text	Oct. 2026	-	axis: the first of the month
+4	c4.total	text	7 gifts, $5,750. AnthroPAC later paid committees tied to 5 of the 7 members, 40 to 337 days later.	-	record.tsv L7, L.usd, L5, LMIN, LMAX
+4	c4.counted	text	Highlights added. The lobbying records and AnthroPAC's own receipts name Jared Kersey Powell.	-	record/originals/lda_contributions_lobbyist_151129.json and record/originals/1976505.fec line 14
+4	c4.foot	text	533 members serving Nov. 26, 2026. AnthroPAC through Nov. 23, 2026, net of voids and refunds. Committees tied to a member: campaigns, leadership PACs, joint fundraisers. Sources: FEC; the Senate's lobbying disclosure (lda.gov).	-	scope

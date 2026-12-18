@@ -1,0 +1,1177 @@
+file	line	field	markup
+fec_form1_1957481.html	1	1	<!DOCTYPE html PUBLIC '-//W3C//DTD HTML 4.01 Transitional//EN' 'http://www.w3.org/TR/html4/loose.dtd'>
+fec_form1_1957481.html	2	1	<HTML>
+fec_form1_1957481.html	3	1	
+fec_form1_1957481.html	3	2	<HEAD>
+fec_form1_1957481.html	4	1	
+fec_form1_1957481.html	4	2	
+fec_form1_1957481.html	4	3	<META http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+fec_form1_1957481.html	5	1	
+fec_form1_1957481.html	5	2	
+fec_form1_1957481.html	5	3	<LINK rel="stylesheet" href="/css/fec_style.css" type="text/css">
+fec_form1_1957481.html	6	1	
+fec_form1_1957481.html	6	2	
+fec_form1_1957481.html	6	3	<LINK rel="stylesheet" href="/css/fec_sitestyles.css" type="text/css">
+fec_form1_1957481.html	7	1	
+fec_form1_1957481.html	7	2	
+fec_form1_1957481.html	7	3	<LINK rel="stylesheet" href="/css/data.fec.gov.css" type="text/css">
+fec_form1_1957481.html	8	1	
+fec_form1_1957481.html	8	2	
+fec_form1_1957481.html	8	3	<LINK rel="stylesheet" href="/css/fec_apps.css" type="text/css">
+fec_form1_1957481.html	9	1	<style type='text/css'>
+fec_form1_1957481.html	10	1	.tablebody tr:nth-child(even){background:#f5f0ff;color: #000; border: 1px solid #ffffff;}
+fec_form1_1957481.html	11	1	.tablebody tr:nth-child(odd){background:#ffffff;color: #000; border: 1px solid #ffffff;}
+fec_form1_1957481.html	12	1	.tablebody tr:hover{opacity:1.0; border: 1px solid #ffffff;}
+fec_form1_1957481.html	13	1	th{background-color:#004477; color:#ffffff;}
+fec_form1_1957481.html	14	1	.indent{text-indent:3%;}
+fec_form1_1957481.html	15	1	table{border:1px solid #555555; padding: 3px; width:100%; text-align: left; vertical-align: top;}</style>
+fec_form1_1957481.html	16	1	
+fec_form1_1957481.html	16	2	
+fec_form1_1957481.html	16	3	<TITLE>
+fec_form1_1957481.html	17	1	
+fec_form1_1957481.html	17	2	
+fec_form1_1957481.html	17	3	
+fec_form1_1957481.html	17	4	Form 1 for Anthropic PBC Political Action Committee (AnthroPAC)
+fec_form1_1957481.html	18	1	
+fec_form1_1957481.html	18	2	
+fec_form1_1957481.html	18	3	</TITLE>
+fec_form1_1957481.html	19	1	
+fec_form1_1957481.html	19	2	</HEAD>
+fec_form1_1957481.html	20	1	
+fec_form1_1957481.html	20	2	<BODY>
+fec_form1_1957481.html	21	1	<div id='fec_logoArea'
+fec_form1_1957481.html	22	1	><a href='https://www.fec.gov/'><img src='/images/fec_corner_logo.gif' alt='Federal Election Commission, United States of America (logo). Link to FEC Home Page' border='0' /></a>
+fec_form1_1957481.html	23	1	</div><div id='fec_nameArea'>
+fec_form1_1957481.html	24	1	<img src='/images/fec_name.gif' alt='Federal Election Commission'></div>
+fec_form1_1957481.html	25	1	<div id='fec_mainToolbar'> </div>
+fec_form1_1957481.html	26	1	
+fec_form1_1957481.html	26	2	
+fec_form1_1957481.html	26	3	<DIV id="fec_breadcrumbs" style='border-left: thin solid #737373; margin: 93px 0 0 159px;'>
+fec_form1_1957481.html	27	1	
+fec_form1_1957481.html	27	2	
+fec_form1_1957481.html	27	3	
+fec_form1_1957481.html	27	4	<A href="https://www.fec.gov/">
+fec_form1_1957481.html	28	1	
+fec_form1_1957481.html	28	2	
+fec_form1_1957481.html	28	3	
+fec_form1_1957481.html	28	4	
+fec_form1_1957481.html	28	5	HOME
+fec_form1_1957481.html	29	1	
+fec_form1_1957481.html	29	2	
+fec_form1_1957481.html	29	3	
+fec_form1_1957481.html	29	4	</A>
+fec_form1_1957481.html	30	1	
+fec_form1_1957481.html	30	2	
+fec_form1_1957481.html	30	3	
+fec_form1_1957481.html	30	4	
+fec_form1_1957481.html	30	5	 / 
+fec_form1_1957481.html	31	1	
+fec_form1_1957481.html	31	2	
+fec_form1_1957481.html	31	3	
+fec_form1_1957481.html	31	4	<A href="https://www.fec.gov/data">
+fec_form1_1957481.html	32	1	
+fec_form1_1957481.html	32	2	
+fec_form1_1957481.html	32	3	
+fec_form1_1957481.html	32	4	
+fec_form1_1957481.html	32	5	CAMPAIGN FINANCE DATA
+fec_form1_1957481.html	33	1	
+fec_form1_1957481.html	33	2	
+fec_form1_1957481.html	33	3	
+fec_form1_1957481.html	33	4	</A>
+fec_form1_1957481.html	34	1	
+fec_form1_1957481.html	34	2	
+fec_form1_1957481.html	34	3	
+fec_form1_1957481.html	34	4	
+fec_form1_1957481.html	34	5	 / 
+fec_form1_1957481.html	35	1	
+fec_form1_1957481.html	35	2	
+fec_form1_1957481.html	35	3	
+fec_form1_1957481.html	35	4	<A href="https://www.fec.gov/data/committee/C00946111/?tab=filings">
+fec_form1_1957481.html	36	1	
+fec_form1_1957481.html	36	2	
+fec_form1_1957481.html	36	3	
+fec_form1_1957481.html	36	4	
+fec_form1_1957481.html	36	5	COMMITTEE DETAILS
+fec_form1_1957481.html	37	1	
+fec_form1_1957481.html	37	2	
+fec_form1_1957481.html	37	3	
+fec_form1_1957481.html	37	4	</A>
+fec_form1_1957481.html	38	1	
+fec_form1_1957481.html	38	2	
+fec_form1_1957481.html	38	3	
+fec_form1_1957481.html	38	4	
+fec_form1_1957481.html	38	5	 / 
+fec_form1_1957481.html	39	1	
+fec_form1_1957481.html	39	2	
+fec_form1_1957481.html	39	3	
+fec_form1_1957481.html	39	4	<SPAN class="breadcrumbs_curPage">
+fec_form1_1957481.html	40	1	
+fec_form1_1957481.html	40	2	
+fec_form1_1957481.html	40	3	
+fec_form1_1957481.html	40	4	
+fec_form1_1957481.html	40	5	HTML VIEWER
+fec_form1_1957481.html	41	1	
+fec_form1_1957481.html	41	2	
+fec_form1_1957481.html	41	3	
+fec_form1_1957481.html	41	4	</SPAN>
+fec_form1_1957481.html	42	1	
+fec_form1_1957481.html	42	2	
+fec_form1_1957481.html	42	3	</DIV>
+fec_form1_1957481.html	43	1	
+fec_form1_1957481.html	43	2	
+fec_form1_1957481.html	43	3	<DIV id="mainContent">
+fec_form1_1957481.html	44	1	<LINK TARGET='rightdisplay'><TITLE>FEC Form 1 for Anthropic PBC Political Action Committee (AnthroPAC)</TITLE></LINK><TITLE>Form 1 for Anthropic PBC Political Action Committee (AnthroPAC)</TITLE></HEAD>
+fec_form1_1957481.html	45	1	<BODY>
+fec_form1_1957481.html	46	1	<H1>FEC FORM 1</H1><H2>STATEMENT OF ORGANIZATION</H2>
+fec_form1_1957481.html	47	1	<H3>FILING FEC-1957481</H3><HR>
+fec_form1_1957481.html	48	1	<H3>1. Anthropic PBC Political Action Committee (AnthroPAC)</H3>
+fec_form1_1957481.html	49	1	 &nbsp; &nbsp;  548 Market Street<BR>
+fec_form1_1957481.html	50	1	 &nbsp; &nbsp;  PMB 90375<BR>
+fec_form1_1957481.html	51	1	  &nbsp; &nbsp; San Francisco, CA  94104<BR>
+fec_form1_1957481.html	52	1	
+fec_form1_1957481.html	53	1	 &nbsp; &nbsp; Email: PAC@anthropic.com<BR>
+fec_form1_1957481.html	54	1	<H4>2. Date: 04/03/2026</H4
+fec_form1_1957481.html	55	1	<H4>3. FEC Committee ID #: C00946111</H4>
+fec_form1_1957481.html	56	1	<B>This committee is a separate segregated fund. Its connected organization is a Corporation</B>
+fec_form1_1957481.html	57	1	<BR><B>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;In addition, this committee is a Lobbyist/Registrant PAC.</B>
+fec_form1_1957481.html	58	1	
+fec_form1_1957481.html	59	1	<H4>Affiliated Committees/Organizations</H4>
+fec_form1_1957481.html	60	1	Anthropic PBC<BR>
+fec_form1_1957481.html	61	1	548 Market Street<BR>
+fec_form1_1957481.html	62	1	PMB 90375<BR>
+fec_form1_1957481.html	63	1	San Francisco, California  94104<BR>
+fec_form1_1957481.html	64	1	Affiliated Relationship Code: Connected Organization<BR>
+fec_form1_1957481.html	65	1	
+fec_form1_1957481.html	66	1	<H4>Custodian of Records: </H4>
+fec_form1_1957481.html	67	1	Allison Rossi<BR>
+fec_form1_1957481.html	68	1	548 Market Street<BR>
+fec_form1_1957481.html	69	1	PMB 90375<BR>
+fec_form1_1957481.html	70	1	San Francisco, CA  94104<BR>
+fec_form1_1957481.html	71	1	Title: Treasurer<BR>
+fec_form1_1957481.html	72	1	Phone # (202) 862-5000<BR>
+fec_form1_1957481.html	73	1	
+fec_form1_1957481.html	74	1	<H4>Treasurer: </H4>
+fec_form1_1957481.html	75	1	Allison Rossi<BR>
+fec_form1_1957481.html	76	1	548 Market Street<BR>
+fec_form1_1957481.html	77	1	PMB 90375<BR>
+fec_form1_1957481.html	78	1	San Francisco, California  94104<BR>
+fec_form1_1957481.html	79	1	Phone # (202) 862-5000<BR>
+fec_form1_1957481.html	80	1	
+fec_form1_1957481.html	81	1	<H4>Designated Agent(s): </H4>
+fec_form1_1957481.html	82	1	Jared Powell<BR>
+fec_form1_1957481.html	83	1	548 Market Street<BR>
+fec_form1_1957481.html	84	1	PMB 90375<BR>
+fec_form1_1957481.html	85	1	San Francisco, California  94104<BR>
+fec_form1_1957481.html	86	1	Title: Assistant Treasurer<BR>
+fec_form1_1957481.html	87	1	Phone # (202) 862-5000<BR>
+fec_form1_1957481.html	88	1	
+fec_form1_1957481.html	89	1	<H4>Banks or Depositories</H4>
+fec_form1_1957481.html	90	1	JPMorgan Chase<BR>
+fec_form1_1957481.html	91	1	270 Park Avenue<BR>
+fec_form1_1957481.html	92	1	New York, New York  10017<BR>
+fec_form1_1957481.html	93	1	
+fec_form1_1957481.html	94	1	<H4>Signed: Allison Rossi<BR>
+fec_form1_1957481.html	95	1	Date Signed: 04/03/2026<BR>
+fec_form1_1957481.html	96	1	<H2>(End FEC FORM 1)</H2>
+fec_form1_1957481.html	97	1	</BODY>
+fec_form1_1957481.html	98	1	</HTML>
+fec_form1_1957481.html	99	1	</PRE>
+fec_form1_1957481.html	100	1	<span style='text-indent:186px;'><BR>Generated Thu Dec 17 19:16:00 2026
+fec_form1_1957481.html	101	1	
+fec_form1_1957481.html	102	1	</span>
+fec_form1_1957481.html	102	2	
+fec_form1_1957481.html	102	3	</FORM>
+fec_form1_1957481.html	103	1	
+fec_form1_1957481.html	103	2	
+fec_form1_1957481.html	103	3	</DIV>
+fec_form1_1957481.html	104	1	<div id="footer">
+fec_form1_1957481.html	105	1	<div class="footerInfo">
+fec_form1_1957481.html	106	1	<p>Federal Election Commission (800) 424-9530 In Washington (202) 694-1100
+fec_form1_1957481.html	107	1	<BR>
+fec_form1_1957481.html	108	1	For the hearing impaired, TTY (202) 219-3336 Send comments and suggestions about this site to: <a href="mailto:webmanager@fec.gov">webmanager@fec.gov</a>.</p>
+fec_form1_1957481.html	109	1	</div>
+fec_form1_1957481.html	110	1	</div>
+fec_form1_1957481.html	111	1	
+fec_form1_1957481.html	111	2	</BODY>
+fec_form1_1957481.html	112	1	</HTML>
+lda_report_2026q1_print.html	1	1	<html>
+lda_report_2026q1_print.html	2	1	<head>
+lda_report_2026q1_print.html	3	1	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+lda_report_2026q1_print.html	4	1	<title>LD-2 Disclosure Form</title>
+lda_report_2026q1_print.html	5	1	<style type="text/css">
+lda_report_2026q1_print.html	6	1	          * {font-size:9pt}
+lda_report_2026q1_print.html	7	1	          html>body *.lightbox {border:solid 1px;font-size:9pt}
+lda_report_2026q1_print.html	8	1	          .lightbox {border:solid 1px;font-size:10pt;margin:1pt 0px}
+lda_report_2026q1_print.html	9	1	          .lightbox2 {border:solid 1px;margin:1pt 0px}
+lda_report_2026q1_print.html	10	1	          .heavybox {border-style:solid;width:99.5%}
+lda_report_2026q1_print.html	11	1	          hr {height:3px;background:black}
+lda_report_2026q1_print.html	12	1	          table {border-color:black;table-layout:fixed}
+lda_report_2026q1_print.html	13	1	        </style>
+lda_report_2026q1_print.html	14	1	</head>
+lda_report_2026q1_print.html	15	1	<body>
+lda_report_2026q1_print.html	16	1	<table width="100%">
+lda_report_2026q1_print.html	17	1	<col width="60%">
+lda_report_2026q1_print.html	18	1	<col width="40%">
+lda_report_2026q1_print.html	19	1	<tbody><tr valign="bottom">
+lda_report_2026q1_print.html	20	1	<td><table width="100%" style="border-style:double;border-width:3px">
+lda_report_2026q1_print.html	21	1	<col width="60%">
+lda_report_2026q1_print.html	22	1	<col width="40%">
+lda_report_2026q1_print.html	23	1	<tbody><tr>
+lda_report_2026q1_print.html	24	1	<td>
+lda_report_2026q1_print.html	25	1	                        Clerk of the House of Representatives<br>
+lda_report_2026q1_print.html	26	1	                        Legislative Resource Center<br>
+lda_report_2026q1_print.html	27	1	                        135 Cannon Building<br>
+lda_report_2026q1_print.html	28	1	                        Washington, DC 20515<br><a href="http://lobbyingdisclosure.house.gov" style="text-decoration:underline">http://lobbyingdisclosure.house.gov</a>
+lda_report_2026q1_print.html	29	1	</td>
+lda_report_2026q1_print.html	30	1	<td>
+lda_report_2026q1_print.html	31	1	                        Secretary of the Senate<br>
+lda_report_2026q1_print.html	32	1	                        Office of Public Records<br>
+lda_report_2026q1_print.html	33	1	                        232 Hart Building<br>
+lda_report_2026q1_print.html	34	1	                        Washington, DC 20510<br><a href="http://www.senate.gov/lobby" style="text-decoration:underline">http://www.senate.gov/lobby</a>
+lda_report_2026q1_print.html	35	1	</td>
+lda_report_2026q1_print.html	36	1	</tr></tbody>
+lda_report_2026q1_print.html	37	1	</table></td>
+lda_report_2026q1_print.html	38	1	<td style="text-align:center;font-size:19pt;font-weight:bold">LOBBYING REPORT</td>
+lda_report_2026q1_print.html	39	1	</tr></tbody>
+lda_report_2026q1_print.html	40	1	</table>
+lda_report_2026q1_print.html	41	1	<p style="font-size:12pt">
+lda_report_2026q1_print.html	42	1	          Lobbying Disclosure Act of 1995 (Section 5)
+lda_report_2026q1_print.html	43	1	          <span style="font-weight:bold">- All Filers Are Required to Complete This Page</span></p>
+lda_report_2026q1_print.html	44	1	<div class="heavybox" width="99%">
+lda_report_2026q1_print.html	45	1	<span style="font-weight:bold">1. Registrant Name</span><input type="checkbox" disabled checked> Organization/Lobbying Firm <input type="checkbox" disabled> Self Employed Individual<div style="border-bottom:solid 1px;margin-left:5em;margin-right:1em">Anthropic</div>
+lda_report_2026q1_print.html	46	1	<hr style="height:1px">
+lda_report_2026q1_print.html	47	1	<p style="font-size:10pt;margin-top:-.25em;margin-bottom:-.25em">2. Address</p>
+lda_report_2026q1_print.html	48	1	<table width="100%">
+lda_report_2026q1_print.html	49	1	<col width="8%">
+lda_report_2026q1_print.html	50	1	<col width="42%">
+lda_report_2026q1_print.html	51	1	<col width="8%">
+lda_report_2026q1_print.html	52	1	<col width="42%">
+lda_report_2026q1_print.html	53	1	<tbody>
+lda_report_2026q1_print.html	54	1	<td>Address1</td>
+lda_report_2026q1_print.html	55	1	<td style="padding-right:.5em"><div style="border-bottom:solid 1px">548 Market Street</div></td>
+lda_report_2026q1_print.html	56	1	<td>Address2</td>
+lda_report_2026q1_print.html	57	1	<td><div style="border-bottom:solid 1px">​PMB 90375</div></td>
+lda_report_2026q1_print.html	58	1	</tbody>
+lda_report_2026q1_print.html	59	1	</table>
+lda_report_2026q1_print.html	60	1	<table width="100%">
+lda_report_2026q1_print.html	61	1	<col width="5%">
+lda_report_2026q1_print.html	62	1	<col width="40%">
+lda_report_2026q1_print.html	63	1	<col width="5%">
+lda_report_2026q1_print.html	64	1	<col width="5%">
+lda_report_2026q1_print.html	65	1	<col width="10%">
+lda_report_2026q1_print.html	66	1	<col width="20%">
+lda_report_2026q1_print.html	67	1	<col width="10%">
+lda_report_2026q1_print.html	68	1	<col width="5%">
+lda_report_2026q1_print.html	69	1	<tbody>
+lda_report_2026q1_print.html	70	1	<td>City</td>
+lda_report_2026q1_print.html	71	1	<td><div style="border-bottom:1px solid">San Francisco</div></td>
+lda_report_2026q1_print.html	72	1	<td style="text-align:center">State</td>
+lda_report_2026q1_print.html	73	1	<td><div style="border-bottom:1px solid">CA</div></td>
+lda_report_2026q1_print.html	74	1	<td style="text-align:center">Zip Code</td>
+lda_report_2026q1_print.html	75	1	<td><div style="border-bottom:1px solid">94104-5401</div></td>
+lda_report_2026q1_print.html	76	1	<td style="text-align:center">Country</td>
+lda_report_2026q1_print.html	77	1	<td><div style="border-bottom:solid 1px">USA</div></td>
+lda_report_2026q1_print.html	78	1	</tbody>
+lda_report_2026q1_print.html	79	1	</table>
+lda_report_2026q1_print.html	80	1	<hr style="height:1px">
+lda_report_2026q1_print.html	81	1	<p style="font-size:10pt;margin-top:-.25em;margin-bottom:-.25em">3. Principal place of business (if different than line 2)</p>
+lda_report_2026q1_print.html	82	1	<table width="100%" bordercolor="#ffffff">
+lda_report_2026q1_print.html	83	1	<col width="5%">
+lda_report_2026q1_print.html	84	1	<col width="40%">
+lda_report_2026q1_print.html	85	1	<col width="5%">
+lda_report_2026q1_print.html	86	1	<col width="5%">
+lda_report_2026q1_print.html	87	1	<col width="10%">
+lda_report_2026q1_print.html	88	1	<col width="20%">
+lda_report_2026q1_print.html	89	1	<col width="10%">
+lda_report_2026q1_print.html	90	1	<col width="5%">
+lda_report_2026q1_print.html	91	1	<tbody>
+lda_report_2026q1_print.html	92	1	<td>City</td>
+lda_report_2026q1_print.html	93	1	<td><div style="border-bottom:1px solid">​
+lda_report_2026q1_print.html	94	1	  </div></td>
+lda_report_2026q1_print.html	95	1	<td style="text-align:center">State</td>
+lda_report_2026q1_print.html	96	1	<td><div style="border-bottom:1px solid">​
+lda_report_2026q1_print.html	97	1	  </div></td>
+lda_report_2026q1_print.html	98	1	<td style="text-align:center">Zip Code</td>
+lda_report_2026q1_print.html	99	1	<td><div style="border-bottom:1px solid">​
+lda_report_2026q1_print.html	100	1	  </div></td>
+lda_report_2026q1_print.html	101	1	<td style="text-align:center">Country</td>
+lda_report_2026q1_print.html	102	1	<td><div style="border-bottom:solid 1px">​
+lda_report_2026q1_print.html	103	1	  </div></td>
+lda_report_2026q1_print.html	104	1	</tbody>
+lda_report_2026q1_print.html	105	1	</table>
+lda_report_2026q1_print.html	106	1	<hr style="height:1px">
+lda_report_2026q1_print.html	107	1	<table width="100%" style="border-collapse:collapse">
+lda_report_2026q1_print.html	108	1	<col width="85%">
+lda_report_2026q1_print.html	109	1	<col width="15%">
+lda_report_2026q1_print.html	110	1	<tr>
+lda_report_2026q1_print.html	111	1	<td style="border-bottom:solid 1px"><table width="100%">
+lda_report_2026q1_print.html	112	1	<col width="15%">
+lda_report_2026q1_print.html	113	1	<col width="35%">
+lda_report_2026q1_print.html	114	1	<col width="20%">
+lda_report_2026q1_print.html	115	1	<col width="40%">
+lda_report_2026q1_print.html	116	1	<tbody>
+lda_report_2026q1_print.html	117	1	<tr>
+lda_report_2026q1_print.html	118	1	<td colspan="2">4a. Contact Name</td>
+lda_report_2026q1_print.html	119	1	<td>b. Telephone Number</td>
+lda_report_2026q1_print.html	120	1	<td>c. E-mail</td>
+lda_report_2026q1_print.html	121	1	</tr>
+lda_report_2026q1_print.html	122	1	<tr>
+lda_report_2026q1_print.html	123	1	<td style="text-align:center"><div style="border-bottom:solid 1px">​Mr.</div></td>
+lda_report_2026q1_print.html	124	1	<td><div style="border-bottom:solid 1px">​Anthony Cimino</div></td>
+lda_report_2026q1_print.html	125	1	<td><div style="border-bottom:solid 1px">​4159032800</div></td>
+lda_report_2026q1_print.html	126	1	<td><div style="border-bottom:solid 1px">​Anthropic@politicomlaw.com</div></td>
+lda_report_2026q1_print.html	127	1	</tr>
+lda_report_2026q1_print.html	128	1	</tbody>
+lda_report_2026q1_print.html	129	1	</table></td>
+lda_report_2026q1_print.html	130	1	<td style="border:solid;border-right-width:0;padding:2pt" valign="bottom">5. Senate ID#<div style="border-bottom:solid 1px">​401108320-59201</div>
+lda_report_2026q1_print.html	131	1	</td>
+lda_report_2026q1_print.html	132	1	</tr>
+lda_report_2026q1_print.html	133	1	<tr>
+lda_report_2026q1_print.html	134	1	<td><table width="100%">
+lda_report_2026q1_print.html	135	1	<col width="20%">
+lda_report_2026q1_print.html	136	1	<col width="15%">
+lda_report_2026q1_print.html	137	1	<col width="65%">
+lda_report_2026q1_print.html	138	1	<tbody>
+lda_report_2026q1_print.html	139	1	<tr>
+lda_report_2026q1_print.html	140	1	<td>7. Client Name</td>
+lda_report_2026q1_print.html	141	1	<td>
+lda_report_2026q1_print.html	142	1	<input type="checkbox" disabled checked><i>Self</i>
+lda_report_2026q1_print.html	143	1	</td>
+lda_report_2026q1_print.html	144	1	<td>
+lda_report_2026q1_print.html	145	1	<input type="checkbox" disabled><i>Check if client is a state or local government or instrumentality</i>
+lda_report_2026q1_print.html	146	1	</td>
+lda_report_2026q1_print.html	147	1	</tr>
+lda_report_2026q1_print.html	148	1	<tr><td colspan="3"><div style="border-bottom:solid 1px">​Anthropic</div></td></tr>
+lda_report_2026q1_print.html	149	1	</tbody>
+lda_report_2026q1_print.html	150	1	</table></td>
+lda_report_2026q1_print.html	151	1	<td style="border:solid;border-width:medium 0 0 medium;padding:2pt" valign="bottom">6. House ID#<div style="border-bottom:solid 1px">​564300001</div>
+lda_report_2026q1_print.html	152	1	</td>
+lda_report_2026q1_print.html	153	1	</tr>
+lda_report_2026q1_print.html	154	1	</table>
+lda_report_2026q1_print.html	155	1	</div>
+lda_report_2026q1_print.html	156	1	<table width="100%">
+lda_report_2026q1_print.html	157	1	<col width="28.57%">
+lda_report_2026q1_print.html	158	1	<col width="6%">
+lda_report_2026q1_print.html	159	1	<col width="6.23%">
+lda_report_2026q1_print.html	160	1	<col width="14.4%" span="3">
+lda_report_2026q1_print.html	161	1	<col width="16%">
+lda_report_2026q1_print.html	162	1	<tbody valign="baseline">
+lda_report_2026q1_print.html	163	1	<td><span style="font-weight:bold;font-size:14pt">TYPE OF REPORT</span></td>
+lda_report_2026q1_print.html	164	1	<td style="text-align:right">8. Year</td>
+lda_report_2026q1_print.html	165	1	<td style="padding-right:1em"><div style="border-bottom:solid 1px">​2026</div></td>
+lda_report_2026q1_print.html	166	1	<td>Q1 (1/1 - 3/31) <input type="checkbox" disabled checked>
+lda_report_2026q1_print.html	167	1	</td>
+lda_report_2026q1_print.html	168	1	<td>Q2 (4/1 - 6/30) <input type="checkbox" disabled>
+lda_report_2026q1_print.html	169	1	</td>
+lda_report_2026q1_print.html	170	1	<td>Q3 (7/1 - 9/30) <input type="checkbox" disabled>
+lda_report_2026q1_print.html	171	1	</td>
+lda_report_2026q1_print.html	172	1	<td>Q4 (10/1 - 12/31) <input type="checkbox" disabled>
+lda_report_2026q1_print.html	173	1	</td>
+lda_report_2026q1_print.html	174	1	</tbody>
+lda_report_2026q1_print.html	175	1	</table>
+lda_report_2026q1_print.html	176	1	<p style="margin-top:-.25em;margin-bottom:-.25em">
+lda_report_2026q1_print.html	177	1	          9. Check if this filing amends a previously filed version of this report
+lda_report_2026q1_print.html	178	1	          <input type="checkbox" disabled></p>
+lda_report_2026q1_print.html	179	1	<table width="100%">
+lda_report_2026q1_print.html	180	1	<col width="35%">
+lda_report_2026q1_print.html	181	1	<col width="16.66%" span="2">
+lda_report_2026q1_print.html	182	1	<col width="29.8%">
+lda_report_2026q1_print.html	183	1	<tbody>
+lda_report_2026q1_print.html	184	1	<td>10. Check if this is a Termination Report <input type="checkbox" disabled>
+lda_report_2026q1_print.html	185	1	</td>
+lda_report_2026q1_print.html	186	1	<td style="text-align:right">Termination Date</td>
+lda_report_2026q1_print.html	187	1	<td style="padding-right:2em"><div style="border-bottom:solid 1px">​
+lda_report_2026q1_print.html	188	1	  </div></td>
+lda_report_2026q1_print.html	189	1	<td>11. No Lobbying Issue Activity <input type="checkbox" disabled>
+lda_report_2026q1_print.html	190	1	</td>
+lda_report_2026q1_print.html	191	1	</tbody>
+lda_report_2026q1_print.html	192	1	</table>
+lda_report_2026q1_print.html	193	1	<table width="100%" style="border:solid 3px;border-collapse:collapse" rules="cols">
+lda_report_2026q1_print.html	194	1	<col width="50%" span="2">
+lda_report_2026q1_print.html	195	1	<tbody>
+lda_report_2026q1_print.html	196	1	<tr><th colspan="2" style="font-size:14pt;border-bottom:solid 1px">
+lda_report_2026q1_print.html	197	1	                INCOME OR EXPENSES - <span style="font-size:11pt">YOU MUST complete either Line 12 or Line 13</span>
+lda_report_2026q1_print.html	198	1	</th></tr>
+lda_report_2026q1_print.html	199	1	<tr>
+lda_report_2026q1_print.html	200	1	<td style="text-align:center;font-weight:bold">12. Lobbying</td>
+lda_report_2026q1_print.html	201	1	<td style="text-align:center;font-weight:bold">13. Organizations</td>
+lda_report_2026q1_print.html	202	1	</tr>
+lda_report_2026q1_print.html	203	1	<tr>
+lda_report_2026q1_print.html	204	1	<td>
+lda_report_2026q1_print.html	205	1	<span style="font-weight:bold">INCOME</span> relating to lobbying activities
+lda_report_2026q1_print.html	206	1	                for this reporting period was:
+lda_report_2026q1_print.html	207	1	              </td>
+lda_report_2026q1_print.html	208	1	<td>
+lda_report_2026q1_print.html	209	1	<span style="font-weight:bold">EXPENSE</span> relating to lobbying activities
+lda_report_2026q1_print.html	210	1	                for this reporting period were:
+lda_report_2026q1_print.html	211	1	              </td>
+lda_report_2026q1_print.html	212	1	</tr>
+lda_report_2026q1_print.html	213	1	<tr>
+lda_report_2026q1_print.html	214	1	<td><table width="100%">
+lda_report_2026q1_print.html	215	1	<col width="30%">
+lda_report_2026q1_print.html	216	1	<col width="70%">
+lda_report_2026q1_print.html	217	1	<tbody>
+lda_report_2026q1_print.html	218	1	<td style="text-decoration:underline;font-size=75%">Less than $5,000</td>
+lda_report_2026q1_print.html	219	1	<td><input type="checkbox" disabled></td>
+lda_report_2026q1_print.html	220	1	</tbody>
+lda_report_2026q1_print.html	221	1	</table></td>
+lda_report_2026q1_print.html	222	1	<td><table width="100%">
+lda_report_2026q1_print.html	223	1	<col width="30%">
+lda_report_2026q1_print.html	224	1	<col width="70%">
+lda_report_2026q1_print.html	225	1	<tbody>
+lda_report_2026q1_print.html	226	1	<td style="text-decoration:underline;font-size=75%">Less than $5,000</td>
+lda_report_2026q1_print.html	227	1	<td><input type="checkbox" disabled></td>
+lda_report_2026q1_print.html	228	1	</tbody>
+lda_report_2026q1_print.html	229	1	</table></td>
+lda_report_2026q1_print.html	230	1	</tr>
+lda_report_2026q1_print.html	231	1	<tr>
+lda_report_2026q1_print.html	232	1	<td><table width="65%">
+lda_report_2026q1_print.html	233	1	<col width="47.77%">
+lda_report_2026q1_print.html	234	1	<col width="8%" span="2">
+lda_report_2026q1_print.html	235	1	<col width="36.23%">
+lda_report_2026q1_print.html	236	1	<tbody>
+lda_report_2026q1_print.html	237	1	<td style="text-decoration:underline;font-size=75%">$5,000 or more</td>
+lda_report_2026q1_print.html	238	1	<td><input type="checkbox" disabled></td>
+lda_report_2026q1_print.html	239	1	<td style="text-align:right">$ </td>
+lda_report_2026q1_print.html	240	1	<td><div style="border-bottom:solid 1px">​</div></td>
+lda_report_2026q1_print.html	241	1	</tbody>
+lda_report_2026q1_print.html	242	1	</table></td>
+lda_report_2026q1_print.html	243	1	<td><table width="65%">
+lda_report_2026q1_print.html	244	1	<col width="47.77%">
+lda_report_2026q1_print.html	245	1	<col width="8%" span="2">
+lda_report_2026q1_print.html	246	1	<col width="36.23%">
+lda_report_2026q1_print.html	247	1	<tbody>
+lda_report_2026q1_print.html	248	1	<td style="text-decoration:underline;font-size=75%">$5,000 or more</td>
+lda_report_2026q1_print.html	249	1	<td><input type="checkbox" disabled checked></td>
+lda_report_2026q1_print.html	250	1	<td style="text-align:right">$ </td>
+lda_report_2026q1_print.html	251	1	<td><div style="border-bottom:solid 1px">​1,560,000.00</div></td>
+lda_report_2026q1_print.html	252	1	</tbody>
+lda_report_2026q1_print.html	253	1	</table></td>
+lda_report_2026q1_print.html	254	1	</tr>
+lda_report_2026q1_print.html	255	1	<tr>
+lda_report_2026q1_print.html	256	1	<td>
+lda_report_2026q1_print.html	257	1	                Provide a good faith estimate, rounded to the nearest $10,000,
+lda_report_2026q1_print.html	258	1	                of all lobbying related income for the client (including all
+lda_report_2026q1_print.html	259	1	                payments to the registrant by any other entity for lobbying
+lda_report_2026q1_print.html	260	1	                activities on behalf of the client).
+lda_report_2026q1_print.html	261	1	              </td>
+lda_report_2026q1_print.html	262	1	<td>
+lda_report_2026q1_print.html	263	1	<span style="font-weight:bold">14. REPORTING</span>
+lda_report_2026q1_print.html	264	1	                Check box to indicate expense accounting method. See instructions
+lda_report_2026q1_print.html	265	1	                for description of options.
+lda_report_2026q1_print.html	266	1	              </td>
+lda_report_2026q1_print.html	267	1	</tr>
+lda_report_2026q1_print.html	268	1	<tr>
+lda_report_2026q1_print.html	269	1	<td></td>
+lda_report_2026q1_print.html	270	1	<td>
+lda_report_2026q1_print.html	271	1	<input type="checkbox" disabled checked><span style="font-weight:bold">Method A.</span>
+lda_report_2026q1_print.html	272	1	                Reporting amounts using LDA definitions only
+lda_report_2026q1_print.html	273	1	                <p><input type="checkbox" disabled><span style="font-weight:bold">Method B.</span>
+lda_report_2026q1_print.html	274	1	                  Reporting amounts under section 6033(b)(8) of the Internal Revenue Code
+lda_report_2026q1_print.html	275	1	                </p>
+lda_report_2026q1_print.html	276	1	<p><input type="checkbox" disabled><span style="font-weight:bold">Method C.</span>
+lda_report_2026q1_print.html	277	1	                  Reporting amounts under section 162(e) of the Internal Revenue Code
+lda_report_2026q1_print.html	278	1	                </p>
+lda_report_2026q1_print.html	279	1	</td>
+lda_report_2026q1_print.html	280	1	</tr>
+lda_report_2026q1_print.html	281	1	</tbody>
+lda_report_2026q1_print.html	282	1	</table>
+lda_report_2026q1_print.html	283	1	<table width="100%">
+lda_report_2026q1_print.html	284	1	<col width="10%">
+lda_report_2026q1_print.html	285	1	<col width="70%">
+lda_report_2026q1_print.html	286	1	<col width="10%" span="2">
+lda_report_2026q1_print.html	287	1	<tbody><tr>
+lda_report_2026q1_print.html	288	1	<td style="font-weight:bold">Signature</td>
+lda_report_2026q1_print.html	289	1	<td><div style="border:solid 1px">Digitally Signed By: Anthony Cimino</div></td>
+lda_report_2026q1_print.html	290	1	<td style="text-align:center;font-weight:bold">Date</td>
+lda_report_2026q1_print.html	291	1	<td><div style="border-bottom:solid 2px">4/20/2026 8:55:32 PM</div></td>
+lda_report_2026q1_print.html	292	1	</tr></tbody>
+lda_report_2026q1_print.html	293	1	</table>
+lda_report_2026q1_print.html	294	1	<p style="page-break-before:always"><span style="font-weight:bold">LOBBYING ACTIVITY.</span>
+lda_report_2026q1_print.html	295	1	            Select as many codes as necessary to reflect the general issue areas in which the registrant
+lda_report_2026q1_print.html	296	1	            engaged in lobbying on behalf of the client during the reporting period. Using
+lda_report_2026q1_print.html	297	1	            a separate page for each code, provide information as requested. Add additional page(s)
+lda_report_2026q1_print.html	298	1	            as needed.
+lda_report_2026q1_print.html	299	1	          </p>
+lda_report_2026q1_print.html	300	1	<p>
+lda_report_2026q1_print.html	301	1	            15. General issue area code CPI</p>
+lda_report_2026q1_print.html	302	1	<p>16. Specific lobbying issues</p>
+lda_report_2026q1_print.html	303	1	<p class="lightbox">Matters related to Artificial Intelligence Reliability, Infrastructure and National Security<br>Matters related to Export Controls and Distillation<br>Matters related to Artificial Intelligence Legislation, Regulations and Standards<br>Matters related to Artificial Intelligence Energy Infrastructure <br>Matters related to Artificial Intelligence Supply Chain, Interconnection, Permitting<br>BIS-2025-0001: Artificial Intelligence Diffusion Rule and Export Controls<br>Matters related to Artificial Intelligence Procurement, DOW Procurement, Supply Chain Risk and Acceptable Use Policy<br>H.R.7757 - KIDS Act; provisions related to Kids Online Safety Package<br>Matters related to Artificial Intelligence and National Security<br>Matters related to Artificial Intelligence in Health Care<br>Matters related to Artificial Intelligence User Wellbeing<br>Matters related to Artificial Intelligence Workforce and Economy<br>S. 4046 - Economy of the Future Commission Act of 2026; provisions related to economy of the future<br>H.R.6875 - AI OVERWATCH Act; matters related to export controls and model distillation<br>FY2027 National Defense Authorization Act and Defense Appropriations; provisions related to Artificial Intelligence national security and DOW acceptable use policy <br>FY2027 U.S. Government Budget; matters related to U.S. Census Bureau, Food and Drug Administration, Bureau of Labor Statistics, and DoE Genesis Mission Funding<br></p>
+lda_report_2026q1_print.html	304	1	<p>
+lda_report_2026q1_print.html	305	1	            17. House(s) of Congress and Federal agencies
+lda_report_2026q1_print.html	306	1	            <input type="checkbox" disabled>
+lda_report_2026q1_print.html	307	1	            Check if None
+lda_report_2026q1_print.html	308	1	          </p>
+lda_report_2026q1_print.html	309	1	<p class="lightbox">U.S. HOUSE OF REPRESENTATIVES, U.S. SENATE, White House Office</p>
+lda_report_2026q1_print.html	310	1	<p>18. Name of each individual who acted as a lobbyist in this issue area</p>
+lda_report_2026q1_print.html	311	1	<table width="100%" style="border-collapse:collapse">
+lda_report_2026q1_print.html	312	1	<col width="23.2%" span="2">
+lda_report_2026q1_print.html	313	1	<col width="5.8%">
+lda_report_2026q1_print.html	314	1	<col width="42%">
+lda_report_2026q1_print.html	315	1	<col width="5%">
+lda_report_2026q1_print.html	316	1	<tbody>
+lda_report_2026q1_print.html	317	1	<tr>
+lda_report_2026q1_print.html	318	1	<td>First Name</td>
+lda_report_2026q1_print.html	319	1	<td>Last Name</td>
+lda_report_2026q1_print.html	320	1	<td style="border-right:2px solid">Suffix</td>
+lda_report_2026q1_print.html	321	1	<td style="text-align:center;border-right:2px solid">
+lda_report_2026q1_print.html	322	1	                  Covered Official Position (if applicable)
+lda_report_2026q1_print.html	323	1	                </td>
+lda_report_2026q1_print.html	324	1	<td style="border-right:2px solid">New</td>
+lda_report_2026q1_print.html	325	1	</tr>
+lda_report_2026q1_print.html	326	1	<tr>
+lda_report_2026q1_print.html	327	1	<td style="border-bottom:2px solid"><div class="lightbox">Mary</div></td>
+lda_report_2026q1_print.html	328	1	<td style="border-bottom:2px solid"><div class="lightbox">Croghan</div></td>
+lda_report_2026q1_print.html	329	1	<td style="border-bottom:2px solid;border-right:2px solid"><div class="lightbox">​</div></td>
+lda_report_2026q1_print.html	330	1	<td style="border-bottom:2px solid;border-right:2px solid"><div class="lightbox">​</div></td>
+lda_report_2026q1_print.html	331	1	<td style="border-bottom:2px solid;border-right:2px solid"><input type="checkbox" disabled></td>
+lda_report_2026q1_print.html	332	1	</tr>
+lda_report_2026q1_print.html	333	1	<tr>
+lda_report_2026q1_print.html	334	1	<td style="border-bottom:2px solid"><div class="lightbox">Leah</div></td>
+lda_report_2026q1_print.html	335	1	<td style="border-bottom:2px solid"><div class="lightbox">Graham</div></td>
+lda_report_2026q1_print.html	336	1	<td style="border-bottom:2px solid;border-right:2px solid"><div class="lightbox">​</div></td>
+lda_report_2026q1_print.html	337	1	<td style="border-bottom:2px solid;border-right:2px solid"><div class="lightbox">​</div></td>
+lda_report_2026q1_print.html	338	1	<td style="border-bottom:2px solid;border-right:2px solid"><input type="checkbox" disabled></td>
+lda_report_2026q1_print.html	339	1	</tr>
+lda_report_2026q1_print.html	340	1	<tr>
+lda_report_2026q1_print.html	341	1	<td style="border-bottom:2px solid"><div class="lightbox">Jared</div></td>
+lda_report_2026q1_print.html	342	1	<td style="border-bottom:2px solid"><div class="lightbox">Powell</div></td>
+lda_report_2026q1_print.html	343	1	<td style="border-bottom:2px solid;border-right:2px solid"><div class="lightbox">​</div></td>
+lda_report_2026q1_print.html	344	1	<td style="border-bottom:2px solid;border-right:2px solid"><div class="lightbox">​</div></td>
+lda_report_2026q1_print.html	345	1	<td style="border-bottom:2px solid;border-right:2px solid"><input type="checkbox" disabled></td>
+lda_report_2026q1_print.html	346	1	</tr>
+lda_report_2026q1_print.html	347	1	<tr>
+lda_report_2026q1_print.html	348	1	<td style="border-bottom:2px solid"><div class="lightbox">Brian</div></td>
+lda_report_2026q1_print.html	349	1	<td style="border-bottom:2px solid"><div class="lightbox">Peters</div></td>
+lda_report_2026q1_print.html	350	1	<td style="border-bottom:2px solid;border-right:2px solid"><div class="lightbox">​</div></td>
+lda_report_2026q1_print.html	351	1	<td style="border-bottom:2px solid;border-right:2px solid"><div class="lightbox">​</div></td>
+lda_report_2026q1_print.html	352	1	<td style="border-bottom:2px solid;border-right:2px solid"><input type="checkbox" disabled></td>
+lda_report_2026q1_print.html	353	1	</tr>
+lda_report_2026q1_print.html	354	1	<tr>
+lda_report_2026q1_print.html	355	1	<td style="border-bottom:2px solid"><div class="lightbox">Anthony</div></td>
+lda_report_2026q1_print.html	356	1	<td style="border-bottom:2px solid"><div class="lightbox">Cimino</div></td>
+lda_report_2026q1_print.html	357	1	<td style="border-bottom:2px solid;border-right:2px solid"><div class="lightbox">​</div></td>
+lda_report_2026q1_print.html	358	1	<td style="border-bottom:2px solid;border-right:2px solid"><div class="lightbox">Financial Services Committee (Aug 2007-Feb 2012)</div></td>
+lda_report_2026q1_print.html	359	1	<td style="border-bottom:2px solid;border-right:2px solid"><input type="checkbox" disabled checked></td>
+lda_report_2026q1_print.html	360	1	</tr>
+lda_report_2026q1_print.html	361	1	<tr>
+lda_report_2026q1_print.html	362	1	<td style="border-bottom:2px solid"><div class="lightbox">Benjamin</div></td>
+lda_report_2026q1_print.html	363	1	<td style="border-bottom:2px solid"><div class="lightbox">Merkel</div></td>
+lda_report_2026q1_print.html	364	1	<td style="border-bottom:2px solid;border-right:2px solid"><div class="lightbox">​</div></td>
+lda_report_2026q1_print.html	365	1	<td style="border-bottom:2px solid;border-right:2px solid"><div class="lightbox">Special Asst, President and Senate Liaison (Jan 2024 - Jan 2025); Leg Director, Sen. Murray (May 2019 - Feb 2024); Leg Asst, Sen. Murray (Mar 2015 - Apr 2019); Leg Aide, Sen. Murray (June 2012 - Feb 2015); Staff Asst, Sen. Murray (Feb 2012-June 2012)</div></td>
+lda_report_2026q1_print.html	366	1	<td style="border-bottom:2px solid;border-right:2px solid"><input type="checkbox" disabled checked></td>
+lda_report_2026q1_print.html	367	1	</tr>
+lda_report_2026q1_print.html	368	1	<tr>
+lda_report_2026q1_print.html	369	1	<td style="border-bottom:2px solid"><div class="lightbox">Justin</div></td>
+lda_report_2026q1_print.html	370	1	<td style="border-bottom:2px solid"><div class="lightbox">Maturo</div></td>
+lda_report_2026q1_print.html	371	1	<td style="border-bottom:2px solid;border-right:2px solid"><div class="lightbox">​</div></td>
+lda_report_2026q1_print.html	372	1	<td style="border-bottom:2px solid;border-right:2px solid"><div class="lightbox">DepCOS RepTran(Jan25Jan26);SpAsst USDOD(May24Jan25);DepCOS RepTakano(Jun23May24);LDir RepTakano(Aug18Jun23);LAsst RepJohnson(Sep15Aug18);LAsst RepJohnson(Aug11Jun14);SAsst RepJohnson(Feb11Aug11);Int USHouseCmte(Jan10May10);Int RepEngel(Aug07Apr08)</div></td>
+lda_report_2026q1_print.html	373	1	<td style="border-bottom:2px solid;border-right:2px solid"><input type="checkbox" disabled checked></td>
+lda_report_2026q1_print.html	374	1	</tr>
+lda_report_2026q1_print.html	375	1	</tbody>
+lda_report_2026q1_print.html	376	1	</table>
+lda_report_2026q1_print.html	377	1	<p>
+lda_report_2026q1_print.html	378	1	            19. Interest of each foreign entity in the specific issues listed on line 16 above
+lda_report_2026q1_print.html	379	1	            <input type="checkbox" disabled checked>
+lda_report_2026q1_print.html	380	1	            Check if None
+lda_report_2026q1_print.html	381	1	          </p>
+lda_report_2026q1_print.html	382	1	<p class="lightbox">​<br>      </p>
+lda_report_2026q1_print.html	383	1	<p style="page-break-before:always"><span style="font-weight:bold">LOBBYING ACTIVITY.</span>
+lda_report_2026q1_print.html	384	1	            Select as many codes as necessary to reflect the general issue areas in which the registrant
+lda_report_2026q1_print.html	385	1	            engaged in lobbying on behalf of the client during the reporting period. Using
+lda_report_2026q1_print.html	386	1	            a separate page for each code, provide information as requested. Add additional page(s)
+lda_report_2026q1_print.html	387	1	            as needed.
+lda_report_2026q1_print.html	388	1	          </p>
+lda_report_2026q1_print.html	389	1	<p>
+lda_report_2026q1_print.html	390	1	            15. General issue area code SCI</p>
+lda_report_2026q1_print.html	391	1	<p>16. Specific lobbying issues</p>
+lda_report_2026q1_print.html	392	1	<p class="lightbox">Matters related to Artificial Intelligence Reliability, Infrastructure and National Security<br>Matters related to Export Controls and Distillation<br>Matters related to Artificial Intelligence Legislation, Regulations and Standards<br>Matters related to Artificial Intelligence Energy Infrastructure <br>Matters related to Artificial Intelligence Supply Chain, Interconnection, Permitting<br>BIS-2025-0001: Artificial Intelligence Diffusion Rule and Export Controls<br>Matters related to Artificial Intelligence Procurement, DOW Procurement, Supply Chain Risk and Acceptable Use Policy<br>H.R.7757 - KIDS Act; provisions related to Kids Online Safety Package<br>Matters related to Artificial Intelligence and National Security<br>Matters related to Artificial Intelligence in Health Care<br>Matters related to Artificial Intelligence User Wellbeing<br>Matters related to Artificial Intelligence Workforce and Economy<br>S. 4046 - Economy of the Future Commission Act of 2026; provisions related to economy of the future<br>H.R.6875 - AI OVERWATCH Act; matters related to export controls and model distillation<br>FY2027 National Defense Authorization Act and Defense Appropriations; provisions related to Artificial Intelligence national security and DOW acceptable use policy <br>FY2027 U.S. Government Budget; matters related to U.S. Census Bureau, Food and Drug Administration, Bureau of Labor Statistics, and DoE Genesis Mission Funding<br></p>
+lda_report_2026q1_print.html	393	1	<p>
+lda_report_2026q1_print.html	394	1	            17. House(s) of Congress and Federal agencies
+lda_report_2026q1_print.html	395	1	            <input type="checkbox" disabled>
+lda_report_2026q1_print.html	396	1	            Check if None
+lda_report_2026q1_print.html	397	1	          </p>
+lda_report_2026q1_print.html	398	1	<p class="lightbox">U.S. HOUSE OF REPRESENTATIVES, U.S. SENATE, White House Office</p>
+lda_report_2026q1_print.html	399	1	<p>18. Name of each individual who acted as a lobbyist in this issue area</p>
+lda_report_2026q1_print.html	400	1	<table width="100%" style="border-collapse:collapse">
+lda_report_2026q1_print.html	401	1	<col width="23.2%" span="2">
+lda_report_2026q1_print.html	402	1	<col width="5.8%">
+lda_report_2026q1_print.html	403	1	<col width="42%">
+lda_report_2026q1_print.html	404	1	<col width="5%">
+lda_report_2026q1_print.html	405	1	<tbody>
+lda_report_2026q1_print.html	406	1	<tr>
+lda_report_2026q1_print.html	407	1	<td>First Name</td>
+lda_report_2026q1_print.html	408	1	<td>Last Name</td>
+lda_report_2026q1_print.html	409	1	<td style="border-right:2px solid">Suffix</td>
+lda_report_2026q1_print.html	410	1	<td style="text-align:center;border-right:2px solid">
+lda_report_2026q1_print.html	411	1	                  Covered Official Position (if applicable)
+lda_report_2026q1_print.html	412	1	                </td>
+lda_report_2026q1_print.html	413	1	<td style="border-right:2px solid">New</td>
+lda_report_2026q1_print.html	414	1	</tr>
+lda_report_2026q1_print.html	415	1	<tr>
+lda_report_2026q1_print.html	416	1	<td style="border-bottom:2px solid"><div class="lightbox">Mary</div></td>
+lda_report_2026q1_print.html	417	1	<td style="border-bottom:2px solid"><div class="lightbox">Croghan</div></td>
+lda_report_2026q1_print.html	418	1	<td style="border-bottom:2px solid;border-right:2px solid"><div class="lightbox">​</div></td>
+lda_report_2026q1_print.html	419	1	<td style="border-bottom:2px solid;border-right:2px solid"><div class="lightbox">​</div></td>
+lda_report_2026q1_print.html	420	1	<td style="border-bottom:2px solid;border-right:2px solid"><input type="checkbox" disabled></td>
+lda_report_2026q1_print.html	421	1	</tr>
+lda_report_2026q1_print.html	422	1	<tr>
+lda_report_2026q1_print.html	423	1	<td style="border-bottom:2px solid"><div class="lightbox">Leah</div></td>
+lda_report_2026q1_print.html	424	1	<td style="border-bottom:2px solid"><div class="lightbox">Graham</div></td>
+lda_report_2026q1_print.html	425	1	<td style="border-bottom:2px solid;border-right:2px solid"><div class="lightbox">​</div></td>
+lda_report_2026q1_print.html	426	1	<td style="border-bottom:2px solid;border-right:2px solid"><div class="lightbox">​</div></td>
+lda_report_2026q1_print.html	427	1	<td style="border-bottom:2px solid;border-right:2px solid"><input type="checkbox" disabled></td>
+lda_report_2026q1_print.html	428	1	</tr>
+lda_report_2026q1_print.html	429	1	<tr>
+lda_report_2026q1_print.html	430	1	<td style="border-bottom:2px solid"><div class="lightbox">Jared</div></td>
+lda_report_2026q1_print.html	431	1	<td style="border-bottom:2px solid"><div class="lightbox">Powell</div></td>
+lda_report_2026q1_print.html	432	1	<td style="border-bottom:2px solid;border-right:2px solid"><div class="lightbox">​</div></td>
+lda_report_2026q1_print.html	433	1	<td style="border-bottom:2px solid;border-right:2px solid"><div class="lightbox">​</div></td>
+lda_report_2026q1_print.html	434	1	<td style="border-bottom:2px solid;border-right:2px solid"><input type="checkbox" disabled></td>
+lda_report_2026q1_print.html	435	1	</tr>
+lda_report_2026q1_print.html	436	1	<tr>
+lda_report_2026q1_print.html	437	1	<td style="border-bottom:2px solid"><div class="lightbox">Brian </div></td>
+lda_report_2026q1_print.html	438	1	<td style="border-bottom:2px solid"><div class="lightbox">Peters</div></td>
+lda_report_2026q1_print.html	439	1	<td style="border-bottom:2px solid;border-right:2px solid"><div class="lightbox">​</div></td>
+lda_report_2026q1_print.html	440	1	<td style="border-bottom:2px solid;border-right:2px solid"><div class="lightbox">​</div></td>
+lda_report_2026q1_print.html	441	1	<td style="border-bottom:2px solid;border-right:2px solid"><input type="checkbox" disabled></td>
+lda_report_2026q1_print.html	442	1	</tr>
+lda_report_2026q1_print.html	443	1	<tr>
+lda_report_2026q1_print.html	444	1	<td style="border-bottom:2px solid"><div class="lightbox">Anthony</div></td>
+lda_report_2026q1_print.html	445	1	<td style="border-bottom:2px solid"><div class="lightbox">Cimino</div></td>
+lda_report_2026q1_print.html	446	1	<td style="border-bottom:2px solid;border-right:2px solid"><div class="lightbox">​</div></td>
+lda_report_2026q1_print.html	447	1	<td style="border-bottom:2px solid;border-right:2px solid"><div class="lightbox">Financial Services Committee (Aug 2007-Feb 2012)</div></td>
+lda_report_2026q1_print.html	448	1	<td style="border-bottom:2px solid;border-right:2px solid"><input type="checkbox" disabled checked></td>
+lda_report_2026q1_print.html	449	1	</tr>
+lda_report_2026q1_print.html	450	1	<tr>
+lda_report_2026q1_print.html	451	1	<td style="border-bottom:2px solid"><div class="lightbox">Benjamin</div></td>
+lda_report_2026q1_print.html	452	1	<td style="border-bottom:2px solid"><div class="lightbox">Merkel</div></td>
+lda_report_2026q1_print.html	453	1	<td style="border-bottom:2px solid;border-right:2px solid"><div class="lightbox">​</div></td>
+lda_report_2026q1_print.html	454	1	<td style="border-bottom:2px solid;border-right:2px solid"><div class="lightbox">Special Asst, President and Senate Liaison (Jan 2024 - Jan 2025); Leg Director, Sen. Murray (May 2019 - Feb 2024); Leg Asst, Sen. Murray (Mar 2015 - Apr 2019); Leg Aide, Sen. Murray (June 2012 - Feb 2015); Staff Asst, Sen. Murray (Feb 2012-June 2012)</div></td>
+lda_report_2026q1_print.html	455	1	<td style="border-bottom:2px solid;border-right:2px solid"><input type="checkbox" disabled checked></td>
+lda_report_2026q1_print.html	456	1	</tr>
+lda_report_2026q1_print.html	457	1	<tr>
+lda_report_2026q1_print.html	458	1	<td style="border-bottom:2px solid"><div class="lightbox">Justin</div></td>
+lda_report_2026q1_print.html	459	1	<td style="border-bottom:2px solid"><div class="lightbox">Maturo</div></td>
+lda_report_2026q1_print.html	460	1	<td style="border-bottom:2px solid;border-right:2px solid"><div class="lightbox">​</div></td>
+lda_report_2026q1_print.html	461	1	<td style="border-bottom:2px solid;border-right:2px solid"><div class="lightbox">DepCOS RepTran(Jan25Jan26);SpAsst USDOD(May24Jan25);DepCOS RepTakano(Jun23May24);LDir RepTakano(Aug18Jun23);LAsst RepJohnson(Sep15Aug18);LAsst RepJohnson(Aug11Jun14);SAsst RepJohnson(Feb11Aug11);Int USHouseCmte(Jan10May10);Int RepEngel(Aug07Apr08)</div></td>
+lda_report_2026q1_print.html	462	1	<td style="border-bottom:2px solid;border-right:2px solid"><input type="checkbox" disabled checked></td>
+lda_report_2026q1_print.html	463	1	</tr>
+lda_report_2026q1_print.html	464	1	</tbody>
+lda_report_2026q1_print.html	465	1	</table>
+lda_report_2026q1_print.html	466	1	<p>
+lda_report_2026q1_print.html	467	1	            19. Interest of each foreign entity in the specific issues listed on line 16 above
+lda_report_2026q1_print.html	468	1	            <input type="checkbox" disabled checked>
+lda_report_2026q1_print.html	469	1	            Check if None
+lda_report_2026q1_print.html	470	1	          </p>
+lda_report_2026q1_print.html	471	1	<p class="lightbox">​<br>      </p>
+lda_report_2026q1_print.html	472	1	<p style="page-break-before:always"><span style="font-weight:bold">LOBBYING ACTIVITY.</span>
+lda_report_2026q1_print.html	473	1	            Select as many codes as necessary to reflect the general issue areas in which the registrant
+lda_report_2026q1_print.html	474	1	            engaged in lobbying on behalf of the client during the reporting period. Using
+lda_report_2026q1_print.html	475	1	            a separate page for each code, provide information as requested. Add additional page(s)
+lda_report_2026q1_print.html	476	1	            as needed.
+lda_report_2026q1_print.html	477	1	          </p>
+lda_report_2026q1_print.html	478	1	<p>
+lda_report_2026q1_print.html	479	1	            15. General issue area code DEF</p>
+lda_report_2026q1_print.html	480	1	<p>16. Specific lobbying issues</p>
+lda_report_2026q1_print.html	481	1	<p class="lightbox">Matters related to Artificial Intelligence Reliability, Infrastructure and National Security<br>Matters related to Export Controls and Distillation<br>Matters related to Artificial Intelligence Legislation, Regulations and Standards<br>Matters related to Artificial Intelligence Energy Infrastructure <br>Matters related to Artificial Intelligence Supply Chain, Interconnection, Permitting<br>BIS-2025-0001: Artificial Intelligence Diffusion Rule and Export Controls<br>Matters related to Artificial Intelligence Procurement, DOW Procurement, Supply Chain Risk and Acceptable Use Policy<br>Matters related to Artificial Intelligence and National Security<br>H.R.6875 - AI OVERWATCH Act; matters related to export controls and model distillation<br>FY2027 National Defense Authorization Act and Defense Appropriations; provisions related to Artificial Intelligence national security and DOW acceptable use policy <br>FY2027 U.S. Government Budget; matters related to U.S. Census Bureau, Food and Drug Administration, Bureau of Labor Statistics, and DoE Genesis Mission Funding<br></p>
+lda_report_2026q1_print.html	482	1	<p>
+lda_report_2026q1_print.html	483	1	            17. House(s) of Congress and Federal agencies
+lda_report_2026q1_print.html	484	1	            <input type="checkbox" disabled>
+lda_report_2026q1_print.html	485	1	            Check if None
+lda_report_2026q1_print.html	486	1	          </p>
+lda_report_2026q1_print.html	487	1	<p class="lightbox">U.S. SENATE, U.S. HOUSE OF REPRESENTATIVES, White House Office</p>
+lda_report_2026q1_print.html	488	1	<p>18. Name of each individual who acted as a lobbyist in this issue area</p>
+lda_report_2026q1_print.html	489	1	<table width="100%" style="border-collapse:collapse">
+lda_report_2026q1_print.html	490	1	<col width="23.2%" span="2">
+lda_report_2026q1_print.html	491	1	<col width="5.8%">
+lda_report_2026q1_print.html	492	1	<col width="42%">
+lda_report_2026q1_print.html	493	1	<col width="5%">
+lda_report_2026q1_print.html	494	1	<tbody>
+lda_report_2026q1_print.html	495	1	<tr>
+lda_report_2026q1_print.html	496	1	<td>First Name</td>
+lda_report_2026q1_print.html	497	1	<td>Last Name</td>
+lda_report_2026q1_print.html	498	1	<td style="border-right:2px solid">Suffix</td>
+lda_report_2026q1_print.html	499	1	<td style="text-align:center;border-right:2px solid">
+lda_report_2026q1_print.html	500	1	                  Covered Official Position (if applicable)
+lda_report_2026q1_print.html	501	1	                </td>
+lda_report_2026q1_print.html	502	1	<td style="border-right:2px solid">New</td>
+lda_report_2026q1_print.html	503	1	</tr>
+lda_report_2026q1_print.html	504	1	<tr>
+lda_report_2026q1_print.html	505	1	<td style="border-bottom:2px solid"><div class="lightbox">Mary</div></td>
+lda_report_2026q1_print.html	506	1	<td style="border-bottom:2px solid"><div class="lightbox">Croghan</div></td>
+lda_report_2026q1_print.html	507	1	<td style="border-bottom:2px solid;border-right:2px solid"><div class="lightbox">​</div></td>
+lda_report_2026q1_print.html	508	1	<td style="border-bottom:2px solid;border-right:2px solid"><div class="lightbox">​</div></td>
+lda_report_2026q1_print.html	509	1	<td style="border-bottom:2px solid;border-right:2px solid"><input type="checkbox" disabled></td>
+lda_report_2026q1_print.html	510	1	</tr>
+lda_report_2026q1_print.html	511	1	<tr>
+lda_report_2026q1_print.html	512	1	<td style="border-bottom:2px solid"><div class="lightbox">Leah</div></td>
+lda_report_2026q1_print.html	513	1	<td style="border-bottom:2px solid"><div class="lightbox">Graham</div></td>
+lda_report_2026q1_print.html	514	1	<td style="border-bottom:2px solid;border-right:2px solid"><div class="lightbox">​</div></td>
+lda_report_2026q1_print.html	515	1	<td style="border-bottom:2px solid;border-right:2px solid"><div class="lightbox">​</div></td>
+lda_report_2026q1_print.html	516	1	<td style="border-bottom:2px solid;border-right:2px solid"><input type="checkbox" disabled></td>
+lda_report_2026q1_print.html	517	1	</tr>
+lda_report_2026q1_print.html	518	1	<tr>
+lda_report_2026q1_print.html	519	1	<td style="border-bottom:2px solid"><div class="lightbox">Jared</div></td>
+lda_report_2026q1_print.html	520	1	<td style="border-bottom:2px solid"><div class="lightbox">Powell</div></td>
+lda_report_2026q1_print.html	521	1	<td style="border-bottom:2px solid;border-right:2px solid"><div class="lightbox">​</div></td>
+lda_report_2026q1_print.html	522	1	<td style="border-bottom:2px solid;border-right:2px solid"><div class="lightbox">​</div></td>
+lda_report_2026q1_print.html	523	1	<td style="border-bottom:2px solid;border-right:2px solid"><input type="checkbox" disabled></td>
+lda_report_2026q1_print.html	524	1	</tr>
+lda_report_2026q1_print.html	525	1	<tr>
+lda_report_2026q1_print.html	526	1	<td style="border-bottom:2px solid"><div class="lightbox">Brian</div></td>
+lda_report_2026q1_print.html	527	1	<td style="border-bottom:2px solid"><div class="lightbox">Peters</div></td>
+lda_report_2026q1_print.html	528	1	<td style="border-bottom:2px solid;border-right:2px solid"><div class="lightbox">​</div></td>
+lda_report_2026q1_print.html	529	1	<td style="border-bottom:2px solid;border-right:2px solid"><div class="lightbox">​</div></td>
+lda_report_2026q1_print.html	530	1	<td style="border-bottom:2px solid;border-right:2px solid"><input type="checkbox" disabled></td>
+lda_report_2026q1_print.html	531	1	</tr>
+lda_report_2026q1_print.html	532	1	<tr>
+lda_report_2026q1_print.html	533	1	<td style="border-bottom:2px solid"><div class="lightbox">Anthony</div></td>
+lda_report_2026q1_print.html	534	1	<td style="border-bottom:2px solid"><div class="lightbox">Cimino</div></td>
+lda_report_2026q1_print.html	535	1	<td style="border-bottom:2px solid;border-right:2px solid"><div class="lightbox">​</div></td>
+lda_report_2026q1_print.html	536	1	<td style="border-bottom:2px solid;border-right:2px solid"><div class="lightbox">Financial Services Committee (Aug 2007-Feb 2012)</div></td>
+lda_report_2026q1_print.html	537	1	<td style="border-bottom:2px solid;border-right:2px solid"><input type="checkbox" disabled checked></td>
+lda_report_2026q1_print.html	538	1	</tr>
+lda_report_2026q1_print.html	539	1	<tr>
+lda_report_2026q1_print.html	540	1	<td style="border-bottom:2px solid"><div class="lightbox">Benjamin</div></td>
+lda_report_2026q1_print.html	541	1	<td style="border-bottom:2px solid"><div class="lightbox">Merkel</div></td>
+lda_report_2026q1_print.html	542	1	<td style="border-bottom:2px solid;border-right:2px solid"><div class="lightbox">​</div></td>
+lda_report_2026q1_print.html	543	1	<td style="border-bottom:2px solid;border-right:2px solid"><div class="lightbox">Special Asst, President and Senate Liaison (Jan 2024 - Jan 2025); Leg Director, Sen. Murray (May 2019 - Feb 2024); Leg Asst, Sen. Murray (Mar 2015 - Apr 2019); Leg Aide, Sen. Murray (June 2012 - Feb 2015); Staff Asst, Sen. Murray (Feb 2012-June 2012)</div></td>
+lda_report_2026q1_print.html	544	1	<td style="border-bottom:2px solid;border-right:2px solid"><input type="checkbox" disabled checked></td>
+lda_report_2026q1_print.html	545	1	</tr>
+lda_report_2026q1_print.html	546	1	<tr>
+lda_report_2026q1_print.html	547	1	<td style="border-bottom:2px solid"><div class="lightbox">Justin</div></td>
+lda_report_2026q1_print.html	548	1	<td style="border-bottom:2px solid"><div class="lightbox">Maturo</div></td>
+lda_report_2026q1_print.html	549	1	<td style="border-bottom:2px solid;border-right:2px solid"><div class="lightbox">​</div></td>
+lda_report_2026q1_print.html	550	1	<td style="border-bottom:2px solid;border-right:2px solid"><div class="lightbox">DepCOS RepTran(Jan25Jan26);SpAsst USDOD(May24Jan25);DepCOS RepTakano(Jun23May24);LDir RepTakano(Aug18Jun23);LAsst RepJohnson(Sep15Aug18);LAsst RepJohnson(Aug11Jun14);SAsst
+lda_report_2026q1_print.html	551	1	RepJohnson(Feb11Aug11);Int USHouseCmte(Jan10May10);Int RepEngel(Aug07Apr08)</div></td>
+lda_report_2026q1_print.html	552	1	<td style="border-bottom:2px solid;border-right:2px solid"><input type="checkbox" disabled checked></td>
+lda_report_2026q1_print.html	553	1	</tr>
+lda_report_2026q1_print.html	554	1	</tbody>
+lda_report_2026q1_print.html	555	1	</table>
+lda_report_2026q1_print.html	556	1	<p>
+lda_report_2026q1_print.html	557	1	            19. Interest of each foreign entity in the specific issues listed on line 16 above
+lda_report_2026q1_print.html	558	1	            <input type="checkbox" disabled checked>
+lda_report_2026q1_print.html	559	1	            Check if None
+lda_report_2026q1_print.html	560	1	          </p>
+lda_report_2026q1_print.html	561	1	<p class="lightbox">​<br>      </p>
+lda_report_2026q1_print.html	562	1	<p style="font-weight:bold">
+lda_report_2026q1_print.html	563	1	            Information Update Page - Complete ONLY where
+lda_report_2026q1_print.html	564	1	            registration information has changed.
+lda_report_2026q1_print.html	565	1	          </p>
+lda_report_2026q1_print.html	566	1	<p>20. Client new address</p>
+lda_report_2026q1_print.html	567	1	<table width="100%">
+lda_report_2026q1_print.html	568	1	<col width="7%">
+lda_report_2026q1_print.html	569	1	<col width="43%">
+lda_report_2026q1_print.html	570	1	<col width="5%">
+lda_report_2026q1_print.html	571	1	<col width="10%">
+lda_report_2026q1_print.html	572	1	<col width="10%">
+lda_report_2026q1_print.html	573	1	<col width="12%">
+lda_report_2026q1_print.html	574	1	<col width="7%">
+lda_report_2026q1_print.html	575	1	<col width="6%">
+lda_report_2026q1_print.html	576	1	<tbody>
+lda_report_2026q1_print.html	577	1	<tr>
+lda_report_2026q1_print.html	578	1	<td style="text-align:right">Address</td>
+lda_report_2026q1_print.html	579	1	<td colspan="7"><div style="border-bottom:solid 1px">​
+lda_report_2026q1_print.html	580	1	    </div></td>
+lda_report_2026q1_print.html	581	1	</tr>
+lda_report_2026q1_print.html	582	1	<tr>
+lda_report_2026q1_print.html	583	1	<td style="text-align:right">City</td>
+lda_report_2026q1_print.html	584	1	<td><div style="border-bottom:solid 1px">​
+lda_report_2026q1_print.html	585	1	    </div></td>
+lda_report_2026q1_print.html	586	1	<td style="text-align:right">State</td>
+lda_report_2026q1_print.html	587	1	<td><div style="border-bottom:solid 1px">​
+lda_report_2026q1_print.html	588	1	    </div></td>
+lda_report_2026q1_print.html	589	1	<td style="text-align:right">Zip Code</td>
+lda_report_2026q1_print.html	590	1	<td><div style="border-bottom:solid 1px">​
+lda_report_2026q1_print.html	591	1	    </div></td>
+lda_report_2026q1_print.html	592	1	<td style="text-align:right">Country</td>
+lda_report_2026q1_print.html	593	1	<td><div style="border-bottom:solid 1px">​
+lda_report_2026q1_print.html	594	1	    </div></td>
+lda_report_2026q1_print.html	595	1	</tr>
+lda_report_2026q1_print.html	596	1	</tbody>
+lda_report_2026q1_print.html	597	1	</table>
+lda_report_2026q1_print.html	598	1	<p>21. Client new principal place of business (if different than line 20)</p>
+lda_report_2026q1_print.html	599	1	<table width="100%">
+lda_report_2026q1_print.html	600	1	<col width="5%">
+lda_report_2026q1_print.html	601	1	<col width="45%">
+lda_report_2026q1_print.html	602	1	<col width="5%">
+lda_report_2026q1_print.html	603	1	<col width="10%">
+lda_report_2026q1_print.html	604	1	<col width="10%">
+lda_report_2026q1_print.html	605	1	<col width="12%">
+lda_report_2026q1_print.html	606	1	<col width="7%">
+lda_report_2026q1_print.html	607	1	<col width="6%">
+lda_report_2026q1_print.html	608	1	<tbody><tr>
+lda_report_2026q1_print.html	609	1	<td style="text-align:right">City</td>
+lda_report_2026q1_print.html	610	1	<td><div style="border-bottom:solid 1px">​
+lda_report_2026q1_print.html	611	1	    </div></td>
+lda_report_2026q1_print.html	612	1	<td style="text-align:right">State</td>
+lda_report_2026q1_print.html	613	1	<td><div style="border-bottom:solid 1px">​
+lda_report_2026q1_print.html	614	1	    </div></td>
+lda_report_2026q1_print.html	615	1	<td style="text-align:right">Zip Code</td>
+lda_report_2026q1_print.html	616	1	<td><div style="border-bottom:solid 1px">​
+lda_report_2026q1_print.html	617	1	    </div></td>
+lda_report_2026q1_print.html	618	1	<td style="text-align:right">Country</td>
+lda_report_2026q1_print.html	619	1	<td><div style="border-bottom:solid 1px">​
+lda_report_2026q1_print.html	620	1	    </div></td>
+lda_report_2026q1_print.html	621	1	</tr></tbody>
+lda_report_2026q1_print.html	622	1	</table>
+lda_report_2026q1_print.html	623	1	<p>22. New General description of client’s business or activities</p>
+lda_report_2026q1_print.html	624	1	<div style="border-bottom:solid 1px">​
+lda_report_2026q1_print.html	625	1	    </div>
+lda_report_2026q1_print.html	626	1	<hr>
+lda_report_2026q1_print.html	627	1	<p style="font-size:12pt;font-weight:bold">LOBBYIST UPDATE</p>
+lda_report_2026q1_print.html	628	1	<p>
+lda_report_2026q1_print.html	629	1	            23. Name of each previously reported individual who is no longer
+lda_report_2026q1_print.html	630	1	            expected to act as a lobbyist for the client
+lda_report_2026q1_print.html	631	1	          </p>
+lda_report_2026q1_print.html	632	1	<table width="100%" style="border-collapse:separate;border-spacing:0px 3px;line-height:1.3" cellspacing="3px">
+lda_report_2026q1_print.html	633	1	<col width="2%">
+lda_report_2026q1_print.html	634	1	<col width="48%">
+lda_report_2026q1_print.html	635	1	<col width="2%">
+lda_report_2026q1_print.html	636	1	<col width="48%">
+lda_report_2026q1_print.html	637	1	<tbody>
+lda_report_2026q1_print.html	638	1	<tr>
+lda_report_2026q1_print.html	639	1	<td></td>
+lda_report_2026q1_print.html	640	1	<td><table width="100%" style="font-size:60%">
+lda_report_2026q1_print.html	641	1	<col width="37.5%">
+lda_report_2026q1_print.html	642	1	<col width="50%">
+lda_report_2026q1_print.html	643	1	<col width="12.5%">
+lda_report_2026q1_print.html	644	1	<tbody>
+lda_report_2026q1_print.html	645	1	<td><div class="lightbox2">First Name</div></td>
+lda_report_2026q1_print.html	646	1	<td><div class="lightbox2">Last Name</div></td>
+lda_report_2026q1_print.html	647	1	<td><div class="lightbox2">Suffix</div></td>
+lda_report_2026q1_print.html	648	1	</tbody>
+lda_report_2026q1_print.html	649	1	</table></td>
+lda_report_2026q1_print.html	650	1	<td></td>
+lda_report_2026q1_print.html	651	1	<td><table width="100%" style="font-size:60%">
+lda_report_2026q1_print.html	652	1	<col width="37.5%">
+lda_report_2026q1_print.html	653	1	<col width="50%">
+lda_report_2026q1_print.html	654	1	<col width="12.5%">
+lda_report_2026q1_print.html	655	1	<tbody>
+lda_report_2026q1_print.html	656	1	<td><div class="lightbox2">First Name</div></td>
+lda_report_2026q1_print.html	657	1	<td><div class="lightbox2">Last Name</div></td>
+lda_report_2026q1_print.html	658	1	<td><div class="lightbox2">Suffix</div></td>
+lda_report_2026q1_print.html	659	1	</tbody>
+lda_report_2026q1_print.html	660	1	</table></td>
+lda_report_2026q1_print.html	661	1	</tr>
+lda_report_2026q1_print.html	662	1	<tr>
+lda_report_2026q1_print.html	663	1	<td><span class="lightbox" style="font-weight:bold;padding:1px">1</span></td>
+lda_report_2026q1_print.html	664	1	<td><table width="100%">
+lda_report_2026q1_print.html	665	1	<col width="37.5%">
+lda_report_2026q1_print.html	666	1	<col width="50%">
+lda_report_2026q1_print.html	667	1	<col width="12.5%">
+lda_report_2026q1_print.html	668	1	<tbody>
+lda_report_2026q1_print.html	669	1	<td><div style="border-bottom:solid 2px">​
+lda_report_2026q1_print.html	670	1	        </div></td>
+lda_report_2026q1_print.html	671	1	<td><div style="border-bottom:solid 2px">​
+lda_report_2026q1_print.html	672	1	        </div></td>
+lda_report_2026q1_print.html	673	1	<td><div style="border-bottom:solid 2px">​
+lda_report_2026q1_print.html	674	1	        </div></td>
+lda_report_2026q1_print.html	675	1	</tbody>
+lda_report_2026q1_print.html	676	1	</table></td>
+lda_report_2026q1_print.html	677	1	<td><span class="lightbox" style="font-weight:bold;padding:1px">3</span></td>
+lda_report_2026q1_print.html	678	1	<td><table width="100%">
+lda_report_2026q1_print.html	679	1	<col width="37.5%">
+lda_report_2026q1_print.html	680	1	<col width="50%">
+lda_report_2026q1_print.html	681	1	<col width="12.5%">
+lda_report_2026q1_print.html	682	1	<tbody>
+lda_report_2026q1_print.html	683	1	<td><div style="border-bottom:solid 2px">​
+lda_report_2026q1_print.html	684	1	        </div></td>
+lda_report_2026q1_print.html	685	1	<td><div style="border-bottom:solid 2px">​
+lda_report_2026q1_print.html	686	1	        </div></td>
+lda_report_2026q1_print.html	687	1	<td><div style="border-bottom:solid 2px">​
+lda_report_2026q1_print.html	688	1	        </div></td>
+lda_report_2026q1_print.html	689	1	</tbody>
+lda_report_2026q1_print.html	690	1	</table></td>
+lda_report_2026q1_print.html	691	1	</tr>
+lda_report_2026q1_print.html	692	1	<tr>
+lda_report_2026q1_print.html	693	1	<td><span class="lightbox" style="font-weight:bold;padding:1px">2</span></td>
+lda_report_2026q1_print.html	694	1	<td><table width="100%">
+lda_report_2026q1_print.html	695	1	<col width="37.5%">
+lda_report_2026q1_print.html	696	1	<col width="50%">
+lda_report_2026q1_print.html	697	1	<col width="12.5%">
+lda_report_2026q1_print.html	698	1	<tbody>
+lda_report_2026q1_print.html	699	1	<td><div style="border-bottom:solid 2px">​
+lda_report_2026q1_print.html	700	1	        </div></td>
+lda_report_2026q1_print.html	701	1	<td><div style="border-bottom:solid 2px">​
+lda_report_2026q1_print.html	702	1	        </div></td>
+lda_report_2026q1_print.html	703	1	<td><div style="border-bottom:solid 2px">​
+lda_report_2026q1_print.html	704	1	        </div></td>
+lda_report_2026q1_print.html	705	1	</tbody>
+lda_report_2026q1_print.html	706	1	</table></td>
+lda_report_2026q1_print.html	707	1	<td><span class="lightbox" style="font-weight:bold;padding:1px">4</span></td>
+lda_report_2026q1_print.html	708	1	<td><table width="100%">
+lda_report_2026q1_print.html	709	1	<col width="37.5%">
+lda_report_2026q1_print.html	710	1	<col width="50%">
+lda_report_2026q1_print.html	711	1	<col width="12.5%">
+lda_report_2026q1_print.html	712	1	<tbody>
+lda_report_2026q1_print.html	713	1	<td><div style="border-bottom:solid 2px">​
+lda_report_2026q1_print.html	714	1	        </div></td>
+lda_report_2026q1_print.html	715	1	<td><div style="border-bottom:solid 2px">​
+lda_report_2026q1_print.html	716	1	        </div></td>
+lda_report_2026q1_print.html	717	1	<td><div style="border-bottom:solid 2px">​
+lda_report_2026q1_print.html	718	1	        </div></td>
+lda_report_2026q1_print.html	719	1	</tbody>
+lda_report_2026q1_print.html	720	1	</table></td>
+lda_report_2026q1_print.html	721	1	</tr>
+lda_report_2026q1_print.html	722	1	</tbody>
+lda_report_2026q1_print.html	723	1	</table>
+lda_report_2026q1_print.html	724	1	<hr>
+lda_report_2026q1_print.html	725	1	<p style="font-size:12pt;font-weight:bold">ISSUE UPDATE</p>
+lda_report_2026q1_print.html	726	1	<p>24. General lobbying issue that no longer pertains</p>
+lda_report_2026q1_print.html	727	1	<table width="100%" style="border-collapse:separate;border-spacing:1em 3px" cellspacing="3px">
+lda_report_2026q1_print.html	728	1	<col width="11.1%" span="9">
+lda_report_2026q1_print.html	729	1	<tbody><tr style="text-align:center">
+lda_report_2026q1_print.html	730	1	<td><div class="lightbox">​
+lda_report_2026q1_print.html	731	1	      </div></td>
+lda_report_2026q1_print.html	732	1	<td><div class="lightbox">​
+lda_report_2026q1_print.html	733	1	      </div></td>
+lda_report_2026q1_print.html	734	1	<td><div class="lightbox">​
+lda_report_2026q1_print.html	735	1	      </div></td>
+lda_report_2026q1_print.html	736	1	<td><div class="lightbox">​
+lda_report_2026q1_print.html	737	1	      </div></td>
+lda_report_2026q1_print.html	738	1	<td><div class="lightbox">​
+lda_report_2026q1_print.html	739	1	      </div></td>
+lda_report_2026q1_print.html	740	1	<td><div class="lightbox">​
+lda_report_2026q1_print.html	741	1	      </div></td>
+lda_report_2026q1_print.html	742	1	<td><div class="lightbox">​
+lda_report_2026q1_print.html	743	1	      </div></td>
+lda_report_2026q1_print.html	744	1	<td><div class="lightbox">​
+lda_report_2026q1_print.html	745	1	      </div></td>
+lda_report_2026q1_print.html	746	1	<td><div class="lightbox">​
+lda_report_2026q1_print.html	747	1	      </div></td>
+lda_report_2026q1_print.html	748	1	</tr></tbody>
+lda_report_2026q1_print.html	749	1	</table>
+lda_report_2026q1_print.html	750	1	<hr>
+lda_report_2026q1_print.html	751	1	<p style="font-size:12pt;font-weight:bold">AFFILIATED ORGANIZATIONS</p>
+lda_report_2026q1_print.html	752	1	<p>25. Add the following affiliated organization(s)</p>
+lda_report_2026q1_print.html	753	1	<p>
+lda_report_2026q1_print.html	754	1	            Internet Address: 
+lda_report_2026q1_print.html	755	1	    </p>
+lda_report_2026q1_print.html	756	1	<table width="100%" style="border-collapse:collapse;border-top-style:solid;                             border-bottom-style:solid;border-top-width:2px;border-bottom-width:2px;font-size:7pt">
+lda_report_2026q1_print.html	757	1	<col width="30%">
+lda_report_2026q1_print.html	758	1	<col width="40%">
+lda_report_2026q1_print.html	759	1	<col width="30%">
+lda_report_2026q1_print.html	760	1	<thead>
+lda_report_2026q1_print.html	761	1	<tr style="text-align:center">
+lda_report_2026q1_print.html	762	1	<td rowspan="2" style="border-right:solid 1px">Name</td>
+lda_report_2026q1_print.html	763	1	<td style="border-right:solid 1px">Address</td>
+lda_report_2026q1_print.html	764	1	<td rowspan="2">
+lda_report_2026q1_print.html	765	1	                  Principal Place of Business<br>
+lda_report_2026q1_print.html	766	1	                  (city and state or country)
+lda_report_2026q1_print.html	767	1	                </td>
+lda_report_2026q1_print.html	768	1	</tr>
+lda_report_2026q1_print.html	769	1	<tr><td style="border-right:solid 1px"><table width="100%">
+lda_report_2026q1_print.html	770	1	<col width="35%">
+lda_report_2026q1_print.html	771	1	<col width="30%">
+lda_report_2026q1_print.html	772	1	<col width="15%">
+lda_report_2026q1_print.html	773	1	<col width="20%">
+lda_report_2026q1_print.html	774	1	<tbody>
+lda_report_2026q1_print.html	775	1	<tr><td>Street Address</td></tr>
+lda_report_2026q1_print.html	776	1	<tr>
+lda_report_2026q1_print.html	777	1	<td>City</td>
+lda_report_2026q1_print.html	778	1	<td>State/Province</td>
+lda_report_2026q1_print.html	779	1	<td>Zip</td>
+lda_report_2026q1_print.html	780	1	<td>Country</td>
+lda_report_2026q1_print.html	781	1	</tr>
+lda_report_2026q1_print.html	782	1	</tbody>
+lda_report_2026q1_print.html	783	1	</table></td></tr>
+lda_report_2026q1_print.html	784	1	</thead>
+lda_report_2026q1_print.html	785	1	<tbody><tr>
+lda_report_2026q1_print.html	786	1	<td style="border-right:solid 1px">
+lda_report_2026q1_print.html	787	1	        </td>
+lda_report_2026q1_print.html	788	1	<td style="border-right:solid 1px"><table width="100%">
+lda_report_2026q1_print.html	789	1	<col width="40%">
+lda_report_2026q1_print.html	790	1	<col width="25%">
+lda_report_2026q1_print.html	791	1	<col width="20%">
+lda_report_2026q1_print.html	792	1	<col width="15%">
+lda_report_2026q1_print.html	793	1	<tbody>
+lda_report_2026q1_print.html	794	1	<tr><td colspan="4">
+lda_report_2026q1_print.html	795	1	        </td></tr>
+lda_report_2026q1_print.html	796	1	<tr>
+lda_report_2026q1_print.html	797	1	<td>
+lda_report_2026q1_print.html	798	1	        </td>
+lda_report_2026q1_print.html	799	1	<td>
+lda_report_2026q1_print.html	800	1	        </td>
+lda_report_2026q1_print.html	801	1	<td>
+lda_report_2026q1_print.html	802	1	        </td>
+lda_report_2026q1_print.html	803	1	<td>
+lda_report_2026q1_print.html	804	1	        </td>
+lda_report_2026q1_print.html	805	1	</tr>
+lda_report_2026q1_print.html	806	1	</tbody>
+lda_report_2026q1_print.html	807	1	</table></td>
+lda_report_2026q1_print.html	808	1	<td><table width="100%">
+lda_report_2026q1_print.html	809	1	<col width="50%" span="2">
+lda_report_2026q1_print.html	810	1	<tbody>
+lda_report_2026q1_print.html	811	1	<tr><td colspan="2">City 
+lda_report_2026q1_print.html	812	1	        </td></tr>
+lda_report_2026q1_print.html	813	1	<tr>
+lda_report_2026q1_print.html	814	1	<td>
+lda_report_2026q1_print.html	815	1	                              State 
+lda_report_2026q1_print.html	816	1	        </td>
+lda_report_2026q1_print.html	817	1	<td>
+lda_report_2026q1_print.html	818	1	                              Country 
+lda_report_2026q1_print.html	819	1	        </td>
+lda_report_2026q1_print.html	820	1	</tr>
+lda_report_2026q1_print.html	821	1	</tbody>
+lda_report_2026q1_print.html	822	1	</table></td>
+lda_report_2026q1_print.html	823	1	</tr></tbody>
+lda_report_2026q1_print.html	824	1	</table>
+lda_report_2026q1_print.html	825	1	<p>
+lda_report_2026q1_print.html	826	1	            26. Name of each previously reported organization that is no longer affiliated
+lda_report_2026q1_print.html	827	1	            with the registrant or client
+lda_report_2026q1_print.html	828	1	          </p>
+lda_report_2026q1_print.html	829	1	<table width="100%" style="border-collapse:separate;border-spacing:0px 3px;line-height:1.3" cellspacing="3px">
+lda_report_2026q1_print.html	830	1	<col width="33.3%" span="3">
+lda_report_2026q1_print.html	831	1	<tbody><tr>
+lda_report_2026q1_print.html	832	1	<td>
+lda_report_2026q1_print.html	833	1	<span class="lightbox" style="font-weight:bold;padding:1px">1</span> 
+lda_report_2026q1_print.html	834	1	      </td>
+lda_report_2026q1_print.html	835	1	<td>
+lda_report_2026q1_print.html	836	1	<span class="lightbox" style="font-weight:bold;padding:1px">2</span> 
+lda_report_2026q1_print.html	837	1	      </td>
+lda_report_2026q1_print.html	838	1	<td>
+lda_report_2026q1_print.html	839	1	<span class="lightbox" style="font-weight:bold;padding:1px">3</span> 
+lda_report_2026q1_print.html	840	1	      </td>
+lda_report_2026q1_print.html	841	1	</tr></tbody>
+lda_report_2026q1_print.html	842	1	</table>
+lda_report_2026q1_print.html	843	1	<hr>
+lda_report_2026q1_print.html	844	1	<p style="font-size:12pt;font-weight:bold">FOREIGN ENTITIES</p>
+lda_report_2026q1_print.html	845	1	<p>27. Add the following foreign entities:</p>
+lda_report_2026q1_print.html	846	1	<table width="100%" style="border-collapse:collapse;border-top-style:solid;                             border-bottom-style:solid;border-top-width:2px;border-bottom-width:2px;font-size:7pt">
+lda_report_2026q1_print.html	847	1	<col width="25%" span="3">
+lda_report_2026q1_print.html	848	1	<col width="15%">
+lda_report_2026q1_print.html	849	1	<col width="10%">
+lda_report_2026q1_print.html	850	1	<thead>
+lda_report_2026q1_print.html	851	1	<tr style="text-align:center">
+lda_report_2026q1_print.html	852	1	<td rowspan="2" style="border-bottom:solid 1px;border-right:solid 1px">Name</td>
+lda_report_2026q1_print.html	853	1	<td style="text-align:center;border-right:solid 1px">Address</td>
+lda_report_2026q1_print.html	854	1	<td rowspan="2" style="border-bottom:solid 1px;border-right:solid 1px">
+lda_report_2026q1_print.html	855	1	                  Principal place of business<br>
+lda_report_2026q1_print.html	856	1	                  (city and state or country)
+lda_report_2026q1_print.html	857	1	                </td>
+lda_report_2026q1_print.html	858	1	<td rowspan="2" style="border-bottom:solid 1px;border-right:solid 1px">Amount of contribution for lobbying activities</td>
+lda_report_2026q1_print.html	859	1	<td rowspan="2" style="border-bottom:solid 1px">Ownership percentage in client</td>
+lda_report_2026q1_print.html	860	1	</tr>
+lda_report_2026q1_print.html	861	1	<tr><td style="border-bottom:solid 1px;border-right:solid 1px"><table width="100%">
+lda_report_2026q1_print.html	862	1	<col width="25%">
+lda_report_2026q1_print.html	863	1	<col width="50%">
+lda_report_2026q1_print.html	864	1	<col width="25%">
+lda_report_2026q1_print.html	865	1	<tbody>
+lda_report_2026q1_print.html	866	1	<tr><td colspan="3">Street Address</td></tr>
+lda_report_2026q1_print.html	867	1	<tr>
+lda_report_2026q1_print.html	868	1	<td>City</td>
+lda_report_2026q1_print.html	869	1	<td>State/Province</td>
+lda_report_2026q1_print.html	870	1	<td>Country</td>
+lda_report_2026q1_print.html	871	1	</tr>
+lda_report_2026q1_print.html	872	1	</tbody>
+lda_report_2026q1_print.html	873	1	</table></td></tr>
+lda_report_2026q1_print.html	874	1	</thead>
+lda_report_2026q1_print.html	875	1	<tbody><tr>
+lda_report_2026q1_print.html	876	1	<td style="border-right:solid 1px">
+lda_report_2026q1_print.html	877	1	        </td>
+lda_report_2026q1_print.html	878	1	<td style="border-right:solid 1px"><table width="100%">
+lda_report_2026q1_print.html	879	1	<col width="50%">
+lda_report_2026q1_print.html	880	1	<col width="30%">
+lda_report_2026q1_print.html	881	1	<col width="20%">
+lda_report_2026q1_print.html	882	1	<tbody>
+lda_report_2026q1_print.html	883	1	<tr><td colspan="3">
+lda_report_2026q1_print.html	884	1	        </td></tr>
+lda_report_2026q1_print.html	885	1	<tr>
+lda_report_2026q1_print.html	886	1	<td>
+lda_report_2026q1_print.html	887	1	        </td>
+lda_report_2026q1_print.html	888	1	<td>
+lda_report_2026q1_print.html	889	1	        </td>
+lda_report_2026q1_print.html	890	1	<td>
+lda_report_2026q1_print.html	891	1	        </td>
+lda_report_2026q1_print.html	892	1	</tr>
+lda_report_2026q1_print.html	893	1	</tbody>
+lda_report_2026q1_print.html	894	1	</table></td>
+lda_report_2026q1_print.html	895	1	<td style="border-right:solid 1px"><table width="100%">
+lda_report_2026q1_print.html	896	1	<col width="50%" span="2">
+lda_report_2026q1_print.html	897	1	<tbody>
+lda_report_2026q1_print.html	898	1	<tr><td colspan="2">City 
+lda_report_2026q1_print.html	899	1	        </td></tr>
+lda_report_2026q1_print.html	900	1	<tr>
+lda_report_2026q1_print.html	901	1	<td>
+lda_report_2026q1_print.html	902	1	                              State 
+lda_report_2026q1_print.html	903	1	        </td>
+lda_report_2026q1_print.html	904	1	<td>
+lda_report_2026q1_print.html	905	1	                              Country 
+lda_report_2026q1_print.html	906	1	        </td>
+lda_report_2026q1_print.html	907	1	</tr>
+lda_report_2026q1_print.html	908	1	</tbody>
+lda_report_2026q1_print.html	909	1	</table></td>
+lda_report_2026q1_print.html	910	1	<td style="border-right:solid 1px">
+lda_report_2026q1_print.html	911	1	        </td>
+lda_report_2026q1_print.html	912	1	<td style="text-align:right">
+lda_report_2026q1_print.html	913	1	         %</td>
+lda_report_2026q1_print.html	914	1	</tr></tbody>
+lda_report_2026q1_print.html	915	1	</table>
+lda_report_2026q1_print.html	916	1	<p>
+lda_report_2026q1_print.html	917	1	            28. Name of each previously reported foreign entity that no longer owns,
+lda_report_2026q1_print.html	918	1	            or controls, or is affiliated with the registrant, client or affiliated organization
+lda_report_2026q1_print.html	919	1	          </p>
+lda_report_2026q1_print.html	920	1	<table width="100%" style="border-collapse:separate;border-spacing:0px 3px;line-height:1.3" cellspacing="3px">
+lda_report_2026q1_print.html	921	1	<col width="33.3%" span="3">
+lda_report_2026q1_print.html	922	1	<tbody>
+lda_report_2026q1_print.html	923	1	<tr>
+lda_report_2026q1_print.html	924	1	<td>
+lda_report_2026q1_print.html	925	1	<span class="lightbox" style="font-weight:bold;padding:1px">1</span> 
+lda_report_2026q1_print.html	926	1	      </td>
+lda_report_2026q1_print.html	927	1	<td>
+lda_report_2026q1_print.html	928	1	<span class="lightbox" style="font-weight:bold;padding:1px">3</span> 
+lda_report_2026q1_print.html	929	1	      </td>
+lda_report_2026q1_print.html	930	1	<td>
+lda_report_2026q1_print.html	931	1	<span class="lightbox" style="font-weight:bold;padding:1px">5</span> 
+lda_report_2026q1_print.html	932	1	      </td>
+lda_report_2026q1_print.html	933	1	</tr>
+lda_report_2026q1_print.html	934	1	<tr>
+lda_report_2026q1_print.html	935	1	<td>
+lda_report_2026q1_print.html	936	1	<span class="lightbox" style="font-weight:bold;padding:1px">2</span> 
+lda_report_2026q1_print.html	937	1	      </td>
+lda_report_2026q1_print.html	938	1	<td>
+lda_report_2026q1_print.html	939	1	<span class="lightbox" style="font-weight:bold;padding:1px">4</span> 
+lda_report_2026q1_print.html	940	1	      </td>
+lda_report_2026q1_print.html	941	1	<td>
+lda_report_2026q1_print.html	942	1	<span class="lightbox" style="font-weight:bold;padding:1px">6</span> 
+lda_report_2026q1_print.html	943	1	      </td>
+lda_report_2026q1_print.html	944	1	</tr>
+lda_report_2026q1_print.html	945	1	</tbody>
+lda_report_2026q1_print.html	946	1	</table>
+lda_report_2026q1_print.html	947	1	<hr>
+lda_report_2026q1_print.html	948	1	<p style="font-size:12pt;font-weight:bold">CONVICTIONS DISCLOSURE</p>
+lda_report_2026q1_print.html	949	1	<p>29. Have any of the lobbyists listed on this report been convicted in a Federal or State Court of an offense involving bribery,
+lda_report_2026q1_print.html	950	1	
+lda_report_2026q1_print.html	950	2	
+lda_report_2026q1_print.html	950	3	  extortion, embezzlement, an illegal kickback, tax evasion, fraud, a conflict of interest, making a false statement, perjury, or money laundering?
+lda_report_2026q1_print.html	951	1	
+lda_report_2026q1_print.html	951	2	
+lda_report_2026q1_print.html	951	3	  <br><label><input type="checkbox" disabled checked>No
+lda_report_2026q1_print.html	952	1	
+lda_report_2026q1_print.html	952	2	
+lda_report_2026q1_print.html	952	3	  </label><label><input type="checkbox" disabled>Yes
+lda_report_2026q1_print.html	953	1	
+lda_report_2026q1_print.html	953	2	
+lda_report_2026q1_print.html	953	3	  </label></p>
+lda_report_2026q1_print.html	954	1	<table width="100%" style="border-collapse:collapse">
+lda_report_2026q1_print.html	955	1	<col width="36%">
+lda_report_2026q1_print.html	956	1	<col width="63%">
+lda_report_2026q1_print.html	957	1	<tbody valign="top"><tr>
+lda_report_2026q1_print.html	958	1	<td style="text-align:center;border:3px double">Lobbyist Name</td>
+lda_report_2026q1_print.html	959	1	<td style="text-align:center;border:3px double">
+lda_report_2026q1_print.html	960	1	
+lda_report_2026q1_print.html	960	2	
+lda_report_2026q1_print.html	960	3	
+lda_report_2026q1_print.html	960	4	
+lda_report_2026q1_print.html	960	5	  Description of Offense(s)
+lda_report_2026q1_print.html	961	1	
+lda_report_2026q1_print.html	961	2	
+lda_report_2026q1_print.html	961	3	
+lda_report_2026q1_print.html	961	4	
+lda_report_2026q1_print.html	961	5	</td>
+lda_report_2026q1_print.html	962	1	</tr></tbody>
+lda_report_2026q1_print.html	963	1	</table>
+lda_report_2026q1_print.html	964	1	</body>
+lda_report_2026q1_print.html	965	1	</html>

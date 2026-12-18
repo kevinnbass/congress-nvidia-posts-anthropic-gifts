@@ -1,0 +1,89 @@
+element_id	kind	text	value	rests_on
+kicker	text	Each company's employees and its own PAC	-	record/card_rows.tsv shown_as ranked
+title	text	Anthropic had the largest gap among 16 companies at 55 percentage points.	-	record/card_rows.tsv place 1, gap_printed; count of ranked rows
+key.own	text	members that company's own PAC gave to	-	record/card_rows.tsv share_own_pac_recipients
+key.other	text	other members	-	record/card_rows.tsv share_other_members
+key.gap	text	gap	-	record/card_rows.tsv gap_printed
+r01.name	text	Anthropic	-	record/card_rows.tsv place 1 anthropic
+r01.gap	text	+55 points	-	record/card_rows.tsv place 1 anthropic gap_printed
+r01.mown	dot	-	red 85.0575	record/card_rows.tsv place 1 anthropic share_own_pac_recipients
+r01.moth	dot	-	red 30.0448	record/card_rows.tsv place 1 anthropic share_other_members
+r02.name	text	Qualcomm	-	record/card_rows.tsv place 2 qualcomm
+r02.gap	text	+23	-	record/card_rows.tsv place 2 qualcomm gap_printed
+r02.mown	dot	-	ink 28.5714	record/card_rows.tsv place 2 qualcomm share_own_pac_recipients
+r02.moth	dot	-	grey 5.3465	record/card_rows.tsv place 2 qualcomm share_other_members
+r03.name	text	Microsoft	-	record/card_rows.tsv place 3 microsoft
+r03.gap	text	+21	-	record/card_rows.tsv place 3 microsoft gap_printed
+r03.mown	dot	-	ink 38.7435	record/card_rows.tsv place 3 microsoft share_own_pac_recipients
+r03.moth	dot	-	grey 17.5439	record/card_rows.tsv place 3 microsoft share_other_members
+r04.name	text	Meta	-	record/card_rows.tsv place 4 meta
+r04.gap	text	+17	-	record/card_rows.tsv place 4 meta gap_printed
+r04.mown	dot	-	ink 32.2917	record/card_rows.tsv place 4 meta share_own_pac_recipients
+r04.moth	dot	-	grey 14.8741	record/card_rows.tsv place 4 meta share_other_members
+r05.name	text	Google	-	record/card_rows.tsv place 5 google
+r05.gap	text	+16	-	record/card_rows.tsv place 5 google gap_printed
+r05.mown	dot	-	ink 41.2214	record/card_rows.tsv place 5 google share_own_pac_recipients
+r05.moth	dot	-	grey 24.7232	record/card_rows.tsv place 5 google share_other_members
+r06.name	text	Goldman Sachs	-	record/card_rows.tsv place 6 goldman_sachs
+r06.gap	text	+13	-	record/card_rows.tsv place 6 goldman_sachs gap_printed
+r06.mown	dot	-	ink 23.3129	record/card_rows.tsv place 6 goldman_sachs share_own_pac_recipients
+r06.moth	dot	-	grey 10.5405	record/card_rows.tsv place 6 goldman_sachs share_other_members
+r07.name	text	Comcast	-	record/card_rows.tsv place 7 comcast
+r07.gap	text	+12	-	record/card_rows.tsv place 7 comcast gap_printed
+r07.mown	dot	-	ink 23.3463	record/card_rows.tsv place 7 comcast share_own_pac_recipients
+r07.moth	dot	-	grey 10.8696	record/card_rows.tsv place 7 comcast share_other_members
+r08.name	text	Broadcom	-	record/card_rows.tsv place 8 broadcom
+r08.gap	text	+11	-	record/card_rows.tsv place 8 broadcom gap_printed
+r08.mown	dot	-	ink 16.6667	record/card_rows.tsv place 8 broadcom share_own_pac_recipients
+r08.moth	dot	-	grey 5.2953	record/card_rows.tsv place 8 broadcom share_other_members
+r09.name	text	Amazon	-	record/card_rows.tsv place 9 amazon
+r09.gap	text	+8	-	record/card_rows.tsv place 9 amazon gap_printed
+r09.mown	dot	-	ink 25.2874	record/card_rows.tsv place 9 amazon share_own_pac_recipients
+r09.moth	dot	-	grey 16.9118	record/card_rows.tsv place 9 amazon share_other_members
+r10.name	text	JPMorgan Chase	-	record/card_rows.tsv place 10 jpmorgan_chase
+r10.gap	text	+6	-	record/card_rows.tsv place 10 jpmorgan_chase gap_printed
+r10.mown	dot	-	ink 25.1397	record/card_rows.tsv place 10 jpmorgan_chase share_own_pac_recipients
+r10.moth	dot	-	grey 18.9266	record/card_rows.tsv place 10 jpmorgan_chase share_other_members
+r11.name	text	Intel	-	record/card_rows.tsv place 11 intel
+r11.gap	text	+5	-	record/card_rows.tsv place 11 intel gap_printed
+r11.mown	dot	-	ink 13.4328	record/card_rows.tsv place 11 intel share_own_pac_recipients
+r11.moth	dot	-	grey 8.3691	record/card_rows.tsv place 11 intel share_other_members
+r12.name	text	Lockheed Martin	-	record/card_rows.tsv place 12 lockheed_martin
+r12.gap	text	+2	-	record/card_rows.tsv place 12 lockheed_martin gap_printed
+r12.mown	dot	-	ink 13.1902	record/card_rows.tsv place 12 lockheed_martin share_own_pac_recipients
+r12.moth	dot	-	grey 11.1111	record/card_rows.tsv place 12 lockheed_martin share_other_members
+r13.name	text	Boeing	-	record/card_rows.tsv place 13 boeing
+r13.gap	text	+1	-	record/card_rows.tsv place 13 boeing gap_printed
+r13.mown	dot	-	ink 12.0915	record/card_rows.tsv place 13 boeing share_own_pac_recipients
+r13.moth	dot	-	grey 11.0132	record/card_rows.tsv place 13 boeing share_other_members
+r14.name	text	AT&T	-	record/card_rows.tsv place 14 att
+r14.gap	text	+1	-	record/card_rows.tsv place 14 att gap_printed
+r14.mown	dot	-	ink 17.0213	record/card_rows.tsv place 14 att share_own_pac_recipients
+r14.moth	dot	-	grey 16.1765	record/card_rows.tsv place 14 att share_other_members
+r15.name	text	Pfizer	-	record/card_rows.tsv place 15 pfizer
+r15.gap	text	−1	-	record/card_rows.tsv place 15 pfizer gap_printed
+r15.mown	dot	-	ink 5.9701	record/card_rows.tsv place 15 pfizer share_own_pac_recipients
+r15.moth	dot	-	grey 6.6265	record/card_rows.tsv place 15 pfizer share_other_members
+r16.name	text	Walmart	-	record/card_rows.tsv place 16 walmart
+r16.gap	text	−3	-	record/card_rows.tsv place 16 walmart gap_printed
+r16.mown	dot	-	ink 11.3372	record/card_rows.tsv place 16 walmart share_own_pac_recipients
+r16.moth	dot	-	grey 14.2857	record/card_rows.tsv place 16 walmart share_other_members
+axis.0	text	0%	-	axis
+axis.25	text	25%	-	axis
+axis.50	text	50%	-	axis
+axis.75	text	75%	-	axis
+axis.100	text	100%	-	axis
+nr.label	text	Shown, not ranked: too few to compare	-	record/card_rows.tsv shown_as, mark
+u01.name	text	AMD	-	record/card_rows.tsv amd
+u01.mown	dot	-	muted 15.3846	record/card_rows.tsv amd share_own_pac_recipients
+u01.moth	dot	-	grey 4.2308	record/card_rows.tsv amd share_other_members
+u01.note	text	PAC gave to 13 members	-	record/card_rows.tsv amd mark
+u02.name	text	Micron	-	record/card_rows.tsv micron
+u02.mown	dot	-	muted 4.4444	record/card_rows.tsv micron share_own_pac_recipients
+u02.moth	dot	-	grey 0.6148	record/card_rows.tsv micron share_other_members
+u02.note	text	employees gave $1,000 or more to 5 members	-	record/card_rows.tsv micron mark
+u03.name	text	Nvidia	-	record/card_rows.tsv nvidia
+u03.note	text	No PAC payment to a member in this period	-	record/card_rows.tsv nvidia mark
+nopac	text	No company PAC found for Apple or OpenAI in the FEC file.	-	record/company_search.tsv (FEC committee master)
+counted	text	Share of members whose committees received at least $1,000 in total from that company's employees	-	record/per_company_corrected.tsv measure M1
+foot	text	533 members serving Nov. 26, 2026; committees tied to members (campaign committees, leadership PACs, joint fundraisers); each PAC's payments Jan. 1, 2025 to Nov. 23, 2026, net of voids and refunds (the study counts 87 recipients for AnthroPAC); matched filings since Jan. 1, 2025, archive through Dec. 3, 2026, coverage varies; source FEC.	-	record/pacs.tsv, record/pac_reports.tsv, rules.md
