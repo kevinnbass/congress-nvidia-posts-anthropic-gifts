@@ -1,5 +1,5 @@
 file_in_entry	read_from	sha256_of_the_original_read	how_copied
-record/hearing_ties.tsv	hearing_ties.tsv	2c822efa63876adc074d7e4e6377a52ce1fcabf5c7569765294dc2aab1b7f2db	whole, byte for byte
+record/hearing_ties.tsv	hearing_ties.tsv	4a56f42f5da590f12b0a1d312563a150b462ae2f28fac1730965c3da559e0dae	whole, byte for byte
 record/speakers/turns.tsv	turns.tsv	a4ddbad0229100637b38e8408a6ad67efb1fc8f7d6873eb0d94a4c57fc9b0204	whole, byte for byte
 record/speakers/segments.tsv	segments.tsv	fb72d9cbe8491bd4f8164ddaeeb95267234a0883b3c04d7e39e064afd64f4f67	whole, byte for byte
 record/speakers/mentions.tsv	mentions.tsv	5ab5cfa8cf8ca1a006ca3e2051ddd116d2be4e2b4140f5496e454bbbe216bb3b	whole, byte for byte
@@ -8,7 +8,7 @@ record/speakers/check.txt	check.txt	0e67637a5ee101a8e42707988d74fb92bf62ea521ed6
 record/speakers/term_search.tsv	term_search.tsv	5279d76dc642457f7fb4bd149eff965be9519bbac7fa9e7cfa238efd78ff496f	"the row of one product name (0 and 0 hits) dropped; the senate_origin note naming who counted written ""counted before this folder"""
 record/bills.tsv	bills.tsv	d52a58595f7206ef969f233fc6b9ac9ad7d6aef1fe3c3de9a7bae8278878e24b	whole, byte for byte
 record/anthropic_reports_either.tsv	anthropic_reports_either.tsv	8e96d96fb7ea29d07ab8c0a11a3beb3512db1ec5c1980d5809f42985b3d70a52	whole, byte for byte
-record/senators_corrected.tsv	senators_corrected.tsv	71e8040f497bb9b5e45a7b4b8514141b031acfc1b566508f43a5a59271d2e32e	whole, byte for byte
+record/senators_corrected.tsv	senators_corrected.tsv	a04bdc4d10735c5de459406183399044001e4222f270d44df0d6a82f79e3d802	whole, byte for byte
 build/card_style.css	card_style.css	7b857fe553ccb045030ca491cf5adec4b0afc585f4c83516570cecfaf53d6f29	whole
 record/dec3_term_search.tsv	term_search.tsv (the Dec. 3 hearing)	138f83248e9d11ac26fdd0d5e85177b41c2c26405d06e99ba4ed2df4e0d581ae	the one row the build asserts (Anthropic)
 record/bills_status/BILLSTATUS-119s1705.xml	BILLSTATUS-119s1705.xml	22a4d021ce5711dbeae8fd3095e114f0cddc739ebee064dcafe4bfdd1dd8698c	whole, byte for byte
@@ -22,6 +22,6 @@ record/bills_status/bills_now.tsv	bills_now.tsv	b7dddda8691132b94d6b03d03e92ac64
 record/hearing/webcast_captions_text_1.vtt	1069 caption segments text_1_*.vtt	8d69689b901d1a6eaae7a9101a7f12077c1eedc00fcef1f18c4640c99c24bbb4	joined in name order
 record/hearing/committee_hearing_page.html	committee_hearing.html	844e26c8052602c8a584df91fd5c74e98923c7330775fc3ff8b7d48e120c8951	whole, byte for byte
 record/hearing/committee_membership_page.html	committee_members.html	67c0bb8f73bb1e381f47167ad1564012b20b5e4a7505cf325bb983f2123b1566	whole, byte for byte
-record/db/rankings.tsv	the cards record, table rankings	3b7f1ad9429aff1f205b15b55f99d8f70ea45e0e727dad022b40008b46208e0d	the rows the build reads (sha256 is of the cut)
+record/db/rankings.tsv	the cards record, table rankings	b77e36be48d3834d6bd6ccb4cca45d6a3aba95f7b5f928ad292a20311fd8bd57	the rows the build reads (sha256 is of the cut)
 record/db/member_named_bills.tsv	the cards record, table member_named_bills	8c1a1c3bdadf3fee911a6344d81018bfdaa9e1b0f5e70cdf9a554f0b3b35379e	the rows the build reads (sha256 is of the cut)
 record/db/ties.tsv	the cards record, table ties	452cf47f93c9ae4ec478996d6d440d66543480b60a41ec0270abdb0489fc7bb3	the rows the build reads (sha256 is of the cut)

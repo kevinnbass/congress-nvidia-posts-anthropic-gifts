@@ -13,7 +13,7 @@ C001095	cotton	Tom Cotton	R	AR	no	106000.00	18	16	13500.00	11	2500.00	1	11500.00
 C001047	capito	Shelley Moore Capito	R	WV	no	104000.00	11	10	41500.00	12	3500.00	1	4000.00	3	1	yes
 S001150	schiff	Adam B. Schiff	D	CA	no	99500.00	15	13	25000.00	13	3500.00	1	0.00	0	0	yes
 M001243	mccormick	David McCormick	R	PA	yes	91000.00	7	7	18200.00	14	2000.00	1	7500.00	4	3	yes
-H000273	hickenlooper	John W. Hickenlooper	D	CO	no	91000.00	16	11	8500.00	15	0.00	0	1000.00	2	2	yes
+H000273	hickenlooper	John W. Hickenlooper	D	CO	no	91000.00	16	11	8500.00	14	0.00	0	1000.00	2	2	yes
 B001305	budd	Ted Budd	R	NC	no	86000.00	7	6	13500.00	16	2500.00	1	500.00	1	1	yes
 L000570	lujan	Ben Ray Luján	D	NM	no	84500.00	22	12	5000.00	17	3500.00	1	3500.00	3	3	yes
 V000128	vanhollen	Chris Van Hollen	D	MD	yes	84000.00	7	7	12000.00	18	0.00	0	0.00	0	0	yes
@@ -43,18 +43,18 @@ R000608	rosen	Jacky Rosen	D	NV	no	15600.00	5	3	5000.00	41	0.00	0	1000.00	1	1	yes
 M001198	marshall	Roger Marshall	R	KS	no	14000.00	4	4	3500.00	42	0.00	0	5202.00	2	2	yes
 C001098	cruz	Ted Cruz	R	TX	no	12000.00	2	1	7000.00	43	0.00	0	2500.00	1	1	yes
 C001113	masto	Catherine Cortez Masto	D	NV	yes	10000.00	3	1	5000.00	44	0.00	0	2500.00	1	1	yes
-G000386	grassley	Chuck Grassley	R	IA	no	10000.00	2	2	5000.00	45	0.00	0	0.00	0	0	yes
+G000386	grassley	Chuck Grassley	R	IA	no	10000.00	2	2	5000.00	44	0.00	0	0.00	0	0	yes
 H001046	heinrich	Martin Heinrich	D	NM	no	7500.00	2	2	5000.00	46	3500.00	1	4000.00	4	3	yes
-B001230	baldwin	Tammy Baldwin	D	WI	no	7500.00	2	2	5000.00	47	0.00	0	2000.00	1	1	yes
+B001230	baldwin	Tammy Baldwin	D	WI	no	7500.00	2	2	5000.00	46	0.00	0	2000.00	1	1	yes
 H000601	hagerty	Bill Hagerty	R	TN	yes	7000.00	1	1	7000.00	48	2000.00	1	12000.00	7	3	yes
-B001261	barrasso	John Barrasso	R	WY	no	7000.00	1	1	7000.00	49	0.00	0	7000.00	4	2	yes
-C001056	cornyn	John Cornyn	R	TX	no	7000.00	2	1	3500.00	50	0.00	0	9000.00	7	3	yes
-H001089	hawley	Josh Hawley	R	MO	no	7000.00	1	1	7000.00	51	0.00	0	1000.00	2	2	yes
+B001261	barrasso	John Barrasso	R	WY	no	7000.00	1	1	7000.00	48	0.00	0	7000.00	4	2	yes
+C001056	cornyn	John Cornyn	R	TX	no	7000.00	2	1	3500.00	48	0.00	0	9000.00	7	3	yes
+H001089	hawley	Josh Hawley	R	MO	no	7000.00	1	1	7000.00	48	0.00	0	1000.00	2	2	yes
 S001208	slotkin	Elissa Slotkin	D	MI	no	5020.00	2	2	5000.00	52	0.00	0	7500.00	3	2	yes
 K000383	king	Angus S., Jr. King	I	ME	no	5000.00	1	1	5000.00	53	0.00	0	1500.00	2	2	yes
-B001303	bluntrochester	Lisa Blunt Rochester	D	DE	yes	5000.00	1	1	5000.00	54	0.00	0	5000.00	2	2	yes
-W000800	welch	Peter Welch	D	VT	no	5000.00	1	1	5000.00	55	0.00	0	0.00	0	0	yes
-D000622	duckworth	Tammy Duckworth	D	IL	no	5000.00	1	1	5000.00	56	0.00	0	500.00	1	1	yes
+B001303	bluntrochester	Lisa Blunt Rochester	D	DE	yes	5000.00	1	1	5000.00	53	0.00	0	5000.00	2	2	yes
+W000800	welch	Peter Welch	D	VT	no	5000.00	1	1	5000.00	53	0.00	0	0.00	0	0	yes
+D000622	duckworth	Tammy Duckworth	D	IL	no	5000.00	1	1	5000.00	53	0.00	0	500.00	1	1	yes
 C001075	cassidy	Bill Cassidy	R	LA	no	3500.00	1	1	3500.00	57	0.00	0	0.00	0	0	yes
 L000575	lankford	James Lankford	R	OK	no	3000.00	1	1	3000.00	58	0.00	0	2500.00	1	1	yes
 K000394	kim	Andy Kim	D	NJ	yes	500.00	1	1	500.00	59	0.00	0	8000.00	4	3	yes
@@ -62,40 +62,40 @@ G000574	gallego	Ruben Gallego	D	AZ	yes	320.00	2	2	300.00	60	0.00	0	2000.00	3	1	y
 A000382	alsobrooks	Angela D. Alsobrooks	D	MD	yes	20.00	1	1	20.00	61	0.00	0	3500.00	1	1	yes
 S000033	sanders	Bernard Sanders	I	VT	no	10.00	1	1	10.00	62	0.00	0	0.00	0	0	yes
 A000383	armstrong	Alan Armstrong	R	OK	no	0.00	0	0	0.00	63	0.00	0	0.00	0	0	no
-K000367	klobuchar	Amy Klobuchar	D	MN	no	0.00	0	0	0.00	64	0.00	0	0.00	0	0	no
-M001242	moreno	Bernie Moreno	R	OH	yes	0.00	0	0	0.00	65	3500.00	1	5000.00	2	2	yes
-S000148	schumer	Charles E. Schumer	D	NY	no	0.00	0	0	0.00	66	3500.00	1	0.00	0	0	yes
-M001169	murphy	Christopher Murphy	D	CT	no	0.00	0	0	0.00	67	0.00	0	0.00	0	0	no
-H001079	hydesmith	Cindy Hyde-Smith	R	MS	no	0.00	0	0	0.00	68	0.00	0	0.00	0	0	no
-L000571	lummis	Cynthia M. Lummis	R	WY	yes	0.00	0	0	0.00	69	0.00	0	2000.00	1	1	yes
-W000817	warren	Elizabeth Warren	D	MA	yes	0.00	0	0	0.00	70	0.00	0	0.00	0	0	no
-P000595	peters-mi	Gary C. Peters	D	MI	no	0.00	0	0	0.00	71	0.00	0	550.00	1	1	yes
-J000312	justice	James C. Justice	R	WV	no	0.00	0	0	0.00	72	0.00	0	0.00	0	0	no
-S001181	shaheen	Jeanne Shaheen	D	NH	no	0.00	0	0	0.00	73	0.00	0	0.00	0	0	no
-M001176	merkley	Jeff Merkley	D	OR	no	0.00	0	0	0.00	74	0.00	0	0.00	0	0	no
-B001236	boozman	John Boozman	R	AR	no	0.00	0	0	0.00	75	0.00	0	2000.00	1	1	yes
-F000479	fetterman	John Fetterman	D	PA	no	0.00	0	0	0.00	76	0.00	0	0.00	0	0	no
-H001061	hoeven	John Hoeven	R	ND	no	0.00	0	0	0.00	77	0.00	0	0.00	0	0	no
-K000393	kennedy	John Kennedy	R	LA	yes	0.00	0	0	0.00	78	0.00	0	0.00	0	0	no
-C001114	curtis	John R. Curtis	R	UT	no	0.00	0	0	0.00	79	0.00	0	0.00	0	0	no
-E000295	ernst	Joni Ernst	R	IA	no	0.00	0	0	0.00	80	0.00	0	0.00	0	0	no
-M001153	murkowski	Lisa Murkowski	R	AK	no	0.00	0	0	0.00	81	0.00	0	1000.00	1	1	yes
-C000127	cantwell	Maria Cantwell	D	WA	no	0.00	0	0	0.00	82	3500.00	1	0.00	0	0	yes
-B001243	blackburn	Marsha Blackburn	R	TN	no	0.00	0	0	0.00	83	0.00	0	0.00	0	0	no
-H001042	hirono	Mazie K. Hirono	D	HI	no	0.00	0	0	0.00	84	0.00	0	0.00	0	0	no
-B001267	bennet	Michael F. Bennet	D	CO	no	0.00	0	0	0.00	85	0.00	0	0.00	0	0	no
-C000880	crapo	Mike Crapo	R	ID	yes	0.00	0	0	0.00	86	0.00	0	0.00	0	0	no
-L000577	lee-ut	Mike Lee	R	UT	no	0.00	0	0	0.00	87	0.00	0	1500.00	2	1	yes
-M000355	mcconnell	Mitch McConnell	R	KY	no	0.00	0	0	0.00	88	0.00	0	0.00	0	0	no
-P000603	paul	Rand Paul	R	KY	no	0.00	0	0	0.00	89	0.00	0	0.00	0	0	no
-D000563	durbin	Richard J. Durbin	D	IL	no	0.00	0	0	0.00	90	0.00	0	1500.00	1	1	yes
-S001217	scott-fl	Rick Scott	R	FL	no	0.00	0	0	0.00	91	2500.00	1	0.00	0	0	yes
-J000293	johnson	Ron Johnson	R	WI	no	0.00	0	0	0.00	92	0.00	0	0.00	0	0	no
-W000802	whitehouse	Sheldon Whitehouse	D	RI	no	0.00	0	0	0.00	93	0.00	0	500.00	1	1	yes
-D000618	daines	Steve Daines	R	MT	no	0.00	0	0	0.00	94	0.00	0	0.00	0	0	no
-C001035	collins	Susan M. Collins	R	ME	no	0.00	0	0	0.00	95	0.00	0	8200.00	6	2	yes
-T000476	tillis	Thom Tillis	R	NC	yes	0.00	0	0	0.00	96	0.00	0	0.00	0	0	no
-K000384	kaine	Tim Kaine	D	VA	no	0.00	0	0	0.00	97	0.00	0	1500.00	2	2	yes
-S001203	smith-mn	Tina Smith	D	MN	yes	0.00	0	0	0.00	98	0.00	0	1000.00	1	1	yes
-Y000064	young	Todd Young	R	IN	no	0.00	0	0	0.00	99	0.00	0	4500.00	2	1	yes
-T000278	tuberville	Tommy Tuberville	R	AL	no	0.00	0	0	0.00	100	0.00	0	1000.00	1	1	yes
+K000367	klobuchar	Amy Klobuchar	D	MN	no	0.00	0	0	0.00	63	0.00	0	0.00	0	0	no
+M001242	moreno	Bernie Moreno	R	OH	yes	0.00	0	0	0.00	63	3500.00	1	5000.00	2	2	yes
+S000148	schumer	Charles E. Schumer	D	NY	no	0.00	0	0	0.00	63	3500.00	1	0.00	0	0	yes
+M001169	murphy	Christopher Murphy	D	CT	no	0.00	0	0	0.00	63	0.00	0	0.00	0	0	no
+H001079	hydesmith	Cindy Hyde-Smith	R	MS	no	0.00	0	0	0.00	63	0.00	0	0.00	0	0	no
+L000571	lummis	Cynthia M. Lummis	R	WY	yes	0.00	0	0	0.00	63	0.00	0	2000.00	1	1	yes
+W000817	warren	Elizabeth Warren	D	MA	yes	0.00	0	0	0.00	63	0.00	0	0.00	0	0	no
+P000595	peters-mi	Gary C. Peters	D	MI	no	0.00	0	0	0.00	63	0.00	0	550.00	1	1	yes
+J000312	justice	James C. Justice	R	WV	no	0.00	0	0	0.00	63	0.00	0	0.00	0	0	no
+S001181	shaheen	Jeanne Shaheen	D	NH	no	0.00	0	0	0.00	63	0.00	0	0.00	0	0	no
+M001176	merkley	Jeff Merkley	D	OR	no	0.00	0	0	0.00	63	0.00	0	0.00	0	0	no
+B001236	boozman	John Boozman	R	AR	no	0.00	0	0	0.00	63	0.00	0	2000.00	1	1	yes
+F000479	fetterman	John Fetterman	D	PA	no	0.00	0	0	0.00	63	0.00	0	0.00	0	0	no
+H001061	hoeven	John Hoeven	R	ND	no	0.00	0	0	0.00	63	0.00	0	0.00	0	0	no
+K000393	kennedy	John Kennedy	R	LA	yes	0.00	0	0	0.00	63	0.00	0	0.00	0	0	no
+C001114	curtis	John R. Curtis	R	UT	no	0.00	0	0	0.00	63	0.00	0	0.00	0	0	no
+E000295	ernst	Joni Ernst	R	IA	no	0.00	0	0	0.00	63	0.00	0	0.00	0	0	no
+M001153	murkowski	Lisa Murkowski	R	AK	no	0.00	0	0	0.00	63	0.00	0	1000.00	1	1	yes
+C000127	cantwell	Maria Cantwell	D	WA	no	0.00	0	0	0.00	63	3500.00	1	0.00	0	0	yes
+B001243	blackburn	Marsha Blackburn	R	TN	no	0.00	0	0	0.00	63	0.00	0	0.00	0	0	no
+H001042	hirono	Mazie K. Hirono	D	HI	no	0.00	0	0	0.00	63	0.00	0	0.00	0	0	no
+B001267	bennet	Michael F. Bennet	D	CO	no	0.00	0	0	0.00	63	0.00	0	0.00	0	0	no
+C000880	crapo	Mike Crapo	R	ID	yes	0.00	0	0	0.00	63	0.00	0	0.00	0	0	no
+L000577	lee-ut	Mike Lee	R	UT	no	0.00	0	0	0.00	63	0.00	0	1500.00	2	1	yes
+M000355	mcconnell	Mitch McConnell	R	KY	no	0.00	0	0	0.00	63	0.00	0	0.00	0	0	no
+P000603	paul	Rand Paul	R	KY	no	0.00	0	0	0.00	63	0.00	0	0.00	0	0	no
+D000563	durbin	Richard J. Durbin	D	IL	no	0.00	0	0	0.00	63	0.00	0	1500.00	1	1	yes
+S001217	scott-fl	Rick Scott	R	FL	no	0.00	0	0	0.00	63	2500.00	1	0.00	0	0	yes
+J000293	johnson	Ron Johnson	R	WI	no	0.00	0	0	0.00	63	0.00	0	0.00	0	0	no
+W000802	whitehouse	Sheldon Whitehouse	D	RI	no	0.00	0	0	0.00	63	0.00	0	500.00	1	1	yes
+D000618	daines	Steve Daines	R	MT	no	0.00	0	0	0.00	63	0.00	0	0.00	0	0	no
+C001035	collins	Susan M. Collins	R	ME	no	0.00	0	0	0.00	63	0.00	0	8200.00	6	2	yes
+T000476	tillis	Thom Tillis	R	NC	yes	0.00	0	0	0.00	63	0.00	0	0.00	0	0	no
+K000384	kaine	Tim Kaine	D	VA	no	0.00	0	0	0.00	63	0.00	0	1500.00	2	2	yes
+S001203	smith-mn	Tina Smith	D	MN	yes	0.00	0	0	0.00	63	0.00	0	1000.00	1	1	yes
+Y000064	young	Todd Young	R	IN	no	0.00	0	0	0.00	63	0.00	0	4500.00	2	1	yes
+T000278	tuberville	Tommy Tuberville	R	AL	no	0.00	0	0	0.00	63	0.00	0	1000.00	1	1	yes

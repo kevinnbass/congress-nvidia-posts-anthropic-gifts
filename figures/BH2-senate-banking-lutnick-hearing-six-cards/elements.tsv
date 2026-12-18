@@ -284,7 +284,7 @@ hearing-2	t060	text	#48	4; 48	rankings.tsv rank_counted
 hearing-2	t061	text	Blunt Rochester	-	build/config.json (fixed words of the card)
 hearing-2	t062	text	D-DE	-	build/config.json (fixed words of the card)
 hearing-2	t063	text	$5,000	-	build/config.json (fixed words of the card)
-hearing-2	t064	text	#54	4; 54	rankings.tsv rank_counted
+hearing-2	t064	text	#53	3; 53	rankings.tsv rank_counted
 hearing-2	t065	text	Kim	-	build/config.json (fixed words of the card)
 hearing-2	t066	text	D-NJ	-	build/config.json (fixed words of the card)
 hearing-2	t067	text	$500	-	build/config.json (fixed words of the card)
