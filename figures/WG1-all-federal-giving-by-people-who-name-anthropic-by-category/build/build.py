@@ -1,14 +1,20 @@
-"""WG1: all federal giving by people who name Anthropic as employer, by category. Draws the card with PIL and the bundled Inter fonts.
+"""WG1: all federal giving by people who name Anthropic as employer, by category. Draws two squarish cards with PIL and the bundled
+Newsreader and Inter fonts (build/fonts), in one look: every colour and type size is in the table LOOK below.
 
-  --elements   writes elements.tsv: every text of the card composed from record/categories.tsv and record/super_pac_top5.tsv
-  --draw       reads elements.tsv and record/, lays the card out, writes figure.png (3000 px wide), figure.html (the same
-               boxes, positioned, fonts written into the page) and layout.tsv (every text line and every bar: place, size)
+  --elements   writes elements.tsv: every text of the cards composed from record/categories.tsv and record/super_pac_top5.tsv, each with
+               the picture it stands on (1: figure.png, card 1 of 2; 2: figure_2.png, card 2 of 2; empty: words carried by another element)
+               and, for the few elements that are not the texts of the one picture of round 7, what they are (column round8)
+  --draw       reads elements.tsv and record/, lays both cards out, writes figure.png and figure_2.png (3000 px wide, at most 3750 high),
+               figure.html and figure_2.html (the same boxes, positioned, fonts written into the page) and layout.tsv (every text line,
+               bar and rule: picture, place, size, font)
   --outdir D   where --draw writes (default: the entry folder)
-  --plant P    draws a fault for the checks to find: bar (one bar 5% long), small (one text at 60 px), overlap (a text over
-               another), margin (a text past the edge), text (a drawn text that differs from its element), thinbar (the thin row
-               drawn with a bar, as round 3 drew it: it has none; its dollars and share carry its size), tick (the thin row's
-               bar drawn as a short tick under its label), spill (the big number's band too short for its text), footsmall (the date line drawn smaller than the posted TL1 card's foot)
-Reads only this entry's folder.   --texts D    writes claim.txt, claim_numbers.tsv, walkthrough.txt, walkthrough_numbers.tsv, NOTES_DRAFT.txt into D
+  --plant P    draws a fault for the checks to find: bar (one bar of card 1 5% long), bar2 (one bar of card 2 5% long), small (one
+               text at 60 px), overlap (a text over another), margin (a text past the edge), text (a drawn text that differs from its
+               element), thinbar (the thin row drawn with a bar: it has none), tick (the thin row's bar drawn as a short tick under its
+               label), spill (the accent bar beside the big number too short for its texts), footsmall (the date line drawn smaller than
+               the posted TL1 card's foot)
+  --texts D    writes claim.txt, claim_numbers.tsv, walkthrough.txt, walkthrough_numbers.tsv, NOTES_DRAFT.txt into D
+Reads only this entry's folder.
 Usage: python3 -I -B build/build.py --elements | --draw [--outdir D] [--plant P] [--texts D]"""
 import argparse, csv, html, sys
 from base64 import b64encode
@@ -18,14 +24,50 @@ from PIL import Image, ImageDraw, ImageFont
 
 HERE = Path(__file__).resolve().parent
 E = HERE.parent
-W, M = 3000, 80
-PAPER, INK, MUTED, RED, TINT, RULE, GREY = '#f6f3ec', '#1c1d1b', '#4f524a', '#c8102e', '#f6dede', '#cfcabe', '#8a8a80'
-FONTS = {400: 'Inter-Regular.otf', 700: 'Inter-Bold.otf', 800: 'Inter-ExtraBold.otf'}
-LMAX = 1840          # the longest bar, in pixels: the largest category
-BARH = 72            # every bar's height, the thin row's included
-TL1_FOOT = 64        # the foot type of the posted TL1 card: 32 px on its 1500-px page, so 64 px on a 3000-px picture
-FOOT_TRUE = 76       # the date line and what is not in the count: not smaller than TL1_FOOT; the other foot lines 70 px (9 px at 390)
+
+# ---- THE ONE TABLE of colours and type (the look of the Frontier Ledger's cards; change here and rebuild) ----
+LOOK = {
+    'paper': '#faf9f5',        # the whole card
+    'ink': '#141413',          # headlines, big numbers, row names and dollars
+    'secondary': '#4a4843',    # sub-lines, the share and people of a row, the five gifts' dates and committees
+    'muted': '#77736a',        # the kicker, the heads of the rows, the sources
+    'hairline': '#e1dcd0',     # rules between rows and blocks
+    'accent': '#c96442',       # the ONE accent: the bar beside each big number and the bar of the Members row
+    'accent_text': '#9a3e20',  # the accent as text: the sum line of the five gifts
+}
+TYPE = {   # role: (family, weight, size in px at 3000 wide, line height)
+    'kicker': ('inter', 600, 70, 1.2),
+    'title': ('newsreader', 650, 92, 1.08),
+    'big': ('newsreader', 650, 200, 1.0),
+    'label': ('inter', 600, 80, 1.2),
+    'body': ('inter', 400, 70, 1.2),
+    'body_bold': ('inter', 600, 70, 1.2),
+    'row_name': ('inter', 600, 80, 1.15),
+    'row_usd': ('inter', 700, 80, 1.15),
+    'gift_usd': ('inter', 700, 70, 1.2),
+}
+KICKER_SPACING = 4          # letter-spacing of the kicker, px
+TNUM = {'row_usd', 'gift_usd'}   # roles set with tabular figures (and the share and people of each row)
+FONT_FILES = {'newsreader': 'newsreader.woff2', 'inter': 'inter.woff2'}
+FAMILY_CSS = {'newsreader': 'Card Newsreader', 'inter': 'Card Inter'}
+W, M = 3000, 135            # width; margins (4.5 percent each side)
+HMAX = 3750                 # the height a card may reach (1.25 times the width)
+LMAX = 1840                 # card 1: the longest bar, in pixels: the largest category
+LMAX2 = 1840                # card 2: the longest bar, in pixels: the largest of the five gifts
+BARH = 44                   # every bar's height
+RULE = 4                    # a hairline's thickness
+ACC_W = 12                  # the accent bar beside a big number
+TOP, BOTTOM = 88, 76        # space above the kicker and below the foot
+ROW2 = 80                   # card 1: the height of a row's second line (its bar, its share and people)
+ROWGAP = 28                 # card 1: the space between two rows (the hairline in its middle)
+TL1_FOOT = 64               # the foot type of the posted TL1 card: 32 px on its 1500-px page, so 64 px on a 3000-px picture
+FOOT_TRUE = 70              # the date line and what is not in the count: not smaller than TL1_FOOT (and 9 px at 390 wide)
 MONTHS = ['Jan.', 'Feb.', 'March', 'April', 'May', 'June', 'July', 'Aug.', 'Sept.', 'Oct.', 'Nov.', 'Dec.']
+C1_HEAD = '1 / 2'; C2_HEAD = '2 / 2'
+C2_WHOSE = 'people who name Anthropic as employer'   # round 9: whose gifts; the words of the title of card 1, so that card 2 can be read alone
+C2_TITLE = 'Super PACs and hybrid PACs: the five largest single gifts from people who name Anthropic as employer'   # the words of round 7's panel head, made a sentence by the row's name; round 9: and whose gifts they are
+C2_WHOLE = 'of all federal giving on file'   # round 9: the whole that card 2's share is a share of (the big number of card 1)
+C2_LAST = '(the last row of card 1)'   # round 9: where the row of card 2's note stands
 
 
 def tsv(p): return list(csv.DictReader(open(p, encoding='utf-8', newline=''), delimiter='\t'))
@@ -41,8 +83,8 @@ def first_sentence(t):
     return re.split(r'(?<!\b(?:Jan|Feb|Aug|Oct|Nov|Dec))(?<!\bSept)\. ', t, maxsplit=1)[0].rstrip('.') + '.'
 
 
-def compose():
-    """Every text of the card, with what it rests on. Numbers only from record/."""
+def compose7():
+    """Every text of round 7's one picture, with what it rests on, exactly as round 7 composed it. Numbers only from record/."""
     C = {r['key']: r for r in tsv(E / 'record/categories.tsv')}
     T5 = tsv(E / 'record/super_pac_top5.tsv')
     tot = C['total']; total, givers = D(tot['usd']), int(tot['givers'])
@@ -97,132 +139,232 @@ def compose():
     return el
 
 
+ON_CARD2 = ('t5.', 'r.conduit.note')   # round 7's elements that stand on card 2 (the thin row's note moves there: card 1 cannot hold it)
+NOT_DRAWN = {'t5.head': "its words are card 2's headline (c2.title)"}
+
+
+def compose():
+    """Round 7's elements, unchanged, each with its picture; then what round 8 adds: the two card numbers, card 2's headline, the
+    bars of the five gifts, and on card 2 copies of round 7's texts (column round8 names the element copied)."""
+    el7 = compose7(); S = {i: t for i, k, t, r in el7}
+    out = []
+    for i, k, t, r in el7:
+        pic = '' if i in NOT_DRAWN else '2' if i.startswith(ON_CARD2) else '1'
+        out.append((i, k, t, r, pic, ''))
+    C = {r['key']: r for r in tsv(E / 'record/categories.tsv')}
+    T5 = tsv(E / 'record/super_pac_top5.tsv')
+    assert C2_WHOSE in S['title'], 'the title of card 1 no longer says whose gifts'
+    head = f"{C['super_hybrid']['label']}: {S['t5.head'].lower().removesuffix(' in this row')} from {C2_WHOSE}"
+    assert head == C2_TITLE, head
+    sh, tot = C['super_hybrid'], C['total']
+    assert S['r.super_hybrid.meta'] == f"{sh['share_pct']}% · {int(sh['givers']):,} people" and S['big.num'] == usd(tot['usd'])
+    lab2 = f"{sh['share_pct']}% {C2_WHOLE} ({usd(tot['usd'])}) · {int(sh['givers']):,} people"   # round 9: the share with its whole
+    con2 = f"{S['r.conduit.name']}, {S['r.conduit.usd']} {C2_LAST}"   # round 9: the row's name with its dollars and where it stands
+    cp = lambda i, src, pic: out.append((i, 'text', S[src], next(r for j, _, _, r in el7 if j == src), pic, f'copy of {src}'))  # noqa: E731
+    out.append(('kicker.n', 'text', C1_HEAD, 'the place of this picture in the set of two', '1', 'addition'))
+    cp('c2.kicker', 'kicker', '2')
+    out.append(('c2.kicker.n', 'text', C2_HEAD, 'the place of this picture in the set of two', '2', 'addition'))
+    out.append(('c2.title', 'text', head, "round 7's r.super_hybrid.name and t5.head (record/categories.tsv super_hybrid label; record/super_pac_top5.tsv)", '2', 'addition'))
+    cp('c2.big.num', 'r.super_hybrid.usd', '2')
+    out.append(('c2.big.label', 'text', lab2, 'record/categories.tsv super_hybrid share_pct, givers; total usd (the whole: the big number of card 1)', '2', 'addition9: r.super_hybrid.meta with its whole'))
+    for i, t in enumerate(T5, 1):
+        out.append((f't5.{i}.bar', 'bar', f"{D(t['usd']):.2f}", f'record/super_pac_top5.tsv rank {i} usd; scale 0 to rank 1', '2', f'addition: the bar of t5.{i}.usd'))
+    out.append(('c2.conduit.head', 'text', con2, 'record/categories.tsv conduit label, usd (r.conduit.name, r.conduit.usd)', '2', 'addition9: r.conduit.name with r.conduit.usd and its place'))
+    for n in range(1, 5): cp(f'c2.foot.{n}', f'foot.{n}', '2')
+    return out
+
+
 _F = {}
-def font(w, s):
-    if (w, s) not in _F: _F[(w, s)] = ImageFont.truetype(str(HERE / 'fonts' / FONTS[w]), s)
-    return _F[(w, s)]
+def font(role, size=None, weight=None):
+    fam, wt, sz, _ = TYPE[role]; sz = size or sz; wt = weight or wt
+    if (fam, wt, sz) not in _F:
+        f = ImageFont.truetype(str(HERE / 'fonts' / FONT_FILES[fam]), sz)
+        f.set_variation_by_axes([wt, 72] if fam == 'newsreader' else [14, wt])   # Newsreader: weight, optical size; Inter: optical size, weight
+        _F[(fam, wt, sz)] = f
+    return _F[(fam, wt, sz)]
+
+
+def feats(role): return ['tnum'] if role in TNUM else None
+def length(role, t, size=None, spacing=0):
+    f = font(role, size)
+    return f.getlength(t, features=feats(role)) + spacing * max(len(t) - 1, 0)
 
 
 GLUE = ('every category', 'Jan. 1, 2025 or later', 'Jan. 1, 2025', 'members of', 'members\' committees', 'ActBlue itself') + tuple(f'{m} ' for m in MONTHS)
 
 
-def wrap(t, w, s, width):
+def wrap(t, role, width, size=None):
     """Breaks at spaces only, never inside a phrase of GLUE."""
     for g in GLUE: t = t.replace(g, g.replace(' ', '\u00a0'))
-    f, out, cur = font(w, s), [], ''
-    for word in t.split(' '):
-        word = word.replace('\u00a0', ' ')
-        nxt = (cur + ' ' + word).strip()
-        if cur and f.getlength(nxt) > width: out.append(cur); cur = word
+    out, cur = [], ''
+    for wd in t.split(' '):
+        wd = wd.replace('\u00a0', ' ')
+        nxt = (cur + ' ' + wd).strip()
+        if cur and length(role, nxt, size) > width: out.append(cur); cur = wd
         else: cur = nxt
     out.append(cur)
     return out
 
 
 class Card:
-    def __init__(s): s.items = []   # (kind, el, x, y, w, h, size, weight, color, text, align)
-    def text(s, el, t, x, y, size, weight=400, color=INK, width=None, align='left', lh=1.22):
-        lines = wrap(t, weight, size, width) if width else [t]
-        f = font(weight, size)
+    def __init__(s, pic): s.pic = pic; s.items = []   # (kind, el, x, y, w, h, size, weight, color, text, line, family, picture)
+    def text(s, el, t, x, y, role, color, width=None, align='left', size=None, spacing=0):
+        fam, wt, sz, lh = TYPE[role]; sz = size or sz
+        lines = wrap(t, role, width, size) if width else [t]
         for i, ln in enumerate(lines):
-            lw = f.getlength(ln)
+            lw = length(role, ln, size, spacing)
             xx = x - lw if align == 'right' else x
-            s.items.append(('text', el, round(xx), round(y + i * size * lh), round(lw), round(size * lh), size, weight, color, ln, i))
-        return y + len(lines) * size * lh
+            s.items.append(('text', el, round(xx), round(y + i * sz * lh), round(lw), round(sz * lh), sz, wt, color, ln, i, f'{fam}:{role}:{spacing}', s.pic))
+        return y + len(lines) * sz * lh
     def box(s, el, x, y, w, h, color, kind='bar'):
-        s.items.append((kind, el, round(x), round(y), round(w), round(h), 0, 0, color, '', 0))
+        s.items.append((kind, el, round(x), round(y), round(w), round(h), 0, 0, color, '', 0, '', s.pic))
+
+
+def head(c, S, kid, nid, tid, y, ts):
+    """The kicker with the card's number at the right, a hairline, the headline."""
+    c.text(kid, S[kid], M, y, 'kicker', LOOK['muted'], spacing=KICKER_SPACING)
+    c.text(nid, S[nid], W - M, y, 'kicker', LOOK['muted'], align='right', spacing=KICKER_SPACING)
+    y += TYPE['kicker'][2] * TYPE['kicker'][3] + 30
+    c.box('rule.kicker' if c.pic == '1' else 'c2.rule.kicker', M, y, W - 2 * M, RULE, LOOK['hairline'], 'rule'); y += RULE + 62
+    return c.text(tid, S[tid], M, y, 'title', LOOK['ink'], width=W - 2 * M, size=ts) + 66
+
+
+def big(c, S, nid, lid, sid, y, plant=''):
+    """THE NUMBER with its accent bar; its label (and sub-lines) beside it."""
+    nx = M + ACC_W + 52; nw = length('big', S[nid]); lx = nx + nw + 80
+    lrole = 'label' if length('label', S[lid]) <= W - M - lx else 'body_bold'   # round 9: a label too long for one line is set in the smaller bold type and wrapped
+    hl = TYPE[lrole][2] * TYPE[lrole][3] * len(wrap(S[lid], lrole, W - M - lx))
+    nsub = len(wrap(S[sid], 'body', W - M - lx)) if sid else 0
+    bh = max(round(TYPE['big'][2] * 1.02), round(hl + 8 + nsub * TYPE['body'][2] * TYPE['body'][3]))
+    ny = y + (bh - TYPE['big'][2] * 0.96) / 2 - TYPE['big'][2] * 0.05
+    c.text(nid, S[nid], nx, ny, 'big', LOOK['ink'])
+    ly = y + (bh - hl - 8 - nsub * TYPE['body'][2] * TYPE['body'][3]) / 2
+    c.text(lid, S[lid], lx, ly, lrole, LOOK['ink'], width=W - M - lx)
+    if sid: c.text(sid, S[sid], lx, ly + hl + 8, 'body', LOOK['secondary'], width=W - M - lx)
+    c.box(('' if c.pic == '1' else 'c2.') + 'big.accent', M, y, ACC_W, bh * 0.6 if plant == 'spill' else bh, LOOK['accent'], 'accent')
+    return y + bh + 56
+
+
+def foot(c, S, ids, y, plant=''):
+    c.box('rule.foot' if c.pic == '1' else 'c2.rule.foot', M, y, W - 2 * M, RULE, LOOK['hairline'], 'rule'); y += RULE + 44
+    for n, i in enumerate(ids, 1):
+        role, col = ('body_bold', LOOK['ink']) if n < 4 else ('body', LOOK['muted'])
+        size = TL1_FOOT - 2 if plant == 'footsmall' and n == 1 else FOOT_TRUE if n in (1, 3) else None
+        y = c.text(i, S[i], M, y, role, col, width=W - 2 * M, size=size) + (8 if n < 3 else 14)
+    return y
+
+
+def layout1(S, B, plant=''):
+    c = Card('1'); y = TOP
+    ts = TYPE['title'][2]
+    while len(wrap(S['title'], 'title', W - 2 * M, ts)) > 3: ts -= 2
+    y = head(c, S, 'kicker', 'kicker.n', 'title', y, ts)
+    y = big(c, S, 'big.num', 'big.label', 'big.sub', y, plant)
+    c.box('rule.top', M, y, W - 2 * M, RULE, LOOK['hairline'], 'rule'); y += RULE + 34
+    c.text('rows.head', S['rows.head'], M, y, 'body_bold', LOOK['muted']); y += 84
+    c.text('rows.note', S['rows.note'], M, y, 'body', LOOK['secondary'])
+    c.text('rows.right', S['rows.right'], W - M, y, 'body_bold', LOOK['muted'], align='right'); y += 84 + ROWGAP
+    top = D(B['r.members.bar'])
+    for n, k in enumerate(['members', 'super_hybrid', 'candidates', 'party', 'joint_other', 'company_pac', 'other_pacs', 'conduit']):
+        if n: c.box(f'rule.{k}', M, y - ROWGAP // 2 - 2, W - 2 * M, 3, LOOK['hairline'], 'rule')
+        uw = length('row_usd', S[f'r.{k}.usd'])
+        y2 = c.text(f'r.{k}.name', S[f'r.{k}.name'], M, y, 'row_name', LOOK['ink'], width=W - 2 * M - uw - 60)
+        c.text(f'r.{k}.usd', S[f'r.{k}.usd'], W - M, y, 'row_usd', LOOK['ink'], align='right')
+        by = max(y2, y + 80 * 1.15) + 2
+        L = float(D(B[f'r.{k}.bar'] if f'r.{k}.bar' in B else S[f'r.{k}.usd'].replace('$', '').replace(',', '')) / top) * LMAX
+        if plant == 'bar' and k == 'candidates': L *= 1.05
+        bt = by + (ROW2 - BARH) / 2
+        if plant == 'tick' and k == 'conduit': c.box(f'r.{k}.bar', M, y2 - 40, L, 30, LOOK['ink'])
+        elif plant == 'thinbar' and k == 'conduit': c.box(f'r.{k}.bar', M, bt, L, BARH, LOOK['ink'])
+        elif f'r.{k}.bar' in B: c.box(f'r.{k}.bar', M, bt, L, BARH, LOOK['accent'] if k == 'members' else LOOK['ink'])
+        c.text(f'r.{k}.meta', S[f'r.{k}.meta'], W - M, by, 'body', LOOK['secondary'], align='right')
+        y = by + ROW2 + ROWGAP
+        if k == 'super_hybrid':
+            y = c.text('r.super_hybrid.note', S['r.super_hybrid.note'], M, y - ROWGAP + 6, 'body', LOOK['secondary']) + ROWGAP
+    y = foot(c, S, ['foot.1', 'foot.2', 'foot.3', 'foot.4'], y - ROWGAP + 24, plant)
+    return c, int(y + BOTTOM)
+
+
+def layout2(S, B, ts, plant=''):
+    c = Card('2'); y = TOP
+    y = head(c, S, 'c2.kicker', 'c2.kicker.n', 'c2.title', y, ts)
+    y = big(c, S, 'c2.big.num', 'c2.big.label', '', y, plant)
+    c.box('c2.rule.top', M, y, W - 2 * M, RULE, LOOK['hairline'], 'rule'); y += RULE + 48
+    top = D(B['t5.1.bar'])
+    for i in range(1, 6):
+        if i > 1: c.box(f'c2.rule.{i}', M, y - 30, W - 2 * M, 3, LOOK['hairline'], 'rule')
+        c.text(f't5.{i}.name', S[f't5.{i}.name'], M, y, 'body_bold', LOOK['ink'])
+        c.text(f't5.{i}.date', S[f't5.{i}.date'], M + 760, y, 'body', LOOK['secondary'])
+        c.text(f't5.{i}.cmte', S[f't5.{i}.cmte'], M + 1340, y, 'body', LOOK['secondary'])
+        c.text(f't5.{i}.usd', S[f't5.{i}.usd'], W - M, y, 'gift_usd', LOOK['ink'], align='right')
+        L = float(D(B[f't5.{i}.bar']) / top) * LMAX2
+        if plant == 'bar2' and i == 3: L *= 1.05
+        c.box(f't5.{i}.bar', M, y + 84 + 18, L, BARH, LOOK['ink'])
+        y += 84 + 18 + BARH + 60
+    y = c.text('t5.sum', S['t5.sum'], M, y - 4, 'body_bold', LOOK['accent_text'], width=W - 2 * M) + 70
+    c.box('c2.rule.conduit', M, y, W - 2 * M, RULE, LOOK['hairline'], 'rule'); y += RULE + 44
+    y = c.text('c2.conduit.head', S['c2.conduit.head'], M, y, 'row_name', LOOK['ink']) + 8
+    y = c.text('r.conduit.note', S['r.conduit.note'], M, y, 'body', LOOK['secondary'], width=W - 2 * M) + 60
+    y = foot(c, S, ['c2.foot.1', 'c2.foot.2', 'c2.foot.3', 'c2.foot.4'], y, plant)
+    return c, int(y + BOTTOM)
 
 
 def layout(S, B, plant=''):
-    c = Card(); y = 70
-    y = c.text('kicker', S['kicker'], M, y, 70, 700, RED, width=W - 2 * M) + 24
-    ts = 112
-    while len(wrap(S['title'], 800, ts, W - 2 * M)) > 3: ts -= 2
-    y = c.text('title', S['title'], M, y, ts, 800, INK, width=W - 2 * M, lh=1.14) + 40
-    nx = M + 50 + font(800, 220).getlength(S['big.num']) + 70
-    nsub = len(wrap(S['big.sub'], 400, 72, W - M - 40 - nx))
-    BH = 380 if plant == 'spill' else max(380, round(180 + nsub * 72 * 1.22 + 50))   # the band holds every line of its text
-    c.box('big.box', M, y, W - 2 * M, BH, TINT, 'tint')
-    c.text('big.num', S['big.num'], M + 50, y + (BH - 270) / 2 + 10, 220, 800, RED)
-    c.text('big.label', S['big.label'], nx, y + 70, 84, 700, INK)
-    c.text('big.sub', S['big.sub'], nx, y + 180, 72, 400, INK, width=W - M - 40 - nx)
-    y += BH + 60
-    c.box('rule.top', M, y, W - 2 * M, 8, INK, 'rule'); y += 34
-    c.text('rows.head', S['rows.head'], M, y, 70, 700, MUTED); y += 90
-    c.text('rows.note', S['rows.note'], M, y, 70, 400, MUTED)
-    c.text('rows.right', S['rows.right'], W - M, y, 70, 700, MUTED, align='right'); y += 120
-    top = D(B['r.members.bar'])
-    order = ['members', 'super_hybrid', 'candidates', 'party', 'joint_other', 'company_pac', 'other_pacs', 'conduit']
-    for k in order:
-        c.box(f'rule.{k}', M, y - 26, W - 2 * M, 3, RULE, 'rule')
-        y2 = c.text(f'r.{k}.name', S[f'r.{k}.name'], M, y, 84, 700, INK, width=W - 2 * M - font(700, 84).getlength(S[f'r.{k}.usd']) - 60)
-        c.text(f'r.{k}.usd', S[f'r.{k}.usd'], W - M, y, 84, 700, INK, align='right')
-        by = max(y2, y + 84 * 1.22) + 14
-        # the thin row has no bar (the owner, round 4): on the common scale it is a hairline that reads as a stray stroke; its
-        # dollars and share carry its size. The planted faults draw one, to show that the checks refuse it.
-        L = float(D(B[f'r.{k}.bar'] if f'r.{k}.bar' in B else S[f'r.{k}.usd'].replace('$', '').replace(',', '')) / top) * LMAX
-        if plant == 'bar' and k == 'candidates': L *= 1.05
-        if plant == 'tick' and k == 'conduit': c.box(f'r.{k}.bar', M, y2 - 40, L, 30, INK)
-        elif plant == 'thinbar' and k == 'conduit': c.box(f'r.{k}.bar', M, by, L, BARH, INK)
-        elif f'r.{k}.bar' in B: c.box(f'r.{k}.bar', M, by, L, BARH, RED if k == 'members' else INK)
-        c.text(f'r.{k}.meta', S[f'r.{k}.meta'], W - M, by - 2, 76, 400, INK, align='right')
-        y = by + BARH + 60
-        if k == 'conduit':
-            y = c.text('r.conduit.note', S['r.conduit.note'], M, y - 30, 70, 400, MUTED, width=W - 2 * M) + 20
-        if k == 'super_hybrid':
-            y = c.text('r.super_hybrid.note', S['r.super_hybrid.note'], M, y - 30, 70, 400, MUTED) + 20
-            bx = M; th = 70 * 1.22
-            c.box('t5.box', bx, y, W - 2 * M, 90 + 5 * (th + 14) + 130, TINT, 'tint')
-            c.text('t5.head', S['t5.head'], bx + 40, y + 30, 70, 700, MUTED)
-            ty = y + 30 + 100
-            for i in range(1, 6):
-                c.text(f't5.{i}.name', S[f't5.{i}.name'], bx + 40, ty, 70, 700, INK)
-                c.text(f't5.{i}.date', S[f't5.{i}.date'], bx + 900, ty, 70, 400, INK)
-                c.text(f't5.{i}.cmte', S[f't5.{i}.cmte'], bx + 1480, ty, 70, 400, INK)
-                c.text(f't5.{i}.usd', S[f't5.{i}.usd'], W - M - 40, ty, 70, 700, INK, align='right')
-                ty += th + 14
-            c.text('t5.sum', S['t5.sum'], bx + 40, ty + 10, 70, 700, RED)
-            y = y + 90 + 5 * (th + 14) + 130 + 70
-    y += 10
-    c.box('rule.foot', M, y, W - 2 * M, 8, INK, 'rule'); y += 40
-    for i in range(1, 5):
-        fs = FOOT_TRUE if i in (1, 3) else 70
-        if plant == 'footsmall' and i == 1: fs = TL1_FOOT - 2
-        y = c.text(f'foot.{i}', S[f'foot.{i}'], M, y, fs, 700 if i < 4 else 400, INK if i < 4 else MUTED, width=W - 2 * M) + 14
-    H = int(y + 60)
-    if plant == 'small': c.items.append(('text', 'foot.4', M, H - 50, 300, 40, 60, 400, MUTED, 'Rows, code', 9))
-    if plant == 'overlap': c.items.append(('text', 'r.party.usd', M + 20, c.items[1][3], 400, 100, 84, 700, INK, S['r.party.usd'], 9))
-    if plant == 'margin': c.items.append(('text', 'r.party.usd', W - 60, 900, 500, 100, 84, 700, INK, S['r.party.usd'], 9))
+    """Both cards: [(Card, height)]; the plants that need one card draw on card 1."""
+    c1, h1 = layout1(S, B, plant)
+    ts = next(int(r[6]) for r in c1.items if r[1] == 'title')
+    c2, h2 = layout2(S, B, ts, plant)
+    T = lambda c, el: next(j for j, it in enumerate(c.items) if it[1] == el)  # noqa: E731
+    if plant == 'small': c1.items.append(('text', 'foot.4', M, h1 - 70, 300, 60, 60, 400, LOOK['muted'], 'Rows, code', 9, 'inter:body:0', '1'))
+    if plant == 'overlap': c1.items.append(('text', 'r.party.usd', M + 20, c1.items[T(c1, 'title')][3], 400, 100, 80, 700, LOOK['ink'], S['r.party.usd'], 9, 'inter:row_usd:0', '1'))
+    if plant == 'margin': c1.items.append(('text', 'r.party.usd', W - 60, 900, 500, 100, 80, 700, LOOK['ink'], S['r.party.usd'], 9, 'inter:row_usd:0', '1'))
     if plant == 'text':
-        i = next(j for j, it in enumerate(c.items) if it[1] == 'r.party.usd')
-        it = list(c.items[i]); it[9] = usd(B_plus(it[9])); c.items[i] = tuple(it)
-    return c, H
+        i = T(c1, 'r.party.usd'); it = list(c1.items[i]); it[9] = usd(B_plus(it[9])); c1.items[i] = tuple(it)
+    return [(c1, h1), (c2, h2)]
 
 
-def draw(c, H, out):
-    im = Image.new('RGB', (W, H), PAPER); d = ImageDraw.Draw(im)
-    for kind in ('tint', 'rule', 'bar', 'text'):
+def draw_one(c, H, png, page, title):
+    im = Image.new('RGB', (W, H), LOOK['paper']); d = ImageDraw.Draw(im)
+    for kind in ('rule', 'accent', 'bar', 'text'):
         for it in c.items:
-            k, el, x, y, w, h, size, wt, col, t, _ = it
+            k, el, x, y, w, h, size, wt, col, t, _, fam, _p = it
             if k != kind: continue
-            if k == 'text': d.text((x, y), t, font=font(wt, size), fill=col)
+            if k == 'text':
+                f_, role, sp = fam.split(':'); sp = int(sp); f = font(role, size, wt)
+                if sp:
+                    xx = x
+                    for ch in t: d.text((xx, y), ch, font=f, fill=col); xx += f.getlength(ch) + sp
+                else: d.text((x, y), t, font=f, fill=col, features=feats(role))
             else: d.rectangle([x, y, x + max(w, 1) - 1, y + h - 1], fill=col)
-    im.save(out / 'figure.png', optimize=True)
-    with open(out / 'layout.tsv', 'w', encoding='utf-8') as f:
-        f.write('kind\telement_id\tx\ty\tw\th\tsize\tweight\tcolor\ttext\tline\n')
-        for it in c.items: f.write('\t'.join(str(v) for v in it) + '\n')
-    ff = '\n'.join(f'@font-face{{font-family:"Card Inter";font-weight:{w};src:url(data:font/otf;base64,{b64encode((HERE / "fonts" / n).read_bytes()).decode()}) format("opentype")}}' for w, n in FONTS.items())
+    im.save(png, optimize=True)
+    css = '\n'.join(f'@font-face{{font-family:"{FAMILY_CSS[k]}";font-weight:100 900;src:url(data:font/woff2;base64,{b64encode((HERE / "fonts" / n).read_bytes()).decode()}) format("woff2")}}' for k, n in FONT_FILES.items())
     parts = []
-    for k, el, x, y, w, h, size, wt, col, t, ln in c.items:
+    for k, el, x, y, w, h, size, wt, col, t, ln, fam, _p in c.items:
         if k == 'text':
-            parts.append(f'<div class="t" data-el="{el}" data-line="{ln}" style="left:{x}px;top:{y}px;font-size:{size}px;font-weight:{wt};color:{col}">{html.escape(t)}</div>')
+            f_, role, sp = fam.split(':')
+            extra = (f';letter-spacing:{sp}px' if int(sp) else '') + (';font-feature-settings:"tnum"' if role in TNUM else '') + (';font-variation-settings:"opsz" 72' if f_ == 'newsreader' else '')
+            parts.append(f'<div class="t" data-el="{el}" data-line="{ln}" style="left:{x}px;top:{y}px;font-family:\'{FAMILY_CSS[f_]}\';font-size:{size}px;font-weight:{wt};line-height:{h}px;color:{col}{extra}">{html.escape(t)}</div>')
         else:
             parts.append(f'<div class="{k}" data-el="{el}" style="left:{x}px;top:{y}px;width:{max(w, 1)}px;height:{h}px;background:{col}"></div>')
-    page = (f'<!doctype html><html lang="en"><head><meta charset="utf-8"><title>All federal giving by people who name Anthropic as employer, by category</title>'
-            f'<style>{ff}\nbody{{margin:0;background:{PAPER}}}#card{{position:relative;width:{W}px;height:{H}px;background:{PAPER};font-family:"Card Inter",Inter,sans-serif}}'
-            f'#card>div{{position:absolute}}.t{{white-space:pre;line-height:1.22;font-kerning:normal}}</style></head>'
-            f'<body><div id="card">\n' + '\n'.join(parts) + '\n</div></body></html>\n')
-    (out / 'figure.html').write_text(page, encoding='utf-8')
+    doc = (f'<!doctype html><html lang="en"><head><meta charset="utf-8"><title>{html.escape(title)}</title>'
+           f'<style>{css}\nbody{{margin:0;background:{LOOK["paper"]}}}#card{{position:relative;width:{W}px;height:{H}px;background:{LOOK["paper"]}}}'
+           f'#card>div{{position:absolute}}.t{{white-space:pre;font-kerning:normal}}</style></head>'
+           f'<body><div id="card">\n' + '\n'.join(parts) + '\n</div></body></html>\n')
+    page.write_text(doc, encoding='utf-8')
+
+
+NAMES = {'1': ('figure.png', 'figure.html', 'All federal giving by people who name Anthropic as employer, by category (1 / 2)'),
+         '2': ('figure_2.png', 'figure_2.html', C2_TITLE + ' (2 / 2)')}
+
+
+def draw(cards, out):
+    with open(out / 'layout.tsv', 'w', encoding='utf-8') as f:
+        f.write('kind\telement_id\tx\ty\tw\th\tsize\tweight\tcolor\ttext\tline\tfont\tpicture\n')
+        for c, H in cards:
+            for it in c.items: f.write('\t'.join(str(v) for v in it) + '\n')
+    for c, H in cards:
+        png, page, title = NAMES[c.pic]
+        draw_one(c, H, out / png, out / page, title)
 
 
 def texts(out):
@@ -304,6 +446,7 @@ def texts(out):
         found_bullet,
         shares_bullet,
         "- People outside the study's record are told apart by name, city and state as filed only.",
+        "- Two pictures: attach card 1 (figure.png, \"1 / 2\") first; card 2 (figure_2.png, \"2 / 2\") is the second picture.",
     ]
     (out / 'NOTES_DRAFT.txt').write_text('\n'.join(notes) + '\n', encoding='utf-8')
     print('texts written:', out, 'walkthrough', len(walk), 'characters')
@@ -316,16 +459,16 @@ def main():
     a = ap.parse_args()
     if a.elements:
         with open(E / 'elements.tsv', 'w', encoding='utf-8') as f:
-            f.write('element_id\tkind\ttext\trests_on\n')
+            f.write('element_id\tkind\ttext\trests_on\tpicture\tround8\n')
             for r in compose(): f.write('\t'.join(r) + '\n')
     if a.draw:
         el = tsv(E / 'elements.tsv')
         S = {r['element_id']: r['text'] for r in el if r['kind'] == 'text'}
         B = {r['element_id']: r['text'] for r in el if r['kind'] == 'bar'}
-        c, H = layout(S, B, a.plant)
+        cards = layout(S, B, a.plant)
         out = Path(a.outdir); out.mkdir(parents=True, exist_ok=True)
-        draw(c, H, out)
-        print(f'drew {W} by {H}: {out}')
+        draw(cards, out)
+        print('drew ' + '; '.join(f'card {c.pic}: {W} by {H}' for c, H in cards) + f': {out}')
     if a.texts: texts(Path(a.texts))
 
 

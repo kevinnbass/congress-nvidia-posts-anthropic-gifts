@@ -1,68 +1,84 @@
-element_id	kind	text	rests_on
-kicker	text	ALL FEDERAL GIFTS ON FILE SINCE JAN. 1, 2025, BY CATEGORY	record/categories.tsv; record/dates.tsv
-title	text	About 340 people who name Anthropic as employer gave $17.6 million in federal political gifts since Jan. 1, 2025. Less than half went to committees linked to members of Congress.	categories total usd 17563030.75, givers 345 (about 340); members 7431430.40 < half
-big.num	text	$17,563,030.75	categories total usd
-big.label	text	from about 340 people	categories total givers 345
-big.sub	text	federal gifts dated Jan. 1, 2025 or later, every category	record/wide_final.tsv: the four parts, period 2025 on, basis on the line, refunded money taken out and a campaign's share of a gift to its joint committee held on a second line taken out, cents of filed amounts in
-rows.head	text	BY CATEGORY, LARGEST FIRST · BARS ON ONE SCALE	record/categories.tsv order
-rows.right	text	DOLLARS · SHARE OF THE WHOLE · PEOPLE	record/categories.tsv usd, share_pct, givers
-rows.note	text	A person can stand in several rows.	record/categories.tsv givers counted per row
-r.members.name	text	Members of Congress	record/categories.tsv members label; record/CATEGORY_MAP.tsv
-r.members.usd	text	$7,431,430.40	record/categories.tsv members usd
-r.members.meta	text	42.3% · 96 people	record/categories.tsv members share_pct, givers
-r.members.bar	bar	7431430.40	record/categories.tsv members usd; scale 0 to members
-r.super_hybrid.name	text	Super PACs and hybrid PACs	record/categories.tsv super_hybrid label; record/CATEGORY_MAP.tsv
-r.super_hybrid.usd	text	$5,500,477.30	record/categories.tsv super_hybrid usd
-r.super_hybrid.meta	text	31.3% · 30 people	record/categories.tsv super_hybrid share_pct, givers
-r.super_hybrid.bar	bar	5500477.30	record/categories.tsv super_hybrid usd; scale 0 to members
-r.super_hybrid.note	text	Committees that may take gifts of any size	record/CATEGORY_MAP.tsv super_hybrid what_it_holds
-t5.head	text	THE FIVE LARGEST SINGLE GIFTS IN THIS ROW	record/super_pac_top5.tsv; record/super_pac_row_lines.tsv
-t5.1.name	text	AMODEI, DARIO	record/super_pac_top5.tsv rank 1
-t5.1.date	text	May 4, 2026	record/super_pac_top5.tsv rank 1
-t5.1.cmte	text	PUBLIC FIRST	record/super_pac_top5.tsv rank 1 (C00930503)
-t5.1.usd	text	$1,000,000.00	record/super_pac_top5.tsv rank 1
-t5.2.name	text	LOFGREN, PETER	record/super_pac_top5.tsv rank 2
-t5.2.date	text	June 8, 2026	record/super_pac_top5.tsv rank 2
-t5.2.cmte	text	PUBLIC FIRST	record/super_pac_top5.tsv rank 2 (C00930503)
-t5.2.usd	text	$999,900.00	record/super_pac_top5.tsv rank 2
-t5.3.name	text	BELL, MATT	record/super_pac_top5.tsv rank 3
-t5.3.date	text	Sept. 30, 2026	record/super_pac_top5.tsv rank 3
-t5.3.cmte	text	PROJECT 218	record/super_pac_top5.tsv rank 3 (C00871368)
-t5.3.usd	text	$750,000.00	record/super_pac_top5.tsv rank 3
-t5.4.name	text	ZIEGLER, DANIEL	record/super_pac_top5.tsv rank 4 (filed "DANIEL, ZIEGLER Z"; the same person by record/person_alias.tsv)
-t5.4.date	text	May 5, 2026	record/super_pac_top5.tsv rank 4
-t5.4.cmte	text	DREAM NYC	record/super_pac_top5.tsv rank 4 (C00928069)
-t5.4.usd	text	$500,000.00	record/super_pac_top5.tsv rank 4
-t5.5.name	text	KRAVEC, SHAUNA	record/super_pac_top5.tsv rank 5
-t5.5.date	text	June 11, 2026	record/super_pac_top5.tsv rank 5
-t5.5.cmte	text	PUBLIC FIRST	record/super_pac_top5.tsv rank 5 (C00930503)
-t5.5.usd	text	$500,000.00	record/super_pac_top5.tsv rank 5
-t5.sum	text	These five: $3,749,900.00 of the row's $5,500,477.30.	record/super_pac_top5.tsv usd summed; categories super_hybrid usd
-r.candidates.name	text	Candidates not in Congress	record/categories.tsv candidates label; record/CATEGORY_MAP.tsv
-r.candidates.usd	text	$2,368,783.52	record/categories.tsv candidates usd
-r.candidates.meta	text	13.5% · 178 people	record/categories.tsv candidates share_pct, givers
-r.candidates.bar	bar	2368783.52	record/categories.tsv candidates usd; scale 0 to members
-r.party.name	text	Party committees	record/categories.tsv party label; record/CATEGORY_MAP.tsv
-r.party.usd	text	$935,119.11	record/categories.tsv party usd
-r.party.meta	text	5.3% · 25 people	record/categories.tsv party share_pct, givers
-r.party.bar	bar	935119.11	record/categories.tsv party usd; scale 0 to members
-r.joint_other.name	text	Joint fundraising committees not tied to one member	record/categories.tsv joint_other label; record/CATEGORY_MAP.tsv
-r.joint_other.usd	text	$472,417.55	record/categories.tsv joint_other usd
-r.joint_other.meta	text	2.7% · 31 people	record/categories.tsv joint_other share_pct, givers
-r.joint_other.bar	bar	472417.55	record/categories.tsv joint_other usd; scale 0 to members
-r.company_pac.name	text	AnthroPAC	record/categories.tsv company_pac label; record/CATEGORY_MAP.tsv
-r.company_pac.usd	text	$426,860.33	record/categories.tsv company_pac usd
-r.company_pac.meta	text	2.4% · 166 people	record/categories.tsv company_pac share_pct, givers
-r.company_pac.bar	bar	426860.33	record/categories.tsv company_pac usd; scale 0 to members
-r.other_pacs.name	text	Other PACs	record/categories.tsv other_pacs label; record/CATEGORY_MAP.tsv
-r.other_pacs.usd	text	$389,718.70	record/categories.tsv other_pacs usd
-r.other_pacs.meta	text	2.2% · 36 people	record/categories.tsv other_pacs share_pct, givers
-r.other_pacs.bar	bar	389718.70	record/categories.tsv other_pacs usd; scale 0 to members
-r.conduit.name	text	Other conduit lines	record/categories.tsv conduit label
-r.conduit.usd	text	$38,223.84	record/categories.tsv conduit usd (conduit_members + conduit_nominee + conduit_unstated)
-r.conduit.meta	text	0.2% · 33 people	record/categories.tsv conduit share_pct, givers (people recounted from the lines of the three parts)
-r.conduit.note	text	Five gifts sent through a conduit for members' committees, not in the Members row, $19,000.00; eleven gifts earmarked for a party's nominee, held by the conduit, $18,188.04; 51 gifts to the conduit ActBlue itself, $1,035.80.	record/categories.tsv conduit_members, conduit_nominee, conduit_unstated (label, lines, usd)
-foot.1	text	Gifts dated Jan. 1, 2025 or later, in filings received to Dec. 9, 2026.	record/dates.tsv (the ruling, 15. THE FINAL ISSUE, 2026-12-18T05:20:37Z (replaces every figure of sections 6, 10, 12 and 13))
-foot.2	text	Lines that name Anthropic as employer; each gift once; refunded money out.	the study owner's ruling, words (record/dates.tsv scope_sentence)
-foot.3	text	Not in the count: gifts under $200 given straight to a committee; state and local gifts; gifts in reports filed after Dec. 9, 2026.	the study owner's ruling, what the table is short of; record/dates.tsv not_in_after
-foot.4	text	Sources: FEC filings (the FEC's bulk file of Nov. 22, 2026 and electronic filings). Rows, code and sources: the repository linked with this picture. Made by scripts and AI models; not checked by a person.	sources.tsv
+element_id	kind	text	rests_on	picture	round8
+kicker	text	ALL FEDERAL GIFTS ON FILE SINCE JAN. 1, 2025, BY CATEGORY	record/categories.tsv; record/dates.tsv	1	
+title	text	About 340 people who name Anthropic as employer gave $17.6 million in federal political gifts since Jan. 1, 2025. Less than half went to committees linked to members of Congress.	categories total usd 17563030.75, givers 345 (about 340); members 7431430.40 < half	1	
+big.num	text	$17,563,030.75	categories total usd	1	
+big.label	text	from about 340 people	categories total givers 345	1	
+big.sub	text	federal gifts dated Jan. 1, 2025 or later, every category	record/wide_final.tsv: the four parts, period 2025 on, basis on the line, refunded money taken out and a campaign's share of a gift to its joint committee held on a second line taken out, cents of filed amounts in	1	
+rows.head	text	BY CATEGORY, LARGEST FIRST · BARS ON ONE SCALE	record/categories.tsv order	1	
+rows.right	text	DOLLARS · SHARE OF THE WHOLE · PEOPLE	record/categories.tsv usd, share_pct, givers	1	
+rows.note	text	A person can stand in several rows.	record/categories.tsv givers counted per row	1	
+r.members.name	text	Members of Congress	record/categories.tsv members label; record/CATEGORY_MAP.tsv	1	
+r.members.usd	text	$7,431,430.40	record/categories.tsv members usd	1	
+r.members.meta	text	42.3% · 96 people	record/categories.tsv members share_pct, givers	1	
+r.members.bar	bar	7431430.40	record/categories.tsv members usd; scale 0 to members	1	
+r.super_hybrid.name	text	Super PACs and hybrid PACs	record/categories.tsv super_hybrid label; record/CATEGORY_MAP.tsv	1	
+r.super_hybrid.usd	text	$5,500,477.30	record/categories.tsv super_hybrid usd	1	
+r.super_hybrid.meta	text	31.3% · 30 people	record/categories.tsv super_hybrid share_pct, givers	1	
+r.super_hybrid.bar	bar	5500477.30	record/categories.tsv super_hybrid usd; scale 0 to members	1	
+r.super_hybrid.note	text	Committees that may take gifts of any size	record/CATEGORY_MAP.tsv super_hybrid what_it_holds	1	
+t5.head	text	THE FIVE LARGEST SINGLE GIFTS IN THIS ROW	record/super_pac_top5.tsv; record/super_pac_row_lines.tsv		
+t5.1.name	text	AMODEI, DARIO	record/super_pac_top5.tsv rank 1	2	
+t5.1.date	text	May 4, 2026	record/super_pac_top5.tsv rank 1	2	
+t5.1.cmte	text	PUBLIC FIRST	record/super_pac_top5.tsv rank 1 (C00930503)	2	
+t5.1.usd	text	$1,000,000.00	record/super_pac_top5.tsv rank 1	2	
+t5.2.name	text	LOFGREN, PETER	record/super_pac_top5.tsv rank 2	2	
+t5.2.date	text	June 8, 2026	record/super_pac_top5.tsv rank 2	2	
+t5.2.cmte	text	PUBLIC FIRST	record/super_pac_top5.tsv rank 2 (C00930503)	2	
+t5.2.usd	text	$999,900.00	record/super_pac_top5.tsv rank 2	2	
+t5.3.name	text	BELL, MATT	record/super_pac_top5.tsv rank 3	2	
+t5.3.date	text	Sept. 30, 2026	record/super_pac_top5.tsv rank 3	2	
+t5.3.cmte	text	PROJECT 218	record/super_pac_top5.tsv rank 3 (C00871368)	2	
+t5.3.usd	text	$750,000.00	record/super_pac_top5.tsv rank 3	2	
+t5.4.name	text	ZIEGLER, DANIEL	record/super_pac_top5.tsv rank 4 (filed "DANIEL, ZIEGLER Z"; the same person by record/person_alias.tsv)	2	
+t5.4.date	text	May 5, 2026	record/super_pac_top5.tsv rank 4	2	
+t5.4.cmte	text	DREAM NYC	record/super_pac_top5.tsv rank 4 (C00928069)	2	
+t5.4.usd	text	$500,000.00	record/super_pac_top5.tsv rank 4	2	
+t5.5.name	text	KRAVEC, SHAUNA	record/super_pac_top5.tsv rank 5	2	
+t5.5.date	text	June 11, 2026	record/super_pac_top5.tsv rank 5	2	
+t5.5.cmte	text	PUBLIC FIRST	record/super_pac_top5.tsv rank 5 (C00930503)	2	
+t5.5.usd	text	$500,000.00	record/super_pac_top5.tsv rank 5	2	
+t5.sum	text	These five: $3,749,900.00 of the row's $5,500,477.30.	record/super_pac_top5.tsv usd summed; categories super_hybrid usd	2	
+r.candidates.name	text	Candidates not in Congress	record/categories.tsv candidates label; record/CATEGORY_MAP.tsv	1	
+r.candidates.usd	text	$2,368,783.52	record/categories.tsv candidates usd	1	
+r.candidates.meta	text	13.5% · 178 people	record/categories.tsv candidates share_pct, givers	1	
+r.candidates.bar	bar	2368783.52	record/categories.tsv candidates usd; scale 0 to members	1	
+r.party.name	text	Party committees	record/categories.tsv party label; record/CATEGORY_MAP.tsv	1	
+r.party.usd	text	$935,119.11	record/categories.tsv party usd	1	
+r.party.meta	text	5.3% · 25 people	record/categories.tsv party share_pct, givers	1	
+r.party.bar	bar	935119.11	record/categories.tsv party usd; scale 0 to members	1	
+r.joint_other.name	text	Joint fundraising committees not tied to one member	record/categories.tsv joint_other label; record/CATEGORY_MAP.tsv	1	
+r.joint_other.usd	text	$472,417.55	record/categories.tsv joint_other usd	1	
+r.joint_other.meta	text	2.7% · 31 people	record/categories.tsv joint_other share_pct, givers	1	
+r.joint_other.bar	bar	472417.55	record/categories.tsv joint_other usd; scale 0 to members	1	
+r.company_pac.name	text	AnthroPAC	record/categories.tsv company_pac label; record/CATEGORY_MAP.tsv	1	
+r.company_pac.usd	text	$426,860.33	record/categories.tsv company_pac usd	1	
+r.company_pac.meta	text	2.4% · 166 people	record/categories.tsv company_pac share_pct, givers	1	
+r.company_pac.bar	bar	426860.33	record/categories.tsv company_pac usd; scale 0 to members	1	
+r.other_pacs.name	text	Other PACs	record/categories.tsv other_pacs label; record/CATEGORY_MAP.tsv	1	
+r.other_pacs.usd	text	$389,718.70	record/categories.tsv other_pacs usd	1	
+r.other_pacs.meta	text	2.2% · 36 people	record/categories.tsv other_pacs share_pct, givers	1	
+r.other_pacs.bar	bar	389718.70	record/categories.tsv other_pacs usd; scale 0 to members	1	
+r.conduit.name	text	Other conduit lines	record/categories.tsv conduit label	1	
+r.conduit.usd	text	$38,223.84	record/categories.tsv conduit usd (conduit_members + conduit_nominee + conduit_unstated)	1	
+r.conduit.meta	text	0.2% · 33 people	record/categories.tsv conduit share_pct, givers (people recounted from the lines of the three parts)	1	
+r.conduit.note	text	Five gifts sent through a conduit for members' committees, not in the Members row, $19,000.00; eleven gifts earmarked for a party's nominee, held by the conduit, $18,188.04; 51 gifts to the conduit ActBlue itself, $1,035.80.	record/categories.tsv conduit_members, conduit_nominee, conduit_unstated (label, lines, usd)	2	
+foot.1	text	Gifts dated Jan. 1, 2025 or later, in filings received to Dec. 9, 2026.	record/dates.tsv (the ruling, 15. THE FINAL ISSUE, 2026-12-18T05:20:37Z (replaces every figure of sections 6, 10, 12 and 13))	1	
+foot.2	text	Lines that name Anthropic as employer; each gift once; refunded money out.	the study owner's ruling, words (record/dates.tsv scope_sentence)	1	
+foot.3	text	Not in the count: gifts under $200 given straight to a committee; state and local gifts; gifts in reports filed after Dec. 9, 2026.	the study owner's ruling, what the table is short of; record/dates.tsv not_in_after	1	
+foot.4	text	Sources: FEC filings (the FEC's bulk file of Nov. 22, 2026 and electronic filings). Rows, code and sources: the repository linked with this picture. Made by scripts and AI models; not checked by a person.	sources.tsv	1	
+kicker.n	text	1 / 2	the place of this picture in the set of two	1	addition
+c2.kicker	text	ALL FEDERAL GIFTS ON FILE SINCE JAN. 1, 2025, BY CATEGORY	record/categories.tsv; record/dates.tsv	2	copy of kicker
+c2.kicker.n	text	2 / 2	the place of this picture in the set of two	2	addition
+c2.title	text	Super PACs and hybrid PACs: the five largest single gifts from people who name Anthropic as employer	round 7's r.super_hybrid.name and t5.head (record/categories.tsv super_hybrid label; record/super_pac_top5.tsv)	2	addition
+c2.big.num	text	$5,500,477.30	record/categories.tsv super_hybrid usd	2	copy of r.super_hybrid.usd
+c2.big.label	text	31.3% of all federal giving on file ($17,563,030.75) · 30 people	record/categories.tsv super_hybrid share_pct, givers; total usd (the whole: the big number of card 1)	2	addition9: r.super_hybrid.meta with its whole
+t5.1.bar	bar	1000000.00	record/super_pac_top5.tsv rank 1 usd; scale 0 to rank 1	2	addition: the bar of t5.1.usd
+t5.2.bar	bar	999900.00	record/super_pac_top5.tsv rank 2 usd; scale 0 to rank 1	2	addition: the bar of t5.2.usd
+t5.3.bar	bar	750000.00	record/super_pac_top5.tsv rank 3 usd; scale 0 to rank 1	2	addition: the bar of t5.3.usd
+t5.4.bar	bar	500000.00	record/super_pac_top5.tsv rank 4 usd; scale 0 to rank 1	2	addition: the bar of t5.4.usd
+t5.5.bar	bar	500000.00	record/super_pac_top5.tsv rank 5 usd; scale 0 to rank 1	2	addition: the bar of t5.5.usd
+c2.conduit.head	text	Other conduit lines, $38,223.84 (the last row of card 1)	record/categories.tsv conduit label, usd (r.conduit.name, r.conduit.usd)	2	addition9: r.conduit.name with r.conduit.usd and its place
+c2.foot.1	text	Gifts dated Jan. 1, 2025 or later, in filings received to Dec. 9, 2026.	record/dates.tsv (the ruling, 15. THE FINAL ISSUE, 2026-12-18T05:20:37Z (replaces every figure of sections 6, 10, 12 and 13))	2	copy of foot.1
+c2.foot.2	text	Lines that name Anthropic as employer; each gift once; refunded money out.	the study owner's ruling, words (record/dates.tsv scope_sentence)	2	copy of foot.2
+c2.foot.3	text	Not in the count: gifts under $200 given straight to a committee; state and local gifts; gifts in reports filed after Dec. 9, 2026.	the study owner's ruling, what the table is short of; record/dates.tsv not_in_after	2	copy of foot.3
+c2.foot.4	text	Sources: FEC filings (the FEC's bulk file of Nov. 22, 2026 and electronic filings). Rows, code and sources: the repository linked with this picture. Made by scripts and AI models; not checked by a person.	sources.tsv	2	copy of foot.4

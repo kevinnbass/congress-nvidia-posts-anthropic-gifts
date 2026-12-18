@@ -3,20 +3,22 @@ then on a planted fault that it must refuse.
   recount   record/categories.tsv against record/wide_final.tsv, record/wide_final.out and a recount of the lines in record/ (build/recount.py)
   top5      the five largest lines of the super PAC row recomputed from the line tables in record/
   elements  elements.tsv equal to the texts composed afresh from record/ by build/build.py
-  drawn     every text drawn (layout.tsv) equal to its element; every element of kind text drawn
-  bars      every bar's length in proportion to its dollars on one scale (to 1 px)
+  drawn     every text drawn (layout.tsv) equal to its element, on the element's picture; every element of kind text with a picture drawn,
+            and the one without (t5.head, whose words are card 2's headline) drawn nowhere
+  bars      every bar's length in proportion to its dollars on one scale per picture (to 1 px): card 1 to the largest row, card 2 to the largest gift
   slots     every bar in its row's own slot, the height of every other bar (no tick under a label)
   nobar     the thin row is drawn without a bar (its dollars and share carry its size); every other row has its bar
   pairs     LIMITS.md item 2 states the names as filed, the number of pairs of names that may be one person (build/recount.py name_pairs) and each row in which a pair stands twice
-  boxes     no text spills out of a tinted band
+  accent    the accent bar beside each big number reaches from the top of its texts to their foot (nothing stands past it)
   dated     the date line and what is not in the count not smaller than the posted TL1 card's foot type (64 px at 3000 wide)
-  sum       the dollars drawn in the rows add up to the big number, to the cent
+  sum       the dollars drawn in the rows add up to the big number, to the cent; card 2's big number is the dollars of the super PAC row
   small     smallest text at least 9 px when the picture is shown 390 px wide
-  layout    no text past the margins; no two texts overlapping; no text over a bar
+  layout    no text past the margins; no two texts of one picture overlapping; no text over a bar of its picture
   words     banned words absent from elements, figure.html and the texts
   claim     every run of digits in claim.txt found in the card element claim_numbers.tsv names
   walkthrough  every run of digits in walkthrough.txt found in the card element walkthrough_numbers.tsv names; its form
   manifest  MANIFEST.tsv verifies (when present)
+Two pictures: figure.png (card 1) and figure_2.png (card 2); layout.tsv gives the picture of every mark.
 Usage: python3 -I -B build/check.py [--texts D]. Exit 0 when every test passes and every planted fault is refused."""
 import csv, hashlib, importlib.util, re, subprocess, sys, tempfile
 from concurrent.futures import ThreadPoolExecutor
@@ -73,7 +75,7 @@ def t_top5(top, SL, cat):
 
 def t_elements(el):
     want = B.compose(); f = []
-    got = [(r['element_id'], r['kind'], r['text'], r['rests_on']) for r in el]
+    got = [(r['element_id'], r['kind'], r['text'], r['rests_on'], r['picture'], r['round8']) for r in el]
     if len(got) != len(want): f.append(f'{len(got)} elements, composed {len(want)}')
     for a, b in zip(got, want):
         if a != b: f.append(f'{a[0]}: {a[2][:40]!r} against {b[2][:40]!r}')
@@ -81,23 +83,25 @@ def t_elements(el):
 
 
 def t_drawn(el, lay):
-    f = []; drawn = {}
+    f = []; drawn = {}; pics = {}
     for r in lay:
-        if r['kind'] == 'text': drawn.setdefault(r['element_id'], []).append(r['text'])
-    T = {r['element_id']: r['text'] for r in el if r['kind'] == 'text'}
+        if r['kind'] == 'text': drawn.setdefault(r['element_id'], []).append(r['text']); pics.setdefault(r['element_id'], set()).add(r['picture'])
+    T = {r['element_id']: r['text'] for r in el if r['kind'] == 'text'}; P = {r['element_id']: r['picture'] for r in el}
     for k, v in drawn.items():
         if k not in T or ' '.join(v) != T[k]: f.append(f'{k}: drawn {" ".join(v)[:50]!r}')
+        elif pics[k] != {P[k]}: f.append(f'{k}: drawn on picture {sorted(pics[k])}, its element is on {P[k]!r}')
     for k in T:
-        if k not in drawn: f.append(f'{k}: not drawn')
+        if P[k] and k not in drawn: f.append(f'{k}: not drawn')
+    if sorted(k for k in T if not P[k]) != ['t5.head']: f.append('the elements without a picture are not exactly t5.head')
     return len(T), f
 
 
 def t_bars(el, lay):
-    Bv = {r['element_id']: D(r['text']) for r in el if r['kind'] == 'bar'}
-    top = max(Bv.values()); f = []
+    Bv = {r['element_id']: D(r['text']) for r in el if r['kind'] == 'bar'}; P = {r['element_id']: r['picture'] for r in el}
+    top = {p: max(v for k, v in Bv.items() if P[k] == p) for p in set(P[k] for k in Bv)}; f = []
     for r in lay:
         if r['kind'] == 'bar':
-            want = float(Bv[r['element_id']] / top) * B.LMAX
+            want = float(Bv[r['element_id']] / top[r['picture']]) * (B.LMAX if r['picture'] == '1' else B.LMAX2)
             if abs(int(r['w']) - want) > 1.01: f.append(f'{r["element_id"]}: {r["w"]} px, want {want:.1f}')
     return len(Bv), f
 
@@ -141,21 +145,25 @@ def t_pairs(L, cat):
 
 
 def t_boxes(lay):
-    """A text that starts inside a tinted band ends inside it (nothing spills out of the pink)."""
-    f = []; tints = [r for r in lay if r['kind'] == 'tint']
-    for t in (r for r in lay if r['kind'] == 'text'):
-        x, y, w, h = (int(t[k]) for k in ('x', 'y', 'w', 'h'))
-        for b in tints:
-            bx, by, bw, bh = (int(b[k]) for k in ('x', 'y', 'w', 'h'))
-            if bx <= x < bx + bw and by <= y < by + bh and (y + h - int(int(t['size']) * 0.12) > by + bh or x + w > bx + bw): f.append(f'{t["element_id"]} spills out of {b["element_id"]}')
-    return len(tints), f
+    """The accent bar beside each big number reaches from the top of the number's block to its foot: every text of the block
+    (big.num, big.label, big.sub; on card 2 c2.big.num, c2.big.label) stands within the bar's height (glyph box, 12 percent of the type
+    size of leading allowed at each end)."""
+    f = []; acc = [r for r in lay if r['kind'] == 'accent']
+    if sorted(r['picture'] for r in acc) != ['1', '2']: f.append('not one accent bar on each card')
+    for b in acc:
+        pre = '' if b['picture'] == '1' else 'c2.'; by, bh = int(b['y']), int(b['h'])
+        for t in (r for r in lay if r['kind'] == 'text' and r['picture'] == b['picture'] and r['element_id'] in (pre + 'big.num', pre + 'big.label', pre + 'big.sub')):
+            y, h, s_ = int(t['y']), int(t['h']), int(t['size'])
+            if y + int(s_ * 0.12) < by or y + h - int(s_ * 0.12) > by + bh: f.append(f'{t["element_id"]} stands past {b["element_id"]}')
+    return len(acc), f
 
 
 def t_dated(lay):
     """The date line and what is not in the count: not smaller than the posted TL1 card's foot type."""
-    f = [f'{r["element_id"]}: {r["size"]} px, TL1 foot {B.TL1_FOOT} px' for r in lay if r['kind'] == 'text' and r['element_id'] in ('foot.1', 'foot.3') and int(r['size']) < B.TL1_FOOT]
-    if not any(r['element_id'] == 'foot.1' for r in lay) or not any(r['element_id'] == 'foot.3' for r in lay): f.append('foot.1 or foot.3 not drawn')
-    return 2, f
+    ids = ('foot.1', 'foot.3', 'c2.foot.1', 'c2.foot.3')
+    f = [f'{r["element_id"]}: {r["size"]} px, TL1 foot {B.TL1_FOOT} px' for r in lay if r['kind'] == 'text' and r['element_id'] in ids and int(r['size']) < B.TL1_FOOT]
+    f += [f'{i} not drawn' for i in ids if not any(r['element_id'] == i for r in lay)]
+    return len(ids), f
 
 
 def money(s): return D(s.replace('$', '').replace(',', ''))
@@ -167,7 +175,9 @@ def t_sum(lay):
         if r['kind'] == 'text': T.setdefault(r['element_id'], []).append(r['text'])
     rows = [k for k in T if re.fullmatch(r'r\.\w+\.usd', k)]
     s = sum((money(' '.join(T[k])) for k in rows), D(0)); big = money(' '.join(T['big.num']))
-    return len(rows), ([] if s == big else [f'rows {s} against the big number {big}'])
+    f = [] if s == big else [f'rows {s} against the big number {big}']
+    if money(' '.join(T['c2.big.num'])) != money(' '.join(T['r.super_hybrid.usd'])): f.append("card 2's big number is not the super PAC row")
+    return len(rows), f
 
 
 def t_small(lay):
@@ -184,7 +194,7 @@ def t_layout(lay):
         if x0 < B.M - 1 or x1 > B.W - B.M + 1 or y0 < 0: f.append(f'{r["element_id"]}: past the margin')
     for i, a in enumerate(T):
         A = box(a)
-        for b in T[i + 1:] + bars:
+        for b in [x for x in T[i + 1:] + bars if x['picture'] == a['picture']]:
             Bx = box(b) if b['kind'] == 'text' else (int(b['x']), int(b['y']), int(b['x']) + int(b['w']), int(b['y']) + int(b['h']))
             if A[0] < Bx[2] and Bx[0] < A[2] and A[1] < Bx[3] and Bx[1] < A[3]: f.append(f'{a["element_id"]} over {b["element_id"]}')
     return len(T), f
@@ -249,7 +259,7 @@ def main():
     RT, RL = RC.table(); SL = RC.super_lines(RL)
     el, lay = tsv(E / 'elements.tsv'), tsv(E / 'layout.tsv')
     S = {r['element_id']: r['text'] for r in el}
-    texts = {'elements': '\n'.join(r['text'] for r in el), 'figure.html': re.sub(r'<style>.*?</style>', '', (E / 'figure.html').read_text(encoding='utf-8'), flags=re.S)}
+    texts = {'elements': '\n'.join(r['text'] for r in el), **{n: re.sub(r'<style>.*?</style>', '', (E / n).read_text(encoding='utf-8'), flags=re.S) for n in ('figure.html', 'figure_2.html')}}
     claim, cn = '', []
     if td:
         for n in ('claim.txt', 'NOTES_DRAFT.txt', 'walkthrough.txt'): texts[n] = (td / n).read_text(encoding='utf-8')
@@ -262,7 +272,7 @@ def main():
         with tempfile.TemporaryDirectory() as d:
             subprocess.run([sys.executable, '-I', '-B', str(HERE / 'build.py'), '--draw', '--outdir', d, '--plant', p], check=True, capture_output=True)
             return tsv(Path(d) / 'layout.tsv')
-    with ThreadPoolExecutor(3) as ex: PL = dict(zip(['bar', 'footsmall', 'margin', 'overlap', 'small', 'spill', 'text', 'thinbar', 'tick'], ex.map(drawn, ['bar', 'footsmall', 'margin', 'overlap', 'small', 'spill', 'text', 'thinbar', 'tick'])))   # the planted cards, drawn side by side
+    with ThreadPoolExecutor(3) as ex: PL = dict(zip(['bar', 'bar2', 'footsmall', 'margin', 'overlap', 'small', 'spill', 'text', 'thinbar', 'tick'], ex.map(drawn, ['bar', 'bar2', 'footsmall', 'margin', 'overlap', 'small', 'spill', 'text', 'thinbar', 'tick'])))   # the planted cards, drawn side by side
     def drawplant(p): return PL[p]
     plus1 = B.usd(B.B_plus(S['r.party.usd']))
     lay_sum = [dict(r) for r in lay]; x = next(r for r in lay_sum if r['element_id'] == 'r.party.usd'); x['text'] = plus1
@@ -273,12 +283,13 @@ def main():
         ('top5', lambda: t_top5(top, SL, cat), lambda: t_top5(top_bad, SL, cat), 'the fifth line one dollar short'),
         ('elements', lambda: t_elements(el), lambda: t_elements(el_txt), 'one dollar figure changed in elements.tsv'),
         ('drawn', lambda: t_drawn(el, lay), lambda: t_drawn(el, drawplant('text')), 'one drawn dollar figure changed'),
-        ('bars', lambda: t_bars(el, lay), lambda: t_bars(el, drawplant('bar')), 'one bar drawn 5% long'),
+        ('bars', lambda: t_bars(el, lay), lambda: t_bars(el, drawplant('bar')), 'one bar of card 1 drawn 5% long'),
+        ('bars2', lambda: t_bars(el, lay), lambda: t_bars(el, drawplant('bar2')), 'one bar of card 2 drawn 5% long'),
         ('slots', lambda: t_slots(lay), lambda: t_slots(drawplant('tick')), "the thin row's bar drawn as a tick under its label"),
         ('nobar', lambda: t_nobar(el, lay), lambda: t_nobar(el, drawplant('thinbar')), "the thin row drawn with a bar, as round 3 drew it"),
         ('pairs', lambda: t_pairs(RL, cat), lambda: t_pairs(RL + [('late', RC.name_pairs(RL)[0][0][0][1][0], RC.name_pairs(RL)[0][0][1][0], D('100'), False, ('', '', '', '', '', '', '', 'planted'))], cat),
          'one line of a pair given to the other name of the pair, in that name\'s row'),
-        ('boxes', lambda: t_boxes(lay), lambda: t_boxes(drawplant('spill')), "the big number's band too short for its text"),
+        ('accent', lambda: t_boxes(lay), lambda: t_boxes(drawplant('spill')), "the accent bar beside the big number too short for its texts"),
         ('dated', lambda: t_dated(lay), lambda: t_dated(drawplant('footsmall')), "the date line drawn smaller than TL1's foot"),
         ('sum', lambda: t_sum(lay), lambda: t_sum(lay_sum), 'one row one dollar more'),
         ('small', lambda: t_small(lay), lambda: t_small(drawplant('small')), 'one text at 60 px'),

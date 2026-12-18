@@ -1,89 +1,117 @@
-kind	element_id	x	y	w	h	size	weight	color	text	line
-text	kicker	80	70	2181	85	70	700	#c8102e	ALL FEDERAL GIFTS ON FILE SINCE JAN. 1, 2025, BY CATEGORY	0
-text	title	80	179	2601	105	92	800	#1c1d1b	About 340 people who name Anthropic as employer gave	0
-text	title	80	284	2708	105	92	800	#1c1d1b	$17.6 million in federal political gifts since Jan. 1, 2025. Less	1
-text	title	80	389	2788	105	92	800	#1c1d1b	than half went to committees linked to members of Congress.	2
-tint	big.box	80	534	2840	494	0	0	#f6dede		0
-text	big.num	130	656	1697	268	220	800	#c8102e	$17,563,030.75	0
-text	big.label	1897	604	938	102	84	700	#1c1d1b	from about 340 people	0
-text	big.sub	1897	714	618	88	72	400	#1c1d1b	federal gifts dated	0
-text	big.sub	1897	802	688	88	72	400	#1c1d1b	Jan. 1, 2025 or later,	1
-text	big.sub	1897	890	514	88	72	400	#1c1d1b	every category	2
-rule	rule.top	80	1088	2840	8	0	0	#1c1d1b		0
-text	rows.head	80	1122	1858	85	70	700	#4f524a	BY CATEGORY, LARGEST FIRST · BARS ON ONE SCALE	0
-text	rows.note	80	1212	1178	85	70	400	#4f524a	A person can stand in several rows.	0
-text	rows.right	1424	1212	1496	85	70	700	#4f524a	DOLLARS · SHARE OF THE WHOLE · PEOPLE	0
-rule	rule.members	80	1306	2840	3	0	0	#cfcabe		0
-text	r.members.name	80	1332	909	102	84	700	#1c1d1b	Members of Congress	0
-text	r.members.usd	2317	1332	603	102	84	700	#1c1d1b	$7,431,430.40	0
-bar	r.members.bar	80	1449	1840	72	0	0	#c8102e		0
-text	r.members.meta	2257	1447	663	93	76	400	#1c1d1b	42.3% · 96 people	0
-rule	rule.super_hybrid	80	1555	2840	3	0	0	#cfcabe		0
-text	r.super_hybrid.name	80	1581	1175	102	84	700	#1c1d1b	Super PACs and hybrid PACs	0
-text	r.super_hybrid.usd	2313	1581	607	102	84	700	#1c1d1b	$5,500,477.30	0
-bar	r.super_hybrid.bar	80	1697	1362	72	0	0	#1c1d1b		0
-text	r.super_hybrid.meta	2274	1695	646	93	76	400	#1c1d1b	31.3% · 30 people	0
-text	r.super_hybrid.note	80	1799	1402	85	70	400	#4f524a	Committees that may take gifts of any size	0
-tint	t5.box	80	1904	2840	717	0	0	#f6dede		0
-text	t5.head	120	1934	1605	85	70	700	#4f524a	THE FIVE LARGEST SINGLE GIFTS IN THIS ROW	0
-text	t5.1.name	120	2034	541	85	70	700	#1c1d1b	AMODEI, DARIO	0
-text	t5.1.date	980	2034	416	85	70	400	#1c1d1b	May 4, 2026	0
-text	t5.1.cmte	1560	2034	467	85	70	400	#1c1d1b	PUBLIC FIRST	0
-text	t5.1.usd	2366	2034	514	85	70	700	#1c1d1b	$1,000,000.00	0
-text	t5.2.name	120	2134	588	85	70	700	#1c1d1b	LOFGREN, PETER	0
-text	t5.2.date	980	2134	438	85	70	400	#1c1d1b	June 8, 2026	0
-text	t5.2.cmte	1560	2134	467	85	70	400	#1c1d1b	PUBLIC FIRST	0
-text	t5.2.usd	2424	2134	456	85	70	700	#1c1d1b	$999,900.00	0
-text	t5.3.name	120	2233	410	85	70	700	#1c1d1b	BELL, MATT	0
-text	t5.3.date	980	2233	490	85	70	400	#1c1d1b	Sept. 30, 2026	0
-text	t5.3.cmte	1560	2233	456	85	70	400	#1c1d1b	PROJECT 218	0
-text	t5.3.usd	2429	2233	451	85	70	700	#1c1d1b	$750,000.00	0
-text	t5.4.name	120	2333	582	85	70	700	#1c1d1b	ZIEGLER, DANIEL	0
-text	t5.4.date	980	2333	413	85	70	400	#1c1d1b	May 5, 2026	0
-text	t5.4.cmte	1560	2333	418	85	70	400	#1c1d1b	DREAM NYC	0
-text	t5.4.usd	2422	2333	458	85	70	700	#1c1d1b	$500,000.00	0
-text	t5.5.name	120	2432	633	85	70	700	#1c1d1b	KRAVEC, SHAUNA	0
-text	t5.5.date	980	2432	453	85	70	400	#1c1d1b	June 11, 2026	0
-text	t5.5.cmte	1560	2432	467	85	70	400	#1c1d1b	PUBLIC FIRST	0
-text	t5.5.usd	2422	2432	458	85	70	700	#1c1d1b	$500,000.00	0
-text	t5.sum	120	2541	1880	85	70	700	#c8102e	These five: $3,749,900.00 of the row's $5,500,477.30.	0
-rule	rule.candidates	80	2665	2840	3	0	0	#cfcabe		0
-text	r.candidates.name	80	2691	1132	102	84	700	#1c1d1b	Candidates not in Congress	0
-text	r.candidates.usd	2311	2691	609	102	84	700	#1c1d1b	$2,368,783.52	0
-bar	r.candidates.bar	80	2808	587	72	0	0	#1c1d1b		0
-text	r.candidates.meta	2252	2806	668	93	76	400	#1c1d1b	13.5% · 178 people	0
-rule	rule.party	80	2914	2840	3	0	0	#cfcabe		0
-text	r.party.name	80	2940	725	102	84	700	#1c1d1b	Party committees	0
-text	r.party.usd	2468	2940	452	102	84	700	#1c1d1b	$935,119.11	0
-bar	r.party.bar	80	3056	232	72	0	0	#1c1d1b		0
-text	r.party.meta	2312	3054	608	93	76	400	#1c1d1b	5.3% · 25 people	0
-rule	rule.joint_other	80	3162	2840	3	0	0	#cfcabe		0
-text	r.joint_other.name	80	3188	2167	102	84	700	#1c1d1b	Joint fundraising committees not tied to one member	0
-text	r.joint_other.usd	2418	3188	502	102	84	700	#1c1d1b	$472,417.55	0
-bar	r.joint_other.bar	80	3305	117	72	0	0	#1c1d1b		0
-text	r.joint_other.meta	2326	3303	594	93	76	400	#1c1d1b	2.7% · 31 people	0
-rule	rule.company_pac	80	3411	2840	3	0	0	#cfcabe		0
-text	r.company_pac.name	80	3437	451	102	84	700	#1c1d1b	AnthroPAC	0
-text	r.company_pac.usd	2380	3437	540	102	84	700	#1c1d1b	$426,860.33	0
-bar	r.company_pac.bar	80	3553	106	72	0	0	#1c1d1b		0
-text	r.company_pac.meta	2271	3551	649	93	76	400	#1c1d1b	2.4% · 166 people	0
-rule	rule.other_pacs	80	3659	2840	3	0	0	#cfcabe		0
-text	r.other_pacs.name	80	3685	468	102	84	700	#1c1d1b	Other PACs	0
-text	r.other_pacs.usd	2410	3685	510	102	84	700	#1c1d1b	$389,718.70	0
-bar	r.other_pacs.bar	80	3802	96	72	0	0	#1c1d1b		0
-text	r.other_pacs.meta	2305	3800	615	93	76	400	#1c1d1b	2.2% · 36 people	0
-rule	rule.conduit	80	3908	2840	3	0	0	#cfcabe		0
-text	r.conduit.name	80	3934	779	102	84	700	#1c1d1b	Other conduit lines	0
-text	r.conduit.usd	2434	3934	486	102	84	700	#1c1d1b	$38,223.84	0
-text	r.conduit.meta	2306	4048	614	93	76	400	#1c1d1b	0.2% · 33 people	0
-text	r.conduit.note	80	4152	2771	85	70	400	#4f524a	Five gifts sent through a conduit for members' committees, not in the Members row,	0
-text	r.conduit.note	80	4238	2589	85	70	400	#4f524a	$19,000.00; eleven gifts earmarked for a party's nominee, held by the conduit,	1
-text	r.conduit.note	80	4323	1934	85	70	400	#4f524a	$18,188.04; 51 gifts to the conduit ActBlue itself, $1,035.80.	2
-rule	rule.foot	80	4438	2840	8	0	0	#1c1d1b		0
-text	foot.1	80	4478	2446	93	76	700	#1c1d1b	Gifts dated Jan. 1, 2025 or later, in filings received to Dec. 9, 2026.	0
-text	foot.2	80	4585	2612	85	70	700	#1c1d1b	Lines that name Anthropic as employer; each gift once; refunded money out.	0
-text	foot.3	80	4685	2738	93	76	700	#1c1d1b	Not in the count: gifts under $200 given straight to a committee; state and	0
-text	foot.3	80	4777	1833	93	76	700	#1c1d1b	local gifts; gifts in reports filed after Dec. 9, 2026.	1
-text	foot.4	80	4884	2634	85	70	400	#4f524a	Sources: FEC filings (the FEC's bulk file of Nov. 22, 2026 and electronic filings).	0
-text	foot.4	80	4969	2785	85	70	400	#4f524a	Rows, code and sources: the repository linked with this picture. Made by scripts and	1
-text	foot.4	80	5055	1207	85	70	400	#4f524a	AI models; not checked by a person.	2
+kind	element_id	x	y	w	h	size	weight	color	text	line	font	picture
+text	kicker	135	88	2398	84	70	600	#77736a	ALL FEDERAL GIFTS ON FILE SINCE JAN. 1, 2025, BY CATEGORY	0	inter:kicker:4	1
+text	kicker.n	2714	88	151	84	70	600	#77736a	1 / 2	0	inter:kicker:4	1
+rule	rule.kicker	135	202	2730	4	0	0	#e1dcd0		0		1
+text	title	135	268	2502	99	92	650	#141413	About 340 people who name Anthropic as employer gave	0	newsreader:title:0	1
+text	title	135	367	2669	99	92	650	#141413	$17.6 million in federal political gifts since Jan. 1, 2025. Less	1	newsreader:title:0	1
+text	title	135	467	2692	99	92	650	#141413	than half went to committees linked to members of Congress.	2	newsreader:title:0	1
+text	big.num	199	704	1593	200	200	650	#141413	$17,563,030.75	0	newsreader:big:0	1
+text	big.label	1872	632	885	96	80	600	#141413	from about 340 people	0	inter:label:0	1
+text	big.sub	1872	736	601	84	70	400	#4a4843	federal gifts dated	0	inter:body:0	1
+text	big.sub	1872	820	669	84	70	400	#4a4843	Jan. 1, 2025 or later,	1	inter:body:0	1
+text	big.sub	1872	904	499	84	70	400	#4a4843	every category	2	inter:body:0	1
+accent	big.accent	135	632	12	356	0	0	#c96442		0		1
+rule	rule.top	135	1044	2730	4	0	0	#e1dcd0		0		1
+text	rows.head	135	1082	1852	84	70	600	#77736a	BY CATEGORY, LARGEST FIRST · BARS ON ONE SCALE	0	inter:body_bold:0	1
+text	rows.note	135	1166	1178	84	70	400	#4a4843	A person can stand in several rows.	0	inter:body:0	1
+text	rows.right	1371	1166	1494	84	70	600	#77736a	DOLLARS · SHARE OF THE WHOLE · PEOPLE	0	inter:body_bold:0	1
+text	r.members.name	135	1278	858	92	80	600	#141413	Members of Congress	0	inter:row_name:0	1
+text	r.members.usd	2283	1278	582	92	80	700	#141413	$7,431,430.40	0	inter:row_usd:0	1
+bar	r.members.bar	135	1390	1840	44	0	0	#c96442		0		1
+text	r.members.meta	2255	1372	610	84	70	400	#4a4843	42.3% · 96 people	0	inter:body:0	1
+rule	rule.super_hybrid	135	1464	2730	3	0	0	#e1dcd0		0		1
+text	r.super_hybrid.name	135	1480	1110	92	80	600	#141413	Super PACs and hybrid PACs	0	inter:row_name:0	1
+text	r.super_hybrid.usd	2283	1480	582	92	80	700	#141413	$5,500,477.30	0	inter:row_usd:0	1
+bar	r.super_hybrid.bar	135	1592	1362	44	0	0	#141413		0		1
+text	r.super_hybrid.meta	2270	1574	595	84	70	400	#4a4843	31.3% · 30 people	0	inter:body:0	1
+text	r.super_hybrid.note	135	1660	1402	84	70	400	#4a4843	Committees that may take gifts of any size	0	inter:body:0	1
+rule	rule.candidates	135	1756	2730	3	0	0	#e1dcd0		0		1
+text	r.candidates.name	135	1772	1067	92	80	600	#141413	Candidates not in Congress	0	inter:row_name:0	1
+text	r.candidates.usd	2283	1772	582	92	80	700	#141413	$2,368,783.52	0	inter:row_usd:0	1
+bar	r.candidates.bar	135	1884	587	44	0	0	#141413		0		1
+text	r.candidates.meta	2250	1866	615	84	70	400	#4a4843	13.5% · 178 people	0	inter:body:0	1
+rule	rule.party	135	1958	2730	3	0	0	#e1dcd0		0		1
+text	r.party.name	135	1974	681	92	80	600	#141413	Party committees	0	inter:row_name:0	1
+text	r.party.usd	2356	1974	509	92	80	700	#141413	$935,119.11	0	inter:row_usd:0	1
+bar	r.party.bar	135	2086	232	44	0	0	#141413		0		1
+text	r.party.meta	2305	2068	560	84	70	400	#4a4843	5.3% · 25 people	0	inter:body:0	1
+rule	rule.joint_other	135	2160	2730	3	0	0	#e1dcd0		0		1
+text	r.joint_other.name	135	2176	2043	92	80	600	#141413	Joint fundraising committees not tied to one member	0	inter:row_name:0	1
+text	r.joint_other.usd	2356	2176	509	92	80	700	#141413	$472,417.55	0	inter:row_usd:0	1
+bar	r.joint_other.bar	135	2288	117	44	0	0	#141413		0		1
+text	r.joint_other.meta	2318	2270	547	84	70	400	#4a4843	2.7% · 31 people	0	inter:body:0	1
+rule	rule.company_pac	135	2362	2730	3	0	0	#e1dcd0		0		1
+text	r.company_pac.name	135	2378	422	92	80	600	#141413	AnthroPAC	0	inter:row_name:0	1
+text	r.company_pac.usd	2356	2378	509	92	80	700	#141413	$426,860.33	0	inter:row_usd:0	1
+bar	r.company_pac.bar	135	2490	106	44	0	0	#141413		0		1
+text	r.company_pac.meta	2267	2472	598	84	70	400	#4a4843	2.4% · 166 people	0	inter:body:0	1
+rule	rule.other_pacs	135	2564	2730	3	0	0	#e1dcd0		0		1
+text	r.other_pacs.name	135	2580	441	92	80	600	#141413	Other PACs	0	inter:row_name:0	1
+text	r.other_pacs.usd	2356	2580	509	92	80	700	#141413	$389,718.70	0	inter:row_usd:0	1
+bar	r.other_pacs.bar	135	2692	96	44	0	0	#141413		0		1
+text	r.other_pacs.meta	2299	2674	566	84	70	400	#4a4843	2.2% · 36 people	0	inter:body:0	1
+rule	rule.conduit	135	2766	2730	3	0	0	#e1dcd0		0		1
+text	r.conduit.name	135	2782	733	92	80	600	#141413	Other conduit lines	0	inter:row_name:0	1
+text	r.conduit.usd	2408	2782	457	92	80	700	#141413	$38,223.84	0	inter:row_usd:0	1
+text	r.conduit.meta	2299	2876	566	84	70	400	#4a4843	0.2% · 33 people	0	inter:body:0	1
+rule	rule.foot	135	2980	2730	4	0	0	#e1dcd0		0		1
+text	foot.1	135	3028	2234	84	70	600	#141413	Gifts dated Jan. 1, 2025 or later, in filings received to Dec. 9, 2026.	0	inter:body_bold:0	1
+text	foot.2	135	3120	2586	84	70	600	#141413	Lines that name Anthropic as employer; each gift once; refunded money out.	0	inter:body_bold:0	1
+text	foot.3	135	3212	2675	84	70	600	#141413	Not in the count: gifts under $200 given straight to a committee; state and local	0	inter:body_bold:0	1
+text	foot.3	135	3296	1492	84	70	600	#141413	gifts; gifts in reports filed after Dec. 9, 2026.	1	inter:body_bold:0	1
+text	foot.4	135	3394	2634	84	70	400	#77736a	Sources: FEC filings (the FEC's bulk file of Nov. 22, 2026 and electronic filings).	0	inter:body:0	1
+text	foot.4	135	3478	2642	84	70	400	#77736a	Rows, code and sources: the repository linked with this picture. Made by scripts	1	inter:body:0	1
+text	foot.4	135	3562	1350	84	70	400	#77736a	and AI models; not checked by a person.	2	inter:body:0	1
+text	c2.kicker	135	88	2398	84	70	600	#77736a	ALL FEDERAL GIFTS ON FILE SINCE JAN. 1, 2025, BY CATEGORY	0	inter:kicker:4	2
+text	c2.kicker.n	2700	88	165	84	70	600	#77736a	2 / 2	0	inter:kicker:4	2
+rule	c2.rule.kicker	135	202	2730	4	0	0	#e1dcd0		0		2
+text	c2.title	135	268	2699	99	92	650	#141413	Super PACs and hybrid PACs: the five largest single gifts from	0	newsreader:title:0	2
+text	c2.title	135	367	1788	99	92	650	#141413	people who name Anthropic as employer	1	newsreader:title:0	2
+text	c2.big.num	199	529	1462	200	200	650	#141413	$5,500,477.30	0	newsreader:big:0	2
+text	c2.big.label	1741	547	1099	84	70	600	#141413	31.3% of all federal giving on file	0	inter:body_bold:0	2
+text	c2.big.label	1741	631	967	84	70	600	#141413	($17,563,030.75) · 30 people	1	inter:body_bold:0	2
+accent	c2.big.accent	135	533	12	204	0	0	#c96442		0		2
+rule	c2.rule.top	135	793	2730	4	0	0	#e1dcd0		0		2
+text	t5.1.name	135	845	538	84	70	600	#141413	AMODEI, DARIO	0	inter:body_bold:0	2
+text	t5.1.date	895	845	416	84	70	400	#4a4843	May 4, 2026	0	inter:body:0	2
+text	t5.1.cmte	1475	845	467	84	70	400	#4a4843	PUBLIC FIRST	0	inter:body:0	2
+text	t5.1.usd	2356	845	509	84	70	700	#141413	$1,000,000.00	0	inter:gift_usd:0	2
+bar	t5.1.bar	135	947	1840	44	0	0	#141413		0		2
+rule	c2.rule.2	135	1021	2730	3	0	0	#e1dcd0		0		2
+text	t5.2.name	135	1051	587	84	70	600	#141413	LOFGREN, PETER	0	inter:body_bold:0	2
+text	t5.2.date	895	1051	438	84	70	400	#4a4843	June 8, 2026	0	inter:body:0	2
+text	t5.2.cmte	1475	1051	467	84	70	400	#4a4843	PUBLIC FIRST	0	inter:body:0	2
+text	t5.2.usd	2420	1051	445	84	70	700	#141413	$999,900.00	0	inter:gift_usd:0	2
+bar	t5.2.bar	135	1153	1840	44	0	0	#141413		0		2
+rule	c2.rule.3	135	1227	2730	3	0	0	#e1dcd0		0		2
+text	t5.3.name	135	1257	408	84	70	600	#141413	BELL, MATT	0	inter:body_bold:0	2
+text	t5.3.date	895	1257	490	84	70	400	#4a4843	Sept. 30, 2026	0	inter:body:0	2
+text	t5.3.cmte	1475	1257	456	84	70	400	#4a4843	PROJECT 218	0	inter:body:0	2
+text	t5.3.usd	2420	1257	445	84	70	700	#141413	$750,000.00	0	inter:gift_usd:0	2
+bar	t5.3.bar	135	1359	1380	44	0	0	#141413		0		2
+rule	c2.rule.4	135	1433	2730	3	0	0	#e1dcd0		0		2
+text	t5.4.name	135	1463	579	84	70	600	#141413	ZIEGLER, DANIEL	0	inter:body_bold:0	2
+text	t5.4.date	895	1463	413	84	70	400	#4a4843	May 5, 2026	0	inter:body:0	2
+text	t5.4.cmte	1475	1463	418	84	70	400	#4a4843	DREAM NYC	0	inter:body:0	2
+text	t5.4.usd	2420	1463	445	84	70	700	#141413	$500,000.00	0	inter:gift_usd:0	2
+bar	t5.4.bar	135	1565	920	44	0	0	#141413		0		2
+rule	c2.rule.5	135	1639	2730	3	0	0	#e1dcd0		0		2
+text	t5.5.name	135	1669	627	84	70	600	#141413	KRAVEC, SHAUNA	0	inter:body_bold:0	2
+text	t5.5.date	895	1669	453	84	70	400	#4a4843	June 11, 2026	0	inter:body:0	2
+text	t5.5.cmte	1475	1669	467	84	70	400	#4a4843	PUBLIC FIRST	0	inter:body:0	2
+text	t5.5.usd	2420	1669	445	84	70	700	#141413	$500,000.00	0	inter:gift_usd:0	2
+bar	t5.5.bar	135	1771	920	44	0	0	#141413		0		2
+text	t5.sum	135	1871	1852	84	70	600	#9a3e20	These five: $3,749,900.00 of the row's $5,500,477.30.	0	inter:body_bold:0	2
+rule	c2.rule.conduit	135	2025	2730	4	0	0	#e1dcd0		0		2
+text	c2.conduit.head	135	2073	2107	92	80	600	#141413	Other conduit lines, $38,223.84 (the last row of card 1)	0	inter:row_name:0	2
+text	r.conduit.note	135	2173	2613	84	70	400	#4a4843	Five gifts sent through a conduit for members' committees, not in the Members	0	inter:body:0	2
+text	r.conduit.note	135	2257	2460	84	70	400	#4a4843	row, $19,000.00; eleven gifts earmarked for a party's nominee, held by the	1	inter:body:0	2
+text	r.conduit.note	135	2341	2221	84	70	400	#4a4843	conduit, $18,188.04; 51 gifts to the conduit ActBlue itself, $1,035.80.	2	inter:body:0	2
+rule	c2.rule.foot	135	2485	2730	4	0	0	#e1dcd0		0		2
+text	c2.foot.1	135	2533	2234	84	70	600	#141413	Gifts dated Jan. 1, 2025 or later, in filings received to Dec. 9, 2026.	0	inter:body_bold:0	2
+text	c2.foot.2	135	2625	2586	84	70	600	#141413	Lines that name Anthropic as employer; each gift once; refunded money out.	0	inter:body_bold:0	2
+text	c2.foot.3	135	2717	2675	84	70	600	#141413	Not in the count: gifts under $200 given straight to a committee; state and local	0	inter:body_bold:0	2
+text	c2.foot.3	135	2801	1492	84	70	600	#141413	gifts; gifts in reports filed after Dec. 9, 2026.	1	inter:body_bold:0	2
+text	c2.foot.4	135	2899	2634	84	70	400	#77736a	Sources: FEC filings (the FEC's bulk file of Nov. 22, 2026 and electronic filings).	0	inter:body:0	2
+text	c2.foot.4	135	2983	2642	84	70	400	#77736a	Rows, code and sources: the repository linked with this picture. Made by scripts	1	inter:body:0	2
+text	c2.foot.4	135	3067	1350	84	70	400	#77736a	and AI models; not checked by a person.	2	inter:body:0	2
