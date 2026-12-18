@@ -139,13 +139,14 @@ def page_b(S, K):
         c, v = at(m['value'])
         p = (v - lo) / (hi - lo) * 100
         pos[m['element_id']] = p
-        # in rank order the marks stand alternately above and below the line, so two close gaps (AT&T, Boeing) stay two marks
-        ticks.append(f'<i data-mk="{m["element_id"]}" class="tick {c} {"hi" if j % 2 == 0 else "lo"}" style="left:{p:.4f}%"></i>')
+        # in rank order the marks stand alternately below and above the line, so two close gaps (AT&T, Boeing) stay two marks;
+        # the first stands below, so that each of the four labelled marks (places 1, 2, the middle, the last) is on its label's side
+        ticks.append(f'<i data-mk="{m["element_id"]}" class="tick {c} {"lo" if j % 2 == 0 else "hi"}" style="left:{p:.4f}%"></i>')
     n = len(pos)
     mid = next(m['element_id'] for m in K if m['kind'] == 'tick' and m['value'].startswith('ink '))
     zero = (0 - lo) / (hi - lo) * 100
-    labs = (f'<span class="sl up" data-el="s.lab.first" style="right:{100 - pos["s01"]:.4f}%;transform:translateX(12px)">{txt(S["s.lab.first"])}</span>'
-            f'<span class="sl dn" data-el="s.lab.next" style="left:{pos["s02"]:.4f}%;transform:translateX(-12px)">{txt(S["s.lab.next"])}</span>'
+    labs = (f'<span class="sl dn" data-el="s.lab.first" style="right:{100 - pos["s01"]:.4f}%;transform:translateX(12px)">{txt(S["s.lab.first"])}</span>'
+            f'<span class="sl up" data-el="s.lab.next" style="left:{pos["s02"]:.4f}%;transform:translateX(-12px)">{txt(S["s.lab.next"])}</span>'
             f'<span class="sl dn" data-el="s.lab.mid" style="left:{pos[mid]:.4f}%;transform:translateX(-50%)">{txt(S["s.lab.mid"])}</span>'
             f'<span class="sl up" data-el="s.lab.low" style="left:{pos[f"s{n:02d}"]:.4f}%;transform:translateX(-12px)">{txt(S["s.lab.low"])}</span>'
             f'<span class="sl dn" data-el="s.zero" style="left:{zero:.4f}%;transform:translateX(-50%)">{txt(S["s.zero"])}</span>')
@@ -222,10 +223,11 @@ i.red{{background:{RED}}} i.ink{{background:{INK}}} i.grey{{background:{GREY}}} 
 .stitle{{font-size:38px;font-weight:700;letter-spacing:-.6px}}
 .st{{position:relative;height:132px}}
 .sline{{position:absolute;left:0;right:0;top:64px;height:3px;background:{GREY};display:block}}
-.zl{{position:absolute;top:41px;height:50px;width:2px;margin-left:-1px;background:{SOFT};display:block}}
+.zl{{position:absolute;top:41px;height:55px;width:2px;margin-left:-1px;background:{SOFT};display:block}}
 .tick{{position:absolute;width:6px;height:26px;margin-left:-3px;display:block}} .tick.hi{{top:38px}} .tick.lo{{top:67px}}
 .sl{{position:absolute;font-size:35px;font-weight:700;letter-spacing:-.6px;white-space:nowrap;line-height:1}}
 .sl.up{{top:2px}} .sl.dn{{top:96px}}
+.title2{{font-size:44px;letter-spacing:-1.1px}}
 .sl[data-el="s.lab.first"]{{color:{RED};font-weight:800}} .sl[data-el="s.zero"]{{font-weight:400;color:{MUTED}}}"""
 
 
@@ -255,6 +257,8 @@ PLANT_JS = {
     'b:mark_color': "const m = document.querySelector('[data-mk=\"s09\"]'); m.className = m.className.replace('ink', 'grey')",
     'b:ticks_together': "document.querySelectorAll('.tick.lo').forEach(t => { t.classList.replace('lo', 'hi') })",
     'b:mark_less': "document.querySelector('[data-mk=\"s07\"]').remove()",
+    'b:label_other_side': "document.querySelector('[data-el=\"s.lab.low\"]').style.top = '96px'",
+    'b:label_away': "const e = document.querySelector('[data-el=\"s.lab.low\"]'); e.style.left = (parseFloat(e.style.left) + 12) + '%'",
 }
 
 MEASURE_JS = r"""() => {
@@ -290,6 +294,7 @@ def rgb(h):
 
 NUM_AT = 5.0     # scale points: the centre of each printed share on card A lies within this of its own dot, and nearer its own dot than the other
 APART = 2        # pixels of the 3000-pixel picture: every two strip marks of card B, and each mark and the zero line, are at least this far apart
+JOIN = 16        # page pixels: a strip label of card B begins, ends or is centred within this of its own mark
 
 
 def numerals_at_dots(m):
@@ -334,6 +339,29 @@ def strip_countable(m, want):
         z = tuple(v * s for v in m['zero'])
         F += [f'strip mark {q["id"]}: {gap(box(q), z):.1f} px from the zero line' for q in tk if gap(box(q), z) < APART]
     m['strip_min_gap'] = min(gap(box(a), box(b)) for a in tk for b in tk if a is not b)
+    return F
+
+
+def labels_at_marks(m, K):
+    """card B: each of the four strip labels stands on its own mark's side of the line and begins, ends or is centred at that mark"""
+    tx = {t['el']: t for t in m['texts']}
+    if 's.lab.low' not in tx or 'zero' not in m:
+        return []
+    mk = {q['id']: q for q in m['marks']}
+    ticks = [k['element_id'] for k in K if k['kind'] == 'tick']
+    mid = next(k['element_id'] for k in K if k['kind'] == 'tick' and k['value'].startswith('ink '))
+    line = (m['zero'][2] + m['zero'][3]) / 2
+    F = []
+    for lab, tick in (('s.lab.first', ticks[0]), ('s.lab.next', ticks[1]), ('s.lab.mid', mid), ('s.lab.low', ticks[-1])):
+        if lab not in tx or tick not in mk or len(tx[lab]['lines']) != 1:
+            F.append(f'strip label {lab}: not drawn once with its mark {tick}')
+            continue
+        L, q = tx[lab]['lines'][0], mk[tick]
+        qx, qy = (q['x0'] + q['x1']) / 2, (q['y0'] + q['y1']) / 2
+        if ((L['y0'] + L['y1']) / 2 < line) != (qy < line):
+            F.append(f'strip label {lab}: on the other side of the line from its mark {tick}')
+        if min(abs(L['x0'] - qx), abs(L['x1'] - qx), abs((L['x0'] + L['x1']) / 2 - qx)) > JOIN:
+            F.append(f'strip label {lab}: neither begins, ends nor is centred within {JOIN} px of its mark {tick}')
     return F
 
 
@@ -405,7 +433,7 @@ def faults_of(m, S, K, H):
         tr = [x for x in m['tracks'] if x[0] == kind]
         if max(x[2] for x in tr) - min(x[2] for x in tr) > 0.5 or max(x[1] for x in tr) - min(x[1] for x in tr) > 0.5:
             F.append(f'tracks {kind}: not one scale (left edges {sorted(set(round(x[1], 1) for x in tr))}, widths {sorted(set(round(x[2], 1) for x in tr))})')
-    F += numerals_at_dots(m) + strip_countable(m, want)
+    F += numerals_at_dots(m) + strip_countable(m, want) + labels_at_marks(m, K)
     if m['page'] != [W, H]:
         F.append(f'page scrolls to {m["page"]}')
     return F

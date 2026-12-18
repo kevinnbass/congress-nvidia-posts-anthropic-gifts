@@ -170,7 +170,7 @@ def make(E):
     T('b', 'kicker', KICKER, f'{CR} shown_as ranked')
     T('b', 'title', f"Members AnthroPAC gave to: {a85} also got $1,000 or more from {an}'s employees. Other members: {a30}.",
       f'{src_a} share_own_pac_recipients, share_other_members')
-    T('b', 'title2', f'{mn}, the middle of the {n} other companies by gap: {m25} and {m17}.', sm('share_own_pac_recipients, share_other_members'))
+    T('b', 'title2', f'{mn}, the middle of the {n} other companies by gap: {m25} of the members its PAC gave to, {m17} of other members.', sm('share_own_pac_recipients, share_other_members'))
     T('b', 'counted', COUNTED, 'record/per_company_corrected.tsv measure M1')
     T('b', 'b1.name', an, src_a)
     T('b', 'b1.gap', gap_a + ' points', src_a + ' gap_printed')
@@ -200,7 +200,7 @@ def make(E):
     T('b', 's.lab.first', f'{an} {gap_a}', src_a + ' gap_printed')
     T('b', 's.lab.next', f'{NAMES[q["company"]]} {q["gap_printed"]}, the largest of the other {n}', f'{CR} place 2 {q["company"]} gap_printed')
     T('b', 's.lab.mid', f'{mn} {m["gap_printed"]}', sm('gap_printed'))
-    T('b', 's.lab.low', f'{NAMES[lo["company"]]} {lo["gap_printed"]}', f'{CR} place {len(ranked)} {lo["company"]} gap_printed')
+    T('b', 's.lab.low', f'{NAMES[lo["company"]]} {lo["gap_printed"]}, the lowest', f'{CR} place {len(ranked)} {lo["company"]} gap_printed')
     T('b', 's.zero', '0', 'axis')
     T('b', 'foot', FOOT, 'the OP1 entry: record/pacs.tsv, record/pac_reports.tsv, record/rules.md')
     return F, '\n'.join(mc) + '\n', '\n'.join(po) + '\n', '\n'.join(el) + '\n', (a, m, mid_i, n, sr, sw, so, swo, pa, pb)
