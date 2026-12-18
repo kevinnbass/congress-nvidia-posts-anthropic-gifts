@@ -15,8 +15,15 @@
   dollars since Jan. 1, 2025."
 - The 21 employers are the ones that replay counts. No other employer is counted, so the first picture ranks Anthropic among these
   21 and not among all employers.
-- The money is gifts from people who named the company, not from the company. The companies' PACs and lobbyists are not in any
-  number here, and neither is a gift by an employee to the company's own PAC: only gifts to the members' committees are counted.
+- The money is gifts from people who named the company, not from the company. The companies' PACs are not in any number here,
+  and neither is a gift by an employee to the company's own PAC: only gifts to the members' committees are counted.
+- The feet of the nine pictures say "The companies' PACs and lobbyists are not included." That holds for the companies' PACs. It
+  does not hold for every lobbyist: a giver is counted by the company named in the filing's employer or occupation field, so a
+  lobbyist who named the company (one on its own staff, for example) is counted like every other giver, and a lobbyist at an
+  outside firm who named that firm is not. The study's separate tables of gifts by lobbyists named on a company's lobbying
+  filings are not added to any number here; a gift in those tables whose giver also named the company is in these numbers as
+  that giver's gift. This file said the same as the feet until it was corrected on Dec. 18, 2026 (UTC); no number changed
+  with the correction.
 - A gift to a member's campaign committee, joint fundraising committee or leadership PAC counts as a gift to the member.
   METHODS.md: "Gifts through committees owned by members include campaign committees, member-owned joint fundraisers and
   leadership PACs." A gift to a member's own joint fundraising committee is counted where it was made, once, at its full amount.
