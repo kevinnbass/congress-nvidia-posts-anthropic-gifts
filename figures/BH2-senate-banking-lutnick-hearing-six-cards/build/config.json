@@ -1,0 +1,185 @@
+{
+ "ties": "record/hearing_ties.tsv",
+ "speakers_dir": "record/speakers",
+ "bills": "record/bills.tsv",
+ "css": "build/card_style.css",
+ "reports_table": "record/anthropic_reports_either.tsv",
+ "senators_table": "record/senators_corrected.tsv",
+ "built": "Dec. 17, 2026",
+ "version": "first build",
+ "record_built": "Nov. 26, 2026",
+ "hearing_date": "Dec. 17, 2026",
+ "mast": "Senate Banking · Lutnick hearing, Dec. 17",
+ "witness_name": "Howard Lutnick",
+ "witness_short": "Lutnick",
+ "witness_role": "the Secretary of Commerce",
+ "n_spoke": 24,
+ "n_silent": 0,
+ "n_named_bills": 5,
+ "n_unnamed_bills": 2,
+ "anthropic_hits": 0,
+ "gavel_part_start": "C-SPAN part 1 -1:-1:-5",
+ "foot_tail": "Built Dec. 17, 2026. Counted by script; not checked by a person.",
+ "legend_lobbyists": "lobbyists named on lobbying filings for Anthropic",
+ "sum_lobbyists": "from lobbyists named on those filings",
+ "card1_sub": "Senate Banking’s hearing on export controls, Dec. 17, 2026. Howard Lutnick, the Secretary of Commerce, was the only witness.",
+ "card1_why": "Why Anthropic, at a hearing on export controls:",
+ "card1_source": "the committee’s captions and roster; FEC reports of the senators’ committees and of Anthropic’s PAC; Senate lobbying filings; Anthropic’s letter of June 10, 2026.",
+ "card1_letter_line": "on {date} Anthropic wrote to the committee’s chair and ranking member that Congress should “{quote}”",
+ "letter": [
+  "scott",
+  "LETTER",
+  "%distillation attacks%"
+ ],
+ "story1_rows": "hearing_ties.tsv; ties (scott, LETTER 2026-06-10)",
+ "card2_source": "FEC reports of each senator’s campaign, leadership PAC and joint fundraising committees on file Nov. 26, 2026; a gift refunded the same day is left out.",
+ "story2_point": "the amounts: the Senate’s #1, #3 and #4 were on the panel",
+ "card3_top": 2,
+ "card3_head": "The chair and the ranking member spoke longest: Scott has {first_emp} of Anthropic employees’ money, Warren none from Anthropic’s side",
+ "card3_assert": {
+  "longest": [
+   "scott",
+   "warren"
+  ],
+  "gap_seconds": 300
+ },
+ "card3_roles": "Scott chaired; Warren gave the minority’s opening statement and a closing round.",
+ "story3_point": "time at the microphone: the chair and the ranking member, far ahead of the rest; one has employees’ money, the other none",
+ "card4_lead": "Lobbying reports filed for Anthropic name",
+ "card4_unnamed_words": "Two other chip-export bills that were before the committee on Dec. 2, 2026",
+ "card4_unnamed_tail": "are in none of the lobbying reports filed for Anthropic",
+ "card4_sub": "Chip-export and model-theft bills referred to Senate Banking that a lobbying report filed for Anthropic names (the Senate bill or its House version), and who among the 24 sponsors or cosponsors each.",
+ "card4_source": "Senate lobbying reports filed for Anthropic, 2025 Q1 through 2026 Q3; Congress.gov bill status files read Dec. 17, 2026.",
+ "story4_point": "the business before them: five bills Anthropic lobbies on sit in this committee, and most of the questioners back one",
+ "card5_words": [
+  [
+   "Nvidia",
+   false
+  ],
+  [
+   "Megaspeed",
+   false
+  ],
+  [
+   "Huang",
+   false
+  ],
+  [
+   "DeepSeek",
+   false
+  ],
+  [
+   "Huawei",
+   false
+  ],
+  [
+   "Anthropic",
+   true
+  ],
+  [
+   "OpenAI",
+   false
+  ]
+ ],
+ "card5_head": "In {hours} on export controls, Anthropic was not named once",
+ "nowrap": [
+  "C-SPAN’s"
+ ],
+ "card5_sub": "The names said most were Nvidia ({Nvidia} times) and Megaspeed ({Megaspeed}). On Dec. 3, before the same committee, Anthropic was named twice.",
+ "card5_prior": {
+  "what": "Anthropic: times named at the Dec. 3, 2026 hearing (committee captions)",
+  "printed": "twice",
+  "value": 2,
+  "term": "Anthropic",
+  "term_search": "record/dec3_term_search.tsv",
+  "source": "record/dec3_term_search.tsv senate_hits (the Dec. 3 hearing; C-SPAN 2)"
+ },
+ "quote_senator": "",
+ "quote_senator_segment_key": "",
+ "quote_senator_label": "",
+ "quote_senator_key": "",
+ "quote_witness": "",
+ "quote_control_false": "shipyards are the envy of the whole world",
+ "other_mention_speaker": "",
+ "card5_other_mention": "",
+ "feed_last": "",
+ "card5_feed_title": "The record",
+ "card5_feed": [
+  [
+   "reports:first",
+   "A lobbying report filed for Anthropic names a bill sent to this committee, the first of five (card 4).",
+   false
+  ],
+  [
+   "letter",
+   "Anthropic writes to the committee’s leaders: Congress should “close loopholes allowing PRC AI labs to access advanced US chips, and penalize PRC labs responsible for distillation attacks.”",
+   true
+  ],
+  [
+   "reports:last",
+   "By this day the lobbying reports filed for Anthropic name all five.",
+   true
+  ],
+  [
+   "2026-12-03",
+   "At the committee’s hearing with Nvidia’s chief executive, Anthropic is named twice.",
+   false
+  ],
+  [
+   "hearing",
+   "At its hearing with the Secretary of Commerce, not once.",
+   false
+  ]
+ ],
+ "card5_checks": [
+  [
+   "letter_has",
+   "close loopholes allowing PRC AI labs to access advanced US chips, and penalize PRC labs responsible for distillation attacks."
+  ],
+  [
+   "tie_has",
+   "scott",
+   "letter",
+   "close loopholes"
+  ]
+ ],
+ "card5_plain": "",
+ "card5_record_note": "",
+ "no_hit_words": [
+  "Anthropic",
+  "OpenAI",
+  "Altman",
+  "Amodei"
+ ],
+ "card5_source": "the committee’s webcast captions and C-SPAN’s transcript (uncorrected); Anthropic’s letter; Senate lobbying reports.",
+ "story5_point": "what was said: Anthropic not named once, beside the record of its letter and the bills its reports name",
+ "story5_rows": "record/speakers/term_search.tsv; record/dec3_term_search.tsv; record/db/ties.tsv (scott, LETTER); record/anthropic_reports_either.tsv",
+ "card6_crosscheck": "times within 64 seconds for all 24 after 9:15 AM; C-SPAN’s transcript has no text for the first 15 minutes, which hold the two opening statements. One stretch of questions carries Angela Alsobrooks’s name in the committee’s captions and Lisa Blunt Rochester’s in C-SPAN’s transcript. The chair calls on Alsobrooks only after it, so it is counted for Blunt Rochester. By the committee’s labels alone, Blunt Rochester did not speak.",
+ "card6_money": "From the study’s public tables: the FEC reports of each senator’s campaign, leadership PAC and joint fundraising committees on file Nov. 26, 2026, with two corrections: a gift refunded the same day is left out, and the PAC’s report filed Dec. 3, 2026 is read in.",
+ "card6_not_here": "Money from Nvidia’s side and from other companies is not on these cards. In the rest of the Senate {rest_any} of {rest_n} senators have money on one of the three lines.",
+ "card6_standing": "Built the evening of the hearing from the Dec. 3 set’s scripts. Counted by script; not checked by a person.",
+ "db_schema": "record/db/schema.json",
+ "expect": {
+  "any": 20,
+  "counts": [
+   17,
+   11,
+   16
+  ],
+  "totals": [
+   1093940.0,
+   26500.0,
+   75800.0
+  ],
+  "backers": 16,
+  "bill_backers": {
+   "S. 1705": 11,
+   "S. 4281": 8,
+   "S. 4456": 6,
+   "S. 5252": 5,
+   "S. 3150": 3
+  },
+  "rest_any": 58,
+  "rest_n": 76
+ }
+}

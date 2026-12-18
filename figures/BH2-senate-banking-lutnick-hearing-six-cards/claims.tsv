@@ -1,0 +1,11 @@
+card	claim	rests_on
+1	20 of the 24 senators who questioned the Secretary of Commerce have money from Anthropic’s side	record/hearing_ties.tsv; record/db/ties.tsv
+1	$1,093,940 from people who list Anthropic as their employer, to 17 of the 24.	record/hearing_ties.tsv
+1	$26,500 from Anthropic’s PAC, to 11 of the 24.	record/hearing_ties.tsv
+1	$75,800 from lobbyists named on those filings, to 16 of the 24.	record/hearing_ties.tsv
+1	All 24 members spoke.	record/hearing_ties.tsv; record/hearing/who_spoke.tsv
+2	Three of the Senate’s four largest recipients of Anthropic employees’ money sat on the panel	record/hearing_ties.tsv; record/db/rankings.tsv
+3	The chair and the ranking member spoke longest: Scott has $75,000 of Anthropic employees’ money, Warren none from Anthropic’s side	record/hearing_ties.tsv; record/speakers/turns.tsv; record/speakers/segments.tsv
+4	Lobbying reports filed for Anthropic name five bills sent to this committee. 16 of the 24 back at least one	record/bills.tsv; record/db/member_named_bills.tsv; record/bills_status/bills_now.tsv; record/anthropic_reports_either.tsv
+5	In three hours on export controls, Anthropic was not named once	record/speakers/term_search.tsv; record/dec3_term_search.tsv; record/db/ties.tsv; record/anthropic_reports_either.tsv
+6	How these cards were made, and what is not here	record/speakers/check.txt; record/senators_corrected.tsv; record/hearing/who_spoke.tsv

@@ -1,0 +1,18 @@
+PASS coverage | 51 contiguous nonoverlapping stretches, 00:15:13.045 through 03:33:34.001, elapsed 11900.956 s.  uncued intervals 8, total 1.769s, largest 0.968s at 02:07:09.121; over 20 s: 0. Control: dropping one stretch breaks the elapsed sum (11502.758 != 11900.956).
+PASS speaking-time sum | senator + witness + other seconds equal each stretch exactly (segment start to next segment start), total 11900.956 s.
+PASS comparison | C-SPAN's own speaker labels (pages/cspan_transcript_browser_cc.json) give the same order of first questioning rounds: Scott, Warren, [Crapo: C-SPAN labels him SEN. MORAN], Reed, Rounds, Warner, Tillis, Van Hollen, Kennedy, Cortez Masto, Hagerty, Smith, Lummis, Warnock, Britt, Kim, Ricketts, Gallego, Banks, Blunt Rochester, Cramer, Alsobrooks, Moreno, McCormick.
+QUALIFIED attribution | stretch 02:47:49.859-02:54:04.967: committee captions say SEN. ALSOBROOKS; assigned to Lisa Blunt Rochester from C-SPAN (person id 104772 on part 448, label SEN. BLUNT ROCHESTER on part 468, same words at 11:38:24 EST = offset 02:53:22.792) and because the chair recognizes Alsobrooks only at 03:00:47.603.
+QUALIFIED attribution | two cues captioned SEN. MCCORMICK at 03:23:42.810 and 03:26:34.682 inside Warren's announced closing round read as Warren.
+QUALIFIED attribution | unlabeled '>> I HAVE A FEW QUESTIONS, MR. CHAIR.' 01:52:50.363 read as Tina Smith (chair: 'SENATOR SMITH HAS QUESTIONS').
+QUALIFIED attribution | Crapo's stretch starts at his label 00:54:16.419; the unlabeled >> at 00:54:01.238 is left with the preceding speaker.
+PASS non-speaker check | every one of the 24 rostered members has a caption label or an assigned stretch; not_spoke.tsv is empty. Control: Smith 23 hits, Rochester/Blunt 0 hits in the committee track yet C-SPAN labels Blunt Rochester (the miss is the committee captioner's).
+PASS term search | Anthropic 0, Amodei 0, OpenAI 0, Altman 0 in the committee track and in the raw roll-up text; C-SPAN track Anthropic 0. Control: Nvidia 134 (committee) / 113 (C-SPAN), Huang 69 / 57 with the same search (the committee figures counted again with the display's repeats out: recount.py).
+PASS exact-text checks | 205 quotes (every Nvidia and Huang cue with the cue before and after) each found verbatim in its saved WebVTT segment (or the next two). Control: the same line with ' X' appended is not found.
+cspan count Anthropic: 0
+cspan count Nvidia: 113
+cspan count Huang: 57
+cspan label order: SEN. SCOTT | CHAIR SCOTT | SEN. MORAN | SEN. WARREN | SEN. LUTNICK -- SEC. LUTNICK | SEN. REED | SEN. ROUNDS | SEN. WARNER | SEN. TILLIS | SEN. VAN HOLLEN | SEN. KENNEDY | SEN. CORTEZ MASTO | SEN. 2ORTEZ 2ASTO | SENATOR CORTEZ MASTO | SEN. HAGERTY | SEN. SMITH | SEN. LUMMIS | SEN. WARNOCK | SEN. BRITT | SEN. KIM | SEN. RICKETTS | SENATOR RICKETTS | SEN. GALLEGO | SEN. BANKS | SEN. BLUNT ROCHESTER | SEN. CRAMER | SEN. ALSOBROOKS | SEN. MORENO | SEN. MCCORMICK
+coverage: uncued intervals 8, total 1.769s, largest 0.968s at 02:07:09.121; over 20 s: 0
+stretches: 51 contiguous=True first 00:15:13.045 last end 03:33:34.001 total 11900.956s; parts sum 11900.956s (control: drop one stretch -> 11502.758 != elapsed 11900.956)
+PASS elapsed | stretches, 00:15:13.045 through 03:33:34.001, elapsed 03:18:20.956 (11900.956 s, the coverage line above).
+PASS gavel clock | C-SPAN part 1 -1:-1:-5 (09:00:17 EST) to part 606 end 03:17:27 (12:18:14 EST). Called to order and adjourned as measured in facts.tsv (offsets 00:15:13.045 and 03:33:10.711, mapped to C-SPAN's Eastern begtimes at two points within 1 s); call to order to adjournment 03:17:57.666.

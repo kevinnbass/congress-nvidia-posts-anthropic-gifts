@@ -1,0 +1,94 @@
+card	what	printed	source
+1	speakers with money in any of the three channels	20	hearing_ties.tsv
+1	senators who spoke	24	hearing_ties.tsv
+1	from people who list Anthropic as their employer: total	1093940.0	hearing_ties.tsv
+1	from people who list Anthropic as their employer: senators	17	hearing_ties.tsv
+1	from Anthropic’s PAC: total	26500.0	hearing_ties.tsv
+1	from Anthropic’s PAC: senators	11	hearing_ties.tsv
+1	from lobbyists named on those filings: total	75800.0	hearing_ties.tsv
+1	from lobbyists named on those filings: senators	16	hearing_ties.tsv
+2	Ricketts: employees	234500.0	hearing_ties.tsv (rankings.tsv counted)
+2	Ricketts: rank	1	rankings.tsv rank_counted
+2	Rounds: employees	161600.0	hearing_ties.tsv (rankings.tsv counted)
+2	Rounds: rank	3	rankings.tsv rank_counted
+2	Warner: employees	133000.0	hearing_ties.tsv (rankings.tsv counted)
+2	Warner: rank	4	rankings.tsv rank_counted
+2	McCormick: employees	91000.0	hearing_ties.tsv (rankings.tsv counted)
+2	McCormick: rank	14	rankings.tsv rank_counted
+2	Van Hollen: employees	84000.0	hearing_ties.tsv (rankings.tsv counted)
+2	Van Hollen: rank	18	rankings.tsv rank_counted
+2	Scott: employees	75000.0	hearing_ties.tsv (rankings.tsv counted)
+2	Scott: rank	19	rankings.tsv rank_counted
+2	Britt: employees	69500.0	hearing_ties.tsv (rankings.tsv counted)
+2	Britt: rank	20	rankings.tsv rank_counted
+2	Banks: employees	67000.0	hearing_ties.tsv (rankings.tsv counted)
+2	Banks: rank	22	rankings.tsv rank_counted
+2	Reed: employees	58500.0	hearing_ties.tsv (rankings.tsv counted)
+2	Reed: rank	28	rankings.tsv rank_counted
+2	Cramer: employees	57000.0	hearing_ties.tsv (rankings.tsv counted)
+2	Cramer: rank	29	rankings.tsv rank_counted
+2	Warnock: employees	40000.0	hearing_ties.tsv (rankings.tsv counted)
+2	Warnock: rank	36	rankings.tsv rank_counted
+2	Cortez Masto: employees	10000.0	hearing_ties.tsv (rankings.tsv counted)
+2	Cortez Masto: rank	44	rankings.tsv rank_counted
+2	Hagerty: employees	7000.0	hearing_ties.tsv (rankings.tsv counted)
+2	Hagerty: rank	48	rankings.tsv rank_counted
+2	Blunt Rochester: employees	5000.0	hearing_ties.tsv (rankings.tsv counted)
+2	Blunt Rochester: rank	54	rankings.tsv rank_counted
+2	Kim: employees	500.0	hearing_ties.tsv (rankings.tsv counted)
+2	Kim: rank	59	rankings.tsv rank_counted
+2	Gallego: employees	320.0	hearing_ties.tsv (rankings.tsv counted)
+2	Gallego: rank	60	rankings.tsv rank_counted
+2	Alsobrooks: employees	20.0	hearing_ties.tsv (rankings.tsv counted)
+2	Alsobrooks: rank	61	rankings.tsv rank_counted
+2	speakers with employees gifts	17	hearing_ties.tsv
+3	Scott: spoke	21:41	record/speakers/speakers.tsv
+3	Warren: spoke	16:55	record/speakers/speakers.tsv
+3	Kim: spoke	5:15	record/speakers/speakers.tsv
+3	Van Hollen: spoke	5:13	record/speakers/speakers.tsv
+3	Tillis: spoke	5:11	record/speakers/speakers.tsv
+3	Alsobrooks: spoke	5:11	record/speakers/speakers.tsv
+3	Kennedy: spoke	5:05	record/speakers/speakers.tsv
+3	Britt: spoke	4:43	record/speakers/speakers.tsv
+3	Warnock: spoke	4:39	record/speakers/speakers.tsv
+3	McCormick: spoke	4:38	record/speakers/speakers.tsv
+3	Blunt Rochester: spoke	4:37	record/speakers/speakers.tsv
+3	Banks: spoke	4:14	record/speakers/speakers.tsv
+3	Reed: spoke	4:10	record/speakers/speakers.tsv
+3	Cortez Masto: spoke	4:08	record/speakers/speakers.tsv
+3	Smith: spoke	4:05	record/speakers/speakers.tsv
+3	Gallego: spoke	4:04	record/speakers/speakers.tsv
+3	Rounds: spoke	3:44	record/speakers/speakers.tsv
+3	Warner: spoke	3:28	record/speakers/speakers.tsv
+3	Hagerty: spoke	3:20	record/speakers/speakers.tsv
+3	Ricketts: spoke	3:02	record/speakers/speakers.tsv
+3	Cramer: spoke	2:26	record/speakers/speakers.tsv
+3	Moreno: spoke	2:16	record/speakers/speakers.tsv
+3	Lummis: spoke	2:00	record/speakers/speakers.tsv
+3	Crapo: spoke	1:57	record/speakers/speakers.tsv
+3	Scott: employees (headline)	75000.0	hearing_ties.tsv
+3	witness minutes	72	turns.tsv witness_seconds
+3	hearing length	3 hours 18 minutes	check.txt elapsed
+4	speakers backing at least one of the five bills	16	member_named_bills; record/bills.tsv
+4	S. 1705: backers among the 24	11	member_named_bills
+4	S. 1705: Anthropic reports	5	record/bills.tsv reports_either
+4	S. 4281: backers among the 24	8	member_named_bills
+4	S. 4281: Anthropic reports	5	record/bills.tsv reports_either
+4	S. 4456: backers among the 24	6	member_named_bills
+4	S. 4456: Anthropic reports	8	record/bills.tsv reports_either
+4	S. 5252: backers among the 24	5	member_named_bills
+4	S. 5252: Anthropic reports	1	record/bills.tsv reports_either
+4	S. 3150: backers among the 24	3	member_named_bills
+4	S. 3150: Anthropic reports	2	record/bills.tsv reports_either
+5	Nvidia: times said (committee captions)	134	term_search.tsv senate_hits
+5	Megaspeed: times said (committee captions)	125	term_search.tsv senate_hits
+5	Huang: times said (committee captions)	69	term_search.tsv senate_hits
+5	DeepSeek: times said (committee captions)	4	term_search.tsv senate_hits
+5	Huawei: times said (committee captions)	4	term_search.tsv senate_hits
+5	Anthropic: times said (committee captions)	0	term_search.tsv senate_hits
+5	OpenAI: times said (committee captions)	0	term_search.tsv senate_hits
+5	Nvidia: times said (committee captions), sub-line	134	term_search.tsv senate_hits
+5	Megaspeed: times said (committee captions), sub-line	125	term_search.tsv senate_hits
+5	Anthropic: times named at the Dec. 3, 2026 hearing (committee captions)	twice	record/dec3_term_search.tsv senate_hits (the Dec. 3 hearing; C-SPAN 2)
+6	senators not on the committee with money on any of the three lines	58	record/senators_corrected.tsv
+6	senators not on the committee	76	record/senators_corrected.tsv

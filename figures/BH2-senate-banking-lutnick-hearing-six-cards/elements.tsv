@@ -1,0 +1,714 @@
+figure	element_id	kind	text	value	rests_on
+hearing-1	t001	text	Senate Banking · Lutnick hearing, Dec. 17	17	hearing_ties.tsv
+hearing-1	t002	text	1 / 6	-	build/config.json (fixed words of the card)
+hearing-1	t003	text	The panel	-	build/config.json (fixed words of the card)
+hearing-1	t004	text	20 of the 24 senators who questioned the Secretary of Commerce have money from Anthropic’s side	20; 24	hearing_ties.tsv
+hearing-1	t005	text	Senate Banking’s hearing on export controls, Dec. 17, 2026. Howard Lutnick, the Secretary of Commerce, was the only witness.	20; 17	hearing_ties.tsv
+hearing-1	t006	text	1 · R-SC	-	build/config.json (fixed words of the card)
+hearing-1	t007	text	Scott	-	build/config.json (fixed words of the card)
+hearing-1	t008	text	E	-	build/config.json (fixed words of the card)
+hearing-1	t009	text	P	-	build/config.json (fixed words of the card)
+hearing-1	t010	text	L	-	build/config.json (fixed words of the card)
+hearing-1	t011	text	2 · D-MA	-	build/config.json (fixed words of the card)
+hearing-1	t012	text	Warren	-	build/config.json (fixed words of the card)
+hearing-1	t013	text	E	-	build/config.json (fixed words of the card)
+hearing-1	t014	text	P	-	build/config.json (fixed words of the card)
+hearing-1	t015	text	L	-	build/config.json (fixed words of the card)
+hearing-1	t016	text	3 · R-ID	-	build/config.json (fixed words of the card)
+hearing-1	t017	text	Crapo	-	build/config.json (fixed words of the card)
+hearing-1	t018	text	E	-	build/config.json (fixed words of the card)
+hearing-1	t019	text	P	-	build/config.json (fixed words of the card)
+hearing-1	t020	text	L	-	build/config.json (fixed words of the card)
+hearing-1	t021	text	4 · D-RI	-	build/config.json (fixed words of the card)
+hearing-1	t022	text	Reed	-	build/config.json (fixed words of the card)
+hearing-1	t023	text	E	-	build/config.json (fixed words of the card)
+hearing-1	t024	text	P	-	build/config.json (fixed words of the card)
+hearing-1	t025	text	L	-	build/config.json (fixed words of the card)
+hearing-1	t026	text	5 · R-SD	-	build/config.json (fixed words of the card)
+hearing-1	t027	text	Rounds	-	build/config.json (fixed words of the card)
+hearing-1	t028	text	E	-	build/config.json (fixed words of the card)
+hearing-1	t029	text	P	-	build/config.json (fixed words of the card)
+hearing-1	t030	text	L	-	build/config.json (fixed words of the card)
+hearing-1	t031	text	6 · D-VA	-	build/config.json (fixed words of the card)
+hearing-1	t032	text	Warner	-	build/config.json (fixed words of the card)
+hearing-1	t033	text	E	-	build/config.json (fixed words of the card)
+hearing-1	t034	text	P	-	build/config.json (fixed words of the card)
+hearing-1	t035	text	L	-	build/config.json (fixed words of the card)
+hearing-1	t036	text	7 · R-NC	-	build/config.json (fixed words of the card)
+hearing-1	t037	text	Tillis	-	build/config.json (fixed words of the card)
+hearing-1	t038	text	E	-	build/config.json (fixed words of the card)
+hearing-1	t039	text	P	-	build/config.json (fixed words of the card)
+hearing-1	t040	text	L	-	build/config.json (fixed words of the card)
+hearing-1	t041	text	8 · D-MD	-	build/config.json (fixed words of the card)
+hearing-1	t042	text	Van Hollen	-	build/config.json (fixed words of the card)
+hearing-1	t043	text	E	-	build/config.json (fixed words of the card)
+hearing-1	t044	text	P	-	build/config.json (fixed words of the card)
+hearing-1	t045	text	L	-	build/config.json (fixed words of the card)
+hearing-1	t046	text	9 · R-LA	-	build/config.json (fixed words of the card)
+hearing-1	t047	text	Kennedy	-	build/config.json (fixed words of the card)
+hearing-1	t048	text	E	-	build/config.json (fixed words of the card)
+hearing-1	t049	text	P	-	build/config.json (fixed words of the card)
+hearing-1	t050	text	L	-	build/config.json (fixed words of the card)
+hearing-1	t051	text	10 · D-NV	-	build/config.json (fixed words of the card)
+hearing-1	t052	text	Cortez Masto	-	build/config.json (fixed words of the card)
+hearing-1	t053	text	E	-	build/config.json (fixed words of the card)
+hearing-1	t054	text	P	-	build/config.json (fixed words of the card)
+hearing-1	t055	text	L	-	build/config.json (fixed words of the card)
+hearing-1	t056	text	11 · R-TN	11	hearing_ties.tsv
+hearing-1	t057	text	Hagerty	-	build/config.json (fixed words of the card)
+hearing-1	t058	text	E	-	build/config.json (fixed words of the card)
+hearing-1	t059	text	P	-	build/config.json (fixed words of the card)
+hearing-1	t060	text	L	-	build/config.json (fixed words of the card)
+hearing-1	t061	text	12 · D-MN	-	build/config.json (fixed words of the card)
+hearing-1	t062	text	Smith	-	build/config.json (fixed words of the card)
+hearing-1	t063	text	E	-	build/config.json (fixed words of the card)
+hearing-1	t064	text	P	-	build/config.json (fixed words of the card)
+hearing-1	t065	text	L	-	build/config.json (fixed words of the card)
+hearing-1	t066	text	13 · R-WY	-	build/config.json (fixed words of the card)
+hearing-1	t067	text	Lummis	-	build/config.json (fixed words of the card)
+hearing-1	t068	text	E	-	build/config.json (fixed words of the card)
+hearing-1	t069	text	P	-	build/config.json (fixed words of the card)
+hearing-1	t070	text	L	-	build/config.json (fixed words of the card)
+hearing-1	t071	text	14 · D-GA	-	build/config.json (fixed words of the card)
+hearing-1	t072	text	Warnock	-	build/config.json (fixed words of the card)
+hearing-1	t073	text	E	-	build/config.json (fixed words of the card)
+hearing-1	t074	text	P	-	build/config.json (fixed words of the card)
+hearing-1	t075	text	L	-	build/config.json (fixed words of the card)
+hearing-1	t076	text	15 · R-AL	-	build/config.json (fixed words of the card)
+hearing-1	t077	text	Britt	-	build/config.json (fixed words of the card)
+hearing-1	t078	text	E	-	build/config.json (fixed words of the card)
+hearing-1	t079	text	P	-	build/config.json (fixed words of the card)
+hearing-1	t080	text	L	-	build/config.json (fixed words of the card)
+hearing-1	t081	text	16 · D-NJ	16	hearing_ties.tsv
+hearing-1	t082	text	Kim	-	build/config.json (fixed words of the card)
+hearing-1	t083	text	E	-	build/config.json (fixed words of the card)
+hearing-1	t084	text	P	-	build/config.json (fixed words of the card)
+hearing-1	t085	text	L	-	build/config.json (fixed words of the card)
+hearing-1	t086	text	17 · R-NE	17	hearing_ties.tsv
+hearing-1	t087	text	Ricketts	-	build/config.json (fixed words of the card)
+hearing-1	t088	text	E	-	build/config.json (fixed words of the card)
+hearing-1	t089	text	P	-	build/config.json (fixed words of the card)
+hearing-1	t090	text	L	-	build/config.json (fixed words of the card)
+hearing-1	t091	text	18 · D-AZ	-	build/config.json (fixed words of the card)
+hearing-1	t092	text	Gallego	-	build/config.json (fixed words of the card)
+hearing-1	t093	text	E	-	build/config.json (fixed words of the card)
+hearing-1	t094	text	P	-	build/config.json (fixed words of the card)
+hearing-1	t095	text	L	-	build/config.json (fixed words of the card)
+hearing-1	t096	text	19 · R-IN	-	build/config.json (fixed words of the card)
+hearing-1	t097	text	Banks	-	build/config.json (fixed words of the card)
+hearing-1	t098	text	E	-	build/config.json (fixed words of the card)
+hearing-1	t099	text	P	-	build/config.json (fixed words of the card)
+hearing-1	t100	text	L	-	build/config.json (fixed words of the card)
+hearing-1	t101	text	20 · D-DE	20	hearing_ties.tsv
+hearing-1	t102	text	Blunt Rochester	-	build/config.json (fixed words of the card)
+hearing-1	t103	text	E	-	build/config.json (fixed words of the card)
+hearing-1	t104	text	P	-	build/config.json (fixed words of the card)
+hearing-1	t105	text	L	-	build/config.json (fixed words of the card)
+hearing-1	t106	text	21 · R-ND	-	build/config.json (fixed words of the card)
+hearing-1	t107	text	Cramer	-	build/config.json (fixed words of the card)
+hearing-1	t108	text	E	-	build/config.json (fixed words of the card)
+hearing-1	t109	text	P	-	build/config.json (fixed words of the card)
+hearing-1	t110	text	L	-	build/config.json (fixed words of the card)
+hearing-1	t111	text	22 · D-MD	-	build/config.json (fixed words of the card)
+hearing-1	t112	text	Alsobrooks	-	build/config.json (fixed words of the card)
+hearing-1	t113	text	E	-	build/config.json (fixed words of the card)
+hearing-1	t114	text	P	-	build/config.json (fixed words of the card)
+hearing-1	t115	text	L	-	build/config.json (fixed words of the card)
+hearing-1	t116	text	23 · R-OH	-	build/config.json (fixed words of the card)
+hearing-1	t117	text	Moreno	-	build/config.json (fixed words of the card)
+hearing-1	t118	text	E	-	build/config.json (fixed words of the card)
+hearing-1	t119	text	P	-	build/config.json (fixed words of the card)
+hearing-1	t120	text	L	-	build/config.json (fixed words of the card)
+hearing-1	t121	text	24 · R-PA	24	hearing_ties.tsv
+hearing-1	t122	text	McCormick	-	build/config.json (fixed words of the card)
+hearing-1	t123	text	E	-	build/config.json (fixed words of the card)
+hearing-1	t124	text	P	-	build/config.json (fixed words of the card)
+hearing-1	t125	text	L	-	build/config.json (fixed words of the card)
+hearing-1	t126	text	E	-	build/config.json (fixed words of the card)
+hearing-1	t127	text	people who list Anthropic as their employer	-	build/config.json (fixed words of the card)
+hearing-1	t128	text	P	-	build/config.json (fixed words of the card)
+hearing-1	t129	text	Anthropic’s PAC	-	build/config.json (fixed words of the card)
+hearing-1	t130	text	L	-	build/config.json (fixed words of the card)
+hearing-1	t131	text	lobbyists named on lobbying filings for Anthropic. Filled: money on record.	-	build/config.json (fixed words of the card)
+hearing-1	t132	text	$1,093,940	-	build/config.json (fixed words of the card)
+hearing-1	t133	text	from people who list Anthropic as their employer	-	build/config.json (fixed words of the card)
+hearing-1	t134	text	to 17 of the 24	24; 17	hearing_ties.tsv
+hearing-1	t135	text	$26,500	-	build/config.json (fixed words of the card)
+hearing-1	t136	text	from Anthropic’s PAC	-	build/config.json (fixed words of the card)
+hearing-1	t137	text	to 11 of the 24	24; 11	hearing_ties.tsv
+hearing-1	t138	text	$75,800	-	build/config.json (fixed words of the card)
+hearing-1	t139	text	from lobbyists named on those filings	-	build/config.json (fixed words of the card)
+hearing-1	t140	text	to 16 of the 24	24; 16	hearing_ties.tsv
+hearing-1	t141	text	None from any of the three:	-	build/config.json (fixed words of the card)
+hearing-1	t142	text	Warren, Crapo, Tillis, Kennedy.	-	build/config.json (fixed words of the card)
+hearing-1	t143	text	Why Anthropic, at a hearing on export controls:	-	build/config.json (fixed words of the card)
+hearing-1	t144	text	on June 10, 2026 Anthropic wrote to the committee’s chair and ranking member that Congress should “close loopholes allowing PRC AI labs to access advanced US chips, and penalize PRC labs responsible for distillation attacks.”	20	hearing_ties.tsv
+hearing-1	t145	text	Seats in order of first speaking. All 24 members spoke.	24	hearing_ties.tsv
+hearing-1	t146	text	A person’s gift is that person’s own money; employer as filed. A record shows dates and amounts, not a motive.	-	build/config.json (fixed words of the card)
+hearing-1	t147	text	Sources: the committee’s captions and roster; FEC reports of the senators’ committees and of Anthropic’s PAC; Senate lobbying filings; Anthropic’s letter of June 10, 2026. Built Dec. 17, 2026. Counted by script; not checked by a person.	20; 17	hearing_ties.tsv
+hearing-1	sq001	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-1	sq002	mark: square	-	empty	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-1	sq003	mark: square	-	empty	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-1	sq004	mark: square	-	empty	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-1	sq005	mark: square	-	empty	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-1	sq006	mark: square	-	empty	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-1	sq007	mark: square	-	empty	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-1	sq008	mark: square	-	empty	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-1	sq009	mark: square	-	empty	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-1	sq010	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-1	sq011	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-1	sq012	mark: square	-	empty	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-1	sq013	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-1	sq014	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-1	sq015	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-1	sq016	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-1	sq017	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-1	sq018	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-1	sq019	mark: square	-	empty	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-1	sq020	mark: square	-	empty	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-1	sq021	mark: square	-	empty	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-1	sq022	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-1	sq023	mark: square	-	empty	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-1	sq024	mark: square	-	empty	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-1	sq025	mark: square	-	empty	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-1	sq026	mark: square	-	empty	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-1	sq027	mark: square	-	empty	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-1	sq028	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-1	sq029	mark: square	-	empty	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-1	sq030	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-1	sq031	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-1	sq032	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-1	sq033	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-1	sq034	mark: square	-	empty	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-1	sq035	mark: square	-	empty	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-1	sq036	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-1	sq037	mark: square	-	empty	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-1	sq038	mark: square	-	empty	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-1	sq039	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-1	sq040	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-1	sq041	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-1	sq042	mark: square	-	empty	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-1	sq043	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-1	sq044	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-1	sq045	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-1	sq046	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-1	sq047	mark: square	-	empty	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-1	sq048	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-1	sq049	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-1	sq050	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-1	sq051	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-1	sq052	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-1	sq053	mark: square	-	empty	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-1	sq054	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-1	sq055	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-1	sq056	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-1	sq057	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-1	sq058	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-1	sq059	mark: square	-	empty	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-1	sq060	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-1	sq061	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-1	sq062	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-1	sq063	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-1	sq064	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-1	sq065	mark: square	-	empty	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-1	sq066	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-1	sq067	mark: square	-	empty	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-1	sq068	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-1	sq069	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-1	sq070	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-1	sq071	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-1	sq072	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-1	sq073	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-1	sq074	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-1	sq075	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-2	t001	text	Senate Banking · Lutnick hearing, Dec. 17	1; 17	hearing_ties.tsv; rankings.tsv rank_counted
+hearing-2	t002	text	2 / 6	-	build/config.json (fixed words of the card)
+hearing-2	t003	text	The money	-	build/config.json (fixed words of the card)
+hearing-2	t004	text	Three of the Senate’s four largest recipients of Anthropic employees’ money sat on the panel	-	build/config.json (fixed words of the card)
+hearing-2	t005	text	Each senator who spoke, by gifts from people who list Anthropic as their employer, with the rank among all 100 senators.	1	rankings.tsv rank_counted
+hearing-2	t006	text	Senator	-	build/config.json (fixed words of the card)
+hearing-2	t007	text	Gifts from people who list Anthropic as employer	-	build/config.json (fixed words of the card)
+hearing-2	t008	text	Rank	-	build/config.json (fixed words of the card)
+hearing-2	t009	text	Ricketts	-	build/config.json (fixed words of the card)
+hearing-2	t010	text	R-NE	-	build/config.json (fixed words of the card)
+hearing-2	t011	text	$234,500	3; 4	rankings.tsv rank_counted
+hearing-2	t012	text	#1	1	rankings.tsv rank_counted
+hearing-2	t013	text	Rounds	-	build/config.json (fixed words of the card)
+hearing-2	t014	text	R-SD	-	build/config.json (fixed words of the card)
+hearing-2	t015	text	$161,600	1; 60; 61	rankings.tsv rank_counted
+hearing-2	t016	text	#3	3	rankings.tsv rank_counted
+hearing-2	t017	text	Warner	-	build/config.json (fixed words of the card)
+hearing-2	t018	text	D-VA	-	build/config.json (fixed words of the card)
+hearing-2	t019	text	$133,000	1; 3	rankings.tsv rank_counted
+hearing-2	t020	text	#4	4	rankings.tsv rank_counted
+hearing-2	t021	text	McCormick	-	build/config.json (fixed words of the card)
+hearing-2	t022	text	R-PA	-	build/config.json (fixed words of the card)
+hearing-2	t023	text	$91,000	1	rankings.tsv rank_counted
+hearing-2	t024	text	#14	1; 4; 14	rankings.tsv rank_counted
+hearing-2	t025	text	Van Hollen	-	build/config.json (fixed words of the card)
+hearing-2	t026	text	D-MD	-	build/config.json (fixed words of the card)
+hearing-2	t027	text	$84,000	4	rankings.tsv rank_counted
+hearing-2	t028	text	#18	1; 18	rankings.tsv rank_counted
+hearing-2	t029	text	Scott	-	build/config.json (fixed words of the card)
+hearing-2	t030	text	R-SC	-	build/config.json (fixed words of the card)
+hearing-2	t031	text	$75,000	-	build/config.json (fixed words of the card)
+hearing-2	t032	text	#19	1; 19	rankings.tsv rank_counted
+hearing-2	t033	text	Britt	-	build/config.json (fixed words of the card)
+hearing-2	t034	text	R-AL	-	build/config.json (fixed words of the card)
+hearing-2	t035	text	$69,500	-	build/config.json (fixed words of the card)
+hearing-2	t036	text	#20	20	rankings.tsv rank_counted
+hearing-2	t037	text	Banks	-	build/config.json (fixed words of the card)
+hearing-2	t038	text	R-IN	-	build/config.json (fixed words of the card)
+hearing-2	t039	text	$67,000	-	build/config.json (fixed words of the card)
+hearing-2	t040	text	#22	22	rankings.tsv rank_counted
+hearing-2	t041	text	Reed	-	build/config.json (fixed words of the card)
+hearing-2	t042	text	D-RI	-	build/config.json (fixed words of the card)
+hearing-2	t043	text	$58,500	-	build/config.json (fixed words of the card)
+hearing-2	t044	text	#28	28	rankings.tsv rank_counted
+hearing-2	t045	text	Cramer	-	build/config.json (fixed words of the card)
+hearing-2	t046	text	R-ND	-	build/config.json (fixed words of the card)
+hearing-2	t047	text	$57,000	-	build/config.json (fixed words of the card)
+hearing-2	t048	text	#29	29	rankings.tsv rank_counted
+hearing-2	t049	text	Warnock	-	build/config.json (fixed words of the card)
+hearing-2	t050	text	D-GA	-	build/config.json (fixed words of the card)
+hearing-2	t051	text	$40,000	4	rankings.tsv rank_counted
+hearing-2	t052	text	#36	3; 36	rankings.tsv rank_counted
+hearing-2	t053	text	Cortez Masto	-	build/config.json (fixed words of the card)
+hearing-2	t054	text	D-NV	-	build/config.json (fixed words of the card)
+hearing-2	t055	text	$10,000	1	rankings.tsv rank_counted
+hearing-2	t056	text	#44	4; 44	rankings.tsv rank_counted
+hearing-2	t057	text	Hagerty	-	build/config.json (fixed words of the card)
+hearing-2	t058	text	R-TN	-	build/config.json (fixed words of the card)
+hearing-2	t059	text	$7,000	-	build/config.json (fixed words of the card)
+hearing-2	t060	text	#48	4; 48	rankings.tsv rank_counted
+hearing-2	t061	text	Blunt Rochester	-	build/config.json (fixed words of the card)
+hearing-2	t062	text	D-DE	-	build/config.json (fixed words of the card)
+hearing-2	t063	text	$5,000	-	build/config.json (fixed words of the card)
+hearing-2	t064	text	#54	4; 54	rankings.tsv rank_counted
+hearing-2	t065	text	Kim	-	build/config.json (fixed words of the card)
+hearing-2	t066	text	D-NJ	-	build/config.json (fixed words of the card)
+hearing-2	t067	text	$500	-	build/config.json (fixed words of the card)
+hearing-2	t068	text	#59	59	rankings.tsv rank_counted
+hearing-2	t069	text	Gallego	-	build/config.json (fixed words of the card)
+hearing-2	t070	text	D-AZ	-	build/config.json (fixed words of the card)
+hearing-2	t071	text	$320	3; 20	rankings.tsv rank_counted
+hearing-2	t072	text	#60	60	rankings.tsv rank_counted
+hearing-2	t073	text	Alsobrooks	-	build/config.json (fixed words of the card)
+hearing-2	t074	text	D-MD	-	build/config.json (fixed words of the card)
+hearing-2	t075	text	$20	20	rankings.tsv rank_counted
+hearing-2	t076	text	#61	1; 61	rankings.tsv rank_counted
+hearing-2	t077	text	Ricketts #1, Rounds #3, Warner #4	1; 3; 4	rankings.tsv rank_counted
+hearing-2	t078	text	of all 100 senators; the Senate’s #2, Jon Ossoff, is not on the committee. 17 of the 24 who spoke have such gifts, $1,093,940 in all. None on record: Warren, Crapo, Tillis, Kennedy, Smith, Lummis, Moreno.	1; 3; 4; 17	hearing_ties.tsv; rankings.tsv rank_counted
+hearing-2	t079	text	A person’s gift is that person’s own money; employer as filed. A record shows dates and amounts, not a motive.	-	build/config.json (fixed words of the card)
+hearing-2	t080	text	Sources: FEC reports of each senator’s campaign, leadership PAC and joint fundraising committees on file Nov. 26, 2026; a gift refunded the same day is left out. Built Dec. 17, 2026. Counted by script; not checked by a person.	1; 20; 17	hearing_ties.tsv; rankings.tsv rank_counted
+hearing-2	bar001	mark: bar length	-	100.0%	record/hearing_ties.tsv or record/speakers/term_search.tsv (the row the bar stands for)
+hearing-2	bar002	mark: bar length	-	68.9%	record/hearing_ties.tsv or record/speakers/term_search.tsv (the row the bar stands for)
+hearing-2	bar003	mark: bar length	-	56.7%	record/hearing_ties.tsv or record/speakers/term_search.tsv (the row the bar stands for)
+hearing-2	bar004	mark: bar length	-	38.8%	record/hearing_ties.tsv or record/speakers/term_search.tsv (the row the bar stands for)
+hearing-2	bar005	mark: bar length	-	35.8%	record/hearing_ties.tsv or record/speakers/term_search.tsv (the row the bar stands for)
+hearing-2	bar006	mark: bar length	-	32.0%	record/hearing_ties.tsv or record/speakers/term_search.tsv (the row the bar stands for)
+hearing-2	bar007	mark: bar length	-	29.6%	record/hearing_ties.tsv or record/speakers/term_search.tsv (the row the bar stands for)
+hearing-2	bar008	mark: bar length	-	28.6%	record/hearing_ties.tsv or record/speakers/term_search.tsv (the row the bar stands for)
+hearing-2	bar009	mark: bar length	-	24.9%	record/hearing_ties.tsv or record/speakers/term_search.tsv (the row the bar stands for)
+hearing-2	bar010	mark: bar length	-	24.3%	record/hearing_ties.tsv or record/speakers/term_search.tsv (the row the bar stands for)
+hearing-2	bar011	mark: bar length	-	17.1%	record/hearing_ties.tsv or record/speakers/term_search.tsv (the row the bar stands for)
+hearing-2	bar012	mark: bar length	-	4.3%	record/hearing_ties.tsv or record/speakers/term_search.tsv (the row the bar stands for)
+hearing-2	bar013	mark: bar length	-	3.0%	record/hearing_ties.tsv or record/speakers/term_search.tsv (the row the bar stands for)
+hearing-2	bar014	mark: bar length	-	2.1%	record/hearing_ties.tsv or record/speakers/term_search.tsv (the row the bar stands for)
+hearing-2	bar015	mark: bar length	-	0.2%	record/hearing_ties.tsv or record/speakers/term_search.tsv (the row the bar stands for)
+hearing-2	bar016	mark: bar length	-	0.1%	record/hearing_ties.tsv or record/speakers/term_search.tsv (the row the bar stands for)
+hearing-2	bar017	mark: bar length	-	0.0%	record/hearing_ties.tsv or record/speakers/term_search.tsv (the row the bar stands for)
+hearing-3	t001	text	Senate Banking · Lutnick hearing, Dec. 17	-	build/config.json (fixed words of the card)
+hearing-3	t002	text	3 / 6	-	build/config.json (fixed words of the card)
+hearing-3	t003	text	The microphone	-	build/config.json (fixed words of the card)
+hearing-3	t004	text	The chair and the ranking member spoke longest: Scott has $75,000 of Anthropic employees’ money, Warren none from Anthropic’s side	-	build/config.json (fixed words of the card)
+hearing-3	t005	text	Each senator’s own speaking time, added up from the committee’s captions. Lutnick’s answers are not counted. Grey rows: no money from any of the three.	-	build/config.json (fixed words of the card)
+hearing-3	t006	text	Senator	-	build/config.json (fixed words of the card)
+hearing-3	t007	text	Time speaking	-	build/config.json (fixed words of the card)
+hearing-3	t008	text	Employees	-	build/config.json (fixed words of the card)
+hearing-3	t009	text	Scott	-	build/config.json (fixed words of the card)
+hearing-3	t010	text	R-SC	-	build/config.json (fixed words of the card)
+hearing-3	t011	text	21:41	21:41	record/speakers/speakers.tsv
+hearing-3	t012	text	E	-	build/config.json (fixed words of the card)
+hearing-3	t013	text	P	-	build/config.json (fixed words of the card)
+hearing-3	t014	text	L	-	build/config.json (fixed words of the card)
+hearing-3	t015	text	$75,000	-	build/config.json (fixed words of the card)
+hearing-3	t016	text	Warren	-	build/config.json (fixed words of the card)
+hearing-3	t017	text	D-MA	-	build/config.json (fixed words of the card)
+hearing-3	t018	text	16:55	16:55	record/speakers/speakers.tsv
+hearing-3	t019	text	E	-	build/config.json (fixed words of the card)
+hearing-3	t020	text	P	-	build/config.json (fixed words of the card)
+hearing-3	t021	text	L	-	build/config.json (fixed words of the card)
+hearing-3	t022	text	none	-	build/config.json (fixed words of the card)
+hearing-3	t023	text	Kim	-	build/config.json (fixed words of the card)
+hearing-3	t024	text	D-NJ	-	build/config.json (fixed words of the card)
+hearing-3	t025	text	5:15	5:15	record/speakers/speakers.tsv
+hearing-3	t026	text	E	-	build/config.json (fixed words of the card)
+hearing-3	t027	text	P	-	build/config.json (fixed words of the card)
+hearing-3	t028	text	L	-	build/config.json (fixed words of the card)
+hearing-3	t029	text	$500	-	build/config.json (fixed words of the card)
+hearing-3	t030	text	Van Hollen	-	build/config.json (fixed words of the card)
+hearing-3	t031	text	D-MD	-	build/config.json (fixed words of the card)
+hearing-3	t032	text	5:13	5:13	record/speakers/speakers.tsv
+hearing-3	t033	text	E	-	build/config.json (fixed words of the card)
+hearing-3	t034	text	P	-	build/config.json (fixed words of the card)
+hearing-3	t035	text	L	-	build/config.json (fixed words of the card)
+hearing-3	t036	text	$84,000	-	build/config.json (fixed words of the card)
+hearing-3	t037	text	Tillis	-	build/config.json (fixed words of the card)
+hearing-3	t038	text	R-NC	-	build/config.json (fixed words of the card)
+hearing-3	t039	text	5:11	5:11; 5:11	record/speakers/speakers.tsv
+hearing-3	t040	text	E	-	build/config.json (fixed words of the card)
+hearing-3	t041	text	P	-	build/config.json (fixed words of the card)
+hearing-3	t042	text	L	-	build/config.json (fixed words of the card)
+hearing-3	t043	text	none	-	build/config.json (fixed words of the card)
+hearing-3	t044	text	Alsobrooks	-	build/config.json (fixed words of the card)
+hearing-3	t045	text	D-MD	-	build/config.json (fixed words of the card)
+hearing-3	t046	text	5:11	5:11; 5:11	record/speakers/speakers.tsv
+hearing-3	t047	text	E	-	build/config.json (fixed words of the card)
+hearing-3	t048	text	P	-	build/config.json (fixed words of the card)
+hearing-3	t049	text	L	-	build/config.json (fixed words of the card)
+hearing-3	t050	text	$20	-	build/config.json (fixed words of the card)
+hearing-3	t051	text	Kennedy	-	build/config.json (fixed words of the card)
+hearing-3	t052	text	R-LA	-	build/config.json (fixed words of the card)
+hearing-3	t053	text	5:05	5:05	record/speakers/speakers.tsv
+hearing-3	t054	text	E	-	build/config.json (fixed words of the card)
+hearing-3	t055	text	P	-	build/config.json (fixed words of the card)
+hearing-3	t056	text	L	-	build/config.json (fixed words of the card)
+hearing-3	t057	text	none	-	build/config.json (fixed words of the card)
+hearing-3	t058	text	Britt	-	build/config.json (fixed words of the card)
+hearing-3	t059	text	R-AL	-	build/config.json (fixed words of the card)
+hearing-3	t060	text	4:43	4:43	record/speakers/speakers.tsv
+hearing-3	t061	text	E	-	build/config.json (fixed words of the card)
+hearing-3	t062	text	P	-	build/config.json (fixed words of the card)
+hearing-3	t063	text	L	-	build/config.json (fixed words of the card)
+hearing-3	t064	text	$69,500	-	build/config.json (fixed words of the card)
+hearing-3	t065	text	Warnock	-	build/config.json (fixed words of the card)
+hearing-3	t066	text	D-GA	-	build/config.json (fixed words of the card)
+hearing-3	t067	text	4:39	4:39	record/speakers/speakers.tsv
+hearing-3	t068	text	E	-	build/config.json (fixed words of the card)
+hearing-3	t069	text	P	-	build/config.json (fixed words of the card)
+hearing-3	t070	text	L	-	build/config.json (fixed words of the card)
+hearing-3	t071	text	$40,000	-	build/config.json (fixed words of the card)
+hearing-3	t072	text	McCormick	-	build/config.json (fixed words of the card)
+hearing-3	t073	text	R-PA	-	build/config.json (fixed words of the card)
+hearing-3	t074	text	4:38	4:38	record/speakers/speakers.tsv
+hearing-3	t075	text	E	-	build/config.json (fixed words of the card)
+hearing-3	t076	text	P	-	build/config.json (fixed words of the card)
+hearing-3	t077	text	L	-	build/config.json (fixed words of the card)
+hearing-3	t078	text	$91,000	-	build/config.json (fixed words of the card)
+hearing-3	t079	text	Blunt Rochester	-	build/config.json (fixed words of the card)
+hearing-3	t080	text	D-DE	-	build/config.json (fixed words of the card)
+hearing-3	t081	text	4:37	4:37	record/speakers/speakers.tsv
+hearing-3	t082	text	E	-	build/config.json (fixed words of the card)
+hearing-3	t083	text	P	-	build/config.json (fixed words of the card)
+hearing-3	t084	text	L	-	build/config.json (fixed words of the card)
+hearing-3	t085	text	$5,000	-	build/config.json (fixed words of the card)
+hearing-3	t086	text	Banks	-	build/config.json (fixed words of the card)
+hearing-3	t087	text	R-IN	-	build/config.json (fixed words of the card)
+hearing-3	t088	text	4:14	4:14	record/speakers/speakers.tsv
+hearing-3	t089	text	E	-	build/config.json (fixed words of the card)
+hearing-3	t090	text	P	-	build/config.json (fixed words of the card)
+hearing-3	t091	text	L	-	build/config.json (fixed words of the card)
+hearing-3	t092	text	$67,000	-	build/config.json (fixed words of the card)
+hearing-3	t093	text	Reed	-	build/config.json (fixed words of the card)
+hearing-3	t094	text	D-RI	-	build/config.json (fixed words of the card)
+hearing-3	t095	text	4:10	4:10	record/speakers/speakers.tsv
+hearing-3	t096	text	E	-	build/config.json (fixed words of the card)
+hearing-3	t097	text	P	-	build/config.json (fixed words of the card)
+hearing-3	t098	text	L	-	build/config.json (fixed words of the card)
+hearing-3	t099	text	$58,500	-	build/config.json (fixed words of the card)
+hearing-3	t100	text	Cortez Masto	-	build/config.json (fixed words of the card)
+hearing-3	t101	text	D-NV	-	build/config.json (fixed words of the card)
+hearing-3	t102	text	4:08	4:08	record/speakers/speakers.tsv
+hearing-3	t103	text	E	-	build/config.json (fixed words of the card)
+hearing-3	t104	text	P	-	build/config.json (fixed words of the card)
+hearing-3	t105	text	L	-	build/config.json (fixed words of the card)
+hearing-3	t106	text	$10,000	-	build/config.json (fixed words of the card)
+hearing-3	t107	text	Smith	-	build/config.json (fixed words of the card)
+hearing-3	t108	text	D-MN	-	build/config.json (fixed words of the card)
+hearing-3	t109	text	4:05	4:05	record/speakers/speakers.tsv
+hearing-3	t110	text	E	-	build/config.json (fixed words of the card)
+hearing-3	t111	text	P	-	build/config.json (fixed words of the card)
+hearing-3	t112	text	L	-	build/config.json (fixed words of the card)
+hearing-3	t113	text	none	-	build/config.json (fixed words of the card)
+hearing-3	t114	text	Gallego	-	build/config.json (fixed words of the card)
+hearing-3	t115	text	D-AZ	-	build/config.json (fixed words of the card)
+hearing-3	t116	text	4:04	4:04	record/speakers/speakers.tsv
+hearing-3	t117	text	E	-	build/config.json (fixed words of the card)
+hearing-3	t118	text	P	-	build/config.json (fixed words of the card)
+hearing-3	t119	text	L	-	build/config.json (fixed words of the card)
+hearing-3	t120	text	$320	-	build/config.json (fixed words of the card)
+hearing-3	t121	text	Rounds	-	build/config.json (fixed words of the card)
+hearing-3	t122	text	R-SD	-	build/config.json (fixed words of the card)
+hearing-3	t123	text	3:44	3:44	record/speakers/speakers.tsv
+hearing-3	t124	text	E	-	build/config.json (fixed words of the card)
+hearing-3	t125	text	P	-	build/config.json (fixed words of the card)
+hearing-3	t126	text	L	-	build/config.json (fixed words of the card)
+hearing-3	t127	text	$161,600	-	build/config.json (fixed words of the card)
+hearing-3	t128	text	Warner	-	build/config.json (fixed words of the card)
+hearing-3	t129	text	D-VA	-	build/config.json (fixed words of the card)
+hearing-3	t130	text	3:28	3:28	record/speakers/speakers.tsv
+hearing-3	t131	text	E	-	build/config.json (fixed words of the card)
+hearing-3	t132	text	P	-	build/config.json (fixed words of the card)
+hearing-3	t133	text	L	-	build/config.json (fixed words of the card)
+hearing-3	t134	text	$133,000	-	build/config.json (fixed words of the card)
+hearing-3	t135	text	Hagerty	-	build/config.json (fixed words of the card)
+hearing-3	t136	text	R-TN	-	build/config.json (fixed words of the card)
+hearing-3	t137	text	3:20	3:20	record/speakers/speakers.tsv
+hearing-3	t138	text	E	-	build/config.json (fixed words of the card)
+hearing-3	t139	text	P	-	build/config.json (fixed words of the card)
+hearing-3	t140	text	L	-	build/config.json (fixed words of the card)
+hearing-3	t141	text	$7,000	-	build/config.json (fixed words of the card)
+hearing-3	t142	text	Ricketts	-	build/config.json (fixed words of the card)
+hearing-3	t143	text	R-NE	-	build/config.json (fixed words of the card)
+hearing-3	t144	text	3:02	3:02	record/speakers/speakers.tsv
+hearing-3	t145	text	E	-	build/config.json (fixed words of the card)
+hearing-3	t146	text	P	-	build/config.json (fixed words of the card)
+hearing-3	t147	text	L	-	build/config.json (fixed words of the card)
+hearing-3	t148	text	$234,500	-	build/config.json (fixed words of the card)
+hearing-3	t149	text	Cramer	-	build/config.json (fixed words of the card)
+hearing-3	t150	text	R-ND	-	build/config.json (fixed words of the card)
+hearing-3	t151	text	2:26	2:26	record/speakers/speakers.tsv
+hearing-3	t152	text	E	-	build/config.json (fixed words of the card)
+hearing-3	t153	text	P	-	build/config.json (fixed words of the card)
+hearing-3	t154	text	L	-	build/config.json (fixed words of the card)
+hearing-3	t155	text	$57,000	-	build/config.json (fixed words of the card)
+hearing-3	t156	text	Moreno	-	build/config.json (fixed words of the card)
+hearing-3	t157	text	R-OH	-	build/config.json (fixed words of the card)
+hearing-3	t158	text	2:16	2:16	record/speakers/speakers.tsv
+hearing-3	t159	text	E	-	build/config.json (fixed words of the card)
+hearing-3	t160	text	P	-	build/config.json (fixed words of the card)
+hearing-3	t161	text	L	-	build/config.json (fixed words of the card)
+hearing-3	t162	text	none	-	build/config.json (fixed words of the card)
+hearing-3	t163	text	Lummis	-	build/config.json (fixed words of the card)
+hearing-3	t164	text	R-WY	-	build/config.json (fixed words of the card)
+hearing-3	t165	text	2:00	2:00	record/speakers/speakers.tsv
+hearing-3	t166	text	E	-	build/config.json (fixed words of the card)
+hearing-3	t167	text	P	-	build/config.json (fixed words of the card)
+hearing-3	t168	text	L	-	build/config.json (fixed words of the card)
+hearing-3	t169	text	none	-	build/config.json (fixed words of the card)
+hearing-3	t170	text	Crapo	-	build/config.json (fixed words of the card)
+hearing-3	t171	text	R-ID	-	build/config.json (fixed words of the card)
+hearing-3	t172	text	1:57	1:57	record/speakers/speakers.tsv
+hearing-3	t173	text	E	-	build/config.json (fixed words of the card)
+hearing-3	t174	text	P	-	build/config.json (fixed words of the card)
+hearing-3	t175	text	L	-	build/config.json (fixed words of the card)
+hearing-3	t176	text	none	-	build/config.json (fixed words of the card)
+hearing-3	t177	text	E	-	build/config.json (fixed words of the card)
+hearing-3	t178	text	people who list Anthropic as their employer	-	build/config.json (fixed words of the card)
+hearing-3	t179	text	P	-	build/config.json (fixed words of the card)
+hearing-3	t180	text	Anthropic’s PAC	-	build/config.json (fixed words of the card)
+hearing-3	t181	text	L	-	build/config.json (fixed words of the card)
+hearing-3	t182	text	lobbyists named on lobbying filings for Anthropic. Filled: money on record.	-	build/config.json (fixed words of the card)
+hearing-3	t183	text	Scott 21:41, Warren 16:55.	21:41; 16:55	record/speakers/speakers.tsv
+hearing-3	t184	text	Scott chaired; Warren gave the minority’s opening statement and a closing round. The largest recipients: Ricketts (#1) 3:02, Rounds (#3) 3:44, Warner (#4) 3:28. Lutnick spoke 72 minutes of the hearing’s 3 hours 18 minutes.	3:44; 3:28; 3:02; 72; 3 hours 18 minutes	check.txt elapsed; record/speakers/speakers.tsv; turns.tsv witness_seconds
+hearing-3	t185	text	A person’s gift is that person’s own money; employer as filed. A record shows dates and amounts, not a motive.	-	build/config.json (fixed words of the card)
+hearing-3	t186	text	Sources: the committee’s webcast captions, each caption assigned to a speaker and summed by script;	-	build/config.json (fixed words of the card)
+hearing-3	t187	text	C-SPAN’s	-	build/config.json (fixed words of the card)
+hearing-3	t188	text	transcript for the cross-check. Built Dec. 17, 2026. Counted by script; not checked by a person.	-	build/config.json (fixed words of the card)
+hearing-3	bar001	mark: bar length	-	100.0%	record/hearing_ties.tsv or record/speakers/term_search.tsv (the row the bar stands for)
+hearing-3	bar002	mark: bar length	-	78.0%	record/hearing_ties.tsv or record/speakers/term_search.tsv (the row the bar stands for)
+hearing-3	bar003	mark: bar length	-	24.2%	record/hearing_ties.tsv or record/speakers/term_search.tsv (the row the bar stands for)
+hearing-3	bar004	mark: bar length	-	24.0%	record/hearing_ties.tsv or record/speakers/term_search.tsv (the row the bar stands for)
+hearing-3	bar005	mark: bar length	-	23.9%	record/hearing_ties.tsv or record/speakers/term_search.tsv (the row the bar stands for)
+hearing-3	bar006	mark: bar length	-	23.9%	record/hearing_ties.tsv or record/speakers/term_search.tsv (the row the bar stands for)
+hearing-3	bar007	mark: bar length	-	23.4%	record/hearing_ties.tsv or record/speakers/term_search.tsv (the row the bar stands for)
+hearing-3	bar008	mark: bar length	-	21.8%	record/hearing_ties.tsv or record/speakers/term_search.tsv (the row the bar stands for)
+hearing-3	bar009	mark: bar length	-	21.5%	record/hearing_ties.tsv or record/speakers/term_search.tsv (the row the bar stands for)
+hearing-3	bar010	mark: bar length	-	21.4%	record/hearing_ties.tsv or record/speakers/term_search.tsv (the row the bar stands for)
+hearing-3	bar011	mark: bar length	-	21.3%	record/hearing_ties.tsv or record/speakers/term_search.tsv (the row the bar stands for)
+hearing-3	bar012	mark: bar length	-	19.5%	record/hearing_ties.tsv or record/speakers/term_search.tsv (the row the bar stands for)
+hearing-3	bar013	mark: bar length	-	19.2%	record/hearing_ties.tsv or record/speakers/term_search.tsv (the row the bar stands for)
+hearing-3	bar014	mark: bar length	-	19.1%	record/hearing_ties.tsv or record/speakers/term_search.tsv (the row the bar stands for)
+hearing-3	bar015	mark: bar length	-	18.8%	record/hearing_ties.tsv or record/speakers/term_search.tsv (the row the bar stands for)
+hearing-3	bar016	mark: bar length	-	18.8%	record/hearing_ties.tsv or record/speakers/term_search.tsv (the row the bar stands for)
+hearing-3	bar017	mark: bar length	-	17.2%	record/hearing_ties.tsv or record/speakers/term_search.tsv (the row the bar stands for)
+hearing-3	bar018	mark: bar length	-	16.0%	record/hearing_ties.tsv or record/speakers/term_search.tsv (the row the bar stands for)
+hearing-3	bar019	mark: bar length	-	15.4%	record/hearing_ties.tsv or record/speakers/term_search.tsv (the row the bar stands for)
+hearing-3	bar020	mark: bar length	-	14.0%	record/hearing_ties.tsv or record/speakers/term_search.tsv (the row the bar stands for)
+hearing-3	bar021	mark: bar length	-	11.2%	record/hearing_ties.tsv or record/speakers/term_search.tsv (the row the bar stands for)
+hearing-3	bar022	mark: bar length	-	10.4%	record/hearing_ties.tsv or record/speakers/term_search.tsv (the row the bar stands for)
+hearing-3	bar023	mark: bar length	-	9.2%	record/hearing_ties.tsv or record/speakers/term_search.tsv (the row the bar stands for)
+hearing-3	bar024	mark: bar length	-	9.0%	record/hearing_ties.tsv or record/speakers/term_search.tsv (the row the bar stands for)
+hearing-3	sq001	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-3	sq002	mark: square	-	empty	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-3	sq003	mark: square	-	empty	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-3	sq004	mark: square	-	empty	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-3	sq005	mark: square	-	empty	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-3	sq006	mark: square	-	empty	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-3	sq007	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-3	sq008	mark: square	-	empty	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-3	sq009	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-3	sq010	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-3	sq011	mark: square	-	empty	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-3	sq012	mark: square	-	empty	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-3	sq013	mark: square	-	empty	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-3	sq014	mark: square	-	empty	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-3	sq015	mark: square	-	empty	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-3	sq016	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-3	sq017	mark: square	-	empty	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-3	sq018	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-3	sq019	mark: square	-	empty	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-3	sq020	mark: square	-	empty	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-3	sq021	mark: square	-	empty	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-3	sq022	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-3	sq023	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-3	sq024	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-3	sq025	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-3	sq026	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-3	sq027	mark: square	-	empty	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-3	sq028	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-3	sq029	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-3	sq030	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-3	sq031	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-3	sq032	mark: square	-	empty	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-3	sq033	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-3	sq034	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-3	sq035	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-3	sq036	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-3	sq037	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-3	sq038	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-3	sq039	mark: square	-	empty	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-3	sq040	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-3	sq041	mark: square	-	empty	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-3	sq042	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-3	sq043	mark: square	-	empty	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-3	sq044	mark: square	-	empty	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-3	sq045	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-3	sq046	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-3	sq047	mark: square	-	empty	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-3	sq048	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-3	sq049	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-3	sq050	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-3	sq051	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-3	sq052	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-3	sq053	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-3	sq054	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-3	sq055	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-3	sq056	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-3	sq057	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-3	sq058	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-3	sq059	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-3	sq060	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-3	sq061	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-3	sq062	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-3	sq063	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-3	sq064	mark: square	-	empty	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-3	sq065	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-3	sq066	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-3	sq067	mark: square	-	empty	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-3	sq068	mark: square	-	empty	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-3	sq069	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-3	sq070	mark: square	-	empty	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-3	sq071	mark: square	-	empty	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-3	sq072	mark: square	-	empty	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-3	sq073	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-3	sq074	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-3	sq075	mark: square	-	filled	record/hearing_ties.tsv employees_usd, anthropac_usd, lobbyist_usd
+hearing-4	t001	text	Senate Banking · Lutnick hearing, Dec. 17	1	record/bills.tsv reports_either
+hearing-4	t002	text	4 / 6	6	member_named_bills
+hearing-4	t003	text	The bills before the committee	-	build/config.json (fixed words of the card)
+hearing-4	t004	text	Lobbying reports filed for Anthropic name five bills sent to this committee. 16 of the 24 back at least one	16; 6; 1; 2	member_named_bills; member_named_bills; record/bills.tsv; record/bills.tsv reports_either
+hearing-4	t005	text	Chip-export and model-theft bills referred to Senate Banking that a lobbying report filed for Anthropic names (the Senate bill or its House version), and who among the 24 sponsors or cosponsors each.	2	record/bills.tsv reports_either
+hearing-4	t006	text	Chip Security Act	-	build/config.json (fixed words of the card)
+hearing-4	t007	text	S. 1705	5; 5; 5; 1	member_named_bills; record/bills.tsv reports_either
+hearing-4	t008	text	11	11; 1	member_named_bills; record/bills.tsv reports_either
+hearing-4	t009	text	of 24	2	record/bills.tsv reports_either
+hearing-4	t010	text	Standards for chip security mechanisms. Lobbying reports filed for Anthropic that name it: 5, the first filed July 20, 2026.	5; 5; 6; 5; 2	member_named_bills; record/bills.tsv reports_either
+hearing-4	t011	text	Warren, Tillis, Kennedy, Cortez Masto, Lummis, Ricketts, Banks, Blunt Rochester, Cramer, Alsobrooks, McCormick	-	build/config.json (fixed words of the card)
+hearing-4	t012	text	MATCH Act	-	build/config.json (fixed words of the card)
+hearing-4	t013	text	S. 4281	8; 8; 1; 2	member_named_bills; record/bills.tsv reports_either
+hearing-4	t014	text	8	8; 8	member_named_bills; record/bills.tsv reports_either
+hearing-4	t015	text	of 24	2	record/bills.tsv reports_either
+hearing-4	t016	text	Export restrictions on semiconductor manufacturing equipment. Lobbying reports filed for Anthropic that name it: 5, the first filed July 20, 2026.	5; 5; 6; 5; 2	member_named_bills; record/bills.tsv reports_either
+hearing-4	t017	text	Ricketts (sponsor)	-	build/config.json (fixed words of the card)
+hearing-4	t018	text	, Warren, Crapo, Britt, Kim, Banks, Alsobrooks, McCormick	-	build/config.json (fixed words of the card)
+hearing-4	t019	text	AI OVERWATCH Act	-	build/config.json (fixed words of the card)
+hearing-4	t020	text	S. 4456	5; 5; 6; 5	member_named_bills; record/bills.tsv reports_either
+hearing-4	t021	text	6	6	member_named_bills
+hearing-4	t022	text	of 24	2	record/bills.tsv reports_either
+hearing-4	t023	text	License for the export of certain integrated circuits. Lobbying reports filed for Anthropic that name it: 8, the first filed April 19, 2026.	8; 6; 8; 1; 2	member_named_bills; record/bills.tsv reports_either
+hearing-4	t024	text	Banks (sponsor)	-	build/config.json (fixed words of the card)
+hearing-4	t025	text	, Warren, Cortez Masto, Ricketts, Blunt Rochester, McCormick	-	build/config.json (fixed words of the card)
+hearing-4	t026	text	BLADE Act	-	build/config.json (fixed words of the card)
+hearing-4	t027	text	S. 5252	5; 5; 5; 2	member_named_bills; record/bills.tsv reports_either
+hearing-4	t028	text	5	5; 5; 5	member_named_bills; record/bills.tsv reports_either
+hearing-4	t029	text	of 24	2	record/bills.tsv reports_either
+hearing-4	t030	text	Foreign adversaries extracting features of closed-source AI models. Lobbying reports filed for Anthropic that name it: 1, the first filed Oct. 20, 2026.	6; 1; 2	member_named_bills; record/bills.tsv reports_either
+hearing-4	t031	text	Hagerty (sponsor)	-	build/config.json (fixed words of the card)
+hearing-4	t032	text	, Scott, Cortez Masto, Kim, McCormick	-	build/config.json (fixed words of the card)
+hearing-4	t033	text	GAIN AI Act of 2025	5; 5; 5; 2	member_named_bills; record/bills.tsv reports_either
+hearing-4	t034	text	S. 3150	5; 5; 5; 1; 3	member_named_bills; record/bills.tsv reports_either
+hearing-4	t035	text	3	3	member_named_bills
+hearing-4	t036	text	of 24	2	record/bills.tsv reports_either
+hearing-4	t037	text	United States persons get priority for AI chips. Lobbying reports filed for Anthropic that name it: 2, the first filed Jan. 20, 2026.	6; 2	member_named_bills; record/bills.tsv reports_either
+hearing-4	t038	text	Banks (sponsor)	-	build/config.json (fixed words of the card)
+hearing-4	t039	text	, Warren, McCormick	-	build/config.json (fixed words of the card)
+hearing-4	t040	text	One mark a senator, in order of speaking; dark: the sponsor. None of the five: Reed, Rounds, Warner, Van Hollen, Smith, Warnock, Gallego, Moreno. Two other chip-export bills that were before the committee on Dec. 2, 2026 are in none of the lobbying reports filed for Anthropic: SAFE Chips Act of 2025 (S. 3374); Remote Access Security Act (S. 3519).	5; 5; 6; 5; 1; 3; 2	member_named_bills; record/bills.tsv reports_either
+hearing-4	t041	text	A lobbying report names a bill, not a position.	-	build/config.json (fixed words of the card)
+hearing-4	t042	text	A person’s gift is that person’s own money; employer as filed. A record shows dates and amounts, not a motive.	-	build/config.json (fixed words of the card)
+hearing-4	t043	text	Sources: Senate lobbying reports filed for Anthropic, 2025 Q1 through 2026 Q3; Congress.gov bill status files read Dec. 17, 2026. Built Dec. 17, 2026. Counted by script; not checked by a person.	5; 5; 6; 5; 1; 3; 2	member_named_bills; record/bills.tsv reports_either
+hearing-5	t001	text	Senate Banking · Lutnick hearing, Dec. 17	-	build/config.json (fixed words of the card)
+hearing-5	t002	text	5 / 6	-	build/config.json (fixed words of the card)
+hearing-5	t003	text	What was said	-	build/config.json (fixed words of the card)
+hearing-5	t004	text	In three hours on export controls, Anthropic was not named once	-	build/config.json (fixed words of the card)
+hearing-5	t005	text	The names said most were Nvidia (134 times) and Megaspeed (125). On Dec. 3, before the same committee, Anthropic was named twice.	134; 125; 4; 4; 134; 125; twice	record/dec3_term_search.tsv senate_hits (the Dec. 3 hearing; C-SPAN 2); term_search.tsv senate_hits
+hearing-5	t006	text	Times each name was said, by the committee’s captions	-	build/config.json (fixed words of the card)
+hearing-5	t007	text	Nvidia	-	build/config.json (fixed words of the card)
+hearing-5	t008	text	134	134; 4; 4; 134	term_search.tsv senate_hits
+hearing-5	t009	text	Megaspeed	-	build/config.json (fixed words of the card)
+hearing-5	t010	text	125	125; 125	term_search.tsv senate_hits
+hearing-5	t011	text	Huang	-	build/config.json (fixed words of the card)
+hearing-5	t012	text	69	69	term_search.tsv senate_hits
+hearing-5	t013	text	DeepSeek	-	build/config.json (fixed words of the card)
+hearing-5	t014	text	4	4; 4	term_search.tsv senate_hits
+hearing-5	t015	text	Huawei	-	build/config.json (fixed words of the card)
+hearing-5	t016	text	4	4; 4	term_search.tsv senate_hits
+hearing-5	t017	text	Anthropic	-	build/config.json (fixed words of the card)
+hearing-5	t018	text	0	0; 0	term_search.tsv senate_hits
+hearing-5	t019	text	OpenAI	-	build/config.json (fixed words of the card)
+hearing-5	t020	text	0	0; 0	term_search.tsv senate_hits
+hearing-5	t021	text	The record	-	build/config.json (fixed words of the card)
+hearing-5	t022	text	Jan. 20, 2026	0; 0	term_search.tsv senate_hits
+hearing-5	t023	text	A lobbying report filed for Anthropic names a bill sent to this committee, the first of five (card 4).	4; 4	term_search.tsv senate_hits
+hearing-5	t024	text	June 10, 2026	0; 0	term_search.tsv senate_hits
+hearing-5	t025	text	Anthropic writes to the committee’s leaders: Congress should “close loopholes allowing PRC AI labs to access advanced US chips, and penalize PRC labs responsible for distillation attacks.”	-	build/config.json (fixed words of the card)
+hearing-5	t026	text	Oct. 20, 2026	0; 0	term_search.tsv senate_hits
+hearing-5	t027	text	By this day the lobbying reports filed for Anthropic name all five.	-	build/config.json (fixed words of the card)
+hearing-5	t028	text	Dec. 3, 2026	0; 0	term_search.tsv senate_hits
+hearing-5	t029	text	At the committee’s hearing with Nvidia’s chief executive, Anthropic is named twice.	twice	record/dec3_term_search.tsv senate_hits (the Dec. 3 hearing; C-SPAN 2)
+hearing-5	t030	text	Dec. 17, 2026	0; 0	term_search.tsv senate_hits
+hearing-5	t031	text	At its hearing with the Secretary of Commerce, not once.	-	build/config.json (fixed words of the card)
+hearing-5	t032	text	Not said once: Anthropic, OpenAI, Altman, Amodei.	-	build/config.json (fixed words of the card)
+hearing-5	t033	text	A person’s gift is that person’s own money; employer as filed. A record shows dates and amounts, not a motive.	-	build/config.json (fixed words of the card)
+hearing-5	t034	text	Sources: the committee’s webcast captions and	-	build/config.json (fixed words of the card)
+hearing-5	t035	text	C-SPAN’s	-	build/config.json (fixed words of the card)
+hearing-5	t036	text	transcript (uncorrected); Anthropic’s letter; Senate lobbying reports. Built Dec. 17, 2026. Counted by script; not checked by a person.	0; 0	term_search.tsv senate_hits
+hearing-5	bar001	mark: bar length	-	100.0%	record/hearing_ties.tsv or record/speakers/term_search.tsv (the row the bar stands for)
+hearing-5	bar002	mark: bar length	-	93.3%	record/hearing_ties.tsv or record/speakers/term_search.tsv (the row the bar stands for)
+hearing-5	bar003	mark: bar length	-	51.5%	record/hearing_ties.tsv or record/speakers/term_search.tsv (the row the bar stands for)
+hearing-5	bar004	mark: bar length	-	3.0%	record/hearing_ties.tsv or record/speakers/term_search.tsv (the row the bar stands for)
+hearing-5	bar005	mark: bar length	-	3.0%	record/hearing_ties.tsv or record/speakers/term_search.tsv (the row the bar stands for)
+hearing-5	bar006	mark: bar length	-	0.0%	record/hearing_ties.tsv or record/speakers/term_search.tsv (the row the bar stands for)
+hearing-5	bar007	mark: bar length	-	0.0%	record/hearing_ties.tsv or record/speakers/term_search.tsv (the row the bar stands for)
+hearing-6	t001	text	Senate Banking · Lutnick hearing, Dec. 17	-	build/config.json (fixed words of the card)
+hearing-6	t002	text	6 / 6	-	build/config.json (fixed words of the card)
+hearing-6	t003	text	Sources and limits	-	build/config.json (fixed words of the card)
+hearing-6	t004	text	How these cards were made, and what is not here	-	build/config.json (fixed words of the card)
+hearing-6	t005	text	Every figure on these cards is read by script from the tables named here.	-	build/config.json (fixed words of the card)
+hearing-6	t006	text	Who spoke, and for how long.	-	build/config.json (fixed words of the card)
+hearing-6	t007	text	The committee’s own webcast captions, each caption assigned to a speaker and added up by script. Checked against	-	build/config.json (fixed words of the card)
+hearing-6	t008	text	C-SPAN’s	-	build/config.json (fixed words of the card)
+hearing-6	t009	text	transcript: the same 24 speakers in the same order; times within 64 seconds for all 24 after 9:15 AM;	-	build/config.json (fixed words of the card)
+hearing-6	t010	text	C-SPAN’s	-	build/config.json (fixed words of the card)
+hearing-6	t011	text	transcript has no text for the first 15 minutes, which hold the two opening statements. One stretch of questions carries Angela Alsobrooks’s name in the committee’s captions and Lisa Blunt Rochester’s in	-	build/config.json (fixed words of the card)
+hearing-6	t012	text	C-SPAN’s	-	build/config.json (fixed words of the card)
+hearing-6	t013	text	transcript. The chair calls on Alsobrooks only after it, so it is counted for Blunt Rochester. By the committee’s labels alone, Blunt Rochester did not speak. Called to order 9:00 AM, adjourned 12:18 PM Eastern. Captions are uncorrected; a time is caption time, good to some seconds.	-	build/config.json (fixed words of the card)
+hearing-6	t014	text	The money.	-	build/config.json (fixed words of the card)
+hearing-6	t015	text	From the study’s public tables: the FEC reports of each senator’s campaign, leadership PAC and joint fundraising committees on file Nov. 26, 2026, with two corrections: a gift refunded the same day is left out, and the PAC’s report filed Dec. 3, 2026 is read in. Employees: the giver’s employer is filed as Anthropic. PAC: Anthropic’s PAC, from its own reports. Lobbyists: named on a lobbying filing for Anthropic in the quarter of the gift; they have other clients. The three are shown apart and never added together.	-	build/config.json (fixed words of the card)
+hearing-6	t016	text	Not here.	-	build/config.json (fixed words of the card)
+hearing-6	t017	text	Money from Nvidia’s side and from other companies is not on these cards. In the rest of the Senate 58 of 76 senators have money on one of the three lines. Party committees and outside groups are not on these cards. The captions do not show who attended without speaking.	58; 76	record/senators_corrected.tsv
+hearing-6	t018	text	Standing.	-	build/config.json (fixed words of the card)
+hearing-6	t019	text	Built the evening of the hearing from the Dec. 3 set’s scripts. Counted by script; not checked by a person.	-	build/config.json (fixed words of the card)
+hearing-6	t020	text	A person’s gift is that person’s own money; employer as filed. A record shows dates and amounts, not a motive.	-	build/config.json (fixed words of the card)
+hearing-6	t021	text	Sources: as on each card. Tables, captions and the build script are kept with the project’s record. Built Dec. 17, 2026. Counted by script; not checked by a person.	-	build/config.json (fixed words of the card)

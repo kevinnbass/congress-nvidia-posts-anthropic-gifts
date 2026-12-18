@@ -1,0 +1,36 @@
+key	value	how
+rest_any	58	record/senators_corrected.tsv: senators not on the committee with any of the three lines above zero
+rest_n	76	record/senators_corrected.tsv: senators not on the committee
+rest_any_pct	76.3%	rest_any / rest_n
+com_any	20	record/senators_corrected.tsv: the committee
+com_n	24	record/senators_corrected.tsv: the committee
+com_any_pct	83.3%	com_any / com_n
+p_any	0.580	Fisher exact test, two-sided, the committee beside the other senators
+rest_emp	45	record/senators_corrected.tsv: employees_usd above zero, not on the committee
+rest_emp_pct	59.2%	rest_emp / rest_n
+com_emp	17	record/senators_corrected.tsv: employees_usd above zero, the committee
+com_emp_pct	70.8%	com_emp / com_n
+p_emp	0.345	Fisher exact test, two-sided, employees line
+lob_only_n	two	record/hearing_ties.tsv: of those with a line, only lobbyist_usd above zero
+lob_only_gifts	1,1	record/hearing_ties.tsv lobbyist_gifts of each
+lob_only_list	Tina Smith $1,000.00; Cynthia M. Lummis $2,000.00	record/hearing_ties.tsv
+no_emp_n	three	record/hearing_ties.tsv: of those with a line, employees_usd zero
+no_emp_names	Tina Smith, Cynthia M. Lummis, Bernie Moreno	record/hearing_ties.tsv
+smallest4	Tina Smith $1,000.00; Cynthia M. Lummis $2,000.00; Ruben Gallego $2,320.00; Angela D. Alsobrooks $3,520.00	record/hearing_ties.tsv: the four smallest sums of the three lines, each senator alone
+anthropic_hits	0	record/speakers/term_search.tsv senate_hits
+nvidia_hits	134	record/speakers/term_search.tsv senate_hits
+br_start	02:47:50	record/speakers/turns.tsv start_offset, to the nearest second
+br_end	02:54:05	record/speakers/turns.tsv end_offset, to the nearest second
+alsobrooks_call	03:00:48	record/speakers/lines.tsv: the chair calls on Senator Alsobrooks, to the nearest second
+n23_any	19	record/hearing_ties.tsv without bluntrochester
+n23_emp_usd	$1,088,940.00	record/hearing_ties.tsv employees_usd without bluntrochester
+n23_emp_n	16	record/hearing_ties.tsv employees_usd above zero without bluntrochester
+n23_pac_usd	$26,500.00	record/hearing_ties.tsv anthropac_usd without bluntrochester
+n23_pac_n	11	record/hearing_ties.tsv anthropac_usd above zero without bluntrochester
+n23_lob_usd	$70,800.00	record/hearing_ties.tsv lobbyist_usd without bluntrochester
+n23_lob_n	15	record/hearing_ties.tsv lobbyist_usd above zero without bluntrochester
+spread_3_6	four	record/hearing_ties.tsv senator_seconds: third longest minus sixth longest, 3.6 s, rounded up
+longest2	scott, warren	record/hearing_ties.tsv senator_seconds
+s4281_backers	8	record/db/member_named_bills.tsv, bill S. 4281, the 24
+markey_sentence	Edward J. Markey's employees' line is $37,500.00 (rank 37 of 100); with $1,500.00 off it is $36,000.00, still above Christopher A. Coons at $33,000.00 (rank 38) and below Raphael G. Warnock at $40,000.00 (rank 36).	record/senators_corrected.tsv employees_usd, rank_of_100_by_employees
+markey_rank_moves	no	the sentence above

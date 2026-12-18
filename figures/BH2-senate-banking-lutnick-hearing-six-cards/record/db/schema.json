@@ -1,0 +1,5 @@
+{
+ "rankings": "create table rankings (key TEXT, name TEXT, rank_counted TEXT, counted TEXT, chamber TEXT, is_candidate TEXT)",
+ "member_named_bills": "create table member_named_bills (member_key TEXT, bill TEXT, role TEXT)",
+ "ties": "create table ties (member_key NUMERIC, date NUMERIC, text NUMERIC, tag NUMERIC, is_headline NUMERIC)"
+}
