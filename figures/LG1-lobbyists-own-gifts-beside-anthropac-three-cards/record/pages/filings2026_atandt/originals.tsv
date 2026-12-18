@@ -1,0 +1,8 @@
+file	sha256	address
+p0001.json	6bdf49d16028cb1276c7435ab3a1398c25ce8d036cbde99db33270bad904d1b1	https://lda.gov/api/v1/filings/?filing_year=2026&client_name=at%26t&page_size=25&page=1
+p0002.json	a3efcca39e085d93dc61fe819cb4d44cd379548275a3a70dd078409b8a45d6fc	https://lda.gov/api/v1/filings/?filing_year=2026&client_name=at%26t&page_size=25&page=2
+p0003.json	60edc7929eb4f62d4fa6bba0a8ba5163dc481de702350d5c24346d54aff4ba02	https://lda.gov/api/v1/filings/?filing_year=2026&client_name=at%26t&page_size=25&page=3
+p0004.json	a87de303c8f7aa3bba38339f1b0d627a58e963edcf4110521230ed7478f53bcf	https://lda.gov/api/v1/filings/?filing_year=2026&client_name=at%26t&page_size=25&page=4
+p0005.json	378c9f55b6dccb6f6c65e3285d1301a1220f8f638a1358af1705d5c0ab70b034	https://lda.gov/api/v1/filings/?filing_year=2026&client_name=at%26t&page_size=25&page=5
+p0006.json	efd62274af51dca54695334905507300973fbe917b0b11370de473605ee961e2	https://lda.gov/api/v1/filings/?filing_year=2026&client_name=at%26t&page_size=25&page=6
+p0007.json	80f3b2f9445eb945d09a704ad0319755d6ae60da8ab0a604960bc8111a772fd4	https://lda.gov/api/v1/filings/?filing_year=2026&client_name=at%26t&page_size=25&page=7

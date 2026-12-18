@@ -1,0 +1,2 @@
+94c82e48047f562f121c6c5df34e40a32c94e1f8d8d06e28e9936b3ba38faeef  c2_recount_rule_fixed_before_counting.md
+The rules as fixed before counting; working words (a request number, machine paths, names of tools) are replaced by plain ones; the sha256 is of the file as fixed.

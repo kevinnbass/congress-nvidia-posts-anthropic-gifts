@@ -1,0 +1,3 @@
+file	sha256	address
+p0001.json	fcf678bb567ca85e44a0a58b359054447a504175e899704fb86af101eb97dbed	https://lda.gov/api/v1/contributions/?filing_year=2026&filing_period=mid_year&registrant_id=308775&page_size=25&page=1
+p0002.json	530912d689e868ff62fab1723f1524e87d789034a9e18a7b75ff63fb31d88de3	https://lda.gov/api/v1/contributions/?filing_year=2026&filing_period=mid_year&registrant_id=308775&page_size=25&page=2

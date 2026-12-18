@@ -1,0 +1,4 @@
+file	sha256	address
+p0001.json	13cb982160e2c665ccd4fd1da28d0ede75905e5ebfbce4a0732b8cbedf1ce13b	https://lda.gov/api/v1/filings/?filing_year=2026&client_name=meta+platforms&page_size=25&page=1
+p0002.json	5d8af97c14d1682b7c5b58d3f9a87af57588725a005189ae97ab237e96607e1f	https://lda.gov/api/v1/filings/?filing_year=2026&client_name=meta+platforms&page_size=25&page=2
+p0003.json	7d62834facc2461a3504c409987e3a37f94174f3eb81e1e6fa9d3982548e9038	https://lda.gov/api/v1/filings/?filing_year=2026&client_name=meta+platforms&page_size=25&page=3

@@ -1,0 +1,3 @@
+file	sha256	address
+p0001.json	998ab088c1e1c548a66a1342265c3ddb41cf9c41a60d30b1317e1a90cf01d033	https://lda.gov/api/v1/filings/?filing_year=2026&client_name=anthropic&page_size=25&page=1
+p0002.json	3d705866150a9f9eb983c213970a991e69a34481aae6c8963604a58774b5aa0a	https://lda.gov/api/v1/filings/?filing_year=2026&client_name=anthropic&page_size=25&page=2

@@ -1,0 +1,5 @@
+file	sha256	address
+p0001.json	3dfd565e6c53ae4894593e4e5369bc9c5aeef68233aa11c646070eb45bbd3700	https://lda.gov/api/v1/filings/?filing_year=2026&client_name=amazon&page_size=25&page=1
+p0002.json	546516819e6b2cece0c4e74f89d1058bdd38e57e7d2f6093394e8c6ed44423e0	https://lda.gov/api/v1/filings/?filing_year=2026&client_name=amazon&page_size=25&page=2
+p0003.json	b98ff6d94707cc043cf92f5eabb6099a13a9ca7efe715420ef96cdc8cbbfb755	https://lda.gov/api/v1/filings/?filing_year=2026&client_name=amazon&page_size=25&page=3
+p0004.json	20fe74a7d5724419354bbe4214b214add7e1deafe865a5de43680b962c09ff9e	https://lda.gov/api/v1/filings/?filing_year=2026&client_name=amazon&page_size=25&page=4

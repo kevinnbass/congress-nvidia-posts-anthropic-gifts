@@ -1,0 +1,15 @@
+base	lobbyists	measure	run	observed	expected	observed_minus_expected	expected_from_other_members_only	observed_minus_that	shuffles_at_or_above	p_permutation	p_exact	result_at_0.01
+87	all	L_any	real	61	40.40	20.60	33.38	27.62	0	0.00010	8.56e-08	PASSES
+87	all	L_1000	real	50	32.58	17.42	26.87	23.13	0	0.00010	2.18e-06	PASSES
+87	outside	L_any	real	61	40.12	20.88	33.00	28.00	0	0.00010	6.07e-08	PASSES
+87	outside	L_1000	real	50	32.30	17.70	26.48	23.52	0	0.00010	1.55e-06	PASSES
+87	in-house	L_any	real	5	1.87	3.13	0.77	4.23	109	0.01100	0.0109	does not pass
+87	in-house	L_1000	real	0	0.56	-0.56	0.77	-0.77	10000	1.00000	1	does not pass
+88	all	L_any	real	62	41.00	21.00	33.69	28.31	0	0.00010	5.41e-08	PASSES
+88	all	L_1000	real	51	33.11	17.89	27.08	23.92	0	0.00010	1.3e-06	PASSES
+88	outside	L_any	real	62	40.70	21.30	33.26	28.74	0	0.00010	3.7e-08	PASSES
+88	outside	L_1000	real	51	32.81	18.19	26.65	24.35	0	0.00010	8.96e-07	PASSES
+88	in-house	L_any	real	5	1.96	3.04	0.87	4.13	136	0.01370	0.014	does not pass
+88	in-house	L_1000	real	0	0.60	-0.60	0.87	-0.87	10000	1.00000	1	does not pass
+87	all	L_any	control: shuffled outcome	43	40.40	2.60	40.80	2.20	2919	0.29197	0.29	does not pass
+87	all	L_any	control: shuffled outcome with 12 planted	55	40.40	14.60	38.37	16.63	1	0.00020	0.000125	PASSES

@@ -1,0 +1,100 @@
+figure	element_id	kind	text	value	rests_on
+1	kicker	text	AnthroPAC beside the PACs of 15 other companies	-	record/op1_card_rows.tsv; record/c2_first_count.tsv
+1	title	text	What sets AnthroPAC apart is its employees, not its lobbyists.	-	ruled; record/op1_card_rows.tsv place 1; record/c2_first_count.tsv anthropic place 2
+1	counted	text	Each mark is one of 16 companies: the share of the members its own PAC gave to who got such gifts, minus the share of the other members, in percentage points.	-	record/op1_card_rows.tsv gap_points; record/c2_first_count.tsv gap_points
+1	read	text	Read it: AnthroPAC is far from the others in the first row and among the others in the second.	-	record/op1_card_rows.tsv; record/c2_first_count.tsv
+1	r1.label	text	Gifts from each company's employees	-	record/op1_card_rows.tsv
+1	r1.sub	text	$1,000 or more in total from people who list the company as employer	-	record/op1_card_rows.tsv (OP1 measure M1)
+1	r1.lab.a	text	AnthroPAC +55	-	record/op1_card_rows.tsv place 1 anthropic gap_points 55.0126
+1	r1.lab.next	text	Qualcomm +23, the next of the 16	-	record/op1_card_rows.tsv place 2 qualcomm gap_points 23.2249
+1	r1.t01	tick	-	red 55.0126	record/op1_card_rows.tsv anthropic gap_points
+1	r1.t02	tick	-	grey 23.2249	record/op1_card_rows.tsv qualcomm gap_points
+1	r1.t03	tick	-	grey 21.1996	record/op1_card_rows.tsv microsoft gap_points
+1	r1.t04	tick	-	grey 17.4175	record/op1_card_rows.tsv meta gap_points
+1	r1.t05	tick	-	grey 16.4981	record/op1_card_rows.tsv google gap_points
+1	r1.t06	tick	-	grey 12.7723	record/op1_card_rows.tsv goldman_sachs gap_points
+1	r1.t07	tick	-	grey 12.4767	record/op1_card_rows.tsv comcast gap_points
+1	r1.t08	tick	-	grey 11.3714	record/op1_card_rows.tsv broadcom gap_points
+1	r1.t09	tick	-	grey 8.3756	record/op1_card_rows.tsv amazon gap_points
+1	r1.t10	tick	-	grey 6.2131	record/op1_card_rows.tsv jpmorgan_chase gap_points
+1	r1.t11	tick	-	grey 5.0637	record/op1_card_rows.tsv intel gap_points
+1	r1.t12	tick	-	grey 2.0791	record/op1_card_rows.tsv lockheed_martin gap_points
+1	r1.t13	tick	-	grey 1.0783	record/op1_card_rows.tsv boeing gap_points
+1	r1.t14	tick	-	grey 0.8448	record/op1_card_rows.tsv att gap_points
+1	r1.t15	tick	-	grey -0.6564	record/op1_card_rows.tsv pfizer gap_points
+1	r1.t16	tick	-	grey -2.9485	record/op1_card_rows.tsv walmart gap_points
+1	r2.label	text	Personal gifts from each company's own named lobbyists	-	record/c2_first_count.tsv
+1	r2.ruled1	text	Lobbyists' own gifts: AnthroPAC +42, second of 16 behind Pfizer	-	ruled (OWNER_1 point 3); record/c2_first_count.tsv full period L_any: anthropic 41.86 place 2, pfizer 42.16 place 1
+1	r2.ruled2	text	the 16 companies: +25 (Boeing) to +42 (Pfizer)	-	ruled (OWNER_1 point 3); record/c2_first_count.tsv boeing 24.66, pfizer 42.16
+1	r2.lab.a	text	AnthroPAC +42	-	record/c2_first_count.tsv anthropic 41.86
+1	r2.lab.first	text	Pfizer +42	-	record/c2_first_count.tsv pfizer 42.16
+1	r2.t01	tick	-	grey 42.1600	record/c2_first_count.tsv pfizer gap_points
+1	r2.t02	tick	-	red 41.8600	record/c2_first_count.tsv anthropic gap_points
+1	r2.t03	tick	-	grey 40.3700	record/c2_first_count.tsv jpmorgan_chase gap_points
+1	r2.t04	tick	-	grey 38.6400	record/c2_first_count.tsv broadcom gap_points
+1	r2.t05	tick	-	grey 37.9100	record/c2_first_count.tsv meta gap_points
+1	r2.t06	tick	-	grey 36.9400	record/c2_first_count.tsv walmart gap_points
+1	r2.t07	tick	-	grey 35.7900	record/c2_first_count.tsv qualcomm gap_points
+1	r2.t08	tick	-	grey 35.5600	record/c2_first_count.tsv goldman_sachs gap_points
+1	r2.t09	tick	-	grey 33.7900	record/c2_first_count.tsv att gap_points
+1	r2.t10	tick	-	grey 31.2700	record/c2_first_count.tsv microsoft gap_points
+1	r2.t11	tick	-	grey 29.5500	record/c2_first_count.tsv comcast gap_points
+1	r2.t12	tick	-	grey 29.1600	record/c2_first_count.tsv amazon gap_points
+1	r2.t13	tick	-	grey 28.3300	record/c2_first_count.tsv google gap_points
+1	r2.t14	tick	-	grey 27.4900	record/c2_first_count.tsv lockheed_martin gap_points
+1	r2.t15	tick	-	grey 26.6600	record/c2_first_count.tsv intel gap_points
+1	r2.t16	tick	-	grey 24.6600	record/c2_first_count.tsv boeing gap_points
+1	axis.0	text	0	-	the scale of both rows
+1	axis.20	text	+20	-	the scale of both rows
+1	axis.40	text	+40	-	the scale of both rows
+1	axis.60	text	+60 points	-	the scale of both rows
+1	foot	text	Employees' gifts dated Jan. 1, 2025 to Dec. 3, 2026. Lobbyists: for AnthroPAC, lobbyists named for Anthropic on lobbying reports (28 at nine outside firms, one on Anthropic's staff; the count of the 16 companies adds one more lobbyist); for each other company, the lobbyists named for it, by the same rule; gifts dated Jan. 1, 2025 to June 30, 2026. A gift is not a vote, and the count shows no arrangement between anyone. Sources: FEC reports; lobbying reports at lda.gov.	-	record/op1_card_rows.tsv; record/c2_first_count.tsv; record/lobbyist_gifts_rows_used.tsv
+2	kicker	text	The 87 members AnthroPAC gave to, by kind of personal money	-	record/three_kinds.tsv
+2	title	text	Of the 87 members AnthroPAC gave to, 79 also got personal gifts from people who list Anthropic as employer or from lobbyists named for Anthropic; 8 got neither.	-	ruled; record/three_kinds.tsv row 87: 55 + 18 + 6, 8
+2	title2	text	Other members: 210 of 446.	-	ruled; record/three_kinds.tsv row 446: 446 - 236
+2	counted	text	Each bar is all of its members, split by the personal gifts they got: from both kinds of giver, from one, or from neither.	-	record/three_kinds.tsv
+2	b87.name	text	The 87 members AnthroPAC gave to	-	record/three_kinds.tsv
+2	b87.both	seg	-	red 0.0000:63.2184	record/three_kinds.tsv 87 both
+2	b87.both.lab	text	55 (63%)	-	record/three_kinds.tsv 87 both 55 of 87
+2	b87.employees	seg	-	rose 63.2184:20.6897	record/three_kinds.tsv 87 employees
+2	b87.employees.lab	text	18 (21%)	-	record/three_kinds.tsv 87 employees 18 of 87
+2	b87.lobbyists	seg	-	ink 83.9080:6.8966	record/three_kinds.tsv 87 lobbyists
+2	b87.lobbyists.lab	text	6 (7%)	-	record/three_kinds.tsv 87 lobbyists 6 of 87
+2	b87.neither	seg	-	grey 90.8046:9.1954	record/three_kinds.tsv 87 neither
+2	b87.neither.lab	text	8 (9%)	-	record/three_kinds.tsv 87 neither 8 of 87
+2	b446.name	text	The other 446 members	-	record/three_kinds.tsv
+2	b446.both	seg	-	red 0.0000:11.2108	record/three_kinds.tsv 446 both
+2	b446.both.lab	text	50 (11%)	-	record/three_kinds.tsv 446 both 50 of 446
+2	b446.employees	seg	-	rose 11.2108:19.0583	record/three_kinds.tsv 446 employees
+2	b446.employees.lab	text	85 (19%)	-	record/three_kinds.tsv 446 employees 85 of 446
+2	b446.lobbyists	seg	-	ink 30.2691:16.8161	record/three_kinds.tsv 446 lobbyists
+2	b446.lobbyists.lab	text	75 (17%)	-	record/three_kinds.tsv 446 lobbyists 75 of 446
+2	b446.neither	seg	-	grey 47.0852:52.9148	record/three_kinds.tsv 446 neither
+2	b446.neither.lab	text	236 (53%)	-	record/three_kinds.tsv 446 neither 236 of 446
+2	key.both	text	Both	-	record/three_kinds.tsv both
+2	key.employees	text	Employees only: people who list Anthropic as employer	-	record/three_kinds.tsv personal_only
+2	key.lobbyists	text	Lobbyists only: lobbyists named for Anthropic	-	record/three_kinds.tsv lobbyist_only
+2	key.neither	text	Neither	-	record/three_kinds.tsv neither
+2	note.rule	text	The lobbyists' gifts are not particular to AnthroPAC.	-	ruled; record/c1_other_pacs.tsv; record/c2_first_count.tsv
+2	note.support	text	The same lobbyists' gifts line up as closely with other companies' PACs: Qualcomm's 75% against 33%.	-	ruled (card 3, first part of its second title sentence); record/c1_other_pacs.tsv L_any all full period qualcomm: 21 of 28 against 165 of 505
+2	foot	text	Members of Congress serving Nov. 26, 2026: 533. Employees' gifts dated Jan. 1, 2025 on, in filings on file Nov. 26, 2026. Lobbyists: lobbyists named for Anthropic on lobbying reports (28 at nine outside firms, one on Anthropic's staff); gifts dated Jan. 1, 2025 to June 30, 2026. A gift is not a vote, and the count shows no arrangement between anyone. Sources: FEC reports; lobbying reports at lda.gov.	-	record/per_member.tsv; record/lobbyist_gifts_rows_used.tsv
+3	kicker	text	Lobbyists named for Anthropic, and three company PACs	-	record/c1_other_pacs.tsv
+3	title	text	Members AnthroPAC gave to: 70% also got a personal gift from a lobbyist named for Anthropic. Other members: 28%.	-	ruled; record/main_stat.tsv 87 all L_any: 61 of 87, 125 of 446
+3	title2	text	The same lobbyists' gifts line up as closely with other companies' PACs: Qualcomm's 75% against 33%, Amazon's largest 87 recipients 72% against 28%.	-	ruled; record/c1_other_pacs.tsv L_any all: qualcomm full period 21 of 28, 165 of 505; amazon largest 87 63 of 88, 123 of 445
+3	counted	text	Share of members with at least one personal gift from the lobbyists named for Anthropic on lobbying reports (28 at nine outside firms, one on Anthropic's staff); gifts dated Jan. 1, 2025 to June 30, 2026.	-	record/main_stat.tsv; record/c1_other_pacs.tsv
+3	p1.name	text	AnthroPAC: the 87 members it gave to	-	record/c1_other_pacs.tsv
+3	p1.own	bar	-	red 70.1149	record/c1_other_pacs.tsv p1: 61 of 87
+3	p1.own.lab	text	70%, 61 of 87	-	record/c1_other_pacs.tsv 61 of 87
+3	p1.oth	bar	-	grey 28.0269	record/c1_other_pacs.tsv p1: 125 of 446
+3	p1.oth.lab	text	28%, 125 of 446 other members	-	record/c1_other_pacs.tsv 125 of 446
+3	p2.name	text	Qualcomm's PAC: the 28 members it gave to	-	record/c1_other_pacs.tsv
+3	p2.own	bar	-	ink 75.0000	record/c1_other_pacs.tsv p2: 21 of 28
+3	p2.own.lab	text	75%, 21 of 28	-	record/c1_other_pacs.tsv 21 of 28
+3	p2.oth	bar	-	grey 32.6733	record/c1_other_pacs.tsv p2: 165 of 505
+3	p2.oth.lab	text	33%, 165 of 505 other members	-	record/c1_other_pacs.tsv 165 of 505
+3	p3.name	text	Amazon's PAC: its largest 87 recipients (88 with ties)	-	record/c1_other_pacs.tsv
+3	p3.own	bar	-	ink 71.5909	record/c1_other_pacs.tsv p3: 63 of 88
+3	p3.own.lab	text	72%, 63 of 88	-	record/c1_other_pacs.tsv 63 of 88
+3	p3.oth	bar	-	grey 27.6404	record/c1_other_pacs.tsv p3: 123 of 445
+3	p3.oth.lab	text	28%, 123 of 445 other members	-	record/c1_other_pacs.tsv 123 of 445
+3	foot	text	Each pair: the PAC's recipients against the other members of the 533 serving Nov. 26, 2026. A gift is not a vote, and the count shows no arrangement between anyone. Sources: FEC reports; lobbying reports at lda.gov.	-	record/per_member.tsv

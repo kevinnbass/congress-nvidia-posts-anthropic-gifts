@@ -1,0 +1,71 @@
+build companies ['amazon', 'anthropic', 'att', 'boeing', 'broadcom', 'comcast', 'goldman_sachs', 'google', 'intel', 'jpmorgan_chase', 'lockheed_martin', 'meta', 'microsoft', 'pfizer', 'qualcomm', 'walmart']
+blind companies ['amazon', 'anthropic', 'att', 'boeing', 'broadcom', 'comcast', 'goldman_sachs', 'google', 'intel', 'jpmorgan_chase', 'lockheed_martin', 'meta', 'microsoft', 'pfizer', 'qualcomm', 'walmart']
+blind cuts ['full', 'top87'] build cuts ['full', 'top87']
+== L_any full: companies 16 | recipients equal 16 | with_gift equal 7 | gap diff mean 1.54 max 3.50 | same place 7
+   pfizer           build 158/201 gap  42.16 #1  | blind 161/201 gap  43.65 #1
+   anthropic        build 61/87 gap  41.86 #2  | blind 61/87 gap  40.74 #2
+   jpmorgan_chase   build 138/179 gap  40.37 #3  | blind 138/179 gap  38.11 #5
+   broadcom         build 30/42 gap  38.64 #4  | blind 30/42 gap  38.23 #4
+   meta             build 90/96 gap  37.91 #5  | blind 90/96 gap  37.00 #6
+   walmart          build 229/344 gap  36.94 #6  | blind 230/344 gap  35.64 #8
+   qualcomm         build 21/28 gap  35.79 #7  | blind 22/28 gap  38.37 #3
+   goldman_sachs    build 91/163 gap  35.56 #8  | blind 94/163 gap  36.32 #7
+   att              build 266/329 gap  33.79 #9  | blind 266/329 gap  31.83 #9
+   microsoft        build 153/191 gap  31.27 #10 | blind 153/191 gap  27.77 #11
+   comcast          build 224/257 gap  29.55 #11 | blind 228/257 gap  30.38 #10
+   amazon           build 221/261 gap  29.16 #12 | blind 220/261 gap  26.94 #13
+   google           build 197/262 gap  28.33 #13 | blind 197/262 gap  27.22 #12
+   lockheed_martin  build 192/326 gap  27.49 #14 | blind 193/326 gap  26.35 #14
+   intel            build 39/67 gap  26.66 #15 | blind 40/67 gap  25.58 #15
+   boeing           build 217/306 gap  24.66 #16 | blind 215/306 gap  22.68 #16
+== L_any top87: companies 16 | recipients equal 16 | with_gift equal 9 | gap diff mean 1.53 max 3.93 | same place 5
+   jpmorgan_chase   build 80/92 gap  44.33 #1  | blind 80/92 gap  42.51 #2
+   goldman_sachs    build 58/87 gap  42.45 #2  | blind 62/87 gap  46.38 #1
+   anthropic        build 61/87 gap  41.86 #3  | blind 61/87 gap  40.74 #4
+   pfizer           build 81/95 gap  40.06 #4  | blind 83/95 gap  41.93 #3
+   broadcom         build 30/42 gap  38.64 #5  | blind 30/42 gap  38.23 #6
+   meta             build 90/96 gap  37.91 #6  | blind 90/96 gap  37.00 #7
+   qualcomm         build 21/28 gap  35.79 #7  | blind 22/28 gap  38.37 #5
+   lockheed_martin  build 68/88 gap  34.80 #8  | blind 69/88 gap  35.26 #8
+   microsoft        build 81/94 gap  31.73 #9  | blind 81/94 gap  28.99 #10
+   boeing           build 85/99 gap  31.25 #10 | blind 84/99 gap  29.78 #9
+   walmart          build 81/105 gap  29.48 #11 | blind 81/105 gap  28.54 #11
+   att              build 86/94 gap  28.62 #12 | blind 86/94 gap  27.71 #12
+   comcast          build 83/87 gap  28.14 #13 | blind 83/87 gap  26.79 #14
+   amazon           build 82/88 gap  28.01 #14 | blind 82/88 gap  27.11 #13
+   intel            build 39/67 gap  26.66 #15 | blind 40/67 gap  25.58 #15
+   google           build 72/88 gap  25.19 #16 | blind 71/88 gap  23.15 #16
+== L_1000 full: companies 16 | recipients equal 16 | with_gift equal 5 | gap diff mean 1.32 max 2.93 | same place 9
+   pfizer           build 142/201 gap  43.24 #1  | blind 144/201 gap  43.33 #1
+   jpmorgan_chase   build 130/179 gap  41.83 #2  | blind 131/179 gap  40.42 #2
+   meta             build 84/96 gap  40.36 #3  | blind 84/96 gap  39.45 #3
+   att              build 243/329 gap  39.06 #4  | blind 241/329 gap  37.47 #4
+   anthropic        build 50/87 gap  37.74 #5  | blind 50/87 gap  37.07 #5
+   broadcom         build 25/42 gap  36.51 #6  | blind 25/42 gap  36.51 #7
+   goldman_sachs    build 84/163 gap  36.40 #7  | blind 86/163 gap  36.54 #6
+   walmart          build 204/344 gap  36.02 #8  | blind 203/344 gap  34.14 #8
+   microsoft        build 135/191 gap  33.84 #9  | blind 135/191 gap  30.91 #11
+   amazon           build 189/261 gap  33.81 #10 | blind 191/261 gap  32.37 #9
+   comcast          build 204/257 gap  31.55 #11 | blind 207/257 gap  31.27 #10
+   qualcomm         build 16/28 gap  27.64 #12 | blind 17/28 gap  30.02 #12
+   google           build 172/262 gap  26.90 #13 | blind 173/262 gap  25.44 #13
+   lockheed_martin  build 140/326 gap  24.59 #14 | blind 141/326 gap  22.00 #15
+   boeing           build 187/306 gap  23.67 #15 | blind 186/306 gap  22.02 #14
+   intel            build 31/67 gap  20.95 #16 | blind 31/67 gap  19.23 #16
+== L_1000 top87: companies 16 | recipients equal 16 | with_gift equal 10 | gap diff mean 1.31 max 2.71 | same place 5
+   jpmorgan_chase   build 79/92 gap  49.59 #1  | blind 79/92 gap  47.77 #2
+   goldman_sachs    build 57/87 gap  46.91 #2  | blind 59/87 gap  48.31 #1
+   pfizer           build 77/95 gap  45.44 #3  | blind 79/95 gap  46.86 #3
+   meta             build 84/96 gap  40.36 #4  | blind 84/96 gap  39.45 #5
+   lockheed_martin  build 59/88 gap  40.30 #5  | blind 60/88 gap  40.09 #4
+   microsoft        build 76/94 gap  38.71 #6  | blind 76/94 gap  36.43 #9
+   anthropic        build 50/87 gap  37.74 #7  | blind 50/87 gap  37.07 #6
+   amazon           build 76/88 gap  37.37 #8  | blind 76/88 gap  35.58 #10
+   att              build 84/94 gap  36.97 #9  | blind 84/94 gap  36.97 #7
+   broadcom         build 25/42 gap  36.51 #10 | blind 25/42 gap  36.51 #8
+   comcast          build 80/87 gap  34.55 #11 | blind 80/87 gap  32.99 #11
+   boeing           build 78/99 gap  34.09 #12 | blind 77/99 gap  32.39 #12
+   google           build 69/88 gap  31.67 #13 | blind 68/88 gap  28.96 #15
+   walmart          build 74/105 gap  29.82 #14 | blind 74/105 gap  29.35 #14
+   qualcomm         build 16/28 gap  27.64 #15 | blind 17/28 gap  30.02 #13
+   intel            build 31/67 gap  20.95 #16 | blind 31/67 gap  19.23 #16

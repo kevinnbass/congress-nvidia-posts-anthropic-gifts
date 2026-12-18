@@ -1,0 +1,2 @@
+1a4214d5ae31a86e20a1b0c832e2d86ba20ad347f4d016908db840e9540fa0bf  rules_fixed_before_counting.md
+The rules as fixed before counting; working words (a request number, machine paths, names of tools) are replaced by plain ones; the sha256 is of the file as fixed.

@@ -1,0 +1,3 @@
+file	sha256	address
+p0001.json	a6f4d135baa19514f219691d37bd15f4bfe2dd7a01fc8f296bc2cb8acd4c48f4	https://lda.gov/api/v1/filings/?filing_year=2026&client_name=walmart&page_size=25&page=1
+p0002.json	2a75379a836e0a01b3f435d9c3fbb8444ed03e173c23ff826cf07604004e8121	https://lda.gov/api/v1/filings/?filing_year=2026&client_name=walmart&page_size=25&page=2

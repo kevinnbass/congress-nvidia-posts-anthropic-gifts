@@ -1,0 +1,3 @@
+file	sha256	address
+p0001.json	7bfdeb0679b698565c64138c5baad1f9fbaaa130e230fe277bd8eb591f8fae1c	https://lda.gov/api/v1/filings/?filing_year=2026&client_name=pfizer&page_size=25&page=1
+p0002.json	26075867d4ccd44eaaa64820ae44d13506abed509519e90b06e127424cc0f4ea	https://lda.gov/api/v1/filings/?filing_year=2026&client_name=pfizer&page_size=25&page=2

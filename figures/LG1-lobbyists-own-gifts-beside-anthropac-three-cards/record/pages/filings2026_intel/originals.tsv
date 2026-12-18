@@ -1,0 +1,7 @@
+file	sha256	address
+p0001.json	8d86804f5061b04683ef3ea31128206b59105ef9717a473c40e4850c1a971f8c	https://lda.gov/api/v1/filings/?filing_year=2026&client_name=intel&page_size=25&page=1
+p0002.json	8b8f2b640ee6080858edb210f6975b8d8c595c0ea3bbf95eb16c13a23d93884a	https://lda.gov/api/v1/filings/?filing_year=2026&client_name=intel&page_size=25&page=2
+p0003.json	6635853d1db56a53d5200476a116b6a82ecca31ca847e55b67cc8cdeef965ba8	https://lda.gov/api/v1/filings/?filing_year=2026&client_name=intel&page_size=25&page=3
+p0004.json	59f5ca18144b3adb91ebf894b0c7c8e34a7ca2183a7a5d5aea6c8fde4aa049ba	https://lda.gov/api/v1/filings/?filing_year=2026&client_name=intel&page_size=25&page=4
+p0005.json	51a71cce7e8a8b1aa96cb4bd5295cb49c6665c70fc5c45db33a6f388f13ec341	https://lda.gov/api/v1/filings/?filing_year=2026&client_name=intel&page_size=25&page=5
+p0006.json	aff2aa8d134ad9bd74af7c5b99c8db295ebcfcc58283b5cf35c53c6c053f6ec3	https://lda.gov/api/v1/filings/?filing_year=2026&client_name=intel&page_size=25&page=6

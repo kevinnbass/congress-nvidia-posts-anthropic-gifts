@@ -1,0 +1,22 @@
+source	what	sha256
+record/main_stat.tsv	the first count: the main statistic (61 of 87 against 125 of 446)	df5181e572152ec5721cbd25896af78a160938d8e665ab83bfad7113ac217fa2
+record/c1_other_pacs.tsv	the first count: the same lobbyists beside the other 15 companies' PACs (C1)	0d7f5d767d89d4ab83875afbe19b4113162fb121f5ae44768b2f529bd8edbbb4
+record/three_kinds.tsv	the first count: the 87 and the 446 by kind of personal money	6228f794f41b451997375e7cc19ac29f86a6bb438613c4a10203fa3a06e480d7
+record/per_member.tsv	the first count: one row per member of the 533	6e92599ef6c1005691c636fbd04b03fb57f0303b8147a269a1dd18e168179290
+record/by_firm.tsv	the first count: by firm, with and without the largest	d6b4394a15137814fce593cb2c399cabfefae1ace60dc5b5330127dd2fd8125e
+record/test_a.tsv	the first count: the test for members alike (chamber, party, fundraising)	dec966e6ebafc149d51b0623e2384888de4a5adc03fbe8d8f6c509f8218672ff
+record/c2_first_count.tsv	the like-for-like count (C2), first count: each company's own named lobbyists beside its own PAC	c31fd37e1a013bc8789eca15d2dc2c57dafb40a685d74fdb3e00f3238a36f86e
+record/c2_clients.tsv	the like-for-like count: the client names taken for each company	2ddc75bad12d4582c457b34e2b718a27d911a0066724f889a8c569eba7acfe82
+record/c2_recount.tsv	the like-for-like count recounted by other code with its own binding rule	88a53480b4116fa9002537de65f9e13fe7c21c6f070fd95e3f08484c209ee168
+record/c2_recount_rule_fixed_before_counting.md	the recount's rule, fixed before it counted; working words replaced by plain ones (the sha256 of the file as fixed is in the third column and in record/c2_recount_rule_fixed_before_counting.md.original.sha256)	3904314d58177ec4e2672342d537ab0e8abc1899ca17268c99eff55a20819db9
+record/rules_fixed_before_counting.md	the rules of the whole count, fixed before any count; working words replaced by plain ones (the sha256 of the file as fixed is in the third column and in record/rules_fixed_before_counting.md.original.sha256)	8094e6e2a12b57dbefd15403881ba5f9ef2cd5d954788e30f3e40b6effcb091f
+record/compare_c2.out	the two like-for-like counts side by side (output of build/compare_c2.py)	94d2e578f3443e10480bd585313c6e9078effa63262e3ab00cb026d63f76786f
+record/op1_card_rows.tsv	the published OP1 entry, record/card_rows.tsv, byte for byte	4cc6c140c256014835b387965cf8f1bbb584593c3fafb57fa6e6108d0f810399
+record/op1_per_company_corrected.tsv	the published OP1 entry, record/per_company_corrected.tsv, byte for byte	8bc027fe36a6f2bbef96db3f593f2ae0370386a56563d077f967b890e97712bb
+build/lobby_pac.py	the counting script of the first count and of the like-for-like count (paths set to this entry)	09697ce374fa270f2df207b4a50c22eaf39b3db1e7d27662a149c39b526c0943
+build/compare_c2.py	sets the two like-for-like counts side by side (paths set to this entry)	34d40fb9ec98a11a94df5feded372654ffe0748b7b0d1b18e4ab8529090c7a43
+record/lobbyist_gifts_rows_used.tsv	the study's table data/money/anthropic_lobbyist_gifts.tsv of this repository, its 392 rows dated Jan. 1, 2025 or later	c4e51265dc89f40f8b97968b60ce37c2c0e3482cf3e25ab69ea02cf2a41f9270
+record/pages/	the saved lda.gov answers of the like-for-like count, 311 pages, each with its address, UTC time and sha256 in record/pages/manifest.tsv, and beside the pages of each of its 187 folders an originals.tsv (file, sha256, address)	57030244c7a58a93f146822fce536a0971dcf13e3c466f4a7de3b9c4c4ca5289 (manifest.tsv)
+record/lake_export/	the 2025 filings and LD-203 reports the like-for-like count read from a database copy of lda.gov; the LD-203 export contrib2025.jsonl (18612060 bytes, sha256 fa9cdf6f53362a964d9e831433dd9b319b8b39ac5e29b2383a162ff6999b0cdf) in 4 parts cut at line ends (record/lake_export/contrib2025.parts.tsv), read in order by build/lobby_pac.py (sha256 of each file in record/lake_export.sha256)	eeb3cf000eab4e18ae4c39c4dca23b839a03978fe4b94e390460294eb394670f (lake_export.sha256)
+FEC reports	the PAC reports and employees' contributions behind OP1 and APG1: see figures/OP1-each-companys-employees-beside-its-own-pac/sources.tsv	-
+lda.gov	LD-1, LD-2 and LD-203 reports: record/pages/manifest.tsv gives each address, UTC time and sha256	-

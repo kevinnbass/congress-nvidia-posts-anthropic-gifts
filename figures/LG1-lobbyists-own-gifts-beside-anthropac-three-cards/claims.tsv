@@ -1,0 +1,7 @@
+claim	rests_on
+What sets AnthroPAC apart is its employees, not its lobbyists.	record/op1_card_rows.tsv place 1 anthropic 55.0126, place 2 qualcomm 23.2249; record/c2_first_count.tsv full period L_any anthropic 41.86 (2), pfizer 42.16 (1), boeing 24.66 (16)
+Lobbyists' own gifts: AnthroPAC +42, second of 16 behind Pfizer	record/c2_first_count.tsv full period L_any: pfizer 42.16 place 1, anthropic 41.86 place 2
+the 16 companies: +25 (Boeing) to +42 (Pfizer)	record/c2_first_count.tsv full period L_any: boeing 24.66, pfizer 42.16
+Of the 87 members AnthroPAC gave to, 79 also got personal gifts from people who list Anthropic as employer or from lobbyists named for Anthropic; 8 got neither. Other members: 210 of 446.	record/three_kinds.tsv: 87 = 55 + 18 + 6 + 8; 446 = 50 + 85 + 75 + 236
+Members AnthroPAC gave to: 70% also got a personal gift from a lobbyist named for Anthropic. Other members: 28%.	record/main_stat.tsv 87 all L_any: 61 of 87 (70.11%), 125 of 446 (28.03%)
+The same lobbyists' gifts line up as closely with other companies' PACs: Qualcomm's 75% against 33%, Amazon's largest 87 recipients 72% against 28%.	record/c1_other_pacs.tsv L_any all: qualcomm full period 21 of 28, 165 of 505; amazon largest 87 63 of 88, 123 of 445

@@ -1,0 +1,5 @@
+file	sha256	address
+p0001.json	d491363bf501e1dfd845d04119d7788815b1d129ff4c4a3c74dfd1d39b1c169c	https://lda.gov/api/v1/filings/?filing_year=2026&client_name=comcast&page_size=25&page=1
+p0002.json	c38a4c78519b7ea6e0c659915b27539da241b46194f63ca1850a1c6125a64b7d	https://lda.gov/api/v1/filings/?filing_year=2026&client_name=comcast&page_size=25&page=2
+p0003.json	e564bad3048041a19eb019b0151356281e1bd63dd347b12f56ecf16b601c1bc1	https://lda.gov/api/v1/filings/?filing_year=2026&client_name=comcast&page_size=25&page=3
+p0004.json	23dc63f4b2b3b5ccd21bc715ecdc6eeea974f625afcfa8413e3f22ee0df0ad1b	https://lda.gov/api/v1/filings/?filing_year=2026&client_name=comcast&page_size=25&page=4

@@ -1,0 +1,4 @@
+file	sha256	address
+p0001.json	5a3754195e56a5b7939599b35eddde7bf6551767ffa3987d0c4ac4edca30bbcc	https://lda.gov/api/v1/filings/?filing_year=2026&client_name=lockheed&page_size=25&page=1
+p0002.json	670ac855ace3b7cd06d7e92c29d8755bd7ca8a35e86ef525d2f27b3c6713c553	https://lda.gov/api/v1/filings/?filing_year=2026&client_name=lockheed&page_size=25&page=2
+p0003.json	c9bbc740b759501301807a58c541448a724d9f761d539b6a682053deaea36d81	https://lda.gov/api/v1/filings/?filing_year=2026&client_name=lockheed&page_size=25&page=3
