@@ -12,6 +12,11 @@ negative line of its part and category, counted as no line); and a conduit's lin
 the same gift (conduit_copies_in_the_record.tsv: left out whole, or the part the committee's line holds taken out as a negative line,
 counted as no line). Lines on a state party's Levin account are not in late_lines_kept.tsv
 (late_lines_levin_account.tsv lists them).
+Section 19 of the owner's ruling (the reconciliation with the one-method count): the lines the tables lacked and the refunds of two of
+them (section19_found_lines.tsv, made by the owner's script from section19_added_lines.tsv and section19_giver_alias.tsv), the cents of
+filed amounts (section19_cents.tsv, counted as no line), rows of the record left out or a refund netted on the line
+(section19_record_rows.tsv), one refund not taken (section19_refunds_not_taken.tsv). lines(before19=True) leaves section 19 out and gives the
+table as it stood before it.
 Usage: imported by build/check.py; python3 -I -B build/recount.py prints the recount."""
 import csv, re, collections
 from decimal import Decimal as D
@@ -35,7 +40,7 @@ def of_key(r):
     return CATMAP[c]
 
 
-def lines(rec=None):
+def lines(rec=None, before19=False):
     """Every line on the basis of the card: (part, category, giver id, usd, is_refund, line detail)."""
     rec = Path(rec or E / 'record')
     alias = {r['key_in_the_record']: r['counted_under'] for r in tsv(rec / 'person_alias.tsv')}
@@ -57,7 +62,9 @@ def lines(rec=None):
     ccr = set()   # a conduit's line in the record beside the committee's own line of the same gift: left out
     if (rec / 'conduit_copies_in_the_record.tsv').exists():
         ccr = {(r['person_key'], r['date'], r['tran_id'], r['recipient_id']): r for r in tsv(rec / 'conduit_copies_in_the_record.tsv')}
-    seen_cc = set()
+    seen_cc = set(); s19 = {}; seen19 = set()   # section 19: rows of the record left out, or a refund netted on the line
+    if (rec / 'section19_record_rows.tsv').exists() and not before19:
+        s19 = {(alias.get(r['person_key'], r['person_key']), r['date'], r['tran_id'], r['recipient_id']): r for r in tsv(rec / 'section19_record_rows.tsv')}
     for r in tsv(rec / 'donor_other_federal.tsv'):
         cc = ccr.get((r['person_key'], r['date'], r['tran_id'], r['recipient_id']))
         if cc:
@@ -68,12 +75,22 @@ def lines(rec=None):
                           (r['name_as_filed'], r['date'], r['recipient_id'], r['recipient_name'], r['employer_as_filed'], r['file_num'], r['tran_id'], 'conduit_copies_in_the_record.tsv')))
             else: continue   # the whole line is the copy: left out
         pk = alias.get(r['person_key'], r['person_key'])
+        k19 = (pk, r['date'], r['tran_id'], r['recipient_id']); q = s19.get(k19)
+        if q:
+            if D(r['other_usd'] or '0') != D(q['usd']) or k19 in seen19: raise SystemExit(f'section19_record_rows.tsv: {k19} does not fit its line')
+            seen19.add(k19)
+            if q['action'] == 'refund netted on the line':
+                L.append(('record', of_key(r), pk, D(q['usd']), True,
+                          (r['name_as_filed'], r['date'], r['recipient_id'], r['recipient_name'], r['employer_as_filed'], r['file_num'], r['tran_id'], 'section19_record_rows.tsv')))
+            elif 'left out' not in q['action']: raise SystemExit(f"section19_record_rows.tsv: action {q['action']!r} not known")
+            continue
         v = cpl.get((pk, r['date'], r['tran_id'])) if r['recipient_id'] in CONDUIT_PACS else None
         if v and v.startswith('out'): continue
         if r['date'] >= '2025-01-01' and r['identity_class'] != 'lead only' and STRICT.search(r['employer_as_filed']):
             L.append(('record', 'members_other_lines' if v else of_key(r), alias.get(r['person_key'], r['person_key']), D(r['other_usd'] or '0'), False,
                       (r['name_as_filed'], r['date'], r['recipient_id'], r['recipient_name'], r['employer_as_filed'], r['file_num'], r['sub_id'] or r['tran_id'], 'donor_other_federal.tsv')))
     if set(ccr) - seen_cc: raise SystemExit(f'conduit_copies_in_the_record.tsv: lines not found in donor_other_federal.tsv: {sorted(set(ccr) - seen_cc)}')
+    if set(s19) - seen19: raise SystemExit(f'section19_record_rows.tsv: lines not found in donor_other_federal.tsv: {sorted(set(s19) - seen19)}')
     for r in tsv(rec / 'wide_all_lines_outside.tsv'):
         if r['kept_or_why_dropped'] == 'kept' and r['date'] >= '2025-01-01':
             g = og((r['name'], r['city'], r['state']))
@@ -101,7 +118,25 @@ def lines(rec=None):
             g = alias.get(r['giver'], r['giver']) if r['part'] == 'record donors' else og(r['giver'].split('|'))
             L.append(('record' if r['part'] == 'record donors' else 'outside', r['category'], g, -D(r['usd']), True,
                       ('', '', r['committee_id'], '', '', '', '', 'refunds_taken_out.tsv')))
+    if (rec / 'section19_found_lines.tsv').exists() and not before19:
+        for r in tsv(rec / 'section19_found_lines.tsv'):
+            g = alias.get(r['giver'], r['giver']) if r['giver_kind'].startswith('a record donor') else og(r['giver'].split('|'))
+            if (r['kind'] == 'gift') != (D(r['usd']) > 0) or (r['kind'] == 'gift' and not STRICT.search(r['employer_as_filed'])): raise SystemExit(f'section19_found_lines.tsv: {r}')
+            L.append(('found', r['category'], g, D(r['usd']), r['kind'] != 'gift',
+                      (r['name_as_filed'], r['date'], r['recipient_id'], '', r['employer_as_filed'], r['filing'], f"line {r['line']}", 'section19_found_lines.tsv')))
+        for r in tsv(rec / 'section19_cents.tsv'):   # the cents of a line already counted: no line of its own
+            g = og(r['giver'].split('|')) if '|' in r['giver'] else alias.get(r['giver'], r['giver'])
+            L.append(('found', r['category'], g, D(r['usd']), True, (r['name_as_filed'], r['date'], '', '', '', r['filing'], f"line {r['line']}", 'section19_cents.tsv')))
+    if (rec / 'section19_refunds_not_taken.tsv').exists() and before19:   # the refund the table before section 19 still netted
+        for r in tsv(rec / 'section19_refunds_not_taken.tsv'):
+            nm = re.sub(r'[^A-Z,]', '', r['person'].split(':')[-1].upper())
+            gs = {l[2] for l in L if isinstance(l[2], tuple) and l[0] != 'record' and re.sub(r'[^A-Z,]', '', l[2][1]) == nm and l[5][2] == r['committee_id']}
+            if len(gs) != 1: raise SystemExit(f"section19_refunds_not_taken.tsv: {r['person']}: {gs}")
+            L.append(('outside', 'candidates', gs.pop(), -D(r['usd']), True, ('', '', r['committee_id'], '', '', '', '', 'section19_refunds_not_taken.tsv')))
     return L
+
+
+THIN = ('members_other_lines', 'held_for_nominee', 'other')   # the three parts of the thin row
 
 
 def roll(L, cats):
@@ -111,11 +146,11 @@ def roll(L, cats):
     return sum(1 for l in ls if not l[4]), sum(1 for v in net.values() if v > 0), sum((l[3] for l in ls), D(0))
 
 
-def table(rec=None):
-    L = lines(rec)
+def table(rec=None, before19=False):
+    L = lines(rec, before19)
     cats = sorted({l[1] for l in L})
     T = {c: roll(L, {c}) for c in cats}
-    T['conduit'] = roll(L, {'members_other_lines', 'other'})
+    T['conduit'] = roll(L, set(THIN))
     T['total'] = roll(L, set(cats))
     return T, L
 

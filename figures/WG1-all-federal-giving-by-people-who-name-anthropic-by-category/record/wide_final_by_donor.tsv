@@ -9,6 +9,7 @@ BALLINGER,THOMAS	record donors	2025 on	members	names Anthropic on the line	4	155
 BALLINGER,THOMAS	record donors	2025 on	company_pac	names Anthropic on the line	1	5000.00
 BELL,MATT	first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	members	names Anthropic on the line	1	12000.00
 BELL,MATT	first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	company_pac	names Anthropic on the line	1	624.00
+BELL,MATT	found by the reconciliation with the one-method count of Dec. 18, 2026	2025 on	candidates	cents of the filed amount, where the tables held whole dollars	2	0.22
 BELL,MATT	record donors	2025 on	members	names Anthropic on the line	12	57722.23
 BELL,MATT	record donors	2025 on	candidates	names Anthropic on the line	11	32477.55
 BELL,MATT	record donors	2025 on	candidates	refunded money the tables still held, taken out	1	-3500.00
@@ -18,6 +19,7 @@ BELL,MATT	record donors	before 2025	candidates	names Anthropic on the line	1	330
 BERKOW,WILSON	record donors	2025 on	candidates	names Anthropic on the line	1	999.00
 BILLS,STEVEN	first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	members	names Anthropic on the line	1	5000.00
 BILLS,STEVEN	first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	party	names Anthropic on the line	1	10000.00
+BILLS,STEVEN	found by the reconciliation with the one-method count of Dec. 18, 2026	2025 on	held_for_nominee	names Anthropic on the line	1	3500.00
 BILLS,STEVEN	record donors	2025 on	members	names Anthropic on the line	126	565500.00
 BILLS,STEVEN	record donors	2025 on	members_other_lines	lead only (never added)	1	5000.00
 BILLS,STEVEN	record donors	2025 on	candidates	names Anthropic on the line	29	106500.00
@@ -73,6 +75,7 @@ CLOUD,KIRKWOOD	first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	c
 CLOUD,KIRKWOOD	first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	joint_other	names Anthropic on the line	1	3500.00
 CLOUD,KIRKWOOD	record donors	2025 on	candidates	names Anthropic on the line	4	10500.00
 CLOUD,KIRKWOOD	record donors	2025 on	company_pac	names Anthropic on the line	1	5000.00
+COHEN,DANIELLE	found by the reconciliation with the one-method count of Dec. 18, 2026	2025 on	candidates	names Anthropic on the line	1	50.00
 COHEN,DANIELLE	record donors	2025 on	candidates	names Anthropic on the line	1	100.00
 COLLINS,BRENDAN	first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	members	names Anthropic on the line	1	13000.00
 COLLINS,BRENDAN	first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	company_pac	names Anthropic on the line	1	624.00
@@ -82,23 +85,27 @@ DEMPSEY,HENRY	record donors	2025 on	members	names Anthropic on the line	1	250.00
 DEMPSEY,HENRY	record donors	2025 on	candidates	names Anthropic on the line	1	250.00
 DENISON,CARSON	first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	other_pacs	names Anthropic on the line	1	3960.01
 DENISON,CARSON	first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	super_hybrid	names Anthropic on the line	1	34300.00
+DENISON,CARSON	found by the reconciliation with the one-method count of Dec. 18, 2026	2025 on	joint_other	cents of the filed amount, where the tables held whole dollars	1	0.93
 DENISON,CARSON	record donors	2025 on	members	names Anthropic on the line	38	284300.00
 DENISON,CARSON	record donors	2025 on	joint_other	names Anthropic on the line	1	49747.00
+EARLE,KATHERINE	found by the reconciliation with the one-method count of Dec. 18, 2026	2025 on	other	names Anthropic on the line	1	2.00
 EARLE,KATHERINE	record donors	2025 on	members	names Anthropic on the line	1	2000.00
 EARLE,KATHERINE	record donors	2025 on	candidates	names Anthropic on the line	2	7000.00
 EARLE,KATHERINE	record donors	2025 on	company_pac	names Anthropic on the line	1	5000.00
 EARLE,KATHERINE	record donors	before 2025	members	names Anthropic on the line	2	6600.00
 EDWARDSAPPELL,ELIZABETH	first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	candidates	names Anthropic on the line	1	3500.00
 EDWARDSAPPELL,ELIZABETH	first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	joint_other	names Anthropic on the line	3	15000.00
+EDWARDSAPPELL,ELIZABETH	found by the reconciliation with the one-method count of Dec. 18, 2026	2025 on	members	names Anthropic on the line	1	50.00
 EDWARDSAPPELL,ELIZABETH	record donors	2025 on	members	names Anthropic on the line	37	205513.22
 EDWARDSAPPELL,ELIZABETH	record donors	2025 on	members_other_lines	refunded money on a line naming no employer or another, taken out	1	-50.00
-EDWARDSAPPELL,ELIZABETH	record donors	2025 on	members_other_lines	same person, line names no employer or another	3	30150.00
+EDWARDSAPPELL,ELIZABETH	record donors	2025 on	members_other_lines	same person, line names no employer or another	2	30100.00
 EDWARDSAPPELL,ELIZABETH	record donors	2025 on	candidates	names Anthropic on the line	3	10500.00
 EDWARDSAPPELL,ELIZABETH	record donors	2025 on	candidates	refunded money on a line naming no employer or another, taken out	1	-3500.00
 EDWARDSAPPELL,ELIZABETH	record donors	2025 on	candidates	same person, line names no employer or another	2	7000.00
 EDWARDSAPPELL,ELIZABETH	record donors	2025 on	joint_other	names Anthropic on the line	1	8500.00
 EDWARDSAPPELL,ELIZABETH	record donors	2025 on	company_pac	names Anthropic on the line	1	5000.00
 EDWARDSAPPELL,ELIZABETH	record donors	2025 on	other_pacs	names Anthropic on the line	1	5000.00
+EHRLICH,JACOB	found by the reconciliation with the one-method count of Dec. 18, 2026	2025 on	joint_other	cents of the filed amount, where the tables held whole dollars	3	1.63
 EHRLICH,JACOB	record donors	2025 on	members	names Anthropic on the line	26	427111.57
 EHRLICH,JACOB	record donors	2025 on	party	names Anthropic on the line	1	10000.00
 EHRLICH,JACOB	record donors	2025 on	joint_other	names Anthropic on the line	2	49862.00
@@ -119,11 +126,16 @@ FISH,KYLE	record donors	2025 on	candidates	refunded money the tables still held,
 FISH,KYLE	record donors	2025 on	company_pac	names Anthropic on the line	1	5000.00
 GALLIVAN,MATT	first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	candidates	names Anthropic on the line	2	4000.00
 GALLIVAN,MATT	first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	joint_other	names Anthropic on the line	1	3000.00
-GALLIVAN,MATT	record donors	2025 on	candidates	names Anthropic on the line	35	18412.11
+GALLIVAN,MATT	found by the reconciliation with the one-method count of Dec. 18, 2026	2025 on	candidates	cents of the filed amount, where the tables held whole dollars	29	23.78
+GALLIVAN,MATT	found by the reconciliation with the one-method count of Dec. 18, 2026	2025 on	held_for_nominee	names Anthropic on the line	6	3076.93
+GALLIVAN,MATT	record donors	2025 on	candidates	names Anthropic on the line	34	17899.29
 GALLIVAN,MATT	record donors	2025 on	other_pacs	names Anthropic on the line	2	7000.00
 GALLIVAN,MATT	record donors	2025 on	other	same person, line names no employer or another	1	-512.00
+GARDNERPRICE,DELIA	found by the reconciliation with the one-method count of Dec. 18, 2026	2025 on	candidates	names Anthropic on the line	4	125.00
+GARDNERPRICE,DELIA	found by the reconciliation with the one-method count of Dec. 18, 2026	2025 on	other_pacs	names Anthropic on the line	6	222.00
+GARDNERPRICE,DELIA	found by the reconciliation with the one-method count of Dec. 18, 2026	2025 on	super_hybrid	names Anthropic on the line	3	35.00
+GARDNERPRICE,DELIA	found by the reconciliation with the one-method count of Dec. 18, 2026	2025 on	other	names Anthropic on the line	21	88.00
 GARDNERPRICE,DELIA	record donors	2025 on	members	names Anthropic on the line	8	360.00
-GARDNERPRICE,DELIA	record donors	2025 on	other_pacs	lead only (never added)	3	57.00
 GETTEN,THOMAS	record donors	2025 on	members_other_lines	same person, line names no employer or another	3	4250.00
 GETTEN,THOMAS	record donors	before 2025	members	names Anthropic on the line	1	100.00
 GOLDBERG,LANDON	first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	company_pac	names Anthropic on the line	1	624.00
@@ -135,6 +147,7 @@ GOLDMANWETZLER,JACOB	record donors	2025 on	candidates	names Anthropic on the lin
 GOLDMANWETZLER,JACOB	record donors	2025 on	candidates	refunded money on a line naming no employer or another, taken out	1	-3500.00
 GOLDMANWETZLER,JACOB	record donors	2025 on	candidates	same person, line names no employer or another	2	7000.00
 GOLDMANWETZLER,JACOB	record donors	2025 on	company_pac	names Anthropic on the line	1	5000.00
+GRONIM,WILLIAM	found by the reconciliation with the one-method count of Dec. 18, 2026	2025 on	other	names Anthropic on the line	1	12.50
 GRONIM,WILLIAM	record donors	2025 on	candidates	names Anthropic on the line	2	500.00
 GUPTA,RISHI	record donors	2025 on	members	names Anthropic on the line	36	265500.00
 GUPTA,RISHI	record donors	2025 on	members_other_lines	same person, line names no employer or another	1	15000.00
@@ -144,6 +157,8 @@ GUPTA,RISHI	record donors	2025 on	joint_other	names Anthropic on the line	2	4750
 GUPTA,RISHI	record donors	2025 on	company_pac	names Anthropic on the line	1	5000.00
 GUPTA,RISHI	record donors	2025 on	other_pacs	names Anthropic on the line	3	15000.00
 HARLEY,SARAH	first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	company_pac	names Anthropic on the line	1	150.00
+HARLEY,SARAH	found by the reconciliation with the one-method count of Dec. 18, 2026	2025 on	super_hybrid	names Anthropic on the line	1	100.00
+HARLEY,SARAH	found by the reconciliation with the one-method count of Dec. 18, 2026	2025 on	other	names Anthropic on the line	1	3.00
 HARLEY,SARAH	record donors	2025 on	members	names Anthropic on the line	1	27.00
 HARLEY,SARAH	record donors	2025 on	candidates	names Anthropic on the line	1	25.00
 HARLEY,SARAH	record donors	2025 on	company_pac	names Anthropic on the line	4	400.00
@@ -188,6 +203,7 @@ JERMYN,ADAM	record donors	2025 on	joint_other	same person, line names no employe
 JERMYN,ADAM	record donors	2025 on	company_pac	names Anthropic on the line	1	5000.00
 JERMYN,ADAM	record donors	2025 on	other_pacs	names Anthropic on the line	2	10000.00
 JERMYN,ADAM	record donors	2025 on	super_hybrid	names Anthropic on the line	1	5000.00
+JIMENEZ,SOPHIA	found by the reconciliation with the one-method count of Dec. 18, 2026	2025 on	candidates	names Anthropic on the line	3	45.00
 JIMENEZ,SOPHIA	record donors	2025 on	members	names Anthropic on the line	2	25.00
 JOHNSTON,SCOTT	record donors	2025 on	members	names Anthropic on the line	32	206000.00
 JOHNSTON,SCOTT	record donors	2025 on	members_other_lines	same person, line names no employer or another	1	7000.00
@@ -210,23 +226,30 @@ JUDD,DAVID	record donors	2025 on	members	names Anthropic on the line	7	24500.00
 JUDD,DAVID	record donors	2025 on	candidates	names Anthropic on the line	2	4000.00
 JUDD,DAVID	record donors	2025 on	company_pac	names Anthropic on the line	1	5000.00
 KEARNS,DEVON	first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	company_pac	names Anthropic on the line	1	125.01
+KEARNS,DEVON	found by the reconciliation with the one-method count of Dec. 18, 2026	2025 on	company_pac	cents of the filed amount, where the tables held whole dollars	1	0.34
 KEARNS,DEVON	record donors	2025 on	candidates	names Anthropic on the line	1	120.00
 KEARNS,DEVON	record donors	2025 on	company_pac	names Anthropic on the line	1	83.00
 KENNEDY,EMMA	record donors	2025 on	candidates	names Anthropic on the line	1	500.00
+KERNION,JACKSON	found by the reconciliation with the one-method count of Dec. 18, 2026	2025 on	candidates	names Anthropic on the line	1	50.00
 KERNION,JACKSON	record donors	2025 on	members	names Anthropic on the line	1	250.00
 KERNION,JACKSON	record donors	2025 on	candidates	names Anthropic on the line	7	11500.00
 KINGSLAND,NEERAV	record donors	2025 on	members	names Anthropic on the line	8	26000.00
 KINGSLAND,NEERAV	record donors	2025 on	candidates	names Anthropic on the line	6	14000.00
 KINGSLAND,NEERAV	record donors	2025 on	company_pac	names Anthropic on the line	1	5000.00
 KINGSLAND,NEERAV	record donors	before 2025	members	names Anthropic on the line	1	2900.00
+KLEIMAN,ALEX	found by the reconciliation with the one-method count of Dec. 18, 2026	2025 on	candidates	cents of the filed amount, where the tables held whole dollars	1	0.67
+KLEIMAN,ALEX	found by the reconciliation with the one-method count of Dec. 18, 2026	2025 on	candidates	names Anthropic on the line	5	466.67
 KLEIMAN,ALEX	record donors	2025 on	members	names Anthropic on the line	1	66.67
 KLEIMAN,ALEX	record donors	2025 on	candidates	names Anthropic on the line	2	266.00
+KLEIN,JACOB	found by the reconciliation with the one-method count of Dec. 18, 2026	2025 on	members	names Anthropic on the line	2	200.00
+KLEIN,JACOB	found by the reconciliation with the one-method count of Dec. 18, 2026	2025 on	candidates	names Anthropic on the line	1	150.00
 KLEIN,JACOB	record donors	2025 on	members	names Anthropic on the line	4	1500.00
 KLEIN,JACOB	record donors	2025 on	candidates	names Anthropic on the line	8	3950.00
 KLEIN,JACOB	record donors	2025 on	joint_other	names Anthropic on the line	1	250.00
 KORNBLITH,SIMON	record donors	2025 on	members	names Anthropic on the line	1	1000.00
 KORNBLITH,SIMON	record donors	2025 on	candidates	names Anthropic on the line	2	2000.00
 KRIEGER,MICHEL	first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	company_pac	names Anthropic on the line	1	624.00
+KRIEGER,MICHEL	found by the reconciliation with the one-method count of Dec. 18, 2026	2025 on	super_hybrid	names Anthropic on the line	2	25000.00
 KRIEGER,MICHEL	record donors	2025 on	members	names Anthropic on the line	1	3500.00
 KRIEGER,MICHEL	record donors	2025 on	candidates	names Anthropic on the line	2	3700.00
 KRIEGER,MICHEL	record donors	2025 on	company_pac	names Anthropic on the line	6	2496.00
@@ -239,12 +262,16 @@ KRIEGER,MIKE	record donors	2025 on	joint_other	names Anthropic on the line	1	155
 LAI,MICHAEL	record donors	2025 on	candidates	names Anthropic on the line	1	3500.00
 LAI,MICHAEL	record donors	2025 on	party	names Anthropic on the line	4	5295.00
 LAI,MICHAEL	record donors	before 2025	members_other_lines	lead only (never added)	1	3300.00
+LEE,RAPHAEL	found by the reconciliation with the one-method count of Dec. 18, 2026	2025 on	candidates	cents of the filed amount, where the tables held whole dollars	6	0.67
+LEE,RAPHAEL	found by the reconciliation with the one-method count of Dec. 18, 2026	2025 on	party	cents of the filed amount, where the tables held whole dollars	1	0.11
+LEE,RAPHAEL	found by the reconciliation with the one-method count of Dec. 18, 2026	2025 on	held_for_nominee	names Anthropic on the line	1	1111.11
 LEE,RAPHAEL	record donors	2025 on	members	names Anthropic on the line	11	64111.11
 LEE,RAPHAEL	record donors	2025 on	candidates	names Anthropic on the line	11	24166.00
 LEE,RAPHAEL	record donors	2025 on	party	names Anthropic on the line	1	1111.00
 LEE,RAPHAEL	record donors	2025 on	other_pacs	names Anthropic on the line	1	5000.00
 LEE,RAPHAEL	record donors	2025 on	super_hybrid	names Anthropic on the line	1	150000.00
 LEE,ZAKERY	first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	company_pac	names Anthropic on the line	1	624.99
+LEE,ZAKERY	found by the reconciliation with the one-method count of Dec. 18, 2026	2025 on	company_pac	cents of the filed amount, where the tables held whole dollars	2	1.02
 LEE,ZAKERY	record donors	2025 on	members	names Anthropic on the line	1	5000.00
 LEE,ZAKERY	record donors	2025 on	company_pac	names Anthropic on the line	2	3749.00
 LEIKE,JAN	first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	candidates	names Anthropic on the line	3	10500.00
@@ -257,13 +284,19 @@ LEIKE,JAN	record donors	2025 on	joint_other	names Anthropic on the line	1	2600.0
 LEIKE,JAN	record donors	2025 on	company_pac	names Anthropic on the line	4	5000.00
 LEIKE,JAN	record donors	2025 on	other_pacs	names Anthropic on the line	5	25000.00
 LEIKE,JAN	record donors	2025 on	super_hybrid	names Anthropic on the line	3	600000.00
+LEWENSTEIN,JOEL	found by the reconciliation with the one-method count of Dec. 18, 2026	2025 on	members	names Anthropic on the line	1	192.31
+LEWENSTEIN,JOEL	found by the reconciliation with the one-method count of Dec. 18, 2026	2025 on	candidates	names Anthropic on the line	7	1346.15
+LEWENSTEIN,JOEL	found by the reconciliation with the one-method count of Dec. 18, 2026	2025 on	super_hybrid	names Anthropic on the line	1	192.30
+LEWENSTEIN,JOEL	found by the reconciliation with the one-method count of Dec. 18, 2026	2025 on	other	names Anthropic on the line	1	125.00
 LEWENSTEIN,JOEL	record donors	2025 on	candidates	names Anthropic on the line	1	1000.00
 LIBRANDE,JORDAN	first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	company_pac	names Anthropic on the line	1	624.99
+LIBRANDE,JORDAN	found by the reconciliation with the one-method count of Dec. 18, 2026	2025 on	company_pac	cents of the filed amount, where the tables held whole dollars	3	1.98
 LIBRANDE,JORDAN	record donors	2025 on	members	names Anthropic on the line	7	51500.00
 LIBRANDE,JORDAN	record donors	2025 on	joint_other	same person, line names no employer or another	1	8500.00
 LIBRANDE,JORDAN	record donors	2025 on	company_pac	names Anthropic on the line	3	1248.00
 LIDDELL,CHRISTOPHER	record donors	2025 on	members	names Anthropic on the line	1	3500.00
 LIN,TAO	first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	party	names Anthropic on the line	1	10000.00
+LIN,TAO	found by the reconciliation with the one-method count of Dec. 18, 2026	2025 on	members	cents of the filed amount, where the tables held whole dollars	1	0.11
 LIN,TAO	record donors	2025 on	members	names Anthropic on the line	66	279074.12
 LIN,TAO	record donors	2025 on	members_other_lines	lead only (never added)	2	6000.00
 LIN,TAO	record donors	2025 on	members_other_lines	same person, line names no employer or another	4	13000.00
@@ -313,6 +346,8 @@ MARKOV,TODOR	record donors	before 2025	members_other_lines	same person, line nam
 MAXWELL,TIMOTHY	first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	members	names Anthropic on the line	1	5000.00
 MAXWELL,TIMOTHY	first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	party	names Anthropic on the line	1	100.00
 MAXWELL,TIMOTHY	first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	company_pac	names Anthropic on the line	1	624.99
+MAXWELL,TIMOTHY	found by the reconciliation with the one-method count of Dec. 18, 2026	2025 on	party	names Anthropic on the line	4	330.00
+MAXWELL,TIMOTHY	found by the reconciliation with the one-method count of Dec. 18, 2026	2025 on	company_pac	cents of the filed amount, where the tables held whole dollars	3	1.65
 MAXWELL,TIMOTHY	record donors	2025 on	members	names Anthropic on the line	26	123500.00
 MAXWELL,TIMOTHY	record donors	2025 on	candidates	names Anthropic on the line	11	38500.00
 MAXWELL,TIMOTHY	record donors	2025 on	candidates	refunded money the tables still held, taken out	1	-3500.00
@@ -323,6 +358,8 @@ MCCAIN,ROBERT	first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	co
 MCCAIN,ROBERT	record donors	2025 on	candidates	names Anthropic on the line	1	500.00
 MCCAIN,ROBERT	record donors	2025 on	company_pac	names Anthropic on the line	6	2288.00
 MERRILL,NICHOLAS	first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	company_pac	names Anthropic on the line	1	624.99
+MERRILL,NICHOLAS	found by the reconciliation with the one-method count of Dec. 18, 2026	2025 on	joint_other	cents of the filed amount, where the tables held whole dollars	1	0.99
+MERRILL,NICHOLAS	found by the reconciliation with the one-method count of Dec. 18, 2026	2025 on	company_pac	cents of the filed amount, where the tables held whole dollars	4	2.64
 MERRILL,NICHOLAS	record donors	2025 on	members	names Anthropic on the line	3	18500.00
 MERRILL,NICHOLAS	record donors	2025 on	candidates	names Anthropic on the line	4	14000.00
 MERRILL,NICHOLAS	record donors	2025 on	joint_other	names Anthropic on the line	1	280.00
@@ -331,6 +368,8 @@ MERZ,JULIA	first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	candi
 MERZ,JULIA	first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	other	names Anthropic on the line	1	20.00
 MERZ,JULIA	record donors	2025 on	candidates	names Anthropic on the line	1	1000.00
 METWALLY,AMRE	record donors	2025 on	candidates	names Anthropic on the line	4	250.00
+MIHAYLOV,TODOR	found by the reconciliation with the one-method count of Dec. 18, 2026	2025 on	members	names Anthropic on the line	1	500.00
+MIHAYLOV,TODOR	found by the reconciliation with the one-method count of Dec. 18, 2026	2025 on	members	refunded money the tables still held, taken out	1	-500.00
 MIHAYLOV,TODOR	record donors	2025 on	members	names Anthropic on the line	6	27500.00
 MOHIUDDIN,SYED	first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	candidates	names Anthropic on the line	1	17000.00
 MOHIUDDIN,SYED	record donors	2025 on	members_other_lines	same person, line names no employer or another	2	7000.00
@@ -338,6 +377,7 @@ MOHIUDDIN,SYED	record donors	2025 on	candidates	names Anthropic on the line	2	30
 MUELLER,JARED	record donors	2025 on	members	names Anthropic on the line	3	4000.00
 MUELLER,JARED	record donors	2025 on	company_pac	names Anthropic on the line	1	1000.00
 MUELLER,JARED	record donors	before 2025	members	names Anthropic on the line	2	1250.00
+NORDBY,ROSS	found by the reconciliation with the one-method count of Dec. 18, 2026	2025 on	other	names Anthropic on the line	2	40.00
 NORDBY,ROSS	record donors	2025 on	members	names Anthropic on the line	19	139500.00
 NORDBY,ROSS	record donors	2025 on	candidates	names Anthropic on the line	7	21000.00
 NORDBY,ROSS	record donors	2025 on	candidates	refunded money the tables still held, taken out	1	-3500.00
@@ -345,16 +385,18 @@ NORDBY,ROSS	record donors	2025 on	company_pac	names Anthropic on the line	1	5000
 NORDBY,ROSS	record donors	2025 on	other_pacs	names Anthropic on the line	3	15000.00
 NORELL,THOMAS	first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	members	names Anthropic on the line	1	5000.00
 NORELL,THOMAS	record donors	2025 on	members	names Anthropic on the line	15	63500.00
+OLSSON,CATHERINE	found by the reconciliation with the one-method count of Dec. 18, 2026	2025 on	company_pac	cents of the filed amount, where the tables held whole dollars	2	1.00
 OLSSON,CATHERINE	record donors	2025 on	candidates	names Anthropic on the line	1	500.00
 OLSSON,CATHERINE	record donors	2025 on	company_pac	names Anthropic on the line	2	4999.00
+ORR,DAVID	found by the reconciliation with the one-method count of Dec. 18, 2026	2025 on	candidates	names Anthropic on the line	1	7000.00
 ORR,DAVID	record donors	2025 on	members	names Anthropic on the line	17	48000.00
 ORR,DAVID	record donors	2025 on	members_other_lines	lead only (never added)	2	7000.00
 ORR,DAVID	record donors	2025 on	members_other_lines	same person, line names no employer or another	4	17100.00
-ORR,DAVID	record donors	2025 on	candidates	lead only (never added)	2	7000.00
 ORR,DAVID	record donors	2025 on	candidates	names Anthropic on the line	5	7000.00
 ORR,DAVID	record donors	2025 on	company_pac	names Anthropic on the line	1	5000.00
 PAINE,DANIEL	record donors	2025 on	candidates	names Anthropic on the line	1	250.00
 PAINE,DANIEL	record donors	before 2025	members	names Anthropic on the line	4	560.00
+PARROTT,NATHANIEL	found by the reconciliation with the one-method count of Dec. 18, 2026	2025 on	candidates	names Anthropic on the line	2	100.00
 PARROTT,NATHANIEL	record donors	2025 on	members	names Anthropic on the line	1	100.00
 PAYNE,SUSAN	record donors	2025 on	members	names Anthropic on the line	1	50.00
 POWERS,ROBERT	record donors	2025 on	members_other_lines	lead only (never added)	1	500.00
@@ -372,6 +414,7 @@ REYNOLDSHAERTLE,SAUL	first filed in reports received Nov. 29 to Dec. 9, 2026	202
 REYNOLDSHAERTLE,SAUL	record donors	2025 on	members	names Anthropic on the line	4	24143.56
 REYNOLDSHAERTLE,SAUL	record donors	2025 on	company_pac	names Anthropic on the line	6	2496.00
 ROBERTS,JACOB	record donors	2025 on	candidates	names Anthropic on the line	2	110.00
+ROBERTS,JOSIAH	found by the reconciliation with the one-method count of Dec. 18, 2026	2025 on	candidates	names Anthropic on the line	2	109.00
 ROBERTS,JOSIAH	record donors	2025 on	members	names Anthropic on the line	2	8000.00
 SACHAN,KSHITIJ	record donors	2025 on	members	names Anthropic on the line	12	46500.00
 SACHAN,KSHITIJ	record donors	2025 on	members_other_lines	names Anthropic on the line	2	7000.00
@@ -382,6 +425,7 @@ SAUNDERS,WILLIAM	first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on
 SAUNDERS,WILLIAM	first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	candidates	names Anthropic on the line	162	580500.00
 SAUNDERS,WILLIAM	first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	party	names Anthropic on the line	1	10000.00
 SAUNDERS,WILLIAM	first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	joint_other	names Anthropic on the line	1	44300.00
+SAUNDERS,WILLIAM	found by the reconciliation with the one-method count of Dec. 18, 2026	2025 on	held_for_nominee	names Anthropic on the line	1	3500.00
 SAUNDERS,WILLIAM	record donors	2025 on	members	names Anthropic on the line	37	162300.00
 SAUNDERS,WILLIAM	record donors	2025 on	members	refunded money the tables still held, taken out	1	-1500.00
 SAUNDERS,WILLIAM	record donors	2025 on	candidates	names Anthropic on the line	28	101500.00
@@ -402,6 +446,7 @@ SINCLAIR,ADELINE	first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on
 SINCLAIR,ADELINE	record donors	2025 on	members	names Anthropic on the line	1	1000.00
 SINCLAIR,ADELINE	record donors	2025 on	candidates	names Anthropic on the line	4	4000.00
 SINCLAIR,ADELINE	record donors	2025 on	company_pac	names Anthropic on the line	6	2288.00
+SMITH,PAUL	found by the reconciliation with the one-method count of Dec. 18, 2026	2025 on	other	names Anthropic on the line	1	10.00
 SMITH,PAUL	record donors	2025 on	members	names Anthropic on the line	1	100.00
 SOHLDICKSTEIN,JASCHA	first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	members	names Anthropic on the line	4	42000.00
 SOHLDICKSTEIN,JASCHA	first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	company_pac	names Anthropic on the line	1	624.00
@@ -410,10 +455,13 @@ SOHLDICKSTEIN,JASCHA	record donors	2025 on	candidates	names Anthropic on the lin
 SOHLDICKSTEIN,JASCHA	record donors	2025 on	candidates	refunded money the tables still held, taken out	1	-3500.00
 SOHLDICKSTEIN,JASCHA	record donors	2025 on	company_pac	names Anthropic on the line	6	2496.00
 SOHLDICKSTEIN,JASCHA	record donors	2025 on	other_pacs	names Anthropic on the line	2	10000.00
+SUDIRGO,MONIQUE	found by the reconciliation with the one-method count of Dec. 18, 2026	2025 on	candidates	names Anthropic on the line	3	125.00
+SUDIRGO,MONIQUE	found by the reconciliation with the one-method count of Dec. 18, 2026	2025 on	joint_other	names Anthropic on the line	1	50.00
 SUDIRGO,MONIQUE	record donors	2025 on	members	names Anthropic on the line	1	15.00
 TEMPLETON,ADLY	first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	candidates	names Anthropic on the line	4	14000.00
 TEMPLETON,ADLY	first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	party	names Anthropic on the line	1	10000.00
 TEMPLETON,ADLY	first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	company_pac	names Anthropic on the line	1	624.00
+TEMPLETON,ADLY	found by the reconciliation with the one-method count of Dec. 18, 2026	2025 on	held_for_nominee	names Anthropic on the line	1	3500.00
 TEMPLETON,ADLY	record donors	2025 on	members	names Anthropic on the line	33	132500.00
 TEMPLETON,ADLY	record donors	2025 on	members_other_lines	lead only (never added)	2	7000.00
 TEMPLETON,ADLY	record donors	2025 on	candidates	lead only (never added)	1	3500.00
@@ -432,24 +480,31 @@ THOMAS,DRAKE	record donors	2025 on	candidates	refunded money the tables still he
 THOMAS,DRAKE	record donors	2025 on	joint_other	names Anthropic on the line	1	7000.00
 THOMAS,DRAKE	record donors	2025 on	other_pacs	names Anthropic on the line	1	5000.00
 THOMAS,DRAKE	record donors	2025 on	super_hybrid	names Anthropic on the line	1	5000.00
+THOMPSON,MADELEINE	found by the reconciliation with the one-method count of Dec. 18, 2026	2025 on	candidates	names Anthropic on the line	5	17500.00
 THOMPSON,MADELEINE	record donors	2025 on	members	names Anthropic on the line	33	186500.00
 THOMPSON,MADELEINE	record donors	2025 on	candidates	names Anthropic on the line	7	24500.00
 THOMPSON,MADELEINE	record donors	2025 on	candidates	refunded money the tables still held, taken out	1	-3500.00
-THOMPSON,MADELEINE	record donors	2025 on	candidates	same person, line names no employer or another	5	17500.00
 THOMPSON,MADELEINE	record donors	2025 on	company_pac	names Anthropic on the line	1	5000.00
 THOMPSONPAINE,D	record donors	before 2025	members	names Anthropic on the line	1	500.00
+TULEK,CAGDAS	found by the reconciliation with the one-method count of Dec. 18, 2026	2025 on	other	names Anthropic on the line	3	10.00
 TULEK,CAGDAS	record donors	2025 on	members	names Anthropic on the line	5	105.00
 WANG,CORRY	record donors	2025 on	members	names Anthropic on the line	6	500.00
 WANG,CORRY	record donors	2025 on	other_pacs	names Anthropic on the line	2	200.00
 WEEARBUS,EDWIN	record donors	2025 on	candidates	names Anthropic on the line	1	500.00
 WEEARBUS,EDWIN	record donors	2025 on	candidates	same person, line names no employer or another	1	250.00
+WEINBERG,GAVIN	found by the reconciliation with the one-method count of Dec. 18, 2026	2025 on	candidates	names Anthropic on the line	2	6600.00
+WEINBERG,GAVIN	found by the reconciliation with the one-method count of Dec. 18, 2026	2025 on	candidates	refunded money the tables still held, taken out	1	-3500.00
+WEINBERG,GAVIN	found by the reconciliation with the one-method count of Dec. 18, 2026	2025 on	super_hybrid	names Anthropic on the line	1	100.00
 WEINBERG,GAVIN	record donors	2025 on	members	names Anthropic on the line	1	1000.00
-WEINBERG,GAVIN	record donors	2025 on	candidates	lead only (never added)	2	6500.00
 WEINBERG,GAVIN	record donors	2025 on	candidates	names Anthropic on the line	1	3500.00
 WEINBERG,GAVIN	record donors	2025 on	candidates	same person, line names no employer or another	2	1000.00
 WEINBERG,GAVIN	record donors	2025 on	joint_other	names Anthropic on the line	1	5000.00
 WEINBERG,GAVIN	record donors	2025 on	company_pac	names Anthropic on the line	1	1000.00
+WESLEYGURNEE,ROBERT	found by the reconciliation with the one-method count of Dec. 18, 2026	2025 on	candidates	names Anthropic on the line	1	50.00
+WESLEYGURNEE,ROBERT	found by the reconciliation with the one-method count of Dec. 18, 2026	2025 on	other	names Anthropic on the line	2	10.00
 WESLEYGURNEE,ROBERT	record donors	2025 on	candidates	names Anthropic on the line	1	50.00
+WONG,CHRISTOPHER	found by the reconciliation with the one-method count of Dec. 18, 2026	2025 on	members	names Anthropic on the line	1	200.00
+WONG,CHRISTOPHER	found by the reconciliation with the one-method count of Dec. 18, 2026	2025 on	candidates	names Anthropic on the line	7	1400.00
 WONG,CHRISTOPHER	record donors	2025 on	members	names Anthropic on the line	1	400.00
 WONG,CHRISTOPHER	record donors	2025 on	candidates	names Anthropic on the line	2	400.00
 WONNACOTT,ANDREW	record donors	2025 on	members	names Anthropic on the line	3	5005.00
@@ -462,12 +517,13 @@ WRIGHT,BENJAMIN	record donors	2025 on	candidates	refunded money the tables still
 ZIEGLER,DANIEL	first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	members	names Anthropic on the line	5	56500.00
 ZIEGLER,DANIEL	first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	candidates	names Anthropic on the line	2	7000.00
 ZIEGLER,DANIEL	first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	super_hybrid	names Anthropic on the line	1	30000.00
+ZIEGLER,DANIEL	found by the reconciliation with the one-method count of Dec. 18, 2026	2025 on	held_for_nominee	names Anthropic on the line	1	3500.00
 ZIEGLER,DANIEL	record donors	2025 on	members	names Anthropic on the line	93	546000.00
 ZIEGLER,DANIEL	record donors	2025 on	members_other_lines	lead only (never added)	8	28000.00
 ZIEGLER,DANIEL	record donors	2025 on	members_other_lines	same person, line names no employer or another	7	24000.00
 ZIEGLER,DANIEL	record donors	2025 on	candidates	names Anthropic on the line	28	106000.00
-ZIEGLER,DANIEL	record donors	2025 on	candidates	refunded money the tables still held, taken out	2	-7000.00
-ZIEGLER,DANIEL	record donors	2025 on	candidates	same person, line names no employer or another	5	10500.00
+ZIEGLER,DANIEL	record donors	2025 on	candidates	refunded money the tables still held, taken out	3	-10500.00
+ZIEGLER,DANIEL	record donors	2025 on	candidates	same person, line names no employer or another	4	14000.00
 ZIEGLER,DANIEL	record donors	2025 on	party	names Anthropic on the line	7	158600.00
 ZIEGLER,DANIEL	record donors	2025 on	joint_other	names Anthropic on the line	2	19000.00
 ZIEGLER,DANIEL	record donors	2025 on	company_pac	names Anthropic on the line	1	5000.00

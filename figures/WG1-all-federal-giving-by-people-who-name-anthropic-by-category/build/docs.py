@@ -2,15 +2,20 @@
 from the printed output of build/check.py; with --manifest writes MANIFEST.tsv and MANIFEST.sha256 over every file of the entry.
 Usage: python3 -I -B build/docs.py [--checks F] [--manifest]"""
 import csv, hashlib, re, sys
-from decimal import Decimal as D, ROUND_HALF_UP
+from decimal import Decimal as D, ROUND_HALF_UP, ROUND_HALF_DOWN
 from pathlib import Path
 
 E = Path(__file__).resolve().parent.parent
 def tsv(p): return list(csv.DictReader(open(p, encoding='utf-8', newline=''), delimiter='\t'))
 def usd(x): return f'${D(x):,.2f}'
-def about(n): return int((D(n) / 10).quantize(D(1), ROUND_HALF_UP)) * 10
+def about(n): return int((D(n) / 10).quantize(D(1), ROUND_HALF_DOWN)) * 10   # the nearest ten, the half going down: the names as filed are an upper bound on the people
+SHORT = ("Names that differ by a short form of the first name count as filed too: MAXWELL, TIM of Burlingame, CA beside the record's Timothy Maxwell "
+         "(both in the Party committees row), and the record's two keys KRIEGER, MICHEL and KRIEGER, MIKE (both in the Members of Congress row); "
+         "if each is one person, the names are two fewer.")   # the study owner's words, letter for letter (its check of round 6)
 WORDS = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve', 'thirteen', 'fourteen', 'fifteen']
 def word(n): return WORDS[n] if 0 <= n < len(WORDS) else f'{n:,}'
+MONTHS = ['Jan.', 'Feb.', 'March', 'April', 'May', 'June', 'July', 'Aug.', 'Sept.', 'Oct.', 'Nov.', 'Dec.']
+def B_day(s): y, m, d = s.split('-'); return f'{MONTHS[int(m) - 1]} {int(d)}, {y}'
 def w(n, t): (E / n).write_text(t, encoding='utf-8')
 
 
@@ -33,7 +38,24 @@ def main():
         import importlib.util
         spec = importlib.util.spec_from_file_location('recount', E / 'build/recount.py'); RC = importlib.util.module_from_spec(spec); spec.loader.exec_module(RC)
         NP = RC.name_pairs(RC.table(E / 'record')[1])
-        assert NP and not any(both for _, both in NP), 'a pair of names that may be one person stands twice in one row'
+        assert NP
+        twice = {}   # row -> the pairs both of whose names stand in it (build/recount.py)
+        for ps, both in NP:
+            for k in both: twice.setdefault(k, []).append(' and '.join(f'{g[1]} of {g[2].title()}, {g[3]}' if isinstance(g, tuple) else g.replace(',', ', ') for g, _ in ps))
+        tw_n = sum(1 for _, both in NP if both)
+        upper = RC.table(E / 'record')[0]['total'][1] - len(NP)   # the names as filed less the pairs build/recount.py counts
+        assert RC.table(E / 'record')[0]['total'][1] == int(tot['givers'])
+        ROWN = {r['owner_category']: r['label'] for r in C.values()}
+        if not twice: pair_rows = 'and no pair stands twice in one row'
+        else: pair_rows = (f"{word(tw_n)} of them {'stands' if tw_n == 1 else 'stand'} twice in one row, so that row may count one person twice: "
+                           + '; '.join(f"{ROWN[k]} ({' / '.join(v)})" for k, v in sorted(twice.items())))
+        # the rows as they stood before section 19 of the ruling (the entry published at commit 407389c), recounted from record/
+        T5b, L5b = RC.table(E / 'record', before19=True)
+        C5 = {}
+        for k, r in C.items():
+            n_, g_, u_ = T5b['total'] if k == 'total' else T5b['conduit'] if k == 'conduit' else T5b.get(r['owner_category'], (0, 0, D(0)))
+            C5[k] = {'label': r['label'], 'usd': f'{u_:.2f}', 'givers': str(g_), 'lines': str(n_), 'share_pct': str((u_ / T5b['total'][2] * 100).quantize(D('0.1'), ROUND_HALF_UP))}
+        tot5 = C5['total']
         # the corrections of Dec. 18, 2026 (the owner's ruling, section 18): every figure from record/; before = after + what was taken out
         SHARE = "a campaign's share of a gift to its joint committee, held on a second line, taken out"
         SH, HN = tsv(E / 'record/shares_held_twice.tsv'), tsv(E / 'record/late_lines_held_as_notices.tsv')
@@ -64,41 +86,78 @@ def main():
         all_out = sh_tot + lv_tot + cc_tot
         if 'conduit_members' in out_cat or 'conduit_unstated' in out_cat: out_cat['conduit'] = out_cat.get('conduit_members', D(0)) + out_cat.get('conduit_unstated', D(0))
         order = [k for k in C if k in out_cat and k != 'total']
-        before = {k: D(C[k]['usd']) + out_cat[k] for k in order}; tb = D(tot['usd']) + all_out
+        before = {k: D(C5[k]['usd']) + out_cat[k] for k in order}; tb = D(tot5['usd']) + all_out
         pct = lambda u, w_: (u / w_ * 100).quantize(D('0.1'), ROUND_HALF_UP)
         printed = [k for k in C if f'r.{k}.meta' in S]
-        moved_pct = [(k, pct(D(C[k]['usd']) + out_cat.get(k, D(0)), tb), C[k]['share_pct']) for k in printed if pct(D(C[k]['usd']) + out_cat.get(k, D(0)), tb) != D(C[k]['share_pct'])]
-        LL = RC.table(E / 'record')[1]
+        moved_pct = [(k, pct(D(C5[k]['usd']) + out_cat.get(k, D(0)), tb), C5[k]['share_pct']) for k in printed if pct(D(C5[k]['usd']) + out_cat.get(k, D(0)), tb) != D(C5[k]['share_pct'])]
+        LL = L5b
         fewer = {}
         for k, nm in sorted(set(dropped)):
             if not any(l[1] == k and l[3] > 0 and nk(l[5][0]) == nk(nm) for l in LL): fewer[ck(k)] = fewer.get(ck(k), 0) + 1
             if k in CARD and not any(l[1] in CARD and l[3] > 0 and nk(l[5][0]) == nk(nm) for l in LL): fewer['conduit'] = fewer.get('conduit', 0) + 1
         kept_less = D(LF['late_lines_sum']['usd']) - D(LF['late_in']['usd'])
         late_less = f", after one campaign's share of {usd(kept_less)} held twice taken out of one of those lines: item 11" if kept_less else ''
-        item11 = (f"11. **The first issue of Dec. 18, 2026 overstated the whole by {usd(all_out)}.** The entry as first published (commit 4e5aa067b7f4) stated all federal giving as {usd(tb)}; the corrected whole is {usd(tot['usd'])}. "
+        item11 = (f"11. **The first issue of Dec. 18, 2026 overstated the whole by {usd(all_out)}.** The entry as first published (commit 4e5aa067b7f4) stated all federal giving as {usd(tb)}; corrected for these faults it was {usd(tot5['usd'])} (item 12 corrects it once more). "
                   f"Three kinds of fault, each read at the filings. "
-                  f"(a) A campaign's share of a gift to its joint committee, held on two lines: {usd(sh_tot)} in {word(len(SH))} notice lines. Each is a campaign's share of a gift to its joint committee, and the tables also held the gift at the joint committee; "
+                  f"(a) A campaign's share of a gift to its joint committee, held on two lines: {usd(sh_tot)} in {word(len(SH))} notice lines. Each is a campaign's share of a gift to its joint committee, and the tables also held the gift at the joint committee; the {word(len(SH))} notice lines stay counted at the campaigns; "
                   f"a 48-hour notice gives no memo code, so the share looked like an ordinary gift (record/shares_held_twice.tsv, with the filings). "
                   f"{word(len(HN)).capitalize()} late lines that equal such a notice line are left out ({usd(left)}; record/late_lines_held_as_notices.tsv); for the others the gift lines stay whole and the share is taken out ({usd(sh_tot - left)}) on the basis \"{SHARE}\" (record/wide_final.tsv, {word(len(WF))} rows). "
                   f"(b) {word(len(LV)).capitalize()} late lines on a state party's Levin account (Schedule L): {usd(lv_tot)}. A Levin account takes money raised under state law; it is on a federal report but is not a federal contribution, so the lines are left out (record/late_lines_levin_account.tsv). "
-                  f"(c) {word(len(CC)).capitalize()} conduit's {'line' if len(CC) == 1 else 'lines'} in the record beside the committee's own line of the same gift: {usd(cc_tot)}. The two lines had not been matched: the committee dated the gift days after the conduit, or the lines stood under two keys of one person at two amounts, or the conduit's line held more than the committee itemizes; the conduit's line is left out, whole or in the part the committee's line holds (record/conduit_copies_in_the_record.tsv, each line read at the filings). "
-                  f"Before and after: all federal from {usd(tb)} to {usd(tot['usd'])}; "
-                  + '; '.join(f"{C[k]['label']} from {usd(before[k])} to {usd(C[k]['usd'])}" for k in order) + '. '
-                  + ''.join(f"{C[k]['label']}: {word(n)} {'name' if n == 1 else 'names'} fewer ({C[k]['givers']} people). " for k, n in sorted(fewer.items(), key=lambda kv: list(C).index(kv[0])))
+                  f"(c) {word(len(CC)).capitalize()} conduit {'line' if len(CC) == 1 else 'lines'} in the record beside the committee's own line of the same gift: {usd(cc_tot)}. The two lines had not been matched: the committee dated the gift eleven days after the conduit, or the lines stood under two keys of one person at two amounts, or the conduit's line held more than the committee itemizes; the conduit's line is left out, whole or in the part the committee's line holds (record/conduit_copies_in_the_record.tsv, each line read at the filings). "
+                  f"Before and after: all federal from {usd(tb)} to {usd(tot5['usd'])}; "
+                  + '; '.join(f"{C[k]['label']} from {usd(before[k])} to {usd(C5[k]['usd'])}" for k in order) + '. '
+                  + ''.join(f"{C[k]['label']}: {word(n)} {'name' if n == 1 else 'names'} fewer ({C5[k]['givers']} people). " for k, n in sorted(fewer.items(), key=lambda kv: list(C).index(kv[0])))
                   + (' '.join(f"The share of {C[k]['label']} printed on the card moves from {a}% to {b}%." for k, a, b in moved_pct) + ' ' if moved_pct else 'No share of the whole printed on the card changed. ')
                   + 'The tables in record/ are the corrected ones.')
+        # section 19 of the ruling: every figure from record/
+        FL, RR = tsv(E / 'record/section19_found_lines.tsv'), tsv(E / 'record/section19_record_rows.tsv')
+        GA, NR = tsv(E / 'record/section19_giver_alias.tsv'), tsv(E / 'record/section19_refunds_not_taken.tsv')
+        gifts = [r for r in FL if r['kind'] == 'gift']; S_ = lambda rs: sum((D(r['usd']) for r in rs), D(0))
+        nom, tip = [r for r in gifts if r['category'] == 'held_for_nominee'], [r for r in gifts if r['category'] == 'other']
+        kr = [r for r in gifts if r['giver_kind'].endswith('section19_giver_alias.tsv')]
+        assert kr and {r['name_as_filed'].upper() for r in kr} == {GA[0]['giver_as_filed'].split('|')[0]} and len({r['date'] for r in kr}) == 1
+        kr = sorted(kr, key=lambda r: int(r['line']))   # in the order of the filing: the second is the line 17 payment to the non-contribution account
+        assert len(kr) == 2 and kr[1]['line_type'] == 'SA17' and kr[0]['line_type'] != 'SA17' and {r['category'] for r in kr} == {'super_hybrid'}, 'the two payments to Unity First PAC are not as the owner words them'
+        nd = [r for r in tsv(E / 'record/section19_added_lines.tsv') if r['category_one_method'] == 'not_mapped']   # a line that names no destination stands with the gifts to the conduit itself
+        nodest = f" ({word(len(nd))} of these, {usd(S_(nd))}, names no destination)" if nd else ''
+        line_out = [r for r in RR if r['basis_held'] == 'names Anthropic on the line']; net = [r for r in RR if r['action'] == 'refund netted on the line']
+        same_out = [r for r in RR if r['basis_held'].startswith('same person') and r['action'].startswith('left out')]; lead_out = [r for r in RR if r['basis_held'].startswith('lead')]
+        F19 = lambda k: D(LF[k]['usd'])
+        assert (len(gifts), S_(gifts)) == (int(LF['s19_added']['people']), F19('s19_added')) and -S_([r for r in FL if r['kind'] != 'gift']) == F19('s19_refunds_of_added')
+        assert (S_(line_out), -S_(net), S_(NR), S_(same_out), S_(lead_out)) == tuple(F19(k) for k in ('s19_line_out', 's19_refund_netted', 's19_refund_not_taken', 's19_same_person_out', 's19_leads_out')) and len(line_out) == len(net) == len(NR) == 1
+        d19 = D(tot['usd']) - D(tot5['usd'])
+        assert d19 == F19('s19_added') - F19('s19_refunds_of_added') - F19('s19_refund_netted') + F19('s19_refund_not_taken') - F19('s19_line_out') + F19('s19_cents') and d19 > 0
+        o19 = [k for k in C if k != 'total' and C[k]['usd'] != C5[k]['usd']]
+        g19 = [k for k in C if k != 'total' and C[k]['givers'] != C5[k]['givers']]
+        p19 = [k for k in printed if C[k]['share_pct'] != C5[k]['share_pct']]
+        item12 = (f"12. **The entry as published at commit 407389c was {usd(d19)} too low.** It stated all federal giving as {usd(tot5['usd'])} from {tot5['givers']} names as filed; the corrected whole is {usd(tot['usd'])} from {tot['givers']}. "
+                  "Two counts made blind to each other by one method, line by line from the electronic filings, agree; the study owner matched their lines for Anthropic against this table line by line, and every difference is explained to the cent. Most of the difference was doubles in the one-method count; what was a fault of this table is corrected here. "
+                  f"(a) Lines naming Anthropic that the tables did not hold: {len(gifts)} lines, {usd(S_(gifts))} (record/section19_found_lines.tsv; the cause of each in record/section19_added_lines.tsv). Most are gifts under the committees' $200 itemization threshold, which stand only on the conduit's report; on others the conduit's line names Anthropic where the committee's line names no employer or another. "
+                  f"Among them are {word(len(kr))} payments of {B_day(kr[0]['date'])} to Unity First PAC, {usd(kr[0]['usd'])} and {usd(kr[1]['usd'])}, the second to the hybrid PAC's non-contribution account; both stand in the row of super PACs and hybrid PACs, filed \"{kr[0]['name_as_filed']}\" and counted under the record's key (record/section19_giver_alias.tsv, with the proof); {word(len(nom))} gifts earmarked for a party's nominee that no committee has filed, {usd(S_(nom))}, a new part of the thin row (item 9); and {word(len(tip))} gifts to ActBlue itself, {usd(S_(tip))}{nodest}. "
+                  f"(b) Refunds of {word(int(LF['s19_refunds_of_added']['people']))} of those gifts, entered with them: {usd(F19('s19_refunds_of_added'))} out. "
+                  f"(c) One refund netted on the line: {usd(F19('s19_refund_netted'))} out; the gift stood whole on a line naming Anthropic while its refund stood outside the counted figure (record/section19_record_rows.tsv). "
+                  f"(d) One refund not taken: {usd(F19('s19_refund_not_taken'))} in; the conduit refunded the second of two payments, and the committee received and holds one gift, which the tables held once and then netted (record/section19_refunds_not_taken.tsv). "
+                  f"(e) One line of a report its amendment replaced: {usd(F19('s19_line_out'))} out (record/section19_record_rows.tsv). "
+                  f"(f) Cents: {usd(F19('s19_cents'))} in; {LF['s19_cents']['people']} rows held whole dollars and take the filed amount (record/section19_cents.tsv). "
+                  f"Without effect on the counted figure: {word(len(same_out))} rows of item 6 ({usd(S_(same_out))}) and {word(len(lead_out))} leads ({usd(S_(lead_out))}) left their lists, because the same gift is now counted at the conduit line that names Anthropic. "
+                  f"Kept, by the study owner's ruling: the {LF['s19_kept_as_first_filed']['people']} gift lines of Banks for Senate and Banks Victory Fund ({usd(F19('s19_kept_as_first_filed'))}) whose amended reports read \"INFORMATION REQUESTED\" where the first filing named Anthropic: a gift counts as first filed. "
+                  f"Before and after: all federal from {usd(tot5['usd'])} to {usd(tot['usd'])}; " + '; '.join(f"{C[k]['label']} from {usd(C5[k]['usd'])} to {usd(C[k]['usd'])}" for k in o19) + '. '
+                  f"Names as filed: all federal from {tot5['givers']} to {tot['givers']}; " + '; '.join(f"{C[k]['label']} from {C5[k]['givers']} to {C[k]['givers']}" for k in g19) + '. '
+                  + ' '.join(f"The share of {C[k]['label']} printed on the card moves from {C5[k]['share_pct']}% to {C[k]['share_pct']}%." for k in p19)
+                  + ' The tables in record/ are the corrected ones.')
+        n_rf = sum(1 for r in tsv(E / 'record/refunds_taken_out.tsv') if r['basis'].endswith('taken out') and r['basis'].startswith('refunded money'))
         w('LIMITS.md', '\n'.join([
             '# Limits: what cuts against the card, first', '',
             "1. **People, not the company.** The count is of people who name Anthropic as employer on the line of a filing. It is not a count of the company's money: a person's gift is that person's own money.",
-            f"2. **\"About {about(tot['givers'])}\" is not an exact count of people.** The filings give {tot['givers']} names as filed. People outside the study's record are told apart by name, city and state as filed: {word(len(NP))} pairs of names may be one person each (the same first and last name, another town or a longer name); none is proven, so each counts as filed, and no pair stands twice in one row (build/recount.py prints the pairs). People who stood under two keys or two names count once ({word(len(PA) + len(OA))}: record/person_alias.tsv and record/outside_alias.tsv, each with the proof), and a conduit's copy of one gift filed at another address is out (record/wide_all_lines_outside.tsv, first column)." + ''.join(f" The five-gift table prints {t['name_on_card']} for the line filed as \"{t['name_as_filed']}\": the filing gives the two name words in the other order (record/person_alias.tsv)." for t in T5 if t['name_on_card'] != t['name_as_filed']),
-            f"3. **Members-only figures already published are a different, narrower count.** The study's one-method count for comparing thirteen companies holds {usd(em['usd'])} from {em['people']} donors (members' committees, gifts dated Jan. 1, 2025 or later, from committees' and conduits' filings, the same method for every company). This card's Members row is {usd(mr['usd'])} from {mr['people']} people (the study's own record of members' committees, refunded money out, gifts first filed in the late reports in). The study's public table of members' gifts still counts four refunded gifts ({usd(LF['members_refunds_out']['usd'])}, out of this card) and lacks {usd(LF['members_late_in']['usd'])} first filed in the late reports (in this card). The counts are never added to each other, and a comparison between companies takes the one-method count.",
+            f"2. **\"About {about(tot['givers'])}\" is not an exact count of people.** The filings give {tot['givers']} names as filed. People outside the study's record are told apart by name, city and state as filed: {word(len(NP))} pairs of names may be one person each (the same first and last name, another town or a longer name); none is proven, so each counts as filed, in the whole and in each row; {pair_rows} (build/recount.py prints the pairs). The {tot['givers']} names as filed are an upper bound on the number of people: if each of the {word(len(NP))} pairs is one person, {upper}. {SHORT} People who stood under two keys or two names count once ({word(len(PA) + len(OA) + len(GA))}: record/person_alias.tsv, record/outside_alias.tsv and record/section19_giver_alias.tsv, each with the proof), and a conduit's copy of one gift filed at another address is out (record/wide_all_lines_outside.tsv, first column)." + ''.join(f" The five-gift table prints {t['name_on_card']} for the line filed as \"{t['name_as_filed']}\": the filing gives the two name words in the other order (record/person_alias.tsv)." for t in T5 if t['name_on_card'] != t['name_as_filed']),
+            f"3. **Members-only figures already published are a different, narrower count.** The study's one-method count for comparing thirteen companies holds {usd(em['usd'])} from {em['people']} donors (members' committees, gifts dated Jan. 1, 2025 or later, from committees' and conduits' filings, the same method for every company). This card's Members row is {usd(mr['usd'])} from {mr['people']} people (the study's own record of members' committees, refunded money out, gifts first filed in the late reports in). The study's frozen public table of members' gifts still counts four refunded gifts ({usd(LF['members_refunds_out']['usd'])}, out of this card), lacks {usd(LF['members_late_in']['usd'])} first filed in the late reports (in this card) and lacks the small gifts found by the reconciliation of item 12 ({usd(C['members']['usd_found'])} in the Members row, in this card); the note PN3 in this repository gives that table corrected for the refunds and the late reports. The counts are never added to each other, and a comparison between companies takes the one-method count.",
             '4. **Nothing here compares companies.** The other twelve companies are not counted on this basis (every destination, lines naming the employer); no figure here may stand beside another company\'s.',
             f"5. **State gifts are held apart:** {usd(st['usd'])} from {st['people']} donors of the record, where a state's register could be searched; not all states are searchable. Never inside this federal total.",
             f"6. **Lines that name no employer or another employer** (the same people, matched by name and ZIP code): {usd(ol['usd'])} from {ol['people']} donors, apart and not in the total. Leads (lines that only may be a person's): {usd(ld['usd'])}, never added.",
             f"7. **Dates.** {S['foot.1']['text']} Gifts first filed in reports received after the earlier cutoff are in ({usd(LF['late_in']['usd'])}, {LF['late_in']['people']} lines, record/late_lines_kept.tsv{late_less}). Not in: gifts in {DT['not_in_after']}; gifts under $200 given straight to a committee, which need not be itemized. {word(len(LD)).capitalize()} late lines whose destination the report states stand under {', '.join(sorted({C[r['category']]['label'] for r in LD}))} (record/late_destinations_read.tsv).",
-            f"8. **What the table is short of or uncertain in, in the study owner's words:** gifts under $200 given straight to a committee (not itemized); reports filed after the cutoff; state gifts; the identity of people outside the record (name, city and state as filed); fifteen conduit refund lines that name no committee, not matched to any gift. Refunded money taken out: {usd(LF['refunds_out']['usd'])} in {LF['refunds_out']['people']} cases (record/refunds_taken_out.tsv), each settled from the committee's own filings against what the tables held.",
-            f"9. **{C['conduit']['label']}.** {word(int(C['conduit_members']['lines'])).capitalize()} gifts sent through a conduit for members' committees, not in the Members row ({usd(C['conduit_members']['usd'])}), and {word(int(C['conduit_unstated']['lines']))} gifts to the conduit ActBlue itself ({usd(C['conduit_unstated']['usd'])}) are one thin row, so that the rows add to the total to the cent. The FEC's committee file lists ActBlue as a hybrid PAC; these small gifts stay in the thin row and out of the row of super PACs and hybrid PACs, whose count of people they would raise.",
-            f"10. **The record's line table of other federal gifts** (record/donor_other_federal.tsv) is copied without its column network_link, a note of another record; record/copies.tsv gives the sha256 of the table before the cut.", item11, '']))
+            f"8. **What the table is short of or uncertain in, in the study owner's words:** gifts under $200 given straight to a committee (not itemized); reports filed after the cutoff; state gifts; the identity of people outside the record (name, city and state as filed); fifteen conduit refund lines that name no committee, not matched to any gift. Refunded money taken out: {usd(LF['refunds_out']['usd'])} in {LF['refunds_out']['people']} cases ({n_rf} in record/refunds_taken_out.tsv, {word(int(LF['refunds_out']['people']) - n_rf)} in record/section19_found_lines.tsv and record/section19_record_rows.tsv: item 12), each settled from the committee's own filings against what the tables held.",
+            f"9. **{C['conduit']['label']}.** {word(int(C['conduit_members']['lines'])).capitalize()} gifts sent through a conduit for members' committees, not in the Members row ({usd(C['conduit_members']['usd'])}), {word(int(C['conduit_nominee']['lines']))} gifts earmarked for a party's nominee, held by the conduit ({usd(C['conduit_nominee']['usd'])}; no committee has filed them), and {word(int(C['conduit_unstated']['lines']))} gifts to the conduit ActBlue itself ({usd(C['conduit_unstated']['usd'])}) are one thin row, so that the rows add to the total to the cent. The FEC's committee file lists ActBlue as a hybrid PAC; the gifts to ActBlue itself stay in the thin row and out of the row of super PACs and hybrid PACs, whose count of people they would raise.",
+            f"10. **The record's line table of other federal gifts** (record/donor_other_federal.tsv) is copied without its column network_link, a note of another record; record/copies.tsv gives the sha256 of the table before the cut.", item11, item12, '']))
         rows = ['n\telement_id\tsentence\trests_on']
         n = 0
         for r in tsv(E / 'elements.tsv'):
@@ -119,7 +178,7 @@ def main():
             '```', 'python3 -I -B build/build.py --elements --draw   # elements.tsv from record/, then figure.png, figure.html, layout.tsv',
             'python3 -I -B build/check.py                     # the tests and their planted faults',
             'python3 -I -B build/recount.py                   # the rows recounted from the lines in record/', '```', '',
-            'The rows: record/categories.tsv, made from record/wide_final.tsv (the study owner\'s table; rows of period "2025 on" with basis "names Anthropic on the line", "refunded money the tables still held, taken out" or "a campaign\'s share of a gift to its joint committee, held on a second line, taken out", the three parts added), checked against record/wide_final.out and recounted from the lines by build/recount.py (record lines in record/donor_gifts.tsv and record/donor_other_federal.tsv with the keys of record/person_alias.tsv; lines of people outside the record in record/wide_all_lines_outside.tsv, with the names joined by record/outside_alias.tsv; lines first filed in the late reports in record/late_lines_kept.tsv, with the destinations of record/late_destinations_read.tsv; refunded money in record/refunds_taken_out.tsv; earmarked lines at a conduit PAC in record/conduit_pac_lines.tsv; campaigns\' shares of gifts to joint committees held twice in record/shares_held_twice.tsv, taken out where the line stays, and the four late lines left out in record/late_lines_held_as_notices.tsv). record/donor_other_federal.tsv lacks the column network_link (cut; record/copies.tsv gives the sha256 before the cut); the recount does not read that column. People in a row: a person whose net in the row is above zero.',
+            'The rows: record/categories.tsv, made from record/wide_final.tsv (the study owner\'s table; rows of period "2025 on" with basis "names Anthropic on the line", "refunded money the tables still held, taken out", "a campaign\'s share of a gift to its joint committee, held on a second line, taken out" or "cents of the filed amount, where the tables held whole dollars", the four parts added), checked against record/wide_final.out and recounted from the lines by build/recount.py (record lines in record/donor_gifts.tsv and record/donor_other_federal.tsv with the keys of record/person_alias.tsv; lines of people outside the record in record/wide_all_lines_outside.tsv, with the names joined by record/outside_alias.tsv; lines first filed in the late reports in record/late_lines_kept.tsv, with the destinations of record/late_destinations_read.tsv; refunded money in record/refunds_taken_out.tsv; earmarked lines at a conduit PAC in record/conduit_pac_lines.tsv; campaigns\' shares of gifts to joint committees held twice in record/shares_held_twice.tsv, taken out where the line stays, and the four late lines left out in record/late_lines_held_as_notices.tsv; the lines found by the reconciliation with the one-method count in record/section19_found_lines.tsv, with cents in record/section19_cents.tsv and the rows of the record left out or netted in record/section19_record_rows.tsv). record/donor_other_federal.tsv lacks the column network_link (cut; record/copies.tsv gives the sha256 before the cut); the recount does not read that column. People in a row: a person whose net in the row is above zero.',
             'The five-gift table: record/super_pac_top5.tsv, the five largest of record/super_pac_row_lines.tsv, which are the lines of the super PAC row from record/donor_other_federal.tsv (categories "super PAC" and "hybrid PAC", dated Jan. 1, 2025 or later, not leads, employer on the line names Anthropic), record/wide_all_lines_outside.tsv (kept, category super_hybrid) and record/late_lines_kept.tsv (category super_hybrid). They add to the row to the cent (build/check.py, test top5).',
             'The date words: record/dates.tsv, from the newest section of the owner\'s ruling that gives them.',
             'Fonts: build/fonts (Inter, SIL Open Font License).', '']))

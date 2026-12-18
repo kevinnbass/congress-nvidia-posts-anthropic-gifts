@@ -1,9 +1,10 @@
 figure	usd	people	from
-other_lines	241488.00	19	wide_final.out, same people, lines naming no employer or another
-whole	17723854.92	300	wide_final.out, WHOLE
-leads	472457.00	11	wide_final.out, leads, never added
+s19_kept_as_first_filed	56500.00	twelve	the ruling, section 19, kept as they are (column people: lines, in words)
+other_lines	227438.00	18	wide_final.out, same people, lines naming no employer or another
+whole	17790468.75	346	wide_final.out, WHOLE
+leads	458900.00	9	wide_final.out, leads, never added
 before_2025	32435.00		wide_final.out, dated before 2025 (apart)
-refunds_out	186850.00	43	wide_final.out, refunded money taken out (column people: cases)
+refunds_out	190850.00	45	wide_final.out, refunded money taken out (column people: cases)
 late_in	1247784.99	314	wide_final.out, ALL FEDERAL on the line, late part (column people: the late lines kept, from the line late lines); dated 2026-10-02 to 2026-11-23
 late_lines_sum	1251284.99	314	wide_final.out, late lines: the kept lines added, before the share taken out of one of them (column people: lines)
 shares_out	24500.00	7	wide_final.out, shares of joint-committee gifts held twice, taken out (column people: notice lines)
@@ -12,8 +13,17 @@ shares_late_kept_line	3500.00		wide_final.out, the same: taken out of a kept lat
 shares_record_side	7000.00		wide_final.out, the same: taken out of the record side
 levin_out	384.62	2	wide_final.out, late lines on Schedule L (a state party Levin account), left out (column people: lines)
 conduit_copy_out	10643.00	3	wide_final.out, a conduit's own line held beside the committee's line of the same gift, left out (column people: lines)
+s19_added	85109.26	205	wide_final.out, section 19, lines added (column people: lines)
+s19_refunds_of_added	4000.00	2	wide_final.out, section 19, refunds of added gifts (column people: refunds)
+s19_cents	67.39	126	wide_final.out, section 19, cents (column people: rows)
+s19_found	81176.65		wide_final.out, section 19, part total
+s19_line_out	512.82		wide_final.out, section 19, record rows left out on the line
+s19_same_person_out	17550.00		wide_final.out, section 19, record rows left out, same person (not in the counted figure)
+s19_leads_out	13557.00		wide_final.out, section 19, leads left out (never counted)
+s19_refund_netted	3500.00		wide_final.out, section 19, refund moved onto the line
+s19_refund_not_taken	3500.00		wide_final.out, section 19, refunds not taken
 members_refunds_out	13000.00		wide_final.tsv members, refunded money taken out
 members_late_in	312200.00		wide_final.tsv members, first filed in the late reports
 state	4572888.86	53	wide_125.out, state, named apart
 em13_members	7404930.40	96	em13_averages.tsv, basis main, Anthropic
-members_row	7430762.98	94	categories.tsv members
+members_row	7431430.40	96	categories.tsv members

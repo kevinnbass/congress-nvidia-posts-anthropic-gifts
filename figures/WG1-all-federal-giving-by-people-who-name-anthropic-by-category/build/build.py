@@ -12,7 +12,7 @@ Reads only this entry's folder.   --texts D    writes claim.txt, claim_numbers.t
 Usage: python3 -I -B build/build.py --elements | --draw [--outdir D] [--plant P] [--texts D]"""
 import argparse, csv, html, sys
 from base64 import b64encode
-from decimal import Decimal as D, ROUND_HALF_UP
+from decimal import Decimal as D, ROUND_HALF_UP, ROUND_HALF_DOWN
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 
@@ -32,7 +32,7 @@ def tsv(p): return list(csv.DictReader(open(p, encoding='utf-8', newline=''), de
 def usd(x): return f'${D(x):,.2f}'
 def B_plus(s): return D(s.replace('$', '').replace(',', '')) + 1
 def day(s): y, m, d = s.split('-'); return f'{MONTHS[int(m) - 1]} {int(d)}, {y}'
-def about(n): return int((D(n) / 10).quantize(D(1), ROUND_HALF_UP)) * 10
+def about(n): return int((D(n) / 10).quantize(D(1), ROUND_HALF_DOWN)) * 10   # the nearest ten, the half going down: the names as filed are an upper bound on the people
 WORDS = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve']
 def word(n): return WORDS[n] if 0 <= n < len(WORDS) else f'{n:,}'
 def first_sentence(t):
@@ -56,7 +56,7 @@ def compose():
       f'since Jan. 1, 2025. Less than half went to committees linked to members of Congress.', f'categories total usd {total:.2f}, givers {givers} (about {ab}); members {mem:.2f} < half')
     a('big.num', 'text', usd(total), 'categories total usd')
     a('big.label', 'text', f'from about {ab} people', f'categories total givers {givers}')
-    a('big.sub', 'text', 'federal gifts dated Jan. 1, 2025 or later, every category', 'record/wide_final.tsv: the three parts, period 2025 on, basis on the line, refunded money taken out and a campaign\'s share of a gift to its joint committee held on a second line taken out')
+    a('big.sub', 'text', 'federal gifts dated Jan. 1, 2025 or later, every category', 'record/wide_final.tsv: the four parts, period 2025 on, basis on the line, refunded money taken out and a campaign\'s share of a gift to its joint committee held on a second line taken out, cents of filed amounts in')
     a('rows.head', 'text', 'BY CATEGORY, LARGEST FIRST · BARS ON ONE SCALE', 'record/categories.tsv order')
     a('rows.right', 'text', 'DOLLARS · SHARE OF THE WHOLE · PEOPLE', 'record/categories.tsv usd, share_pct, givers')
     a('rows.note', 'text', 'A person can stand in several rows.', 'record/categories.tsv givers counted per row')
@@ -76,14 +76,15 @@ def compose():
                 a(f't5.{i}.usd', 'text', usd(t['usd']), f'record/super_pac_top5.tsv rank {i}')
             s5 = sum(D(t['usd']) for t in T5)
             a('t5.sum', 'text', f"These five: {usd(s5)} of the row's {usd(r['usd'])}.", 'record/super_pac_top5.tsv usd summed; categories super_hybrid usd')
-    c1, c2, cc = C['conduit_members'], C['conduit_unstated'], C['conduit']
+    c1, cn, c2, cc = C['conduit_members'], C['conduit_nominee'], C['conduit_unstated'], C['conduit']
     cu = D(cc['usd'])
-    assert D(c1['usd']) + D(c2['usd']) == cu
+    assert D(c1['usd']) + D(cn['usd']) + D(c2['usd']) == cu
     a('r.conduit.name', 'text', cc['label'], 'record/categories.tsv conduit label')
-    a('r.conduit.usd', 'text', usd(cu), 'record/categories.tsv conduit usd (conduit_members + conduit_unstated)')
-    a('r.conduit.meta', 'text', f"{cc['share_pct']}% · {int(cc['givers'])} people", 'record/categories.tsv conduit share_pct, givers (people recounted from the lines of both parts)')
+    a('r.conduit.usd', 'text', usd(cu), 'record/categories.tsv conduit usd (conduit_members + conduit_nominee + conduit_unstated)')
+    a('r.conduit.meta', 'text', f"{cc['share_pct']}% · {int(cc['givers'])} people", 'record/categories.tsv conduit share_pct, givers (people recounted from the lines of the three parts)')
     a('r.conduit.note', 'text', f"{word(int(c1['lines'])).capitalize()} {c1['label'][0].lower() + c1['label'][1:]}, {usd(c1['usd'])}; "
-      f"{word(int(c2['lines']))} {c2['label'][0].lower() + c2['label'][1:]}, {usd(c2['usd'])}.", 'record/categories.tsv conduit_members, conduit_unstated (label, lines, usd)')
+      f"{word(int(cn['lines']))} {cn['label'][0].lower() + cn['label'][1:]}, {usd(cn['usd'])}; "
+      f"{word(int(c2['lines']))} {c2['label'][0].lower() + c2['label'][1:]}, {usd(c2['usd'])}.", 'record/categories.tsv conduit_members, conduit_nominee, conduit_unstated (label, lines, usd)')
     DT = {r['field']: r['value'] for r in tsv(E / 'record/dates.tsv')}
     sc = DT['scope_sentence']
     assert 'dated Jan. 1, 2025 or later' in sc and DT['filings_phrase'] in sc and 'each gift once' in sc and 'refunded money out' in sc, sc
@@ -286,18 +287,21 @@ def texts(out):
     shares_bullet = (f"- The entry as first published (commit 4e5aa067b7f4) overstated the whole by {usd(sh_tot + lv + cc)}, in three kinds: {word(len(SH))} campaigns' shares of gifts to joint committees, "
                      f"held twice ({usd(sh_tot)}; record/shares_held_twice.tsv); {word(int(LF['levin_out']['people']))} late lines on a state party's Levin account, not federal money ({usd(lv)}; record/late_lines_levin_account.tsv); "
                      f"{word(int(LF['conduit_copy_out']['people']))} conduit {'line' if int(LF['conduit_copy_out']['people']) == 1 else 'lines'} in the record beside the committee's own line of the same gift, out whole or in part ({usd(cc)}; record/conduit_copies_in_the_record.tsv). LIMITS.md item 11 gives the figures before and after.")
+    found_bullet = (f"- The entry as published at commit 407389c was too low. A line-by-line match with a one-method count found {LF['s19_added']['people']} lines naming Anthropic that the tables lacked ({usd(LF['s19_added']['usd'])}; record/section19_found_lines.tsv), "
+                    f"mostly small gifts that stand only on the conduit's report; refunds of {word(int(LF['s19_refunds_of_added']['people']))} of those gifts ({usd(LF['s19_refunds_of_added']['usd'])}), one refund netted on its line, one refund not taken, one line of a replaced report and cents were settled in the same correction. LIMITS.md item 12 gives the figures before and after.")
     notes = [
         'What cuts against, first.',
         f"- The count is of people who name Anthropic as employer on the line, not of the company. A person's gift is that person's own money.",
         f"- \"About {ab}\" is not an exact count of people: {C['total']['givers']} names as filed. People who stood under two keys or two names count once (record/person_alias.tsv, record/outside_alias.tsv); a few more may still be one person filed two ways.",
         f"- The five-gift table prints {T5[3]['name_on_card']} for the filing \"{T5[3]['name_as_filed']}\": the filing gives the two name words in the other order (record/person_alias.tsv, with the proof)." if T5[3]['name_on_card'] != T5[3]['name_as_filed'] else '- The five-gift table prints the names as filed.',
-        f"- The thin row, {C['conduit']['label']}: {word(int(C['conduit_members']['lines']))} gifts sent through a conduit for members' committees, not in the Members row ({usd(C['conduit_members']['usd'])}), and {word(int(C['conduit_unstated']['lines']))} gifts to the conduit ActBlue itself ({usd(C['conduit_unstated']['usd'])}). The FEC's committee file lists ActBlue as a hybrid PAC; these small gifts stay out of the super PAC row (the owner's ruling).",
+        f"- The thin row, {C['conduit']['label']}: {word(int(C['conduit_members']['lines']))} gifts sent through a conduit for members' committees, not in the Members row ({usd(C['conduit_members']['usd'])}); {word(int(C['conduit_nominee']['lines']))} gifts earmarked for a party's nominee, held by the conduit ({usd(C['conduit_nominee']['usd'])}); and {word(int(C['conduit_unstated']['lines']))} gifts to the conduit ActBlue itself ({usd(C['conduit_unstated']['usd'])}). The FEC's committee file lists ActBlue as a hybrid PAC; these small gifts stay out of the super PAC row (the owner's ruling).",
         f"- Members-only figures on cards already published are a different count: the study's one-method count for comparing thirteen companies is {usd(em['usd'])} from {em['people']} donors; this card's Members row is {usd(mr['usd'])} from {mr['people']} people. The study's public table of members' gifts still counts four refunded gifts ({usd(LF['members_refunds_out']['usd'])}, out of this card) and lacks the {usd(LF['members_late_in']['usd'])} to members' committees first filed in the late reports (in this card). Never added to each other.",
         '- The other twelve companies are not counted on this basis, so nothing here compares companies.',
         f"- State gifts are held apart: {usd(st['usd'])} from {st['people']} donors of the record, not all states searchable. Not in the total.",
         f"- The same people's lines that name no employer or another employer: {usd(ol['usd'])}, apart and not in the total. Leads, never added: {usd(ld['usd'])}.",
         f"- {S['foot.1']} {S['foot.3']}",
         f"- Refunded money taken out: {usd(LF['refunds_out']['usd'])} in {LF['refunds_out']['people']} cases; gifts first filed in the late reports put in: {usd(LF['late_in']['usd'])} in {LF['late_in']['people']} lines{late_less}. Fifteen conduit refund lines that name no committee are matched to no gift (the owner's ruling).",
+        found_bullet,
         shares_bullet,
         "- People outside the study's record are told apart by name, city and state as filed only.",
     ]

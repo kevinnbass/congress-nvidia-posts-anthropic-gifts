@@ -1,20 +1,20 @@
 element_id	kind	text	rests_on
 kicker	text	ALL FEDERAL GIFTS ON FILE SINCE JAN. 1, 2025, BY CATEGORY	record/categories.tsv; record/dates.tsv
-title	text	About 300 people who name Anthropic as employer gave $17.5 million in federal political gifts since Jan. 1, 2025. Less than half went to committees linked to members of Congress.	categories total usd 17482366.92, givers 299 (about 300); members 7430762.98 < half
-big.num	text	$17,482,366.92	categories total usd
-big.label	text	from about 300 people	categories total givers 299
-big.sub	text	federal gifts dated Jan. 1, 2025 or later, every category	record/wide_final.tsv: the three parts, period 2025 on, basis on the line, refunded money taken out and a campaign's share of a gift to its joint committee held on a second line taken out
+title	text	About 340 people who name Anthropic as employer gave $17.6 million in federal political gifts since Jan. 1, 2025. Less than half went to committees linked to members of Congress.	categories total usd 17563030.75, givers 345 (about 340); members 7431430.40 < half
+big.num	text	$17,563,030.75	categories total usd
+big.label	text	from about 340 people	categories total givers 345
+big.sub	text	federal gifts dated Jan. 1, 2025 or later, every category	record/wide_final.tsv: the four parts, period 2025 on, basis on the line, refunded money taken out and a campaign's share of a gift to its joint committee held on a second line taken out, cents of filed amounts in
 rows.head	text	BY CATEGORY, LARGEST FIRST · BARS ON ONE SCALE	record/categories.tsv order
 rows.right	text	DOLLARS · SHARE OF THE WHOLE · PEOPLE	record/categories.tsv usd, share_pct, givers
 rows.note	text	A person can stand in several rows.	record/categories.tsv givers counted per row
 r.members.name	text	Members of Congress	record/categories.tsv members label; record/CATEGORY_MAP.tsv
-r.members.usd	text	$7,430,762.98	record/categories.tsv members usd
-r.members.meta	text	42.5% · 94 people	record/categories.tsv members share_pct, givers
-r.members.bar	bar	7430762.98	record/categories.tsv members usd; scale 0 to members
+r.members.usd	text	$7,431,430.40	record/categories.tsv members usd
+r.members.meta	text	42.3% · 96 people	record/categories.tsv members share_pct, givers
+r.members.bar	bar	7431430.40	record/categories.tsv members usd; scale 0 to members
 r.super_hybrid.name	text	Super PACs and hybrid PACs	record/categories.tsv super_hybrid label; record/CATEGORY_MAP.tsv
-r.super_hybrid.usd	text	$5,475,050.00	record/categories.tsv super_hybrid usd
-r.super_hybrid.meta	text	31.3% · 25 people	record/categories.tsv super_hybrid share_pct, givers
-r.super_hybrid.bar	bar	5475050.00	record/categories.tsv super_hybrid usd; scale 0 to members
+r.super_hybrid.usd	text	$5,500,477.30	record/categories.tsv super_hybrid usd
+r.super_hybrid.meta	text	31.3% · 30 people	record/categories.tsv super_hybrid share_pct, givers
+r.super_hybrid.bar	bar	5500477.30	record/categories.tsv super_hybrid usd; scale 0 to members
 r.super_hybrid.note	text	Committees that may take gifts of any size	record/CATEGORY_MAP.tsv super_hybrid what_it_holds
 t5.head	text	THE FIVE LARGEST SINGLE GIFTS IN THIS ROW	record/super_pac_top5.tsv; record/super_pac_row_lines.tsv
 t5.1.name	text	AMODEI, DARIO	record/super_pac_top5.tsv rank 1
@@ -37,31 +37,31 @@ t5.5.name	text	KRAVEC, SHAUNA	record/super_pac_top5.tsv rank 5
 t5.5.date	text	June 11, 2026	record/super_pac_top5.tsv rank 5
 t5.5.cmte	text	PUBLIC FIRST	record/super_pac_top5.tsv rank 5 (C00930503)
 t5.5.usd	text	$500,000.00	record/super_pac_top5.tsv rank 5
-t5.sum	text	These five: $3,749,900.00 of the row's $5,475,050.00.	record/super_pac_top5.tsv usd summed; categories super_hybrid usd
+t5.sum	text	These five: $3,749,900.00 of the row's $5,500,477.30.	record/super_pac_top5.tsv usd summed; categories super_hybrid usd
 r.candidates.name	text	Candidates not in Congress	record/categories.tsv candidates label; record/CATEGORY_MAP.tsv
-r.candidates.usd	text	$2,334,291.66	record/categories.tsv candidates usd
-r.candidates.meta	text	13.4% · 131 people	record/categories.tsv candidates share_pct, givers
-r.candidates.bar	bar	2334291.66	record/categories.tsv candidates usd; scale 0 to members
+r.candidates.usd	text	$2,368,783.52	record/categories.tsv candidates usd
+r.candidates.meta	text	13.5% · 178 people	record/categories.tsv candidates share_pct, givers
+r.candidates.bar	bar	2368783.52	record/categories.tsv candidates usd; scale 0 to members
 r.party.name	text	Party committees	record/categories.tsv party label; record/CATEGORY_MAP.tsv
-r.party.usd	text	$934,506.00	record/categories.tsv party usd
-r.party.meta	text	5.3% · 22 people	record/categories.tsv party share_pct, givers
-r.party.bar	bar	934506.00	record/categories.tsv party usd; scale 0 to members
+r.party.usd	text	$935,119.11	record/categories.tsv party usd
+r.party.meta	text	5.3% · 25 people	record/categories.tsv party share_pct, givers
+r.party.bar	bar	935119.11	record/categories.tsv party usd; scale 0 to members
 r.joint_other.name	text	Joint fundraising committees not tied to one member	record/categories.tsv joint_other label; record/CATEGORY_MAP.tsv
-r.joint_other.usd	text	$472,289.00	record/categories.tsv joint_other usd
-r.joint_other.meta	text	2.7% · 28 people	record/categories.tsv joint_other share_pct, givers
-r.joint_other.bar	bar	472289.00	record/categories.tsv joint_other usd; scale 0 to members
+r.joint_other.usd	text	$472,417.55	record/categories.tsv joint_other usd
+r.joint_other.meta	text	2.7% · 31 people	record/categories.tsv joint_other share_pct, givers
+r.joint_other.bar	bar	472417.55	record/categories.tsv joint_other usd; scale 0 to members
 r.company_pac.name	text	AnthroPAC	record/categories.tsv company_pac label; record/CATEGORY_MAP.tsv
-r.company_pac.usd	text	$426,822.58	record/categories.tsv company_pac usd
+r.company_pac.usd	text	$426,860.33	record/categories.tsv company_pac usd
 r.company_pac.meta	text	2.4% · 166 people	record/categories.tsv company_pac share_pct, givers
-r.company_pac.bar	bar	426822.58	record/categories.tsv company_pac usd; scale 0 to members
+r.company_pac.bar	bar	426860.33	record/categories.tsv company_pac usd; scale 0 to members
 r.other_pacs.name	text	Other PACs	record/categories.tsv other_pacs label; record/CATEGORY_MAP.tsv
-r.other_pacs.usd	text	$389,011.70	record/categories.tsv other_pacs usd
-r.other_pacs.meta	text	2.2% · 32 people	record/categories.tsv other_pacs share_pct, givers
-r.other_pacs.bar	bar	389011.70	record/categories.tsv other_pacs usd; scale 0 to members
+r.other_pacs.usd	text	$389,718.70	record/categories.tsv other_pacs usd
+r.other_pacs.meta	text	2.2% · 36 people	record/categories.tsv other_pacs share_pct, givers
+r.other_pacs.bar	bar	389718.70	record/categories.tsv other_pacs usd; scale 0 to members
 r.conduit.name	text	Other conduit lines	record/categories.tsv conduit label
-r.conduit.usd	text	$19,633.00	record/categories.tsv conduit usd (conduit_members + conduit_unstated)
-r.conduit.meta	text	0.1% · 10 people	record/categories.tsv conduit share_pct, givers (people recounted from the lines of both parts)
-r.conduit.note	text	Five gifts sent through a conduit for members' committees, not in the Members row, $19,000.00; nine gifts to the conduit ActBlue itself, $633.00.	record/categories.tsv conduit_members, conduit_unstated (label, lines, usd)
+r.conduit.usd	text	$38,223.84	record/categories.tsv conduit usd (conduit_members + conduit_nominee + conduit_unstated)
+r.conduit.meta	text	0.2% · 33 people	record/categories.tsv conduit share_pct, givers (people recounted from the lines of the three parts)
+r.conduit.note	text	Five gifts sent through a conduit for members' committees, not in the Members row, $19,000.00; eleven gifts earmarked for a party's nominee, held by the conduit, $18,188.04; 51 gifts to the conduit ActBlue itself, $1,035.80.	record/categories.tsv conduit_members, conduit_nominee, conduit_unstated (label, lines, usd)
 foot.1	text	Gifts dated Jan. 1, 2025 or later, in filings received to Dec. 9, 2026.	record/dates.tsv (the ruling, 15. THE FINAL ISSUE, 2026-12-18T05:20:37Z (replaces every figure of sections 6, 10, 12 and 13))
 foot.2	text	Lines that name Anthropic as employer; each gift once; refunded money out.	the study owner's ruling, words (record/dates.tsv scope_sentence)
 foot.3	text	Not in the count: gifts under $200 given straight to a committee; state and local gifts; gifts in reports filed after Dec. 9, 2026.	the study owner's ruling, what the table is short of; record/dates.tsv not_in_after

@@ -1,8 +1,8 @@
 name	sha256	bytes	what_it_is	read_from
-wide_final.tsv	8dda10658c448b0133a4e8cb9b34064563ee2f1df83f8d0ca85631bfefb1214c	4449	the owner's final table: by part, period, category and basis	the study owner's ruling folder
-wide_final.out	b4599e1dc7dca314016453f066195001bb35a706ff708b1bfb058a6eaca39af4	2439	the owner's script's printed totals (people counted across the three parts)	the study owner's ruling folder
-wide_final_by_donor.tsv	ffc7bfdac684191e56c3fea63d8d79312596e6d5e7c3e9ff95e9e2332711b94c	45194	the owner's final table by person, for the record's donors	the study owner's ruling folder
-refunds_taken_out.tsv	e59e8f78c4f4c7e05b36ee6e092c4d8ce84f3e10f7935e8e784d2edadb728a0c	17678	refunded money taken out, each refund read at its filing and netted from the committee filings	the study owner's ruling folder
+wide_final.tsv	91ddf1646b7e5b1fde2fb91d87df86c6ea89616743df3aa873d5dfa352b84f69	6597	the owner's final table: by part, period, category and basis	the study owner's ruling folder
+wide_final.out	d6823a8b0b9649097d18d129ea68f1bd6cd45095cbd177ecc985baaa8f7a47d0	3253	the owner's script's printed totals (people counted across the four parts)	the study owner's ruling folder
+wide_final_by_donor.tsv	c691d32fe15699c591ca3bf99a95e90cbf0667acc710c8ba789a08bdb0f9ba36	53885	the owner's final table by person, for the record's donors	the study owner's ruling folder
+refunds_taken_out.tsv	5773c05fdd7db3e738e5c45b2565be29dd287ea4ae9478c76880ab700fbb4fb2	17354	refunded money taken out, each refund read at its filing and netted from the committee filings	the study owner's ruling folder
 late_lines_kept.tsv	899c02dae20cb2c8095b66c9e3dc8bbb65a163dd2841a8d720c0f6b6bf4a019c	48638	gift lines first filed in reports received after the earlier cutoff, kept	the study owner's ruling folder
 wide_all_lines_outside.tsv	4e9e250f4ed839f36048f0bc8f76faa68d4269c1d1bfc2417c5bc3f18d13753d	157831	lines of the people outside the record, kept or why dropped	the study owner's ruling folder
 person_alias.tsv	9e1020d6533a4836ac439c76f4e34338f46e69c5b802ef9372798c936c35ecff	1537	people of the record who stood under two keys each, with the proof	the study owner's ruling folder
@@ -13,6 +13,12 @@ shares_held_twice.tsv	a006f59cd10d3048dd311caf28b7d6039deb21609698665c7885a42e6f
 late_lines_held_as_notices.tsv	e3adf8369368387949ebbde84771812a154e9633b7e5570197cdc1cbd19f7018	1614	four late lines left out: each repeats a notice line of the record (a share of a gift to a joint committee)	the study owner's ruling folder
 late_lines_levin_account.tsv	06c6b169fde935d9c4caccff219001b3024a36c49f387e83afe4a02a060b1dd7	494	two late lines left out: Schedule L of a state party's report, a receipt of its Levin account, not a federal contribution	the study owner's ruling folder
 conduit_copies_in_the_record.tsv	361267612819d30a946641c55e07fe208901d768426cbb2f7da7171e96ae48f9	2224	a conduit's line in the record beside the committee's own line of the same gift: left out	the study owner's ruling folder
+section19_found_lines.tsv	d5f17091105a6efb22790690d8aa79f93b59cb89fada37016fa538c3f0cb3621	43436	lines naming Anthropic that the tables lacked, with the giver and row each counts under, and the refunds of two of them	the study owner's ruling folder
+section19_added_lines.tsv	41fe1ad20a4484039396c1bb1b7a3eba2cacbe7e6fdfa7d93653bd2a2a11d3ff	45626	the same lines as the reconciliation with the one-method count gave them, with the cause	the study owner's ruling folder
+section19_cents.tsv	018825f055b4bc5fb761e7106bbc4e15f54ae4b897d88dfe0136aec5c3c88694	22063	the cents of filed amounts the tables held in whole dollars	the study owner's ruling folder
+section19_record_rows.tsv	dea1fcb2e324bcaf064b83832a0ba4ce9c26158cf34b5cdc871d5e3d296cad8a	4295	rows of the record left out (the same gift is counted at the conduit's line; a replaced report's line), and one refund netted on the line	the study owner's ruling folder
+section19_refunds_not_taken.tsv	9ba7cd6980fbd17418f3ecb0b0688ad000b4bfb6ae577cd213544d9d81347133	249	one refund not taken: the gift it was netted against stands	the study owner's ruling folder
+section19_giver_alias.tsv	c966dfa67d1ad055fc3d940c5e4e45032ef89e52dce50b18e6b27d29ba8aed55	495	a person of the record filed under another first name, with the proof	the study owner's ruling folder
 CATEGORY_MAP.tsv	88bc3e860a6af6df1b4a674953848ef7b6a35c93df4fe48c5d987849bc62a263	2245	the categories and their names on cards	the study owner's ruling folder
 wide_125.out	85f0663b8601a8738c9565cda8e5e0fff8875feeec9b1904b3e6bd022764d402	869	the owner's count of the record's donors (gives the state gifts held apart)	the study owner's ruling folder
 donor_gifts.tsv	ef14c16c1855cfda50853ff97f12f52751f6c9f36bc3479056ff66fc97c620c6	500079	the record's lines to members' and followed candidates' committees	the gifts study, record tables

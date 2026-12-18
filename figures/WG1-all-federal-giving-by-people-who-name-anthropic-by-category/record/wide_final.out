@@ -1,24 +1,26 @@
-GIFTS DATED 2025 ON, lines naming Anthropic, refunds out, shares held twice out | record donors | outside the record | late reports | all: lines givers usd
-members | 7112312.98 | 6250.00 | 312200.00 | 1345 94 7430762.98
-members_other_lines | 19000.00 | 0.00 | 0.00 | 5 4 19000.00
-candidates | 1509925.66 | 120791.00 | 703575.00 | 829 131 2334291.66
-party | 872406.00 | 2000.00 | 60100.00 | 74 22 934506.00
-joint_other | 360989.00 | 38500.00 | 72800.00 | 47 28 472289.00
-company_pac | 197727.00 | 217938.61 | 11156.97 | 579 166 426822.58
-other_pacs | 357241.68 | 8850.00 | 22920.02 | 90 32 389011.70
-super_hybrid | 3868900.00 | 1541300.00 | 64850.00 | 45 25 5475050.00
-other | 0.00 | 450.00 | 183.00 | 9 6 633.00
-ALL FEDERAL on the line | 14298502.32 (117) | 1936079.61 (164) | 1247784.99 (63) | 3023 299 17482366.92
-same people, lines naming no employer or another: 62 19 241488.00
-WHOLE: 3085 300 17723854.92
-leads, never added: (40, 11, Decimal('472457.00'))
+GIFTS DATED 2025 ON, lines naming Anthropic, refunds out, shares held twice out | record donors | outside the record | late reports | found by the reconciliation (section 19) | all: lines givers usd
+members | 7112312.98 | 6250.00 | 312200.00 | 667.42 | 1352 96 7431430.40
+members_other_lines | 19000.00 | 0.00 | 0.00 | 0.00 | 5 4 19000.00
+candidates | 1505912.84 | 124291.00 | 703575.00 | 35004.68 | 931 178 2368783.52
+party | 872406.00 | 2000.00 | 60100.00 | 613.11 | 89 25 935119.11
+joint_other | 360989.00 | 38500.00 | 72800.00 | 128.55 | 50 31 472417.55
+company_pac | 197727.00 | 217938.61 | 11156.97 | 37.75 | 579 166 426860.33
+other_pacs | 357241.68 | 8850.00 | 22920.02 | 707.00 | 106 36 389718.70
+super_hybrid | 3868900.00 | 1541300.00 | 64850.00 | 25427.30 | 53 30 5500477.30
+held_for_nominee | 0.00 | 0.00 | 0.00 | 18188.04 | 11 6 18188.04
+other | 0.00 | 450.00 | 183.00 | 402.80 | 51 23 1035.80
+ALL FEDERAL on the line | 14294489.50 (117) | 1939579.61 (165) | 1247784.99 (63) | 81176.65 (118) | 3227 345 17563030.75
+same people, lines naming no employer or another: 55 18 227438.00
+WHOLE: 3282 346 17790468.75
+leads, never added: (33, 9, Decimal('458900.00'))
 dated before 2025 (apart): 26 32435.00
-refunded money taken out: 43 -186850.00 {('record donors', 'candidates'): 28, ('record donors', 'members_other_lines'): 1, ('record donors', 'members'): 4, ('outside the record', 'candidates'): 8, ('record donors', 'joint_other'): 1, ('outside the record', 'joint_other'): 1}
+refunded money taken out: 45 -190850.00 {('record donors', 'candidates'): 29, ('record donors', 'members_other_lines'): 1, ('record donors', 'members'): 4, ('outside the record', 'candidates'): 7, ('record donors', 'joint_other'): 1, ('outside the record', 'joint_other'): 1, ('found by the reconciliation with the one-method count of Dec. 18, 2026', 'candidates'): 1, ('found by the reconciliation with the one-method count of Dec. 18, 2026', 'members'): 1}
 conduit PAC copies and one refunded gift left out: 88000.00
 a conduit's own line held beside the committee's line of the same gift, left out whole or in the part the committee's line holds: 3 10643.00
 shares of joint-committee gifts held twice, taken out: 7 notice lines 24500.00 | late lines left out 4 14000.00 | taken out of a kept late line 3500.00 | taken out of the record side 7000.00 | {('record donors', 'joint_other'): 2, ('first filed in reports received Nov. 29 to Dec. 9, 2026', 'candidates'): 1}
 late lines whose name has two or more people outside the record in the same state: 1 [(('DUMAS, MAX', 'POUGHKEEPSIE', 'NY'), True)]
 late lines on Schedule L (a state party Levin account), left out: 2 384.62 ['C00035600']
 late lines: 314 of 320 1251284.99 {'a record donor': 281, 'listed outside the record': 8, 'new': 25} dates 2026-10-02 2026-11-23
-shares of the on-the-line whole: members 42.5%, super and hybrid PACs 31.3%
-control: record side 14572425.32 14572425.32 | outside 1936079.61 1936079.61 | late 1247784.99 1247784.99 | refunds 186850.00 | shares held twice 24500.00 | Levin account lines 384.62 | conduit copy in the record 10643.00 PASS
+shares of the on-the-line whole: members 42.3%, super and hybrid PACs 31.3%
+section 19: lines added 205 85109.26 | refunds of added gifts 2 -4000.00 | cents 126 67.39 | part total 81176.65 | givers of the added lines {'a record donor, by section19_giver_alias.tsv': 2, 'a record donor': 114, 'listed outside the record': 18, 'new': 73} | record rows left out: on the line 512.82 same person 17550.00 leads 13557.00 | refund moved onto the line -3500.00 | refunds not taken 3500.00
+control: record side 14554362.50 14554362.50 | outside 1939579.61 1939579.61 | late 1247784.99 1247784.99 | refunds 183350.00 | shares held twice 24500.00 | Levin account lines 384.62 | conduit copy in the record 10643.00 | section 19 ok PASS

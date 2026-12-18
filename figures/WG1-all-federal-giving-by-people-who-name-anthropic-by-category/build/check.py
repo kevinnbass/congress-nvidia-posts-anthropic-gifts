@@ -7,7 +7,7 @@ then on a planted fault that it must refuse.
   bars      every bar's length in proportion to its dollars on one scale (to 1 px)
   slots     every bar in its row's own slot, the height of every other bar (no tick under a label)
   nobar     the thin row is drawn without a bar (its dollars and share carry its size); every other row has its bar
-  pairs     no pair of names that may be one person (build/recount.py name_pairs) stands twice in one row
+  pairs     LIMITS.md item 2 states the names as filed, the number of pairs of names that may be one person (build/recount.py name_pairs) and each row in which a pair stands twice
   boxes     no text spills out of a tinted band
   dated     the date line and what is not in the count not smaller than the posted TL1 card's foot type (64 px at 3000 wide)
   sum       the dollars drawn in the rows add up to the big number, to the cent
@@ -19,6 +19,7 @@ then on a planted fault that it must refuse.
   manifest  MANIFEST.tsv verifies (when present)
 Usage: python3 -I -B build/check.py [--texts D]. Exit 0 when every test passes and every planted fault is refused."""
 import csv, hashlib, importlib.util, re, subprocess, sys, tempfile
+from concurrent.futures import ThreadPoolExecutor
 from decimal import Decimal as D
 from pathlib import Path
 
@@ -33,12 +34,13 @@ BANNED = [r"\bAnthropic gave\b", r"\bAnthropic's money\b", r'\bon its behalf\b',
           r'\bthey\b', r'\btheir\b', r'\bthem\b', r'\bKevin\b', '[\u2018\u2019\u201c\u201d]', r'\bdonated\b']
 ON, REFUND = 'names Anthropic on the line', 'refunded money the tables still held, taken out'
 SHARE = "a campaign's share of a gift to its joint committee, held on a second line, taken out"
+CENTS = 'cents of the filed amount, where the tables held whole dollars'
 
 
 def t_recount(cat, wide, out, T):
     """categories.tsv against the owner's table (dollars), its printed totals (lines, people, dollars) and the recount of the lines."""
     f = []
-    w = [r for r in wide if r['period'] == '2025 on' and r['basis'] in (ON, REFUND, SHARE)]
+    w = [r for r in wide if r['period'] == '2025 on' and r['basis'] in (ON, REFUND, SHARE, CENTS)]
     C = {r['owner_category']: r for r in cat if r['key'] not in ('total', 'conduit')}
     s = D(0)
     for k, r in C.items():
@@ -122,10 +124,20 @@ def t_nobar(el, lay):
     return len(rows) + 1, f
 
 
-def t_pairs(L):
-    """No pair of names that may be one person stands twice in one row (a person counted twice in a row's people)."""
-    P = RC.name_pairs(L)
-    return len(P), [f"{' / '.join(str(g) for g, _ in ps)} both in {both}" for ps, both in P if both]
+def t_pairs(L, cat):
+    """LIMITS.md item 2 against build/recount.py: the names as filed, the number of pairs, and every row in which both names of a pair stand."""
+    P = RC.name_pairs(L); m = re.search(r'^2\. .*$', (E / 'LIMITS.md').read_text(encoding='utf-8'), re.M); two = m.group(0) if m else ''; f = []
+    W = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve', 'thirteen', 'fourteen', 'fifteen']
+    tot = next(r for r in cat if r['key'] == 'total'); lab = {r['owner_category']: r['label'] for r in cat}; both = [(ps, b) for ps, b in P if b]
+    if f"The filings give {tot['givers']} names as filed" not in two: f.append('item 2 does not state the names as filed')
+    if f'{W[len(P)]} pairs of names may be one person each' not in two: f.append(f'item 2 does not state {len(P)} pairs')
+    if both:
+        if f"{W[len(both)]} of them stand" not in two or 'no pair stands twice in one row' in two: f.append(f'item 2 does not say that {len(both)} stand twice in one row')
+        for ps, b in both:
+            for k in b:
+                if f'{lab[k]} (' not in two or any((g[1] if isinstance(g, tuple) else g) not in two for g, _ in ps): f.append(f'item 2 does not name the row {lab[k]} and its names')
+    elif 'no pair stands twice in one row' not in two: f.append('item 2 does not say that no pair stands twice in one row')
+    return len(P), f
 
 
 def t_boxes(lay):
@@ -246,10 +258,12 @@ def main():
     # planted copies
     def bump(rows, key, col, by):
         rr = [dict(r) for r in rows]; x = next(r for r in rr if r.get('key', r.get('category')) == key); x[col] = f'{D(x[col]) + by:.2f}'; return rr
-    def drawplant(p):
+    def drawn(p):
         with tempfile.TemporaryDirectory() as d:
             subprocess.run([sys.executable, '-I', '-B', str(HERE / 'build.py'), '--draw', '--outdir', d, '--plant', p], check=True, capture_output=True)
             return tsv(Path(d) / 'layout.tsv')
+    with ThreadPoolExecutor(3) as ex: PL = dict(zip(['bar', 'footsmall', 'margin', 'overlap', 'small', 'spill', 'text', 'thinbar', 'tick'], ex.map(drawn, ['bar', 'footsmall', 'margin', 'overlap', 'small', 'spill', 'text', 'thinbar', 'tick'])))   # the planted cards, drawn side by side
+    def drawplant(p): return PL[p]
     plus1 = B.usd(B.B_plus(S['r.party.usd']))
     lay_sum = [dict(r) for r in lay]; x = next(r for r in lay_sum if r['element_id'] == 'r.party.usd'); x['text'] = plus1
     el_txt = [dict(r) for r in el]; next(r for r in el_txt if r['element_id'] == 'r.party.usd')['text'] = plus1
@@ -262,7 +276,7 @@ def main():
         ('bars', lambda: t_bars(el, lay), lambda: t_bars(el, drawplant('bar')), 'one bar drawn 5% long'),
         ('slots', lambda: t_slots(lay), lambda: t_slots(drawplant('tick')), "the thin row's bar drawn as a tick under its label"),
         ('nobar', lambda: t_nobar(el, lay), lambda: t_nobar(el, drawplant('thinbar')), "the thin row drawn with a bar, as round 3 drew it"),
-        ('pairs', lambda: t_pairs(RL), lambda: t_pairs(RL + [('late', RC.name_pairs(RL)[0][0][0][1][0], RC.name_pairs(RL)[0][0][1][0], D('100'), False, ('', '', '', '', '', '', '', 'planted'))]),
+        ('pairs', lambda: t_pairs(RL, cat), lambda: t_pairs(RL + [('late', RC.name_pairs(RL)[0][0][0][1][0], RC.name_pairs(RL)[0][0][1][0], D('100'), False, ('', '', '', '', '', '', '', 'planted'))], cat),
          'one line of a pair given to the other name of the pair, in that name\'s row'),
         ('boxes', lambda: t_boxes(lay), lambda: t_boxes(drawplant('spill')), "the big number's band too short for its text"),
         ('dated', lambda: t_dated(lay), lambda: t_dated(drawplant('footsmall')), "the date line drawn smaller than TL1's foot"),

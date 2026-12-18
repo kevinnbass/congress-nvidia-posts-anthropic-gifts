@@ -2,14 +2,14 @@ part	period	category	basis	lines	givers	usd
 record donors	2025 on	members	names Anthropic on the line	1294	89	7125312.98
 record donors	2025 on	members	refunded money the tables still held, taken out	4	4	-13000.00
 record donors	2025 on	members_other_lines	names Anthropic on the line	5	4	19000.00
-record donors	2025 on	members_other_lines	same person, line names no employer or another	31	11	148000.00
+record donors	2025 on	members_other_lines	same person, line names no employer or another	30	11	147950.00
 record donors	2025 on	members_other_lines	refunded money on a line naming no employer or another, taken out	1	1	-50.00
 record donors	2025 on	members_other_lines	lead only (never added)	18	7	57200.00
-record donors	2025 on	candidates	names Anthropic on the line	530	75	1600925.66
-record donors	2025 on	candidates	refunded money the tables still held, taken out	26	25	-91000.00
-record donors	2025 on	candidates	same person, line names no employer or another	23	10	60550.00
+record donors	2025 on	candidates	names Anthropic on the line	529	75	1600412.84
+record donors	2025 on	candidates	refunded money the tables still held, taken out	27	25	-94500.00
+record donors	2025 on	candidates	same person, line names no employer or another	17	9	46550.00
 record donors	2025 on	candidates	refunded money on a line naming no employer or another, taken out	2	2	-7000.00
-record donors	2025 on	candidates	lead only (never added)	11	6	26200.00
+record donors	2025 on	candidates	lead only (never added)	7	4	12700.00
 record donors	2025 on	party	names Anthropic on the line	66	20	872406.00
 record donors	2025 on	joint_other	names Anthropic on the line	33	21	412289.00
 record donors	2025 on	joint_other	refunded money the tables still held, taken out	1	1	-44300.00
@@ -18,7 +18,7 @@ record donors	2025 on	joint_other	same person, line names no employer or another
 record donors	2025 on	company_pac	names Anthropic on the line	140	54	197727.00
 record donors	2025 on	other_pacs	names Anthropic on the line	76	26	357241.68
 record donors	2025 on	other_pacs	same person, line names no employer or another	3	2	10000.00
-record donors	2025 on	other_pacs	lead only (never added)	5	3	10057.00
+record donors	2025 on	other_pacs	lead only (never added)	2	2	10000.00
 record donors	2025 on	super_hybrid	names Anthropic on the line	32	16	3868900.00
 record donors	2025 on	super_hybrid	same person, line names no employer or another	1	1	5000.00
 record donors	2025 on	super_hybrid	lead only (never added)	6	5	379000.00
@@ -29,7 +29,7 @@ record donors	before 2025	members_other_lines	lead only (never added)	1	1	3300.0
 record donors	before 2025	candidates	names Anthropic on the line	1	1	3300.00
 outside the record	2025 on	members	names Anthropic on the line	8	2	6250.00
 outside the record	2025 on	candidates	names Anthropic on the line	79	41	148791.00
-outside the record	2025 on	candidates	refunded money the tables still held, taken out	8	8	-28000.00
+outside the record	2025 on	candidates	refunded money the tables still held, taken out	7	7	-24500.00
 outside the record	2025 on	party	names Anthropic on the line	1	1	2000.00
 outside the record	2025 on	joint_other	names Anthropic on the line	7	6	42000.00
 outside the record	2025 on	joint_other	refunded money the tables still held, taken out	1	1	-3500.00
@@ -46,3 +46,18 @@ first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	company_pac	name
 first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	other_pacs	names Anthropic on the line	5	4	22920.02
 first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	super_hybrid	names Anthropic on the line	4	4	64850.00
 first filed in reports received Nov. 29 to Dec. 9, 2026	2025 on	other	names Anthropic on the line	7	5	183.00
+found by the reconciliation with the one-method count of Dec. 18, 2026	2025 on	members	names Anthropic on the line	7	6	1167.31
+found by the reconciliation with the one-method count of Dec. 18, 2026	2025 on	members	refunded money the tables still held, taken out	1	1	-500.00
+found by the reconciliation with the one-method count of Dec. 18, 2026	2025 on	members	cents of the filed amount, where the tables held whole dollars	1	1	0.11
+found by the reconciliation with the one-method count of Dec. 18, 2026	2025 on	candidates	names Anthropic on the line	103	60	38478.81
+found by the reconciliation with the one-method count of Dec. 18, 2026	2025 on	candidates	refunded money the tables still held, taken out	1	1	-3500.00
+found by the reconciliation with the one-method count of Dec. 18, 2026	2025 on	candidates	cents of the filed amount, where the tables held whole dollars	39	5	25.87
+found by the reconciliation with the one-method count of Dec. 18, 2026	2025 on	party	names Anthropic on the line	15	4	613.00
+found by the reconciliation with the one-method count of Dec. 18, 2026	2025 on	party	cents of the filed amount, where the tables held whole dollars	1	1	0.11
+found by the reconciliation with the one-method count of Dec. 18, 2026	2025 on	joint_other	names Anthropic on the line	3	3	125.00
+found by the reconciliation with the one-method count of Dec. 18, 2026	2025 on	joint_other	cents of the filed amount, where the tables held whole dollars	5	3	3.55
+found by the reconciliation with the one-method count of Dec. 18, 2026	2025 on	company_pac	cents of the filed amount, where the tables held whole dollars	80	29	37.75
+found by the reconciliation with the one-method count of Dec. 18, 2026	2025 on	other_pacs	names Anthropic on the line	16	5	707.00
+found by the reconciliation with the one-method count of Dec. 18, 2026	2025 on	super_hybrid	names Anthropic on the line	8	5	25427.30
+found by the reconciliation with the one-method count of Dec. 18, 2026	2025 on	held_for_nominee	names Anthropic on the line	11	6	18188.04
+found by the reconciliation with the one-method count of Dec. 18, 2026	2025 on	other	names Anthropic on the line	42	17	402.80
