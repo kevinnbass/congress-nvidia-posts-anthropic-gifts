@@ -1,0 +1,7 @@
+event	when	what	rests_on
+e1	2025 Q2	Powell first named	Q2 3021d048-40e2-4dd5-9ed9-1e44b7b1219b posted 2025-07-21 (lda_api_filings_anthropic_2025.json)
+e2	2025 Q4	Peters first named	Q4 f1f12efe-e53f-4396-886b-2fb674e4e22e posted 2026-01-20 (lda_api_filings_anthropic_2025.json)
+e3	2026-04-03	AnthroPAC registered	fec_form1_1957481.html: "2. Date: 04/03/2026"
+e4	2026-06-29	AnthroPAC's first payments	377e1f48-d989-43f0-9b9d-61c72a75d90d (13 items dated 2026-06-29; lda_api_contributions_anthropic_2026.json)
+e5	2026-07-30	Powell's report filed	4929fffa-404d-4e30-bb36-da3e6ae73834 posted 2026-07-30T17:39:31-04:00
+e6	2026-08-03	Peters's report filed	d76c79be-b24e-4c07-a5f8-d7b6a817f661 posted 2026-08-03T20:49:38-04:00

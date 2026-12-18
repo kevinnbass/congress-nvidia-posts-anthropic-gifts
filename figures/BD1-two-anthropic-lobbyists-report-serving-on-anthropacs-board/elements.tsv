@@ -1,0 +1,48 @@
+element_id	kind	text	value	rests_on
+kicker	text	Who is on AnthroPAC's board	-	-
+title	text	Two Anthropic lobbyists reported serving on AnthroPAC's board.	-	record/reports.tsv comments; record/lobbyists.tsv board_comment
+doc1.label	text	Lobbying contribution report (LD-203), mid-year 2026, filed July 30, 2026	-	record/reports.tsv 4929fffa-404d-4e30-bb36-da3e6ae73834 posted, period
+doc1.who	text	Jared Kersey Powell	-	record/lobbyists.tsv 151129
+crop.r1_filer	crop	-	r1_filer	record/crops/crops.tsv
+crop.r1_comment	crop	-	r1_comment	record/crops/crops.tsv
+hl.r1_comment	highlight	-	r1_comment	record/crops/crops.tsv highlights
+doc2.label	text	Lobbying contribution report (LD-203), mid-year 2026, filed Aug. 3, 2026	-	record/reports.tsv d76c79be-b24e-4c07-a5f8-d7b6a817f661 posted, period
+doc2.who	text	Brian Peters	-	record/lobbyists.tsv 152656
+crop.r2_filer	crop	-	r2_filer	record/crops/crops.tsv
+crop.r2_comment	crop	-	r2_comment	record/crops/crops.tsv
+hl.r2_comment	highlight	-	r2_comment	record/crops/crops.tsv highlights
+count.head	text	The 10 lobbyists Anthropic's own lobbying reports have named since 2024, one square each	-	record/lobbyists.tsv rows
+sq.1	square	-	red	record/lobbyists.tsv 151129 Powell
+sq.2	square	-	red	record/lobbyists.tsv 152656 Peters
+sq.3	square	-	grey	record/lobbyists.tsv 145616 Appleton
+sq.4	square	-	grey	record/lobbyists.tsv 149822 Croghan
+sq.5	square	-	grey	record/lobbyists.tsv 151130 Graham
+sq.6	square	-	grey	record/lobbyists.tsv 153790 Cimino
+sq.7	square	-	grey	record/lobbyists.tsv 153792 Maturo
+sq.8	square	-	grey	record/lobbyists.tsv 153791 Merkel
+sq.9	square	-	grey	record/lobbyists.tsv 155735 Miller
+sq.10	square	-	grey	record/lobbyists.tsv 155733 Pandol
+count.red	text	2 report serving on AnthroPAC's board	-	record/lobbyists.tsv board_comment = yes
+count.rednames	text	Powell and Peters	-	record/lobbyists.tsv board_comment = yes
+count.grey	text	8 others: no such comment (2 have filed no report yet)	-	record/lobbyists.tsv board_comment = no; ld203_filed
+line.head	text	When	-	-
+tl.e1.when	text	2025 Q2	-	record/events.tsv e1
+tl.e1.what	text	Powell first named	-	record/events.tsv e1
+tl.e1.dot	dot	-	ink 2025 Q2	record/events.tsv e1
+tl.e2.when	text	2025 Q4	-	record/events.tsv e2
+tl.e2.what	text	Peters first named	-	record/events.tsv e2
+tl.e2.dot	dot	-	ink 2025 Q4	record/events.tsv e2
+tl.e3.when	text	April 3, 2026	-	record/events.tsv e3
+tl.e3.what	text	AnthroPAC registered	-	record/events.tsv e3
+tl.e3.dot	dot	-	ink 2026-04-03	record/events.tsv e3
+tl.e4.when	text	June 29, 2026	-	record/events.tsv e4
+tl.e4.what	text	AnthroPAC's first payments	-	record/events.tsv e4
+tl.e4.dot	dot	-	ink 2026-06-29	record/events.tsv e4
+tl.e5.when	text	July 30, 2026	-	record/events.tsv e5
+tl.e5.what	text	Powell's report filed	-	record/events.tsv e5
+tl.e5.dot	dot	-	red 2026-07-30	record/events.tsv e5
+tl.e6.when	text	Aug. 3, 2026	-	record/events.tsv e6
+tl.e6.what	text	Peters's report filed	-	record/events.tsv e6
+tl.e6.dot	dot	-	red 2026-08-03	record/events.tsv e6
+neither	text	Neither report says who selected AnthroPAC's recipients.	-	record/reports.tsv comments; originals
+foot	text	An LD-203 is a lobbyist's semiannual report of political contributions. Sources: the Senate's lobbying disclosure, lda.gov (both reports; Anthropic's lobbying reports, 2024 to 2026); FEC, AnthroPAC's Form 1.	-	record/originals/originals.tsv

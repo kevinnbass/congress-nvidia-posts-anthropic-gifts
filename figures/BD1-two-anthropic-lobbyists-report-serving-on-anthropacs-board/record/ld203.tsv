@@ -1,0 +1,23 @@
+filing_uuid	type	year	posted	filer	lobbyist_id	last_name	board_comment	comments	pacs	source
+0ff872ee-9b04-4037-867c-e7829c2c152f	MM	2024	2024-07-26T19:40:09-04:00	organization			no			lda_lake_contributions_anthropic_2024.tsv
+ff4a5ce2-46a2-4377-9747-ae1b440b676f	MM	2024	2024-07-26T19:42:28-04:00	lobbyist	145616	APPLETON	no			lda_lake_contributions_anthropic_2024.tsv
+284b3925-14d0-42fd-bcd1-156f27ba7e23	YY	2024	2025-01-30T12:56:56-05:00	lobbyist	145616	APPLETON	no			lda_lake_contributions_anthropic_2024.tsv
+82ef4bc6-6d78-48c8-a9c5-544679c1b29d	YY	2024	2025-01-30T12:58:48-05:00	organization			no			lda_lake_contributions_anthropic_2024.tsv
+262e32ab-9ffa-4012-8547-131e16a70313	MM	2025	2025-07-29T19:01:20-04:00	lobbyist	151129	POWELL	no			lda_api_contributions_anthropic_2025.json
+edfcc388-7a33-4244-a9b0-05cba708c9b2	MM	2025	2025-07-29T19:07:25-04:00	lobbyist	151130	GRAHAM	no			lda_api_contributions_anthropic_2025.json
+18adf40c-c172-452e-8a8b-148b0cb7181f	MM	2025	2025-07-29T19:09:26-04:00	lobbyist	149822	CROGHAN	no			lda_api_contributions_anthropic_2025.json
+badfc061-6f9f-4a21-a1d7-9cb243968940	MM	2025	2025-07-29T19:11:50-04:00	lobbyist	145616	APPLETON	no			lda_api_contributions_anthropic_2025.json
+e75b2cf0-9ad9-460e-b7b0-4d9d4a00fa06	MM	2025	2025-07-30T17:04:23-04:00	organization			no			lda_api_contributions_anthropic_2025.json
+45d9304f-0ec6-475a-92f5-39f55825460f	YY	2025	2026-01-30T16:00:39-05:00	organization			no			lda_api_contributions_anthropic_2025.json
+4aa38005-946b-4ff0-b5a3-6b053cfe7ef9	YY	2025	2026-01-30T16:03:29-05:00	lobbyist	145616	APPLETON	no			lda_api_contributions_anthropic_2025.json
+693149cd-0396-45a0-92ca-c95b1cee0aa9	YY	2025	2026-01-30T16:07:49-05:00	lobbyist	149822	CROGHAN	no			lda_api_contributions_anthropic_2025.json
+80bd4e18-574e-45e0-8a07-68e02f9e86e7	YY	2025	2026-01-30T16:09:20-05:00	lobbyist	151130	GRAHAM	no			lda_api_contributions_anthropic_2025.json
+6afdebeb-bb68-4a2b-b39a-25a64731df07	YY	2025	2026-01-30T16:10:52-05:00	lobbyist	151129	POWELL	no			lda_api_contributions_anthropic_2025.json
+ebd75285-99aa-4c92-af7b-d48e2260bac3	MM	2026	2026-07-30T17:28:22-04:00	lobbyist	153790	CIMINO	no			lda_api_contributions_anthropic_2026.json
+7c886077-df80-4fc6-9ce8-1cc69d787cbe	MM	2026	2026-07-30T17:30:09-04:00	lobbyist	149822	CROGHAN	no			lda_api_contributions_anthropic_2026.json
+1f186cbc-a6cd-4c83-9efb-4487e43f6bea	MM	2026	2026-07-30T17:32:30-04:00	lobbyist	151130	GRAHAM	no			lda_api_contributions_anthropic_2026.json
+9352c9d1-c98b-4bf5-8b90-9b60f6f7b5e5	MM	2026	2026-07-30T17:34:18-04:00	lobbyist	153792	MATURO	no			lda_api_contributions_anthropic_2026.json
+cf64b037-39e4-4486-9e14-c3ed29d54e8a	MM	2026	2026-07-30T17:37:03-04:00	lobbyist	153791	MERKEL	no			lda_api_contributions_anthropic_2026.json
+4929fffa-404d-4e30-bb36-da3e6ae73834	MM	2026	2026-07-30T17:39:31-04:00	lobbyist	151129	POWELL	yes	Filer serves as Board Member for Anthropic PBC Political Action Committee (AnthroPAC). Applicable contributions appear on Anthropic PBC 's LD-203 report.		lda_api_contributions_anthropic_2026.json
+377e1f48-d989-43f0-9b9d-61c72a75d90d	MM	2026	2026-07-30T17:43:27-04:00	organization			no		Anthropic PBC Political Action Committee (AnthroPAC)	lda_api_contributions_anthropic_2026.json
+d76c79be-b24e-4c07-a5f8-d7b6a817f661	MM	2026	2026-08-03T20:49:38-04:00	lobbyist	152656	PETERS	yes	Filer serves as Board Member for Anthropic PBC Political Action Committee (AnthroPAC). Applicable contributions appear on Anthropic PBC 's LD-203 report.	AnthroPAC	lda_api_contributions_anthropic_2026.json
