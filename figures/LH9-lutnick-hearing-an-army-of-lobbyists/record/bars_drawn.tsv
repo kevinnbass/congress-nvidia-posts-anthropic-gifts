@@ -1,0 +1,7 @@
+line	company	value	track_left_px	bar_middle_y_px	track_width_px	bar_width_px
+emp	Anthropic	67000	600.00	1531.88	1825.00	1825.00
+emp	Nvidia	0	600.00	1624.84	1825.00	0.00
+pac	Anthropic	2500	600.00	2040.78	1825.00	68.09
+pac	Nvidia	0	600.00	2133.75	1825.00	0.00
+lob	Anthropic	7500	600.00	2465.70	1825.00	204.26
+lob	Nvidia	3500	600.00	2558.67	1825.00	95.31

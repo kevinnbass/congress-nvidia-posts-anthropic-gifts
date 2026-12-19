@@ -1,0 +1,15 @@
+client	bill	reports_read	by_senate_number	by_senate_or_house_number	first_filed_by_number	by_title_alone	by_number_or_title	first_filed_any	published_BH2_senate	published_BH2_either	equals_published
+Anthropic	S. 1705	49	5	5	2026-07-20	0	5	2026-07-20	5	5	yes
+Anthropic	S. 3150	49	1	2	2026-01-20	2	4	2025-10-20	1	2	yes
+Anthropic	S. 3374	49	0	0		0	0		0	0	yes
+Anthropic	S. 3519	49	0	0		0	0		0	0	yes
+Anthropic	S. 4281	49	4	5	2026-07-20	0	5	2026-07-20	4	5	yes
+Anthropic	S. 4456	49	2	8	2026-04-19	0	8	2026-04-19	2	8	yes
+Anthropic	S. 5252	49	1	1	2026-10-20	0	1	2026-10-20	1	1	yes
+Nvidia	S. 1705	37	12	12	2025-07-18	0	12	2025-07-18			
+Nvidia	S. 3150	37	0	1	2026-01-17	0	1	2026-01-17			
+Nvidia	S. 3374	37	0	0		0	0				
+Nvidia	S. 3519	37	5	5	2026-04-20	0	5	2026-04-20			
+Nvidia	S. 4281	37	0	0		0	0				
+Nvidia	S. 4456	37	1	6	2026-04-20	0	6	2026-04-20			
+Nvidia	S. 5252	37	0	0		0	0				

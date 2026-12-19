@@ -1,0 +1,6 @@
+key	date	what	where_it_stands
+CUT.employees	2026-12-09	gifts of people who name a company as their employer: reports received through this day	the published note figures/PN3-note-on-the-members-table-corrected-on-dec-18/NOTE.md ("Reports received by Dec. 9, 2026.")
+CUT.anthropac	2026-09-30	Anthropic PAC: the newest gift date in the published table	data/money/anthropac_gifts.tsv of the repository (102 rows; newest date 2026-09-30)
+CUT.nvpac_registered	2026-08-27	Nvidia PAC (C00960070): the day of its first Form 1	the Federal Election Commission committee record, https://api.open.fec.gov/v1/committee/C00960070/ fields first_file_date and first_f1_date, read 2026-12-19T08:12:37Z
+CUT.nvpac_reports	2026-11-23	Nvidia PAC: its two reports on file cover 2026-08-17 through this day and hold no line to any committee	https://docquery.fec.gov/dcdev/posted/2022059.fec (coverage 2026-08-17 to 2026-09-30) and https://docquery.fec.gov/dcdev/posted/2051811.fec (2026-10-01 to 2026-11-23)
+CUT.lobbyists	2026-06-30	lobbyists on the companies reports: the newest gift date in the published table of their own LD-203 reports	data/money/anthropic_lobbyist_gifts.tsv of the repository (498 rows; newest date 2026-06-30)

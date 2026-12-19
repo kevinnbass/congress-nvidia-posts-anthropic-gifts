@@ -1,0 +1,34 @@
+{
+ "kicker": "Senate Banking · The Lutnick hearing · Dec. 17, 2026",
+ "headline": [
+  ["Sen. Banks told Lutnick that Nvidia has \"{B2.title}\". ", "ink"],
+  ["Sen. Banks's committees first reported {A.emp} from people who name Anthropic as their employer. From people who name Nvidia: {NV.emp}.", "accent"]
+ ],
+ "rows": [
+  {"who": "Sen. Jim Banks ({M.banks})", "when": "to Secretary Lutnick, about Nvidia", "quote_id": "B2"}
+ ],
+ "pairs": {
+  "head": "Gifts to Sen. Banks's committees, line by line: Anthropic's side and Nvidia's side",
+  "lines": [
+   {"key": "emp", "label": "People who name the company as their employer", "note": "reports as first filed, received through {CUT.employees}",
+    "bars": [{"co": "Anthropic", "key": "A.emp"}, {"co": "Nvidia", "key": "NV.emp"}]},
+   {"key": "pac", "label": "The company's PAC", "note": "Anthropic's PAC through {CUT.anthropac}; Nvidia's PAC, registered {CUT.nvpac_registered}, reports through {NV.pac_through}",
+    "bars": [{"co": "Anthropic", "key": "A.pac"}, {"co": "Nvidia", "key": "NV.pac"}]},
+   {"key": "lob", "label": "Lobbyists named on the company's reports", "note": "the lobbyists' own reports through {CUT.lobbyists}",
+    "bars": [{"co": "Anthropic", "key": "A.lob"}, {"co": "Nvidia", "key": "NV.lob"}]}
+  ]
+ },
+ "number": "{A.emp} to {NV.emp}",
+ "number_label": "gifts to Sen. Banks's committees from people who name Anthropic as their employer, and from people who name Nvidia (reports as first filed, received through {CUT.employees})",
+ "note": "A person's gift is that person's own. The card ties no gift to anything said.",
+ "foot_small": [
+  "Sources: Senate Banking Committee webcast, Dec. 17, 2026, the words checked against the sound; the gifts study's tables of this repository (reports of the Federal Election Commission and the lobbyists' own LD-203 reports)."
+ ],
+ "order": ["row1", "pairs", "num", "note"],
+ "head_px": 45,
+ "num_px": 92,
+ "row_px": 36,
+ "row_pad": 8,
+ "label_px": 30,
+ "fonts_dir": "build/fonts"
+}

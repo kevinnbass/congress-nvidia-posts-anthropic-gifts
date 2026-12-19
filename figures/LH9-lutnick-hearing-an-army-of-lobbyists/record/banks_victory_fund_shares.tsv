@@ -1,0 +1,6 @@
+receiving_committee_id	receiving_committee	what_it_is	memo_receipts	usd	reports	source
+C00577999	BANKS FOR SENATE	the senator's campaign committee	4	14000.00	FEC-1994865	record/jfc_shares.tsv of figures/BK1-banks-amended-reports (sha256 4672d9f6d9df46960f8170503dc8f53e65be7db5fa8981762481deb0662698cc)
+C00832469	BUILDING A NATIONAL KNOWLEDGEABLE SECURITY PAC	the senator's leadership PAC	3	8000.00	FEC-2000379	record/jfc_shares.tsv of figures/BK1-banks-amended-reports (sha256 4672d9f6d9df46960f8170503dc8f53e65be7db5fa8981762481deb0662698cc)
+C00027466	NRSC	a party committee	1	3000.00	FEC-2000421	record/jfc_shares.tsv of figures/BK1-banks-amended-reports (sha256 4672d9f6d9df46960f8170503dc8f53e65be7db5fa8981762481deb0662698cc)
+	the senator's own two committees		7	22000.00		sum of the first two rows
+	all three, the 3 gifts to the Banks Victory Fund		8	25000.00		sum; equals the 3 gifts (9000.00, 8000.00, 8000.00)

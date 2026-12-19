@@ -1,0 +1,38 @@
+element_id	part	text	rests_on
+kicker	kicker	Senate Banking · The Lutnick hearing · Dec. 17, 2026	H.date
+title.ink	title	Sen. Banks told Lutnick that Nvidia has "an army of lobbyists on Capitol Hill".	quotes.tsv B2; S.B2; N.nvidia; T.banks
+title.accent	title	Sen. Banks's committees first reported $67,000 from people who name Anthropic as their employer. From people who name Nvidia: $0.	A.emp; NV.emp
+row1.who	row	Sen. Jim Banks (R-Ind.)	M.banks; T.banks
+row1.when	row	to Secretary Lutnick, about Nvidia	T.banks; N.nvidia
+row1.text	row	"a very powerful corporation with a powerful CEO, with an army of lobbyists on Capitol Hill"	quotes.tsv B2; S.B2
+row1.highlight1	highlight	an army of lobbyists on Capitol Hill	quotes.tsv B2; S.B2: the words the title quotes
+pairs.head	pairs	Gifts to Sen. Banks's committees, line by line: Anthropic's side and Nvidia's side	A.emp; A.pac; A.lob; NV.emp; NV.pac; NV.lob
+pairs.emp.label	pairs	People who name the company as their employer	A.emp; NV.emp
+pairs.emp.note	pairs	reports as first filed, received through Dec. 9, 2026	CUT.employees; FF.first
+pairs.emp.Anthropic.name	pairs	Anthropic	A.emp
+pairs.emp.Anthropic.value	pairs	$67,000	A.emp
+pairs.emp.Anthropic.bar	pairs	(a bar 67000 long on the scale of 67000, accent)	A.emp
+pairs.emp.Nvidia.name	pairs	Nvidia	NV.emp
+pairs.emp.Nvidia.value	pairs	$0	NV.emp
+pairs.emp.Nvidia.bar	pairs	(no bar: the value is 0)	NV.emp
+pairs.pac.label	pairs	The company's PAC	A.pac; NV.pac
+pairs.pac.note	pairs	Anthropic's PAC through Sept. 30, 2026; Nvidia's PAC, registered Aug. 27, 2026, reports through Nov. 23, 2026	CUT.anthropac; CUT.nvpac_registered; NV.pac_through
+pairs.pac.Anthropic.name	pairs	Anthropic	A.pac
+pairs.pac.Anthropic.value	pairs	$2,500	A.pac
+pairs.pac.Anthropic.bar	pairs	(a bar 2500 long on the scale of 67000, accent)	A.pac
+pairs.pac.Nvidia.name	pairs	Nvidia	NV.pac
+pairs.pac.Nvidia.value	pairs	$0	NV.pac
+pairs.pac.Nvidia.bar	pairs	(no bar: the value is 0)	NV.pac
+pairs.lob.label	pairs	Lobbyists named on the company's reports	A.lob; NV.lob
+pairs.lob.note	pairs	the lobbyists' own reports through June 30, 2026	CUT.lobbyists
+pairs.lob.Anthropic.name	pairs	Anthropic	A.lob
+pairs.lob.Anthropic.value	pairs	$7,500	A.lob
+pairs.lob.Anthropic.bar	pairs	(a bar 7500 long on the scale of 67000, accent)	A.lob
+pairs.lob.Nvidia.name	pairs	Nvidia	NV.lob
+pairs.lob.Nvidia.value	pairs	$3,500	NV.lob
+pairs.lob.Nvidia.bar	pairs	(a bar 3500 long on the scale of 67000, grey)	NV.lob
+big.rule	big	(the accent rule beside the number)	F.big
+big.num	big	$67,000 to $0	F.big
+big.label	big	gifts to Sen. Banks's committees from people who name Anthropic as their employer, and from people who name Nvidia (reports as first filed, received through Dec. 9, 2026)	A.emp; NV.emp; CUT.employees; FF.first
+note	note	A person's gift is that person's own. The card ties no gift to anything said.	LIMITS.md item 4
+foot.small1	foot	Sources: Senate Banking Committee webcast, Dec. 17, 2026, the words checked against the sound; the gifts study's tables of this repository (reports of the Federal Election Commission and the lobbyists' own LD-203 reports).	sources.tsv

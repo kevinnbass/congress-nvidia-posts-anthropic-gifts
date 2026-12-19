@@ -1,0 +1,11 @@
+company	pac_id	pac_name_as_filed	file_number	form	report_code	coverage_from	coverage_through	status	note	address
+anthropic	C00946111	Anthropic PBC Political Action Committee	1976505	F3XN	M5	2026-04-03	2026-04-30	used		https://docquery.fec.gov/dcdev/posted/1976505.fec
+anthropic	C00946111	Anthropic PBC Political Action Committee	1983765	F3XN	M6	2026-05-01	2026-05-31	used		https://docquery.fec.gov/dcdev/posted/1983765.fec
+anthropic	C00946111	Anthropic PBC Political Action Committee	1999114	F3XN	M7	2026-06-01	2026-06-30	used		https://docquery.fec.gov/dcdev/posted/1999114.fec
+anthropic	C00946111	Anthropic PBC Political Action Committee	2007147	F3XN	M8	2026-07-01	2026-07-31	used		https://docquery.fec.gov/dcdev/posted/2007147.fec
+anthropic	C00946111	Anthropic PBC Political Action Committee	2013792	F3XN	M9	2026-08-01	2026-08-31	used		https://docquery.fec.gov/dcdev/posted/2013792.fec
+anthropic	C00946111	Anthropic PBC Political Action Committee	2031402	F3XN	M10	2026-09-01	2026-09-30	used		https://docquery.fec.gov/dcdev/posted/2031402.fec
+anthropic	C00946111	Anthropic PBC Political Action Committee	2031405	F3XN	12G	2026-10-01	2026-10-14	used		https://docquery.fec.gov/dcdev/posted/2031405.fec
+anthropic	C00946111	Anthropic PBC Political Action Committee	2055736	F3XN	30G	2026-10-15	2026-11-23	used		https://docquery.fec.gov/dcdev/posted/2055736.fec
+nvidia	C00960070	NVIDIA Corporation Employees Federal Political Action Committee (NVPAC)	2022059	F3XN	Q3	2026-08-17	2026-09-30	used		https://docquery.fec.gov/dcdev/posted/2022059.fec
+nvidia	C00960070	NVIDIA Corporation Employees Federal Political Action Committee (NVPAC)	2051811	F3XN	30G	2026-10-01	2026-11-23	used		https://docquery.fec.gov/dcdev/posted/2051811.fec
