@@ -1,0 +1,26 @@
+{
+ "kicker": "{bill} · {short_title} · introduced {intro_day}",
+ "headline": [
+  ["Sanders and Van Hollen called for a pause on advanced AI.", "ink"],
+  ["Neither written post names {bill}.", "accent"]
+ ],
+ "rows": [
+  {"who": "Sen. Bernie Sanders", "when": "on X, {s_day}", "text": "\"{s_text}\"", "note": "Last sentence"},
+  {"who": "Sen. Chris Van Hollen", "when": "on X, {v_day}", "text": "\"{v_text}\"", "note": "Last sentence"}
+ ],
+ "flow": [
+  {"head": "§ 8 · ADVANCED AI SYSTEMS", "said": "\"each advanced artificial intelligence system [[shall]] be subject to a mandatory pause\"", "small": "The pause runs from enactment until the AI Secretary determines the Department is fully staffed and has issued the required rules. It bars training, modification and fine-tuning except to remove superintelligence precursor traits or disable the system (§ 3(4)). Section 8 also bars deployment of unreleased covered systems.", "crop": "crop1.png", "caption": "{bill}, page 9, line 6"},
+  {"head": "§ 15 · U.S. INTERNATIONAL POLICY", "said": "The U.S. AI Secretary, working with the Secretary of State, \"shall pursue international agreements and allied coordination\" to prevent the development of artificial superintelligence worldwide. U.S. policy \"[[may include]] export controls on artificial intelligence computing infrastructure\".", "crop": "crop2.png", "caption": "{bill}, page 18, line 22"}
+ ],
+ "arrow": "→",
+ "number": "{cos}",
+ "number_label": "cosponsors for {bill}, sponsored by Sen. Sanders, in the Senate file updated {update_day}.",
+ "bound": "The House file updated {hr_update_day} lists {hr_cos} cosponsors for the companion, {hr_bill}.",
+ "foot_small": ["Sanders and Van Hollen on X. GovInfo · {bill} as introduced. Senate and House status files fetched {fetched_day}."],
+ "head_px": 57,
+ "num_px": 129,
+ "row_px": 35,
+ "label_px": 31,
+ "said_px": 33,
+ "fonts_dir": "build/fonts"
+}

@@ -260,6 +260,7 @@ Each folder under `figures/` holds one figure as built, the table of every strin
 | Seven charges senators put to Lutnick. Each one beside what the record prints. | [figures/LH13-lutnick-hearing-the-charges-and-the-record/](figures/LH13-lutnick-hearing-the-charges-and-the-record/) |
 | Lutnick to the senators: "you have given me $235 million to run the enforcement and licensing of this department." 20 of the 24 senators on the committee voted for that law. | [figures/LH17-lutnick-hearing-who-gave-him-235-million/](figures/LH17-lutnick-hearing-who-gave-him-235-million/) |
 | Seven things Lutnick told the senators. Each one beside what the record prints. | [figures/LH14-lutnick-hearing-what-the-secretary-told-them/](figures/LH14-lutnick-hearing-what-the-secretary-told-them/) |
+| Sanders and Van Hollen called for a pause on advanced AI. Neither written post names S. 5493. | [figures/LH19-the-pause-bill/](figures/LH19-the-pause-bill/) |
 
 ## Notes on posts
 

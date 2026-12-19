@@ -1,0 +1,45 @@
+n	where	texts	sentence	rests_on
+1	CARD		On Dec. 18, 2026, Senator Bernie Sanders ended a written post with "Pause advanced AI development NOW." Senator Chris Van Hollen later ended a written post with "We need a pause on frontier AI to put safeguards in place."	X.s.text; X.s.utc; X.v.text; X.v.utc; N.friday
+2	CARD		Senator Sanders introduced S. 5493, the Ban Artificial Superintelligence Act of 2026, on Sept. 23, 2026. Neither written post names this bill.	B.title; B.intro; ST.sponsor; ST.intro; X.s.text; X.v.text; N.no_bill_in_s; N.no_bill_in_vh
+3	CARD		Section 8(a) would pause each advanced AI system and bar deployment of unreleased advanced AI systems during the pause. Section 3(4) bars training, modification and fine-tuning except to remove superintelligence precursor characteristics or disable the system.	B.s8a1; B.s8a2; B.s3_aais; B.s3_pause; C.crop1
+4	CARD		Under section 8(b) the pause would run from enactment until the day the AI Secretary determines that the Department of Artificial Intelligence is fully staffed and has issued the required rules.	B.s8b; B.s8c; B.s3_secretary; B.s3_department; B.s4a; B.s5
+5	CARD		Under section 15(a) the US Secretary of Artificial Intelligence must work with the Secretary of State to pursue international agreements and allied coordination to prevent the development of artificial superintelligence.	B.s15a; B.s3_asi; B.s3_secretary
+6	CARD		Under section 15(b) US policy to prevent the development of artificial superintelligence globally may include export controls on AI computing infrastructure.	B.s15b; N.undefined; C.crop2
+7	CARD		The Senate status file updated Oct. 14, 2026 and fetched Dec. 19, 2026 lists Senator Sanders as sponsor and 0 cosponsors for S. 5493.	ST.sponsor; ST.cosponsors; ST.update; ST.fetched
+8	CARD		The House status file updated Dec. 1, 2026 and fetched Dec. 19, 2026 lists 13 cosponsors for the companion, H.R. 10538.	ST.related; HR.cosponsors; HR.update; HR.fetched
+T1	TEXT	claim	Both written posts ask for a pause. The two senators use different terms for its scope.	W.c01; X.s.text; X.v.text; X.s.utc; X.v.utc
+T2	TEXT	claim	The Senate file names Sanders as sponsor. The count belongs to the October 14 update.	W.c02; ST.update; ST.sponsor; ST.cosponsors; B.s8a1
+T3	TEXT	claim; medium	The Senate file identifies the House companion and the House count belongs to the December 1 update.	W.c03; ST.related; HR.update; HR.cosponsors
+T4	TEXT	claim; medium	The question concerns cosponsorship of S. 5493 without asserting a current count.	W.c04; ST.sponsor; ST.cosponsors; ST.update; B.title
+T5	TEXT	medium	Sanders introduced the measure, which would pause development of defined advanced systems.	W.m01; B.intro; ST.intro; ST.sponsor; B.s8a1; B.s3_pause
+T6	TEXT	medium	The Senate count is limited to the October 14 file.	W.m02; ST.update; ST.cosponsors
+T7	TEXT	medium	Both senators called for a pause in written posts on Friday, December 18.	W.m04; X.s.text; X.v.text; X.s.utc; X.v.utc; N.friday
+T8	TEXT	medium; long	Neither written post identifies the measure. The statement concerns the text alone.	W.m05; N.no_bill_in_s; N.no_bill_in_vh; X.s.text; X.v.text; B.title
+T9	TEXT	medium; long	The retrieval dates refer to the two bill status files.	W.m06; ST.fetched; HR.fetched
+T10	TEXT	medium	Section 8(b) would start the pause at enactment.	W.m07; B.s8a1; B.s8b
+T11	TEXT	medium	The end requires the AI Secretary’s determination on staffing and issuance of the specified rules.	W.m08; B.s8b; B.s8c; B.s3_secretary; B.s3_department; B.s4a; B.s5
+T12	TEXT	long	The Senate sponsor, date of introduction and short title are in the bill and the status file.	W.l01; B.title; B.intro; ST.sponsor; ST.intro
+T13	TEXT	long	The October 14 Senate file names Sanders as sponsor and lists no cosponsors.	W.l02; ST.sponsor; ST.cosponsors; ST.update
+T14	TEXT	long	The companion relationship comes from the Senate file. The count comes from the December 1 House file.	W.l03; ST.related; HR.update; HR.cosponsors
+T15	TEXT	long	The quotation is the final sentence of Senator Sanders’s written post on Friday, December 18.	W.l04a; W.l04b; X.s.text; X.s.utc; N.friday
+T16	TEXT	long	Senator Van Hollen’s last sentence follows the Sanders post by 2 hours, 8 minutes and 58 seconds, subtracting the two UTC timestamps.	W.l05a; W.l05b; X.s.utc; X.v.utc; X.v.text; N.friday
+T17	TEXT	long	The update dates precede the two written posts. The retrieval date does not make either count current.	W.l08; ST.update; HR.update; X.s.utc; X.v.utc
+T18	TEXT	long	The question introduces the duration and scope of the proposed pause.	W.l09; B.s8b; B.s3_pause
+T19	TEXT	long	The pause would begin on enactment.	W.l10; B.s8a1; B.s8b
+T20	TEXT	long	The instruction is addressed to a hypothetical developer of a covered system. The next two lines supply the rest of the definition and exceptions.	W.l11; B.s3_aais; B.s8a1; B.s3_pause
+T21	TEXT	long	Modification and fine-tuning fall within the same restriction.	W.l12; B.s3_pause; B.s8a1
+T22	TEXT	long	The exceptions to the pause cover work to remove superintelligence precursor characteristics or to disable the system.	W.l13; B.s3_pause
+T23	TEXT	long	Section 8(a)(2) separately bars deployment of unreleased advanced systems during the pause.	W.l14; B.s8a2
+T24	TEXT	long	Section 4(a) would establish the Department of Artificial Intelligence.	W.l15; B.s3_department; B.s4a
+T25	TEXT	long	The President would appoint the Secretary of Artificial Intelligence with the advice and consent of the Senate.	W.l16; B.s3_secretary; B.s5
+T26	TEXT	long	Section 8(b) makes the end date turn on the Secretary’s determination of both conditions.	W.l17; B.s8b; B.s3_secretary
+T27	TEXT	long	The first condition is full staffing.	W.l18; B.s8b; B.s3_department
+T28	TEXT	long	The second condition is promulgation of the specified rules.	W.l19; B.s8b; B.s8c
+T29	TEXT	long	The reference is to the international coordination duty under section 15(a).	W.l20; B.s15a; B.s3_secretary
+T30	TEXT	long	The duty is to pursue agreements and allied coordination with the Secretary of State.	W.l21; B.s15a; B.s3_secretary
+T31	TEXT	long	Section 15 concerns artificial superintelligence, a separate defined term.	W.l22; B.s15a; B.s15b; B.s3_asi
+T32	TEXT	long	Section 15(b) permits export controls as a possible policy instrument.	W.l23; B.s15b; N.undefined
+T33	TEXT	long	Section 8(b) gives enactment as the start. Section 15 directs a US official to pursue agreements and imposes no condition on that date.	W.l24; B.s8b; B.s15a; B.s15b; N.s15_sentences; N.countries
+T34	TEXT	long	The closing question asks readers about cosponsorship. It does not attribute endorsement of the bill to either written post or presume an answer.	W.l25; X.s.text; X.v.text; ST.sponsor; ST.intro; ST.cosponsors; ST.update; B.s3_pause; B.s8a1
+T35	TEXT	long	The final line is an invitation and repository link. The entry holds the introduced bill, both post texts and the dated status records.	W.l26; B.title; B.s8b; ST.cosponsors; ST.update; HR.cosponsors; HR.update; X.s.text; X.v.text
+T36	TEXT	opener	The proposed pause has a statutory endpoint tied to a determination, with no calendar end date in section 8(b).	W.o01; ST.sponsor; ST.intro; B.s8a1; B.s8b

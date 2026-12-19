@@ -1,0 +1,31 @@
+element_id	part	text	rests_on
+kicker	kicker	S. 5493 · Ban Artificial Superintelligence Act of 2026 · introduced Sept. 23, 2026	B.title; B.intro; ST.intro; ST.sponsor
+title.ink	title	Sanders and Van Hollen called for a pause on advanced AI.	X.s.utc; X.v.utc; X.s.text; X.v.text
+title.accent	title	Neither written post names S. 5493.	B.title; N.no_bill_in_s; N.no_bill_in_vh; X.s.text; X.v.text
+row1.who	row	Sen. Bernie Sanders	quotes.tsv X.s
+row1.when	row	on X, Dec. 18, 2026	X.s.utc
+row1.text	row	"Pause advanced AI development NOW."	X.s.text; quotes.tsv X.s
+row1.note	row	Last sentence	X.s.text: the last sentence of the post
+row2.who	row	Sen. Chris Van Hollen	quotes.tsv X.v
+row2.when	row	on X, Dec. 18, 2026	X.v.utc
+row2.text	row	"We need a pause on frontier AI to put safeguards in place."	X.v.text; quotes.tsv X.v
+row2.note	row	Last sentence	X.v.text: the last sentence of the post
+flow1.head	flow	§ 8 · ADVANCED AI SYSTEMS	B.s8a1; B.s3_aais; C.crop1
+flow1.said	flow	"each advanced artificial intelligence system shall be subject to a mandatory pause"	B.s8a1; B.s3_aais; C.crop1
+flow1.highlight1	highlight	shall	B.s8a1; B.s3_aais; C.crop1: the wording highlighted in this column
+flow1.small	flow	The pause runs from enactment until the AI Secretary determines the Department is fully staffed and has issued the required rules. It bars training, modification and fine-tuning except to remove superintelligence precursor traits or disable the system (§ 3(4)). Section 8 also bars deployment of unreleased covered systems.	B.s8a1; B.s8a2; B.s8b; B.s8c; B.s3_pause; B.s3_department; B.s3_secretary; B.s4a; B.s5
+flow1.picture	crop	crop1.png	C.crop1
+flow1.crop_highlight	highlight	shall	C.crop1
+flow1.caption	crop	S. 5493, page 9, line 6	C.crop1
+flow2.head	flow	§ 15 · U.S. INTERNATIONAL POLICY	B.s15a; B.s15b; B.s3_asi; B.s3_secretary; C.crop2
+flow2.said	flow	The U.S. AI Secretary, working with the Secretary of State, "shall pursue international agreements and allied coordination" to prevent the development of artificial superintelligence worldwide. U.S. policy "may include export controls on artificial intelligence computing infrastructure".	B.s15a; B.s15b; B.s3_asi; B.s3_secretary; C.crop2
+flow2.highlight1	highlight	may include	B.s15a; B.s15b; B.s3_asi; B.s3_secretary; C.crop2: the wording highlighted in this column
+flow2.picture	crop	crop2.png	C.crop2
+flow2.crop_highlight	highlight	may include	C.crop2
+flow2.caption	crop	S. 5493, page 18, line 22	C.crop2
+flow.arrow	flow	→	(a mark: the flow from the first column to the second)
+big.rule	big	(the accent rule beside the number)	ST.cosponsors
+big.num	big	0	ST.cosponsors
+big.label	big	cosponsors for S. 5493, sponsored by Sen. Sanders, in the Senate file updated Oct. 14, 2026.	ST.cosponsors; ST.sponsor; B.intro; ST.fetched; ST.update
+big.bound	big	The House file updated Dec. 1, 2026 lists 13 cosponsors for the companion, H.R. 10538.	ST.related; HR.cosponsors; HR.update; HR.fetched
+foot.small1	foot	Sanders and Van Hollen on X. GovInfo · S. 5493 as introduced. Senate and House status files fetched Dec. 19, 2026.	sources.tsv S1 to S7; ST.fetched; HR.fetched; X.s.utc; X.v.utc; B.title
