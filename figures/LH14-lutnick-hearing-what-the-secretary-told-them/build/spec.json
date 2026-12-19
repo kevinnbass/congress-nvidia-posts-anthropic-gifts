@@ -1,0 +1,99 @@
+{
+ "kicker": "Senate Banking · The Lutnick hearing · Dec. 17, 2026",
+ "headline": [
+  [
+   "Seven things Lutnick told the senators.",
+   "ink"
+  ],
+  [
+   "Each one beside what the record prints.",
+   "accent"
+  ]
+ ],
+ "heads": [
+  "the Secretary said",
+  "what the record prints"
+ ],
+ "foot_small": [
+  "Sources: the entries LH1, LH2, LH4, LH7, LH8 and LH10 of this repository, each with its pages; Senate Banking Committee webcast, Dec. 17, 2026, the words checked against the sound; the Secretary's written testimony. Times: the webcast's clock."
+ ],
+ "head_px": 44,
+ "num_px": 36,
+ "claim_px": 28,
+ "count_px": 40,
+ "row_pad": 4,
+ "gap": 16,
+ "cols": "2.8fr 5fr",
+ "fonts_dir": "build/fonts",
+ "line_height": 1.08,
+ "card_pad": "20px 36px 16px 36px",
+ "rows": [
+  {
+   "clock": "",
+   "who": "Lutnick's written testimony, page 3: penalties",
+   "claimed": "\"grew from $16 million in 2024 to $324 million in 2025\"",
+   "number": "18-fold",
+   "label": "The Bureau's annual report calls it \"an 18-fold increase\".",
+   "kind": "the Bureau's annual report",
+   "note": "the Secretary's written testimony says \"a 20-fold increase\""
+  },
+  {
+   "clock": "01:45",
+   "who": "Lutnick to Sen. Cortez Masto",
+   "claimed": "\"The Pentagon approved them as well.\"",
+   "number": "2 of 3",
+   "label": "departments with the authority to review the license approved the H200 licenses",
+   "kind": "no document: the Secretary's sworn testimony",
+   "note": "No document held here shows the Department of War's recommendation on any H200 license."
+  },
+  {
+   "clock": "01:54",
+   "who": "Lutnick to Sen. Smith",
+   "claimed": "\"H20 was blocked by me in April\"",
+   "number": "April 9, 2025",
+   "label": "the government told Nvidia the H20 needs a license for China.",
+   "kind": "Nvidia's SEC filings",
+   "note": "Licenses for the H20 were granted in August 2025"
+  },
+  {
+   "clock": "02:37",
+   "who": "Lutnick to Sen. Gallego",
+   "claimed": "\"I restricted the H20 chip, and it cost him four and a half billion dollar write-off.\"",
+   "number": "$4.5 billion",
+   "label": "the charge Nvidia took after the government required a license for H20 sales to China.",
+   "kind": "Nvidia's SEC filings"
+  },
+  {
+   "clock": "02:55",
+   "who": "Lutnick to Sen. Cramer",
+   "claimed": "\"I have tried to double their budget.\"",
+   "number": "147%",
+   "label": "the budget requests an increase for the enforcement unit from $122 million in FY26 to $301 million in FY27",
+   "kind": "the Under Secretary's written testimony"
+  },
+  {
+   "clock": "03:00",
+   "who": "Lutnick to Sen. Cramer",
+   "claimed": "\"you have given me $235 million to run the enforcement and licensing of this department.\"",
+   "number": "$235 million",
+   "label": "Congress enacted $235 million",
+   "kind": "Public Law 119-74",
+   "note": "The President's budget had asked Congress for $303 million.",
+   "note2": "The paragraph of the law funds all of the Bureau's operations and administration"
+  },
+  {
+   "clock": "03:14",
+   "who": "Lutnick to Sen. Moreno",
+   "claimed": "\"We wrote the affiliate rule.\"",
+   "number": "Commerce",
+   "label": "wrote that rule",
+   "kind": "Federal Register",
+   "note": "effective Sept. 29, 2025; suspended since Nov. 10, 2025"
+  }
+ ],
+ "count": {
+  "statements": "7",
+  "label": "seven of the Secretary's statements: six at the hearing and one in the written testimony; those this repository holds in six entries",
+  "kinds_line": "by kind of record: Nvidia's SEC filings 2 · Public Law 119-74 1 · Federal Register 1 · the Bureau's annual report 1 · the Under Secretary's written testimony 1 · no document: the Secretary's sworn testimony 1"
+ }
+}

@@ -1,0 +1,72 @@
+key	entry	file	row	string
+T.length	LH1-lutnick-hearing-the-h20-exchange	claims.tsv	5	The hearing ran about three hours.
+T.committee	LH1-lutnick-hearing-the-h20-exchange	elements.tsv	foot.small1	Senate Banking Committee webcast, Dec. 17, 2026
+T.smith_name	LH1-lutnick-hearing-the-h20-exchange	record/who_spoke.tsv	12	Tina Smith
+T.blocked	LH1-lutnick-hearing-the-h20-exchange	claims.tsv	7	the Secretary answered that the H20 "was blocked by me in April"
+T.notice	LH4-lutnick-hearing-the-accomplice-charge	claims.tsv	6	On April 9, 2025 the government told Nvidia that the H20 needs a license for export to China.
+T.gallego_name	LH4-lutnick-hearing-the-accomplice-charge	elements.tsv	row2.who	Sen. Ruben Gallego (D-Ariz.)
+T.gallego_charge	LH4-lutnick-hearing-the-accomplice-charge	claims.tsv	2	Senator Gallego said "you sold us out, just like Jensen sold us out, to keep Nvidia stock high."
+T.restricted	LH4-lutnick-hearing-the-accomplice-charge	claims.tsv	1	Asked by Senator Gallego, Secretary Lutnick said "I, I restricted the H20 chip, and it cost him four and a half billion dollar write-off."
+T.huang	LH4-lutnick-hearing-the-accomplice-charge	LIMITS.md	3	"Him" in the Secretary's line is Jensen Huang, and "write-off" is the Secretary's word; the filing's word is "charge".
+T.charge	LH4-lutnick-hearing-the-accomplice-charge	claims.tsv	4	Nvidia's quarterly report ties a $4.5 billion charge to the H20 license requirement of April 2025.
+T.cramer_name	LH7-lutnick-hearing-what-congress-gave	elements.tsv	row1.when	to Sen. Kevin Cramer (R-N.D.), under oath
+T.law	LH7-lutnick-hearing-what-congress-gave	claims.tsv	3	Congress enacted $235 million for the same paragraph for fiscal 2026, in Public Law 119-74.
+T.asked	LH7-lutnick-hearing-what-congress-gave	claims.tsv	2	The President's Budget for fiscal 2026 asked $303 million for the Bureau of Industry and Security, operations and administration.
+T.tried	LH7-lutnick-hearing-what-congress-gave	claims.tsv	T4	as heard: "I have tried to double their budget."
+T.tried_more	LH7-lutnick-hearing-what-congress-gave	quotes.tsv	L4	I've sought to double their budget, to have more officers, to have more investigations.
+T.request	LH7-lutnick-hearing-what-congress-gave	claims.tsv	T2	the budget requests an increase for the enforcement unit from $122 million in FY26 to $301 million in FY27, "a 147% increase"
+T.kwho	LH7-lutnick-hearing-what-congress-gave	record.tsv	K.who	Under Secretary of Commerce for Industry and Security Jeffrey I. Kessler
+T.moreno_name	LH10-lutnick-hearing-the-affiliates-rule	elements.tsv	row2.when	under oath, to Sen. Bernie Moreno (R-Ohio)
+T.wrote_q	LH10-lutnick-hearing-the-affiliates-rule	claims.tsv	T3	The Secretary told the senators under oath: "We wrote the affiliate rule."
+T.agency	LH10-lutnick-hearing-the-affiliates-rule	claims.tsv	3	names as its agency the Bureau of Industry and Security, Department of Commerce; it took effect on Sept. 29, 2025.
+T.suspended	LH10-lutnick-hearing-the-affiliates-rule	claims.tsv	4	The rule was suspended from Nov. 10, 2025 under the trade deal with China; the suspension was extended on Nov. 9, 2026 through Jan. 10, 2027.
+T.warren_opening	LH2-lutnick-hearing-the-enforcement-record	claims.tsv	1	In the opening statement Senator Warren said that the Secretary refused to enforce the export control laws.
+T.fold	LH2-lutnick-hearing-the-enforcement-record	claims.tsv	2	penalties of approximately $324 million were imposed in calendar 2025, an 18-fold increase on approximately $16 million in 2024.
+T.testimony	LH2-lutnick-hearing-the-enforcement-record	claims.tsv	4	The Secretary's written testimony, page 3, says penalties grew from $16 million in 2024 to $324 million in 2025.
+T.twowords	LH2-lutnick-hearing-the-enforcement-record	LIMITS.md	4	Two words for one increase.
+T.twentyfold	LH2-lutnick-hearing-the-enforcement-record	LIMITS.md	4	The Bureau's report says "an 18-fold increase"; the Secretary's written testimony says "a 20-fold increase"
+T.cm_name	LH8-lutnick-hearing-the-pentagon-approved	elements.tsv	row1.who	Sen. Catherine Cortez Masto (D-Nev.)
+T.cm_charge	LH8-lutnick-hearing-the-pentagon-approved	claims.tsv	1	told the Secretary: "you approved H200 licenses for all four companies on the Pentagon's Chinese military list."
+T.pentagon	LH8-lutnick-hearing-the-pentagon-approved	claims.tsv	2	Under oath, the Secretary answered: "The Pentagon approved them as well."
+T.sworn	LH8-lutnick-hearing-the-pentagon-approved	LIMITS.md	2	That the Pentagon approved the licenses is the Secretary's sworn statement at this hearing
+T.nodoc	LH8-lutnick-hearing-the-pentagon-approved	LIMITS.md	2	No document held here shows the Department of War's recommendation on any H200 license.
+W.brought_claim		the texts	claim; medium	"The senators brought charges to the Lutnick hearing"
+W.three_hours_charges		the texts	long	"The senators had three hours of charges."
+W.numbers_claim		the texts	claim; medium; long	"Lutnick brought numbers."
+W.set_claim		the texts	claim	"I set seven of"
+W.set		the texts	medium; long	"So I set seven of"
+W.six_claim		the texts	claim	"Six can be set beside a public page."
+W.one_claim		the texts	claim	"One rests on"
+W.alone		the texts	claim; medium; long	"oath alone."
+W.six_medium		the texts	medium	"Six of the seven can be set beside a public page, and one rests on"
+W.six_long		the texts	long	"Six statements that can be set beside a public page."
+W.one_long		the texts	long	"One that rests on"
+W.q_claim		the texts	claim	"Which of these did you hear about?"
+W.q_medium		the texts	medium	"Which of these seven did you hear about before today?"
+W.q_committee		the texts	long	"Did the Senate Banking Committee read these pages before it brought its charges?"
+W.smith		the texts	long	"told Senator Tina Smith that the H20 chip was"
+W.filing_april		the texts	long	"Nvidia's own filing: on April 9, 2025 the government told Nvidia that chip needs a license for China."
+W.licenses		the texts	long	"Licenses for that chip were granted that August."
+W.gallego		the texts	long	"told Senator Ruben Gallego that it cost Jensen Huang a"
+W.charge_long		the texts	long	"Nvidia's filing: a $4.5 billion charge."
+W.writeoff_medium		the texts	medium	"said restricting the H20 cost Jensen Huang a"
+W.charge_medium		the texts	medium	"and Nvidia's filing shows a $4.5 billion charge."
+W.cramer		the texts	long	"said to Senator Kevin Cramer:"
+W.law_long		the texts	long	"The law gives the same sum, and the President's budget had asked for $303 million."
+W.law_medium		the texts	medium	"and the law says $235 million."
+W.double		the texts	long	"I have tried to double their budget."
+W.under		the texts	long	"Under Secretary's testimony: a request for a 147% increase for the enforcement unit."
+W.moreno		the texts	long	"said to Senator Bernie Moreno:"
+W.fr_long		the texts	long	"department's bureau, and the rule has been suspended since November 2025 under the trade deal with China."
+W.fr_medium		the texts	medium	"and the Federal Register names"
+W.twenty		the texts	long	"written testimony said penalties grew 20-fold."
+W.eighteen		the texts	long	"The Bureau's annual report says 18-fold."
+W.close		the texts	long	"Close."
+W.nodoc		the texts	long	"But for one statement no document is held."
+W.cm		the texts	long	"told Senator Catherine Cortez Masto that the Pentagon approved the licenses too."
+W.oath_long		the texts	long	"That one rests on"
+W.step		the texts	long	"Step back and look at what this is."
+W.committee		the texts	long	"And a committee that had three hours to check any of it."
+W.repo		the texts	long	"Check the repo for all seven statements and the record beside each"
+W.chatbot		the texts	long	"paste the link into a chatbot and ask it what Lutnick told your senator."
+W.address		the texts	long	"ask it what Lutnick told your senator. https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts"

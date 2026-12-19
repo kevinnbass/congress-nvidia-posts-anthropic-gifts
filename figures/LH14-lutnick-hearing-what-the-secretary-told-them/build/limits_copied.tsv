@@ -1,0 +1,20 @@
+card_row	entry	item_of_its_limits	sentence
+1	LH2-lutnick-hearing-the-enforcement-record	4	Two words for one increase.
+1	LH2-lutnick-hearing-the-enforcement-record	4	The Bureau's report says "an 18-fold increase"; the Secretary's written testimony says "a 20-fold increase" (rows P.penalties and P.testimony).
+1	LH2-lutnick-hearing-the-enforcement-record	1	2024 was a low year.
+1	LH2-lutnick-hearing-the-enforcement-record	1	The Bureau's report for fiscal 2023 gives "$303,401,583 in civil penalties in FY 2023" (`record.tsv`, row P.civil2023): civil penalties alone, for a fiscal year, close to the whole sum of calendar 2025.
+3	LH1-lutnick-hearing-the-h20-exchange	3	The license requirement of April 2025 was followed by licenses.
+4	LH4-lutnick-hearing-the-accomplice-charge	3	"Him" in the Secretary's line is Jensen Huang, and "write-off" is the Secretary's word; the filing's word is "charge".
+4	LH4-lutnick-hearing-the-accomplice-charge	7	The charge is for inventory and purchase obligations, not lost sales: "associated with H20 for excess inventory and purchase obligations, as the demand for H20 diminished".
+5	LH7-lutnick-hearing-what-congress-gave	4	By the Under Secretary's testimony of July 14, 2026 the fiscal 2027 request for the enforcement unit is "a 147% increase" over fiscal 2026 (row K.request); for the Bureau's whole paragraph the fiscal 2027 request is $450,000,000 (row B27.amount) against the $235,000,000 enacted for fiscal 2026 (row L.amount).
+5	LH7-lutnick-hearing-what-congress-gave	8	Nothing held here says what Congress has done with the fiscal 2027 request.
+6	LH7-lutnick-hearing-what-congress-gave	3	The paragraph of the law funds all of the Bureau's operations and administration: "For necessary expenses for export administration and national security activities of the Department of Commerce, ..." (row L.amount).
+6	LH7-lutnick-hearing-what-congress-gave	3	By the Under Secretary's written testimony of July 14, 2026 the enforcement unit had $122 million in fiscal 2026 (row K.request).
+7	LH10-lutnick-hearing-the-affiliates-rule	1	The rule the title names is not in effect.
+7	LH10-lutnick-hearing-the-affiliates-rule	1	It was in effect for 42 days (effective Sept. 29, 2025, row R.effective; suspended from Nov. 10, 2025, row U.phase; row N.days) and by the day of the hearing, Dec. 17, 2026, had been suspended for 402 days (row N.off), by a rule of the same Bureau, the Bureau of Industry and Security, Department of Commerce (row U.action), extended on Nov. 9, 2026 to Jan. 10, 2027 (rows E.dates, E.extends).
+7	LH10-lutnick-hearing-the-affiliates-rule	2	The suspension is the administration's own act, and the Bureau's.
+7	LH10-lutnick-hearing-the-affiliates-rule	2	The suspension, printed Nov. 12, 2025 under the AGENCY line Bureau of Industry and Security, Department of Commerce, says: "In this final rule, BIS imposes a one-year suspension of the Affiliates Rule." (row U.imposes; the page breaks "one-year" at the end of a line) and "The first phase, effective on November 10, 2025, and ending November 9, 2026, is a one-year suspension of the Affiliates Rule." (row U.phase).
+item3	LH8-lutnick-hearing-the-pentagon-approved	2	That the Pentagon approved the licenses is the Secretary's sworn statement at this hearing (rows S.L1, S.L2, S.L3, S.L4, S.L7).
+item3	LH8-lutnick-hearing-the-pentagon-approved	2	No document held here shows the Department of War's recommendation on any H200 license.
+item3	LH8-lutnick-hearing-the-pentagon-approved	1	The senator's facts stand.
+item3	LH8-lutnick-hearing-the-pentagon-approved	3	The State Department disagreed, by the same testimony, and the Secretary tied the license to the President.

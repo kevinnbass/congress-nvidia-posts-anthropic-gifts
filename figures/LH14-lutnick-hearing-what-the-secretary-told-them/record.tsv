@@ -1,0 +1,151 @@
+key	value	basis	entry
+R1.clock		none: the words are from the Secretary's written testimony, not said at the hearing	LH2-lutnick-hearing-the-enforcement-record
+R1.who	Lutnick's written testimony, page 3: penalties	this entry's own words (build/rows_spec.tsv); a run of ../LH2-lutnick-hearing-the-enforcement-record/elements.tsv, row foot.bold	LH2-lutnick-hearing-the-enforcement-record
+R1.said	grew from $16 million in 2024 to $324 million in 2025	../LH2-lutnick-hearing-the-enforcement-record/elements.tsv, row foot.bold; the quotation marks drawn around the run	LH2-lutnick-hearing-the-enforcement-record
+R1.number	18-fold	../LH2-lutnick-hearing-the-enforcement-record/elements.tsv, row big.label	LH2-lutnick-hearing-the-enforcement-record
+R1.label	The Bureau's annual report calls it "an 18-fold increase".	../LH2-lutnick-hearing-the-enforcement-record/elements.tsv, row big.label	LH2-lutnick-hearing-the-enforcement-record
+R1.kind	the Bureau's annual report	this entry's own words for the kind of record the cited entry's number rests on	LH2-lutnick-hearing-the-enforcement-record
+R1.note	the Secretary's written testimony says "a 20-fold increase"	../LH2-lutnick-hearing-the-enforcement-record/LIMITS.md, item 4 of "What cuts against the card"	LH2-lutnick-hearing-the-enforcement-record
+R2.clock	01:45	../LH8-lutnick-hearing-the-pentagon-approved/quotes.tsv, row L1, column turn_start (hours and minutes of the webcast's clock)	LH8-lutnick-hearing-the-pentagon-approved
+R2.who	Lutnick to Sen. Cortez Masto	this entry's own words (build/rows_spec.tsv)	LH8-lutnick-hearing-the-pentagon-approved
+R2.said	The Pentagon approved them as well.	../LH8-lutnick-hearing-the-pentagon-approved/quotes.tsv, row L1; the quotation marks drawn around the run	LH8-lutnick-hearing-the-pentagon-approved
+R2.number	2 of 3	../LH8-lutnick-hearing-the-pentagon-approved/elements.tsv, row big.num	LH8-lutnick-hearing-the-pentagon-approved
+R2.label	departments with the authority to review the license approved the H200 licenses	../LH8-lutnick-hearing-the-pentagon-approved/elements.tsv, row big.label	LH8-lutnick-hearing-the-pentagon-approved
+R2.kind	no document: the Secretary's sworn testimony	this entry's own words for the kind of record the cited entry's number rests on	LH8-lutnick-hearing-the-pentagon-approved
+R2.note	No document held here shows the Department of War's recommendation on any H200 license.	../LH8-lutnick-hearing-the-pentagon-approved/LIMITS.md, item 2 of "What cuts against the card"	LH8-lutnick-hearing-the-pentagon-approved
+R3.clock	01:54	../LH1-lutnick-hearing-the-h20-exchange/quotes.tsv, row L4, column caption_start (hours and minutes of the webcast's clock)	LH1-lutnick-hearing-the-h20-exchange
+R3.who	Lutnick to Sen. Smith	this entry's own words (build/rows_spec.tsv)	LH1-lutnick-hearing-the-h20-exchange
+R3.said	H20 was blocked by me in April	../LH1-lutnick-hearing-the-h20-exchange/quotes.tsv, row L4; the quotation marks drawn around the run	LH1-lutnick-hearing-the-h20-exchange
+R3.number	April 9, 2025	../LH1-lutnick-hearing-the-h20-exchange/elements.tsv, row foot.bold	LH1-lutnick-hearing-the-h20-exchange
+R3.label	the government told Nvidia the H20 needs a license for China.	../LH1-lutnick-hearing-the-h20-exchange/elements.tsv, row foot.bold	LH1-lutnick-hearing-the-h20-exchange
+R3.kind	Nvidia's SEC filings	this entry's own words for the kind of record the cited entry's number rests on	LH1-lutnick-hearing-the-h20-exchange
+R3.note	Licenses for the H20 were granted in August 2025	../LH1-lutnick-hearing-the-h20-exchange/claims.tsv, row 8	LH1-lutnick-hearing-the-h20-exchange
+R4.clock	02:37	../LH4-lutnick-hearing-the-accomplice-charge/quotes.tsv, row L3, column caption_start (hours and minutes of the webcast's clock)	LH4-lutnick-hearing-the-accomplice-charge
+R4.who	Lutnick to Sen. Gallego	this entry's own words (build/rows_spec.tsv)	LH4-lutnick-hearing-the-accomplice-charge
+R4.said	I restricted the H20 chip, and it cost him four and a half billion dollar write-off.	../LH4-lutnick-hearing-the-accomplice-charge/quotes.tsv, row L3; the quotation marks drawn around the run	LH4-lutnick-hearing-the-accomplice-charge
+R4.number	$4.5 billion	../LH4-lutnick-hearing-the-accomplice-charge/elements.tsv, row big.num	LH4-lutnick-hearing-the-accomplice-charge
+R4.label	the charge Nvidia took after the government required a license for H20 sales to China.	../LH4-lutnick-hearing-the-accomplice-charge/elements.tsv, row big.label	LH4-lutnick-hearing-the-accomplice-charge
+R4.kind	Nvidia's SEC filings	this entry's own words for the kind of record the cited entry's number rests on	LH4-lutnick-hearing-the-accomplice-charge
+R5.clock	02:55	../LH7-lutnick-hearing-what-congress-gave/quotes.tsv, row L4, column turn_start (hours and minutes of the webcast's clock)	LH7-lutnick-hearing-what-congress-gave
+R5.who	Lutnick to Sen. Cramer	this entry's own words (build/rows_spec.tsv)	LH7-lutnick-hearing-what-congress-gave
+R5.said	I have tried to double their budget.	../LH7-lutnick-hearing-what-congress-gave/quotes.tsv, row L4; the quotation marks drawn around the run	LH7-lutnick-hearing-what-congress-gave
+R5.number	147%	../LH7-lutnick-hearing-what-congress-gave/claims.tsv, row T2	LH7-lutnick-hearing-what-congress-gave
+R5.label	the budget requests an increase for the enforcement unit from $122 million in FY26 to $301 million in FY27	../LH7-lutnick-hearing-what-congress-gave/claims.tsv, row T2	LH7-lutnick-hearing-what-congress-gave
+R5.kind	the Under Secretary's written testimony	this entry's own words for the kind of record the cited entry's number rests on	LH7-lutnick-hearing-what-congress-gave
+R6.clock	03:00	../LH7-lutnick-hearing-what-congress-gave/quotes.tsv, row L1, column turn_start (hours and minutes of the webcast's clock)	LH7-lutnick-hearing-what-congress-gave
+R6.who	Lutnick to Sen. Cramer	this entry's own words (build/rows_spec.tsv)	LH7-lutnick-hearing-what-congress-gave
+R6.said	you have given me $235 million to run the enforcement and licensing of this department.	../LH7-lutnick-hearing-what-congress-gave/quotes.tsv, row L1; the quotation marks drawn around the run	LH7-lutnick-hearing-what-congress-gave
+R6.number	$235 million	../LH7-lutnick-hearing-what-congress-gave/claims.tsv, row 3	LH7-lutnick-hearing-what-congress-gave
+R6.label	Congress enacted $235 million	../LH7-lutnick-hearing-what-congress-gave/claims.tsv, row 3	LH7-lutnick-hearing-what-congress-gave
+R6.kind	Public Law 119-74	this entry's own words for the kind of record the cited entry's number rests on	LH7-lutnick-hearing-what-congress-gave
+R6.note	The President's budget had asked Congress for $303 million.	../LH7-lutnick-hearing-what-congress-gave/elements.tsv, row title.second	LH7-lutnick-hearing-what-congress-gave
+R6.note2	The paragraph of the law funds all of the Bureau's operations and administration	../LH7-lutnick-hearing-what-congress-gave/LIMITS.md, item 3 of "What cuts against the card" (the sentence up to its colon)	LH7-lutnick-hearing-what-congress-gave
+R7.clock	03:14	../LH10-lutnick-hearing-the-affiliates-rule/quotes.tsv, row L2c, column turn_start (hours and minutes of the webcast's clock)	LH10-lutnick-hearing-the-affiliates-rule
+R7.who	Lutnick to Sen. Moreno	this entry's own words (build/rows_spec.tsv)	LH10-lutnick-hearing-the-affiliates-rule
+R7.said	We wrote the affiliate rule.	../LH10-lutnick-hearing-the-affiliates-rule/quotes.tsv, row L2c; the quotation marks drawn around the run	LH10-lutnick-hearing-the-affiliates-rule
+R7.number	Commerce	../LH10-lutnick-hearing-the-affiliates-rule/elements.tsv, row big.label	LH10-lutnick-hearing-the-affiliates-rule
+R7.label	wrote that rule	../LH10-lutnick-hearing-the-affiliates-rule/elements.tsv, row title.accent	LH10-lutnick-hearing-the-affiliates-rule
+R7.kind	Federal Register	this entry's own words for the kind of record the cited entry's number rests on	LH10-lutnick-hearing-the-affiliates-rule
+R7.note	effective Sept. 29, 2025; suspended since Nov. 10, 2025	../LH10-lutnick-hearing-the-affiliates-rule/elements.tsv, row big.label	LH10-lutnick-hearing-the-affiliates-rule
+N.entries	6	distinct entry paths in record/rows_cited.tsv, where rows 5 and 6 share LH7	
+N.rows	7	the rows of record/rows_cited.tsv	
+N.kind.1	Nvidia's SEC filings: 2	rows of record/rows_cited.tsv by column kind (in the order of build/card_template.json, kinds_order)	
+N.kind.2	Public Law 119-74: 1	rows of record/rows_cited.tsv by column kind (in the order of build/card_template.json, kinds_order)	
+N.kind.3	Federal Register: 1	rows of record/rows_cited.tsv by column kind (in the order of build/card_template.json, kinds_order)	
+N.kind.4	the Bureau's annual report: 1	rows of record/rows_cited.tsv by column kind (in the order of build/card_template.json, kinds_order)	
+N.kind.5	the Under Secretary's written testimony: 1	rows of record/rows_cited.tsv by column kind (in the order of build/card_template.json, kinds_order)	
+N.kind.6	no document: the Secretary's sworn testimony: 1	rows of record/rows_cited.tsv by column kind (in the order of build/card_template.json, kinds_order)	
+N.with_document	6	rows of record/rows_cited.tsv whose kind names a document (every kind but one beginning "no document")	
+N.without_document	1	rows of record/rows_cited.tsv whose kind begins "no document"	
+N.at_hearing	6	rows of record/rows_cited.tsv with a quotes row of the hearing (said at the hearing, with the webcast's clock)	
+N.written	1	rows of record/rows_cited.tsv with no quotes row (the Secretary's written testimony, no clock)	
+T.length	The hearing ran about three hours.	../LH1-lutnick-hearing-the-h20-exchange/claims.tsv, row 5 (copied letter for letter)	LH1-lutnick-hearing-the-h20-exchange
+T.committee	Senate Banking Committee webcast, Dec. 17, 2026	../LH1-lutnick-hearing-the-h20-exchange/elements.tsv, row foot.small1 (copied letter for letter)	LH1-lutnick-hearing-the-h20-exchange
+T.smith_name	Tina Smith	../LH1-lutnick-hearing-the-h20-exchange/record/who_spoke.tsv, row 12 (copied letter for letter)	LH1-lutnick-hearing-the-h20-exchange
+T.blocked	the Secretary answered that the H20 "was blocked by me in April"	../LH1-lutnick-hearing-the-h20-exchange/claims.tsv, row 7 (copied letter for letter)	LH1-lutnick-hearing-the-h20-exchange
+T.notice	On April 9, 2025 the government told Nvidia that the H20 needs a license for export to China.	../LH4-lutnick-hearing-the-accomplice-charge/claims.tsv, row 6 (copied letter for letter)	LH4-lutnick-hearing-the-accomplice-charge
+T.gallego_name	Sen. Ruben Gallego (D-Ariz.)	../LH4-lutnick-hearing-the-accomplice-charge/elements.tsv, row row2.who (copied letter for letter)	LH4-lutnick-hearing-the-accomplice-charge
+T.gallego_charge	Senator Gallego said "you sold us out, just like Jensen sold us out, to keep Nvidia stock high."	../LH4-lutnick-hearing-the-accomplice-charge/claims.tsv, row 2 (copied letter for letter)	LH4-lutnick-hearing-the-accomplice-charge
+T.restricted	Asked by Senator Gallego, Secretary Lutnick said "I, I restricted the H20 chip, and it cost him four and a half billion dollar write-off."	../LH4-lutnick-hearing-the-accomplice-charge/claims.tsv, row 1 (copied letter for letter)	LH4-lutnick-hearing-the-accomplice-charge
+T.huang	"Him" in the Secretary's line is Jensen Huang, and "write-off" is the Secretary's word; the filing's word is "charge".	../LH4-lutnick-hearing-the-accomplice-charge/LIMITS.md, item 3 of "What cuts against the card" (copied letter for letter)	LH4-lutnick-hearing-the-accomplice-charge
+T.charge	Nvidia's quarterly report ties a $4.5 billion charge to the H20 license requirement of April 2025.	../LH4-lutnick-hearing-the-accomplice-charge/claims.tsv, row 4 (copied letter for letter)	LH4-lutnick-hearing-the-accomplice-charge
+T.cramer_name	to Sen. Kevin Cramer (R-N.D.), under oath	../LH7-lutnick-hearing-what-congress-gave/elements.tsv, row row1.when (copied letter for letter)	LH7-lutnick-hearing-what-congress-gave
+T.law	Congress enacted $235 million for the same paragraph for fiscal 2026, in Public Law 119-74.	../LH7-lutnick-hearing-what-congress-gave/claims.tsv, row 3 (copied letter for letter)	LH7-lutnick-hearing-what-congress-gave
+T.asked	The President's Budget for fiscal 2026 asked $303 million for the Bureau of Industry and Security, operations and administration.	../LH7-lutnick-hearing-what-congress-gave/claims.tsv, row 2 (copied letter for letter)	LH7-lutnick-hearing-what-congress-gave
+T.tried	as heard: "I have tried to double their budget."	../LH7-lutnick-hearing-what-congress-gave/claims.tsv, row T4 (copied letter for letter)	LH7-lutnick-hearing-what-congress-gave
+T.tried_more	I've sought to double their budget, to have more officers, to have more investigations.	../LH7-lutnick-hearing-what-congress-gave/quotes.tsv, row L4 (copied letter for letter)	LH7-lutnick-hearing-what-congress-gave
+T.request	the budget requests an increase for the enforcement unit from $122 million in FY26 to $301 million in FY27, "a 147% increase"	../LH7-lutnick-hearing-what-congress-gave/claims.tsv, row T2 (copied letter for letter)	LH7-lutnick-hearing-what-congress-gave
+T.kwho	Under Secretary of Commerce for Industry and Security Jeffrey I. Kessler	../LH7-lutnick-hearing-what-congress-gave/record.tsv, row K.who (copied letter for letter)	LH7-lutnick-hearing-what-congress-gave
+T.moreno_name	under oath, to Sen. Bernie Moreno (R-Ohio)	../LH10-lutnick-hearing-the-affiliates-rule/elements.tsv, row row2.when (copied letter for letter)	LH10-lutnick-hearing-the-affiliates-rule
+T.wrote_q	The Secretary told the senators under oath: "We wrote the affiliate rule."	../LH10-lutnick-hearing-the-affiliates-rule/claims.tsv, row T3 (copied letter for letter)	LH10-lutnick-hearing-the-affiliates-rule
+T.agency	names as its agency the Bureau of Industry and Security, Department of Commerce; it took effect on Sept. 29, 2025.	../LH10-lutnick-hearing-the-affiliates-rule/claims.tsv, row 3 (copied letter for letter)	LH10-lutnick-hearing-the-affiliates-rule
+T.suspended	The rule was suspended from Nov. 10, 2025 under the trade deal with China; the suspension was extended on Nov. 9, 2026 through Jan. 10, 2027.	../LH10-lutnick-hearing-the-affiliates-rule/claims.tsv, row 4 (copied letter for letter)	LH10-lutnick-hearing-the-affiliates-rule
+T.warren_opening	In the opening statement Senator Warren said that the Secretary refused to enforce the export control laws.	../LH2-lutnick-hearing-the-enforcement-record/claims.tsv, row 1 (copied letter for letter)	LH2-lutnick-hearing-the-enforcement-record
+T.fold	penalties of approximately $324 million were imposed in calendar 2025, an 18-fold increase on approximately $16 million in 2024.	../LH2-lutnick-hearing-the-enforcement-record/claims.tsv, row 2 (copied letter for letter)	LH2-lutnick-hearing-the-enforcement-record
+T.testimony	The Secretary's written testimony, page 3, says penalties grew from $16 million in 2024 to $324 million in 2025.	../LH2-lutnick-hearing-the-enforcement-record/claims.tsv, row 4 (copied letter for letter)	LH2-lutnick-hearing-the-enforcement-record
+T.twowords	Two words for one increase.	../LH2-lutnick-hearing-the-enforcement-record/LIMITS.md, item 4 of "What cuts against the card" (copied letter for letter)	LH2-lutnick-hearing-the-enforcement-record
+T.twentyfold	The Bureau's report says "an 18-fold increase"; the Secretary's written testimony says "a 20-fold increase"	../LH2-lutnick-hearing-the-enforcement-record/LIMITS.md, item 4 of "What cuts against the card" (copied letter for letter)	LH2-lutnick-hearing-the-enforcement-record
+T.cm_name	Sen. Catherine Cortez Masto (D-Nev.)	../LH8-lutnick-hearing-the-pentagon-approved/elements.tsv, row row1.who (copied letter for letter)	LH8-lutnick-hearing-the-pentagon-approved
+T.cm_charge	told the Secretary: "you approved H200 licenses for all four companies on the Pentagon's Chinese military list."	../LH8-lutnick-hearing-the-pentagon-approved/claims.tsv, row 1 (copied letter for letter)	LH8-lutnick-hearing-the-pentagon-approved
+T.pentagon	Under oath, the Secretary answered: "The Pentagon approved them as well."	../LH8-lutnick-hearing-the-pentagon-approved/claims.tsv, row 2 (copied letter for letter)	LH8-lutnick-hearing-the-pentagon-approved
+T.sworn	That the Pentagon approved the licenses is the Secretary's sworn statement at this hearing	../LH8-lutnick-hearing-the-pentagon-approved/LIMITS.md, item 2 of "What cuts against the card" (copied letter for letter)	LH8-lutnick-hearing-the-pentagon-approved
+T.nodoc	No document held here shows the Department of War's recommendation on any H200 license.	../LH8-lutnick-hearing-the-pentagon-approved/LIMITS.md, item 2 of "What cuts against the card" (copied letter for letter)	LH8-lutnick-hearing-the-pentagon-approved
+W.brought_claim	"The senators brought charges to the Lutnick hearing"	the texts posted with the card (claim; medium): their own words	
+W.three_hours_charges	"The senators had three hours of charges."	the texts posted with the card (long): their own words	
+W.numbers_claim	"Lutnick brought numbers."	the texts posted with the card (claim; medium; long): their own words	
+W.set_claim	"I set seven of"	the texts posted with the card (claim): their own words	
+W.set	"So I set seven of"	the texts posted with the card (medium; long): their own words	
+W.six_claim	"Six can be set beside a public page."	the texts posted with the card (claim): their own words	
+W.one_claim	"One rests on"	the texts posted with the card (claim): their own words	
+W.alone	"oath alone."	the texts posted with the card (claim; medium; long): their own words	
+W.six_medium	"Six of the seven can be set beside a public page, and one rests on"	the texts posted with the card (medium): their own words	
+W.six_long	"Six statements that can be set beside a public page."	the texts posted with the card (long): their own words	
+W.one_long	"One that rests on"	the texts posted with the card (long): their own words	
+W.q_claim	"Which of these did you hear about?"	the texts posted with the card (claim): their own words	
+W.q_medium	"Which of these seven did you hear about before today?"	the texts posted with the card (medium): their own words	
+W.q_committee	"Did the Senate Banking Committee read these pages before it brought its charges?"	the texts posted with the card (long): their own words	
+W.smith	"told Senator Tina Smith that the H20 chip was"	the texts posted with the card (long): their own words	
+W.filing_april	"Nvidia's own filing: on April 9, 2025 the government told Nvidia that chip needs a license for China."	the texts posted with the card (long): their own words	
+W.licenses	"Licenses for that chip were granted that August."	the texts posted with the card (long): their own words	
+W.gallego	"told Senator Ruben Gallego that it cost Jensen Huang a"	the texts posted with the card (long): their own words	
+W.charge_long	"Nvidia's filing: a $4.5 billion charge."	the texts posted with the card (long): their own words	
+W.writeoff_medium	"said restricting the H20 cost Jensen Huang a"	the texts posted with the card (medium): their own words	
+W.charge_medium	"and Nvidia's filing shows a $4.5 billion charge."	the texts posted with the card (medium): their own words	
+W.cramer	"said to Senator Kevin Cramer:"	the texts posted with the card (long): their own words	
+W.law_long	"The law gives the same sum, and the President's budget had asked for $303 million."	the texts posted with the card (long): their own words	
+W.law_medium	"and the law says $235 million."	the texts posted with the card (medium): their own words	
+W.double	"I have tried to double their budget."	the texts posted with the card (long): their own words	
+W.under	"Under Secretary's testimony: a request for a 147% increase for the enforcement unit."	the texts posted with the card (long): their own words	
+W.moreno	"said to Senator Bernie Moreno:"	the texts posted with the card (long): their own words	
+W.fr_long	"department's bureau, and the rule has been suspended since November 2025 under the trade deal with China."	the texts posted with the card (long): their own words	
+W.fr_medium	"and the Federal Register names"	the texts posted with the card (medium): their own words	
+W.twenty	"written testimony said penalties grew 20-fold."	the texts posted with the card (long): their own words	
+W.eighteen	"The Bureau's annual report says 18-fold."	the texts posted with the card (long): their own words	
+W.close	"Close."	the texts posted with the card (long): their own words	
+W.nodoc	"But for one statement no document is held."	the texts posted with the card (long): their own words	
+W.cm	"told Senator Catherine Cortez Masto that the Pentagon approved the licenses too."	the texts posted with the card (long): their own words	
+W.oath_long	"That one rests on"	the texts posted with the card (long): their own words	
+W.step	"Step back and look at what this is."	the texts posted with the card (long): their own words	
+W.committee	"And a committee that had three hours to check any of it."	the texts posted with the card (long): their own words	
+W.repo	"Check the repo for all seven statements and the record beside each"	the texts posted with the card (long): their own words	
+W.chatbot	"paste the link into a chatbot and ask it what Lutnick told your senator."	the texts posted with the card (long): their own words	
+W.address	"ask it what Lutnick told your senator. https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts"	the texts posted with the card (long): their own words	
+L.1.4	Two words for one increase.	../LH2-lutnick-hearing-the-enforcement-record/LIMITS.md, item 4 of "What cuts against the card" (copied letter for letter; printed in this entry's LIMITS.md, item 2, under row 1)	LH2-lutnick-hearing-the-enforcement-record
+L.1.4.2	The Bureau's report says "an 18-fold increase"; the Secretary's written testimony says "a 20-fold increase" (rows P.penalties and P.testimony).	../LH2-lutnick-hearing-the-enforcement-record/LIMITS.md, item 4 of "What cuts against the card" (copied letter for letter; printed in this entry's LIMITS.md, item 2, under row 1)	LH2-lutnick-hearing-the-enforcement-record
+L.1.1	2024 was a low year.	../LH2-lutnick-hearing-the-enforcement-record/LIMITS.md, item 1 of "What cuts against the card" (copied letter for letter; printed in this entry's LIMITS.md, item 2, under row 1)	LH2-lutnick-hearing-the-enforcement-record
+L.1.1.2	The Bureau's report for fiscal 2023 gives "$303,401,583 in civil penalties in FY 2023" (`record.tsv`, row P.civil2023): civil penalties alone, for a fiscal year, close to the whole sum of calendar 2025.	../LH2-lutnick-hearing-the-enforcement-record/LIMITS.md, item 1 of "What cuts against the card" (copied letter for letter; printed in this entry's LIMITS.md, item 2, under row 1)	LH2-lutnick-hearing-the-enforcement-record
+L.3.3	The license requirement of April 2025 was followed by licenses.	../LH1-lutnick-hearing-the-h20-exchange/LIMITS.md, item 3 of "What cuts against the card" (copied letter for letter; printed in this entry's LIMITS.md, item 2, under row 3)	LH1-lutnick-hearing-the-h20-exchange
+L.4.3	"Him" in the Secretary's line is Jensen Huang, and "write-off" is the Secretary's word; the filing's word is "charge".	../LH4-lutnick-hearing-the-accomplice-charge/LIMITS.md, item 3 of "What cuts against the card" (copied letter for letter; printed in this entry's LIMITS.md, item 2, under row 4)	LH4-lutnick-hearing-the-accomplice-charge
+L.4.7	The charge is for inventory and purchase obligations, not lost sales: "associated with H20 for excess inventory and purchase obligations, as the demand for H20 diminished".	../LH4-lutnick-hearing-the-accomplice-charge/LIMITS.md, item 7 of "What cuts against the card" (copied letter for letter; printed in this entry's LIMITS.md, item 2, under row 4)	LH4-lutnick-hearing-the-accomplice-charge
+L.5.4	By the Under Secretary's testimony of July 14, 2026 the fiscal 2027 request for the enforcement unit is "a 147% increase" over fiscal 2026 (row K.request); for the Bureau's whole paragraph the fiscal 2027 request is $450,000,000 (row B27.amount) against the $235,000,000 enacted for fiscal 2026 (row L.amount).	../LH7-lutnick-hearing-what-congress-gave/LIMITS.md, item 4 of "What cuts against the card" (copied letter for letter; printed in this entry's LIMITS.md, item 2, under row 5)	LH7-lutnick-hearing-what-congress-gave
+L.5.8	Nothing held here says what Congress has done with the fiscal 2027 request.	../LH7-lutnick-hearing-what-congress-gave/LIMITS.md, item 8 of "What cuts against the card" (copied letter for letter; printed in this entry's LIMITS.md, item 2, under row 5)	LH7-lutnick-hearing-what-congress-gave
+L.6.3	The paragraph of the law funds all of the Bureau's operations and administration: "For necessary expenses for export administration and national security activities of the Department of Commerce, ..." (row L.amount).	../LH7-lutnick-hearing-what-congress-gave/LIMITS.md, item 3 of "What cuts against the card" (copied letter for letter; printed in this entry's LIMITS.md, item 2, under row 6)	LH7-lutnick-hearing-what-congress-gave
+L.6.3.2	By the Under Secretary's written testimony of July 14, 2026 the enforcement unit had $122 million in fiscal 2026 (row K.request).	../LH7-lutnick-hearing-what-congress-gave/LIMITS.md, item 3 of "What cuts against the card" (copied letter for letter; printed in this entry's LIMITS.md, item 2, under row 6)	LH7-lutnick-hearing-what-congress-gave
+L.7.1	The rule the title names is not in effect.	../LH10-lutnick-hearing-the-affiliates-rule/LIMITS.md, item 1 of "What cuts against the card" (copied letter for letter; printed in this entry's LIMITS.md, item 2, under row 7)	LH10-lutnick-hearing-the-affiliates-rule
+L.7.1.2	It was in effect for 42 days (effective Sept. 29, 2025, row R.effective; suspended from Nov. 10, 2025, row U.phase; row N.days) and by the day of the hearing, Dec. 17, 2026, had been suspended for 402 days (row N.off), by a rule of the same Bureau, the Bureau of Industry and Security, Department of Commerce (row U.action), extended on Nov. 9, 2026 to Jan. 10, 2027 (rows E.dates, E.extends).	../LH10-lutnick-hearing-the-affiliates-rule/LIMITS.md, item 1 of "What cuts against the card" (copied letter for letter; printed in this entry's LIMITS.md, item 2, under row 7)	LH10-lutnick-hearing-the-affiliates-rule
+L.7.2	The suspension is the administration's own act, and the Bureau's.	../LH10-lutnick-hearing-the-affiliates-rule/LIMITS.md, item 2 of "What cuts against the card" (copied letter for letter; printed in this entry's LIMITS.md, item 2, under row 7)	LH10-lutnick-hearing-the-affiliates-rule
+L.7.2.2	The suspension, printed Nov. 12, 2025 under the AGENCY line Bureau of Industry and Security, Department of Commerce, says: "In this final rule, BIS imposes a one-year suspension of the Affiliates Rule." (row U.imposes; the page breaks "one-year" at the end of a line) and "The first phase, effective on November 10, 2025, and ending November 9, 2026, is a one-year suspension of the Affiliates Rule." (row U.phase).	../LH10-lutnick-hearing-the-affiliates-rule/LIMITS.md, item 2 of "What cuts against the card" (copied letter for letter; printed in this entry's LIMITS.md, item 2, under row 7)	LH10-lutnick-hearing-the-affiliates-rule
+L.item3.2	That the Pentagon approved the licenses is the Secretary's sworn statement at this hearing (rows S.L1, S.L2, S.L3, S.L4, S.L7).	../LH8-lutnick-hearing-the-pentagon-approved/LIMITS.md, item 2 of "What cuts against the card" (copied letter for letter; printed in this entry's LIMITS.md, item 3)	LH8-lutnick-hearing-the-pentagon-approved
+L.item3.2.2	No document held here shows the Department of War's recommendation on any H200 license.	../LH8-lutnick-hearing-the-pentagon-approved/LIMITS.md, item 2 of "What cuts against the card" (copied letter for letter; printed in this entry's LIMITS.md, item 3)	LH8-lutnick-hearing-the-pentagon-approved
+L.item3.1	The senator's facts stand.	../LH8-lutnick-hearing-the-pentagon-approved/LIMITS.md, item 1 of "What cuts against the card" (copied letter for letter; printed in this entry's LIMITS.md, item 3)	LH8-lutnick-hearing-the-pentagon-approved
+L.item3.3	The State Department disagreed, by the same testimony, and the Secretary tied the license to the President.	../LH8-lutnick-hearing-the-pentagon-approved/LIMITS.md, item 3 of "What cuts against the card" (copied letter for letter; printed in this entry's LIMITS.md, item 3)	LH8-lutnick-hearing-the-pentagon-approved

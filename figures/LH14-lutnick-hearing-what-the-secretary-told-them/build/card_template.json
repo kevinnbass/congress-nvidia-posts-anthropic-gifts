@@ -1,0 +1,39 @@
+{
+ "kicker": "Senate Banking · The Lutnick hearing · Dec. 17, 2026",
+ "headline": [
+  [
+   "{N_SPELLED} things Lutnick told the senators.",
+   "ink"
+  ],
+  [
+   "Each one beside what the record prints.",
+   "accent"
+  ]
+ ],
+ "heads": [
+  "the Secretary said",
+  "what the record prints"
+ ],
+ "count_label": "{N_SPELLED_LOWER} of the Secretary's statements: {N_HEARING} at the hearing and {N_WRITTEN} in the written testimony; those this repository holds in {N_ENTRIES} entries",
+ "kinds_order": [
+  "Nvidia's SEC filings",
+  "Public Law 119-74",
+  "Federal Register",
+  "the Bureau's annual report",
+  "the Under Secretary's written testimony",
+  "no document: the Secretary's sworn testimony"
+ ],
+ "foot_small": [
+  "Sources: the entries {ENTRIES} of this repository, each with its pages; Senate Banking Committee webcast, Dec. 17, 2026, the words checked against the sound; the Secretary's written testimony. Times: the webcast's clock."
+ ],
+ "head_px": 44,
+ "num_px": 36,
+ "claim_px": 28,
+ "count_px": 40,
+ "row_pad": 4,
+ "gap": 16,
+ "cols": "2.8fr 5fr",
+ "fonts_dir": "build/fonts",
+ "line_height": 1.08,
+ "card_pad": "20px 36px 16px 36px"
+}

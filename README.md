@@ -259,6 +259,7 @@ Each folder under `figures/` holds one figure as built, the table of every strin
 | Public First Action's ads that name a member of Congress. All 18 ads whose words are on record praise the member named; the ads name 20 members, 13 of whom received gifts from people who name Anthropic as their employer (217 of all 533 members did). Four cards. | [figures/PF1-public-first-actions-ads-the-members-named-and-the-asks/](figures/PF1-public-first-actions-ads-the-members-named-and-the-asks/) |
 | Seven charges senators put to Lutnick. Each one beside what the record prints. | [figures/LH13-lutnick-hearing-the-charges-and-the-record/](figures/LH13-lutnick-hearing-the-charges-and-the-record/) |
 | Lutnick to the senators: "you have given me $235 million to run the enforcement and licensing of this department." 20 of the 24 senators on the committee voted for that law. | [figures/LH17-lutnick-hearing-who-gave-him-235-million/](figures/LH17-lutnick-hearing-who-gave-him-235-million/) |
+| Seven things Lutnick told the senators. Each one beside what the record prints. | [figures/LH14-lutnick-hearing-what-the-secretary-told-them/](figures/LH14-lutnick-hearing-what-the-secretary-told-them/) |
 
 ## Notes on posts
 
