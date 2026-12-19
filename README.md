@@ -241,6 +241,7 @@ Each folder under `figures/` holds one figure as built, the table of every strin
 | Three cards: what sets AnthroPAC apart is its employees, not its lobbyists; of the 87 members AnthroPAC gave to, 79 also got personal gifts from people who list Anthropic as employer or from lobbyists named for Anthropic; the same lobbyists' gifts line up as closely with Qualcomm's and Amazon's PACs. | [figures/LG1-lobbyists-own-gifts-beside-anthropac-three-cards/](figures/LG1-lobbyists-own-gifts-beside-anthropac-three-cards/) |
 | Two cards. Card 1: About 340 people who name Anthropic as employer gave $17.6 million in federal political gifts since Jan. 1, 2025. Less than half went to committees linked to members of Congress. Card 2: Super PACs and hybrid PACs: the five largest single gifts from people who name Anthropic as employer. | [figures/WG1-all-federal-giving-by-people-who-name-anthropic-by-category/](figures/WG1-all-federal-giving-by-people-who-name-anthropic-by-category/) |
 | Tao Lin's federal political gifts since Jan. 1, 2025 come to $457,874. $292,074 of it went to committees linked to 41 members of Congress. | [figures/TL2-tao-lin-all-federal-giving-by-category/](figures/TL2-tao-lin-all-federal-giving-by-category/) |
+| Who let China buy the chips? Lutnick answered under oath. Only 2 of 24 senators named the H20. | [figures/LH1-lutnick-hearing-the-h20-exchange/](figures/LH1-lutnick-hearing-the-h20-exchange/) |
 
 ## Notes on posts
 

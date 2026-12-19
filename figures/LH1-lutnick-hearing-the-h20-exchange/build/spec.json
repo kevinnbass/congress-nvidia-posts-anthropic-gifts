@@ -1,0 +1,50 @@
+{
+ "kicker": "Senate Banking · The Lutnick hearing · Dec. 17, 2026",
+ "headline": [
+  [
+   "Who let China buy the chips? ",
+   "accent"
+  ],
+  [
+   "Lutnick answered under oath. Only 2 of 24 senators named the H20.",
+   "ink"
+  ]
+ ],
+ "number": "1.5 million",
+ "number_label": "H20 chips sold to China with no license required, Secretary Lutnick testified. <b>Senators who named the H20: 2 of the committee's 24.</b>",
+ "rows": [
+  {
+   "who": "Sen. John Kennedy (R-La.)",
+   "when": "10:22 AM Eastern",
+   "quote_id": "K1",
+   "text": "\"... how did the Communist Party of China get this many Nvidia advanced chips?\""
+  },
+  {
+   "who": "Secretary Howard Lutnick",
+   "witness": true,
+   "quote_id": "L1",
+   "text": "\"Incredibly, the Biden administration approved an H800 chip ... And then they approved an H20 chip ... [[and they sold a million and a half of those without a license to China.]]\""
+  },
+  {
+   "who": "Sen. Kennedy",
+   "quote_id": "K2",
+   "text": "\"I understand. So, so it's President Biden's fault?\""
+  },
+  {
+   "who": "Chairman Tim Scott (R-S.C.)",
+   "when": "21 minutes later",
+   "quote_id": "S1",
+   "text": "\"I think the Secretary [[deserves credit for banning the H20 sales to China.]]\""
+  }
+ ],
+ "foot_bold": "Nvidia's filings: on April 9, 2025 the government told Nvidia the H20 needs a license for China. Nvidia's charge: $4.5 billion.",
+ "foot_small": [
+  "Sources: Senate Banking Committee webcast, Dec. 17, 2026, the words checked against the sound; Nvidia Form 8-K of April 15, 2025 and Form 10-Q for the quarter ended July 27, 2025."
+ ],
+ "head_px": 57,
+ "num_px": 118,
+ "row_px": 35,
+ "row_pad": 13,
+ "label_px": 31,
+ "fonts_dir": "build/fonts"
+}

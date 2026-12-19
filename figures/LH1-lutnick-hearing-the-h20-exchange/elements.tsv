@@ -1,0 +1,19 @@
+element_id	part	text	rests_on
+kicker	kicker	Senate Banking · The Lutnick hearing · Dec. 17, 2026	H.date
+title	title	Who let China buy the chips? Lutnick answered under oath. Only 2 of 24 senators named the H20.	H.sworn; N.named_h20; N.members; quotes K1, L1
+big.num	big	1.5 million	quote L1 (the Secretary's figure)
+big.label	big	H20 chips sold to China with no license required, Secretary Lutnick testified. Senators who named the H20: 2 of the committee's 24.	quote L1; N.named_h20; N.members
+row1.who	row	Sen. John Kennedy (R-La.)	quotes.tsv K1
+row1.when	row	10:22 AM Eastern	H.clock; quotes.tsv K1
+row1.text	row	"""... how did the Communist Party of China get this many Nvidia advanced chips?"""	quotes.tsv K1
+row2.who	row	Secretary Howard Lutnick	quotes.tsv L1 (the witness: the one name in the accent colour)
+row2.text	row	"""Incredibly, the Biden administration approved an H800 chip ... And then they approved an H20 chip ... and they sold a million and a half of those without a license to China."""	quotes.tsv L1
+row2.highlight1	highlight	and they sold a million and a half of those without a license to China.	quotes.tsv L1: the words the title and the number rest on
+row3.who	row	Sen. Kennedy	quotes.tsv K2
+row3.text	row	"""I understand. So, so it's President Biden's fault?"""	quotes.tsv K2
+row4.who	row	Chairman Tim Scott (R-S.C.)	quotes.tsv S1
+row4.when	row	21 minutes later	H.clock; quotes.tsv S1
+row4.text	row	"""I think the Secretary deserves credit for banning the H20 sales to China."""	quotes.tsv S1
+row4.highlight1	highlight	deserves credit for banning the H20 sales to China.	quotes.tsv S1: the words the title and the number rest on
+foot.bold	foot	Nvidia's filings: on April 9, 2025 the government told Nvidia the H20 needs a license for China. Nvidia's charge: $4.5 billion.	F.notice; F.charge
+foot.small1	foot	Sources: Senate Banking Committee webcast, Dec. 17, 2026, the words checked against the sound; Nvidia Form 8-K of April 15, 2025 and Form 10-Q for the quarter ended July 27, 2025.	sources.tsv

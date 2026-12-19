@@ -1,0 +1,12 @@
+n	where	sentence	rests_on
+1	CARD	Senator Kennedy asked how the Communist Party of China got its Nvidia advanced chips; Secretary Lutnick, sworn, answered that an H800 chip and an H20 chip were approved under the Biden administration and gave a figure of a million and a half H20s sold to China without a license.	quotes K1, L1; H.sworn
+2	CARD	Of the committee's 24 members, all of whom spoke, 2 named the H20 in the hearing.	N.members; N.spoke; N.named_h20; N.named_h20_cspan; N.control_h200; record/h20_named.tsv
+3	CARD	Chairman Scott said the Secretary deserves credit for banning the H20 sales to China.	quote S1
+4	CARD	On April 9, 2025 the government told Nvidia the H20 needs a license for export to China; Nvidia recorded a $4.5 billion charge.	F.notice; F.charge
+5	TEXT	The hearing ran about three hours.	H.length
+6	TEXT	"Senator Kennedy said ""President Biden ate your homework""; the Secretary answered ""These are facts. Okay? These are facts.""; Senator Kennedy's next words open another subject."	quotes K3, L3; T.next_subject
+7	TEXT	"Senator Smith said that in July 2025 Nvidia revealed that Commerce and President Trump would allow it to resume sales of the H20 chips; the Secretary answered that the H20 ""was blocked by me in April"" and that no one bought the chips (heard: ""no one bought them"")."	T.smith; quote L4
+8	TEXT	Licenses for the H20 were granted in August 2025; Nvidia reports that the sales were restricted by the PRC government and that it was unable to sell its H20 inventory.	F.licenses; F.unsold
+9	TEXT	Anthropic is not named in the hearing's captions on either track.	N.company_named; N.company_named_cspan
+10	TEXT	"Two nights before the hearing the Secretary posted: ""why don't we get a few things straight from the horse's mouth. Not Dario's horse, of course."""	X.post
+11	TEXT	20 of the 24 senators who questioned the Secretary of Commerce have money from Anthropic's side.	not counted here: card 1 of the entry BH2-senate-banking-lutnick-hearing-six-cards of this repository, whose sentence this is
