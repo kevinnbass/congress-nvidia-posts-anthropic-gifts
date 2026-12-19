@@ -1,0 +1,98 @@
+{
+ "kicker": "Senate Banking · The Lutnick hearing · Dec. 17, 2026",
+ "headline": [
+  [
+   "Seven charges senators put to Lutnick.",
+   "ink"
+  ],
+  [
+   "Each one beside what the record prints.",
+   "accent"
+  ]
+ ],
+ "heads": [
+  "claimed at the hearing",
+  "what the record prints"
+ ],
+ "count_label": "seven of the hearing's charges: those this repository has checked, each in an entry of its own",
+ "foot_small": [
+  "Sources: the entries LH1, LH2, LH4, LH6, LH8, LH10 and LH11 of this repository, each with its pages; Senate Banking Committee webcast, Dec. 17, 2026, the words checked against the sound. Times: the webcast's clock."
+ ],
+ "head_px": 46,
+ "num_px": 38,
+ "claim_px": 29,
+ "count_px": 40,
+ "row_pad": 2,
+ "gap": 20,
+ "cols": "1fr 1.15fr",
+ "fonts_dir": "build/fonts",
+ "rows": [
+  {
+   "clock": "00:24",
+   "who": "Sen. Warren said Lutnick",
+   "claimed": "\"refused to enforce our export control laws.\"",
+   "number": "$324 million",
+   "label": "in export-control penalties in 2025, against $16 million in 2024.",
+   "kind": "the Bureau's annual report"
+  },
+  {
+   "clock": "01:32",
+   "who": "Sen. Van Hollen told Lutnick it is",
+   "claimed": "\"pretty clear by the plain language\" of the Biden rule that Nvidia would have needed a license",
+   "number": "0",
+   "label": "days on which the rule required anyone to comply before Commerce announced its rescission",
+   "kind": "Federal Register",
+   "note": "For large orders after May 15, 2025 the senator's sentence is what the rule says."
+  },
+  {
+   "clock": "01:37",
+   "who": "Sen. Kennedy asked Lutnick",
+   "claimed": "\"how did the Communist Party of China get this many Nvidia advanced chips?\"",
+   "number": "April 9, 2025",
+   "label": "the government told Nvidia the H20 needs a license for China.",
+   "kind": "Nvidia's SEC filings"
+  },
+  {
+   "clock": "01:39",
+   "who": "Sen. Kennedy told Lutnick that had the Secretary",
+   "claimed": "\"followed that rule,\" Megaspeed would have gotten no advanced Nvidia chips.",
+   "number": "0",
+   "label": "days on which the rule required anyone to comply before Commerce announced its rescission",
+   "kind": "Federal Register",
+   "same": "the same rule as at 01:32",
+   "note": "The senator's account of the announcement stands."
+  },
+  {
+   "clock": "01:45",
+   "who": "Sen. Cortez Masto told Lutnick that Commerce approved H200 licenses",
+   "claimed": "\"for all four companies on the Pentagon's Chinese military list.\"",
+   "number": "2 of 3",
+   "label": "departments with the authority to review the license approved the H200 licenses",
+   "kind": "the Secretary's sworn testimony",
+   "note": "The senator's facts stand."
+  },
+  {
+   "clock": "02:41",
+   "who": "Sen. Gallego told Lutnick",
+   "claimed": "\"you sold us out, just like Jensen sold us out\".",
+   "number": "$4.5 billion",
+   "label": "the charge Nvidia took after the government required a license for H20 sales to China.",
+   "kind": "Nvidia's SEC filings"
+  },
+  {
+   "clock": "03:29",
+   "who": "Chairman Scott closed the hearing by announcing a bill",
+   "claimed": "\"to codify and enforce the affiliates rule\".",
+   "number": "Commerce",
+   "label": "wrote that rule",
+   "kind": "Federal Register",
+   "note": "effective Sept. 29, 2025; suspended since Nov. 10, 2025"
+  }
+ ],
+ "count": {
+  "charges": "7",
+  "senators": "6",
+  "label": "seven of the hearing's charges: those this repository has checked, each in an entry of its own",
+  "kinds_line": "by kind of record: Federal Register 3 · Nvidia's SEC filings 2 · the Bureau's annual report 1 · the Secretary's sworn testimony 1"
+ }
+}

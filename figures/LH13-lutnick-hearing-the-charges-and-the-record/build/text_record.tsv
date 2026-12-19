@@ -1,0 +1,71 @@
+key	entry	file	row	string
+T.length	LH1-lutnick-hearing-the-h20-exchange	claims.tsv	5	The hearing ran about three hours.
+T.warren_opening	LH2-lutnick-hearing-the-enforcement-record	claims.tsv	1	In the opening statement Senator Warren said that the Secretary refused to enforce the export control laws.
+T.fold	LH2-lutnick-hearing-the-enforcement-record	claims.tsv	2	penalties of approximately $324 million were imposed in calendar 2025, an 18-fold increase on approximately $16 million in 2024.
+T.fold_label	LH2-lutnick-hearing-the-enforcement-record	elements.tsv	big.label	an 18-fold increase
+T.vh	LH11-lutnick-hearing-the-plain-language	claims.tsv	1	by the plain language of the Biden diffusion rule in the Federal Register Nvidia would have had to get a license before transferring any of these chips to Megaspeed
+T.comply	LH11-lutnick-hearing-the-plain-language	elements.tsv	title.accent	The plain language: nobody had to comply until May 15, 2025.
+T.release	LH11-lutnick-hearing-the-plain-language	claims.tsv	3	The Commerce Department's release page dated May 13, 2025 says the department announced a rescission of the rule, 2 days before that compliance date
+T.release6	LH6-lutnick-hearing-kennedys-rule	claims.tsv	3	The Commerce Department's release page dated May 13, 2025 says the department announced a rescission of the rule, 2 days before that compliance date
+T.kennedy_rule	LH6-lutnick-hearing-kennedys-rule	claims.tsv	1	Senator Kennedy told the Secretary that, had the Secretary followed the rule promulgated under President Biden, Megaspeed would not have gotten any advanced Nvidia chips.
+T.pentagon	LH8-lutnick-hearing-the-pentagon-approved	claims.tsv	2	Under oath, the Secretary answered: "The Pentagon approved them as well."
+T.disclosure	LH8-lutnick-hearing-the-pentagon-approved	claims.tsv	6	The same page names each of the four as a Chinese Military Company on the Department of War's latest 1260H list.
+T.restricted	LH4-lutnick-hearing-the-accomplice-charge	claims.tsv	1	Secretary Lutnick said "I, I restricted the H20 chip, and it cost him four and a half billion dollar write-off."
+T.blocked	LH1-lutnick-hearing-the-h20-exchange	claims.tsv	7	the Secretary answered that the H20 "was blocked by me in April"
+T.charge	LH4-lutnick-hearing-the-accomplice-charge	claims.tsv	4	Nvidia's quarterly report ties a $4.5 billion charge to the H20 license requirement of April 2025.
+T.bill	LH10-lutnick-hearing-the-affiliates-rule	claims.tsv	1	Closing the hearing, the chairman said: "Following this hearing, I will introduce legislation to codify and enforce the affiliates rule, alongside stronger know your customer requirements."
+T.lastturn	LH10-lutnick-hearing-the-affiliates-rule	claims.tsv	T1	had the hearing's last turn (turn 696 of 696 in the committee's captions)
+T.agency	LH10-lutnick-hearing-the-affiliates-rule	claims.tsv	3	names as its agency the Bureau of Industry and Security, Department of Commerce; it took effect on Sept. 29, 2025.
+T.suspended	LH10-lutnick-hearing-the-affiliates-rule	claims.tsv	4	The rule was suspended from Nov. 10, 2025 under the trade deal with China; the suspension was extended on Nov. 9, 2026 through Jan. 10, 2027.
+T.wrote	LH10-lutnick-hearing-the-affiliates-rule	elements.tsv	title.accent	Lutnick's department wrote that rule.
+T.v3	LH11-lutnick-hearing-the-plain-language	quotes.tsv	V3	and that you and your department announced that you would not enforce that rule as of May 2025?
+T.instructed	LH11-lutnick-hearing-the-plain-language	record.tsv	P.instructed	Under Secretary of Commerce for Industry and Security Jeffery Kessler has instructed BIS enforcement officials not to enforce the Biden Administration's AI Diffusion Rule
+T.account	LH11-lutnick-hearing-the-plain-language	LIMITS.md	1	The senator's account of the announcement stands.
+T.not_refusal	LH11-lutnick-hearing-the-plain-language	LIMITS.md	6	A license requirement is not a refusal.
+T.megaspeed_turn	LH4-lutnick-hearing-the-accomplice-charge	LIMITS.md	2	The senator's sentence closes a turn about Megaspeed and the Entity List, not about the H20 of April 2025.
+T.answers_suspension	LH10-lutnick-hearing-the-affiliates-rule	LIMITS.md	3	The chairman's bill answers the suspension, not the Secretary's authorship.
+T.committee	LH1-lutnick-hearing-the-h20-exchange	elements.tsv	foot.small1	Senate Banking Committee webcast, Dec. 17, 2026
+W.set_claim		the texts	claim	"I set seven of the Lutnick hearing's charges beside the record."
+W.warren_said		the texts	claim	"Warren said"
+W.rose		the texts	claim	"and penalties rose 18-fold."
+W.gallego_said		the texts	claim	"Gallego said"
+W.filings_claim		the texts	claim	"and Lutnick's license requirement cost Nvidia $4.5 billion."
+W.q_claim		the texts	claim	"Which would you still make?"
+W.seven_medium		the texts	medium	"I checked seven of the charges senators put to Howard Lutnick in three hours"
+W.turns		the texts	medium	"and each one turns on a public record."
+W.warren_said_medium		the texts	medium	"Senator Warren said"
+W.bureau_medium		the texts	medium	"and the Bureau's annual report shows penalties up 18-fold."
+W.gallego_said_medium		the texts	medium	"Senator Gallego said"
+W.filings_medium		the texts	medium	"and Nvidia's filings show Lutnick's license requirement cost Nvidia $4.5 billion."
+W.chair_medium		the texts	medium	"The chairman promised a bill to enforce the affiliates rule, and Lutnick's own department wrote that rule before it was suspended under the trade deal."
+W.q_medium		the texts	medium	"After the record, which of the seven charges would you still make?"
+W.set_long		the texts	long	"So I set seven of the charges beside the record."
+W.first		the texts	long	"Senator Elizabeth Warren went first."
+W.said_lutnick		the texts	long	"said Lutnick"
+W.bureau_long		the texts	long	"The Bureau's own annual report: $324 million in penalties in 2025, against $16 million the year before."
+W.vh		the texts	long	"Senator Chris Van Hollen said the plain language of a Biden rule required a license for these chips."
+W.asked		the texts	long	"asked whether Commerce announced it would not enforce that rule."
+W.did		the texts	long	"It did."
+W.when		the texts	long	"But the plain language also says when: nobody had to comply until May 15, 2025."
+W.end		the texts	long	"Commerce announced the end of that rule two days earlier."
+W.kennedy_made		the texts	long	"Senator John Kennedy made"
+W.kennedy_charge		the texts	long	"charge from the same rule."
+W.know_how		the texts	long	"You already know how"
+W.ended		the texts	long	"question about the chips ended."
+W.cm_said		the texts	long	"Senator Catherine Cortez Masto said Commerce approved licenses"
+W.facts		the texts	long	"facts stand."
+W.and_lutnick_told		the texts	long	"And Lutnick told"
+W.under_oath		the texts	long	"under oath that the Pentagon approved them too."
+W.personal		the texts	long	"And it got personal."
+W.gallego_said_long		the texts	long	"Senator Ruben Gallego said to Lutnick:"
+W.filings_long		the texts	long	"Nvidia's filings say Lutnick's license requirement cost Nvidia $4.5 billion."
+W.chair_long		the texts	long	"The chairman closed by promising a bill"
+W.wrote_long		the texts	long	"Lutnick's department wrote that rule, and it has been suspended since November 2025 under the trade deal with China."
+W.step		the texts	long	"Step back and look at what this is."
+W.l1		the texts	long	"A hearing on enforcement where the penalties went up eighteen-fold."
+W.l2		the texts	long	"A hearing on a rule whose first deadline came two days after Commerce called it off."
+W.l3		the texts	long	"A hearing on a sellout where the license requirement cost Nvidia billions."
+W.l4		the texts	long	"A hearing that ended on a bill to enforce a rule Lutnick's department wrote, suspended under the trade deal."
+W.q_long		the texts	long	"Did the Senate Banking Committee read the record before it made these charges?"
+W.repo_chat		the texts	long	"Check the repo for all seven charges and the record beside each, or paste the link into a chatbot and ask it what your senator charged."
+W.repo_address		the texts	long	"https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts"

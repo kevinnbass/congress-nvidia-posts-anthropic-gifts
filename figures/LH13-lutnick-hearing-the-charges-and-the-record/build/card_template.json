@@ -1,0 +1,30 @@
+{
+ "kicker": "Senate Banking · The Lutnick hearing · Dec. 17, 2026",
+ "headline": [
+  [
+   "{N_SPELLED} charges senators put to Lutnick.",
+   "ink"
+  ],
+  [
+   "Each one beside what the record prints.",
+   "accent"
+  ]
+ ],
+ "heads": [
+  "claimed at the hearing",
+  "what the record prints"
+ ],
+ "count_label": "{N_SPELLED_LOWER} of the hearing's charges: those this repository has checked, each in an entry of its own",
+ "foot_small": [
+  "Sources: the entries {ENTRIES} of this repository, each with its pages; Senate Banking Committee webcast, Dec. 17, 2026, the words checked against the sound. Times: the webcast's clock."
+ ],
+ "head_px": 46,
+ "num_px": 38,
+ "claim_px": 29,
+ "count_px": 40,
+ "row_pad": 2,
+ "gap": 20,
+ "cols": "1fr 1.15fr",
+ "fonts_dir": "build/fonts",
+ "same_rule": "the same rule as at {CLOCK}"
+}

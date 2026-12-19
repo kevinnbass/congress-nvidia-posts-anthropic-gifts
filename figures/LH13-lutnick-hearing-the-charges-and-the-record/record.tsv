@@ -1,0 +1,146 @@
+key	value	basis	entry
+R1.clock	00:24	../LH2-lutnick-hearing-the-enforcement-record/quotes.tsv, row W4, column turn_start (hours and minutes of the webcast's clock)	LH2-lutnick-hearing-the-enforcement-record
+R1.who	Sen. Warren said Lutnick	this entry's own words (build/rows_spec.tsv)	LH2-lutnick-hearing-the-enforcement-record
+R1.claimed	"refused to enforce our export control laws."	../LH2-lutnick-hearing-the-enforcement-record/elements.tsv, row title	LH2-lutnick-hearing-the-enforcement-record
+R1.number	$324 million	../LH2-lutnick-hearing-the-enforcement-record/elements.tsv, row big.num	LH2-lutnick-hearing-the-enforcement-record
+R1.label	in export-control penalties in 2025, against $16 million in 2024.	../LH2-lutnick-hearing-the-enforcement-record/elements.tsv, row big.label	LH2-lutnick-hearing-the-enforcement-record
+R1.kind	the Bureau's annual report	this entry's own words for the kind of record the cited entry's number rests on	LH2-lutnick-hearing-the-enforcement-record
+R2.clock	01:32	../LH11-lutnick-hearing-the-plain-language/quotes.tsv, row V1, column turn_start (hours and minutes of the webcast's clock)	LH11-lutnick-hearing-the-plain-language
+R2.who	Sen. Van Hollen told Lutnick it is	this entry's own words (build/rows_spec.tsv)	LH11-lutnick-hearing-the-plain-language
+R2.claimed	"pretty clear by the plain language" of the Biden rule that Nvidia would have needed a license	../LH11-lutnick-hearing-the-plain-language/elements.tsv, row title.ink	LH11-lutnick-hearing-the-plain-language
+R2.number	0	../LH11-lutnick-hearing-the-plain-language/elements.tsv, row big.num	LH11-lutnick-hearing-the-plain-language
+R2.label	days on which the rule required anyone to comply before Commerce announced its rescission	../LH11-lutnick-hearing-the-plain-language/elements.tsv, row big.label	LH11-lutnick-hearing-the-plain-language
+R2.kind	Federal Register	this entry's own words for the kind of record the cited entry's number rests on	LH11-lutnick-hearing-the-plain-language
+R2.note	For large orders after May 15, 2025 the senator's sentence is what the rule says.	../LH11-lutnick-hearing-the-plain-language/LIMITS.md, item 3 of "What cuts against the card"	LH11-lutnick-hearing-the-plain-language
+R3.clock	01:37	../LH1-lutnick-hearing-the-h20-exchange/quotes.tsv, row K1, column caption_start (hours and minutes of the webcast's clock)	LH1-lutnick-hearing-the-h20-exchange
+R3.who	Sen. Kennedy asked Lutnick	this entry's own words (build/rows_spec.tsv)	LH1-lutnick-hearing-the-h20-exchange
+R3.claimed	how did the Communist Party of China get this many Nvidia advanced chips?	../LH1-lutnick-hearing-the-h20-exchange/elements.tsv, row row1.text; the quotation marks drawn around the run	LH1-lutnick-hearing-the-h20-exchange
+R3.number	April 9, 2025	../LH1-lutnick-hearing-the-h20-exchange/elements.tsv, row foot.bold	LH1-lutnick-hearing-the-h20-exchange
+R3.label	the government told Nvidia the H20 needs a license for China.	../LH1-lutnick-hearing-the-h20-exchange/elements.tsv, row foot.bold	LH1-lutnick-hearing-the-h20-exchange
+R3.kind	Nvidia's SEC filings	this entry's own words for the kind of record the cited entry's number rests on	LH1-lutnick-hearing-the-h20-exchange
+R4.clock	01:39	../LH6-lutnick-hearing-kennedys-rule/quotes.tsv, row K3, column turn_start (hours and minutes of the webcast's clock)	LH6-lutnick-hearing-kennedys-rule
+R4.who	Sen. Kennedy told Lutnick that had the Secretary	this entry's own words (build/rows_spec.tsv)	LH6-lutnick-hearing-kennedys-rule
+R4.claimed	"followed that rule," Megaspeed would have gotten no advanced Nvidia chips.	../LH6-lutnick-hearing-kennedys-rule/elements.tsv, row title.ink	LH6-lutnick-hearing-kennedys-rule
+R4.number	0	../LH6-lutnick-hearing-kennedys-rule/elements.tsv, row big.num	LH6-lutnick-hearing-kennedys-rule
+R4.label	days on which the rule required anyone to comply before Commerce announced its rescission	../LH6-lutnick-hearing-kennedys-rule/elements.tsv, row big.label	LH6-lutnick-hearing-kennedys-rule
+R4.kind	Federal Register	this entry's own words for the kind of record the cited entry's number rests on	LH6-lutnick-hearing-kennedys-rule
+R4.note	The senator's account of the announcement stands.	../LH6-lutnick-hearing-kennedys-rule/LIMITS.md, item 1 of "What cuts against the card"	LH6-lutnick-hearing-kennedys-rule
+R4.same	the same rule as at 01:32	this entry's fixed wording (build/card_template.json, same_rule), with the clock of row 2 (R2.clock); rows SAME.rule	
+R5.clock	01:45	../LH8-lutnick-hearing-the-pentagon-approved/quotes.tsv, row C1, column turn_start (hours and minutes of the webcast's clock)	LH8-lutnick-hearing-the-pentagon-approved
+R5.who	Sen. Cortez Masto told Lutnick that Commerce approved H200 licenses	this entry's own words (build/rows_spec.tsv)	LH8-lutnick-hearing-the-pentagon-approved
+R5.claimed	"for all four companies on the Pentagon's Chinese military list."	../LH8-lutnick-hearing-the-pentagon-approved/elements.tsv, row title.ink	LH8-lutnick-hearing-the-pentagon-approved
+R5.number	2 of 3	../LH8-lutnick-hearing-the-pentagon-approved/elements.tsv, row big.num	LH8-lutnick-hearing-the-pentagon-approved
+R5.label	departments with the authority to review the license approved the H200 licenses	../LH8-lutnick-hearing-the-pentagon-approved/elements.tsv, row big.label	LH8-lutnick-hearing-the-pentagon-approved
+R5.kind	the Secretary's sworn testimony	this entry's own words for the kind of record the cited entry's number rests on	LH8-lutnick-hearing-the-pentagon-approved
+R5.note	The senator's facts stand.	../LH8-lutnick-hearing-the-pentagon-approved/LIMITS.md, item 1 of "What cuts against the card"	LH8-lutnick-hearing-the-pentagon-approved
+R6.clock	02:41	../LH4-lutnick-hearing-the-accomplice-charge/quotes.tsv, row G1, column caption_start (hours and minutes of the webcast's clock)	LH4-lutnick-hearing-the-accomplice-charge
+R6.who	Sen. Gallego told Lutnick	this entry's own words (build/rows_spec.tsv)	LH4-lutnick-hearing-the-accomplice-charge
+R6.claimed	"you sold us out, just like Jensen sold us out".	../LH4-lutnick-hearing-the-accomplice-charge/elements.tsv, row title.ink	LH4-lutnick-hearing-the-accomplice-charge
+R6.number	$4.5 billion	../LH4-lutnick-hearing-the-accomplice-charge/elements.tsv, row big.num	LH4-lutnick-hearing-the-accomplice-charge
+R6.label	the charge Nvidia took after the government required a license for H20 sales to China.	../LH4-lutnick-hearing-the-accomplice-charge/elements.tsv, row big.label	LH4-lutnick-hearing-the-accomplice-charge
+R6.kind	Nvidia's SEC filings	this entry's own words for the kind of record the cited entry's number rests on	LH4-lutnick-hearing-the-accomplice-charge
+R7.clock	03:29	../LH10-lutnick-hearing-the-affiliates-rule/quotes.tsv, row S1, column turn_start (hours and minutes of the webcast's clock)	LH10-lutnick-hearing-the-affiliates-rule
+R7.who	Chairman Scott closed the hearing by announcing a bill	this entry's own words (build/rows_spec.tsv)	LH10-lutnick-hearing-the-affiliates-rule
+R7.claimed	"to codify and enforce the affiliates rule".	../LH10-lutnick-hearing-the-affiliates-rule/elements.tsv, row title.ink	LH10-lutnick-hearing-the-affiliates-rule
+R7.number	Commerce	../LH10-lutnick-hearing-the-affiliates-rule/elements.tsv, row big.label	LH10-lutnick-hearing-the-affiliates-rule
+R7.label	wrote that rule	../LH10-lutnick-hearing-the-affiliates-rule/elements.tsv, row title.accent	LH10-lutnick-hearing-the-affiliates-rule
+R7.kind	Federal Register	this entry's own words for the kind of record the cited entry's number rests on	LH10-lutnick-hearing-the-affiliates-rule
+R7.note	effective Sept. 29, 2025; suspended since Nov. 10, 2025	../LH10-lutnick-hearing-the-affiliates-rule/elements.tsv, row big.label	LH10-lutnick-hearing-the-affiliates-rule
+N.rows	7	the rows of record/rows_cited.tsv	
+N.senators	6	distinct names in the rows' who lines: Warren, Van Hollen, Kennedy, Cortez Masto, Gallego, Scott	
+N.kind.1	Federal Register: 3	rows of record/rows_cited.tsv by column kind	
+N.kind.2	Nvidia's SEC filings: 2	rows of record/rows_cited.tsv by column kind	
+N.kind.3	the Bureau's annual report: 1	rows of record/rows_cited.tsv by column kind	
+N.kind.4	the Secretary's sworn testimony: 1	rows of record/rows_cited.tsv by column kind	
+SAME.rule	yes	rows R.header and R.compliance of ../LH6-lutnick-hearing-kennedys-rule/record.tsv and ../LH11-lutnick-hearing-the-plain-language/record.tsv: the same values, read from the same file (the same sha256)	
+T.length	The hearing ran about three hours.	../LH1-lutnick-hearing-the-h20-exchange/claims.tsv, row 5 (copied letter for letter)	LH1-lutnick-hearing-the-h20-exchange
+T.warren_opening	In the opening statement Senator Warren said that the Secretary refused to enforce the export control laws.	../LH2-lutnick-hearing-the-enforcement-record/claims.tsv, row 1 (copied letter for letter)	LH2-lutnick-hearing-the-enforcement-record
+T.fold	penalties of approximately $324 million were imposed in calendar 2025, an 18-fold increase on approximately $16 million in 2024.	../LH2-lutnick-hearing-the-enforcement-record/claims.tsv, row 2 (copied letter for letter)	LH2-lutnick-hearing-the-enforcement-record
+T.fold_label	an 18-fold increase	../LH2-lutnick-hearing-the-enforcement-record/elements.tsv, row big.label (copied letter for letter)	LH2-lutnick-hearing-the-enforcement-record
+T.vh	by the plain language of the Biden diffusion rule in the Federal Register Nvidia would have had to get a license before transferring any of these chips to Megaspeed	../LH11-lutnick-hearing-the-plain-language/claims.tsv, row 1 (copied letter for letter)	LH11-lutnick-hearing-the-plain-language
+T.comply	The plain language: nobody had to comply until May 15, 2025.	../LH11-lutnick-hearing-the-plain-language/elements.tsv, row title.accent (copied letter for letter)	LH11-lutnick-hearing-the-plain-language
+T.release	The Commerce Department's release page dated May 13, 2025 says the department announced a rescission of the rule, 2 days before that compliance date	../LH11-lutnick-hearing-the-plain-language/claims.tsv, row 3 (copied letter for letter)	LH11-lutnick-hearing-the-plain-language
+T.release6	The Commerce Department's release page dated May 13, 2025 says the department announced a rescission of the rule, 2 days before that compliance date	../LH6-lutnick-hearing-kennedys-rule/claims.tsv, row 3 (copied letter for letter)	LH6-lutnick-hearing-kennedys-rule
+T.kennedy_rule	Senator Kennedy told the Secretary that, had the Secretary followed the rule promulgated under President Biden, Megaspeed would not have gotten any advanced Nvidia chips.	../LH6-lutnick-hearing-kennedys-rule/claims.tsv, row 1 (copied letter for letter)	LH6-lutnick-hearing-kennedys-rule
+T.pentagon	Under oath, the Secretary answered: "The Pentagon approved them as well."	../LH8-lutnick-hearing-the-pentagon-approved/claims.tsv, row 2 (copied letter for letter)	LH8-lutnick-hearing-the-pentagon-approved
+T.disclosure	The same page names each of the four as a Chinese Military Company on the Department of War's latest 1260H list.	../LH8-lutnick-hearing-the-pentagon-approved/claims.tsv, row 6 (copied letter for letter)	LH8-lutnick-hearing-the-pentagon-approved
+T.restricted	Secretary Lutnick said "I, I restricted the H20 chip, and it cost him four and a half billion dollar write-off."	../LH4-lutnick-hearing-the-accomplice-charge/claims.tsv, row 1 (copied letter for letter)	LH4-lutnick-hearing-the-accomplice-charge
+T.blocked	the Secretary answered that the H20 "was blocked by me in April"	../LH1-lutnick-hearing-the-h20-exchange/claims.tsv, row 7 (copied letter for letter)	LH1-lutnick-hearing-the-h20-exchange
+T.charge	Nvidia's quarterly report ties a $4.5 billion charge to the H20 license requirement of April 2025.	../LH4-lutnick-hearing-the-accomplice-charge/claims.tsv, row 4 (copied letter for letter)	LH4-lutnick-hearing-the-accomplice-charge
+T.bill	Closing the hearing, the chairman said: "Following this hearing, I will introduce legislation to codify and enforce the affiliates rule, alongside stronger know your customer requirements."	../LH10-lutnick-hearing-the-affiliates-rule/claims.tsv, row 1 (copied letter for letter)	LH10-lutnick-hearing-the-affiliates-rule
+T.lastturn	had the hearing's last turn (turn 696 of 696 in the committee's captions)	../LH10-lutnick-hearing-the-affiliates-rule/claims.tsv, row T1 (copied letter for letter)	LH10-lutnick-hearing-the-affiliates-rule
+T.agency	names as its agency the Bureau of Industry and Security, Department of Commerce; it took effect on Sept. 29, 2025.	../LH10-lutnick-hearing-the-affiliates-rule/claims.tsv, row 3 (copied letter for letter)	LH10-lutnick-hearing-the-affiliates-rule
+T.suspended	The rule was suspended from Nov. 10, 2025 under the trade deal with China; the suspension was extended on Nov. 9, 2026 through Jan. 10, 2027.	../LH10-lutnick-hearing-the-affiliates-rule/claims.tsv, row 4 (copied letter for letter)	LH10-lutnick-hearing-the-affiliates-rule
+T.wrote	Lutnick's department wrote that rule.	../LH10-lutnick-hearing-the-affiliates-rule/elements.tsv, row title.accent (copied letter for letter)	LH10-lutnick-hearing-the-affiliates-rule
+T.v3	and that you and your department announced that you would not enforce that rule as of May 2025?	../LH11-lutnick-hearing-the-plain-language/quotes.tsv, row V3 (copied letter for letter)	LH11-lutnick-hearing-the-plain-language
+T.instructed	Under Secretary of Commerce for Industry and Security Jeffery Kessler has instructed BIS enforcement officials not to enforce the Biden Administration's AI Diffusion Rule	../LH11-lutnick-hearing-the-plain-language/record.tsv, row P.instructed (copied letter for letter)	LH11-lutnick-hearing-the-plain-language
+T.account	The senator's account of the announcement stands.	../LH11-lutnick-hearing-the-plain-language/LIMITS.md, item 1 of "What cuts against the card" (copied letter for letter)	LH11-lutnick-hearing-the-plain-language
+T.not_refusal	A license requirement is not a refusal.	../LH11-lutnick-hearing-the-plain-language/LIMITS.md, item 6 of "What cuts against the card" (copied letter for letter)	LH11-lutnick-hearing-the-plain-language
+T.megaspeed_turn	The senator's sentence closes a turn about Megaspeed and the Entity List, not about the H20 of April 2025.	../LH4-lutnick-hearing-the-accomplice-charge/LIMITS.md, item 2 of "What cuts against the card" (copied letter for letter)	LH4-lutnick-hearing-the-accomplice-charge
+T.answers_suspension	The chairman's bill answers the suspension, not the Secretary's authorship.	../LH10-lutnick-hearing-the-affiliates-rule/LIMITS.md, item 3 of "What cuts against the card" (copied letter for letter)	LH10-lutnick-hearing-the-affiliates-rule
+T.committee	Senate Banking Committee webcast, Dec. 17, 2026	../LH1-lutnick-hearing-the-h20-exchange/elements.tsv, row foot.small1 (copied letter for letter)	LH1-lutnick-hearing-the-h20-exchange
+W.set_claim	"I set seven of the Lutnick hearing's charges beside the record."	the texts posted with the card (claim): their own words	
+W.warren_said	"Warren said"	the texts posted with the card (claim): their own words	
+W.rose	"and penalties rose 18-fold."	the texts posted with the card (claim): their own words	
+W.gallego_said	"Gallego said"	the texts posted with the card (claim): their own words	
+W.filings_claim	"and Lutnick's license requirement cost Nvidia $4.5 billion."	the texts posted with the card (claim): their own words	
+W.q_claim	"Which would you still make?"	the texts posted with the card (claim): their own words	
+W.seven_medium	"I checked seven of the charges senators put to Howard Lutnick in three hours"	the texts posted with the card (medium): their own words	
+W.turns	"and each one turns on a public record."	the texts posted with the card (medium): their own words	
+W.warren_said_medium	"Senator Warren said"	the texts posted with the card (medium): their own words	
+W.bureau_medium	"and the Bureau's annual report shows penalties up 18-fold."	the texts posted with the card (medium): their own words	
+W.gallego_said_medium	"Senator Gallego said"	the texts posted with the card (medium): their own words	
+W.filings_medium	"and Nvidia's filings show Lutnick's license requirement cost Nvidia $4.5 billion."	the texts posted with the card (medium): their own words	
+W.chair_medium	"The chairman promised a bill to enforce the affiliates rule, and Lutnick's own department wrote that rule before it was suspended under the trade deal."	the texts posted with the card (medium): their own words	
+W.q_medium	"After the record, which of the seven charges would you still make?"	the texts posted with the card (medium): their own words	
+W.set_long	"So I set seven of the charges beside the record."	the texts posted with the card (long): their own words	
+W.first	"Senator Elizabeth Warren went first."	the texts posted with the card (long): their own words	
+W.said_lutnick	"said Lutnick"	the texts posted with the card (long): their own words	
+W.bureau_long	"The Bureau's own annual report: $324 million in penalties in 2025, against $16 million the year before."	the texts posted with the card (long): their own words	
+W.vh	"Senator Chris Van Hollen said the plain language of a Biden rule required a license for these chips."	the texts posted with the card (long): their own words	
+W.asked	"asked whether Commerce announced it would not enforce that rule."	the texts posted with the card (long): their own words	
+W.did	"It did."	the texts posted with the card (long): their own words	
+W.when	"But the plain language also says when: nobody had to comply until May 15, 2025."	the texts posted with the card (long): their own words	
+W.end	"Commerce announced the end of that rule two days earlier."	the texts posted with the card (long): their own words	
+W.kennedy_made	"Senator John Kennedy made"	the texts posted with the card (long): their own words	
+W.kennedy_charge	"charge from the same rule."	the texts posted with the card (long): their own words	
+W.know_how	"You already know how"	the texts posted with the card (long): their own words	
+W.ended	"question about the chips ended."	the texts posted with the card (long): their own words	
+W.cm_said	"Senator Catherine Cortez Masto said Commerce approved licenses"	the texts posted with the card (long): their own words	
+W.facts	"facts stand."	the texts posted with the card (long): their own words	
+W.and_lutnick_told	"And Lutnick told"	the texts posted with the card (long): their own words	
+W.under_oath	"under oath that the Pentagon approved them too."	the texts posted with the card (long): their own words	
+W.personal	"And it got personal."	the texts posted with the card (long): their own words	
+W.gallego_said_long	"Senator Ruben Gallego said to Lutnick:"	the texts posted with the card (long): their own words	
+W.filings_long	"Nvidia's filings say Lutnick's license requirement cost Nvidia $4.5 billion."	the texts posted with the card (long): their own words	
+W.chair_long	"The chairman closed by promising a bill"	the texts posted with the card (long): their own words	
+W.wrote_long	"Lutnick's department wrote that rule, and it has been suspended since November 2025 under the trade deal with China."	the texts posted with the card (long): their own words	
+W.step	"Step back and look at what this is."	the texts posted with the card (long): their own words	
+W.l1	"A hearing on enforcement where the penalties went up eighteen-fold."	the texts posted with the card (long): their own words	
+W.l2	"A hearing on a rule whose first deadline came two days after Commerce called it off."	the texts posted with the card (long): their own words	
+W.l3	"A hearing on a sellout where the license requirement cost Nvidia billions."	the texts posted with the card (long): their own words	
+W.l4	"A hearing that ended on a bill to enforce a rule Lutnick's department wrote, suspended under the trade deal."	the texts posted with the card (long): their own words	
+W.q_long	"Did the Senate Banking Committee read the record before it made these charges?"	the texts posted with the card (long): their own words	
+W.repo_chat	"Check the repo for all seven charges and the record beside each, or paste the link into a chatbot and ask it what your senator charged."	the texts posted with the card (long): their own words	
+W.repo_address	"https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts"	the texts posted with the card (long): their own words	
+L.1.1	2024 was a low year.	../LH2-lutnick-hearing-the-enforcement-record/LIMITS.md, item 1 of "What cuts against the card" (copied letter for letter; printed in this entry's LIMITS.md, item 2, under row 1)	LH2-lutnick-hearing-the-enforcement-record
+L.1.1.2	The Bureau's report for fiscal 2023 gives "$303,401,583 in civil penalties in FY 2023" (`record.tsv`, row P.civil2023): civil penalties alone, for a fiscal year, close to the whole sum of calendar 2025.	../LH2-lutnick-hearing-the-enforcement-record/LIMITS.md, item 1 of "What cuts against the card" (copied letter for letter; printed in this entry's LIMITS.md, item 2, under row 1)	LH2-lutnick-hearing-the-enforcement-record
+L.1.6	The card does not address the first half of the sentence, and the Bureau's totals are not figures about chip smuggling.	../LH2-lutnick-hearing-the-enforcement-record/LIMITS.md, item 6 of "What cuts against the card" (copied letter for letter; printed in this entry's LIMITS.md, item 2, under row 1)	LH2-lutnick-hearing-the-enforcement-record
+L.2.first	From the compliance date, May 15, 2025, to Nov. 19, 2026, when the rule that rescinds it took effect, are 553 days on which the regulations stood with their compliance date passed, unenforced on Commerce's own instruction (rows N.stood, R.compliance, X.effective, P.instructed, X.never).	../LH11-lutnick-hearing-the-plain-language/LIMITS.md, the paragraph before item 1 of "What cuts against the card" (copied letter for letter; printed in this entry's LIMITS.md, item 2, under row 2)	LH11-lutnick-hearing-the-plain-language
+L.2.first.2	That is the senator's charge, and the card's own rows bear it out: the release page says "Under Secretary of Commerce for Industry and Security Jeffery Kessler has instructed BIS enforcement officials not to enforce the Biden Administration's AI Diffusion Rule" and the rule of Nov. 19, 2026 says "The AI Diffusion Rule has never been enforced."	../LH11-lutnick-hearing-the-plain-language/LIMITS.md, the paragraph before item 1 of "What cuts against the card" (copied letter for letter; printed in this entry's LIMITS.md, item 2, under row 2)	LH11-lutnick-hearing-the-plain-language
+L.2.3	For large orders after May 15, 2025 the senator's sentence is what the rule says.	../LH11-lutnick-hearing-the-plain-language/LIMITS.md, item 3 of "What cuts against the card" (copied letter for letter; printed in this entry's LIMITS.md, item 2, under row 2)	LH11-lutnick-hearing-the-plain-language
+L.2.8	The release exists in two forms with two dates.	../LH11-lutnick-hearing-the-plain-language/LIMITS.md, item 8 of "What cuts against the card" (copied letter for letter; printed in this entry's LIMITS.md, item 2, under row 2)	LH11-lutnick-hearing-the-plain-language
+L.2.8.2	The page is dated May 13, 2025 (row P.dateline) and says "Today, the Department of Commerce (DOC) announced a rescission of the Biden Administration's AI Diffusion Rule, while rolling out additional steps to strengthen export controls on semiconductors worldwide." (row P.today).	../LH11-lutnick-hearing-the-plain-language/LIMITS.md, item 8 of "What cuts against the card" (copied letter for letter; printed in this entry's LIMITS.md, item 2, under row 2)	LH11-lutnick-hearing-the-plain-language
+L.2.8.3	The same release as a PDF at a second bis.gov address is dated May 12, 2025 (row D.date) and says "Today, the Department of Commerce (DOC) initiated a rescission of the Biden Administration's AI Diffusion Rule, while announcing additional steps to strengthen export controls on semiconductors worldwide." (row D.today); both give the compliance date as May 15, 2025 (rows P.issued, D.issued).	../LH11-lutnick-hearing-the-plain-language/LIMITS.md, item 8 of "What cuts against the card" (copied letter for letter; printed in this entry's LIMITS.md, item 2, under row 2)	LH11-lutnick-hearing-the-plain-language
+L.2.8.4	The count of 2 days before (row N.before) and the card's 0 hold by the page (row N.zero); by the PDF's date the release came 3 days before the compliance date, and the days of required compliance before it are 0 (rows N.pdf_before, N.pdf_zero).	../LH11-lutnick-hearing-the-plain-language/LIMITS.md, item 8 of "What cuts against the card" (copied letter for letter; printed in this entry's LIMITS.md, item 2, under row 2)	LH11-lutnick-hearing-the-plain-language
+L.3.1	The license requirement of April 9, 2025 came in the third month of the present administration.	../LH1-lutnick-hearing-the-h20-exchange/LIMITS.md, item 1 of "What cuts against the card" (copied letter for letter; printed in this entry's LIMITS.md, item 2, under row 3)	LH1-lutnick-hearing-the-h20-exchange
+L.3.1.2	"A million and a half" H20 chips is the Secretary's number.	../LH1-lutnick-hearing-the-h20-exchange/LIMITS.md, item 1 of "What cuts against the card" (copied letter for letter; printed in this entry's LIMITS.md, item 2, under row 3)	LH1-lutnick-hearing-the-h20-exchange
+L.4.first	From the compliance date, May 15, 2025, to Nov. 19, 2026, when the rule that rescinds it took effect, are 553 days on which the regulations stood with their compliance date passed, unenforced on Commerce's own instruction (rows N.stood, R.compliance, X.effective, P.instructed, X.never).	../LH6-lutnick-hearing-kennedys-rule/LIMITS.md, the paragraph before item 1 of "What cuts against the card" (copied letter for letter; printed in this entry's LIMITS.md, item 2, under row 4)	LH6-lutnick-hearing-kennedys-rule
+L.4.first.2	That is the senator's charge, and the card's own rows bear it out: the release page says "Under Secretary of Commerce for Industry and Security Jeffery Kessler has instructed BIS enforcement officials not to enforce the Biden Administration's AI Diffusion Rule" and the rule of Nov. 19, 2026 says "The AI Diffusion Rule has never been enforced."	../LH6-lutnick-hearing-kennedys-rule/LIMITS.md, the paragraph before item 1 of "What cuts against the card" (copied letter for letter; printed in this entry's LIMITS.md, item 2, under row 4)	LH6-lutnick-hearing-kennedys-rule
+L.4.1	The senator's account of the announcement stands.	../LH6-lutnick-hearing-kennedys-rule/LIMITS.md, item 1 of "What cuts against the card" (copied letter for letter; printed in this entry's LIMITS.md, item 2, under row 4)	LH6-lutnick-hearing-kennedys-rule
+L.5.1	The senator's facts stand.	../LH8-lutnick-hearing-the-pentagon-approved/LIMITS.md, item 1 of "What cuts against the card" (copied letter for letter; printed in this entry's LIMITS.md, item 2, under row 5)	LH8-lutnick-hearing-the-pentagon-approved
+L.6.2	The senator's sentence closes a turn about Megaspeed and the Entity List, not about the H20 of April 2025.	../LH4-lutnick-hearing-the-accomplice-charge/LIMITS.md, item 2 of "What cuts against the card" (copied letter for letter; printed in this entry's LIMITS.md, item 2, under row 6)	LH4-lutnick-hearing-the-accomplice-charge
+L.6.7	The charge is for inventory and purchase obligations, not lost sales: "associated with H20 for excess inventory and purchase obligations, as the demand for H20 diminished".	../LH4-lutnick-hearing-the-accomplice-charge/LIMITS.md, item 7 of "What cuts against the card" (copied letter for letter; printed in this entry's LIMITS.md, item 2, under row 6)	LH4-lutnick-hearing-the-accomplice-charge
+L.7.1	The rule the title names is not in effect.	../LH10-lutnick-hearing-the-affiliates-rule/LIMITS.md, item 1 of "What cuts against the card" (copied letter for letter; printed in this entry's LIMITS.md, item 2, under row 7)	LH10-lutnick-hearing-the-affiliates-rule
+L.7.2	From the first day of the suspension, Nov. 10, 2025, to the hearing, Dec. 17, 2026, are 402 days on which the rule was not in effect (row N.off), against 42 days in effect (row N.days); 444 days in all from the effective date (row N.span).	../LH10-lutnick-hearing-the-affiliates-rule/LIMITS.md, item 2 of "What cuts against the card" (copied letter for letter; printed in this entry's LIMITS.md, item 2, under row 7)	LH10-lutnick-hearing-the-affiliates-rule
+L.item4.2	No document held here shows the Department of War's recommendation on any H200 license.	../LH8-lutnick-hearing-the-pentagon-approved/LIMITS.md, item 2 of "What cuts against the card" (copied letter for letter; printed in this entry's LIMITS.md, item 2, and item 4)	LH8-lutnick-hearing-the-pentagon-approved

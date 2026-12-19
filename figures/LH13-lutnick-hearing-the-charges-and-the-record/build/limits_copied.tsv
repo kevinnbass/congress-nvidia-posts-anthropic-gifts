@@ -1,0 +1,22 @@
+card_row	entry	item_of_its_limits	sentence
+1	LH2-lutnick-hearing-the-enforcement-record	1	2024 was a low year.
+1	LH2-lutnick-hearing-the-enforcement-record	1	The Bureau's report for fiscal 2023 gives "$303,401,583 in civil penalties in FY 2023" (`record.tsv`, row P.civil2023): civil penalties alone, for a fiscal year, close to the whole sum of calendar 2025.
+1	LH2-lutnick-hearing-the-enforcement-record	6	The card does not address the first half of the sentence, and the Bureau's totals are not figures about chip smuggling.
+2	LH11-lutnick-hearing-the-plain-language	first	From the compliance date, May 15, 2025, to Nov. 19, 2026, when the rule that rescinds it took effect, are 553 days on which the regulations stood with their compliance date passed, unenforced on Commerce's own instruction (rows N.stood, R.compliance, X.effective, P.instructed, X.never).
+2	LH11-lutnick-hearing-the-plain-language	first	That is the senator's charge, and the card's own rows bear it out: the release page says "Under Secretary of Commerce for Industry and Security Jeffery Kessler has instructed BIS enforcement officials not to enforce the Biden Administration's AI Diffusion Rule" and the rule of Nov. 19, 2026 says "The AI Diffusion Rule has never been enforced."
+2	LH11-lutnick-hearing-the-plain-language	3	For large orders after May 15, 2025 the senator's sentence is what the rule says.
+2	LH11-lutnick-hearing-the-plain-language	8	The release exists in two forms with two dates.
+2	LH11-lutnick-hearing-the-plain-language	8	The page is dated May 13, 2025 (row P.dateline) and says "Today, the Department of Commerce (DOC) announced a rescission of the Biden Administration's AI Diffusion Rule, while rolling out additional steps to strengthen export controls on semiconductors worldwide." (row P.today).
+2	LH11-lutnick-hearing-the-plain-language	8	The same release as a PDF at a second bis.gov address is dated May 12, 2025 (row D.date) and says "Today, the Department of Commerce (DOC) initiated a rescission of the Biden Administration's AI Diffusion Rule, while announcing additional steps to strengthen export controls on semiconductors worldwide." (row D.today); both give the compliance date as May 15, 2025 (rows P.issued, D.issued).
+2	LH11-lutnick-hearing-the-plain-language	8	The count of 2 days before (row N.before) and the card's 0 hold by the page (row N.zero); by the PDF's date the release came 3 days before the compliance date, and the days of required compliance before it are 0 (rows N.pdf_before, N.pdf_zero).
+3	LH1-lutnick-hearing-the-h20-exchange	1	The license requirement of April 9, 2025 came in the third month of the present administration.
+3	LH1-lutnick-hearing-the-h20-exchange	1	"A million and a half" H20 chips is the Secretary's number.
+4	LH6-lutnick-hearing-kennedys-rule	first	From the compliance date, May 15, 2025, to Nov. 19, 2026, when the rule that rescinds it took effect, are 553 days on which the regulations stood with their compliance date passed, unenforced on Commerce's own instruction (rows N.stood, R.compliance, X.effective, P.instructed, X.never).
+4	LH6-lutnick-hearing-kennedys-rule	first	That is the senator's charge, and the card's own rows bear it out: the release page says "Under Secretary of Commerce for Industry and Security Jeffery Kessler has instructed BIS enforcement officials not to enforce the Biden Administration's AI Diffusion Rule" and the rule of Nov. 19, 2026 says "The AI Diffusion Rule has never been enforced."
+4	LH6-lutnick-hearing-kennedys-rule	1	The senator's account of the announcement stands.
+5	LH8-lutnick-hearing-the-pentagon-approved	1	The senator's facts stand.
+6	LH4-lutnick-hearing-the-accomplice-charge	2	The senator's sentence closes a turn about Megaspeed and the Entity List, not about the H20 of April 2025.
+6	LH4-lutnick-hearing-the-accomplice-charge	7	The charge is for inventory and purchase obligations, not lost sales: "associated with H20 for excess inventory and purchase obligations, as the demand for H20 diminished".
+7	LH10-lutnick-hearing-the-affiliates-rule	1	The rule the title names is not in effect.
+7	LH10-lutnick-hearing-the-affiliates-rule	2	From the first day of the suspension, Nov. 10, 2025, to the hearing, Dec. 17, 2026, are 402 days on which the rule was not in effect (row N.off), against 42 days in effect (row N.days); 444 days in all from the effective date (row N.span).
+item4	LH8-lutnick-hearing-the-pentagon-approved	2	No document held here shows the Department of War's recommendation on any H200 license.
