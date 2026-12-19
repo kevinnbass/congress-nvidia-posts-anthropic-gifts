@@ -1,0 +1,71 @@
+name	value	how_computed	from_table
+status_files_read_utc	2026-12-19T05:43:24Z	latest update date of the bill status files read	tables/bills.tsv
+as_of_main	2026-12-14	latest update date of the bill status files read	tables/bills.tsv
+as_of_wider	2026-12-15	latest update date of the bill status files read	tables/bills.tsv
+main_count	12	count of members of the main set (set_members.tsv main_set = yes) (key: main_count)	tables/set_members.tsv
+main_d	7	count of members of the main set (set_members.tsv main_set = yes) (key: main_d)	tables/set_members.tsv
+main_r	5	count of members of the main set (set_members.tsv main_set = yes) (key: main_r)	tables/set_members.tsv
+main_senate	7	count of members of the main set (set_members.tsv main_set = yes) (key: main_senate)	tables/set_members.tsv
+main_house	5	count of members of the main set (set_members.tsv main_set = yes) (key: main_house)	tables/set_members.tsv
+main_with_zero	2	count of members of the main set (set_members.tsv main_set = yes) (key: main_with_zero)	tables/set_members.tsv
+main_total	610957.14	sum of money.tsv total over the main set (set_members.tsv main_set = yes) (key: main_total)	tables/money.tsv
+main_employees	578957.14	sum of money.tsv employees over the main set (set_members.tsv main_set = yes) (key: main_employees)	tables/money.tsv
+main_pac	15500.00	sum of money.tsv pac over the main set (set_members.tsv main_set = yes) (key: main_pac)	tables/money.tsv
+main_lobbyists	16500.00	sum of money.tsv lobbyists over the main set (set_members.tsv main_set = yes) (key: main_lobbyists)	tables/money.tsv
+main_n_40000	6	count of members of the main set (set_members.tsv main_set = yes) (key: main_n_40000)	tables/set_members.tsv
+main_total_40000	535957.14	sum of money.tsv total over the main set (set_members.tsv main_set = yes) (key: main_total_40000)	tables/money.tsv
+main_employees_40000	512457.14	sum of money.tsv employees over the main set (set_members.tsv main_set = yes) (key: main_employees_40000)	tables/money.tsv
+main_pac_40000	15500.00	sum of money.tsv pac over the main set (set_members.tsv main_set = yes) (key: main_pac_40000)	tables/money.tsv
+main_lobbyists_40000	8000.00	sum of money.tsv lobbyists over the main set (set_members.tsv main_set = yes) (key: main_lobbyists_40000)	tables/money.tsv
+main_count_without_hr9965	9	count of members of the main set (set_members.tsv main_set = yes) (key: main_count_without_hr9965)	tables/set_members.tsv
+main_total_without_hr9965	522957.14	sum of money.tsv total over the main set (set_members.tsv main_set = yes) (key: main_total_without_hr9965)	tables/money.tsv
+main_n_40000_without_hr9965	5	count of members of the main set (set_members.tsv main_set = yes) (key: main_n_40000_without_hr9965)	tables/set_members.tsv
+main_total_40000_without_hr9965	482957.14	sum of money.tsv total over the main set (set_members.tsv main_set = yes) (key: main_total_40000_without_hr9965)	tables/money.tsv
+frontier_only_count	13	count of members of the wider set (set_members.tsv in_set rows) (key: frontier_only_count)	tables/set_members.tsv
+main_bills	6	bills with main_set = yes	tables/bills.tsv
+set_count	25	count of members of the wider set (set_members.tsv in_set rows) (key: set_count)	tables/set_members.tsv
+set_count_without_frontier_act	12	count of members of the wider set (set_members.tsv in_set rows) (key: set_count_without_frontier_act)	tables/set_members.tsv
+set_count_without_frontier_act_and_hr10981	10	count of members of the wider set (set_members.tsv in_set rows) (key: set_count_without_frontier_act_and_hr10981)	tables/set_members.tsv
+set_d	13	count of members of the wider set (set_members.tsv in_set rows) (key: set_d)	tables/set_members.tsv
+set_r	12	count of members of the wider set (set_members.tsv in_set rows) (key: set_r)	tables/set_members.tsv
+set_senate	7	count of members of the wider set (set_members.tsv in_set rows) (key: set_senate)	tables/set_members.tsv
+set_house	18	count of members of the wider set (set_members.tsv in_set rows) (key: set_house)	tables/set_members.tsv
+set_with_zero	8	count of members of the wider set (set_members.tsv in_set rows) (key: set_with_zero)	tables/set_members.tsv
+total_printed	821614.32	sum of money.tsv total over the wider set (set_members.tsv in_set rows) (key: total_printed)	tables/money.tsv
+total_employees	771364.32	sum of money.tsv employees over the wider set (set_members.tsv in_set rows) (key: total_employees)	tables/money.tsv
+total_pac	27250.00	sum of money.tsv pac over the wider set (set_members.tsv in_set rows) (key: total_pac)	tables/money.tsv
+total_lobbyists	23000.00	sum of money.tsv lobbyists over the wider set (set_members.tsv in_set rows) (key: total_lobbyists)	tables/money.tsv
+total_without_frontier_act	610957.14	sum of money.tsv total over the wider set (set_members.tsv in_set rows) (key: total_without_frontier_act)	tables/money.tsv
+n_40000	8	count of members of the wider set (set_members.tsv in_set rows) (key: n_40000)	tables/set_members.tsv
+total_40000	692714.32	sum of money.tsv total over the wider set (set_members.tsv in_set rows) (key: total_40000)	tables/money.tsv
+n_40000_without_frontier_act	6	count of members of the wider set (set_members.tsv in_set rows) (key: n_40000_without_frontier_act)	tables/set_members.tsv
+total_40000_without_frontier_act	535957.14	sum of money.tsv total over the wider set (set_members.tsv in_set rows) (key: total_40000_without_frontier_act)	tables/money.tsv
+employees_40000	658214.32	sum of money.tsv employees over the wider set (set_members.tsv in_set rows) (key: employees_40000)	tables/money.tsv
+pac_40000	22500.00	sum of money.tsv pac over the wider set (set_members.tsv in_set rows) (key: pac_40000)	tables/money.tsv
+lobbyists_40000	12000.00	sum of money.tsv lobbyists over the wider set (set_members.tsv in_set rows) (key: lobbyists_40000)	tables/money.tsv
+apart_count	9	rows	tables/apart_members.tsv
+class1_bills	7	bills of class 1	tables/bills.tsv
+all_members	533	count of members of the wider set (set_members.tsv in_set rows) (key: all_members)	tables/set_members.tsv
+all_members_with_gift	299	count of members of the wider set (set_members.tsv in_set rows) (key: all_members_with_gift)	tables/set_members.tsv
+all_total	8186764.98	sum over all members of inputs/repo/members.tsv, the three lines summed by build/make_tables.py from inputs/repo/	inputs/repo/SOURCES.tsv
+main_share_of_all_percent	7.5	main_total * 100 / all_total, to one place	tables/counts.tsv
+all_n_40000	75	count of members of the wider set (set_members.tsv in_set rows) (key: all_n_40000)	tables/set_members.tsv
+all_n_40000_in_main	6	count of members of the wider set (set_members.tsv in_set rows) (key: all_n_40000_in_main)	tables/set_members.tsv
+all_n_40000_not_in_main	69	count of members of the wider set (set_members.tsv in_set rows) (key: all_n_40000_not_in_main)	tables/set_members.tsv
+all_total_40000_not_in_main	5176949.98	sum over all members of inputs/repo/members.tsv, the three lines summed by build/make_tables.py from inputs/repo/	inputs/repo/SOURCES.tsv
+all_members_not_in_main	521	count of members of the wider set (set_members.tsv in_set rows) (key: all_members_not_in_main)	tables/set_members.tsv
+largest_recipient	Pete Ricketts	over all members of inputs/repo/members.tsv, the three lines summed by build/make_tables.py from inputs/repo/	inputs/repo/SOURCES.tsv
+largest_recipient_total	237500.00	over all members of inputs/repo/members.tsv, the three lines summed by build/make_tables.py from inputs/repo/	inputs/repo/SOURCES.tsv
+largest_recipient_backs_main_bill	no	is the largest recipient of all members in the main set	tables/set_members.tsv
+frontier_only_members	Jay Obernolte; Lori Trahan; Gabe Vasquez; Erin Houchin; Scott H. Peters; Scott Franklin; J. Luis Correa; Daniel Meuser; James Gallagher; Joe Wilson; Mike Quigley; Nicole Malliotakis; Suhas Subramanyam	members with only_frontier = yes (names, or sum of money.tsv members)	tables/money.tsv
+frontier_only_total	210657.18	members with only_frontier = yes (names, or sum of money.tsv total)	tables/money.tsv
+frontier_only_employees	192407.18	members with only_frontier = yes (names, or sum of money.tsv employees)	tables/money.tsv
+frontier_only_pac	11750.00	members with only_frontier = yes (names, or sum of money.tsv pac)	tables/money.tsv
+frontier_only_lobbyists	6500.00	members with only_frontier = yes (names, or sum of money.tsv lobbyists)	tables/money.tsv
+main_bar_deployment_bills	S. 2938; S. 5856; H.R. 10981	bills of the main set by what the text does (BAR, ACCESS, NEITHER in build/make_tables.py; section and sentence in bills.tsv)	tables/bills.tsv
+main_access_before_release_bills	S. 5576; S. 5061	bills of the main set by what the text does (BAR, ACCESS, NEITHER in build/make_tables.py; section and sentence in bills.tsv)	tables/bills.tsv
+main_neither_bills	H.R. 9965	bills of the main set by what the text does (BAR, ACCESS, NEITHER in build/make_tables.py; section and sentence in bills.tsv)	tables/bills.tsv
+main_members_bar	Richard Blumenthal; Adam B. Schiff; Michael Lawler; Josh Gottheimer; Josh Hawley; Marsha Blackburn	members of the main set whose bill_checks_models holds a bill of that kind	tables/set_members.tsv
+main_members_access	Mark R. Warner; Brian Schatz; Andy Kim	members of the main set whose bill_checks_models holds a bill of that kind	tables/set_members.tsv
+main_members_neither	Tom Barrett; Celeste Maloy; Sara Jacobs	members of the main set whose bill_checks_models holds a bill of that kind	tables/set_members.tsv
+main_members_no_bar	Mark R. Warner; Brian Schatz; Tom Barrett; Celeste Maloy; Andy Kim; Sara Jacobs	members of the main set whose bill_checks_models holds a bill of that kind	tables/set_members.tsv

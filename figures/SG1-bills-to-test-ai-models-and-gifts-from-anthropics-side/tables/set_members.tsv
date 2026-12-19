@@ -1,0 +1,26 @@
+member	bioguide	party	state	chamber	bill_card	bills	only_frontier	main_set	bill_checks_models	status_files
+Mark R. Warner	W000805	D	VA	Senate	S. 5576 + S. 5061	S. 5576 (sponsor, 2026-09-29); S. 5061 (sponsor, 2026-07-21)	no	yes	S. 5576 + S. 5061	govinfo/BILLSTATUS-119s5061.xml; govinfo/BILLSTATUS-119s5576.xml
+Richard Blumenthal	B001277	D	CT	Senate	S. 2938	S. 2938 (original cosponsor, 2025-09-29)	no	yes	S. 2938	govinfo/BILLSTATUS-119s2938.xml
+Jay Obernolte	O000019	R	CA	House	H.R. 9925	H.R. 9925 (sponsor, 2026-07-23)	yes	no		govinfo/BILLSTATUS-119hr9925.xml
+Adam B. Schiff	S001150	D	CA	Senate	S. 5856	S. 5856 (sponsor, 2026-12-03)	no	yes	S. 5856	govinfo/BILLSTATUS-119s5856.xml
+Brian Schatz	S001194	D	HI	Senate	S. 5576	S. 5576 (original cosponsor, 2026-09-29)	no	yes	S. 5576	govinfo/BILLSTATUS-119s5576.xml
+Michael Lawler	L000599	R	NY	House	H.R. 10981	H.R. 10981 (original cosponsor, 2026-11-10)	no	yes	H.R. 10981	govinfo/BILLSTATUS-119hr10981.xml
+Tom Barrett	B001321	R	MI	House	H.R. 9965	H.R. 9965 (cosponsor, 2026-08-20)	no	yes	H.R. 9965	govinfo/BILLSTATUS-119hr9965.xml
+Lori Trahan	T000482	D	MA	House	H.R. 9925	H.R. 9925 (original cosponsor, 2026-07-23)	yes	no		govinfo/BILLSTATUS-119hr9925.xml
+Celeste Maloy	M001228	R	UT	House	H.R. 9965	H.R. 9965 (sponsor, 2026-07-27)	no	yes	H.R. 9965	govinfo/BILLSTATUS-119hr9965.xml
+Gabe Vasquez	V000136	D	NM	House	H.R. 9925	H.R. 9925 (cosponsor, 2026-09-16)	yes	no		govinfo/BILLSTATUS-119hr9925.xml
+Josh Gottheimer	G000583	D	NJ	House	H.R. 10981	H.R. 10981 (sponsor, 2026-11-10)	no	yes	H.R. 10981	govinfo/BILLSTATUS-119hr10981.xml
+Erin Houchin	H001093	R	IN	House	H.R. 9925	H.R. 9925 (original cosponsor, 2026-07-23)	yes	no		govinfo/BILLSTATUS-119hr9925.xml
+Andy Kim	K000394	D	NJ	Senate	S. 5576	S. 5576 (original cosponsor, 2026-09-29)	no	yes	S. 5576	govinfo/BILLSTATUS-119s5576.xml
+Josh Hawley	H001089	R	MO	Senate	S. 2938	S. 2938 (sponsor, 2025-09-29)	no	yes	S. 2938	govinfo/BILLSTATUS-119s2938.xml
+Scott H. Peters	P000608	D	CA	House	H.R. 9925	H.R. 9925 (original cosponsor, 2026-07-23)	yes	no		govinfo/BILLSTATUS-119hr9925.xml
+Scott Franklin	F000472	R	FL	House	H.R. 9925	H.R. 9925 (original cosponsor, 2026-07-23)	yes	no		govinfo/BILLSTATUS-119hr9925.xml
+J. Luis Correa	C001110	D	CA	House	H.R. 9925	H.R. 9925 (cosponsor, 2026-09-21)	yes	no		govinfo/BILLSTATUS-119hr9925.xml
+Daniel Meuser	M001204	R	PA	House	H.R. 9925	H.R. 9925 (cosponsor, 2026-12-14)	yes	no		govinfo/BILLSTATUS-119hr9925.xml
+James Gallagher	G000607	R	CA	House	H.R. 9925	H.R. 9925 (cosponsor, 2026-10-01)	yes	no		govinfo/BILLSTATUS-119hr9925.xml
+Joe Wilson	W000795	R	SC	House	H.R. 9925	H.R. 9925 (cosponsor, 2026-09-16)	yes	no		govinfo/BILLSTATUS-119hr9925.xml
+Marsha Blackburn	B001243	R	TN	Senate	S. 2938	S. 2938 (cosponsor, 2026-03-19)	no	yes	S. 2938	govinfo/BILLSTATUS-119s2938.xml
+Mike Quigley	Q000023	D	IL	House	H.R. 9925	H.R. 9925 (cosponsor, 2026-10-01)	yes	no		govinfo/BILLSTATUS-119hr9925.xml
+Nicole Malliotakis	M000317	R	NY	House	H.R. 9925	H.R. 9925 (cosponsor, 2026-09-21)	yes	no		govinfo/BILLSTATUS-119hr9925.xml
+Sara Jacobs	J000305	D	CA	House	H.R. 9965	H.R. 9965 (original cosponsor, 2026-07-27)	no	yes	H.R. 9965	govinfo/BILLSTATUS-119hr9965.xml
+Suhas Subramanyam	S001230	D	VA	House	H.R. 9925	H.R. 9925 (original cosponsor, 2026-07-23)	yes	no		govinfo/BILLSTATUS-119hr9925.xml

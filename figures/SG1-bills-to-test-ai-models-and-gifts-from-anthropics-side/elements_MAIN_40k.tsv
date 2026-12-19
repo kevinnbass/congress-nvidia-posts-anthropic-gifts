@@ -1,0 +1,87 @@
+id	kind	text	x	y	w	h	size	colour	table	row	column
+kicker	text	A GOVERNMENT CHECK ON AI MODELS	135	95	1370	72	72	#77736a	build/build_cards.py (fixed text)	-	kicker
+kicker_date	text	SPONSORS AS OF DEC. 14, 2026	1758	95	1107	72	72	#77736a	tables/counts.json	-	as_of_main or as_of_wider (last update of the bill status files)
+kicker_rule	mark		135	200	2730	4		#e1dcd0	build/build_cards.py (fixed text)	-	hairline
+headline_1_1	text	6 of the 12 members of Congress who back bills that	135	245	2594	104	104	#141413	tables/counts.json	-	main_n_40000
+headline_2_1	text	would put AI models through a government check	135	357	2476	104	104	#141413	tables/counts.json	-	main_n_40000
+headline_3_1	text	got $40,000 or more each from Anthropic's side.	135	469	2404	104	104	#9a3e20	tables/counts.json	-	main_n_40000
+number_bar	mark		135	631	22	170		#c96442	tables/counts.json	-	main_total_40000
+number	text	$535,957	185	601	1208	250	250	#141413	tables/counts.json	-	main_total_40000
+number_label_1	text	from Anthropic's side to these 6 since	135	816	1285	76	76	#4a4843	tables/counts.json	-	main_total_40000
+number_label_2	text	Jan. 1, 2025	135	908	411	76	76	#4a4843	tables/counts.json	-	main_total_40000
+kind_swatch_1	mark	Anthropic employees	135	1032	44	44		#c96442	tables/counts.json	-	main_employees_40000
+kind_name_1	text	Anthropic employees	201	1018	687	72	72	#4a4843	build/build_cards.py (fixed text)	-	kind name
+kind_value_1	text	$512,457	912	1018	317	72	72	#141413	tables/counts.json	-	main_employees_40000
+kind_swatch_2	mark	Anthropic's PAC	135	1122	44	44		#3b4a5e	tables/counts.json	-	main_pac_40000
+kind_name_2	text	Anthropic's PAC	201	1108	524	72	72	#4a4843	build/build_cards.py (fixed text)	-	kind name
+kind_value_2	text	$15,500	749	1108	278	72	72	#141413	tables/counts.json	-	main_pac_40000
+kind_swatch_3	mark	Lobbyists on Anthropic's reports	135	1212	44	44		#8fbab3	tables/counts.json	-	main_lobbyists_40000
+kind_name_3	text	Lobbyists on Anthropic's reports	201	1198	1050	72	72	#4a4843	build/build_cards.py (fixed text)	-	kind name
+kind_value_3	text	$8,000	1275	1198	252	72	72	#141413	tables/counts.json	-	main_lobbyists_40000
+crop_panel	mark		125	1318	2750	401		#eeebe2	build/build_cards.py (fixed text)	-	the crop’s mat
+crop	image	anthropic_page/crop_1200.png	135	1328	2730	381			anthropic_page/crop_1200.json	-	marked
+crop_label_1	text	Anthropic, “Expanding our safeguards on AI research,” Dec. 18, 2026 (anthropic.com)	135	1739	2694	70	70	#77736a	anthropic_page/INDEX.tsv	anthropic_expanding_safeguards_ai_research	address
+head_member	text	MEMBER · BILL	187	1879	491	70	70	#77736a	build/build_cards.py (fixed text)	-	column head
+head_anthropic	text	ANTHROPIC'S SIDE	1660	1879	637	70	70	#77736a	build/build_cards.py (fixed text)	-	column head
+head_rule	mark		135	1967	2730	4		#e1dcd0	build/build_cards.py (fixed text)	-	hairline
+r1_party	mark	D	135	2001	30	30		#275a82	tables/set_members.tsv	member=Mark R. Warner	party
+r1_name	text	Mark R. Warner	187	1966	693	100	100	#141413	tables/set_members.tsv	member=Mark R. Warner	member
+r1_ps	text	D-VA ·	187	2077	217	76	76	#77736a	tables/set_members.tsv	member=Mark R. Warner	party, state
+r1_bill	text	S. 5576 + S. 5061	424	2077	600	76	76	#4a4843	tables/set_members.tsv	member=Mark R. Warner	bill_checks_models
+r1_track	mark		1660	2035	700	72		#eeebe2	build/build_cards.py (fixed text)	-	track: the scale, the largest total
+r1_bar_1	mark	133100.00	1660	2035	677	72		#c96442	tables/money.tsv	member=Mark R. Warner	employees
+r1_bar_2	mark	2500.00	2337	2035	13	72		#3b4a5e	tables/money.tsv	member=Mark R. Warner	pac
+r1_bar_3	mark	2000.00	2350	2035	10	72		#8fbab3	tables/money.tsv	member=Mark R. Warner	lobbyists
+r1_value	text	$137,600	2443	2015	422	100	100	#141413	tables/money.tsv	member=Mark R. Warner	total
+r1_rule	mark		135	2169	2730	3		#e1dcd0	build/build_cards.py (fixed text)	-	hairline
+r2_party	mark	D	135	2201	30	30		#275a82	tables/set_members.tsv	member=Richard Blumenthal	party
+r2_name	text	Richard Blumenthal	187	2166	884	100	100	#141413	tables/set_members.tsv	member=Richard Blumenthal	member
+r2_ps	text	D-CT ·	187	2277	228	76	76	#77736a	tables/set_members.tsv	member=Richard Blumenthal	party, state
+r2_bill	text	S. 2938	435	2277	267	76	76	#4a4843	tables/set_members.tsv	member=Richard Blumenthal	bill_checks_models
+r2_track	mark		1660	2235	700	72		#eeebe2	build/build_cards.py (fixed text)	-	track: the scale, the largest total
+r2_bar_1	mark	107000.00	1660	2235	544	72		#c96442	tables/money.tsv	member=Richard Blumenthal	employees
+r2_bar_2	mark	3500.00	2204	2235	18	72		#3b4a5e	tables/money.tsv	member=Richard Blumenthal	pac
+r2_value	text	$110,500	2446	2215	419	100	100	#141413	tables/money.tsv	member=Richard Blumenthal	total
+r2_rule	mark		135	2369	2730	3		#e1dcd0	build/build_cards.py (fixed text)	-	hairline
+r3_party	mark	D	135	2401	30	30		#275a82	tables/set_members.tsv	member=Adam B. Schiff	party
+r3_name	text	Adam B. Schiff	187	2366	662	100	100	#141413	tables/set_members.tsv	member=Adam B. Schiff	member
+r3_ps	text	D-CA ·	187	2477	230	76	76	#77736a	tables/set_members.tsv	member=Adam B. Schiff	party, state
+r3_bill	text	S. 5856	437	2477	266	76	76	#4a4843	tables/set_members.tsv	member=Adam B. Schiff	bill_checks_models
+r3_track	mark		1660	2435	700	72		#eeebe2	build/build_cards.py (fixed text)	-	track: the scale, the largest total
+r3_bar_1	mark	99500.00	1660	2435	506	72		#c96442	tables/money.tsv	member=Adam B. Schiff	employees
+r3_bar_2	mark	3500.00	2166	2435	18	72		#3b4a5e	tables/money.tsv	member=Adam B. Schiff	pac
+r3_value	text	$103,000	2419	2415	446	100	100	#141413	tables/money.tsv	member=Adam B. Schiff	total
+r3_rule	mark		135	2569	2730	3		#e1dcd0	build/build_cards.py (fixed text)	-	hairline
+r4_party	mark	D	135	2601	30	30		#275a82	tables/set_members.tsv	member=Brian Schatz	party
+r4_name	text	Brian Schatz	187	2566	573	100	100	#141413	tables/set_members.tsv	member=Brian Schatz	member
+r4_ps	text	D-HI ·	187	2677	199	76	76	#77736a	tables/set_members.tsv	member=Brian Schatz	party, state
+r4_bill	text	S. 5576	406	2677	260	76	76	#4a4843	tables/set_members.tsv	member=Brian Schatz	bill_checks_models
+r4_track	mark		1660	2635	700	72		#eeebe2	build/build_cards.py (fixed text)	-	track: the scale, the largest total
+r4_bar_1	mark	62500.00	1660	2635	318	72		#c96442	tables/money.tsv	member=Brian Schatz	employees
+r4_bar_2	mark	3500.00	1978	2635	18	72		#3b4a5e	tables/money.tsv	member=Brian Schatz	pac
+r4_bar_3	mark	1500.00	1996	2635	8	72		#8fbab3	tables/money.tsv	member=Brian Schatz	lobbyists
+r4_value	text	$67,500	2482	2615	383	100	100	#141413	tables/money.tsv	member=Brian Schatz	total
+r4_rule	mark		135	2769	2730	3		#e1dcd0	build/build_cards.py (fixed text)	-	hairline
+r5_party	mark	R	135	2801	30	30		#b04130	tables/set_members.tsv	member=Michael Lawler	party
+r5_name	text	Michael Lawler	187	2766	681	100	100	#141413	tables/set_members.tsv	member=Michael Lawler	member
+r5_ps	text	R-NY ·	187	2877	226	76	76	#77736a	tables/set_members.tsv	member=Michael Lawler	party, state
+r5_bill	text	H.R. 10981	433	2877	356	76	76	#4a4843	tables/set_members.tsv	member=Michael Lawler	bill_checks_models
+r5_track	mark		1660	2835	700	72		#eeebe2	build/build_cards.py (fixed text)	-	track: the scale, the largest total
+r5_bar_1	mark	60357.14	1660	2835	307	72		#c96442	tables/money.tsv	member=Michael Lawler	employees
+r5_bar_3	mark	4000.00	1967	2835	20	72		#8fbab3	tables/money.tsv	member=Michael Lawler	lobbyists
+r5_value	text	$64,357	2476	2815	389	100	100	#141413	tables/money.tsv	member=Michael Lawler	total
+r5_rule	mark		135	2969	2730	3		#e1dcd0	build/build_cards.py (fixed text)	-	hairline
+r6_party	mark	R	135	3001	30	30		#b04130	tables/set_members.tsv	member=Tom Barrett	party
+r6_name	text	Tom Barrett	187	2966	528	100	100	#141413	tables/set_members.tsv	member=Tom Barrett	member
+r6_ps	text	R-MI ·	187	3077	206	76	76	#77736a	tables/set_members.tsv	member=Tom Barrett	party, state
+r6_bill	text	H.R. 9965	413	3077	341	76	76	#4a4843	tables/set_members.tsv	member=Tom Barrett	bill_checks_models
+r6_track	mark		1660	3035	700	72		#eeebe2	build/build_cards.py (fixed text)	-	track: the scale, the largest total
+r6_bar_1	mark	50000.00	1660	3035	254	72		#c96442	tables/money.tsv	member=Tom Barrett	employees
+r6_bar_2	mark	2500.00	1914	3035	13	72		#3b4a5e	tables/money.tsv	member=Tom Barrett	pac
+r6_bar_3	mark	500.00	1927	3035	3	72		#8fbab3	tables/money.tsv	member=Tom Barrett	lobbyists
+r6_value	text	$53,000	2463	3015	402	100	100	#141413	tables/money.tsv	member=Tom Barrett	total
+foot_1	text	A person's gift is that person's own money.	135	3181	1423	70	70	#141413	build/build_cards.py (fixed text)	-	foot
+foot_2	text	Not counted here: 13 more members, on the FRONTIER Act, which requires audits and	135	3269	2724	70	70	#77736a	tables/counts.json	-	frontier_only_count
+foot_3	text	would bar new State rules. Sponsors and cosponsors as of Dec. 14, 2026. Gifts since	135	3357	2679	70	70	#77736a	tables/counts.json	-	frontier_only_count
+foot_4	text	Jan. 1, 2025: employees, reports received through Dec. 9, 2026; Anthropic's PAC, its	135	3445	2667	70	70	#77736a	build/build_cards.py (fixed text)	-	foot
+foot_5	text	gifts through Sept. 30, 2026; lobbyists, their reports through June 30, 2026.	135	3533	2397	70	70	#77736a	build/build_cards.py (fixed text)	-	foot
