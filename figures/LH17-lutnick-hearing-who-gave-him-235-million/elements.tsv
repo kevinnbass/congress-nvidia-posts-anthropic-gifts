@@ -1,0 +1,58 @@
+element_id	part	text	rests_on
+kicker	kicker	Senate Banking · The Lutnick hearing · Dec. 17, 2026	H.date
+title.ink	title	Lutnick to the senators: "you have given me $235 million to run the enforcement and licensing of this department."	quote L1; S.L3; T.quoted
+title.accent	title	20 of the 24 senators on the committee voted for that law.	ROLL.yea; ROLL.members; L.hr
+row1.who	row	Secretary Howard Lutnick	quotes.tsv L1
+row1.when	row	to Sen. Cramer, at the hearing	T.quoted; ROLL.cramer
+row1.text	row	"290 people, that's what we have in the enforcement police" ... "And you have given me $235 million to run the enforcement and licensing of this department. I think it should be 10 times larger."	quotes.tsv L1; S.L2; S.L3
+row1.highlight1	highlight	And you have given me $235 million to run the enforcement and licensing of this department.	quotes.tsv L1; S.L3: the words the title rests on
+bars.head	bars	The Bureau of Industry and Security, fiscal 2026: three figures on one scale	B26.amount; SR.amount; L.amount
+bars.1.label	bars	The President's budget asked	B26.amount
+bars.1.doc	bars	Budget Appendix, fiscal 2026	B26.amount
+bars.1.value	bars	$303 million	B26.amount
+bars.1.bar	bars	(a bar 303 long on the scale of 303, grey)	B26.amount
+bars.2.label	bars	The Senate Appropriations Committee's bill offered	SR.amount
+bars.2.doc	bars	S. Rept. 119-44, July 17, 2025	SR.amount
+bars.2.value	bars	$211 million	SR.amount
+bars.2.bar	bars	(a bar 211 long on the scale of 303, grey)	SR.amount
+bars.3.label	bars	Congress enacted	L.amount
+bars.3.doc	bars	Public Law 119-74, Jan. 23, 2026; Senate roll call 11, Jan. 15, 2026	L.amount
+bars.3.value	bars	$235 million	L.amount
+bars.3.bar	bars	(a bar 235 long on the scale of 303, accent)	L.amount
+roll.head	roll	The committee's 24 senators on H.R. 6938, Senate roll call 11, Jan. 15, 2026	ROLL.meta; ROLL.members
+roll.mark1	mark	(a mark: Yea)	record/roll_24.tsv row 1
+roll.mark2	mark	(a mark: Yea)	record/roll_24.tsv row 2
+roll.mark3	mark	(a mark: Yea)	record/roll_24.tsv row 3
+roll.mark4	mark	(a mark: Yea)	record/roll_24.tsv row 4
+roll.mark5	mark	(a mark: Yea, with the key mark)	record/roll_24.tsv row 5
+roll.mark6	mark	(a mark: Not Voting, with the key mark)	record/roll_24.tsv row 6
+roll.mark7	mark	(a mark: Nay)	record/roll_24.tsv row 7
+roll.mark8	mark	(a mark: Yea, with the key mark)	record/roll_24.tsv row 8
+roll.mark9	mark	(a mark: Yea)	record/roll_24.tsv row 9
+roll.mark10	mark	(a mark: Yea)	record/roll_24.tsv row 10
+roll.mark11	mark	(a mark: Yea)	record/roll_24.tsv row 11
+roll.mark12	mark	(a mark: Yea)	record/roll_24.tsv row 12
+roll.mark13	mark	(a mark: Yea)	record/roll_24.tsv row 13
+roll.mark14	mark	(a mark: Nay)	record/roll_24.tsv row 14
+roll.mark15	mark	(a mark: Yea, with the key mark)	record/roll_24.tsv row 15
+roll.mark16	mark	(a mark: Yea)	record/roll_24.tsv row 16
+roll.mark17	mark	(a mark: Yea, with the key mark)	record/roll_24.tsv row 17
+roll.mark18	mark	(a mark: Yea)	record/roll_24.tsv row 18
+roll.mark19	mark	(a mark: Yea)	record/roll_24.tsv row 19
+roll.mark20	mark	(a mark: Yea)	record/roll_24.tsv row 20
+roll.mark21	mark	(a mark: Nay)	record/roll_24.tsv row 21
+roll.mark22	mark	(a mark: Yea)	record/roll_24.tsv row 22
+roll.mark23	mark	(a mark: Yea)	record/roll_24.tsv row 23
+roll.mark24	mark	(a mark: Yea)	record/roll_24.tsv row 24
+roll.yea	roll	Yea 20	ROLL.yea
+roll.nay	roll	Nay 3: Lummis, Warren, Kim	ROLL.nay
+roll.nv	roll	Not voting 1: Hagerty	ROLL.nv
+roll.sub	roll	On the subcommittee that writes this line: Kennedy, Hagerty, Britt, Reed, Van Hollen	SEAT.sub
+big.rule	big	(the accent rule beside the number)	ROLL.yea
+big.num	big	20 of 24	ROLL.yea; ROLL.members
+big.label	big	senators on the Banking Committee voted yea on H.R. 6938, a package of three appropriations Acts that became Public Law 119-74 (Senate roll call 11, Jan. 15, 2026: passed 82 to 15)	ROLL.meta; L.hr; L.title; L.short
+note	note	The law's paragraph funds the whole Bureau of Industry and Security. It was $44 million more than the year before and $68 million less than the budget asked.	F.whole; F.raise; F.gap
+crop1.picture	crop	crop1.png	C.crop1
+crop1.highlight1	highlight	The Committee’s recommendation provides $211,000,000 for the Bureau of Industry and Security	C.crop1
+crop1.caption	crop	S. Rept. 119-44, page 14	SR.no; C.crop1
+foot.small1	foot	Sources: Senate Banking Committee webcast, Dec. 17, 2026, the words checked against the sound; Senate roll call 11 of Jan. 15, 2026; S. Rept. 119-44; Public Law 119-74; the President's budget for fiscal 2026; the Senate Appropriations Committee's membership pages.	sources.tsv

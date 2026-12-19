@@ -1,0 +1,25 @@
+n	vote_drawn	shape	fill	border	key_mark	left_px	top_px
+1	Yea	circle-filled	rgb(201,100,66)	rgb(201,100,66)	no	100.00	2072.28
+2	Yea	circle-filled	rgb(201,100,66)	rgb(201,100,66)	no	217.62	2072.28
+3	Yea	circle-filled	rgb(201,100,66)	rgb(201,100,66)	no	335.23	2072.28
+4	Yea	circle-filled	rgb(201,100,66)	rgb(201,100,66)	no	452.82	2072.28
+5	Yea	circle-filled	rgb(201,100,66)	rgb(201,100,66)	yes	570.42	2072.28
+6	Not Voting	circle-open	rgba(0,0,0,0)	rgb(185,179,166)	yes	688.05	2072.28
+7	Nay	square-filled	rgb(185,179,166)	rgb(185,179,166)	no	805.67	2072.28
+8	Yea	circle-filled	rgb(201,100,66)	rgb(201,100,66)	yes	923.25	2072.28
+9	Yea	circle-filled	rgb(201,100,66)	rgb(201,100,66)	no	1040.85	2072.28
+10	Yea	circle-filled	rgb(201,100,66)	rgb(201,100,66)	no	1158.47	2072.28
+11	Yea	circle-filled	rgb(201,100,66)	rgb(201,100,66)	no	1276.10	2072.28
+12	Yea	circle-filled	rgb(201,100,66)	rgb(201,100,66)	no	1393.70	2072.28
+13	Yea	circle-filled	rgb(201,100,66)	rgb(201,100,66)	no	1511.30	2072.28
+14	Nay	square-filled	rgb(185,179,166)	rgb(185,179,166)	no	1628.90	2072.28
+15	Yea	circle-filled	rgb(201,100,66)	rgb(201,100,66)	yes	1746.53	2072.28
+16	Yea	circle-filled	rgb(201,100,66)	rgb(201,100,66)	no	1864.15	2072.28
+17	Yea	circle-filled	rgb(201,100,66)	rgb(201,100,66)	yes	1981.75	2072.28
+18	Yea	circle-filled	rgb(201,100,66)	rgb(201,100,66)	no	2099.32	2072.28
+19	Yea	circle-filled	rgb(201,100,66)	rgb(201,100,66)	no	2216.95	2072.28
+20	Yea	circle-filled	rgb(201,100,66)	rgb(201,100,66)	no	2334.58	2072.28
+21	Nay	square-filled	rgb(185,179,166)	rgb(185,179,166)	no	2452.20	2072.28
+22	Yea	circle-filled	rgb(201,100,66)	rgb(201,100,66)	no	2569.78	2072.28
+23	Yea	circle-filled	rgb(201,100,66)	rgb(201,100,66)	no	2687.38	2072.28
+24	Yea	circle-filled	rgb(201,100,66)	rgb(201,100,66)	no	2805.00	2072.28

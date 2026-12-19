@@ -1,0 +1,82 @@
+{
+ "kicker": "Senate Banking · The Lutnick hearing · Dec. 17, 2026",
+ "headline": [
+  [
+   "Lutnick to the senators: \"{L1.title}\"",
+   "ink"
+  ],
+  [
+   "{yea} of the {members} senators on the committee voted for that law.",
+   "accent"
+  ]
+ ],
+ "rows": [
+  {
+   "who": "Secretary Howard Lutnick",
+   "when": "to Sen. Cramer, at the hearing",
+   "quote_id": "L1",
+   "heavy": true
+  }
+ ],
+ "bars": {
+  "head": "The Bureau of Industry and Security, fiscal {fy}: three figures on one scale",
+  "items": [
+   {
+    "key": "B26.amount",
+    "figure": "req26",
+    "label": "The President's budget asked",
+    "doc": "Budget Appendix, fiscal {fy}"
+   },
+   {
+    "key": "SR.amount",
+    "figure": "sr",
+    "label": "The Senate Appropriations Committee's bill offered",
+    "doc": "S. Rept. {srno}, {sr_day}"
+   },
+   {
+    "key": "L.amount",
+    "figure": "law26",
+    "label": "Congress enacted",
+    "doc": "Public Law {lno}, {law_day}; Senate roll call {roll}, {roll_day}",
+    "accent": true
+   }
+  ]
+ },
+ "roll": {
+  "head": "The committee's {members} senators on H.R. {hr}, Senate roll call {roll}, {roll_day}",
+  "lines": [
+   "Yea {yea}",
+   "Nay {nay}: {nay_names}",
+   "Not voting {nv}: {nv_names}",
+   "On the subcommittee that writes this line: {sub_names}"
+  ]
+ },
+ "number": "{yea} of {members}",
+ "number_label": "senators on the Banking Committee voted yea on H.R. {hr}, a package of {acts_word} appropriations Acts that became Public Law {lno} (Senate roll call {roll}, {roll_day}: passed {roll_yeas} to {roll_nays})",
+ "note": "The law's paragraph funds the whole Bureau of Industry and Security. It was ${raise} million more than the year before and ${gap} million less than the budget asked.",
+ "crops": [
+  {
+   "image": "crop1.png",
+   "caption": "S. Rept. {srno}, page 14"
+  }
+ ],
+ "foot_small": [
+  "Sources: Senate Banking Committee webcast, Dec. 17, 2026, the words checked against the sound; Senate roll call {roll} of {roll_day}; S. Rept. {srno}; Public Law {lno}; the President's budget for fiscal {fy}; the Senate Appropriations Committee's membership pages."
+ ],
+ "order": [
+  "row1",
+  "bars",
+  "roll",
+  "num",
+  "note",
+  "crops"
+ ],
+ "head_px": 50,
+ "num_px": 92,
+ "row_px": 31,
+ "row_pad": 6,
+ "label_px": 30,
+ "fonts_dir": "build/fonts",
+ "count_px": 30,
+ "note_px": 30
+}
