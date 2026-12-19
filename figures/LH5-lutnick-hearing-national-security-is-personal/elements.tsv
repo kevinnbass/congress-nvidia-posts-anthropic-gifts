@@ -1,0 +1,22 @@
+element_id	part	text	rests_on
+kicker	kicker	Senate Banking · The Lutnick hearing · Dec. 17, 2026	H.date
+title.ink	title	Sen. Kim posted that Lutnick and Trump "don't care about our national security".	quote K1; X.second
+title.accent	title	Lutnick under oath: "National security is personal to me."	quote L1; H.sworn; S.personal
+big.rule	big	(the accent rule beside the number)	the Secretary's statement
+big.num	big	658	S.658; P.658
+big.label	big	of Lutnick's friends and colleagues at Cantor Fitzgerald murdered by terrorists on September 11, 2001, by the Secretary's testimony. The written testimony: "There were 658 funerals over the next 45 days."	P.658; P.funerals
+row1.who	row	Secretary Howard Lutnick	quotes.tsv L1
+row1.when	row	opening statement, under oath	H.sworn; T.opening
+row1.text	row	"National security is personal to me. ... terrorists murdered 658 of my friends and colleagues at my old firm, Cantor Fitzgerald. My brother, Gary, was killed. He was 36."	quotes.tsv L1
+row1.highlight1	highlight	terrorists murdered 658 of my friends and colleagues at my old firm, Cantor Fitzgerald.	quotes.tsv L1: the words the number rests on
+row2.who	row	Sen. Andy Kim (D-N.J.)	quotes.tsv K1; M.kim
+row2.when	row	on X, that night	X.posted
+row2.text	row	"... No wonder they don't care about our national security."	quotes.tsv K1
+row2.highlight1	highlight	No wonder they don't care about our national security.	quotes.tsv K1: the words the title quotes
+crop1.picture	crop	crop1.png	C.crop1
+crop1.highlight1	highlight	National security is personal to me.	C.crop1
+crop1.highlight2	highlight	terrorists murdered 658 of my friends and colleagues at my old firm Cantor Fitzgerald.	C.crop1
+crop2.picture	crop	crop2.png	C.crop2
+crop2.highlight1	highlight	So, I will not sit quietly while I am called soft on national security. Not now. Not ever.	C.crop2
+crop.caption	crop	Secretary Lutnick's written testimony to the committee, page 1	sources.tsv S3
+foot.small1	foot	Sources: Senate Banking Committee webcast, Dec. 17, 2026, the words checked against the sound; Secretary Lutnick's written testimony of Dec. 17, 2026; Sen. Kim's post on X of Dec. 17, 2026.	sources.tsv

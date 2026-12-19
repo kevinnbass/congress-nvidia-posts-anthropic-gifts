@@ -1,0 +1,38 @@
+{
+ "kicker": "Senate Banking · The Lutnick hearing · Dec. 17, 2026",
+ "headline": [
+  ["Sen. Kim posted that Lutnick and Trump \"don't care about our national security\". ", "ink"],
+  ["Lutnick under oath: \"National security is personal to me.\"", "accent"]
+ ],
+ "rows": [
+  {
+   "who": "Secretary Howard Lutnick",
+   "when": "opening statement, under oath",
+   "quote_id": "L1",
+   "heavy": true,
+   "text": "\"National security is personal to me. ... [[terrorists murdered 658 of my friends and colleagues at my old firm, Cantor Fitzgerald.]] My brother, Gary, was killed. He was 36.\""
+  },
+  {
+   "who": "Sen. Andy Kim (D-N.J.)",
+   "when": "on X, that night",
+   "quote_id": "K1",
+   "text": "\"... [[No wonder they don't care about our national security.]]\""
+  }
+ ],
+ "number": "658",
+ "number_label": "of Lutnick's friends and colleagues at Cantor Fitzgerald murdered by terrorists on September 11, 2001, by the Secretary's testimony. The written testimony: \"There were 658 funerals over the next 45 days.\"",
+ "crops": {
+  "images": ["crop1.png", "crop2.png"],
+  "caption": "Secretary Lutnick's written testimony to the committee, page 1"
+ },
+ "foot_small": [
+  "Sources: Senate Banking Committee webcast, Dec. 17, 2026, the words checked against the sound; Secretary Lutnick's written testimony of Dec. 17, 2026; Sen. Kim's post on X of Dec. 17, 2026."
+ ],
+ "order": ["rows", "num", "crops"],
+ "head_px": 54,
+ "num_px": 150,
+ "row_px": 36,
+ "row_pad": 14,
+ "label_px": 31,
+ "fonts_dir": "build/fonts"
+}

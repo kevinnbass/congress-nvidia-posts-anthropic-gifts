@@ -1,0 +1,7 @@
+n	where	sentence	rests_on
+1	CARD	On the evening of the hearing's day Senator Kim posted on X that the Secretary and the President do not care about national security.	quote K1; X.second; X.posted
+2	CARD	Under oath, in the opening statement, the Secretary said: "National security is personal to me."	quote L1; H.sworn; T.opening; S.personal
+3	CARD	The Secretary testified that terrorists murdered 658 friends and colleagues at Cantor Fitzgerald, and that the Secretary's brother Gary was killed, aged 36.	S.658; S.brother
+4	CARD	The written testimony, page 1, says there were 658 funerals over the next 45 days.	P.funerals
+5	CARD	The written testimony, page 1, says the Secretary will not sit quietly while called soft on national security.	P.quietly; C.crop2
+6	TEXT	The post's first sentence charges corrupt dealings; the card does not address it.	X.first

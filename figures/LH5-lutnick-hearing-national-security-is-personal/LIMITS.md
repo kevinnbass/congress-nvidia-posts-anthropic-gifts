@@ -1,0 +1,18 @@
+# Limits
+
+This card sets one sentence of a senator's post on X beside the opening of the Secretary of Commerce's sworn testimony at the Senate Banking Committee's hearing of Dec. 17, 2026, and beside the Secretary's written testimony of the same day.
+
+## What cuts against the card
+
+1. The order. The Secretary's statement came first: it opens the testimony at the hearing, in the turn after the oath (`record.tsv` rows H.sworn and T.opening). The senator's post was written that night, at 10:13 PM Eastern (`record.tsv` row X.posted). The statement is not a reply to the post, and the written sentence in crop 2 was not about the post; the card's title sets the two in the other order.
+2. The post's first sentence is not on the card. Senator Kim's post (`record/x_post_2133762518409470302.tsv`; `record.tsv` row X.first) opens: "Lutnick and Trump are making millions of dollars off their corrupt dealings." The card prints only the second sentence and does not address the first.
+3. Two kinds of statement. The card sets a statement about the Secretary's own history beside a charge about conduct in office. The opening of the testimony is no evidence about export controls or about how the Department of Commerce has enforced them.
+4. The written and the spoken words differ in small words. The rows print the words as read against the sound; the crops show the writing. Two examples (`record.tsv` rows P.floors, S.floors, P.ran, S.ran): the written testimony has "My old firm was located on the 101st-105th floors of One World Trade Center, above where the first plane hit." where the reading of the sound has "My old firm was located on the 101st to the 105th floors of the World Trade Center, above where the first planes hit."; the written testimony has "when Tower 2 collapsed, I ran for my life." where the reading of the sound ends "And I ran." The reading of the sound leaves the spoken form of two passages unsettled (`record.tsv` row S.unsettled): the date at the start of the second sentence and the words before "alive today". The row prints neither: it leaves the date out and marks the cut with three dots, and it stops before the other passage.
+5. Crop 2's sentence is the written testimony. "So, I will not sit quietly while I am called soft on national security. Not now. Not ever." (`record.tsv` row P.quietly) is not in the reading of the sound, whose row LH5-L1 ends at "And I ran." (row S.quietly: no). Whether it was said aloud in those words is not tested here. The committee's live captions of the same turn, uncorrected and not read against the sound, carry other words (row C.quietly): "I WILL NOT SIT QUIETLY WHILE I AM CALLED SOFT ON NATIONAL SECURITY. I WON'T DO IT NOW, AND I WILL NOT DO IT EVER."
+6. The figure 658 is the Secretary's statement. The reading of the sound (row S.658) and both sentences of the written testimony (rows P.658 and P.funerals) give it; no outside source for it is held here. The label quotes the written "There were 658 funerals over the next 45 days."; the committee's live captions of the spoken turn carry "THERE WERE SIX HUNDRED 58 FUNERALS OVER THE NEXT 40 DAYS" (row C.funerals), uncorrected and not read against the sound, so the number of days as spoken is not settled here.
+7. A model read the sound. The words of the Secretary's row were read against clips of the committee's webcast by Gemini Flash, four readings of the line (`record/sound_reading_of_record_1.tsv`, row LH5-L1; every reading in `record/sound_readings_public.tsv`). No person has listened.
+8. Nothing here says why a senator said something.
+
+## The text posted with the card
+
+`claims.tsv` rows marked TEXT list what the post's text states beyond the card, each with the row of `record.tsv` it rests on.
