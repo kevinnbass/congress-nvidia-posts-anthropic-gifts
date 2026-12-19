@@ -1,0 +1,60 @@
+{
+ "kicker": "The Lutnick hearing · Dec. 17, 2026, and the day after",
+ "headline": [
+  [
+   "Thursday, Sen. Van Hollen to Lutnick: \"complete negligence with respect to our national security\". ",
+   "ink"
+  ],
+  [
+   "Friday, Sen. Van Hollen: \"The biggest AI threat we face isn’t China\".",
+   "accent"
+  ]
+ ],
+ "rows": [
+  {
+   "who": "Sen. Chris Van Hollen (D-Md.)",
+   "when": "to Secretary Lutnick, at the hearing, Dec. 17, 2026",
+   "quote_id": "V",
+   "text": "\"So this tells the story of [[complete negligence with respect to our national security.]]\" ... \"A great, stable relationship with China, where China gets high-end advanced US chips\""
+  },
+  {
+   "who": "Sen. Chris Van Hollen",
+   "when": "on X, Dec. 18, 2026",
+   "quote_id": "P",
+   "text": "\"[[The biggest AI threat we face isn’t China]], it is the Trump admin’s policy of unrestricted frontier AI development.\" ... \"We need a pause on frontier AI to put safeguards in place.\""
+  }
+ ],
+ "strip": [
+  {
+   "date": "Dec. 17, 2026",
+   "event": "at the hearing, to the Secretary of Commerce",
+   "key": "H.date"
+  },
+  {
+   "date": "Dec. 18, 2026",
+   "event": "on X",
+   "key": "X.created"
+  }
+ ],
+ "number": "1 day",
+ "number_label": "between the senator's two statements, by their dates (Dec. 17, 2026 at the hearing; Dec. 18, 2026 on X)",
+ "foot_small": [
+  "Sources: Senate Banking Committee webcast, Dec. 17, 2026, the words checked against the sound; the senator's post on X of Dec. 18, 2026."
+ ],
+ "order": [
+  "rows",
+  "strip",
+  "num"
+ ],
+ "head_px": 60,
+ "num_px": 165,
+ "row_px": 40,
+ "row_pad": 14,
+ "label_px": 33,
+ "who_px": 28,
+ "fonts_dir": "build/fonts",
+ "sdate_px": 38,
+ "sevent_px": 32,
+ "foot_px": 30,
+ "strip_center": 66
+}

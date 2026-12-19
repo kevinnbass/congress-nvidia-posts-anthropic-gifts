@@ -1,0 +1,20 @@
+element_id	part	text	rests_on
+kicker	kicker	The Lutnick hearing · Dec. 17, 2026, and the day after	H.date; N.days
+title.ink	title	Thursday, Sen. Van Hollen to Lutnick: "complete negligence with respect to our national security".	quotes.tsv V6; S.V6; N.weekdays
+title.accent	title	Friday, Sen. Van Hollen: "The biggest AI threat we face isn’t China".	quotes.tsv P1; X.s1; N.weekdays
+row1.who	row	Sen. Chris Van Hollen (D-Md.)	M.van_hollen
+row1.when	row	to Secretary Lutnick, at the hearing, Dec. 17, 2026	H.date; T.lines
+row1.text	row	"So this tells the story of complete negligence with respect to our national security." ... "A great, stable relationship with China, where China gets high-end advanced US chips"	quotes.tsv V6, V7; S.V6; S.V7; T.lines
+row1.highlight1	highlight	complete negligence with respect to our national security.	quotes.tsv V6, V7; S.V6; S.V7; T.lines: the words the title quotes
+row2.who	row	Sen. Chris Van Hollen	X.post
+row2.when	row	on X, Dec. 18, 2026	X.created
+row2.text	row	"The biggest AI threat we face isn’t China, it is the Trump admin’s policy of unrestricted frontier AI development." ... "We need a pause on frontier AI to put safeguards in place."	quotes.tsv P1, P3; X.s1; X.s3
+row2.highlight1	highlight	The biggest AI threat we face isn’t China	quotes.tsv P1, P3; X.s1; X.s3: the words the title quotes
+strip1.date	strip	Dec. 17, 2026	H.date
+strip1.event	strip	at the hearing, to the Secretary of Commerce	H.date
+strip2.date	strip	Dec. 18, 2026	X.created
+strip2.event	strip	on X	X.created
+big.rule	big	(the accent rule beside the number)	N.days
+big.num	big	1 day	N.days; H.date; X.created
+big.label	big	between the senator's two statements, by their dates (Dec. 17, 2026 at the hearing; Dec. 18, 2026 on X)	N.days; H.date; X.created
+foot.small1	foot	Sources: Senate Banking Committee webcast, Dec. 17, 2026, the words checked against the sound; the senator's post on X of Dec. 18, 2026.	sources.tsv

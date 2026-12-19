@@ -1,0 +1,24 @@
+n	where	texts	sentence	rests_on
+C1	CARD	card	At the hearing of Dec. 17, 2026, a Thursday, Senator Van Hollen said to the Secretary of Commerce: "So this tells the story of complete negligence with respect to our national security."	S.V6; T.lines; H.date; N.weekdays
+C2	CARD	card	At the same hearing the senator said: "A great, stable relationship with China, where China gets high-end advanced US chips"; it comes after the first line.	S.V7; T.lines
+C3	CARD	card	On X on Dec. 18, 2026, a Friday, the senator posted: "The biggest AI threat we face isn’t China, it is the Trump admin’s policy of unrestricted frontier AI development." and "We need a pause on frontier AI to put safeguards in place."	X.post; X.created; X.s1; X.s3; N.weekdays
+C4	CARD	card	The two statements are 1 day apart by their dates.	N.days; H.date; X.created
+C5	CARD	card	The senator's party and state: D-Md.	M.van_hollen
+T1	TEXT	claim; medium; long	The hearing was on a Thursday and the post on a Friday.	N.weekdays; H.date; X.created
+T2	TEXT	claim; medium; long	The senator to the Secretary at the hearing: "complete negligence with respect to our national security"	S.V6
+T3	TEXT	claim; medium; long	The senator's post: "The biggest AI threat we face isn’t China" (the texts set the apostrophe straight; the post as saved has a typographic one)	X.s1
+T4	TEXT	claim; medium; long	The two statements are 1 day apart by their dates (the texts: one day apart; one day later; the day before).	N.days
+T5	TEXT	medium	The senator's post also says what the senator wants: "a pause on frontier AI"	X.s3
+T6	TEXT	long	The senator's round at the hearing is 7 minutes long by the captions' clock (423 seconds, turns 187 to 205).	T.round; N.round_seconds; N.round_minutes
+T7	TEXT	long	The senator had the floor on the Thursday, Dec. 17, 2026.	T.round; H.date; N.weekdays
+T8	TEXT	medium; long	The senator's round speaks of chips reaching China: a Megaspeed subsidiary's chips, the companies not added to the Entity List, the diffusion rule, and the line on China getting high-end advanced US chips (a summary of the round, not a count).	S.V9; T.not_added; S.LV2; S.LV3; S.V7; T.round
+T9	TEXT	long	The senator at the hearing: "The reality is that trade records show that a Megaspeed subsidiary got over $800 million in chips between October 2025, after it was put in the internal no-sell list, and February of this year."	S.V9
+T10	TEXT	long	The senator said Commerce had still not added most of the companies an interagency committee had approved for the Entity List (the committee's captions, turn 189, uncorrected, not read against the sound) and showed a chart of the companies added to it by year (turn 195).	T.not_added; T.chart
+T11	TEXT	long	Of the diffusion rule the senator asked whether "you and your department announced that you would not enforce that rule as of May 2025" and told the Secretary "and you decided to torpedo that rule."	S.LV3; S.LV2
+T12	TEXT	long	Before the first line the senator told the Secretary "you've completely dropped the ball on it"; the line is said of the Department's listing of companies (LIMITS.md, item 3).	S.V5b; T.chart; S.V6
+T13	TEXT	long	The Secretary said the trade team had done an incredible job of creating a stable relationship with China (the committee's captions, turn 196, uncorrected, not read against the sound; the turn ends cut off), and the senator's line LH12-V7 follows in turn 197.	T.trade_team; T.lines; S.V7
+T14	TEXT	long	The senator at the hearing: "A great, stable relationship with China, where China gets high-end advanced US chips"	S.V7
+T15	TEXT	long	The senator's post: "The biggest AI threat we face isn’t China, it is the Trump admin’s policy of unrestricted frontier AI development."	X.s1
+T16	TEXT	long	The senator's post: "We need a pause on frontier AI to put safeguards in place."	X.s3
+T17	TEXT	long	People who name Anthropic as their employer gave 84,000 dollars to the senator's committees (reports received through Dec. 9, 2026).	M.money
+T18	TEXT	long	This entry holds both statements and the committee's captions of the whole hearing.	X.post; sources.tsv S1

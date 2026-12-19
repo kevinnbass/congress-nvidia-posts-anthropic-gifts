@@ -1,0 +1,60 @@
+{
+ "kicker": "The Lutnick hearing · {HEARING}, and the day after",
+ "headline": [
+  [
+   "{WD1}, Sen. Van Hollen to Lutnick: \"{TITLE_1}\". ",
+   "ink"
+  ],
+  [
+   "{WD2}, Sen. Van Hollen: \"{TITLE_2}\".",
+   "accent"
+  ]
+ ],
+ "rows": [
+  {
+   "who": "Sen. Chris Van Hollen ({PARTY})",
+   "when": "to Secretary Lutnick, at the hearing, {HEARING}",
+   "quote_id": "V",
+   "text": "{SENATOR_ROW}"
+  },
+  {
+   "who": "Sen. Chris Van Hollen",
+   "when": "on X, {POSTED}",
+   "quote_id": "P",
+   "text": "{POST_ROW}"
+  }
+ ],
+ "strip": [
+  {
+   "date": "{HEARING}",
+   "event": "at the hearing, to the Secretary of Commerce",
+   "key": "H.date"
+  },
+  {
+   "date": "{POSTED}",
+   "event": "on X",
+   "key": "X.created"
+  }
+ ],
+ "number": "{DAYS} {UNIT}",
+ "number_label": "between the senator's two statements, by their dates ({HEARING} at the hearing; {POSTED} on X)",
+ "foot_small": [
+  "Sources: Senate Banking Committee webcast, {HEARING}, the words checked against the sound; the senator's post on X of {POSTED}."
+ ],
+ "order": [
+  "rows",
+  "strip",
+  "num"
+ ],
+ "head_px": 60,
+ "num_px": 165,
+ "row_px": 40,
+ "row_pad": 14,
+ "label_px": 33,
+ "who_px": 28,
+ "fonts_dir": "build/fonts",
+ "sdate_px": 38,
+ "sevent_px": 32,
+ "foot_px": 30,
+ "strip_center": 66
+}

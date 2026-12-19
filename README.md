@@ -253,6 +253,7 @@ Each folder under `figures/` holds one figure as built, the table of every strin
 | Sen. Cortez Masto told Lutnick that Commerce approved H200 licenses "for all four companies on the Pentagon's Chinese military list." Lutnick under oath: "The Pentagon approved them as well." | [figures/LH8-lutnick-hearing-the-pentagon-approved/](figures/LH8-lutnick-hearing-the-pentagon-approved/) |
 | The chairman closed the hearing on Lutnick by announcing a bill "to codify and enforce the affiliates rule". Lutnick's department wrote that rule. | [figures/LH10-lutnick-hearing-the-affiliates-rule/](figures/LH10-lutnick-hearing-the-affiliates-rule/) |
 | 12 members of Congress back bills that would put AI models through a government check. $610,957 from Anthropic's side to these 12 since Jan. 1, 2025. | [figures/SG1-bills-to-test-ai-models-and-gifts-from-anthropics-side/](figures/SG1-bills-to-test-ai-models-and-gifts-from-anthropics-side/) |
+| Thursday, Sen. Van Hollen to Lutnick: "complete negligence with respect to our national security". Friday, Sen. Van Hollen: "The biggest AI threat we face isn’t China". | [figures/LH12-lutnick-hearing-one-day-apart/](figures/LH12-lutnick-hearing-one-day-apart/) |
 
 ## Notes on posts
 
