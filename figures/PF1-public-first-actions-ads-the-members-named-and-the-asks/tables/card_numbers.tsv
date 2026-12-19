@@ -1,0 +1,77 @@
+key	value	source
+ads_naming_a_member	21	tables/ads.tsv, rows
+ads_words_read	18	tables/ads.tsv, state_of_the_words
+ads_read_praise_by_rule	18	tables/ads.tsv, class_by_the_rule_on_the_closing_words
+ads_read_no_rule_matched	0	tables/ads.tsv
+ads_read_praise_by_reader	18	tables/ads.tsv, class_by_a_reader_who_saw_only_the_words
+ads_read_any_criticism_by_reader	0	tables/ads.tsv, that_reader_any_criticism_of_the_member
+ads_not_read_video_page_only	2	tables/ads.tsv
+ads_not_read_station_label_only	1	tables/ads.tsv
+members_named	20	tables/members_named.tsv, rows
+members_named_party_R	18	tables/members_named.tsv, party
+members_named_party_D	2	tables/members_named.tsv, party
+members_with_gifts	13	tables/members_named.tsv
+gifts_sum_usd	577250.00	tables/members_named.tsv
+gift_lines	116	tables/members_named.tsv
+subject_ads: export controls on advanced chips	8	tables/subjects.tsv
+subject_tv_invoiced_usd: export controls on advanced chips	606164.00	tables/subjects.tsv
+subject_ads: children	3	tables/subjects.tsv
+subject_tv_invoiced_usd: children	1064252.00	tables/subjects.tsv
+subject_ads: Washington overriding the states' AI rules	2	tables/subjects.tsv
+subject_tv_invoiced_usd: Washington overriding the states' AI rules	923175.00	tables/subjects.tsv
+subject_ads: AI used for chemical or biological weapons	2	tables/subjects.tsv
+subject_tv_invoiced_usd: AI used for chemical or biological weapons	11300.00	tables/subjects.tsv
+subject_ads: deepfakes	1	tables/subjects.tsv
+subject_tv_invoiced_usd: deepfakes	1555017.00	tables/subjects.tsv
+subject_ads: regulating AI in the economy (workers)	1	tables/subjects.tsv
+subject_tv_invoiced_usd: regulating AI in the economy (workers)	581560.00	tables/subjects.tsv
+subject_ads: AI companies reporting to the government when something goes wrong	1	tables/subjects.tsv
+subject_tv_invoiced_usd: AI companies reporting to the government when something goes wrong	240640.00	tables/subjects.tsv
+subject_ads: AI scams and fakes	1	tables/subjects.tsv
+subject_tv_invoiced_usd: AI scams and fakes	0.00	tables/subjects.tsv
+subject_ads: jobs	1	tables/subjects.tsv
+subject_tv_invoiced_usd: jobs	0.00	tables/subjects.tsv
+low_usd: TV, the stations' public files	4119483.00	tables/dollars_by_medium.tsv
+high_usd: TV, the stations' public files	7114853.00	tables/dollars_by_medium.tsv
+low_usd: a TV ad reported to the FEC (one notice)	104964.75	tables/dollars_by_medium.tsv
+high_usd: a TV ad reported to the FEC (one notice)	104964.75	tables/dollars_by_medium.tsv
+low_usd: Google, the sponsor's own account	487000.00	tables/dollars_by_medium.tsv
+high_usd: Google, the sponsor's own account	593000.00	tables/dollars_by_medium.tsv
+low_usd: Meta, the sponsor's ads that name a member	17000.00	tables/dollars_by_medium.tsv
+high_usd: Meta, the sponsor's ads that name a member	23000.00	tables/dollars_by_medium.tsv
+low_usd: ALL FOUR	4728447.75	tables/dollars_by_medium.tsv
+high_usd: ALL FOUR	7835817.75	tables/dollars_by_medium.tsv
+low_usd: not in the sum: Meta, the sponsor's ads that name no member	32200.00	tables/dollars_by_medium.tsv
+high_usd: not in the sum: Meta, the sponsor's ads that name no member	41692.00	tables/dollars_by_medium.tsv
+low_usd: not in the sum: its videos under two other sponsors' Google accounts	13600.00	tables/dollars_by_medium.tsv
+high_usd: not in the sum: its videos under two other sponsors' Google accounts	19200.00	tables/dollars_by_medium.tsv
+tv_invoiced_usd	4068383.00	tables/tv_by_label.tsv, row TOTAL with Missouri
+tv_on_an_affidavit_usd	51100.00	tables/tv_by_label.tsv
+tv_ordered_no_invoice_usd	2995370.00	tables/tv_by_label.tsv
+stations_index_read_day	2026-12-19	tables/dollars_by_medium.tsv, as_of of the TV row
+gifts_reports_on_file_by	2026-12-09	the note PN3 of this repository (reports on file by this day); the same day in tables/dollars_by_medium.tsv, as_of of the FEC row
+ask_ads: asks viewers to tell the member to stand strong	1	tables/ads.tsv, what_it_asks
+ask_ads: thanks the member	3	tables/ads.tsv, what_it_asks
+ask_ads: asks viewers to tell the member to keep going	14	tables/ads.tsv, what_it_asks
+ask_ads: tell the member to keep going or to stand strong	15	tables/ads.tsv, what_it_asks
+tv_invoiced_usd: Josh Hawley	581560.00	tables/members_named.tsv
+tv_invoiced_usd: Tom Cotton	552535.00	tables/members_named.tsv
+anthropic_page_feb12_2026_sum_usd	20000000.00	tables/quotes.tsv id K08a, the_words
+missouri_station_invoices	14	tables/missouri_documents.tsv, counted_as invoice
+missouri_station_invoices_gross_usd	581560.00	tables/missouri_documents.tsv, counted_as invoice, gross_usd
+arkansas_buys	10	tables/tv_buys.tsv, group AR-Cotton
+arkansas_buys_with_an_invoice	10	tables/tv_buys.tsv, group AR-Cotton, invoices
+arkansas_station_invoices	11	tables/tv_buys.tsv, group AR-Cotton, invoices
+arkansas_invoiced_usd	552535.00	tables/tv_buys.tsv, group AR-Cotton, invoiced_gross
+all_members	533	tables/all_members_and_the_same_gifts.tsv, rows
+all_members_with_gifts	217	tables/all_members_and_the_same_gifts.tsv, gifts_usd above 0
+all_members_party_R	271	tables/all_members_and_the_same_gifts.tsv, party
+all_members_party_R_with_gifts	88	tables/all_members_and_the_same_gifts.tsv, party, gifts_usd above 0
+members_named_party_R_with_gifts	11	tables/members_named.tsv, party
+all_members_party_D	259	tables/all_members_and_the_same_gifts.tsv, party
+all_members_party_D_with_gifts	127	tables/all_members_and_the_same_gifts.tsv, party, gifts_usd above 0
+members_named_party_D_with_gifts	2	tables/members_named.tsv, party
+ad_length_whole_seconds: Tom Cotton	30	tables/closing_frames.tsv
+closing_frame_at_second: Tom Cotton	29	tables/closing_frames.tsv
+ad_length_whole_seconds: Josh Hawley	30	tables/closing_frames.tsv
+closing_frame_at_second: Josh Hawley	29	tables/closing_frames.tsv

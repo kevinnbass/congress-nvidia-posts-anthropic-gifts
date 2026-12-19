@@ -1,0 +1,293 @@
+card	id	kind	text	source
+1	kicker	text	PUBLIC FIRST ACTION’S ADS THAT NAME A MEMBER OF CONGRESS	wording
+1	kicker_n	text	1 / 4	wording
+1	headline	text	Every ad whose words are on record praises the member it names	wording
+1	subhead	text	Public First Action’s ads, read from their sound. Counted by what the words do with the member named.	wording
+1	number	text	18 of 18	tables/card_numbers.tsv key=ads_read_praise_by_rule column value; tables/card_numbers.tsv key=ads_words_read column value
+1	number_label	text	ads whose words are on record praise the member named. 15 tell viewers to call the member and say keep going or stand strong; 3 thank the member.	tables/card_numbers.tsv key=ask_ads: tell the member to keep going or to stand strong column value; tables/card_numbers.tsv key=ask_ads: thanks the member column value
+1	count1	text	18	tables/card_numbers.tsv key=ads_read_praise_by_rule column value
+1	count1_label	text	read: praise the member	wording
+1	count2	text	0	tables/card_numbers.tsv key=ads_read_any_criticism_by_reader column value
+1	count2_label	text	read: criticize the member	wording
+1	count3	text	2	tables/card_numbers.tsv key=ads_not_read_video_page_only column value
+1	count3_label	text	videos not read (no file of them is saved)	wording
+1	count4	text	1	tables/card_numbers.tsv key=ads_not_read_station_label_only column value
+1	count4_label	text	TV ad not read (known only by the stations’ label IN-Banks)	tables/members_named.tsv member=Jim Banks column tv_labels
+1	members_line_a	text	20 members named:	tables/card_numbers.tsv key=members_named column value
+1	members_line_r	text	18 Republicans,	tables/card_numbers.tsv key=members_named_party_R column value
+1	members_line_d	text	2 Democrats	tables/card_numbers.tsv key=members_named_party_D column value
+1	subjects_title	text	What the 18 ads are about	tables/card_numbers.tsv key=ads_words_read column value
+1	subjects_head_ads	text	ads	wording
+1	subjects_head_tv	text	TV invoiced	wording
+1	subject1	text	chip export controls	tables/subjects.tsv subject_by_keyword=export controls on advanced chips column subject_by_keyword
+1	subject1_ads	text	8	tables/subjects.tsv subject_by_keyword=export controls on advanced chips column ads_read_that_hold_it
+1	subject1_tv	text	$606,164	tables/subjects.tsv subject_by_keyword=export controls on advanced chips column tv_invoiced_usd
+1	subject2	text	children	tables/subjects.tsv subject_by_keyword=children column subject_by_keyword
+1	subject2_ads	text	3	tables/subjects.tsv subject_by_keyword=children column ads_read_that_hold_it
+1	subject2_tv	text	$1,064,252	tables/subjects.tsv subject_by_keyword=children column tv_invoiced_usd
+1	subject3	text	state AI rules	tables/subjects.tsv subject_by_keyword=Washington overriding the states' AI rules column subject_by_keyword
+1	subject3_ads	text	2	tables/subjects.tsv subject_by_keyword=Washington overriding the states' AI rules column ads_read_that_hold_it
+1	subject3_tv	text	$923,175	tables/subjects.tsv subject_by_keyword=Washington overriding the states' AI rules column tv_invoiced_usd
+1	subject4	text	weapons misuse	tables/subjects.tsv subject_by_keyword=AI used for chemical or biological weapons column subject_by_keyword
+1	subject4_ads	text	2	tables/subjects.tsv subject_by_keyword=AI used for chemical or biological weapons column ads_read_that_hold_it
+1	subject4_tv	text	$11,300	tables/subjects.tsv subject_by_keyword=AI used for chemical or biological weapons column tv_invoiced_usd
+1	subject5	text	deepfakes	tables/subjects.tsv subject_by_keyword=deepfakes column subject_by_keyword
+1	subject5_ads	text	1	tables/subjects.tsv subject_by_keyword=deepfakes column ads_read_that_hold_it
+1	subject5_tv	text	$1,555,017	tables/subjects.tsv subject_by_keyword=deepfakes column tv_invoiced_usd
+1	subject6	text	AI in the economy	tables/subjects.tsv subject_by_keyword=regulating AI in the economy (workers) column subject_by_keyword
+1	subject6_ads	text	1	tables/subjects.tsv subject_by_keyword=regulating AI in the economy (workers) column ads_read_that_hold_it
+1	subject6_tv	text	$581,560	tables/subjects.tsv subject_by_keyword=regulating AI in the economy (workers) column tv_invoiced_usd
+1	subject7	text	incident reporting	tables/subjects.tsv subject_by_keyword=AI companies reporting to the government when something goes wrong column subject_by_keyword
+1	subject7_ads	text	1	tables/subjects.tsv subject_by_keyword=AI companies reporting to the government when something goes wrong column ads_read_that_hold_it
+1	subject7_tv	text	$240,640	tables/subjects.tsv subject_by_keyword=AI companies reporting to the government when something goes wrong column tv_invoiced_usd
+1	subject8	text	AI scams	tables/subjects.tsv subject_by_keyword=AI scams and fakes column subject_by_keyword
+1	subject8_ads	text	1	tables/subjects.tsv subject_by_keyword=AI scams and fakes column ads_read_that_hold_it
+1	subject8_tv	text	none on file	tables/subjects.tsv subject_by_keyword=AI scams and fakes column tv_invoiced_usd
+1	subject9	text	jobs	tables/subjects.tsv subject_by_keyword=jobs column subject_by_keyword
+1	subject9_ads	text	1	tables/subjects.tsv subject_by_keyword=jobs column ads_read_that_hold_it
+1	subject9_tv	text	none on file	tables/subjects.tsv subject_by_keyword=jobs column tv_invoiced_usd
+1	dollars_title	text	Dollars on record, low and high	wording
+1	medium1	text	TV, the stations’ public files	tables/dollars_by_medium.tsv medium=TV, the stations' public files column medium
+1	medium1_usd	text	$4,119,483 to $7,114,853	tables/dollars_by_medium.tsv medium=TV, the stations' public files column low_usd; tables/dollars_by_medium.tsv medium=TV, the stations' public files column high_usd
+1	medium2	text	a TV ad reported to the FEC (one notice)	tables/dollars_by_medium.tsv medium=a TV ad reported to the FEC (one notice) column medium
+1	medium2_usd	text	$104,965	tables/dollars_by_medium.tsv medium=a TV ad reported to the FEC (one notice) column low_usd; tables/dollars_by_medium.tsv medium=a TV ad reported to the FEC (one notice) column high_usd
+1	medium3	text	Google, the sponsor’s own account	tables/dollars_by_medium.tsv medium=Google, the sponsor's own account column medium
+1	medium3_usd	text	$487,000 to $593,000	tables/dollars_by_medium.tsv medium=Google, the sponsor's own account column low_usd; tables/dollars_by_medium.tsv medium=Google, the sponsor's own account column high_usd
+1	medium4	text	Meta, the sponsor’s ads that name a member	tables/dollars_by_medium.tsv medium=Meta, the sponsor's ads that name a member column medium
+1	medium4_usd	text	$17,000 to $23,000	tables/dollars_by_medium.tsv medium=Meta, the sponsor's ads that name a member column low_usd; tables/dollars_by_medium.tsv medium=Meta, the sponsor's ads that name a member column high_usd
+1	medium5	text	ALL FOUR	tables/dollars_by_medium.tsv medium=ALL FOUR column medium
+1	medium5_usd	text	$4,728,448 to $7,835,818	tables/dollars_by_medium.tsv medium=ALL FOUR column low_usd; tables/dollars_by_medium.tsv medium=ALL FOUR column high_usd
+1	notes	text	An ad with two subjects stands in both rows with its TV dollars: the rows do not add. TV: invoiced, plus one station affidavit; the high figure adds orders with no invoice. Google and Meta: the ends of their ranges.	wording
+1	foot_principle	text	A record shows what an ad says and what a station billed. It does not show whose dollars paid for it.	wording
+1	foot_sources	text	Sources: the stations’ public political files (index read Dec. 19, 2026); Google’s political-ads list and Meta’s ad library (read Nov. 27, 2026); one notice at the FEC; the ads’ words read from the saved videos by a transcription service, two readings each.	tables/card_numbers.tsv key=stations_index_read_day column value; tables/dollars_by_medium.tsv medium=Google, the sponsor's own account column as_of; tables/dollars_by_medium.tsv medium=Meta, the sponsor's ads that name a member column as_of
+2	kicker	text	PUBLIC FIRST ACTION’S ADS THAT NAME A MEMBER OF CONGRESS	wording
+2	kicker_n	text	2 / 4	wording
+2	headline	text	The 20 members the ads name, by TV dollars invoiced	tables/card_numbers.tsv key=members_named column value
+2	subhead	text	What each ad asks and its subject. Members 1 to 10 of 20.	tables/card_numbers.tsv key=members_named column value
+2	number	text	13 of 20	tables/card_numbers.tsv key=members_with_gifts column value; tables/card_numbers.tsv key=members_named column value
+2	number_label	text	also received gifts from people who name Anthropic as their employer: $577,250 in all. Across Congress: 217 of 533 members. Republicans: 11 of the 18 named, 88 of all 271.	tables/card_numbers.tsv key=gifts_sum_usd column value; tables/card_numbers.tsv key=all_members column value; tables/card_numbers.tsv key=all_members_with_gifts column value; tables/card_numbers.tsv key=all_members_party_R column value; tables/card_numbers.tsv key=all_members_party_R_with_gifts column value; tables/card_numbers.tsv key=members_named_party_R column value; tables/card_numbers.tsv key=members_named_party_R_with_gifts column value
+2	head_member	text	member	wording
+2	head_ad	text	the ad	wording
+2	head_subject	text	subject	wording
+2	head_tv1	text	TV	wording
+2	head_tv2	text	invoiced	wording
+2	head_ord1	text	ordered,	wording
+2	head_ord2	text	no invoice	wording
+2	head_gift	text	gifts	wording
+2	ashley_moody_rank	text	1	tables/members_named.tsv member=Ashley Moody column rank_by_tv_invoiced
+2	ashley_moody_name	text	Ashley Moody	tables/members_named.tsv member=Ashley Moody column member
+2	ashley_moody_party_seat	text	(R, FL-S3)	tables/members_named.tsv member=Ashley Moody column party; tables/members_named.tsv member=Ashley Moody column seat
+2	ashley_moody_ad	text	call: keep going	tables/members_named.tsv member=Ashley Moody column what_the_ad_asks
+2	ashley_moody_subject	text	deepfakes	tables/members_named.tsv member=Ashley Moody column subjects_by_keyword
+2	ashley_moody_tv	text	$1,555,017	tables/members_named.tsv member=Ashley Moody column tv_invoiced_usd
+2	ashley_moody_ordered	text	$755,760	tables/members_named.tsv member=Ashley Moody column tv_ordered_no_invoice_usd
+2	ashley_moody_gifts	text	$125,000	tables/members_named.tsv member=Ashley Moody column gifts_from_people_who_name_anthropic_as_employer_usd
+2	ashley_moody_givers	text	10 names	tables/members_named.tsv member=Ashley Moody column givers_by_name
+2	byron_donalds_rank	text	2	tables/members_named.tsv member=Byron Donalds column rank_by_tv_invoiced
+2	byron_donalds_name	text	Byron Donalds	tables/members_named.tsv member=Byron Donalds column member
+2	byron_donalds_party_seat	text	(R, FL-19)	tables/members_named.tsv member=Byron Donalds column party; tables/members_named.tsv member=Byron Donalds column seat
+2	byron_donalds_ad	text	call: keep going	tables/members_named.tsv member=Byron Donalds column what_the_ad_asks
+2	byron_donalds_subject	text	state AI rules; children	tables/members_named.tsv member=Byron Donalds column subjects_by_keyword
+2	byron_donalds_tv	text	$923,175	tables/members_named.tsv member=Byron Donalds column tv_invoiced_usd
+2	byron_donalds_ordered	text	$1,008,135	tables/members_named.tsv member=Byron Donalds column tv_ordered_no_invoice_usd
+2	byron_donalds_gifts	text	none	tables/members_named.tsv member=Byron Donalds column gifts_from_people_who_name_anthropic_as_employer_usd
+2	josh_hawley_rank	text	3	tables/members_named.tsv member=Josh Hawley column rank_by_tv_invoiced
+2	josh_hawley_name	text	Josh Hawley	tables/members_named.tsv member=Josh Hawley column member
+2	josh_hawley_party_seat	text	(R, MO-S1)	tables/members_named.tsv member=Josh Hawley column party; tables/members_named.tsv member=Josh Hawley column seat
+2	josh_hawley_ad	text	thanks	tables/members_named.tsv member=Josh Hawley column what_the_ad_asks
+2	josh_hawley_subject	text	AI in the economy	tables/members_named.tsv member=Josh Hawley column subjects_by_keyword
+2	josh_hawley_tv	text	$581,560	tables/members_named.tsv member=Josh Hawley column tv_invoiced_usd
+2	josh_hawley_ordered	text	$381,805	tables/members_named.tsv member=Josh Hawley column tv_ordered_no_invoice_usd
+2	josh_hawley_gifts	text	$7,000	tables/members_named.tsv member=Josh Hawley column gifts_from_people_who_name_anthropic_as_employer_usd
+2	josh_hawley_givers	text	1 name	tables/members_named.tsv member=Josh Hawley column givers_by_name
+2	tom_cotton_rank	text	4	tables/members_named.tsv member=Tom Cotton column rank_by_tv_invoiced
+2	tom_cotton_name	text	Tom Cotton	tables/members_named.tsv member=Tom Cotton column member
+2	tom_cotton_party_seat	text	(R, AR-S2)	tables/members_named.tsv member=Tom Cotton column party; tables/members_named.tsv member=Tom Cotton column seat
+2	tom_cotton_ad	text	call: keep going	tables/members_named.tsv member=Tom Cotton column what_the_ad_asks
+2	tom_cotton_subject	text	chip export controls	tables/members_named.tsv member=Tom Cotton column subjects_by_keyword
+2	tom_cotton_tv	text	$552,535	tables/members_named.tsv member=Tom Cotton column tv_invoiced_usd
+2	tom_cotton_ordered	text	none	tables/members_named.tsv member=Tom Cotton column tv_ordered_no_invoice_usd
+2	tom_cotton_gifts	text	$106,000	tables/members_named.tsv member=Tom Cotton column gifts_from_people_who_name_anthropic_as_employer_usd
+2	tom_cotton_givers	text	16 names	tables/members_named.tsv member=Tom Cotton column givers_by_name
+2	nathaniel_moran_rank	text	5	tables/members_named.tsv member=Nathaniel Moran column rank_by_tv_invoiced
+2	nathaniel_moran_name	text	Nathaniel Moran	tables/members_named.tsv member=Nathaniel Moran column member
+2	nathaniel_moran_party_seat	text	(R, TX-01)	tables/members_named.tsv member=Nathaniel Moran column party; tables/members_named.tsv member=Nathaniel Moran column seat
+2	nathaniel_moran_ad	text	thanks	tables/members_named.tsv member=Nathaniel Moran column what_the_ad_asks
+2	nathaniel_moran_subject	text	incident reporting	tables/members_named.tsv member=Nathaniel Moran column subjects_by_keyword
+2	nathaniel_moran_tv	text	$240,640	tables/members_named.tsv member=Nathaniel Moran column tv_invoiced_usd
+2	nathaniel_moran_ordered	text	$30,895	tables/members_named.tsv member=Nathaniel Moran column tv_ordered_no_invoice_usd
+2	nathaniel_moran_gifts	text	$60,500	tables/members_named.tsv member=Nathaniel Moran column gifts_from_people_who_name_anthropic_as_employer_usd
+2	nathaniel_moran_givers	text	11 names	tables/members_named.tsv member=Nathaniel Moran column givers_by_name
+2	christopher_h_smith_rank	text	6	tables/members_named.tsv member=Christopher H. Smith column rank_by_tv_invoiced
+2	christopher_h_smith_name	text	Christopher H. Smith	tables/members_named.tsv member=Christopher H. Smith column member
+2	christopher_h_smith_party_seat	text	(R, NJ-04)	tables/members_named.tsv member=Christopher H. Smith column party; tables/members_named.tsv member=Christopher H. Smith column seat
+2	christopher_h_smith_ad	text	call: keep going	tables/members_named.tsv member=Christopher H. Smith column what_the_ad_asks
+2	christopher_h_smith_subject	text	children	tables/members_named.tsv member=Christopher H. Smith column subjects_by_keyword
+2	christopher_h_smith_tv	text	$85,627	tables/members_named.tsv member=Christopher H. Smith column tv_invoiced_usd
+2	christopher_h_smith_ordered	text	$6,000	tables/members_named.tsv member=Christopher H. Smith column tv_ordered_no_invoice_usd
+2	christopher_h_smith_gifts	text	none	tables/members_named.tsv member=Christopher H. Smith column gifts_from_people_who_name_anthropic_as_employer_usd
+2	mike_kennedy_rank	text	7	tables/members_named.tsv member=Mike Kennedy column rank_by_tv_invoiced
+2	mike_kennedy_name	text	Mike Kennedy	tables/members_named.tsv member=Mike Kennedy column member
+2	mike_kennedy_party_seat	text	(R, UT-03)	tables/members_named.tsv member=Mike Kennedy column party; tables/members_named.tsv member=Mike Kennedy column seat
+2	mike_kennedy_ad	text	call: keep going	tables/members_named.tsv member=Mike Kennedy column what_the_ad_asks
+2	mike_kennedy_subject	text	children	tables/members_named.tsv member=Mike Kennedy column subjects_by_keyword
+2	mike_kennedy_tv	text	$55,450	tables/members_named.tsv member=Mike Kennedy column tv_invoiced_usd
+2	mike_kennedy_ordered	text	$48,420	tables/members_named.tsv member=Mike Kennedy column tv_ordered_no_invoice_usd
+2	mike_kennedy_gifts	text	$2,500	tables/members_named.tsv member=Mike Kennedy column gifts_from_people_who_name_anthropic_as_employer_usd
+2	mike_kennedy_givers	text	1 name	tables/members_named.tsv member=Mike Kennedy column givers_by_name
+2	mike_rogers_rank	text	8	tables/members_named.tsv member=Mike Rogers column rank_by_tv_invoiced
+2	mike_rogers_name	text	Mike Rogers	tables/members_named.tsv member=Mike Rogers column member
+2	mike_rogers_party_seat	text	(R, AL-03)	tables/members_named.tsv member=Mike Rogers column party; tables/members_named.tsv member=Mike Rogers column seat
+2	mike_rogers_ad	text	call: keep going	tables/members_named.tsv member=Mike Rogers column what_the_ad_asks
+2	mike_rogers_subject	text	chip export controls	tables/members_named.tsv member=Mike Rogers column subjects_by_keyword
+2	mike_rogers_tv	text	$42,554	tables/members_named.tsv member=Mike Rogers column tv_invoiced_usd
+2	mike_rogers_ordered	text	$5,700	tables/members_named.tsv member=Mike Rogers column tv_ordered_no_invoice_usd
+2	mike_rogers_gifts	text	$45,000	tables/members_named.tsv member=Mike Rogers column gifts_from_people_who_name_anthropic_as_employer_usd
+2	mike_rogers_givers	text	9 names	tables/members_named.tsv member=Mike Rogers column givers_by_name
+2	jim_banks_rank	text	9	tables/members_named.tsv member=Jim Banks column rank_by_tv_invoiced
+2	jim_banks_name	text	Jim Banks	tables/members_named.tsv member=Jim Banks column member
+2	jim_banks_party_seat	text	(R, IN-S1)	tables/members_named.tsv member=Jim Banks column party; tables/members_named.tsv member=Jim Banks column seat
+2	jim_banks_ad	text	not read	tables/members_named.tsv member=Jim Banks column what_the_ad_asks
+2	jim_banks_subject	text	words not read	tables/members_named.tsv member=Jim Banks column subjects_by_keyword
+2	jim_banks_tv	text	$9,450	tables/members_named.tsv member=Jim Banks column tv_invoiced_usd
+2	jim_banks_ordered	text	$242,035	tables/members_named.tsv member=Jim Banks column tv_ordered_no_invoice_usd
+2	jim_banks_gifts	text	$67,000	tables/members_named.tsv member=Jim Banks column gifts_from_people_who_name_anthropic_as_employer_usd
+2	jim_banks_givers	text	9 names	tables/members_named.tsv member=Jim Banks column givers_by_name
+2	jim_banks_note	text	named on the stations’ label only; the ad is on no file	wording
+2	andrew_r_garbarino_rank	text	10	tables/members_named.tsv member=Andrew R. Garbarino column rank_by_tv_invoiced
+2	andrew_r_garbarino_name	text	Andrew R. Garbarino	tables/members_named.tsv member=Andrew R. Garbarino column member
+2	andrew_r_garbarino_party_seat	text	(R, NY-02)	tables/members_named.tsv member=Andrew R. Garbarino column party; tables/members_named.tsv member=Andrew R. Garbarino column seat
+2	andrew_r_garbarino_ad	text	call: keep going	tables/members_named.tsv member=Andrew R. Garbarino column what_the_ad_asks
+2	andrew_r_garbarino_subject	text	weapons misuse	tables/members_named.tsv member=Andrew R. Garbarino column subjects_by_keyword
+2	andrew_r_garbarino_tv	text	$9,000	tables/members_named.tsv member=Andrew R. Garbarino column tv_invoiced_usd
+2	andrew_r_garbarino_ordered	text	$6,000	tables/members_named.tsv member=Andrew R. Garbarino column tv_ordered_no_invoice_usd
+2	andrew_r_garbarino_gifts	text	$47,000	tables/members_named.tsv member=Andrew R. Garbarino column gifts_from_people_who_name_anthropic_as_employer_usd
+2	andrew_r_garbarino_givers	text	6 names	tables/members_named.tsv member=Andrew R. Garbarino column givers_by_name
+2	foot_principle	text	A person’s gift is that person’s own money. No record ties a gift to an ad.	wording
+2	foot_sources	text	TV: station invoices on file by Dec. 19, 2026, gross as billed. Gifts: FEC reports on file by Dec. 9, 2026, from this repository’s members table.	tables/card_numbers.tsv key=stations_index_read_day column value; tables/card_numbers.tsv key=gifts_reports_on_file_by column value
+3	kicker	text	PUBLIC FIRST ACTION’S ADS THAT NAME A MEMBER OF CONGRESS	wording
+3	kicker_n	text	3 / 4	wording
+3	headline	text	The 20 members the ads name, by TV dollars invoiced	tables/card_numbers.tsv key=members_named column value
+3	subhead	text	What each ad asks and its subject. Members 11 to 20 of 20.	tables/card_numbers.tsv key=members_named column value
+3	number	text	13 of 20	tables/card_numbers.tsv key=members_with_gifts column value; tables/card_numbers.tsv key=members_named column value
+3	number_label	text	also received gifts from people who name Anthropic as their employer: $577,250 in all. Across Congress: 217 of 533 members. Republicans: 11 of the 18 named, 88 of all 271.	tables/card_numbers.tsv key=gifts_sum_usd column value; tables/card_numbers.tsv key=all_members column value; tables/card_numbers.tsv key=all_members_with_gifts column value; tables/card_numbers.tsv key=all_members_party_R column value; tables/card_numbers.tsv key=all_members_party_R_with_gifts column value; tables/card_numbers.tsv key=members_named_party_R column value; tables/card_numbers.tsv key=members_named_party_R_with_gifts column value
+3	head_member	text	member	wording
+3	head_ad	text	the ad	wording
+3	head_subject	text	subject	wording
+3	head_tv1	text	TV	wording
+3	head_tv2	text	invoiced	wording
+3	head_ord1	text	ordered,	wording
+3	head_ord2	text	no invoice	wording
+3	head_gift	text	gifts	wording
+3	brian_j_mast_rank	text	11	tables/members_named.tsv member=Brian J. Mast column rank_by_tv_invoiced
+3	brian_j_mast_name	text	Brian J. Mast	tables/members_named.tsv member=Brian J. Mast column member
+3	brian_j_mast_party_seat	text	(R, FL-21)	tables/members_named.tsv member=Brian J. Mast column party; tables/members_named.tsv member=Brian J. Mast column seat
+3	brian_j_mast_ad	text	call: keep going	tables/members_named.tsv member=Brian J. Mast column what_the_ad_asks
+3	brian_j_mast_subject	text	chip export controls	tables/members_named.tsv member=Brian J. Mast column subjects_by_keyword
+3	brian_j_mast_tv	text	$4,575	tables/members_named.tsv member=Brian J. Mast column tv_invoiced_usd
+3	brian_j_mast_ordered	text	$2,750	tables/members_named.tsv member=Brian J. Mast column tv_ordered_no_invoice_usd
+3	brian_j_mast_gifts	text	$57,000	tables/members_named.tsv member=Brian J. Mast column gifts_from_people_who_name_anthropic_as_employer_usd
+3	brian_j_mast_givers	text	7 names	tables/members_named.tsv member=Brian J. Mast column givers_by_name
+3	sheri_biggs_rank	text	12	tables/members_named.tsv member=Sheri Biggs column rank_by_tv_invoiced
+3	sheri_biggs_name	text	Sheri Biggs	tables/members_named.tsv member=Sheri Biggs column member
+3	sheri_biggs_party_seat	text	(R, SC-03)	tables/members_named.tsv member=Sheri Biggs column party; tables/members_named.tsv member=Sheri Biggs column seat
+3	sheri_biggs_ad	text	call: keep going	tables/members_named.tsv member=Sheri Biggs column what_the_ad_asks
+3	sheri_biggs_subject	text	chip export controls	tables/members_named.tsv member=Sheri Biggs column subjects_by_keyword
+3	sheri_biggs_tv	text	$3,750	tables/members_named.tsv member=Sheri Biggs column tv_invoiced_usd
+3	sheri_biggs_ordered	text	$4,375	tables/members_named.tsv member=Sheri Biggs column tv_ordered_no_invoice_usd
+3	sheri_biggs_gifts	text	none	tables/members_named.tsv member=Sheri Biggs column gifts_from_people_who_name_anthropic_as_employer_usd
+3	abraham_j_hamadeh_rank	text	13	tables/members_named.tsv member=Abraham J. Hamadeh column rank_by_tv_invoiced
+3	abraham_j_hamadeh_name	text	Abraham J. Hamadeh	tables/members_named.tsv member=Abraham J. Hamadeh column member
+3	abraham_j_hamadeh_party_seat	text	(R, AZ-08)	tables/members_named.tsv member=Abraham J. Hamadeh column party; tables/members_named.tsv member=Abraham J. Hamadeh column seat
+3	abraham_j_hamadeh_ad	text	call: keep going	tables/members_named.tsv member=Abraham J. Hamadeh column what_the_ad_asks
+3	abraham_j_hamadeh_subject	text	weapons misuse	tables/members_named.tsv member=Abraham J. Hamadeh column subjects_by_keyword
+3	abraham_j_hamadeh_tv	text	$2,300	tables/members_named.tsv member=Abraham J. Hamadeh column tv_invoiced_usd
+3	abraham_j_hamadeh_ordered	text	$4,600	tables/members_named.tsv member=Abraham J. Hamadeh column tv_ordered_no_invoice_usd
+3	abraham_j_hamadeh_gifts	text	none	tables/members_named.tsv member=Abraham J. Hamadeh column gifts_from_people_who_name_anthropic_as_employer_usd
+3	abraham_j_hamadeh_note	text	TV, not in the invoiced column: $51,100 on a station’s affidavit of performance	tables/members_named.tsv member=Abraham J. Hamadeh column tv_on_an_affidavit_usd
+3	warren_davidson_rank	text	14	tables/members_named.tsv member=Warren Davidson column rank_by_tv_invoiced
+3	warren_davidson_name	text	Warren Davidson	tables/members_named.tsv member=Warren Davidson column member
+3	warren_davidson_party_seat	text	(R, OH-08)	tables/members_named.tsv member=Warren Davidson column party; tables/members_named.tsv member=Warren Davidson column seat
+3	warren_davidson_ad	text	call: keep going	tables/members_named.tsv member=Warren Davidson column what_the_ad_asks
+3	warren_davidson_subject	text	chip export controls	tables/members_named.tsv member=Warren Davidson column subjects_by_keyword
+3	warren_davidson_tv	text	$1,500	tables/members_named.tsv member=Warren Davidson column tv_invoiced_usd
+3	warren_davidson_ordered	text	$2,560	tables/members_named.tsv member=Warren Davidson column tv_ordered_no_invoice_usd
+3	warren_davidson_gifts	text	none	tables/members_named.tsv member=Warren Davidson column gifts_from_people_who_name_anthropic_as_employer_usd
+3	john_r_moolenaar_rank	text	15	tables/members_named.tsv member=John R. Moolenaar column rank_by_tv_invoiced
+3	john_r_moolenaar_name	text	John R. Moolenaar	tables/members_named.tsv member=John R. Moolenaar column member
+3	john_r_moolenaar_party_seat	text	(R, MI-02)	tables/members_named.tsv member=John R. Moolenaar column party; tables/members_named.tsv member=John R. Moolenaar column seat
+3	john_r_moolenaar_ad	text	call: keep going	tables/members_named.tsv member=John R. Moolenaar column what_the_ad_asks
+3	john_r_moolenaar_subject	text	chip export controls	tables/members_named.tsv member=John R. Moolenaar column subjects_by_keyword
+3	john_r_moolenaar_tv	text	$1,250	tables/members_named.tsv member=John R. Moolenaar column tv_invoiced_usd
+3	john_r_moolenaar_ordered	text	$3,660	tables/members_named.tsv member=John R. Moolenaar column tv_ordered_no_invoice_usd
+3	john_r_moolenaar_gifts	text	$31,750	tables/members_named.tsv member=John R. Moolenaar column gifts_from_people_who_name_anthropic_as_employer_usd
+3	john_r_moolenaar_givers	text	6 names	tables/members_named.tsv member=John R. Moolenaar column givers_by_name
+3	james_r_baird_rank	text	16	tables/members_named.tsv member=James R. Baird column rank_by_tv_invoiced
+3	james_r_baird_name	text	James R. Baird	tables/members_named.tsv member=James R. Baird column member
+3	james_r_baird_party_seat	text	(R, IN-04)	tables/members_named.tsv member=James R. Baird column party; tables/members_named.tsv member=James R. Baird column seat
+3	james_r_baird_ad	text	call: keep going	tables/members_named.tsv member=James R. Baird column what_the_ad_asks
+3	james_r_baird_subject	text	chip export controls	tables/members_named.tsv member=James R. Baird column subjects_by_keyword
+3	james_r_baird_tv	text	none	tables/members_named.tsv member=James R. Baird column tv_invoiced_usd
+3	james_r_baird_ordered	text	$108,575	tables/members_named.tsv member=James R. Baird column tv_ordered_no_invoice_usd
+3	james_r_baird_gifts	text	none	tables/members_named.tsv member=James R. Baird column gifts_from_people_who_name_anthropic_as_employer_usd
+3	jefferson_shreve_rank	text	16	tables/members_named.tsv member=Jefferson Shreve column rank_by_tv_invoiced
+3	jefferson_shreve_name	text	Jefferson Shreve	tables/members_named.tsv member=Jefferson Shreve column member
+3	jefferson_shreve_party_seat	text	(R, IN-06)	tables/members_named.tsv member=Jefferson Shreve column party; tables/members_named.tsv member=Jefferson Shreve column seat
+3	jefferson_shreve_ad	text	call: keep going	tables/members_named.tsv member=Jefferson Shreve column what_the_ad_asks
+3	jefferson_shreve_subject	text	chip export controls	tables/members_named.tsv member=Jefferson Shreve column subjects_by_keyword
+3	jefferson_shreve_tv	text	none	tables/members_named.tsv member=Jefferson Shreve column tv_invoiced_usd
+3	jefferson_shreve_ordered	text	none	tables/members_named.tsv member=Jefferson Shreve column tv_ordered_no_invoice_usd
+3	jefferson_shreve_gifts	text	$3,500	tables/members_named.tsv member=Jefferson Shreve column gifts_from_people_who_name_anthropic_as_employer_usd
+3	jefferson_shreve_givers	text	1 name	tables/members_named.tsv member=Jefferson Shreve column givers_by_name
+3	nikki_budzinski_rank	text	16	tables/members_named.tsv member=Nikki Budzinski column rank_by_tv_invoiced
+3	nikki_budzinski_name	text	Nikki Budzinski	tables/members_named.tsv member=Nikki Budzinski column member
+3	nikki_budzinski_party_seat	text	(D, IL-13)	tables/members_named.tsv member=Nikki Budzinski column party; tables/members_named.tsv member=Nikki Budzinski column seat
+3	nikki_budzinski_ad	text	thanks	tables/members_named.tsv member=Nikki Budzinski column what_the_ad_asks
+3	nikki_budzinski_subject	text	jobs	tables/members_named.tsv member=Nikki Budzinski column subjects_by_keyword
+3	nikki_budzinski_tv	text	none	tables/members_named.tsv member=Nikki Budzinski column tv_invoiced_usd
+3	nikki_budzinski_ordered	text	none	tables/members_named.tsv member=Nikki Budzinski column tv_ordered_no_invoice_usd
+3	nikki_budzinski_gifts	text	$1,000	tables/members_named.tsv member=Nikki Budzinski column gifts_from_people_who_name_anthropic_as_employer_usd
+3	nikki_budzinski_givers	text	1 name	tables/members_named.tsv member=Nikki Budzinski column givers_by_name
+3	nikki_budzinski_note	text	TV, not in the invoiced column: an ad reported to the FEC, $104,965	tables/members_named.tsv member=Nikki Budzinski column tv_ad_reported_to_the_fec_usd
+3	josh_gottheimer_rank	text	16	tables/members_named.tsv member=Josh Gottheimer column rank_by_tv_invoiced
+3	josh_gottheimer_name	text	Josh Gottheimer	tables/members_named.tsv member=Josh Gottheimer column member
+3	josh_gottheimer_party_seat	text	(D, NJ-05)	tables/members_named.tsv member=Josh Gottheimer column party; tables/members_named.tsv member=Josh Gottheimer column seat
+3	josh_gottheimer_ad	text	call: stand strong	tables/members_named.tsv member=Josh Gottheimer column what_the_ad_asks
+3	josh_gottheimer_subject	text	state AI rules; AI scams	tables/members_named.tsv member=Josh Gottheimer column subjects_by_keyword
+3	josh_gottheimer_tv	text	none	tables/members_named.tsv member=Josh Gottheimer column tv_invoiced_usd
+3	josh_gottheimer_ordered	text	none	tables/members_named.tsv member=Josh Gottheimer column tv_ordered_no_invoice_usd
+3	josh_gottheimer_gifts	text	$24,000	tables/members_named.tsv member=Josh Gottheimer column gifts_from_people_who_name_anthropic_as_employer_usd
+3	josh_gottheimer_givers	text	2 names	tables/members_named.tsv member=Josh Gottheimer column givers_by_name
+3	marsha_blackburn_rank	text	16	tables/members_named.tsv member=Marsha Blackburn column rank_by_tv_invoiced
+3	marsha_blackburn_name	text	Marsha Blackburn	tables/members_named.tsv member=Marsha Blackburn column member
+3	marsha_blackburn_party_seat	text	(R, TN-S1)	tables/members_named.tsv member=Marsha Blackburn column party; tables/members_named.tsv member=Marsha Blackburn column seat
+3	marsha_blackburn_ad	text	not read	tables/members_named.tsv member=Marsha Blackburn column what_the_ad_asks
+3	marsha_blackburn_subject	text	words not read	tables/members_named.tsv member=Marsha Blackburn column subjects_by_keyword
+3	marsha_blackburn_tv	text	none	tables/members_named.tsv member=Marsha Blackburn column tv_invoiced_usd
+3	marsha_blackburn_ordered	text	none	tables/members_named.tsv member=Marsha Blackburn column tv_ordered_no_invoice_usd
+3	marsha_blackburn_gifts	text	none	tables/members_named.tsv member=Marsha Blackburn column gifts_from_people_who_name_anthropic_as_employer_usd
+3	foot_principle	text	A person’s gift is that person’s own money. No record ties a gift to an ad.	wording
+3	foot_sources	text	TV: station invoices on file by Dec. 19, 2026, gross as billed. Gifts: FEC reports on file by Dec. 9, 2026, from this repository’s members table.	tables/card_numbers.tsv key=stations_index_read_day column value; tables/card_numbers.tsv key=gifts_reports_on_file_by column value
+4	kicker	text	PUBLIC FIRST ACTION’S ADS THAT NAME A MEMBER OF CONGRESS	wording
+4	kicker_n	text	4 / 4	wording
+4	headline	text	Anthropic’s chief executive named two senators. Public First Action’s TV ads named the same two.	wording
+4	subhead	text	The passages as the saved pages and the stations’ documents print them, by date.	wording
+4	b1_label	text	Oct. 21, 2025 · anthropic.com, a statement from Anthropic CEO Dario Amodei	tables/quotes.tsv id K13 (date), id K13h (the signer and office as the page prints them)
+4	b1_crop1	image	crops/1_amodei_statement_oct21_2025.png	crops/CROPS.tsv file 1_amodei_statement_oct21_2025.png
+4	b2_label	text	Feb. 12, 2026 · anthropic.com, the page announcing $20 million for Public First Action: one of the group’s listed priorities	tables/quotes.tsv id K08 (date), id K08a (the sum)
+4	b2_crop1	image	crops/2_anthropic_page_feb12_2026_priority.png	crops/CROPS.tsv file 2_anthropic_page_feb12_2026_priority.png
+4	b3_label	text	July 13, 2026 · KSHB-TV, Kansas City: the station’s form on the spot that names Josh Hawley	tables/quotes.tsv KSHB form page 1 line 6 (date); tables/missouri_documents.tsv (outlet, market); tables/members_named.tsv (member)
+4	b3_crop1	image	crops/3_kshb_form_jul13_2026_content_of_the_spot.png	crops/CROPS.tsv file 3_kshb_form_jul13_2026_content_of_the_spot.png
+4	b4_label	text	July 2026 · KCTV, Kansas City: an invoice of the Missouri buy	tables/missouri_documents.tsv KCTV invoice fcc-doc-kctv-01-02.pdf (flight month, outlet, market); wording
+4	b4_crop1	image	crops/4_kctv_invoice_product_line.png	crops/CROPS.tsv file 4_kctv_invoice_product_line.png
+4	b4_crop2	image	crops/5_kctv_invoice_gross_total.png	crops/CROPS.tsv file 5_kctv_invoice_gross_total.png
+4	b4_second	text	In Missouri: 14 station invoices, $581,560 invoiced.	tables/card_numbers.tsv missouri_station_invoices, tv_invoiced_usd: Josh Hawley
+4	b5_label	text	July 2026 · KTHV, Little Rock: an invoice of the Arkansas buy	tables/tv_buys.tsv AR-Cotton KTHV (flight month, station, city); wording
+4	b5_crop1	image	crops/6_kthv_invoice_product_line.png	crops/CROPS.tsv file 6_kthv_invoice_product_line.png
+4	b5_crop2	image	crops/7_kthv_invoice_gross_total.png	crops/CROPS.tsv file 7_kthv_invoice_gross_total.png
+4	b5_second	text	In Arkansas: 11 station invoices, $552,535 invoiced.	tables/card_numbers.tsv arkansas_station_invoices, tv_invoiced_usd: Tom Cotton
+4	b6_label	text	The closing cards of the two ads, from the saved videos (second 29 of 30)	tables/closing_frames.tsv (frame_at_second, length_whole_seconds)
+4	b6_crop_cotton	image	crops/8_cotton_ad_closing_card_frame_second_29.png	crops/CROPS.tsv file 8_cotton_ad_closing_card_frame_second_29.png
+4	b6_crop_hawley	image	crops/9_hawley_ad_closing_card_frame_second_29.png	crops/CROPS.tsv file 9_hawley_ad_closing_card_frame_second_29.png
+4	foot_principle	text	A record shows dates and words, not a motive. No record shows whose dollars paid for an ad.	wording
+4	foot_sources	text	Sources: anthropic.com (two pages, saved); the public political files of KSHB-TV, KCTV and KTHV at the FCC (index read Dec. 19, 2026); Public First Action’s two videos as saved. The ads’ words are read from the saved videos, not from the stations’ papers.	tables/card_numbers.tsv key stations_index_read_day; wording

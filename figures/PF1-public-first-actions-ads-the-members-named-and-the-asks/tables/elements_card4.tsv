@@ -1,0 +1,24 @@
+id	kind	text	source
+kicker	text	PUBLIC FIRST ACTION’S ADS THAT NAME A MEMBER OF CONGRESS	wording
+kicker_n	text	4 / 4	wording
+headline	text	Anthropic’s chief executive named two senators. Public First Action’s TV ads named the same two.	wording
+subhead	text	The passages as the saved pages and the stations’ documents print them, by date.	wording
+b1_label	text	Oct. 21, 2025 · anthropic.com, a statement from Anthropic CEO Dario Amodei	tables/quotes.tsv id K13 (date), id K13h (the signer and office as the page prints them)
+b1_crop1	image	crops/1_amodei_statement_oct21_2025.png	crops/CROPS.tsv file 1_amodei_statement_oct21_2025.png
+b2_label	text	Feb. 12, 2026 · anthropic.com, the page announcing $20 million for Public First Action: one of the group’s listed priorities	tables/quotes.tsv id K08 (date), id K08a (the sum)
+b2_crop1	image	crops/2_anthropic_page_feb12_2026_priority.png	crops/CROPS.tsv file 2_anthropic_page_feb12_2026_priority.png
+b3_label	text	July 13, 2026 · KSHB-TV, Kansas City: the station’s form on the spot that names Josh Hawley	tables/quotes.tsv KSHB form page 1 line 6 (date); tables/missouri_documents.tsv (outlet, market); tables/members_named.tsv (member)
+b3_crop1	image	crops/3_kshb_form_jul13_2026_content_of_the_spot.png	crops/CROPS.tsv file 3_kshb_form_jul13_2026_content_of_the_spot.png
+b4_label	text	July 2026 · KCTV, Kansas City: an invoice of the Missouri buy	tables/missouri_documents.tsv KCTV invoice fcc-doc-kctv-01-02.pdf (flight month, outlet, market); wording
+b4_crop1	image	crops/4_kctv_invoice_product_line.png	crops/CROPS.tsv file 4_kctv_invoice_product_line.png
+b4_crop2	image	crops/5_kctv_invoice_gross_total.png	crops/CROPS.tsv file 5_kctv_invoice_gross_total.png
+b4_second	text	In Missouri: 14 station invoices, $581,560 invoiced.	tables/card_numbers.tsv missouri_station_invoices, tv_invoiced_usd: Josh Hawley
+b5_label	text	July 2026 · KTHV, Little Rock: an invoice of the Arkansas buy	tables/tv_buys.tsv AR-Cotton KTHV (flight month, station, city); wording
+b5_crop1	image	crops/6_kthv_invoice_product_line.png	crops/CROPS.tsv file 6_kthv_invoice_product_line.png
+b5_crop2	image	crops/7_kthv_invoice_gross_total.png	crops/CROPS.tsv file 7_kthv_invoice_gross_total.png
+b5_second	text	In Arkansas: 11 station invoices, $552,535 invoiced.	tables/card_numbers.tsv arkansas_station_invoices, tv_invoiced_usd: Tom Cotton
+b6_label	text	The closing cards of the two ads, from the saved videos (second 29 of 30)	tables/closing_frames.tsv (frame_at_second, length_whole_seconds)
+b6_crop_cotton	image	crops/8_cotton_ad_closing_card_frame_second_29.png	crops/CROPS.tsv file 8_cotton_ad_closing_card_frame_second_29.png
+b6_crop_hawley	image	crops/9_hawley_ad_closing_card_frame_second_29.png	crops/CROPS.tsv file 9_hawley_ad_closing_card_frame_second_29.png
+foot_principle	text	A record shows dates and words, not a motive. No record shows whose dollars paid for an ad.	wording
+foot_sources	text	Sources: anthropic.com (two pages, saved); the public political files of KSHB-TV, KCTV and KTHV at the FCC (index read Dec. 19, 2026); Public First Action’s two videos as saved. The ads’ words are read from the saved videos, not from the stations’ papers.	tables/card_numbers.tsv key stations_index_read_day; wording

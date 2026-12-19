@@ -1,0 +1,2 @@
+station	contract	invoice_no	gross_usd	label_as_printed	index_date	file	sha256	address	lines_read	index_page_saved	index_records_found_today
+KSL-TV	233335	233335-1	24850.00	UT-04	12/18/2026	fetch/ksl-910a110b.pdf	4b40164136fc8a306087ef23011731192f1c54863b006d6ddef3eb6f64026279	https://files.fcc.gov/download/910a110b-ec91-4894-80e7-c202d42454f6.pdf	order line 3; invoice line 4; gross total line 261; product line 9	fetch/cha-pfa-index-20261219T184653Z.html	258

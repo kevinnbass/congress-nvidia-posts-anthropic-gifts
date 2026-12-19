@@ -256,6 +256,7 @@ Each folder under `figures/` holds one figure as built, the table of every strin
 | Thursday, Sen. Van Hollen to Lutnick: "complete negligence with respect to our national security". Friday, Sen. Van Hollen: "The biggest AI threat we face isn’t China". | [figures/LH12-lutnick-hearing-one-day-apart/](figures/LH12-lutnick-hearing-one-day-apart/) |
 | Sen. Banks told Lutnick that Nvidia has "an army of lobbyists on Capitol Hill". Sen. Banks's committees first reported $67,000 from people who name Anthropic as their employer. From people who name Nvidia: $0. | [figures/LH9-lutnick-hearing-an-army-of-lobbyists/](figures/LH9-lutnick-hearing-an-army-of-lobbyists/) |
 | The sponsor of New York's AI safety law ran for Congress in 2026 and lost the primary. Outside committees spent $21,140,241 for and $8,155,898 against; people who name Anthropic as their employer gave $263,000, of which $108,500 was refunded. | [figures/SG2-the-sponsor-of-new-yorks-ai-safety-law-and-the-money/](figures/SG2-the-sponsor-of-new-yorks-ai-safety-law-and-the-money/) |
+| Public First Action's ads that name a member of Congress. All 18 ads whose words are on record praise the member named; the ads name 20 members, 13 of whom received gifts from people who name Anthropic as their employer (217 of all 533 members did). Four cards. | [figures/PF1-public-first-actions-ads-the-members-named-and-the-asks/](figures/PF1-public-first-actions-ads-the-members-named-and-the-asks/) |
 
 ## Notes on posts
 

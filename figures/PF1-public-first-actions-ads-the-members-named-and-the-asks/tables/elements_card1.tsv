@@ -1,0 +1,62 @@
+id	kind	text	source
+kicker	text	PUBLIC FIRST ACTION’S ADS THAT NAME A MEMBER OF CONGRESS	wording
+kicker_n	text	1 / 4	wording
+headline	text	Every ad whose words are on record praises the member it names	wording
+subhead	text	Public First Action’s ads, read from their sound. Counted by what the words do with the member named.	wording
+number	text	18 of 18	tables/card_numbers.tsv key=ads_read_praise_by_rule column value; tables/card_numbers.tsv key=ads_words_read column value
+number_label	text	ads whose words are on record praise the member named. 15 tell viewers to call the member and say keep going or stand strong; 3 thank the member.	tables/card_numbers.tsv key=ask_ads: tell the member to keep going or to stand strong column value; tables/card_numbers.tsv key=ask_ads: thanks the member column value
+count1	text	18	tables/card_numbers.tsv key=ads_read_praise_by_rule column value
+count1_label	text	read: praise the member	wording
+count2	text	0	tables/card_numbers.tsv key=ads_read_any_criticism_by_reader column value
+count2_label	text	read: criticize the member	wording
+count3	text	2	tables/card_numbers.tsv key=ads_not_read_video_page_only column value
+count3_label	text	videos not read (no file of them is saved)	wording
+count4	text	1	tables/card_numbers.tsv key=ads_not_read_station_label_only column value
+count4_label	text	TV ad not read (known only by the stations’ label IN-Banks)	tables/members_named.tsv member=Jim Banks column tv_labels
+members_line_a	text	20 members named:	tables/card_numbers.tsv key=members_named column value
+members_line_r	text	18 Republicans,	tables/card_numbers.tsv key=members_named_party_R column value
+members_line_d	text	2 Democrats	tables/card_numbers.tsv key=members_named_party_D column value
+subjects_title	text	What the 18 ads are about	tables/card_numbers.tsv key=ads_words_read column value
+subjects_head_ads	text	ads	wording
+subjects_head_tv	text	TV invoiced	wording
+subject1	text	chip export controls	tables/subjects.tsv subject_by_keyword=export controls on advanced chips column subject_by_keyword
+subject1_ads	text	8	tables/subjects.tsv subject_by_keyword=export controls on advanced chips column ads_read_that_hold_it
+subject1_tv	text	$606,164	tables/subjects.tsv subject_by_keyword=export controls on advanced chips column tv_invoiced_usd
+subject2	text	children	tables/subjects.tsv subject_by_keyword=children column subject_by_keyword
+subject2_ads	text	3	tables/subjects.tsv subject_by_keyword=children column ads_read_that_hold_it
+subject2_tv	text	$1,064,252	tables/subjects.tsv subject_by_keyword=children column tv_invoiced_usd
+subject3	text	state AI rules	tables/subjects.tsv subject_by_keyword=Washington overriding the states' AI rules column subject_by_keyword
+subject3_ads	text	2	tables/subjects.tsv subject_by_keyword=Washington overriding the states' AI rules column ads_read_that_hold_it
+subject3_tv	text	$923,175	tables/subjects.tsv subject_by_keyword=Washington overriding the states' AI rules column tv_invoiced_usd
+subject4	text	weapons misuse	tables/subjects.tsv subject_by_keyword=AI used for chemical or biological weapons column subject_by_keyword
+subject4_ads	text	2	tables/subjects.tsv subject_by_keyword=AI used for chemical or biological weapons column ads_read_that_hold_it
+subject4_tv	text	$11,300	tables/subjects.tsv subject_by_keyword=AI used for chemical or biological weapons column tv_invoiced_usd
+subject5	text	deepfakes	tables/subjects.tsv subject_by_keyword=deepfakes column subject_by_keyword
+subject5_ads	text	1	tables/subjects.tsv subject_by_keyword=deepfakes column ads_read_that_hold_it
+subject5_tv	text	$1,555,017	tables/subjects.tsv subject_by_keyword=deepfakes column tv_invoiced_usd
+subject6	text	AI in the economy	tables/subjects.tsv subject_by_keyword=regulating AI in the economy (workers) column subject_by_keyword
+subject6_ads	text	1	tables/subjects.tsv subject_by_keyword=regulating AI in the economy (workers) column ads_read_that_hold_it
+subject6_tv	text	$581,560	tables/subjects.tsv subject_by_keyword=regulating AI in the economy (workers) column tv_invoiced_usd
+subject7	text	incident reporting	tables/subjects.tsv subject_by_keyword=AI companies reporting to the government when something goes wrong column subject_by_keyword
+subject7_ads	text	1	tables/subjects.tsv subject_by_keyword=AI companies reporting to the government when something goes wrong column ads_read_that_hold_it
+subject7_tv	text	$240,640	tables/subjects.tsv subject_by_keyword=AI companies reporting to the government when something goes wrong column tv_invoiced_usd
+subject8	text	AI scams	tables/subjects.tsv subject_by_keyword=AI scams and fakes column subject_by_keyword
+subject8_ads	text	1	tables/subjects.tsv subject_by_keyword=AI scams and fakes column ads_read_that_hold_it
+subject8_tv	text	none on file	tables/subjects.tsv subject_by_keyword=AI scams and fakes column tv_invoiced_usd
+subject9	text	jobs	tables/subjects.tsv subject_by_keyword=jobs column subject_by_keyword
+subject9_ads	text	1	tables/subjects.tsv subject_by_keyword=jobs column ads_read_that_hold_it
+subject9_tv	text	none on file	tables/subjects.tsv subject_by_keyword=jobs column tv_invoiced_usd
+dollars_title	text	Dollars on record, low and high	wording
+medium1	text	TV, the stations’ public files	tables/dollars_by_medium.tsv medium=TV, the stations' public files column medium
+medium1_usd	text	$4,119,483 to $7,114,853	tables/dollars_by_medium.tsv medium=TV, the stations' public files column low_usd; tables/dollars_by_medium.tsv medium=TV, the stations' public files column high_usd
+medium2	text	a TV ad reported to the FEC (one notice)	tables/dollars_by_medium.tsv medium=a TV ad reported to the FEC (one notice) column medium
+medium2_usd	text	$104,965	tables/dollars_by_medium.tsv medium=a TV ad reported to the FEC (one notice) column low_usd; tables/dollars_by_medium.tsv medium=a TV ad reported to the FEC (one notice) column high_usd
+medium3	text	Google, the sponsor’s own account	tables/dollars_by_medium.tsv medium=Google, the sponsor's own account column medium
+medium3_usd	text	$487,000 to $593,000	tables/dollars_by_medium.tsv medium=Google, the sponsor's own account column low_usd; tables/dollars_by_medium.tsv medium=Google, the sponsor's own account column high_usd
+medium4	text	Meta, the sponsor’s ads that name a member	tables/dollars_by_medium.tsv medium=Meta, the sponsor's ads that name a member column medium
+medium4_usd	text	$17,000 to $23,000	tables/dollars_by_medium.tsv medium=Meta, the sponsor's ads that name a member column low_usd; tables/dollars_by_medium.tsv medium=Meta, the sponsor's ads that name a member column high_usd
+medium5	text	ALL FOUR	tables/dollars_by_medium.tsv medium=ALL FOUR column medium
+medium5_usd	text	$4,728,448 to $7,835,818	tables/dollars_by_medium.tsv medium=ALL FOUR column low_usd; tables/dollars_by_medium.tsv medium=ALL FOUR column high_usd
+notes	text	An ad with two subjects stands in both rows with its TV dollars: the rows do not add. TV: invoiced, plus one station affidavit; the high figure adds orders with no invoice. Google and Meta: the ends of their ranges.	wording
+foot_principle	text	A record shows what an ad says and what a station billed. It does not show whose dollars paid for it.	wording
+foot_sources	text	Sources: the stations’ public political files (index read Dec. 19, 2026); Google’s political-ads list and Meta’s ad library (read Nov. 27, 2026); one notice at the FEC; the ads’ words read from the saved videos by a transcription service, two readings each.	tables/card_numbers.tsv key=stations_index_read_day column value; tables/dollars_by_medium.tsv medium=Google, the sponsor's own account column as_of; tables/dollars_by_medium.tsv medium=Meta, the sponsor's ads that name a member column as_of
