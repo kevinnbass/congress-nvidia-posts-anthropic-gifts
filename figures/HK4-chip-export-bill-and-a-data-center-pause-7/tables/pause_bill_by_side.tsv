@@ -1,0 +1,4 @@
+group	members	on_a_pause_bill	not_on_one	share	source
+the 124 (on a chip-export bill, or among the 59)	124	3	121	2.4%	tables/overlap_7.tsv base; tables/set_b1_on_a_pause_bill.tsv
+the other serving members	409	20	389	4.9%	inputs/db1/LIMITS.md point 12 (533 serving) less the 124; tables/set_b1_on_a_pause_bill.tsv
+Fisher's exact test, two-sided				p = 0.316	build/make_overlap_7.py fisher_two_sided

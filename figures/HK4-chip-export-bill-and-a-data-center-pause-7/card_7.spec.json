@@ -1,0 +1,104 @@
+{
+ "kicker": "CHIP EXPORTS AND DATA CENTERS",
+ "kicker_right": "DEC. 18, 2026",
+ "number": "7",
+ "headline_plain": "members of Congress back a chip-export bill and are on record ",
+ "headline_accent": "for pausing new data centers.",
+ "key": [
+  [
+   "bill",
+   "On a pause bill"
+  ],
+  [
+   "own",
+   "For a pause in their own words"
+  ]
+ ],
+ "legend": [
+  [
+   "D",
+   "Democrat"
+  ],
+  [
+   "R",
+   "Republican"
+  ]
+ ],
+ "col_heads": [
+  "CHIP-EXPORT BILL",
+  "DATA-CENTER PAUSE"
+ ],
+ "group_label": "IN THEIR OWN WORDS",
+ "rows": [
+  {
+   "member": "Josh Hawley",
+   "party": "R",
+   "party_state": "R-MO",
+   "chamber": "Senate",
+   "chip": "Chip Security Act (S. 1705), cosponsor",
+   "kind": "bill",
+   "pause": "Moratorium on AI Data Centers Act (S. 5889), sponsor"
+  },
+  {
+   "member": "André Carson",
+   "party": "D",
+   "party_state": "D-IN",
+   "chamber": "House",
+   "chip": "Chip Security Act (H.R. 3447), cosponsor",
+   "kind": "bill",
+   "pause": "Artificial Intelligence Data Center Moratorium Act (H.R. 9442), cosponsor"
+  },
+  {
+   "member": "Steve Cohen",
+   "party": "D",
+   "party_state": "D-TN",
+   "chamber": "House",
+   "chip": "Chip Security Act (H.R. 3447), cosponsor",
+   "kind": "bill",
+   "pause": "Artificial Intelligence Data Center Moratorium Act (H.R. 9442), cosponsor"
+  },
+  {
+   "member": "Elissa Slotkin",
+   "party": "D",
+   "party_state": "D-MI",
+   "chamber": "Senate",
+   "chip": "Chip Security Act (S. 1705), cosponsor; 2 more bills",
+   "kind": "own",
+   "pause": "Own posts, Dec. 7 and 8: a pause on new data centers until states have their own frameworks"
+  },
+  {
+   "member": "Elizabeth Warren",
+   "party": "D",
+   "party_state": "D-MA",
+   "chamber": "Senate",
+   "chip": "Chip Security Act (S. 1705), cosponsor; 3 more bills",
+   "kind": "own",
+   "pause": "CNBC interview, Sept. 29: national, until data centers show they pay their full costs"
+  },
+  {
+   "member": "John R. Moolenaar",
+   "party": "R",
+   "party_state": "R-MI",
+   "chamber": "House",
+   "chip": "Chip Security Act (H.R. 3447), cosponsor; 4 more bills",
+   "kind": "own",
+   "pause": "Campaign site: supports state and local moratoriums until conditions are met"
+  },
+  {
+   "member": "Patrick Ryan",
+   "party": "D",
+   "party_state": "D-NY",
+   "chamber": "House",
+   "chip": "Chip Security Act (H.R. 3447), cosponsor",
+   "kind": "own",
+   "pause": "Newsletter, Oct. 13: thanks the Governor for New York's temporary moratorium"
+  }
+ ],
+ "foot": [
+  "Chip-export bills: the Chip Security, AI OVERWATCH, MATCH, Remote Access Security and GAIN AI Acts (as of Dec. 10). Pause bills read Dec. 18, 2026."
+ ],
+ "size": [
+  3000,
+  3713
+ ]
+}

@@ -1,0 +1,4 @@
+name	address	read_utc	http_status	bytes	sha256	file
+s3682_text_introduced	https://www.govinfo.gov/content/pkg/BILLS-119s3682is/html/BILLS-119s3682is.htm	2026-12-19T02:57:52Z	200	34238	61ac10d2cfd417af145984ef2df4ec0a6dce3d6d2bd981947e8010745be8ab75	BILLS-119s3682is.htm
+hr9442_text_introduced	https://www.govinfo.gov/content/pkg/BILLS-119hr9442ih/html/BILLS-119hr9442ih.htm	2026-12-19T03:18:01Z	200	17262	43500a0a6b34e0a17872a0e2ce09f7b48c95ab08010bd57def4697639b3eb0e2	BILLS-119hr9442ih.htm
+s5889_text_introduced	https://www.govinfo.gov/content/pkg/BILLS-119s5889is/html/BILLS-119s5889is.htm	2026-12-19T03:18:01Z	200	8361	cedd75bd4c595930e61373d23f4ad22a2d5c32603f21e2aa6241f00f6b7c5127	BILLS-119s5889is.htm

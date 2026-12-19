@@ -243,6 +243,7 @@ Each folder under `figures/` holds one figure as built, the table of every strin
 | Tao Lin's federal political gifts since Jan. 1, 2025 come to $457,874. $292,074 of it went to committees linked to 41 members of Congress. | [figures/TL2-tao-lin-all-federal-giving-by-category/](figures/TL2-tao-lin-all-federal-giving-by-category/) |
 | Who let China buy the chips? Lutnick answered under oath. Only 2 of 24 senators named the H20. | [figures/LH1-lutnick-hearing-the-h20-exchange/](figures/LH1-lutnick-hearing-the-h20-exchange/) |
 | Warren said Lutnick "refused to enforce our export control laws." The Bureau's annual report: penalties rose 18-fold. | [figures/LH2-lutnick-hearing-the-enforcement-record/](figures/LH2-lutnick-hearing-the-enforcement-record/) |
+| 7 members of Congress back a chip-export bill and are on record for pausing new data centers. | [figures/HK4-chip-export-bill-and-a-data-center-pause-7/](figures/HK4-chip-export-bill-and-a-data-center-pause-7/) |
 
 ## Notes on posts
 

@@ -1,0 +1,53 @@
+{
+    "bill": {
+        "actions": {
+            "count": 2,
+            "url": "https://api.congress.gov/v3/bill/119/s/5889/actions?format=json"
+        },
+        "committees": {
+            "count": 1,
+            "url": "https://api.congress.gov/v3/bill/119/s/5889/committees?format=json"
+        },
+        "congress": 119,
+        "introducedDate": "2026-12-09",
+        "latestAction": {
+            "actionDate": "2026-12-09",
+            "text": "Read twice and referred to the Committee on Commerce, Science, and Transportation."
+        },
+        "legislationUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/5889",
+        "number": "5889",
+        "originChamber": "Senate",
+        "originChamberCode": "S",
+        "sponsors": [
+            {
+                "bioguideId": "H001089",
+                "firstName": "Josh",
+                "fullName": "Sen. Hawley, Josh [R-MO]",
+                "isByRequest": "N",
+                "lastName": "Hawley",
+                "party": "R",
+                "state": "MO",
+                "url": "https://api.congress.gov/v3/member/H001089?format=json"
+            }
+        ],
+        "textVersions": {
+            "count": 1,
+            "url": "https://api.congress.gov/v3/bill/119/s/5889/text?format=json"
+        },
+        "title": "Moratorium on AI Data Centers Act",
+        "titles": {
+            "count": 3,
+            "url": "https://api.congress.gov/v3/bill/119/s/5889/titles?format=json"
+        },
+        "type": "S",
+        "updateDate": "2026-12-16T04:23:20Z",
+        "updateDateIncludingText": "2026-12-16T04:23:20Z"
+    },
+    "request": {
+        "billNumber": "5889",
+        "billType": "s",
+        "congress": "119",
+        "contentType": "application/json",
+        "format": "json"
+    }
+}

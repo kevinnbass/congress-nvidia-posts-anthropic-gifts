@@ -1,0 +1,9 @@
+name	address	read_utc	http_status	bytes	sha256	file
+hr9442_bill	https://api.congress.gov/v3/bill/119/hr/9442?format=json&limit=250&api_key=DEMO_KEY	2026-12-19T02:56:57Z	200	3173	89774bbf1c77c91ffe808c5658d339019a27b371c5af8555d7710a3d4c531bb1	hr9442_bill.json
+hr9442_cosponsors	https://api.congress.gov/v3/bill/119/hr/9442/cosponsors?format=json&limit=250&api_key=DEMO_KEY	2026-12-19T02:56:59Z	200	9163	ce388ca9ef0bdc4b63535415b81b1b2dac895179705f3256cd7fa5ee184b3bd2	hr9442_cosponsors.json
+s4214_bill	https://api.congress.gov/v3/bill/119/s/4214?format=json&limit=250&api_key=DEMO_KEY	2026-12-19T02:57:03Z	200	2345	22cd2b44ea9142ec5b1f482038c3695bfaffb9a7f68412c6e4683dd6c81048db	s4214_bill.json
+s4214_cosponsors	https://api.congress.gov/v3/bill/119/s/4214/cosponsors?format=json&limit=250&api_key=DEMO_KEY	2026-12-19T02:57:04Z	200	370	15fb86efb123f880f1e16c7d5afa251ee80eb21bc453f181d2f9dd32d708aedf	s4214_cosponsors.json
+s5889_bill	https://api.congress.gov/v3/bill/119/s/5889?format=json&limit=250&api_key=DEMO_KEY	2026-12-19T02:57:06Z	200	1789	ff17437f03374f742b60a0fc6255ff79d10069a4356ee00eb5a4ae780d30846f	s5889_bill.json
+s5889_cosponsors	https://api.congress.gov/v3/bill/119/s/5889/cosponsors?format=json&limit=250&api_key=DEMO_KEY	2026-12-19T02:57:09Z	200	370	00d86e27dc00c2f049cb96375adaee4ed052d5853678af94eb98151782fffc9a	s5889_cosponsors.json
+s3682_bill_http429	https://api.congress.gov/v3/bill/119/s/3682?format=json&limit=250&api_key=DEMO_KEY	2026-12-19T02:57:11Z	429	178	3b62aa10997047ff6db613a70d790e3a7ee4053bbffad95d146732753fb8e981	s3682_bill.http429.20261219T025711Z.json
+s3682_bill_http429	https://api.congress.gov/v3/bill/119/s/3682?format=json&limit=250&api_key=DEMO_KEY	2026-12-19T03:05:29Z	429	178	3b62aa10997047ff6db613a70d790e3a7ee4053bbffad95d146732753fb8e981	s3682_bill.http429.20261219T030529Z.json

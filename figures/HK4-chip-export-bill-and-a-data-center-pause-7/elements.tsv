@@ -1,0 +1,88 @@
+id	kind	text	x	y	size	colour	table	row	column
+kicker	text	CHIP EXPORTS AND DATA CENTERS	1595	118	72	#77736a	build/build_card_7.py (fixed text)	-	kicker
+kicker_date	text	DEC. 18, 2026	2872	118	72	#77736a	congress_gov/responses.tsv	the pause-bill reads	read_utc (Central day)
+number_bar	mark		135	330	22	#c96442	tables/overlap_7.tsv	-	count of rows
+number	text	7	205	339	430	#141413	tables/overlap_7.tsv	-	count of rows
+headline_1	text	members of Congress back a chip-export	576	320	118	#141413 / #9a3e20	build/build_card_7.py (fixed text)	-	headline
+headline_2	text	bill and are on record for pausing new	576	447	118	#141413 / #9a3e20	build/build_card_7.py (fixed text)	-	headline
+headline_3	text	data centers.	576	574	118	#141413 / #9a3e20	build/build_card_7.py (fixed text)	-	headline
+key_mark_bill	mark	bill	135	771	50	#141413	build/build_card_7.py (fixed text)	-	key
+key_bill	text	On a pause bill	211	757	72	#4a4843	build/build_card_7.py (fixed text)	-	key
+legend_mark_D	mark	D	1720	773	46	#275a82	build/build_card_7.py (fixed text)	-	legend
+legend_D	text	Democrat	1792	757	72	#4a4843	build/build_card_7.py (fixed text)	-	legend
+key_mark_own	mark	own	135	863	50	#141413	build/build_card_7.py (fixed text)	-	key
+key_own	text	For a pause in their own words	211	849	72	#4a4843	build/build_card_7.py (fixed text)	-	key
+legend_mark_R	mark	R	1720	865	46	#b04130	build/build_card_7.py (fixed text)	-	legend
+legend_R	text	Republican	1792	849	72	#4a4843	build/build_card_7.py (fixed text)	-	legend
+col_head_1	text	CHIP-EXPORT BILL	1632	975	70	#9a3e20	build/build_card_7.py (fixed text)	-	column head
+col_head_2	text	DATA-CENTER PAUSE	2637	975	70	#9a3e20	build/build_card_7.py (fixed text)	-	column head
+row1_party_mark	mark	R	135	1135	42	#b04130	tables/overlap_7.tsv	line 2	party
+row1_name_1	text	Josh Hawley	199	1115	84	#141413	tables/overlap_7.tsv	line 2	member
+row1_party_state	text	R-MO · Senate	199	1213	72	#4a4843	tables/overlap_7.tsv	line 2	party_state, chamber
+row1_chip_1	text	Chip Security Act	915	1121	74	#141413	tables/overlap_7.tsv	line 2	chip_card
+row1_chip_2	text	S. 1705, cosponsor	915	1207	74	#141413	tables/overlap_7.tsv	line 2	chip_card
+row1_pause_mark	mark	bill	1720	1139	44	#141413	tables/overlap_7.tsv	line 2	pause_kind
+row1_pause_1	text	Moratorium on AI Data Centers	1796	1121	74	#141413	tables/overlap_7.tsv	line 2	pause_card
+row1_pause_2	text	Act (S. 5889), sponsor	1796	1207	74	#141413	tables/overlap_7.tsv	line 2	pause_card
+row2_party_mark	mark	D	135	1376	42	#275a82	tables/overlap_7.tsv	line 3	party
+row2_name_1	text	André Carson	199	1356	84	#141413	tables/overlap_7.tsv	line 3	member
+row2_party_state	text	D-IN · House	199	1454	72	#4a4843	tables/overlap_7.tsv	line 3	party_state, chamber
+row2_chip_1	text	Chip Security Act	915	1362	74	#141413	tables/overlap_7.tsv	line 3	chip_card
+row2_chip_2	text	H.R. 3447, cosponsor	915	1448	74	#141413	tables/overlap_7.tsv	line 3	chip_card
+row2_pause_mark	mark	bill	1720	1380	44	#141413	tables/overlap_7.tsv	line 3	pause_kind
+row2_pause_1	text	Artificial Intelligence Data	1796	1362	74	#141413	tables/overlap_7.tsv	line 3	pause_card
+row2_pause_2	text	Center Moratorium Act	1796	1448	74	#141413	tables/overlap_7.tsv	line 3	pause_card
+row2_pause_3	text	(H.R. 9442), cosponsor	1796	1534	74	#141413	tables/overlap_7.tsv	line 3	pause_card
+row3_party_mark	mark	D	135	1699	42	#275a82	tables/overlap_7.tsv	line 4	party
+row3_name_1	text	Steve Cohen	199	1679	84	#141413	tables/overlap_7.tsv	line 4	member
+row3_party_state	text	D-TN · House	199	1777	72	#4a4843	tables/overlap_7.tsv	line 4	party_state, chamber
+row3_chip_1	text	Chip Security Act	915	1685	74	#141413	tables/overlap_7.tsv	line 4	chip_card
+row3_chip_2	text	H.R. 3447, cosponsor	915	1771	74	#141413	tables/overlap_7.tsv	line 4	chip_card
+row3_pause_mark	mark	bill	1720	1703	44	#141413	tables/overlap_7.tsv	line 4	pause_kind
+row3_pause_1	text	Artificial Intelligence Data	1796	1685	74	#141413	tables/overlap_7.tsv	line 4	pause_card
+row3_pause_2	text	Center Moratorium Act	1796	1771	74	#141413	tables/overlap_7.tsv	line 4	pause_card
+row3_pause_3	text	(H.R. 9442), cosponsor	1796	1857	74	#141413	tables/overlap_7.tsv	line 4	pause_card
+group_label	text	IN THEIR OWN WORDS	2586	1963	64	#77736a	tables/overlap_7.tsv	-	pause_kind
+row4_party_mark	mark	D	135	2074	42	#275a82	tables/overlap_7.tsv	line 5	party
+row4_name_1	text	Elissa Slotkin	199	2054	84	#141413	tables/overlap_7.tsv	line 5	member
+row4_party_state	text	D-MI · Senate	199	2152	72	#4a4843	tables/overlap_7.tsv	line 5	party_state, chamber
+row4_chip_1	text	Chip Security Act	915	2060	74	#141413	tables/overlap_7.tsv	line 5	chip_card
+row4_chip_2	text	S. 1705, cosponsor	915	2146	74	#141413	tables/overlap_7.tsv	line 5	chip_card
+row4_chip_3	text	+ 2 more bills	915	2232	74	#141413	tables/overlap_7.tsv	line 5	chip_card
+row4_pause_mark	mark	own	1720	2078	44	#141413	tables/overlap_7.tsv	line 5	pause_kind
+row4_pause_1	text	Own posts, Dec. 7 and 8: a	1796	2060	74	#141413	tables/overlap_7.tsv	line 5	pause_card
+row4_pause_2	text	pause on new data centers	1796	2146	74	#141413	tables/overlap_7.tsv	line 5	pause_card
+row4_pause_3	text	until states have their own	1796	2232	74	#141413	tables/overlap_7.tsv	line 5	pause_card
+row4_pause_4	text	frameworks	1796	2318	74	#141413	tables/overlap_7.tsv	line 5	pause_card
+row5_party_mark	mark	D	135	2483	42	#275a82	tables/overlap_7.tsv	line 6	party
+row5_name_1	text	Elizabeth Warren	199	2463	84	#141413	tables/overlap_7.tsv	line 6	member
+row5_party_state	text	D-MA · Senate	199	2561	72	#4a4843	tables/overlap_7.tsv	line 6	party_state, chamber
+row5_chip_1	text	Chip Security Act	915	2469	74	#141413	tables/overlap_7.tsv	line 6	chip_card
+row5_chip_2	text	S. 1705, cosponsor	915	2555	74	#141413	tables/overlap_7.tsv	line 6	chip_card
+row5_chip_3	text	+ 3 more bills	915	2641	74	#141413	tables/overlap_7.tsv	line 6	chip_card
+row5_pause_mark	mark	own	1720	2487	44	#141413	tables/overlap_7.tsv	line 6	pause_kind
+row5_pause_1	text	CNBC interview, Sept. 29:	1796	2469	74	#141413	tables/overlap_7.tsv	line 6	pause_card
+row5_pause_2	text	national, until data centers	1796	2555	74	#141413	tables/overlap_7.tsv	line 6	pause_card
+row5_pause_3	text	show they pay their full costs	1796	2641	74	#141413	tables/overlap_7.tsv	line 6	pause_card
+row6_party_mark	mark	R	135	2806	42	#b04130	tables/overlap_7.tsv	line 7	party
+row6_name_1	text	John R.	199	2786	84	#141413	tables/overlap_7.tsv	line 7	member
+row6_name_2	text	Moolenaar	199	2882	84	#141413	tables/overlap_7.tsv	line 7	member
+row6_party_state	text	R-MI · House	199	2980	72	#4a4843	tables/overlap_7.tsv	line 7	party_state, chamber
+row6_chip_1	text	Chip Security Act	915	2792	74	#141413	tables/overlap_7.tsv	line 7	chip_card
+row6_chip_2	text	H.R. 3447, cosponsor	915	2878	74	#141413	tables/overlap_7.tsv	line 7	chip_card
+row6_chip_3	text	+ 4 more bills	915	2964	74	#141413	tables/overlap_7.tsv	line 7	chip_card
+row6_pause_mark	mark	own	1720	2810	44	#141413	tables/overlap_7.tsv	line 7	pause_kind
+row6_pause_1	text	Campaign site: supports state	1796	2792	74	#141413	tables/overlap_7.tsv	line 7	pause_card
+row6_pause_2	text	and local moratoriums until	1796	2878	74	#141413	tables/overlap_7.tsv	line 7	pause_card
+row6_pause_3	text	conditions are met	1796	2964	74	#141413	tables/overlap_7.tsv	line 7	pause_card
+row7_party_mark	mark	D	135	3143	42	#275a82	tables/overlap_7.tsv	line 8	party
+row7_name_1	text	Patrick Ryan	199	3123	84	#141413	tables/overlap_7.tsv	line 8	member
+row7_party_state	text	D-NY · House	199	3221	72	#4a4843	tables/overlap_7.tsv	line 8	party_state, chamber
+row7_chip_1	text	Chip Security Act	915	3129	74	#141413	tables/overlap_7.tsv	line 8	chip_card
+row7_chip_2	text	H.R. 3447, cosponsor	915	3215	74	#141413	tables/overlap_7.tsv	line 8	chip_card
+row7_pause_mark	mark	own	1720	3147	44	#141413	tables/overlap_7.tsv	line 8	pause_kind
+row7_pause_1	text	Newsletter, Oct. 13: thanks the	1796	3129	74	#141413	tables/overlap_7.tsv	line 8	pause_card
+row7_pause_2	text	Governor for New York's	1796	3215	74	#141413	tables/overlap_7.tsv	line 8	pause_card
+row7_pause_3	text	temporary moratorium	1796	3301	74	#141413	tables/overlap_7.tsv	line 8	pause_card
+foot_1	text	Chip-export bills: the Chip Security, AI OVERWATCH, MATCH, Remote Access	135	3465	72	#4a4843	inputs/hk1/LIMITS.md points 1 and 11; congress_gov/responses.tsv	-	foot
+foot_2	text	Security and GAIN AI Acts (as of Dec. 10). Pause bills read Dec. 18, 2026.	135	3561	72	#4a4843	inputs/hk1/LIMITS.md points 1 and 11; congress_gov/responses.tsv	-	foot
