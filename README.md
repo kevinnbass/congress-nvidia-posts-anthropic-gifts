@@ -247,6 +247,7 @@ Each folder under `figures/` holds one figure as built, the table of every strin
 | Gallego told Lutnick "you sold us out, just like Jensen sold us out". Nvidia's filings: the H20 license requirement cost Nvidia $4.5 billion. | [figures/LH4-lutnick-hearing-the-accomplice-charge/](figures/LH4-lutnick-hearing-the-accomplice-charge/) |
 | Sen. Kim posted that Lutnick and Trump "don't care about our national security". Lutnick under oath: "National security is personal to me." | [figures/LH5-lutnick-hearing-national-security-is-personal/](figures/LH5-lutnick-hearing-national-security-is-personal/) |
 | All federal giving by people who name each of 21 employers, ranked: Anthropic $17,496,687, second to OpenAI; more than Microsoft, Amazon, Apple, Nvidia and Meta combined. | [figures/WG2-all-federal-giving-21-employers-compared/](figures/WG2-all-federal-giving-21-employers-compared/) |
+| Sen. Kennedy told Lutnick that had the Secretary "followed that rule," Megaspeed would have gotten no advanced Nvidia chips. The rule's own text: nobody had to comply until May 15, 2025. | [figures/LH6-lutnick-hearing-kennedys-rule/](figures/LH6-lutnick-hearing-kennedys-rule/) |
 
 ## Notes on posts
 

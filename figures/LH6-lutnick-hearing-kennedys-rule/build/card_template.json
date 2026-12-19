@@ -1,0 +1,46 @@
+{
+ "kicker": "Senate Banking · The Lutnick hearing · Dec. 17, 2026",
+ "headline": [
+  ["Sen. Kennedy told Lutnick that had the Secretary \"{TITLE_PIECE}\" Megaspeed would have gotten no advanced Nvidia chips. ", "ink"],
+  ["The rule's own text: nobody had to comply until {COMPLIANCE}.", "accent"]
+ ],
+ "rows": [
+  {
+   "who": "Sen. John Kennedy ({PARTY})",
+   "when": "to Secretary Lutnick",
+   "quote_id": "K",
+   "text": "{KENNEDY_ROW}"
+  },
+  {
+   "who": "The rule",
+   "when": "Federal Register, {PRINTED}, page {FR_PAGE} · \"Framework for Artificial Intelligence Diffusion\"",
+   "quote_id": "R.compliance",
+   "text": "\"exporters, reexporters, and transferors [[are not required to comply with the changes made in this rule until {COMPLIANCE}]] ...\"",
+   "crop": {"image": "crop.png", "caption": "At right, the page: Federal Register, Vol. {VOL}, No. {NO}, {PRINTED}, page {FR_PAGE}"}
+  },
+  {
+   "who": "Commerce Department",
+   "when": "release page dated {ANNOUNCED}",
+   "quote_id": "P.today; P.issued",
+   "text": "\"announced a rescission of the Biden Administration's AI Diffusion Rule\" ... \"with compliance requirements that were [[set to come into effect on {PR_COMPLIANCE}.]]\""
+  }
+ ],
+ "strip": [
+  {"date": "{PRINTED}", "event": "The rule is printed", "key": "R.header"},
+  {"date": "{ANNOUNCED}", "event": "Commerce announces its rescission", "key": "P.dateline"},
+  {"date": "{COMPLIANCE}", "event": "The rule's compliance date", "key": "R.compliance"},
+  {"date": "{EFFECTIVE2}", "event": "Commerce's rule \"{TITLE2}\" takes effect", "key": "X.effective; X.title"}
+ ],
+ "number": "{ZERO}",
+ "number_label": "days on which the rule required anyone to comply before Commerce announced its rescission (compliance date {COMPLIANCE}; release page dated {ANNOUNCED})",
+ "foot_small": [
+  "Sources: Senate Banking Committee webcast, Dec. 17, 2026, {HEARING_WORDS}; Federal Register, {VOL} FR {FR_PAGE} ({PRINTED}) and {VOL2} FR {FR_PAGE2} ({PRINTED2}); Bureau of Industry and Security release page dated {ANNOUNCED}."
+ ],
+ "order": ["rows", "strip", "num"],
+ "head_px": 46,
+ "num_px": 104,
+ "row_px": 30,
+ "row_pad": 8,
+ "label_px": 28,
+ "fonts_dir": "build/fonts"
+}

@@ -1,0 +1,31 @@
+element_id	part	text	rests_on
+kicker	kicker	Senate Banking · The Lutnick hearing · Dec. 17, 2026	H.date
+title.ink	title	Sen. Kennedy told Lutnick that had the Secretary "followed that rule," Megaspeed would have gotten no advanced Nvidia chips.	quotes.tsv K3; S.K3
+title.accent	title	The rule's own text: nobody had to comply until May 15, 2025.	R.compliance
+row1.who	row	Sen. John Kennedy (R-La.)	quotes.tsv K1, K3; S.K1; S.K3; M.kennedy
+row1.when	row	to Secretary Lutnick	T.between
+row1.text	row	"When you became secretary, there was a rule promulgated by your predecessor under President Biden" ... "you had followed that rule, then Megaspeed would not have gotten any advanced Nvidia chips."	quotes.tsv K1, K3; S.K1; S.K3
+row1.highlight1	highlight	you had followed that rule, then Megaspeed would not have gotten any advanced Nvidia chips.	quotes.tsv K1, K3; S.K1; S.K3: the words the title quotes
+row2.who	row	The rule	R.compliance
+row2.when	row	Federal Register, Jan. 15, 2025, page 4544 · "Framework for Artificial Intelligence Diffusion"	R.header; R.title
+row2.text	row	"exporters, reexporters, and transferors are not required to comply with the changes made in this rule until May 15, 2025 ..."	R.compliance
+row2.highlight1	highlight	are not required to comply with the changes made in this rule until May 15, 2025	R.compliance: the words the title and the number rest on
+crop.picture	crop	crop.png	C.crop
+crop.highlight1	highlight	are not required to comply with the changes made in this rule until May 15, 2025,	C.crop; R.compliance: the words the title and the number rest on
+crop.caption	crop	At right, the page: Federal Register, Vol. 90, No. 9, Jan. 15, 2025, page 4544	R.header; sources.tsv S3
+row3.who	row	Commerce Department	P.today; P.issued
+row3.when	row	release page dated May 13, 2025	P.dateline
+row3.text	row	"announced a rescission of the Biden Administration's AI Diffusion Rule" ... "with compliance requirements that were set to come into effect on May 15, 2025."	P.today; P.issued
+row3.highlight1	highlight	set to come into effect on May 15, 2025.	P.today; P.issued: the words the title and the number rest on
+strip1.date	strip	Jan. 15, 2025	R.header
+strip1.event	strip	The rule is printed	R.header
+strip2.date	strip	May 13, 2025	P.dateline
+strip2.event	strip	Commerce announces its rescission	P.dateline
+strip3.date	strip	May 15, 2025	R.compliance
+strip3.event	strip	The rule's compliance date	R.compliance
+strip4.date	strip	Nov. 19, 2026	X.effective; X.title
+strip4.event	strip	Commerce's rule "Addressing Remote Access to Advanced Semiconductors" takes effect	X.effective; X.title
+big.rule	big	(the accent rule beside the number)	N.zero
+big.num	big	0	N.zero; R.compliance; P.dateline
+big.label	big	days on which the rule required anyone to comply before Commerce announced its rescission (compliance date May 15, 2025; release page dated May 13, 2025)	N.zero; N.before; P.dateline
+foot.small1	foot	Sources: Senate Banking Committee webcast, Dec. 17, 2026, the words checked against the sound; Federal Register, 90 FR 4544 (Jan. 15, 2025) and 91 FR 74970 (Nov. 19, 2026); Bureau of Industry and Security release page dated May 13, 2025.	sources.tsv

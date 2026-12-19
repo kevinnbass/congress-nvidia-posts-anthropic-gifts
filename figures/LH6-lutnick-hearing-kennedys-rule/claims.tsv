@@ -1,0 +1,14 @@
+n	where	sentence	rests_on
+1	CARD	At the hearing Senator Kennedy told the Secretary that, had the Secretary followed the rule promulgated under President Biden, Megaspeed would not have gotten any advanced Nvidia chips.	quotes.tsv K1, K3; S.K1; S.K3
+2	CARD	The diffusion rule as printed in the Federal Register of Jan. 15, 2025 says exporters, reexporters, and transferors are not required to comply with its changes until May 15, 2025.	R.header; R.compliance
+3	CARD	The Commerce Department's release page dated May 13, 2025 says the department announced a rescission of the rule, 2 days before that compliance date; the release says the compliance requirements were set to come into effect on May 15, 2025.	P.dateline; P.today; P.issued; N.before
+4	CARD	So the rule required no one to comply on any day before the date of the release page: 0 days.	N.zero
+5	CARD	Commerce's rule "Addressing Remote Access to Advanced Semiconductors" took effect on Nov. 19, 2026.	X.title; X.effective
+T1	TEXT	Senator Kennedy said a rule under President Biden made it illegal for the Communist Party of China to have remote access to Nvidia's advanced chips through data centers, that the Secretary announced its repeal and told the department not to enforce it.	S.K1; S.K2; S.K4
+T2	TEXT	For about four months after it was printed the rule required no exporter to comply: 120 days, from Jan. 15, 2025 to May 15, 2025.	R.header; R.compliance; N.unrequired
+T3	TEXT	The joint statement of the Commerce and Justice Departments says Commerce opened its investigation of Megaspeed in 2024 and that Nvidia placed Megaspeed on its "no sell" list in June 2025; the middle of May to June 2025 is a few weeks.	J.date; J.opened; J.nosell; R.compliance
+T4	TEXT	A rule named "Addressing Remote Access to Advanced Semiconductors", issued by the Commerce Department's Bureau of Industry and Security, took effect Nov. 19, 2026.	X.title; X.agency; X.effective
+T5	TEXT	The Secretary told Senator Lummis at the same hearing: "we closed that loophole with the remote access rule"	S.L3; T.lummis
+T6	TEXT	In the committee's captions of the hearing the words COMPLIANCE DATE and MAY 15 stand in 0 turns; control: DIFFUSION stands in 8 turns.	C.n.compliance_date; C.n.may15; C.n.diffusion
+T7	TEXT	The Secretary named the rule in reply: "I turned down the AI diffusion rule as not serious."	S.L2
+T8	TEXT	The 2026 rule formally rescinds the diffusion rule's regulations, and the Commerce Department says in it that the diffusion rule has never been enforced.	X.rescinds; X.never

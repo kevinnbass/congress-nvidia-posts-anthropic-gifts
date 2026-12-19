@@ -1,0 +1,79 @@
+{
+ "kicker": "Senate Banking · The Lutnick hearing · Dec. 17, 2026",
+ "headline": [
+  [
+   "Sen. Kennedy told Lutnick that had the Secretary \"followed that rule,\" Megaspeed would have gotten no advanced Nvidia chips. ",
+   "ink"
+  ],
+  [
+   "The rule's own text: nobody had to comply until May 15, 2025.",
+   "accent"
+  ]
+ ],
+ "rows": [
+  {
+   "who": "Sen. John Kennedy (R-La.)",
+   "when": "to Secretary Lutnick",
+   "quote_id": "K",
+   "text": "\"When you became secretary, there was a rule promulgated by your predecessor under President Biden\" ... \"[[you had followed that rule, then Megaspeed would not have gotten any advanced Nvidia chips.]]\""
+  },
+  {
+   "who": "The rule",
+   "when": "Federal Register, Jan. 15, 2025, page 4544 · \"Framework for Artificial Intelligence Diffusion\"",
+   "quote_id": "R.compliance",
+   "text": "\"exporters, reexporters, and transferors [[are not required to comply with the changes made in this rule until May 15, 2025]] ...\"",
+   "crop": {
+    "image": "crop.png",
+    "caption": "At right, the page: Federal Register, Vol. 90, No. 9, Jan. 15, 2025, page 4544"
+   }
+  },
+  {
+   "who": "Commerce Department",
+   "when": "release page dated May 13, 2025",
+   "quote_id": "P.today; P.issued",
+   "text": "\"announced a rescission of the Biden Administration's AI Diffusion Rule\" ... \"with compliance requirements that were [[set to come into effect on May 15, 2025.]]\""
+  }
+ ],
+ "strip": [
+  {
+   "date": "Jan. 15, 2025",
+   "event": "The rule is printed",
+   "key": "R.header",
+   "hollow": false
+  },
+  {
+   "date": "May 13, 2025",
+   "event": "Commerce announces its rescission",
+   "key": "P.dateline",
+   "hollow": false
+  },
+  {
+   "date": "May 15, 2025",
+   "event": "The rule's compliance date",
+   "key": "R.compliance",
+   "hollow": false
+  },
+  {
+   "date": "Nov. 19, 2026",
+   "event": "Commerce's rule \"Addressing Remote Access to Advanced Semiconductors\" takes effect",
+   "key": "X.effective; X.title",
+   "hollow": false
+  }
+ ],
+ "number": "0",
+ "number_label": "days on which the rule required anyone to comply before Commerce announced its rescission (compliance date May 15, 2025; release page dated May 13, 2025)",
+ "foot_small": [
+  "Sources: Senate Banking Committee webcast, Dec. 17, 2026, the words checked against the sound; Federal Register, 90 FR 4544 (Jan. 15, 2025) and 91 FR 74970 (Nov. 19, 2026); Bureau of Industry and Security release page dated May 13, 2025."
+ ],
+ "order": [
+  "rows",
+  "strip",
+  "num"
+ ],
+ "head_px": 46,
+ "num_px": 104,
+ "row_px": 30,
+ "row_pad": 8,
+ "label_px": 28,
+ "fonts_dir": "build/fonts"
+}
