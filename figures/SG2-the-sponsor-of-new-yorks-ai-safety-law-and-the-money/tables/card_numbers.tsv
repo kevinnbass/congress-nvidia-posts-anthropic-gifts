@@ -1,0 +1,154 @@
+key	value	source
+outside for total	21140240.83	outside_expenditures_read.tsv summed by side
+outside for committees	4	outside_expenditures_read.tsv
+outside for first date	20260205	outside_expenditures_read.tsv disbursement_date
+outside for last date	20260625	outside_expenditures_read.tsv disbursement_date
+outside against total	8155897.68	outside_expenditures_read.tsv summed by side
+outside against committees	1	outside_expenditures_read.tsv
+outside against first date	20251210	outside_expenditures_read.tsv disbursement_date
+outside against last date	20260821	outside_expenditures_read.tsv disbursement_date
+outside for other three total	6106192.59	outside_expenditures_read.tsv, for, less C00928374
+C00928374 spent	15034048.24	outside_expenditures_read.tsv
+C00928374 first date	20260217	outside_expenditures_read.tsv
+C00928374 last date	20260618	outside_expenditures_read.tsv
+C00928374 share pct	81.4	spent / spenders_all_candidates.tsv ALL
+C00928374 all independent expenditures	18474781.49	spenders_all_candidates.tsv ALL
+C00923417 spent	8155897.68	outside_expenditures_read.tsv
+C00923417 first date	20251210	outside_expenditures_read.tsv
+C00923417 last date	20260821	outside_expenditures_read.tsv
+C00923417 share pct	43.4	spent / spenders_all_candidates.tsv ALL
+C00923417 all independent expenditures	18787298.15	spenders_all_candidates.tsv ALL
+C00946830 spent	3338530.00	outside_expenditures_read.tsv
+C00946830 first date	20260414	outside_expenditures_read.tsv
+C00946830 last date	20260622	outside_expenditures_read.tsv
+C00946830 share pct	77.4	spent / spenders_all_candidates.tsv ALL
+C00946830 all independent expenditures	4315473.57	spenders_all_candidates.tsv ALL
+C00928069 spent	2482687.65	outside_expenditures_read.tsv
+C00928069 first date	20260205	outside_expenditures_read.tsv
+C00928069 last date	20260625	outside_expenditures_read.tsv
+C00928069 share pct	100.0	spent / spenders_all_candidates.tsv ALL
+C00928069 all independent expenditures	2482687.65	spenders_all_candidates.tsv ALL
+C00949487 spent	284974.94	outside_expenditures_read.tsv
+C00949487 first date	20260603	outside_expenditures_read.tsv
+C00949487 last date	20260617	outside_expenditures_read.tsv
+C00949487 share pct	7.8	spent / spenders_all_candidates.tsv ALL
+C00949487 all independent expenditures	3635305.44	spenders_all_candidates.tsv ALL
+C00928374 receipts	21025723.37	outside_totals.tsv
+C00923417 receipts	25027804.81	outside_totals.tsv
+C00946830 receipts	4515911.93	outside_totals.tsv
+C00928069 receipts	2829010.00	outside_totals.tsv
+C00949487 receipts	4273688.24	outside_totals.tsv
+JDP from Public First Action	15398985.04	outside_funders_read.tsv, both printed names
+JDP from Public First Action in money	15350000.00	pfa_to_jdp_lines_read.tsv latest versions, line by line
+JDP from Public First Action in money lines	8	pfa_to_jdp_lines_read.tsv latest versions, line by line
+JDP from Public First Action in money first date	20260217	pfa_to_jdp_lines_read.tsv latest versions, line by line
+JDP from Public First Action in money last date	20260616	pfa_to_jdp_lines_read.tsv latest versions, line by line
+JDP from Public First Action in kind	48985.04	pfa_to_jdp_lines_read.tsv latest versions, line by line
+JDP from Public First Action in kind lines	2	pfa_to_jdp_lines_read.tsv latest versions, line by line
+JDP from Public First Action in kind first date	20260630	pfa_to_jdp_lines_read.tsv latest versions, line by line
+JDP from Public First Action in kind last date	20260630	pfa_to_jdp_lines_read.tsv latest versions, line by line
+C00928374 funder Public First Action Inc	12748985.04	outside_funders_read.tsv
+C00928374 funder PUBLIC FIRST	4239000.00	outside_funders_read.tsv
+C00928374 funder Public First Action	2650000.00	outside_funders_read.tsv
+C00928374 funder Bryson Gillette, LLC	1037128.33	outside_funders_read.tsv
+C00928374 funder Markov, Todor [Meta Superintelligence Labs]	150000.00	outside_funders_read.tsv
+C00928374 funder Leike, Jan [Anthropic]	100000.00	outside_funders_read.tsv
+C00928374 funder Sastry, Girish [Self Employed]	75000.00	outside_funders_read.tsv
+C00928374 funder STRONGER TOGETHER PA	13500.00	outside_funders_read.tsv
+C00923417 funder LEADING THE FUTURE / Leading The Future / Leading the Future	24500000.00	outside_funders_read.tsv
+C00923417 funder Conway, Ronald [SV Angel]	500000.00	outside_funders_read.tsv
+C00923417 funder CHAIN BRIDGE BANK, N.A.	27804.81	outside_funders_read.tsv
+C00946830 funder LARSEN, CHRISTIAN [RIPPLE]	4514411.93	outside_funders_read.tsv
+C00946830 funder RUTAN & TUCKER LLP	1500.00	outside_funders_read.tsv
+C00928069 funder Elevate America	1150000.00	outside_funders_read.tsv
+C00928069 funder Daniel, Ziegler [Anthropic PBC]	550000.00	outside_funders_read.tsv
+C00928069 funder Donavan, Liam [Self Employed]	250000.00	outside_funders_read.tsv
+C00928069 funder Ziegler, Daniel [Anthropic PBC]	240000.00	outside_funders_read.tsv
+C00928069 funder Ceron Uribe, Juan [OpenAI]	200000.00	outside_funders_read.tsv
+C00928069 funder AFT SOLIDARITY	150000.00	outside_funders_read.tsv
+C00928069 funder Mavrides, Dylan [Jane Street]	100000.00	outside_funders_read.tsv
+C00928069 funder YOU CAN PUSH BACK	75000.00	outside_funders_read.tsv
+C00949487 funder Guardrails Action, Inc.	2885075.20	outside_funders_read.tsv
+C00949487 funder Way To Win Action Fund, Inc.	250000.02	outside_funders_read.tsv
+C00949487 funder Ceron Uribe, Juan [OpenAI]	200000.00	outside_funders_read.tsv
+C00949487 funder Rising Tide Trust	200000.00	outside_funders_read.tsv
+C00949487 funder Eliosoff, Jacob [Calibrated Markets LLC]	100000.00	outside_funders_read.tsv
+C00949487 funder Mavrides, Dylan [Jane Street Capital]	100000.00	outside_funders_read.tsv
+C00949487 funder O'Farrell, John [Not Employed]	100000.00	outside_funders_read.tsv
+C00949487 funder West, Benjamin [Trajectory Labs PBC]	50000.00	outside_funders_read.tsv
+Dream NYC Ziegler lines sum	790000.00	outside_funders_read.tsv lines naming Anthropic
+Public First receipts	4910655.00	public_first_read.tsv
+Public First Anthropic PBC lines	3154900.00	public_first_read.tsv
+Public First line Amodei, Dario	1000000.00	public_first_read.tsv
+Public First line Lofgren, Peter	999900.00	public_first_read.tsv
+Public First line Kravec, Shauna	500000.00	public_first_read.tsv
+Public First line Leike, Jan	400000.00	public_first_read.tsv
+Public First line Joseph, Nicholas	250000.00	public_first_read.tsv
+Public First line Jermyn, Adam	5000.00	public_first_read.tsv
+gifts gross	263000.00	bores_counted_read.tsv counted
+gifts lines	80	bores_counted_read.tsv
+gifts names	47	bores_counted_read.tsv
+refunds total	108500.00	bores_refunds_read.tsv
+refunds lines	31	bores_refunds_read.tsv
+refunds 20260806 lines	30	bores_refunds_read.tsv
+refunds 20260806 total	105000.00	bores_refunds_read.tsv
+gifts net	154500.00	computed
+first report gross	168500.00	bores_counted_read.tsv file 1958064
+first report names	28	same
+first report lines	51	same
+first report general-election gifts	80500.00	bores_totals.tsv
+first report general-election lines	23	bores_totals.tsv
+Oct 20 gifts lines	38	bores_counted_read.tsv
+Oct 20 gifts names	20	same
+Oct 20 gifts usd	128000.00	same
+1941843.fec itemized lines	1093	record/1941843.fec Schedule A lines, not memo
+1941843.fec itemized lines dated 20251020	586	record/1941843.fec
+1958064.fec itemized lines	1093	record/1958064.fec Schedule A lines, not memo
+1958064.fec itemized lines dated 20251020	586	record/1958064.fec
+rank 1 NOTEMPLOYED	272053.42|113	employers_read.tsv file 1958064; key rechecked on record/1958064.fec
+rank 2 ANTHROPIC	168500.00|28	employers_read.tsv file 1958064; key rechecked on record/1958064.fec
+rank 3 OPENPHILANTHROPY	94940.00|16	employers_read.tsv file 1958064; key rechecked on record/1958064.fec
+rank 4 SELFEMPLOYED	85000.00|31	employers_read.tsv file 1958064; key rechecked on record/1958064.fec
+rank 5 OPENAI	56000.00|8	employers_read.tsv file 1958064; key rechecked on record/1958064.fec
+rank 6 GOOGLE	50000.00|12	employers_read.tsv file 1958064; key rechecked on record/1958064.fec
+rank 7 REDWOODRESEARCH	44900.00|7	employers_read.tsv file 1958064; key rechecked on record/1958064.fec
+rank 8 80000HOURS	28000.00|4	employers_read.tsv file 1958064; key rechecked on record/1958064.fec
+rank 9 METR	24500.00|4	employers_read.tsv file 1958064; key rechecked on record/1958064.fec
+rank 10 MICROSOFT	23000.00|4	employers_read.tsv file 1958064; key rechecked on record/1958064.fec
+joined 1958064 rank 1 NOTEMPLOYED	272053.42|113	tables/employers_joined_1958064.tsv
+joined 1958064 rank 2 ANTHROPIC	168500.00|28	tables/employers_joined_1958064.tsv
+joined 1958064 rank 3 Self Employed	96600.00|44	tables/employers_joined_1958064.tsv
+joined 1958064 rank 4 OPENPHILANTHROPY	94940.00|16	tables/employers_joined_1958064.tsv
+joined 1958064 rank 5 OpenAI	57000.00|9	tables/employers_joined_1958064.tsv
+joined 1958064 rank 6 GOOGLE	50000.00|12	tables/employers_joined_1958064.tsv
+joined 1958064 rank 7 REDWOODRESEARCH	44900.00|7	tables/employers_joined_1958064.tsv
+joined 1958064 rank 8 Palantir	32150.00|19	tables/employers_joined_1958064.tsv
+joined 1958064 rank 9 80000HOURS	28000.00|4	tables/employers_joined_1958064.tsv
+joined 1958064 rank 9 MATS	28000.00|4	tables/employers_joined_1958064.tsv
+joined 1958064 rank 11 Jane Street	27250.00|7	tables/employers_joined_1958064.tsv
+joined 1958064 rank 12 METR	24500.00|4	tables/employers_joined_1958064.tsv
+joined 1958064 rank 13 MICROSOFT	23000.00|4	tables/employers_joined_1958064.tsv
+joined 1958064 rank 14 EPOCHAI	21000.00|3	tables/employers_joined_1958064.tsv
+joined 1958064 rank 14 MACHINEINTELLIGENCERESEARCHINSTITUT	21000.00|3	tables/employers_joined_1958064.tsv
+joined 1941843 rank 1 NOTEMPLOYED	279553.42|114	tables/employers_joined_1941843.tsv
+joined 1941843 rank 2 ANTHROPIC	168500.00|28	tables/employers_joined_1941843.tsv
+joined 1941843 rank 3 OPENPHILANTHROPY	95190.00|17	tables/employers_joined_1941843.tsv
+joined 1941843 rank 4 Self Employed	94100.00|43	tables/employers_joined_1941843.tsv
+joined 1941843 rank 5 OpenAI	57000.00|9	tables/employers_joined_1941843.tsv
+joined 1941843 rank 6 GOOGLE	50000.00|12	tables/employers_joined_1941843.tsv
+joined 1941843 rank 7 REDWOODRESEARCH	44900.00|7	tables/employers_joined_1941843.tsv
+joined 1941843 rank 8 Palantir	32650.00|20	tables/employers_joined_1941843.tsv
+joined 1941843 rank 9 80000HOURS	28000.00|4	tables/employers_joined_1941843.tsv
+joined 1941843 rank 10 Jane Street	27250.00|7	tables/employers_joined_1941843.tsv
+joined 1941843 rank 11 METR	24500.00|4	tables/employers_joined_1941843.tsv
+joined 1941843 rank 12 MICROSOFT	23000.00|4	tables/employers_joined_1941843.tsv
+joined 1941843 rank 13 EPOCHAI	21000.00|3	tables/employers_joined_1941843.tsv
+joined 1941843 rank 13 MACHINEINTELLIGENCERESEARCHINSTITUT	21000.00|3	tables/employers_joined_1941843.tsv
+joined 1941843 rank 13 MATS	21000.00|3	tables/employers_joined_1941843.tsv
+primary Bores	37,637	ny12_primary_result.tsv
+primary Lasher	41,940	ny12_primary_result.tsv
+lobbying 736966	May/June 2025 ## A6453; S6953 ## Assembly member Alex Bores, staff member | NYS Senate Majority Program and Counsel Staff | Secretary to the Speaker ## Medina, Olga;	ny_lobbying_by_filing.tsv
+lobbying 748842	July/Aug 2025 ## A6453; S6953 ## Assembly member Alex Bores | Assembly member Alex Bores, staff member | Senator Kristen Gonzalez, staff member ## Medina, Olga; Clark, Jack;	ny_lobbying_by_filing.tsv
+lobbying 778251	July/Aug 2025 ## A6453; S6953 ## Assembly member Alex Bores | Assembly member Alex Bores, staff member | Senator Kristen Gonzalez, staff member ## Medina, Olga; Clark, Jack;	ny_lobbying_by_filing.tsv
+lobbying 757424	Sep/Oct 2025 ## A6453; S6953 ## Assembly member Alex Bores | Assembly member Alex Bores, staff member | Executive Chamber/Office of the Governor ## Medina, Olga; Clark, Jack; Jacobs, Rebecca;	ny_lobbying_by_filing.tsv
+lobbying 775362	Nov/Dec 2025 ## A6453 ## Assembly member Alex Bores | Assembly member Alex Bores, staff member | Executive Chamber/Office of the Governor | Senator Andrew Gounardes | Senator Andrew Gounardes, staff member ## Medina, Olga; Jacobs, Rebecca; Amodei, Dario;	ny_lobbying_by_filing.tsv

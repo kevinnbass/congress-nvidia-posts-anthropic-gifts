@@ -1,0 +1,26 @@
+{
+ "source": "body.html",
+ "source_sha256": "88e9cdb2d382ca153c24681cdb345d4876b65adfaf14622a4a673550c0ec5cb9",
+ "viewport_css_px": 760,
+ "scale": 3,
+ "serif_css": true,
+ "mark": "contributing an additional $20 million to Public First Action, bringing our total support to $40 million",
+ "context": "contributing an additional $20 million to Public First Action, bringing our total support to $40 million",
+ "marked": "contributing an additional $20 million to Public First Action, bringing our total support to $40 million",
+ "clip_css_px": {
+  "x": 18,
+  "y": 165,
+  "w": 724,
+  "h": 67.5
+ },
+ "crop_size": [
+  2172,
+  203
+ ],
+ "scripts_removed": true,
+ "network": "refused",
+ "address": "https://www.anthropic.com/news/donation-public-first-action",
+ "page_title": "Donating another $20 million to Public First Action",
+ "page_published": "2026-07-21",
+ "saved_copy_fetched_utc": "2026-11-12T17:42:21Z"
+}

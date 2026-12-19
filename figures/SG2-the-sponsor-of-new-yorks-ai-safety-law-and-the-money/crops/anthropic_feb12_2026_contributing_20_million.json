@@ -1,0 +1,28 @@
+{
+ "source": "body.html",
+ "source_sha256": "4c611de4bd5f6c8cba23ace46eba448109e94c101ab1393f0d32e59e784d2659",
+ "viewport_css_px": 760,
+ "scale": 3,
+ "serif_css": true,
+ "mark": "Anthropic is contributing $20 million to Public First Action",
+ "context": "For that reason, Anthropic is contributing $20 million to Public First Action",
+ "marked": "Anthropic is contributing $20 million to Public First Action",
+ "clip_css_px": {
+  "x": 18,
+  "y": 801.5,
+  "w": 724,
+  "h": 99.79999999999995
+ },
+ "crop_size": [
+  2172,
+  284
+ ],
+ "scripts_removed": true,
+ "network": "refused",
+ "trimmed_bottom_px": 15,
+ "note": "15 px trimmed from the bottom (the tips of a fourth line), so that three whole lines show; border redrawn",
+ "address": "https://www.anthropic.com/news/donate-public-first-action",
+ "page_title": "Anthropic is donating $20 million to Public First Action",
+ "page_published": "2026-02-12",
+ "saved_copy_fetched_utc": "2026-11-12T17:42:21Z"
+}

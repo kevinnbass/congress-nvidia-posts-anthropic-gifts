@@ -1,0 +1,497 @@
+file	rank	group	row	printed_string	key	lines	names	usd
+1958064	1	Not Employed	group (key alone)		NOTEMPLOYED	163	113	272053.42
+1958064	2	Anthropic	group (key alone)		ANTHROPIC	51	28	168500.00
+1958064	3	Self Employed	joined group		SELF+SELFEMPLOYED	55	44	96600.00
+1958064	3	Self Employed	join: a printed string	Self Employed	SELFEMPLOYED	35	26	75500.00
+1958064	3	Self Employed	join: a printed string	Self	SELF	14	12	11350.00
+1958064	3	Self Employed	join: a printed string	SELF-EMPLOYED	SELFEMPLOYED	3	3	5000.00
+1958064	3	Self Employed	join: a printed string	Self-Employed	SELFEMPLOYED	1	1	2500.00
+1958064	3	Self Employed	join: a printed string	SELF EMPLOYED	SELFEMPLOYED	1	1	2000.00
+1958064	3	Self Employed	join: a printed string	SELF	SELF	1	1	250.00
+1958064	4	Open Philanthropy	group (key alone)		OPENPHILANTHROPY	32	16	94940.00
+1958064	5	OpenAI	joined group		OPENAI+OPENAILP	20	9	57000.00
+1958064	5	OpenAI	join: a printed string	OpenAI	OPENAI	17	7	49000.00
+1958064	5	OpenAI	join: a printed string	Open AI	OPENAI	2	1	7000.00
+1958064	5	OpenAI	join: a printed string	OPENAI, LP	OPENAILP	1	1	1000.00
+1958064	6	Google	group (key alone)		GOOGLE	18	12	50000.00
+1958064	7	Redwood Research	group (key alone)		REDWOODRESEARCH	13	7	44900.00
+1958064	8	Palantir	joined group		PALANTIR+PALANTIRTECHNOLOGIES	23	19	32150.00
+1958064	8	Palantir	join: a printed string	Palantir	PALANTIR	9	7	11400.00
+1958064	8	Palantir	join: a printed string	Palantir Technologies	PALANTIRTECHNOLOGIES	8	8	9000.00
+1958064	8	Palantir	join: a printed string	Palantir Technologies Inc.	PALANTIRTECHNOLOGIES	2	1	7000.00
+1958064	8	Palantir	join: a printed string	Palantir Technologies, Inc.	PALANTIRTECHNOLOGIES	3	2	3750.00
+1958064	8	Palantir	join: a printed string	PALANTIR TECHNOLOGIES	PALANTIRTECHNOLOGIES	1	1	1000.00
+1958064	9	80000 Hours	group (key alone)		80000HOURS	8	4	28000.00
+1958064	9	MATS	joined group		MATS+MATSRESEARCH	8	4	28000.00
+1958064	9	MATS	join: a printed string	MATS	MATS	4	2	14000.00
+1958064	9	MATS	join: a printed string	MATS Research	MATSRESEARCH	2	1	7000.00
+1958064	9	MATS	join: a printed string	MATS Research, Inc.	MATSRESEARCH	2	1	7000.00
+1958064	11	Jane Street	joined group		JANESTREET+JANESTREETCAPITAL+JANESTREETGROUP	10	7	27250.00
+1958064	11	Jane Street	join: a printed string	Jane Street	JANESTREET	6	4	17500.00
+1958064	11	Jane Street	join: a printed string	Jane Street Capital	JANESTREETCAPITAL	3	2	9500.00
+1958064	11	Jane Street	join: a printed string	Jane Street Group	JANESTREETGROUP	1	1	250.00
+1958064	12	METR	group (key alone)		METR	7	4	24500.00
+1958064	13	Microsoft	group (key alone)		MICROSOFT	8	4	23000.00
+1958064	14	Epoch AI	group (key alone)		EPOCHAI	6	3	21000.00
+1958064	14	Machine Intelligence Research Institut	group (key alone)		MACHINEINTELLIGENCERESEARCHINSTITUT	6	3	21000.00
+1958064	16	Meta	group (key alone)		META	6	4	16000.00
+1958064	17	Lightcone Infrastructure	group (key alone)		LIGHTCONEINFRASTRUCTURE	5	3	15000.00
+1958064	18	Centre For Effective Altruism	group (key alone)		CENTREFOREFFECTIVEALTRUISM	4	2	14000.00
+1958064	18	Miaplaza	group (key alone)		MIAPLAZA	4	2	14000.00
+1958064	18	PDT Partners	group (key alone)		PDTPARTNERS	4	2	14000.00
+1958064	18	UC Berkeley	group (key alone)		UCBERKELEY	4	2	14000.00
+1958064	22	Palisade Research	group (key alone)		PALISADERESEARCH	4	2	12000.00
+1958064	23	Harvard University	group (key alone)		HARVARDUNIVERSITY	3	2	10500.00
+1958064	24	CEA	group (key alone)		CEA	3	2	9000.00
+1958064	25	Cornerstone Research	group (key alone)		CORNERSTONERESEARCH	4	3	8500.00
+1958064	26	Secure AI Project	group (key alone)		SECUREAIPROJECT	3	2	8400.00
+1958064	27	Proskauer	group (key alone)		PROSKAUER	3	2	8000.00
+1958064	28	DoorDash	group (key alone)		DOORDASH	3	2	7250.00
+1958064	29	ACADEMIA.EDU	group (key alone)		ACADEMIAEDU	3	1	7000.00
+1958064	29	AI Futures Project	group (key alone)		AIFUTURESPROJECT	2	1	7000.00
+1958064	29	AI Lab Watch	group (key alone)		AILABWATCH	2	1	7000.00
+1958064	29	AI POLICY NETWORK	group (key alone)		AIPOLICYNETWORK	2	1	7000.00
+1958064	29	Alignment Research Center	group (key alone)		ALIGNMENTRESEARCHCENTER	2	1	7000.00
+1958064	29	All Me Flowers	group (key alone)		ALLMEFLOWERS	2	1	7000.00
+1958064	29	Animal Outlook	group (key alone)		ANIMALOUTLOOK	2	1	7000.00
+1958064	29	Apple	group (key alone)		APPLE	2	1	7000.00
+1958064	29	ARIA	group (key alone)		ARIA	2	1	7000.00
+1958064	29	Aurora Innovation	group (key alone)		AURORAINNOVATION	2	1	7000.00
+1958064	29	AVERI	group (key alone)		AVERI	2	1	7000.00
+1958064	29	Ben West	group (key alone)		BENWEST	2	1	7000.00
+1958064	29	Berkeley Existential Risk Initiative	group (key alone)		BERKELEYEXISTENTIALRISKINITIATIVE	3	1	7000.00
+1958064	29	Black Canyon Consulting	group (key alone)		BLACKCANYONCONSULTING	2	1	7000.00
+1958064	29	Blake Borgeson	group (key alone)		BLAKEBORGESON	2	1	7000.00
+1958064	29	Burnbot	group (key alone)		BURNBOT	2	1	7000.00
+1958064	29	Calaveras AI	group (key alone)		CALAVERASAI	2	1	7000.00
+1958064	29	Caleb Biddulph	group (key alone)		CALEBBIDDULPH	3	1	7000.00
+1958064	29	Calibrated Markets LLC	group (key alone)		CALIBRATEDMARKETS	2	1	7000.00
+1958064	29	Carnegie Mellon University	group (key alone)		CARNEGIEMELLONUNIVERSITY	2	1	7000.00
+1958064	29	Chapter	group (key alone)		CHAPTER	2	1	7000.00
+1958064	29	Children's Council	group (key alone)		CHILDRENSCOUNCIL	2	1	7000.00
+1958064	29	CivAI	group (key alone)		CIVAI	2	1	7000.00
+1958064	29	Clarity AI Research	group (key alone)		CLARITYAIRESEARCH	2	1	7000.00
+1958064	29	Confusion Capital, Inc.	group (key alone)		CONFUSIONCAPITAL	2	1	7000.00
+1958064	29	Coordinates Operations	group (key alone)		COORDINATESOPERATIONS	2	1	7000.00
+1958064	29	Datadog	group (key alone)		DATADOG	2	1	7000.00
+1958064	29	Deepmind	group (key alone)		DEEPMIND	2	1	7000.00
+1958064	29	DYNAMICARE HEALTH	group (key alone)		DYNAMICAREHEALTH	2	1	7000.00
+1958064	29	Earnings Stream LLC	group (key alone)		EARNINGSSTREAM	2	1	7000.00
+1958064	29	Eleos AI Research	group (key alone)		ELEOSAIRESEARCH	2	1	7000.00
+1958064	29	Elliot Olds	group (key alone)		ELLIOTOLDS	2	1	7000.00
+1958064	29	Encompass Senior Solutions	group (key alone)		ENCOMPASSSENIORSOLUTIONS	2	1	7000.00
+1958064	29	Everlaw	group (key alone)		EVERLAW	3	1	7000.00
+1958064	29	Fannie Mae	group (key alone)		FANNIEMAE	2	1	7000.00
+1958064	29	FAR.AI	group (key alone)		FARAI	2	1	7000.00
+1958064	29	Five Rings	group (key alone)		FIVERINGS	2	1	7000.00
+1958064	29	FUTURE OF LIFE INSTITUTE	group (key alone)		FUTUREOFLIFEINSTITUTE	2	1	7000.00
+1958064	29	Geometric Wealth Advisors	group (key alone)		GEOMETRICWEALTHADVISORS	2	1	7000.00
+1958064	29	Girish Sastry	group (key alone)		GIRISHSASTRY	2	1	7000.00
+1958064	29	Golden Gate Institute For AI	group (key alone)		GOLDENGATEINSTITUTEFORAI	2	1	7000.00
+1958064	29	Head Of Business Operations	group (key alone)		HEADOFBUSINESSOPERATIONS	2	1	7000.00
+1958064	29	Hudson River Trading	group (key alone)		HUDSONRIVERTRADING	2	1	7000.00
+1958064	29	Human Union Data, Inc.	group (key alone)		HUMANUNIONDATA	2	1	7000.00
+1958064	29	Inst. For AI Policy And Strategy	group (key alone)		INSTFORAIPOLICYANDSTRATEGY	2	1	7000.00
+1958064	29	John Yan	group (key alone)		JOHNYAN	2	1	7000.00
+1958064	29	JS	group (key alone)		JS	2	1	7000.00
+1958064	29	Kairos AI Project, Inc.	group (key alone)		KAIROSAIPROJECT	2	1	7000.00
+1958064	29	Karson Elmgren	group (key alone)		KARSONELMGREN	2	1	7000.00
+1958064	29	Lantern Bioworks	group (key alone)		LANTERNBIOWORKS	2	1	7000.00
+1958064	29	Liam Donovan	group (key alone)		LIAMDONOVAN	3	1	7000.00
+1958064	29	Li Physiatry	group (key alone)		LIPHYSIATRY	2	1	7000.00
+1958064	29	Longview Philanthropy	group (key alone)		LONGVIEWPHILANTHROPY	2	1	7000.00
+1958064	29	Lorien	group (key alone)		LORIEN	2	1	7000.00
+1958064	29	Manifund	group (key alone)		MANIFUND	2	1	7000.00
+1958064	29	Max Welfare	group (key alone)		MAXWELFARE	2	1	7000.00
+1958064	29	Miaplaza Germany GMVH	group (key alone)		MIAPLAZAGERMANYGMVH	2	1	7000.00
+1958064	29	Mithrl	group (key alone)		MITHRL	2	1	7000.00
+1958064	29	NABET-CWA Local 16	group (key alone)		NABETCWALOCAL16	2	1	7000.00
+1958064	29	Nessel Development	group (key alone)		NESSELDEVELOPMENT	2	1	7000.00
+1958064	29	New York University	group (key alone)		NEWYORKUNIVERSITY	2	1	7000.00
+1958064	29	North Sea Analytics Co	group (key alone)		NORTHSEAANALYTICSCO	2	1	7000.00
+1958064	29	Northwell Health	group (key alone)		NORTHWELLHEALTH	2	1	7000.00
+1958064	29	NTT Research	group (key alone)		NTTRESEARCH	3	1	7000.00
+1958064	29	Open Labs, LLC	group (key alone)		OPENLABS	2	1	7000.00
+1958064	29	Pastel Health, Inc.	group (key alone)		PASTELHEALTH	2	1	7000.00
+1958064	29	Peter Mccluskey	group (key alone)		PETERMCCLUSKEY	2	1	7000.00
+1958064	29	PIRG	group (key alone)		PIRG	2	1	7000.00
+1958064	29	Polycam	group (key alone)		POLYCAM	2	1	7000.00
+1958064	29	Protective Equipment, Inc.	group (key alone)		PROTECTIVEEQUIPMENT	2	1	7000.00
+1958064	29	Pure Storage	group (key alone)		PURESTORAGE	2	1	7000.00
+1958064	29	Rainfall Ventures	group (key alone)		RAINFALLVENTURES	2	1	7000.00
+1958064	29	Release Recovery	group (key alone)		RELEASERECOVERY	2	2	7000.00
+1958064	29	Remote.Com	group (key alone)		REMOTECOM	2	1	7000.00
+1958064	29	Rethink Priorities	group (key alone)		RETHINKPRIORITIES	3	1	7000.00
+1958064	29	Sacred Heart Cathedral Preperatory	group (key alone)		SACREDHEARTCATHEDRALPREPERATORY	2	1	7000.00
+1958064	29	Safe SuperIntelligence	group (key alone)		SAFESUPERINTELLIGENCE	2	1	7000.00
+1958064	29	Second Dinner	group (key alone)		SECONDDINNER	2	1	7000.00
+1958064	29	SecureBio	group (key alone)		SECUREBIO	2	1	7000.00
+1958064	29	Secure Talent	group (key alone)		SECURETALENT	2	1	7000.00
+1958064	29	Teradata	group (key alone)		TERADATA	2	1	7000.00
+1958064	29	Timothy Telleen-Lawton	group (key alone)		TIMOTHYTELLEENLAWTON	2	1	7000.00
+1958064	29	UC Davis	group (key alone)		UCDAVIS	2	1	7000.00
+1958064	29	UCSF	group (key alone)		UCSF	2	1	7000.00
+1958064	29	UMD	group (key alone)		UMD	3	1	7000.00
+1958064	29	University Of Illinois Urbana - Champa	group (key alone)		UNIVERSITYOFILLINOISURBANACHAMPA	2	1	7000.00
+1958064	29	University Of Washington	group (key alone)		UNIVERSITYOFWASHINGTON	2	1	7000.00
+1958064	29	Vanta	group (key alone)		VANTA	2	1	7000.00
+1958064	29	Varuna AI, Inc.	group (key alone)		VARUNAAI	2	1	7000.00
+1958064	29	Verily	group (key alone)		VERILY	2	1	7000.00
+1958064	29	VShift	group (key alone)		VSHIFT	2	1	7000.00
+1958064	29	Wrapbook	group (key alone)		WRAPBOOK	2	1	7000.00
+1958064	29	XYZ Venture Capital	group (key alone)		XYZVENTURECAPITAL	2	1	7000.00
+1958064	29	Zbay, LLC	group (key alone)		ZBAY	2	1	7000.00
+1958064	123	United States Postal Service	group (key alone)		UNITEDSTATESPOSTALSERVICE	3	1	6975.00
+1958064	124	Adobe	group (key alone)		ADOBE	2	1	5000.00
+1958064	124	Bronstein Properties	group (key alone)		BRONSTEINPROPERTIES	3	3	5000.00
+1958064	124	Electrification Coalition	group (key alone)		ELECTRIFICATIONCOALITION	2	1	5000.00
+1958064	124	Monday.Com	group (key alone)		MONDAYCOM	2	1	5000.00
+1958064	124	THE ASHLEY GROUP	group (key alone)		THEASHLEYGROUP	2	1	5000.00
+1958064	124	Vantor	group (key alone)		VANTOR	2	1	5000.00
+1958064	130	Bridgewater Associates	group (key alone)		BRIDGEWATERASSOCIATES	3	3	4750.00
+1958064	131	MTA	group (key alone)		MTA	3	1	4500.00
+1958064	132	Formerly 80,000 Hours, LawAI	group (key alone)		FORMERLY80000HOURSLAWAI	4	1	4000.00
+1958064	132	Oyster Technologies, Inc.	group (key alone)		OYSTERTECHNOLOGIES	2	1	4000.00
+1958064	132	University Of Toronto	group (key alone)		UNIVERSITYOFTORONTO	2	1	4000.00
+1958064	135	Aeon Nexus	group (key alone)		AEONNEXUS	1	1	3500.00
+1958064	135	Allen & Company LLC	group (key alone)		ALLENCOMPANY	1	1	3500.00
+1958064	135	American Security Fund & Foundation	group (key alone)		AMERICANSECURITYFUNDFOUNDATION	1	1	3500.00
+1958064	135	Arsi Sefaj	group (key alone)		ARSISEFAJ	1	1	3500.00
+1958064	135	Bain & Company	group (key alone)		BAINCOMPANY	1	1	3500.00
+1958064	135	Bloomberg LP	group (key alone)		BLOOMBERGLP	1	1	3500.00
+1958064	135	Complete Skin MD	group (key alone)		COMPLETESKINMD	1	1	3500.00
+1958064	135	Corpus	group (key alone)		CORPUS	1	1	3500.00
+1958064	135	Dragonfly Digital Management, LLC	group (key alone)		DRAGONFLYDIGITALMANAGEMENT	1	1	3500.00
+1958064	135	Elliott Imvestment Management	group (key alone)		ELLIOTTIMVESTMENTMANAGEMENT	1	1	3500.00
+1958064	135	Firetiger	group (key alone)		FIRETIGER	1	1	3500.00
+1958064	135	Fractal Ambit, LLC	group (key alone)		FRACTALAMBIT	1	1	3500.00
+1958064	135	GSR	group (key alone)		GSR	1	1	3500.00
+1958064	135	HORIZON INSTITUTE FOR PUBLIC SERVICE	group (key alone)		HORIZONINSTITUTEFORPUBLICSERVICE	1	1	3500.00
+1958064	135	Jean Fan Colson	group (key alone)		JEANFANCOLSON	1	1	3500.00
+1958064	135	MirRam Group	group (key alone)		MIRRAMGROUP	1	1	3500.00
+1958064	135	NAACP LDF	group (key alone)		NAACPLDF	1	1	3500.00
+1958064	135	National Liability And Fire Insurance	group (key alone)		NATIONALLIABILITYANDFIREINSURANCE	1	1	3500.00
+1958064	135	Nominal	group (key alone)		NOMINAL	1	1	3500.00
+1958064	135	Qualtrics	group (key alone)		QUALTRICS	1	1	3500.00
+1958064	135	Ribbon Health	group (key alone)		RIBBONHEALTH	1	1	3500.00
+1958064	135	Sessa Capital	group (key alone)		SESSACAPITAL	1	1	3500.00
+1958064	135	SIMPSON THACHER & BARTLETT LLP	group (key alone)		SIMPSONTHACHERBARTLETT	1	1	3500.00
+1958064	135	Tapestry	group (key alone)		TAPESTRY	1	1	3500.00
+1958064	135	Treeswift	group (key alone)		TREESWIFT	1	1	3500.00
+1958064	135	Wingspan	group (key alone)		WINGSPAN	1	1	3500.00
+1958064	161	Claire Wang	group (key alone)		CLAIREWANG	1	1	3300.00
+1958064	162	Chelseatown	group (key alone)		CHELSEATOWN	3	1	3000.00
+1958064	162	Eastern Engineered Wood Prod	group (key alone)		EASTERNENGINEEREDWOODPROD	1	1	3000.00
+1958064	162	Roivant	group (key alone)		ROIVANT	1	1	3000.00
+1958064	162	Typesafe AI	group (key alone)		TYPESAFEAI	2	1	3000.00
+1958064	166	Advance Publications, Inc.	group (key alone)		ADVANCEPUBLICATIONS	1	1	2500.00
+1958064	166	Arkhouse	group (key alone)		ARKHOUSE	1	1	2500.00
+1958064	166	Distyl AI	group (key alone)		DISTYLAI	1	1	2500.00
+1958064	166	Green For All	group (key alone)		GREENFORALL	1	1	2500.00
+1958064	166	IBM	group (key alone)		IBM	1	1	2500.00
+1958064	166	Kauff Mcguire & Margolis Llp	group (key alone)		KAUFFMCGUIREMARGOLIS	1	1	2500.00
+1958064	166	KINETIC PARTNERS	group (key alone)		KINETICPARTNERS	1	1	2500.00
+1958064	166	Merson Law	group (key alone)		MERSONLAW	1	1	2500.00
+1958064	166	Principia Labs	group (key alone)		PRINCIPIALABS	1	1	2500.00
+1958064	166	RADIQAL LLC	group (key alone)		RADIQAL	1	1	2500.00
+1958064	166	Safe AI Fund	group (key alone)		SAFEAIFUND	1	1	2500.00
+1958064	166	The McPherson Group	group (key alone)		THEMCPHERSONGROUP	1	1	2500.00
+1958064	178	Alliance For Downtown New York	group (key alone)		ALLIANCEFORDOWNTOWNNEWYORK	1	1	2000.00
+1958064	178	Americans For Responsible Innovation	group (key alone)		AMERICANSFORRESPONSIBLEINNOVATION	1	1	2000.00
+1958064	178	Cambridge Boston Alignment Initiative	group (key alone)		CAMBRIDGEBOSTONALIGNMENTINITIATIVE	2	1	2000.00
+1958064	178	Columbia University	group (key alone)		COLUMBIAUNIVERSITY	2	2	2000.00
+1958064	178	ConductorAI	group (key alone)		CONDUCTORAI	2	1	2000.00
+1958064	178	Food Policy Pathways	group (key alone)		FOODPOLICYPATHWAYS	1	1	2000.00
+1958064	178	Harvey	group (key alone)		HARVEY	1	1	2000.00
+1958064	178	Havenly Ventures	group (key alone)		HAVENLYVENTURES	1	1	2000.00
+1958064	178	Lincoln Clinic	group (key alone)		LINCOLNCLINIC	1	1	2000.00
+1958064	178	McKinsey & Company	group (key alone)		MCKINSEYCOMPANY	1	1	2000.00
+1958064	178	NYU	group (key alone)		NYU	1	1	2000.00
+1958064	178	Od&A	group (key alone)		ODA	1	1	2000.00
+1958064	178	Warespace	group (key alone)		WARESPACE	1	1	2000.00
+1958064	191	Randa	group (key alone)		RANDA	1	1	1800.00
+1958064	192	Promise	group (key alone)		PROMISE	4	4	1750.00
+1958064	193	Haves Pine & Seligman	group (key alone)		HAVESPINESELIGMAN	1	1	1500.00
+1958064	193	Republic Partners, LLC	group (key alone)		REPUBLICPARTNERS	1	1	1500.00
+1958064	193	Stanford	group (key alone)		STANFORD	2	2	1500.00
+1958064	196	University Of Massachusetts	group (key alone)		UNIVERSITYOFMASSACHUSETTS	2	1	1400.00
+1958064	197	Philip Foster Farm	group (key alone)		PHILIPFOSTERFARM	3	1	1275.00
+1958064	198	Aline Technologies	group (key alone)		ALINETECHNOLOGIES	2	1	1250.00
+1958064	198	Govini	group (key alone)		GOVINI	2	2	1250.00
+1958064	198	Statewide Public Affairs	group (key alone)		STATEWIDEPUBLICAFFAIRS	3	3	1250.00
+1958064	201	Tim Hua	group (key alone)		TIMHUA	1	1	1200.00
+1958064	202	Hiltzik Strategies	group (key alone)		HILTZIKSTRATEGIES	1	1	1100.00
+1958064	202	Paul Hastings	group (key alone)		PAULHASTINGS	2	1	1100.00
+1958064	204	HealthcareAgents	group (key alone)		HEALTHCAREAGENTS	2	1	1050.00
+1958064	205	ALAN M. FRANKLIN P.C.	group (key alone)		ALANMFRANKLIN	2	1	1000.00
+1958064	205	Alphabet	group (key alone)		ALPHABET	1	1	1000.00
+1958064	205	American Express	group (key alone)		AMERICANEXPRESS	1	1	1000.00
+1958064	205	Anduril Industries	group (key alone)		ANDURILINDUSTRIES	1	1	1000.00
+1958064	205	Arena	group (key alone)		ARENA	1	1	1000.00
+1958064	205	Baker & Hostetler LLP	group (key alone)		BAKERHOSTETLER	1	1	1000.00
+1958064	205	Bezos Earth Fund	group (key alone)		BEZOSEARTHFUND	1	1	1000.00
+1958064	205	Broadridge Financial	group (key alone)		BROADRIDGEFINANCIAL	1	1	1000.00
+1958064	205	Brown Rudnick LLP	group (key alone)		BROWNRUDNICK	1	1	1000.00
+1958064	205	Capital One	group (key alone)		CAPITALONE	1	1	1000.00
+1958064	205	Center For AI Safety	group (key alone)		CENTERFORAISAFETY	1	1	1000.00
+1958064	205	Clinton Foundation	group (key alone)		CLINTONFOUNDATION	1	1	1000.00
+1958064	205	Cornell Tech	group (key alone)		CORNELLTECH	1	1	1000.00
+1958064	205	Curran	group (key alone)		CURRAN	1	1	1000.00
+1958064	205	DevRev	group (key alone)		DEVREV	1	1	1000.00
+1958064	205	Dmitriy Khripkov	group (key alone)		DMITRIYKHRIPKOV	1	1	1000.00
+1958064	205	Elicit Research PBC	group (key alone)		ELICITRESEARCH	1	1	1000.00
+1958064	205	Emu Health	group (key alone)		EMUHEALTH	1	1	1000.00
+1958064	205	Equal Justice Works	group (key alone)		EQUALJUSTICEWORKS	1	1	1000.00
+1958064	205	Frankfurt Kurnit Klein And Selz PC	group (key alone)		FRANKFURTKURNITKLEINANDSELZ	1	1	1000.00
+1958064	205	Gainwell Technologies	group (key alone)		GAINWELLTECHNOLOGIES	1	1	1000.00
+1958064	205	Greystone	group (key alone)		GREYSTONE	1	1	1000.00
+1958064	205	Hoffman Management	group (key alone)		HOFFMANMANAGEMENT	1	1	1000.00
+1958064	205	Jackson Dean	group (key alone)		JACKSONDEAN	1	1	1000.00
+1958064	205	King & Spalding	group (key alone)		KINGSPALDING	1	1	1000.00
+1958064	205	Legal Advocates For Safe Science And T	group (key alone)		LEGALADVOCATESFORSAFESCIENCEANDT	1	1	1000.00
+1958064	205	Liakas Law, P.C.	group (key alone)		LIAKASLAW	1	1	1000.00
+1958064	205	Lionheart Ventures	group (key alone)		LIONHEARTVENTURES	1	1	1000.00
+1958064	205	LSSCNY	group (key alone)		LSSCNY	1	1	1000.00
+1958064	205	M10 Investments	group (key alone)		M10INVESTMENTS	1	1	1000.00
+1958064	205	Mansa Equity Partners	group (key alone)		MANSAEQUITYPARTNERS	1	1	1000.00
+1958064	205	Me	group (key alone)		ME	1	1	1000.00
+1958064	205	Minsphere / Shreya Amin	group (key alone)		MINSPHERESHREYAAMIN	1	1	1000.00
+1958064	205	Mobile First LLC	group (key alone)		MOBILEFIRST	1	1	1000.00
+1958064	205	Montefiore	group (key alone)		MONTEFIORE	1	1	1000.00
+1958064	205	Non Individual Donation	group (key alone)		NONINDIVIDUALDONATION	1	1	1000.00
+1958064	205	NYAA	group (key alone)		NYAA	1	1	1000.00
+1958064	205	Olivia Nicoletti	group (key alone)		OLIVIANICOLETTI	1	1	1000.00
+1958064	205	Patrick Long Law Firm, P.C.	group (key alone)		PATRICKLONGLAWFIRM	1	1	1000.00
+1958064	205	Percepta	group (key alone)		PERCEPTA	1	1	1000.00
+1958064	205	Plaid	group (key alone)		PLAID	1	1	1000.00
+1958064	205	Quantified Uncertainty Research Instit	group (key alone)		QUANTIFIEDUNCERTAINTYRESEARCHINSTIT	1	1	1000.00
+1958064	205	Red+Blue Strategies	group (key alone)		REDBLUESTRATEGIES	1	1	1000.00
+1958064	205	Sagaser Watkins Wieland PC	group (key alone)		SAGASERWATKINSWIELAND	2	1	1000.00
+1958064	205	SelectIQ	group (key alone)		SELECTIQ	1	1	1000.00
+1958064	205	Shatzkin Systems, Inc.	group (key alone)		SHATZKINSYSTEMS	1	1	1000.00
+1958064	205	Singer Capital	group (key alone)		SINGERCAPITAL	1	1	1000.00
+1958064	205	SpaceX	group (key alone)		SPACEX	1	1	1000.00
+1958064	205	State Of Pennsylvania	group (key alone)		STATEOFPENNSYLVANIA	1	1	1000.00
+1958064	205	TemPositions, Inc.	group (key alone)		TEMPOSITIONS	1	1	1000.00
+1958064	205	The Jewish Board	group (key alone)		THEJEWISHBOARD	1	1	1000.00
+1958064	205	UCSB	group (key alone)		UCSB	1	1	1000.00
+1958064	205	University Of Miami	group (key alone)		UNIVERSITYOFMIAMI	1	1	1000.00
+1958064	205	US Government	group (key alone)		USGOVERNMENT	1	1	1000.00
+1958064	205	UT Austin	group (key alone)		UTAUSTIN	1	1	1000.00
+1958064	205	Vegan Grants	group (key alone)		VEGANGRANTS	1	1	1000.00
+1958064	205	Walrus Security	group (key alone)		WALRUSSECURITY	1	1	1000.00
+1958064	205	Weill Cornell Medicine	group (key alone)		WEILLCORNELLMEDICINE	1	1	1000.00
+1958064	205	Yelp	group (key alone)		YELP	1	1	1000.00
+1958064	264	Infosys Ltd	group (key alone)		INFOSYSLTD	1	1	900.00
+1958064	265	MIRI	group (key alone)		MIRI	2	1	800.00
+1958064	266	Amazon	group (key alone)		AMAZON	2	2	750.00
+1958064	266	Cornell University	group (key alone)		CORNELLUNIVERSITY	2	2	750.00
+1958064	266	Ross Stores	group (key alone)		ROSSSTORES	2	1	750.00
+1958064	266	Waymo	group (key alone)		WAYMO	2	2	750.00
+1958064	270	IPG Health	group (key alone)		IPGHEALTH	1	1	681.58
+1958064	271	Attentive Mobile, Inc.	group (key alone)		ATTENTIVEMOBILE	2	1	600.00
+1958064	272	Shashank Shamshabad	group (key alone)		SHASHANKSHAMSHABAD	2	1	520.00
+1958064	273	AFFINE	group (key alone)		AFFINE	1	1	500.00
+1958064	273	Alexander Mark	group (key alone)		ALEXANDERMARK	1	1	500.00
+1958064	273	Arena Destination Marketing	group (key alone)		ARENADESTINATIONMARKETING	1	1	500.00
+1958064	273	Aspire Health Alliance	group (key alone)		ASPIREHEALTHALLIANCE	1	1	500.00
+1958064	273	Associate Professor	group (key alone)		ASSOCIATEPROFESSOR	1	1	500.00
+1958064	273	BENJAMIN KALLOS ATTORNEY AT LA	group (key alone)		BENJAMINKALLOSATTORNEYATLA	1	1	500.00
+1958064	273	Binghamton University	group (key alone)		BINGHAMTONUNIVERSITY	1	1	500.00
+1958064	273	Bleichmar Fonti & Auld	group (key alone)		BLEICHMARFONTIAULD	2	1	500.00
+1958064	273	Boston Dynamics	group (key alone)		BOSTONDYNAMICS	1	1	500.00
+1958064	273	BRENNAN CENTER FOR JUSTICE	group (key alone)		BRENNANCENTERFORJUSTICE	1	1	500.00
+1958064	273	Brigham And Women's Hospital	group (key alone)		BRIGHAMANDWOMENSHOSPITAL	1	1	500.00
+1958064	273	Brixton Bio	group (key alone)		BRIXTONBIO	1	1	500.00
+1958064	273	Broad Reach	group (key alone)		BROADREACH	1	1	500.00
+1958064	273	Cantilever, Inc.	group (key alone)		CANTILEVER	1	1	500.00
+1958064	273	Case Western Reserve University	group (key alone)		CASEWESTERNRESERVEUNIVERSITY	1	1	500.00
+1958064	273	Cisco	group (key alone)		CISCO	1	1	500.00
+1958064	273	Coney Island Hospital	group (key alone)		CONEYISLANDHOSPITAL	1	1	500.00
+1958064	273	Constellation	group (key alone)		CONSTELLATION	1	1	500.00
+1958064	273	Cravath, Swaine & Moore LLP	group (key alone)		CRAVATHSWAINEMOORE	1	1	500.00
+1958064	273	Davidoff Hutcher & Citron	group (key alone)		DAVIDOFFHUTCHERCITRON	1	1	500.00
+1958064	273	Dermot Company	group (key alone)		DERMOTCOMPANY	1	1	500.00
+1958064	273	Dynamic Medical Services	group (key alone)		DYNAMICMEDICALSERVICES	1	1	500.00
+1958064	273	EA Funds	group (key alone)		EAFUNDS	1	1	500.00
+1958064	273	East Midtown Partnership	group (key alone)		EASTMIDTOWNPARTNERSHIP	1	1	500.00
+1958064	273	Enlighten Clinical Solutions	group (key alone)		ENLIGHTENCLINICALSOLUTIONS	1	1	500.00
+1958064	273	Founder	group (key alone)		FOUNDER	1	1	500.00
+1958064	273	Gecko Robotics	group (key alone)		GECKOROBOTICS	1	1	500.00
+1958064	273	Genesis10	group (key alone)		GENESIS10	1	1	500.00
+1958064	273	Georgia Tech	group (key alone)		GEORGIATECH	1	1	500.00
+1958064	273	Grand Central Partnership	group (key alone)		GRANDCENTRALPARTNERSHIP	1	1	500.00
+1958064	273	Greenberg Traurig, LLP	group (key alone)		GREENBERGTRAURIG	1	1	500.00
+1958064	273	Hogan Lovells	group (key alone)		HOGANLOVELLS	1	1	500.00
+1958064	273	HP	group (key alone)		HP	1	1	500.00
+1958064	273	Hudson	group (key alone)		HUDSON	1	1	500.00
+1958064	273	ITI	group (key alone)		ITI	1	1	500.00
+1958064	273	Johns Hopkins Center For Health Securi	group (key alone)		JOHNSHOPKINSCENTERFORHEALTHSECURI	2	2	500.00
+1958064	273	John Treadway	group (key alone)		JOHNTREADWAY	1	1	500.00
+1958064	273	Kirkland & Ellis	group (key alone)		KIRKLANDELLIS	2	2	500.00
+1958064	273	KPMG LLP	group (key alone)		KPMG	1	1	500.00
+1958064	273	Loeb & Loeb LLP	group (key alone)		LOEBLOEB	1	1	500.00
+1958064	273	Longview	group (key alone)		LONGVIEW	1	1	500.00
+1958064	273	Manifest Cyber	group (key alone)		MANIFESTCYBER	1	1	500.00
+1958064	273	Mass General Brigham	group (key alone)		MASSGENERALBRIGHAM	1	1	500.00
+1958064	273	MATS Program	group (key alone)		MATSPROGRAM	1	1	500.00
+1958064	273	Mercuria	group (key alone)		MERCURIA	1	1	500.00
+1958064	273	Mercury	group (key alone)		MERCURY	1	1	500.00
+1958064	273	Mesh Capital	group (key alone)		MESHCAPITAL	1	1	500.00
+1958064	273	MSEA	group (key alone)		MSEA	2	1	500.00
+1958064	273	MUFG	group (key alone)		MUFG	1	1	500.00
+1958064	273	MURPHY MCKEON PC	group (key alone)		MURPHYMCKEON	1	1	500.00
+1958064	273	NAE	group (key alone)		NAE	1	1	500.00
+1958064	273	National Telecomms Admin	group (key alone)		NATIONALTELECOMMSADMIN	1	1	500.00
+1958064	273	Newpf	group (key alone)		NEWPF	1	1	500.00
+1958064	273	New York Presbyterian Hospital	group (key alone)		NEWYORKPRESBYTERIANHOSPITAL	1	1	500.00
+1958064	273	Nordson T&I	group (key alone)		NORDSONTI	1	1	500.00
+1958064	273	Oracle	group (key alone)		ORACLE	1	1	500.00
+1958064	273	Ostroff Associates	group (key alone)		OSTROFFASSOCIATES	1	1	500.00
+1958064	273	Partiful	group (key alone)		PARTIFUL	1	1	500.00
+1958064	273	Pitta Bishop & Del Giorno, LLC	group (key alone)		PITTABISHOPDELGIORNO	1	1	500.00
+1958064	273	Postman	group (key alone)		POSTMAN	1	1	500.00
+1958064	273	Premier Strategies, Inc.	group (key alone)		PREMIERSTRATEGIES	1	1	500.00
+1958064	273	Procore	group (key alone)		PROCORE	1	1	500.00
+1958064	273	Quinn Emanuel Urquhart & Sullivan LLP	group (key alone)		QUINNEMANUELURQUHARTSULLIVAN	1	1	500.00
+1958064	273	RFF	group (key alone)		RFF	1	1	500.00
+1958064	273	Rialto Mgmt Corp	group (key alone)		RIALTOMGMT	1	1	500.00
+1958064	273	Ropes & Gray LLP	group (key alone)		ROPESGRAY	1	1	500.00
+1958064	273	Rose Tech Ventures	group (key alone)		ROSETECHVENTURES	1	1	500.00
+1958064	273	Salesforce	group (key alone)		SALESFORCE	1	1	500.00
+1958064	273	Scienaptic AI	group (key alone)		SCIENAPTICAI	1	1	500.00
+1958064	273	Sensorum Health	group (key alone)		SENSORUMHEALTH	1	1	500.00
+1958064	273	Shaper Tools, Inc.	group (key alone)		SHAPERTOOLS	1	1	500.00
+1958064	273	Solidaire And Way To Win	group (key alone)		SOLIDAIREANDWAYTOWIN	1	1	500.00
+1958064	273	Temple Capital	group (key alone)		TEMPLECAPITAL	1	1	500.00
+1958064	273	Texas A&M	group (key alone)		TEXASAM	1	1	500.00
+1958064	273	The Carnelian Group	group (key alone)		THECARNELIANGROUP	1	1	500.00
+1958064	273	The Wellesley Group	group (key alone)		THEWELLESLEYGROUP	1	1	500.00
+1958064	273	Tishman Speyer	group (key alone)		TISHMANSPEYER	1	1	500.00
+1958064	273	Tolmage Peskin Harris F	group (key alone)		TOLMAGEPESKINHARRISF	1	1	500.00
+1958064	273	Tri-State Maxed-Out Womens Pac	group (key alone)		TRISTATEMAXEDOUTWOMENSPAC	1	1	500.00
+1958064	273	Vassar College	group (key alone)		VASSARCOLLEGE	1	1	500.00
+1958064	273	VISION PATH INC.	group (key alone)		VISIONPATH	1	1	500.00
+1958064	273	Wave	group (key alone)		WAVE	1	1	500.00
+1958064	273	Wcs	group (key alone)		WCS	1	1	500.00
+1958064	273	Work For America	group (key alone)		WORKFORAMERICA	1	1	500.00
+1958064	273	Zitomer/Thriftway Drug Corp	group (key alone)		ZITOMERTHRIFTWAYDRUG	1	1	500.00
+1958064	358	DOJ	group (key alone)		DOJ	2	1	420.00
+1958064	359	KPMG US LLP	group (key alone)		KPMGUS	4	1	400.00
+1958064	359	New Federal Theatre	group (key alone)		NEWFEDERALTHEATRE	1	1	400.00
+1958064	359	PFNYC	group (key alone)		PFNYC	1	1	400.00
+1958064	362	UC Berkeley Haas School Of Business	group (key alone)		UCBERKELEYHAASSCHOOLOFBUSINESS	1	1	373.33
+1958064	363	Ricki Heicklen	group (key alone)		RICKIHEICKLEN	1	1	360.00
+1958064	364	Apollo Global Management	group (key alone)		APOLLOGLOBALMANAGEMENT	1	1	350.00
+1958064	364	Board Of Elections In The City Of New	group (key alone)		BOARDOFELECTIONSINTHECITYOFNEW	2	1	350.00
+1958064	364	EOP	group (key alone)		EOP	2	1	350.00
+1958064	364	HDA	group (key alone)		HDA	2	1	350.00
+1958064	364	KR Capital LP	group (key alone)		KRCAPITALLP	1	1	350.00
+1958064	364	THE GOOD FOOD INSTITUTE	group (key alone)		THEGOODFOODINSTITUTE	1	1	350.00
+1958064	370	Spotify	group (key alone)		SPOTIFY	2	1	342.00
+1958064	371	Clocktower Ventures	group (key alone)		CLOCKTOWERVENTURES	1	1	300.00
+1958064	371	James & Hoffman	group (key alone)		JAMESHOFFMAN	1	1	300.00
+1958064	371	Orthodox Union Advocacy Center	group (key alone)		ORTHODOXUNIONADVOCACYCENTER	3	1	300.00
+1958064	371	United Airlines	group (key alone)		UNITEDAIRLINES	2	1	300.00
+1958064	375	Federal Government	group (key alone)		FEDERALGOVERNMENT	3	1	270.00
+1958064	376	Brandeis University	group (key alone)		BRANDEISUNIVERSITY	1	1	256.00
+1958064	377	Advance	group (key alone)		ADVANCE	1	1	250.00
+1958064	377	ASA Government Affairs	group (key alone)		ASAGOVERNMENTAFFAIRS	1	1	250.00
+1958064	377	Autodesk	group (key alone)		AUTODESK	1	1	250.00
+1958064	377	Avidxchange	group (key alone)		AVIDXCHANGE	1	1	250.00
+1958064	377	AWS	group (key alone)		AWS	1	1	250.00
+1958064	377	Aysja Johnson	group (key alone)		AYSJAJOHNSON	1	1	250.00
+1958064	377	Ballard Spahr LLP	group (key alone)		BALLARDSPAHR	1	1	250.00
+1958064	377	Blue Rock Bay Real Estate LLC	group (key alone)		BLUEROCKBAYREALESTATE	1	1	250.00
+1958064	377	Blue Rose Research	group (key alone)		BLUEROSERESEARCH	1	1	250.00
+1958064	377	Bolton-St.Johns	group (key alone)		BOLTONSTJOHNS	1	1	250.00
+1958064	377	Boston University	group (key alone)		BOSTONUNIVERSITY	1	1	250.00
+1958064	377	Bronxcare Heath System	group (key alone)		BRONXCAREHEATHSYSTEM	1	1	250.00
+1958064	377	Brown & Weinraub	group (key alone)		BROWNWEINRAUB	1	1	250.00
+1958064	377	Catalyst Wayfare	group (key alone)		CATALYSTWAYFARE	1	1	250.00
+1958064	377	Clearer Thinking	group (key alone)		CLEARERTHINKING	1	1	250.00
+1958064	377	Consultants For Impact	group (key alone)		CONSULTANTSFORIMPACT	1	1	250.00
+1958064	377	Cooley LLP	group (key alone)		COOLEY	1	1	250.00
+1958064	377	Coral Capital	group (key alone)		CORALCAPITAL	1	1	250.00
+1958064	377	Cross River Bank	group (key alone)		CROSSRIVERBANK	1	1	250.00
+1958064	377	DashFuel	group (key alone)		DASHFUEL	1	1	250.00
+1958064	377	David Turner	group (key alone)		DAVIDTURNER	1	1	250.00
+1958064	377	Dbt Labs	group (key alone)		DBTLABS	1	1	250.00
+1958064	377	Deel, Inc.	group (key alone)		DEEL	1	1	250.00
+1958064	377	DeFi Education Fund	group (key alone)		DEFIEDUCATIONFUND	1	1	250.00
+1958064	377	Dollar Tree Corp.	group (key alone)		DOLLARTREE	1	1	250.00
+1958064	377	Draftkings	group (key alone)		DRAFTKINGS	1	1	250.00
+1958064	377	Effective Altruism NYC	group (key alone)		EFFECTIVEALTRUISMNYC	1	1	250.00
+1958064	377	Epic Systems	group (key alone)		EPICSYSTEMS	1	1	250.00
+1958064	377	Excelsior57 Corp	group (key alone)		EXCELSIOR57	1	1	250.00
+1958064	377	EY	group (key alone)		EY	1	1	250.00
+1958064	377	Fifth Avenue Synagogue	group (key alone)		FIFTHAVENUESYNAGOGUE	1	1	250.00
+1958064	377	First National Bancshares, Inc.	group (key alone)		FIRSTNATIONALBANCSHARES	1	1	250.00
+1958064	377	GAO	group (key alone)		GAO	1	1	250.00
+1958064	377	Georgetown University	group (key alone)		GEORGETOWNUNIVERSITY	1	1	250.00
+1958064	377	Grand Central Optical	group (key alone)		GRANDCENTRALOPTICAL	1	1	250.00
+1958064	377	Guidehouse	group (key alone)		GUIDEHOUSE	1	1	250.00
+1958064	377	Hach And Rose	group (key alone)		HACHANDROSE	1	1	250.00
+1958064	377	Hartzog Law PLLC	group (key alone)		HARTZOGLAWPLLC	1	1	250.00
+1958064	377	Heidrick & Struggles	group (key alone)		HEIDRICKSTRUGGLES	1	1	250.00
+1958064	377	Henry AI	group (key alone)		HENRYAI	1	1	250.00
+1958064	377	HM&CO	group (key alone)		HMCO	1	1	250.00
+1958064	377	Hunter College Campus Scls	group (key alone)		HUNTERCOLLEGECAMPUSSCLS	1	1	250.00
+1958064	377	Interpublic	group (key alone)		INTERPUBLIC	1	1	250.00
+1958064	377	Invariant	group (key alone)		INVARIANT	1	1	250.00
+1958064	377	J Huiz	group (key alone)		JHUIZ	1	1	250.00
+1958064	377	KKL LLP	group (key alone)		KKL	1	1	250.00
+1958064	377	Latham & Watkins	group (key alone)		LATHAMWATKINS	1	1	250.00
+1958064	377	Law Offices Of Kevin Westerman	group (key alone)		LAWOFFICESOFKEVINWESTERMAN	1	1	250.00
+1958064	377	Legal Action Center Of NYC Inc.	group (key alone)		LEGALACTIONCENTEROFNYC	1	1	250.00
+1958064	377	Lerner Arnold Winston	group (key alone)		LERNERARNOLDWINSTON	1	1	250.00
+1958064	377	Lindus Health	group (key alone)		LINDUSHEALTH	1	1	250.00
+1958064	377	Linear Orbit, Inc.	group (key alone)		LINEARORBIT	1	1	250.00
+1958064	377	Little Peconic, LLC	group (key alone)		LITTLEPECONIC	1	1	250.00
+1958064	377	MAD Global Strategy	group (key alone)		MADGLOBALSTRATEGY	1	1	250.00
+1958064	377	MAG Partners	group (key alone)		MAGPARTNERS	1	1	250.00
+1958064	377	MGS	group (key alone)		MGS	1	1	250.00
+1958064	377	MITRE	group (key alone)		MITRE	1	1	250.00
+1958064	377	MongoDB	group (key alone)		MONGODB	1	1	250.00
+1958064	377	Nabr	group (key alone)		NABR	1	1	250.00
+1958064	377	NBCU	group (key alone)		NBCU	1	1	250.00
+1958064	377	NDC	group (key alone)		NDC	1	1	250.00
+1958064	377	New Harbor	group (key alone)		NEWHARBOR	1	1	250.00
+1958064	377	New York Foundation For Senior Citizen	group (key alone)		NEWYORKFOUNDATIONFORSENIORCITIZEN	1	1	250.00
+1958064	377	NYC Office Of The Mayor	group (key alone)		NYCOFFICEOFTHEMAYOR	1	1	250.00
+1958064	377	NYS	group (key alone)		NYS	1	1	250.00
+1958064	377	Office Of External Affairs Weill Corne	group (key alone)		OFFICEOFEXTERNALAFFAIRSWEILLCORNE	1	1	250.00
+1958064	377	Open Philanthropy / Coefficient Giving	group (key alone)		OPENPHILANTHROPYCOEFFICIENTGIVING	1	1	250.00
+1958064	377	People For The American Way	group (key alone)		PEOPLEFORTHEAMERICANWAY	1	1	250.00
+1958064	377	Petal	group (key alone)		PETAL	1	1	250.00
+1958064	377	Pinnacle 21	group (key alone)		PINNACLE21	1	1	250.00
+1958064	377	Polsinelli	group (key alone)		POLSINELLI	1	1	250.00
+1958064	377	PURPOSE LEGAL	group (key alone)		PURPOSELEGAL	1	1	250.00
+1958064	377	Pursuit	group (key alone)		PURSUIT	1	1	250.00
+1958064	377	QuestGiver	group (key alone)		QUESTGIVER	1	1	250.00
+1958064	377	Reset Tech	group (key alone)		RESETTECH	1	1	250.00
+1958064	377	ReverCare	group (key alone)		REVERCARE	1	1	250.00
+1958064	377	ROKU	group (key alone)		ROKU	1	1	250.00
+1958064	377	Runwise	group (key alone)		RUNWISE	1	1	250.00
+1958064	377	Schnipper Restaurants	group (key alone)		SCHNIPPERRESTAURANTS	1	1	250.00
+1958064	377	SOUR	group (key alone)		SOUR	1	1	250.00
+1958064	377	Strategist	group (key alone)		STRATEGIST	1	1	250.00
+1958064	377	Stubhub	group (key alone)		STUBHUB	1	1	250.00
+1958064	377	The Clearing House	group (key alone)		THECLEARINGHOUSE	1	1	250.00
+1958064	377	The Institute For AI Policy Strat	group (key alone)		THEINSTITUTEFORAIPOLICYSTRAT	1	1	250.00
+1958064	377	Tiktok Inc	group (key alone)		TIKTOK	1	1	250.00
+1958064	377	Trio New College Network	group (key alone)		TRIONEWCOLLEGENETWORK	1	1	250.00
+1958064	377	Twist Bioscience	group (key alone)		TWISTBIOSCIENCE	1	1	250.00
+1958064	377	UC Physicians	group (key alone)		UCPHYSICIANS	1	1	250.00
+1958064	377	University Of Rochester	group (key alone)		UNIVERSITYOFROCHESTER	1	1	250.00
+1958064	377	USAF	group (key alone)		USAF	1	1	250.00
+1958064	377	USANA Health Sciences	group (key alone)		USANAHEALTHSCIENCES	1	1	250.00
+1958064	377	US House Of Representatives	group (key alone)		USHOUSEOFREPRESENTATIVES	1	1	250.00
+1958064	377	Viam	group (key alone)		VIAM	1	1	250.00
+1958064	377	West Monroe Partners	group (key alone)		WESTMONROEPARTNERS	1	1	250.00
+1958064	377	Wholeview Wellness	group (key alone)		WHOLEVIEWWELLNESS	1	1	250.00
+1958064	377	Zepz	group (key alone)		ZEPZ	1	1	250.00
+1958064	473	The Explorers Club	group (key alone)		THEEXPLORERSCLUB	1	1	225.00
+1958064	474	Boston College	group (key alone)		BOSTONCOLLEGE	1	1	200.00
+1958064	474	Ellis George LLP	group (key alone)		ELLISGEORGE	1	1	200.00
+1958064	476	State Of New Jersey	group (key alone)		STATEOFNEWJERSEY	1	1	150.00

@@ -1,0 +1,25 @@
+key	source	quote
+memo_anthropic	record/ny_assembly_a6453__body.html	Another leading lab, Anthropic, warned that "the window for proactive risk prevention is closing fast" and that governments must put in place regulation of frontier models by April 2026 at the latest (8). Given New York's legislative calendar, that requires urgent action in our 2025 session.
+memo_anthropic_admitted	record/ny_assembly_a6453__body.html	Anthropic also said that while they would prefer action at the federal level, they admitted that "the federal legislative process will not be fast enough to address risks on the timescale about which we're concerned"
+memo_pause_letter	record/ny_assembly_a6453__body.html	In March 2023, more than 1,000 tech leaders signed a letter calling for a "pause for at least 6 months" on training frontier models until inter- national safety standards could be established. The signatories from figures like Rachel Bronson, Steve Wozniak, Andrew Yang, and Elon Musk span the political spectrum and underscore the urgent need for caution (1).
+memo_openai	record/ny_assembly_a6453__body.html	In reviewing the safety of its latest model, OpenAi stated, "Several of our biology evaluations indicate our models are on the cusp of being able to mean- ingfully help novices create known biological threats, which would cross our high-risk threshold.
+memo_ceos	record/ny_assembly_a6453__body.html	the CEOs of Google DeepMind, Anthropic, and OpenAi
+memo_revised	record/ny_assembly_a6453__body.html	REVISED 6/12/25
+memo_sponsor	record/ny_assembly_a6453__body.html	SPONSOR: Bores
+action_passed_assembly	record/ny_assembly_a6453__body.html	06/12/2025 passed assembly
+action_passed_senate	record/ny_assembly_a6453__body.html	06/12/2025 PASSED SENATE
+action_signed	record/ny_assembly_a6453__body.html	12/19/2025 SIGNED CHAP.699
+anthropic_feb12	https://www.anthropic.com/news/donate-public-first-action (saved copy sha256 4c611de4bd5f6c8cba23ace46eba448109e94c101ab1393f0d32e59e784d2659; crop crops/anthropic_feb12_2026_contributing_20_million.json)	Anthropic is contributing $20 million to Public First Action
+anthropic_jul21	https://www.anthropic.com/news/donation-public-first-action (saved copy sha256 88e9cdb2d382ca153c24681cdb345d4876b65adfaf14622a4a673550c0ec5cb9; crop crops/anthropic_jul21_2026_additional_20_million.json)	contributing an additional $20 million to Public First Action, bringing our total support to $40 million
+ny_party_lobbied_as_printed_1	tables/ny_lobbying_anthropic_read.tsv party_lobbied_as_printed (form 736966)	NYS Senate Majority Program and Counsel Staff
+ny_individual_lobbyists_2	tables/ny_lobbying_anthropic_read.tsv individual_lobbyists (form 736966)	Medina, Olga;
+ny_party_lobbied_as_printed_3	tables/ny_lobbying_anthropic_read.tsv party_lobbied_as_printed (form 736966)	Secretary to the Speaker
+ny_party_lobbied_as_printed_4	tables/ny_lobbying_anthropic_read.tsv party_lobbied_as_printed (form 736966)	Assembly member Alex Bores, staff member
+ny_party_lobbied_as_printed_5	tables/ny_lobbying_anthropic_read.tsv party_lobbied_as_printed (form 748842)	Assembly member Alex Bores
+ny_individual_lobbyists_6	tables/ny_lobbying_anthropic_read.tsv individual_lobbyists (form 748842)	Medina, Olga; Clark, Jack;
+ny_party_lobbied_as_printed_7	tables/ny_lobbying_anthropic_read.tsv party_lobbied_as_printed (form 748842)	Senator Kristen Gonzalez, staff member
+ny_party_lobbied_as_printed_8	tables/ny_lobbying_anthropic_read.tsv party_lobbied_as_printed (form 757424)	Executive Chamber/Office of the Governor
+ny_individual_lobbyists_9	tables/ny_lobbying_anthropic_read.tsv individual_lobbyists (form 757424)	Medina, Olga; Clark, Jack; Jacobs, Rebecca;
+ny_party_lobbied_as_printed_10	tables/ny_lobbying_anthropic_read.tsv party_lobbied_as_printed (form 775362)	Senator Andrew Gounardes, staff member
+ny_individual_lobbyists_11	tables/ny_lobbying_anthropic_read.tsv individual_lobbyists (form 775362)	Medina, Olga; Jacobs, Rebecca; Amodei, Dario;
+ny_party_lobbied_as_printed_12	tables/ny_lobbying_anthropic_read.tsv party_lobbied_as_printed (form 775362)	Senator Andrew Gounardes

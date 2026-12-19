@@ -255,6 +255,7 @@ Each folder under `figures/` holds one figure as built, the table of every strin
 | 12 members of Congress back bills that would put AI models through a government check. $610,957 from Anthropic's side to these 12 since Jan. 1, 2025. | [figures/SG1-bills-to-test-ai-models-and-gifts-from-anthropics-side/](figures/SG1-bills-to-test-ai-models-and-gifts-from-anthropics-side/) |
 | Thursday, Sen. Van Hollen to Lutnick: "complete negligence with respect to our national security". Friday, Sen. Van Hollen: "The biggest AI threat we face isn’t China". | [figures/LH12-lutnick-hearing-one-day-apart/](figures/LH12-lutnick-hearing-one-day-apart/) |
 | Sen. Banks told Lutnick that Nvidia has "an army of lobbyists on Capitol Hill". Sen. Banks's committees first reported $67,000 from people who name Anthropic as their employer. From people who name Nvidia: $0. | [figures/LH9-lutnick-hearing-an-army-of-lobbyists/](figures/LH9-lutnick-hearing-an-army-of-lobbyists/) |
+| The sponsor of New York's AI safety law ran for Congress in 2026 and lost the primary. Outside committees spent $21,140,241 for and $8,155,898 against; people who name Anthropic as their employer gave $263,000, of which $108,500 was refunded. | [figures/SG2-the-sponsor-of-new-yorks-ai-safety-law-and-the-money/](figures/SG2-the-sponsor-of-new-yorks-ai-safety-law-and-the-money/) |
 
 ## Notes on posts
 

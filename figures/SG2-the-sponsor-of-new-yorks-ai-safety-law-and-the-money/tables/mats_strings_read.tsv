@@ -1,0 +1,23 @@
+file	body_sought	printed_string	lines	names	usd	place_and_occupation
+1941843	MATS	MATS	2	1	7000.00	
+1941843	MATS	MATS Research	2	1	7000.00	
+1941843	MATS	MATS Research, Inc.	2	1	7000.00	
+1941843	MATS	MATS Program	1	1	500.00	
+1941843	MATS	ALL STRINGS FOUND BY THE PATTERN, JOINED	7	4	21500.00	
+1941843	MATS	THE SAME WITHOUT THE STRING 'MATS Program'	6	3	21000.00	
+1958064	MATS	MATS	4	2	14000.00	
+1958064	MATS	MATS Research	2	1	7000.00	
+1958064	MATS	MATS Research, Inc.	2	1	7000.00	
+1958064	MATS	MATS Program	1	1	500.00	
+1958064	MATS	ALL STRINGS FOUND BY THE PATTERN, JOINED	9	5	28500.00	
+1958064	MATS	THE SAME WITHOUT THE STRING 'MATS Program'	8	4	28000.00	
+1941843	giver under a MATS string in either version: Filan, Daniel	UNIVERSITY OF CALIFORNIA	2	1	7000.00	Berkeley, CA; occupation as printed: GRADUATE STUDENT
+1958064	giver under a MATS string in either version: Filan, Daniel	MATS	2	1	7000.00	Berkeley, CA; occupation as printed: Research Manager
+1941843	giver under a MATS string in either version: Gil, Juan	MATS Research	2	1	7000.00	Berkeley, CA; occupation as printed: Program Lead
+1958064	giver under a MATS string in either version: Gil, Juan	MATS Research	2	1	7000.00	Berkeley, CA; occupation as printed: Program Lead
+1941843	giver under a MATS string in either version: Kastner, Alexander	MATS	2	1	7000.00	Berkeley, CA; occupation as printed: Researcher
+1958064	giver under a MATS string in either version: Kastner, Alexander	MATS	2	1	7000.00	Berkeley, CA; occupation as printed: Researcher
+1941843	giver under a MATS string in either version: Woodworth, Bryce	MATS Research, Inc.	2	1	7000.00	San Francisco, CA; occupation as printed: Senior Research Manager
+1958064	giver under a MATS string in either version: Woodworth, Bryce	MATS Research, Inc.	2	1	7000.00	San Francisco, CA; occupation as printed: Senior Research Manager
+1941843	giver under a MATS string in either version: Yudelson, Joseph	MATS Program	1	1	500.00	Teaneck, NJ; occupation as printed: Research Scientist
+1958064	giver under a MATS string in either version: Yudelson, Joseph	MATS Program	1	1	500.00	Teaneck, NJ; occupation as printed: Research Scientist

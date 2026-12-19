@@ -1,0 +1,9 @@
+table	what	rows	rows_with_no_member	first_date	last_date	rows_holding_BORES	rows_holding_C00923706	control_rows_holding_WARNER_or_note
+lobbyist_item_binding	every LD-203 item of the lobbyists named for Anthropic, bound to a member or not	2375	599	2023-01-07	2026-06-30	0	0	13
+census_e1_unkeyed_lobbyist_gifts	lobbyist gifts without a member key (census)	3700	77	2008-04-15	2026-06-30	0	0	42
+lobbyist_gifts_named	the published table: gifts to members' committees only	498	0	2023-01-23	2026-06-30	0	0	2
+lobbyist_gifts_not_counted	gifts to members' committees not counted	1346	0	2023-01-07	2026-06-30	0	0	11
+lobbyist_item_binding	distinct lobbyists	33						
+lobbyist_item_binding	items dated 2025-10-20 (the day the Commission received the committee's statement of organization) to 2026-06-30 (the end of the last half-year on file)	611		2025-10-20	2026-06-30			lobbyists with an item in that span: 32
+pack: lobbyist_contributions, evidence rows whose payee names Bores	BRIAN MCGRAIL, registrant as the row prints it: CENTER FOR AI SAFETY ACTION FUND, INC.	1		2026-01-03	2026-01-03			usd 400.00; rows LC0868; hop 2: not a lobbyist named on a report of Anthropic
+pack: lobbyist_contributions, evidence rows whose payee names Bores	SCOTT WEATHERS, registrant as the row prints it: AMERICANS FOR RESPONSIBLE INNOVATION	4		2025-10-20	2026-05-22			usd 3500.00; rows LC0542 LC0543 LC0545 LC0546; hop 2: not a lobbyist named on a report of Anthropic

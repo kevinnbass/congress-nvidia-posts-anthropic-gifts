@@ -1,0 +1,57 @@
+card	id	kind	text	x	y	w	h	source
+2	kicker	text	THE SPONSOR OF NEW YORK’S AI SAFETY LAW AND THE MONEY  ·  2 OF 5	130	96	2228	62	build/build_cards.py (fixed text)
+2	rule_top	rule		130	190	2740	4	build/build_cards.py (fixed text)
+2	headline	text	Three more committees spent $6.1 million for the sponsor of New York’s AI safety law. One committee, funded by Leading the Future, spent $8.2 million against Bores. Bores lost the primary.	130	236	2740	483	tables/card_numbers.tsv outside for other three total, C00923417 spent, primary
+2	subhead	text	Democratic primary, June 23, 2026: Lasher 41,940, Bores 37,637. All five committees: $21,140,241 for Bores, $8,155,898 against, never added. Each bar is to the scale of the largest committee’s spending ($15,034,048, previous card).	130	737	2740	238	tables/card_numbers.tsv outside for other three total, C00923417 spent, primary
+2	col1	text	WHO FUNDED IT (its own reports)	130	1005	935	58	build/build_cards.py (fixed text)
+2	col2	text	THE COMMITTEE	1430	1005	485	58	build/build_cards.py (fixed text)
+2	col3	text	SPENT ON THIS RACE	2110	1005	611	58	build/build_cards.py (fixed text)
+2	rule_cols	rule		130	1089	2740	4	build/build_cards.py (fixed text)
+2	ycpb_funder0	text	Christian Larsen (Ripple): $4,514,412	130	1119	1180	77	tables/card_numbers.tsv C00946830 funder LARSEN
+2	ycpb_funder1	text	No line names Anthropic.	130	1210	1180	72	MESSAGE of the gifts study (outside), point 2
+2	ycpb_arrow1	text	→	1340	1125	68	72	build/build_cards.py (fixed text)
+2	ycpb_name	text	You Can Push Back	1430	1119	560	179	build/build_cards.py (fixed text)
+2	ycpb_receipts	text	its receipts $4,515,912	1430	1303	560	144	tables/card_numbers.tsv C00946830 receipts
+2	ycpb_arrow2	text	→	2020	1125	68	72	build/build_cards.py (fixed text)
+2	ycpb_spent	text	$3,338,530	2110	1119	574	100	tables/card_numbers.tsv C00946830 spent
+2	ycpb_bar	bar	3338530.00	2110	1237	169	40	tables/card_numbers.tsv C00946830 spent; length = 760 px x dollars / 15034048.24
+2	ycpb_dates	text	for Bores, paid April 14, 2026 to June 22, 2026	2110	1295	760	144	tables/card_numbers.tsv C00946830 first date, last date
+2	ycpb_share	text	77.4 percent of all its independent expenditures	2110	1442	760	144	tables/card_numbers.tsv C00946830 share pct
+2	ycpb_rule	rule		130	1622	2740	3	build/build_cards.py (fixed text)
+2	dream_funder0	text	Elevate America: $1,150,000	130	1652	1180	77	tables/card_numbers.tsv C00928069 funder Elevate America
+2	dream_funder1	text	Daniel Ziegler, a person who names Anthropic PBC as employer: $790,000 in six lines	130	1743	1180	216	tables/card_numbers.tsv Dream NYC Ziegler lines sum
+2	dream_funder2	text	Liam Donavan $250,000; Juan Ceron Uribe (OpenAI) $200,000	130	1973	1180	144	tables/card_numbers.tsv C00928069 funders
+2	dream_arrow1	text	→	1340	1658	68	72	build/build_cards.py (fixed text)
+2	dream_name	text	Dream NYC	1430	1652	560	89	build/build_cards.py (fixed text)
+2	dream_receipts	text	its receipts $2,829,010	1430	1748	560	144	tables/card_numbers.tsv C00928069 receipts
+2	dream_arrow2	text	→	2020	1658	68	72	build/build_cards.py (fixed text)
+2	dream_spent	text	$2,482,688	2110	1652	574	100	tables/card_numbers.tsv C00928069 spent
+2	dream_bar	bar	2482687.65	2110	1770	126	40	tables/card_numbers.tsv C00928069 spent; length = 760 px x dollars / 15034048.24
+2	dream_dates	text	for Bores, paid Feb. 5, 2026 to June 25, 2026	2110	1828	760	144	tables/card_numbers.tsv C00928069 first date, last date
+2	dream_share	text	all of its independent expenditures	2110	1976	760	144	tables/card_numbers.tsv C00928069 share pct
+2	dream_rule	rule		130	2167	2740	3	build/build_cards.py (fixed text)
+2	guard_funder0	text	Guardrails Action, Inc.: $2,885,075	130	2197	1180	77	tables/card_numbers.tsv C00949487 funder Guardrails Action
+2	guard_funder1	text	No line names Anthropic.	130	2288	1180	72	MESSAGE of the gifts study (outside), point 2
+2	guard_arrow1	text	→	1340	2203	68	72	build/build_cards.py (fixed text)
+2	guard_name	text	Guardrails Alliance	1430	2197	560	179	build/build_cards.py (fixed text)
+2	guard_receipts	text	its receipts $4,273,688	1430	2381	560	144	tables/card_numbers.tsv C00949487 receipts
+2	guard_arrow2	text	→	2020	2203	68	72	build/build_cards.py (fixed text)
+2	guard_spent	text	$284,975	2110	2197	483	100	tables/card_numbers.tsv C00949487 spent
+2	guard_bar	bar	284974.94	2110	2315	14	40	tables/card_numbers.tsv C00949487 spent; length = 760 px x dollars / 15034048.24
+2	guard_dates	text	for Bores, paid June 3, 2026 to June 17, 2026	2110	2373	760	144	tables/card_numbers.tsv C00949487 first date, last date
+2	guard_share	text	7.8 percent of all its independent expenditures	2110	2521	760	144	tables/card_numbers.tsv C00949487 share pct
+2	guard_rule	rule		130	2700	2740	3	build/build_cards.py (fixed text)
+2	against_title	text	AGAINST BORES	130	2730	482	60	build/build_cards.py (fixed text)
+2	think_funder0	text	Leading the Future: $24,500,000	130	2820	1180	77	tables/card_numbers.tsv C00923417 funder LEADING THE FUTURE
+2	think_funder1	text	Ronald Conway (SV Angel): $500,000	130	2911	1180	72	tables/card_numbers.tsv C00923417 funder Conway
+2	think_funder2	text	Who funds Leading the Future is not read here.	130	2997	1180	144	MESSAGE of the gifts study (outside), point 2
+2	think_arrow1	text	→	1340	2826	68	72	build/build_cards.py (fixed text)
+2	think_name	text	Think Big	1430	2820	560	89	build/build_cards.py (fixed text)
+2	think_receipts	text	its receipts $25,027,805	1430	2916	560	144	tables/card_numbers.tsv C00923417 receipts
+2	think_arrow2	text	→	2020	2826	68	72	build/build_cards.py (fixed text)
+2	think_spent	text	$8,155,898	2110	2820	574	100	tables/card_numbers.tsv C00923417 spent
+2	think_bar	bar	8155897.68	2110	2938	412	40	tables/card_numbers.tsv C00923417 spent; length = 760 px x dollars / 15034048.24
+2	think_dates	text	against Bores, paid Dec. 10, 2025 to Aug. 21, 2026	2110	2996	760	144	tables/card_numbers.tsv C00923417 first date, last date
+2	think_share	text	43.4 percent of all its independent expenditures	2110	3144	760	144	tables/card_numbers.tsv C00923417 share pct
+2	think_rule	rule		130	3324	2740	3	build/build_cards.py (fixed text)
+2	foot	text	Outside spending: the spenders’ own regular reports received through Dec. 9, 2026, each expenditure once. Federal Election Commission: Schedule E lines naming candidate H6NY12214; funders from Schedule A lines without memo code. A person’s gift is that person’s own money. Election result: Board of Elections in the City of New York, certified July 14, 2026.	130	3354	2740	278	tables/outside_totals.tsv basis; tables/ny12_primary_result.tsv

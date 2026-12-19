@@ -1,0 +1,13 @@
+what	id	name	form_or_line	filings	date_a	date_b	date_c	title_or_purpose	total_a_as_printed	usd	note
+filer of the index whose name holds PUBLIC FIRST	C00930503	Public First	F1A	1	20260131	20260131					
+filer of the index whose name holds PUBLIC FIRST	C00930503	Public First	F1N	1	20251212	20251212					
+filer of the index whose name holds PUBLIC FIRST	C00930503	PUBLIC FIRST	F3XA	2	20261013	20261013					
+filer of the index whose name holds PUBLIC FIRST	C00930503	PUBLIC FIRST	F3XN	4	20260415	20261203					
+filer of the index whose name holds PUBLIC FIRST	C00930503	PUBLIC FIRST	F99	1	20260131	20260131					
+filer of the index whose name holds PUBLIC FIRST	C30003586	Public First Action Inc.	F9N	1	20260311	20260311					
+control: Form 9 filings in the index			F9*	9491		20261209					filers: 4239; the index holds filings received through 20261209
+Form 9, summary line	C30003586	Public First Action Inc.	F9N		20260305	20260321	20260309	Budzinski Fight for Central IL	.00	104964.75	file 1952561, line 2; received in the zip of 20260311; sha256 of the file 96db978fa2f4a79a; fields 18, 19, 20 as printed (dates), 21 the title, 37 and 38 the two totals as printed
+Form 9, line of a person sharing control (F91)	C30003586	Carson, Brad	F91								file 1952561, line 3; as printed: Public Frist Action Inc.; President
+Form 9, line of a disbursement (F93)	C30003586	Bryson Gillette, LLC	F93		20260305		20260309	TV- Ad Budzinski Fight for Central IL		104964.75	file 1952561, line 4; payee of Santa Barbara, CA; election code P2026
+Form 9, line of a candidate referred to (F94)	H2IL13153	Budzinski, Nikki	F94								file 1952561, line 5; office H, state IL, district 13, election P2026; refers to line F93.000001
+count: lines of a donor (F92) in all filings of C30003586	C30003586		F92	0							none

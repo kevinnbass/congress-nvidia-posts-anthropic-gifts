@@ -1,0 +1,34 @@
+card	id	kind	text	x	y	w	h	source
+1	kicker	text	THE SPONSOR OF NEW YORK’S AI SAFETY LAW AND THE MONEY  ·  1 OF 5	130	96	2215	62	build/build_cards.py (fixed text)
+1	rule_top	rule		130	190	2740	4	build/build_cards.py (fixed text)
+1	headline	text	Committees spent $21.1 million to elect the sponsor of New York’s AI safety law to Congress. The largest got $15.4 million of its $21.0 million from Public First Action, the group Anthropic said on Feb. 12, 2026 it was giving $20 million. Bores lost the primary.	130	236	2740	603	tables/card_numbers.tsv: outside for total, JDP from Public First Action, C00928374 receipts, primary
+1	subhead	text	Democratic primary for New York’s 12th District, June 23, 2026: Lasher 41,940, Bores 37,637. Spending against Bores came from one committee funded by Leading the Future.	130	857	2740	159	tables/card_numbers.tsv: outside for total, JDP from Public First Action, C00928374 receipts, primary
+1	total_band_0	band		130	1046	1340	250	build/build_cards.py (fixed text)
+1	total_edge_0	mark		130	1046	14	250	build/build_cards.py (fixed text)
+1	total_label_0	text	FOR BORES, four committees	180	1072	833	60	build/build_cards.py (fixed text)
+1	total_0	text	$21,140,241	180	1150	768	120	tables/card_numbers.tsv outside for total
+1	total_band_1	band		1530	1046	1340	250	build/build_cards.py (fixed text)
+1	total_edge_1	mark		1530	1046	14	250	build/build_cards.py (fixed text)
+1	total_label_1	text	AGAINST BORES, one committee	1580	1072	937	60	build/build_cards.py (fixed text)
+1	total_1	text	$8,155,898	1580	1150	689	120	tables/card_numbers.tsv outside against total
+1	not_added	text	The two sides are drawn apart and are not added.	130	1316	1348	58	build/build_cards.py (fixed text)
+1	col1	text	WHO FUNDED IT (its own reports)	130	1416	935	58	build/build_cards.py (fixed text)
+1	col2	text	THE COMMITTEE	1430	1416	485	58	build/build_cards.py (fixed text)
+1	col3	text	SPENT ON THIS RACE	2110	1416	611	58	build/build_cards.py (fixed text)
+1	rule_cols	rule		130	1500	2740	4	build/build_cards.py (fixed text)
+1	jdp_funder0	text	Public First Action, an organization: $15,398,985 ($15,350,000 in money, $48,985 in kind)	130	1530	1180	231	tables/card_numbers.tsv JDP from Public First Action; its parts in money and in kind (tables/pfa_to_jdp_lines_read.tsv)
+1	jdp_funder1	text	the PAC Public First: $4,239,000. Of its own $4,910,655, six people who name Anthropic PBC as employer gave $3,154,900: Dario Amodei $1,000,000, Peter Lofgren $999,900, Shauna Kravec $500,000, Jan Leike $400,000, Nicholas Joseph $250,000, Adam Jermyn $5,000	130	1775	1180	503	tables/card_numbers.tsv C00928374 funder PUBLIC FIRST; Public First receipts; Public First line *
+1	jdp_funder2	text	Jan Leike, a person who names Anthropic as employer: $100,000	130	2292	1180	144	tables/card_numbers.tsv C00928374 funder Leike, Jan [Anthropic]
+1	jdp_arrow1	text	→	1340	1536	68	72	build/build_cards.py (fixed text)
+1	jdp_name	text	Jobs and Democracy PAC	1430	1530	560	179	build/build_cards.py (fixed text)
+1	jdp_receipts	text	its receipts $21,025,723	1430	1714	560	144	tables/card_numbers.tsv C00928374 receipts
+1	jdp_arrow2	text	→	2020	1536	68	72	build/build_cards.py (fixed text)
+1	jdp_spent	text	$15,034,048	2110	1530	640	100	tables/card_numbers.tsv C00928374 spent
+1	jdp_bar	bar	15034048.24	2110	1648	760	40	tables/card_numbers.tsv C00928374 spent; length = 760 px x dollars / 15034048.24
+1	jdp_dates	text	for Bores, paid Feb. 17, 2026 to June 18, 2026	2110	1706	760	144	tables/card_numbers.tsv C00928374 first date, last date
+1	jdp_share	text	81.4 percent of all its independent expenditures	2110	1854	760	144	tables/card_numbers.tsv C00928374 share pct
+1	crop_feb12	image	crops/anthropic_feb12_2026_contributing_20_million.png	130	2462	2740	358	crops/anthropic_feb12_2026_contributing_20_million.json
+1	crop_feb12_label	text	Anthropic’s own page, Feb. 12, 2026 (anthropic.com/news/donate-public-first-action)	130	2836	2740	69	crops/anthropic_feb12_2026_contributing_20_million.json
+1	pfa_no_report	text	Public First Action files no report of its receipts with the Commission; its one filing there, a notice of an ad that names another candidate, lists no donor. No report shows which of its dollars came from that gift.	130	2919	2740	216	MESSAGE of the gifts study (outside), point 3; its correction (pfa); tables/pfa_filings_read.tsv
+1	jdp_rule	rule		130	3159	2740	3	build/build_cards.py (fixed text)
+1	foot	text	Outside spending: the spenders’ own regular reports received through Dec. 9, 2026, each expenditure once. Federal Election Commission: Schedule E lines naming candidate H6NY12214; funders from Schedule A lines without memo code. The other four committees are on the next card. A person’s gift is that person’s own money. Election result: Board of Elections in the City of New York, certified July 14, 2026.	130	3189	2740	347	tables/outside_totals.tsv basis; tables/ny12_primary_result.tsv

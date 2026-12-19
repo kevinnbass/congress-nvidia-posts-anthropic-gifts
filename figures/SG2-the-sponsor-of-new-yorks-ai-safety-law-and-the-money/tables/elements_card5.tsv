@@ -1,0 +1,126 @@
+card	id	kind	text	x	y	w	h	source
+5	kicker	text	THE SPONSOR OF NEW YORK’S AI SAFETY LAW AND THE MONEY  ·  5 OF 5	130	96	2228	62	build/build_cards.py (fixed text)
+5	rule_top	rule		130	190	2740	4	build/build_cards.py (fixed text)
+5	headline	text	Five days after Anthropic said it was giving Public First Action $20 million, a committee funded mostly by Public First Action began spending to elect the sponsor to Congress: $15.0 million by June.	130	236	2740	483	tables/card_numbers.tsv C00928374 first date, spent
+5	subhead	text	By date. Bores lost the primary of June 23, 2026.	130	737	2740	79	tables/card_numbers.tsv C00928374 first date, spent
+5	axis_label_202512	text	D	134	846	40	56	build/build_cards.py (fixed text)
+5	axis_label_202601	text	J	227	846	32	56	build/build_cards.py (fixed text)
+5	axis_label_202602	text	F	320	846	33	56	build/build_cards.py (fixed text)
+5	axis_label_202603	text	M	403	846	51	56	build/build_cards.py (fixed text)
+5	axis_label_202604	text	A	496	846	39	56	build/build_cards.py (fixed text)
+5	axis_label_202605	text	M	586	846	51	56	build/build_cards.py (fixed text)
+5	axis_label_202606	text	J	679	846	32	56	build/build_cards.py (fixed text)
+5	axis_label_202607	text	J	768	846	32	56	build/build_cards.py (fixed text)
+5	axis_label_202608	text	A	861	846	39	56	build/build_cards.py (fixed text)
+5	axis_note	text	Months to scale: a bar is a period or a run of payments; a dot is a day.	1030	846	1820	56	build/build_cards.py (fixed text)
+5	rule_axis	rule		130	922	2740	3	build/build_cards.py (fixed text)
+5	ev0_date	text	Dec. 10, 2025 to Aug. 21, 2026	130	946	820	174	tables/card_numbers.tsv C00923417
+5	ev0_axis	axis	202512..202608	130	1160	820	4	tables/card_numbers.tsv C00923417
+5	ev0_tick202512	tick	202512	130	1150	3	24	tables/card_numbers.tsv C00923417
+5	ev0_tick202601	tick	202601	223	1150	3	24	tables/card_numbers.tsv C00923417
+5	ev0_tick202602	tick	202602	316	1150	3	24	tables/card_numbers.tsv C00923417
+5	ev0_tick202603	tick	202603	399	1150	3	24	tables/card_numbers.tsv C00923417
+5	ev0_tick202604	tick	202604	492	1150	3	24	tables/card_numbers.tsv C00923417
+5	ev0_tick202605	tick	202605	582	1150	3	24	tables/card_numbers.tsv C00923417
+5	ev0_tick202606	tick	202606	675	1150	3	24	tables/card_numbers.tsv C00923417
+5	ev0_tick202607	tick	202607	764	1150	3	24	tables/card_numbers.tsv C00923417
+5	ev0_tick202608	tick	202608	857	1150	3	24	tables/card_numbers.tsv C00923417
+5	ev0_span	span	20251210..20260821	157	1144	763	36	tables/card_numbers.tsv C00923417
+5	ev0_doc	text	Think Big, funded by Leading the Future (Schedule E)	1030	946	1840	72	tables/card_numbers.tsv C00923417
+5	ev0_words	text	Pays $8,155,898 against Bores: 43.4 percent of all its independent expenditures.	1030	1024	1840	154	tables/card_numbers.tsv C00923417
+5	ev0_rule	rule		130	1204	2740	3	build/build_cards.py (fixed text)
+5	ev1_date	text	Feb. 12, 2026	130	1216	820	87	crops/anthropic_feb12_2026_contributing_20_million.json
+5	ev1_axis	axis	202512..202608	130	1342	820	4	crops/anthropic_feb12_2026_contributing_20_million.json
+5	ev1_tick202512	tick	202512	130	1332	3	24	crops/anthropic_feb12_2026_contributing_20_million.json
+5	ev1_tick202601	tick	202601	223	1332	3	24	crops/anthropic_feb12_2026_contributing_20_million.json
+5	ev1_tick202602	tick	202602	316	1332	3	24	crops/anthropic_feb12_2026_contributing_20_million.json
+5	ev1_tick202603	tick	202603	399	1332	3	24	crops/anthropic_feb12_2026_contributing_20_million.json
+5	ev1_tick202604	tick	202604	492	1332	3	24	crops/anthropic_feb12_2026_contributing_20_million.json
+5	ev1_tick202605	tick	202605	582	1332	3	24	crops/anthropic_feb12_2026_contributing_20_million.json
+5	ev1_tick202606	tick	202606	675	1332	3	24	crops/anthropic_feb12_2026_contributing_20_million.json
+5	ev1_tick202607	tick	202607	764	1332	3	24	crops/anthropic_feb12_2026_contributing_20_million.json
+5	ev1_tick202608	tick	202608	857	1332	3	24	crops/anthropic_feb12_2026_contributing_20_million.json
+5	ev1_day	day	20260212	326	1322	44	44	crops/anthropic_feb12_2026_contributing_20_million.json
+5	ev1_doc	text	Anthropic’s own page	1030	1216	1840	72	crops/anthropic_feb12_2026_contributing_20_million.json
+5	ev1_words	text	It is contributing $20 million to Public First Action.	1030	1293	1840	77	crops/anthropic_feb12_2026_contributing_20_million.json
+5	ev1_crop	image	crops/anthropic_feb12_2026_contributing_20_million.png	1030	1386	1840	241	crops/anthropic_feb12_2026_contributing_20_million.json
+5	ev1_crop_label	text	anthropic.com/news/donate-public-first-action, Feb. 12, 2026	1030	1641	1840	69	crops/anthropic_feb12_2026_contributing_20_million.json
+5	ev1_rule	rule		130	1719	2740	3	build/build_cards.py (fixed text)
+5	ev2_date	text	Feb. 17 to June 16, 2026	130	1731	820	174	tables/card_numbers.tsv JDP from Public First Action in money, first date, last date (tables/pfa_to_jdp_lines_read.tsv); C00928374 receipts
+5	ev2_axis	axis	202512..202608	130	1944	820	4	tables/card_numbers.tsv JDP from Public First Action in money, first date, last date (tables/pfa_to_jdp_lines_read.tsv); C00928374 receipts
+5	ev2_tick202512	tick	202512	130	1934	3	24	tables/card_numbers.tsv JDP from Public First Action in money, first date, last date (tables/pfa_to_jdp_lines_read.tsv); C00928374 receipts
+5	ev2_tick202601	tick	202601	223	1934	3	24	tables/card_numbers.tsv JDP from Public First Action in money, first date, last date (tables/pfa_to_jdp_lines_read.tsv); C00928374 receipts
+5	ev2_tick202602	tick	202602	316	1934	3	24	tables/card_numbers.tsv JDP from Public First Action in money, first date, last date (tables/pfa_to_jdp_lines_read.tsv); C00928374 receipts
+5	ev2_tick202603	tick	202603	399	1934	3	24	tables/card_numbers.tsv JDP from Public First Action in money, first date, last date (tables/pfa_to_jdp_lines_read.tsv); C00928374 receipts
+5	ev2_tick202604	tick	202604	492	1934	3	24	tables/card_numbers.tsv JDP from Public First Action in money, first date, last date (tables/pfa_to_jdp_lines_read.tsv); C00928374 receipts
+5	ev2_tick202605	tick	202605	582	1934	3	24	tables/card_numbers.tsv JDP from Public First Action in money, first date, last date (tables/pfa_to_jdp_lines_read.tsv); C00928374 receipts
+5	ev2_tick202606	tick	202606	675	1934	3	24	tables/card_numbers.tsv JDP from Public First Action in money, first date, last date (tables/pfa_to_jdp_lines_read.tsv); C00928374 receipts
+5	ev2_tick202607	tick	202607	764	1934	3	24	tables/card_numbers.tsv JDP from Public First Action in money, first date, last date (tables/pfa_to_jdp_lines_read.tsv); C00928374 receipts
+5	ev2_tick202608	tick	202608	857	1934	3	24	tables/card_numbers.tsv JDP from Public First Action in money, first date, last date (tables/pfa_to_jdp_lines_read.tsv); C00928374 receipts
+5	ev2_span	span	20260217..20260616	363	1928	359	36	tables/card_numbers.tsv JDP from Public First Action in money, first date, last date (tables/pfa_to_jdp_lines_read.tsv); C00928374 receipts
+5	ev2_doc	text	Jobs and Democracy PAC’s own reports (Schedule A)	1030	1731	1840	72	tables/card_numbers.tsv JDP from Public First Action in money, first date, last date (tables/pfa_to_jdp_lines_read.tsv); C00928374 receipts
+5	ev2_words	text	Public First Action gives it $15,350,000 in money. The PAC’s receipts in all: $21,025,723.	1030	1809	1840	154	tables/card_numbers.tsv JDP from Public First Action in money, first date, last date (tables/pfa_to_jdp_lines_read.tsv); C00928374 receipts
+5	ev2_rule	rule		130	1988	2740	3	build/build_cards.py (fixed text)
+5	ev3_date	text	Feb. 17, 2026 to June 18, 2026	130	2000	820	174	tables/card_numbers.tsv C00928374, C00928069, C00946830, C00949487
+5	ev3_axis	axis	202512..202608	130	2214	820	4	tables/card_numbers.tsv C00928374, C00928069, C00946830, C00949487
+5	ev3_tick202512	tick	202512	130	2204	3	24	tables/card_numbers.tsv C00928374, C00928069, C00946830, C00949487
+5	ev3_tick202601	tick	202601	223	2204	3	24	tables/card_numbers.tsv C00928374, C00928069, C00946830, C00949487
+5	ev3_tick202602	tick	202602	316	2204	3	24	tables/card_numbers.tsv C00928374, C00928069, C00946830, C00949487
+5	ev3_tick202603	tick	202603	399	2204	3	24	tables/card_numbers.tsv C00928374, C00928069, C00946830, C00949487
+5	ev3_tick202604	tick	202604	492	2204	3	24	tables/card_numbers.tsv C00928374, C00928069, C00946830, C00949487
+5	ev3_tick202605	tick	202605	582	2204	3	24	tables/card_numbers.tsv C00928374, C00928069, C00946830, C00949487
+5	ev3_tick202606	tick	202606	675	2204	3	24	tables/card_numbers.tsv C00928374, C00928069, C00946830, C00949487
+5	ev3_tick202607	tick	202607	764	2204	3	24	tables/card_numbers.tsv C00928374, C00928069, C00946830, C00949487
+5	ev3_tick202608	tick	202608	857	2204	3	24	tables/card_numbers.tsv C00928374, C00928069, C00946830, C00949487
+5	ev3_span	span	20260217..20260618	363	2198	365	36	tables/card_numbers.tsv C00928374, C00928069, C00946830, C00949487
+5	ev3_doc	text	Jobs and Democracy PAC (Schedule E)	1030	2000	1840	72	tables/card_numbers.tsv C00928374, C00928069, C00946830, C00949487
+5	ev3_words	text	Pays $15,034,048 for Bores (81.4 percent of all its independent expenditures). Also for Bores: Dream NYC $2,482,688, Feb. 5 to June 25; You Can Push Back $3,338,530, April 14 to June 22; Guardrails Alliance $284,975, June 3 to June 17.	1030	2078	1840	307	tables/card_numbers.tsv C00928374, C00928069, C00946830, C00949487
+5	ev3_rule	rule		130	2399	2740	3	build/build_cards.py (fixed text)
+5	ev4_date	text	June 23, 2026	130	2411	820	87	tables/ny12_primary_result.tsv
+5	ev4_axis	axis	202512..202608	130	2538	820	4	tables/ny12_primary_result.tsv
+5	ev4_tick202512	tick	202512	130	2528	3	24	tables/ny12_primary_result.tsv
+5	ev4_tick202601	tick	202601	223	2528	3	24	tables/ny12_primary_result.tsv
+5	ev4_tick202602	tick	202602	316	2528	3	24	tables/ny12_primary_result.tsv
+5	ev4_tick202603	tick	202603	399	2528	3	24	tables/ny12_primary_result.tsv
+5	ev4_tick202604	tick	202604	492	2528	3	24	tables/ny12_primary_result.tsv
+5	ev4_tick202605	tick	202605	582	2528	3	24	tables/ny12_primary_result.tsv
+5	ev4_tick202606	tick	202606	675	2528	3	24	tables/ny12_primary_result.tsv
+5	ev4_tick202607	tick	202607	764	2528	3	24	tables/ny12_primary_result.tsv
+5	ev4_tick202608	tick	202608	857	2528	3	24	tables/ny12_primary_result.tsv
+5	ev4_day	day	20260623	719	2518	44	44	tables/ny12_primary_result.tsv
+5	ev4_doc	text	Democratic primary, 12th District (certified July 14, 2026)	1030	2411	1840	72	tables/ny12_primary_result.tsv
+5	ev4_words	text	Bores loses, 37,637 to Lasher’s 41,940.	1030	2489	1840	77	tables/ny12_primary_result.tsv
+5	ev4_rule	rule		130	2582	2740	3	build/build_cards.py (fixed text)
+5	ev5_date	text	July 21, 2026	130	2594	820	87	crops/anthropic_jul21_2026_additional_20_million.json
+5	ev5_axis	axis	202512..202608	130	2721	820	4	crops/anthropic_jul21_2026_additional_20_million.json
+5	ev5_tick202512	tick	202512	130	2711	3	24	crops/anthropic_jul21_2026_additional_20_million.json
+5	ev5_tick202601	tick	202601	223	2711	3	24	crops/anthropic_jul21_2026_additional_20_million.json
+5	ev5_tick202602	tick	202602	316	2711	3	24	crops/anthropic_jul21_2026_additional_20_million.json
+5	ev5_tick202603	tick	202603	399	2711	3	24	crops/anthropic_jul21_2026_additional_20_million.json
+5	ev5_tick202604	tick	202604	492	2711	3	24	crops/anthropic_jul21_2026_additional_20_million.json
+5	ev5_tick202605	tick	202605	582	2711	3	24	crops/anthropic_jul21_2026_additional_20_million.json
+5	ev5_tick202606	tick	202606	675	2711	3	24	crops/anthropic_jul21_2026_additional_20_million.json
+5	ev5_tick202607	tick	202607	764	2711	3	24	crops/anthropic_jul21_2026_additional_20_million.json
+5	ev5_tick202608	tick	202608	857	2711	3	24	crops/anthropic_jul21_2026_additional_20_million.json
+5	ev5_day	day	20260721	802	2701	44	44	crops/anthropic_jul21_2026_additional_20_million.json
+5	ev5_doc	text	Anthropic’s own page, four weeks after the primary	1030	2594	1840	72	crops/anthropic_jul21_2026_additional_20_million.json
+5	ev5_words	text	A second $20 million:	1030	2672	1840	77	crops/anthropic_jul21_2026_additional_20_million.json
+5	ev5_crop	image	crops/anthropic_jul21_2026_additional_20_million.png	1030	2765	1840	172	crops/anthropic_jul21_2026_additional_20_million.json
+5	ev5_crop_label	text	anthropic.com/news/donation-public-first-action, July 21, 2026	1030	2951	1840	69	crops/anthropic_jul21_2026_additional_20_million.json
+5	ev5_rule	rule		130	3028	2740	3	build/build_cards.py (fixed text)
+5	ev6_date	text	Aug. 6, 2026	130	3040	820	87	tables/card_numbers.tsv refunds 20260806
+5	ev6_axis	axis	202512..202608	130	3167	820	4	tables/card_numbers.tsv refunds 20260806
+5	ev6_tick202512	tick	202512	130	3157	3	24	tables/card_numbers.tsv refunds 20260806
+5	ev6_tick202601	tick	202601	223	3157	3	24	tables/card_numbers.tsv refunds 20260806
+5	ev6_tick202602	tick	202602	316	3157	3	24	tables/card_numbers.tsv refunds 20260806
+5	ev6_tick202603	tick	202603	399	3157	3	24	tables/card_numbers.tsv refunds 20260806
+5	ev6_tick202604	tick	202604	492	3157	3	24	tables/card_numbers.tsv refunds 20260806
+5	ev6_tick202605	tick	202605	582	3157	3	24	tables/card_numbers.tsv refunds 20260806
+5	ev6_tick202606	tick	202606	675	3157	3	24	tables/card_numbers.tsv refunds 20260806
+5	ev6_tick202607	tick	202607	764	3157	3	24	tables/card_numbers.tsv refunds 20260806
+5	ev6_tick202608	tick	202608	857	3157	3	24	tables/card_numbers.tsv refunds 20260806
+5	ev6_day	day	20260806	850	3147	44	44	tables/card_numbers.tsv refunds 20260806
+5	ev6_doc	text	The committee’s own report (Schedule B)	1030	3040	1840	72	tables/card_numbers.tsv refunds 20260806
+5	ev6_words	text	It refunds 30 general-election gifts of people who name Anthropic as their employer: $105,000.	1030	3118	1840	154	tables/card_numbers.tsv refunds 20260806
+5	ev6_rule	rule		130	3286	2740	3	build/build_cards.py (fixed text)
+5	foot	text	Outside spending: the spenders’ own regular reports received through Dec. 9, 2026, each expenditure once. Gifts: the committee’s own regular reports through Sept. 30, 2026. Public First Action files no report of its receipts with the Commission; its one filing there, a notice of an ad that names another candidate, lists no donor. No report shows which of its dollars came from Anthropic’s gift. A person’s gift is that person’s own money.	130	3298	2740	347	tables/outside_totals.tsv; tables/pfa_filings_read.tsv; MESSAGE of the gifts study (outside), point 3; its correction (pfa)

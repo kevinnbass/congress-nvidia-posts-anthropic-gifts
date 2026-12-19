@@ -1,0 +1,24 @@
+file	form	coverage	version	line_no	form_line	tran	entity	contributor_as_printed	date	usd	kind	purpose_or_note_as_printed	memo_code	memo_text
+1966728	F3XN	20260101 to 20260331	superseded by an amendment	11	SA17	SA17.4153	ORG	Public First Action	20260217	650000.00	money	contribution		
+1966728	F3XN	20260101 to 20260331	superseded by an amendment	12	SA17	SA17.4157	ORG	Public First Action	20260223	1500000.00	money	Contribution		
+1966728	F3XN	20260101 to 20260331	superseded by an amendment	13	SA17	SA17.4158	ORG	Public First Action	20260224	500000.00	money	Contribution		
+1982850	F3XN	20260401 to 20260603	superseded by an amendment	11	SA17	SA17.4294	ORG	Public First Action Inc	20260415	3000000.00	money	Contribution		
+1997879	F3XN	20260604 to 20260630	superseded by an amendment	4	SA17	SA17.4531	ORG	Public First Action Inc	20260609	415000.00	money	Contribution		
+1997879	F3XN	20260604 to 20260630	superseded by an amendment	5	SA17	SA17.4532	ORG	Public First Action Inc	20260610	3285000.00	money	Contribution		
+1997879	F3XN	20260604 to 20260630	superseded by an amendment	6	SA17	SA17.4533	ORG	Public First Action Inc	20260612	3000000.00	money	Contribution		
+1997879	F3XN	20260604 to 20260630	superseded by an amendment	7	SA17	SA17.4535	ORG	Public First Action Inc	20260616	3000000.00	money	Contribution		
+1997879	F3XN	20260604 to 20260630	superseded by an amendment	8	SA17	SA17.4573	ORG	Public First Action Inc	20260630	39985.04	in kind	In-kind - Staff Time		
+1997879	F3XN	20260604 to 20260630	superseded by an amendment	9	SA17	SA17.4575	ORG	Public First Action Inc	20260630	9000.00	in kind	In-kind - Strategic Consultant		
+2020738	F3XA	20260101 to 20260331	latest version	12	SA17	SA17.4153	ORG	Public First Action	20260217	650000.00	money	contribution		
+2020738	F3XA	20260101 to 20260331	latest version	13	SA17	SA17.4157	ORG	Public First Action	20260223	1500000.00	money	Contribution		
+2020738	F3XA	20260101 to 20260331	latest version	14	SA17	SA17.4158	ORG	Public First Action	20260224	500000.00	money	Contribution		
+2056808	F3XA	20260401 to 20260603	latest version	11	SA17	SA17.4294	ORG	Public First Action Inc	20260415	3000000.00	money	Contribution		
+2056821	F3XA	20260604 to 20260630	latest version	4	SA17	SA17.4531	ORG	Public First Action Inc	20260609	415000.00	money	Contribution		
+2056821	F3XA	20260604 to 20260630	latest version	5	SA17	SA17.4532	ORG	Public First Action Inc	20260610	3285000.00	money	Contribution		
+2056821	F3XA	20260604 to 20260630	latest version	6	SA17	SA17.4533	ORG	Public First Action Inc	20260612	3000000.00	money	Contribution		
+2056821	F3XA	20260604 to 20260630	latest version	7	SA17	SA17.4535	ORG	Public First Action Inc	20260616	3000000.00	money	Contribution		
+2056821	F3XA	20260604 to 20260630	latest version	8	SA17	SA17.4573	ORG	Public First Action Inc	20260630	39985.04	in kind	In-kind - Staff Time		
+2056821	F3XA	20260604 to 20260630	latest version	9	SA17	SA17.4575	ORG	Public First Action Inc	20260630	9000.00	in kind	In-kind - Strategic Consultant		
+ALL			latest versions, no memo code					PUBLIC FIRST ACTION: money	20260217 to 20260616	15350000.00	money	lines 8		
+ALL			latest versions, no memo code					PUBLIC FIRST ACTION: in kind	20260630 to 20260630	48985.04	in kind	lines 2		
+ALL			latest versions, no memo code					PUBLIC FIRST ACTION: money and in kind		15398985.04	both	lines 10		

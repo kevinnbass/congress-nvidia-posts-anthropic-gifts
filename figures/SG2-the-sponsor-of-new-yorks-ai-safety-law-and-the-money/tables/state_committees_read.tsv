@@ -1,0 +1,27 @@
+what	who_or_what	id	schedule_or_kind	rows	usd	first_date	last_date	note
+source	New York State Board of Elections, campaign finance filings, open-data table 4j2b-6a2j: every row of the four filers							address https://data.ny.gov/resource/4j2b-6a2j.csv?$where=filer_id+in%28%27445946%27%2c%27308704%27%2c%2738001%27%2c%279788%27%29&$order=filer_id%2cfiling_sched_abbrev%2csched_date%2ctrans_number&$limit=50000 ; fetched 2026-12-19T17:13:25Z ; sha256 416ca898892b8ab3767bfd5d1f3d2fb75002bcc02cbf7839677501421c1f7c45
+state filer by schedule	Alex Bores for New York	308704	A: Monetary Contributions Received From Ind. & Part.	652	158967.09	2022-12-20	2024-12-31	rows with a person's name: 652
+state filer by schedule	Alex Bores for New York	308704	B: Monetary Contributions Received From Corporation	13	6050.00	2023-03-13	2025-03-10	rows with a person's name: 0
+state filer by schedule	Alex Bores for New York	308704	C: Monetary Contributions Received From All Other	67	45450.00	2023-02-16	2025-03-17	rows with a person's name: 0
+state filer by schedule	Alex Bores for New York	308704	D: In-Kind (Non-Monetary) Contributions Received	3	4884.61	2024-02-09	2024-02-27	rows with a person's name: 3
+state filer by schedule	Alex Bores for New York	308704	G: Transfers In	1	13156.90	2023-01-06	2023-01-06	rows with a person's name: 0
+state filer by schedule	ALEX BORES 2026	445946	A: Monetary Contributions Received From Ind. & Part.	282	96405.73	2025-01-04	2025-10-07	rows with a person's name: 282
+state filer by schedule	ALEX BORES 2026	445946	B: Monetary Contributions Received From Corporation	16	7500.00	2025-01-13	2025-09-22	rows with a person's name: 0
+state filer by schedule	ALEX BORES 2026	445946	C: Monetary Contributions Received From All Other	65	39850.00	2025-01-13	2025-12-23	rows with a person's name: 0
+state filer by schedule	ALEX BORES 2026	445946	G: Transfers In	2	100925.50	2024-12-13	2025-06-12	rows with a person's name: 0
+state filer by schedule	New Yorkers For Alex Bores	9788	A: Monetary Contributions Received From Ind. & Part.	1376	303109.48	2021-01-22	2022-12-13	rows with a person's name: 1346
+state filer by schedule	New Yorkers For Alex Bores	9788	B: Monetary Contributions Received From Corporation	2	2700.00	2022-05-18	2022-11-03	rows with a person's name: 0
+state filer by schedule	New Yorkers For Alex Bores	9788	C: Monetary Contributions Received From All Other	27	43210.00	2022-03-31	2022-11-28	rows with a person's name: 0
+state filer by schedule	New Yorkers For Alex Bores	9788	D: In-Kind (Non-Monetary) Contributions Received	4	2425.46	2022-05-12	2022-05-21	rows with a person's name: 3
+all four filers			all schedules	2510	824634.77	2021-01-22	2025-12-23	rows with a person's name: 2286; groups of filer and schedule: 13
+the read by name	federal side: names as filed on the lines that name Anthropic as employer (surname and first name)			380				the state table prints no employer
+the read by name	givers equal in name, city and state to a federal line			0	0.00			
+the read by name	givers equal in name and state to a federal line			0	0.00			
+the read by name	givers equal by name only, in another state than every federal line of that name			12	628.26			names: 2; leads, not counted, not named here
+control	a state giver planted on the federal side is found			3				so the read could have seen a hit
+organizations among the givers	named Anthropic, Open Philanthropy, Public First, Encode, Future of Life or Long Point			0				
+control	the same search for Microsoft			2	950.00	2023-12-22	2024-12-30	so the search could have seen an organization
+source	New York State open data, table of lobbyist registrations se5j-cmbb, as saved Oct. 11, 2026 (rows of three clients: Anthropic PBC, Encode AI Corporation, The Future of Life Institute)			55				address https://data.ny.gov/resource/se5j-cmbb ; saved 2026-10-11T01:03:48Z ; sha256 219b506916dd0a7dc2495ab241daefeaef4ece6273ad4556334ffe9d6d655e90
+registration row as printed	LONG POINT STRATEGIC ADVISORS, INC., client Anthropic PBC	form 754094	Original; relationship Retained			contract_start_date 2025-10-17	contract_end_date 2026-06-30	lobbying_focus_type: Unknown; focus_identifying_number: Rules, Regs, issues pertaining to artificial intelligence; lobbying_subjects: Miscellaneous Business - General; compensation as printed: $10000 Monthly (per registration, never added)
+registration row as printed	LONG POINT STRATEGIC ADVISORS, INC., client Anthropic PBC	form 812842	Amendment; relationship Retained			contract_start_date 2025-10-17	contract_end_date 2026-06-30	lobbying_focus_type: Unknown; focus_identifying_number: Rules, Regs, issues pertaining to artificial intelligence; lobbying_subjects: Miscellaneous Business - General; compensation as printed: $10000 Monthly (per registration, never added)
+registration row as printed	LONG POINT STRATEGIC ADVISORS, INC., client Anthropic PBC	form 812842	Amendment; relationship Retained			contract_start_date 2026-07-01	contract_end_date 2027-06-30	lobbying_focus_type: Unknown; focus_identifying_number: Rules, Regs, issues pertaining to artificial intelligence; lobbying_subjects: Miscellaneous Business - General; compensation as printed: $10000 Monthly (per registration, never added)

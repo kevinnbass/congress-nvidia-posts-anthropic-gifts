@@ -1,0 +1,75 @@
+row	lines	usd	basis
+all five spenders, against the candidate (oppose)	56	8155897.68	outside_expenditures_read.tsv: Schedule E lines without memo code naming H6NY12214, the newest version of each regular report received through 2026-12-09
+all five spenders, for the candidate (support)	170	21140240.83	outside_expenditures_read.tsv: Schedule E lines without memo code naming H6NY12214, the newest version of each regular report received through 2026-12-09
+all five spenders, both sides together (a count of lines only; the two sides are never added in a text)	226		the same
+C00928374 JOBS AND DEMOCRACY PAC, for the candidate (support), payment dates 20260217 to 20260618	115	15034048.24	the same
+C00923417 THINK BIG, against the candidate (oppose), payment dates 20251210 to 20260821	56	8155897.68	the same
+C00946830 YOU CAN PUSH BACK, for the candidate (support), payment dates 20260414 to 20260622	14	3338530.00	the same
+C00928069 DREAM NYC, for the candidate (support), payment dates 20260205 to 20260625	37	2482687.65	the same
+C00949487 Guardrails Alliance, for the candidate (support), payment dates 20260603 to 20260617	4	284974.94	the same
+spender-and-side sums equal in my read and the helper's	5 of 5		h_outside/by_spender.tsv, source efile
+Jobs and Democracy PAC, receipts from Public First Action (the organization, both printed names), contributions and in-kind	10	15398985.04	outside_funders_read.tsv
+of it in-kind (staff time 39,985.04 and a consultant 9,000.00, both dated 2026-06-30)	2	48985.04	the lines printed in ROUNDS.md, read by me
+of it contributions in money	8	15350000.00	computed
+C00923417 THINK BIG: receipts from LEADING THE FUTURE / Leading The Future / Leading the Future	6	24500000.00	outside_funders_read.tsv, Schedule A lines without memo code, all regular reports
+C00923417 THINK BIG: receipts from Conway, Ronald [SV Angel]	1	500000.00	outside_funders_read.tsv, Schedule A lines without memo code, all regular reports
+C00923417 THINK BIG: receipts from CHAIN BRIDGE BANK, N.A.	9	27804.81	outside_funders_read.tsv, Schedule A lines without memo code, all regular reports
+C00928069 DREAM NYC: receipts from Elevate America	1	1150000.00	outside_funders_read.tsv, Schedule A lines without memo code, all regular reports
+C00928069 DREAM NYC: receipts from Daniel, Ziegler [Anthropic PBC]	3	550000.00	outside_funders_read.tsv, Schedule A lines without memo code, all regular reports
+C00928069 DREAM NYC: receipts from Donavan, Liam [Self Employed]	1	250000.00	outside_funders_read.tsv, Schedule A lines without memo code, all regular reports
+C00928069 DREAM NYC: receipts from Ziegler, Daniel [Anthropic PBC]	3	240000.00	outside_funders_read.tsv, Schedule A lines without memo code, all regular reports
+C00928069 DREAM NYC: receipts from Ceron Uribe, Juan [OpenAI]	1	200000.00	outside_funders_read.tsv, Schedule A lines without memo code, all regular reports
+C00928069 DREAM NYC: receipts from AFT SOLIDARITY	1	150000.00	outside_funders_read.tsv, Schedule A lines without memo code, all regular reports
+C00928069 DREAM NYC: receipts from Mavrides, Dylan [Jane Street]	1	100000.00	outside_funders_read.tsv, Schedule A lines without memo code, all regular reports
+C00928069 DREAM NYC: receipts from YOU CAN PUSH BACK	1	75000.00	outside_funders_read.tsv, Schedule A lines without memo code, all regular reports
+C00928374 JOBS AND DEMOCRACY PAC: receipts from Public First Action Inc	7	12748985.04	outside_funders_read.tsv, Schedule A lines without memo code, all regular reports
+C00928374 JOBS AND DEMOCRACY PAC: receipts from PUBLIC FIRST	11	4239000.00	outside_funders_read.tsv, Schedule A lines without memo code, all regular reports
+C00928374 JOBS AND DEMOCRACY PAC: receipts from Public First Action	3	2650000.00	outside_funders_read.tsv, Schedule A lines without memo code, all regular reports
+C00928374 JOBS AND DEMOCRACY PAC: receipts from Bryson Gillette, LLC	3	1037128.33	outside_funders_read.tsv, Schedule A lines without memo code, all regular reports
+C00928374 JOBS AND DEMOCRACY PAC: receipts from Markov, Todor [Meta Superintelligence Labs]	3	150000.00	outside_funders_read.tsv, Schedule A lines without memo code, all regular reports
+C00928374 JOBS AND DEMOCRACY PAC: receipts from Leike, Jan [Anthropic]	1	100000.00	outside_funders_read.tsv, Schedule A lines without memo code, all regular reports
+C00928374 JOBS AND DEMOCRACY PAC: receipts from Sastry, Girish [Self Employed]	1	75000.00	outside_funders_read.tsv, Schedule A lines without memo code, all regular reports
+C00928374 JOBS AND DEMOCRACY PAC: receipts from STRONGER TOGETHER PA	1	13500.00	outside_funders_read.tsv, Schedule A lines without memo code, all regular reports
+C00946830 YOU CAN PUSH BACK: receipts from LARSEN, CHRISTIAN [RIPPLE]	4	4514411.93	outside_funders_read.tsv, Schedule A lines without memo code, all regular reports
+C00946830 YOU CAN PUSH BACK: receipts from RUTAN & TUCKER LLP	1	1500.00	outside_funders_read.tsv, Schedule A lines without memo code, all regular reports
+C00949487 Guardrails Alliance: receipts from Guardrails Action, Inc.	6	2885075.20	outside_funders_read.tsv, Schedule A lines without memo code, all regular reports
+C00949487 Guardrails Alliance: receipts from Way To Win Action Fund, Inc.	2	250000.02	outside_funders_read.tsv, Schedule A lines without memo code, all regular reports
+C00949487 Guardrails Alliance: receipts from Ceron Uribe, Juan [OpenAI]	1	200000.00	outside_funders_read.tsv, Schedule A lines without memo code, all regular reports
+C00949487 Guardrails Alliance: receipts from Rising Tide Trust	1	200000.00	outside_funders_read.tsv, Schedule A lines without memo code, all regular reports
+C00949487 Guardrails Alliance: receipts from Eliosoff, Jacob [Calibrated Markets LLC]	1	100000.00	outside_funders_read.tsv, Schedule A lines without memo code, all regular reports
+C00949487 Guardrails Alliance: receipts from Mavrides, Dylan [Jane Street Capital]	1	100000.00	outside_funders_read.tsv, Schedule A lines without memo code, all regular reports
+C00949487 Guardrails Alliance: receipts from O'Farrell, John [Not Employed]	2	100000.00	outside_funders_read.tsv, Schedule A lines without memo code, all regular reports
+C00949487 Guardrails Alliance: receipts from West, Benjamin [Trajectory Labs PBC]	1	50000.00	outside_funders_read.tsv, Schedule A lines without memo code, all regular reports
+C00928374 JOBS AND DEMOCRACY PAC: Leike, Jan [Anthropic]; line naming Anthropic: file 2020738 line 3 SA11AI dated 20260223	1	100000.00	outside_funders_read.tsv
+C00928069 DREAM NYC: Daniel, Ziegler [Anthropic PBC]; line naming Anthropic: file 1940681 line 3 SA11AI dated 20251212	1	25000.00	outside_funders_read.tsv
+C00928069 DREAM NYC: Daniel, Ziegler [Anthropic PBC]; line naming Anthropic: file 1940681 line 4 SA11AI dated 20251215	1	25000.00	outside_funders_read.tsv
+C00928069 DREAM NYC: Ziegler, Daniel [Anthropic PBC]; line naming Anthropic: file 1965294 line 7 SA11AI dated 20260115	1	25000.00	outside_funders_read.tsv
+C00928069 DREAM NYC: Ziegler, Daniel [Anthropic PBC]; line naming Anthropic: file 1965294 line 8 SA11AI dated 20260116	1	15000.00	outside_funders_read.tsv
+C00928069 DREAM NYC: Ziegler, Daniel [Anthropic PBC]; line naming Anthropic: file 1965294 line 9 SA11AI dated 20260211	1	200000.00	outside_funders_read.tsv
+C00928069 DREAM NYC: Daniel, Ziegler [Anthropic PBC]; line naming Anthropic: file 1982720 line 4 SA11AI dated 20260505	1	500000.00	outside_funders_read.tsv
+Dream NYC, lines whose employer names Anthropic, summed (one name)	6	790000.00	outside_funders_read.tsv
+PUBLIC FIRST (C00930503): the reports' own total receipts, summed: PUBLIC FIRST	4	4910655.00	public_first_read.tsv
+PUBLIC FIRST (C00930503): receipts rank 1: Public First Action Inc.	1	1000000.00	public_first_read.tsv
+PUBLIC FIRST (C00930503): receipts rank 2: Amodei, Dario [Anthropic PBC]	1	1000000.00	public_first_read.tsv
+PUBLIC FIRST (C00930503): receipts rank 3: Lofgren, Peter [Anthropic PBC]	1	999900.00	public_first_read.tsv
+PUBLIC FIRST (C00930503): receipts rank 4: Cohen, Michael [University of California]	1	500000.00	public_first_read.tsv
+PUBLIC FIRST (C00930503): receipts rank 5: Kravec, Shauna [Anthropic PBC]	1	500000.00	public_first_read.tsv
+PUBLIC FIRST (C00930503): receipts rank 6: Leike, Jan [Anthropic PBC]	1	400000.00	public_first_read.tsv
+PUBLIC FIRST (C00930503): receipts rank 7: Joseph, Nicholas [Anthropic PBC]	1	250000.00	public_first_read.tsv
+PUBLIC FIRST (C00930503): receipts rank 8: Woolverton, Kate [Google DeepMind]	1	250000.00	public_first_read.tsv
+PUBLIC FIRST (C00930503): receipts rank 9: Bowen, Dillon [OpenAI]	1	5000.00	public_first_read.tsv
+PUBLIC FIRST (C00930503): receipts rank 10: Jermyn, Adam [Anthropic PBC]	1	5000.00	public_first_read.tsv
+PUBLIC FIRST (C00930503): receipts rank 11: Yancy, Blaire [IHeartMedia]	4	200.00	public_first_read.tsv
+PUBLIC FIRST (C00930503): lines naming Anthropic as organization or employer: 6 names	6	3154900.00	public_first_read.tsv
+PUBLIC FIRST (C00930503): a name on a line naming Anthropic: Amodei, Dario		1000000.00	public_first_read.tsv
+PUBLIC FIRST (C00930503): a name on a line naming Anthropic: Lofgren, Peter		999900.00	public_first_read.tsv
+PUBLIC FIRST (C00930503): a name on a line naming Anthropic: Kravec, Shauna		500000.00	public_first_read.tsv
+PUBLIC FIRST (C00930503): a name on a line naming Anthropic: Leike, Jan		400000.00	public_first_read.tsv
+PUBLIC FIRST (C00930503): a name on a line naming Anthropic: Joseph, Nicholas		250000.00	public_first_read.tsv
+PUBLIC FIRST (C00930503): a name on a line naming Anthropic: Jermyn, Adam		5000.00	public_first_read.tsv
+C00928374 JOBS AND DEMOCRACY PAC: the reports' own total receipts, summed over its regular reports		21025723.37	outside_read.out (field 23 of each F3X summary line)
+C00923417 THINK BIG: the reports' own total receipts, summed over its regular reports		25027804.81	outside_read.out (field 23 of each F3X summary line)
+C00946830 YOU CAN PUSH BACK: the reports' own total receipts, summed over its regular reports		4515911.93	outside_read.out (field 23 of each F3X summary line)
+C00928069 DREAM NYC: the reports' own total receipts, summed over its regular reports		2829010.00	outside_read.out (field 23 of each F3X summary line)
+C00949487 Guardrails Alliance: the reports' own total receipts, summed over its regular reports		4273688.24	outside_read.out (field 23 of each F3X summary line)
+the five spenders' own reports: lines whose employer names Anthropic, summed (two names)	7	890000.00	outside_funders_read.tsv

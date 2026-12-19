@@ -1,0 +1,46 @@
+card	id	kind	text	x	y	w	h	source
+3	kicker	text	THE SPONSOR OF NEW YORK’S AI SAFETY LAW AND THE MONEY  ·  3 OF 5	130	96	2229	62	build/build_cards.py (fixed text)
+3	rule_top	rule		130	190	2740	4	build/build_cards.py (fixed text)
+3	headline	text	On the first report of Bores’s run for Congress, the largest named employer of the givers was Anthropic: $168,500 from 28 people. $80,500 of it was refunded after Bores lost the primary.	130	236	2740	483	tables/card_numbers.tsv first report gross, names, general-election gifts
+3	subhead	text	Bores lost the Democratic primary of June 23, 2026. The committee refunded the 23 general-election gifts in it on Aug. 6, 2026. Year-end report 2025 as amended Apr. 6, 2026 (file 1958064); first filed, it gives the same Anthropic figures.	130	737	2740	238	tables/card_numbers.tsv first report gross, names, general-election gifts
+3	rank_title	text	The givers’ employers on that report, ranked by dollars (the 10 largest named employers)	130	1005	2680	64	tables/employers_joined_1958064.tsv
+3	name_Anthropic	text	Anthropic	738	1123	292	62	tables/employers_joined_1958064.tsv rank 2
+3	bar_Anthropic	bar	168500.00	1060	1121	718	74	tables/employers_joined_1958064.tsv rank 2 usd; length = 1160 px x dollars / 272053.42; colour #c96442
+3	val_Anthropic	text	$168,500, 28 people	1802	1123	604	62	tables/employers_joined_1958064.tsv rank 2 usd, names
+3	name_Open Philanthropy	text	Open Philanthropy	494	1217	536	62	tables/employers_joined_1958064.tsv rank 4
+3	bar_Open Philanthropy	bar	94940.00	1060	1215	405	74	tables/employers_joined_1958064.tsv rank 4 usd; length = 1160 px x dollars / 272053.42; colour #b9b2a3
+3	val_Open Philanthropy	text	$94,940, 16 people	1489	1217	558	62	tables/employers_joined_1958064.tsv rank 4 usd, names
+3	name_OpenAI	text	OpenAI	814	1311	216	62	tables/employers_joined_1958064.tsv rank 5
+3	bar_OpenAI	bar	57000.00	1060	1309	243	74	tables/employers_joined_1958064.tsv rank 5 usd; length = 1160 px x dollars / 272053.42; colour #b9b2a3
+3	val_OpenAI	text	$57,000, 9 people	1327	1311	520	62	tables/employers_joined_1958064.tsv rank 5 usd, names
+3	name_Google	text	Google	823	1405	207	62	tables/employers_joined_1958064.tsv rank 6
+3	bar_Google	bar	50000.00	1060	1403	213	74	tables/employers_joined_1958064.tsv rank 6 usd; length = 1160 px x dollars / 272053.42; colour #b9b2a3
+3	val_Google	text	$50,000, 12 people	1297	1405	555	62	tables/employers_joined_1958064.tsv rank 6 usd, names
+3	name_Redwood Research	text	Redwood Research	472	1499	558	62	tables/employers_joined_1958064.tsv rank 7
+3	bar_Redwood Research	bar	44900.00	1060	1497	191	74	tables/employers_joined_1958064.tsv rank 7 usd; length = 1160 px x dollars / 272053.42; colour #b9b2a3
+3	val_Redwood Research	text	$44,900, 7 people	1275	1499	531	62	tables/employers_joined_1958064.tsv rank 7 usd, names
+3	name_Palantir	text	Palantir	812	1593	218	62	tables/employers_joined_1958064.tsv rank 8
+3	bar_Palantir	bar	32150.00	1060	1591	137	74	tables/employers_joined_1958064.tsv rank 8 usd; length = 1160 px x dollars / 272053.42; colour #b9b2a3
+3	val_Palantir	text	$32,150, 19 people	1221	1593	536	62	tables/employers_joined_1958064.tsv rank 8 usd, names
+3	name_80000 Hours	text	80000 Hours	644	1687	386	62	tables/employers_joined_1958064.tsv rank 9
+3	bar_80000 Hours	bar	28000.00	1060	1685	119	74	tables/employers_joined_1958064.tsv rank 9 usd; length = 1160 px x dollars / 272053.42; colour #b9b2a3
+3	val_80000 Hours	text	$28,000, 4 people, tied	1203	1687	674	62	tables/employers_joined_1958064.tsv rank 9 usd, names
+3	name_MATS	text	MATS	857	1781	173	62	tables/employers_joined_1958064.tsv rank 9
+3	bar_MATS	bar	28000.00	1060	1779	119	74	tables/employers_joined_1958064.tsv rank 9 usd; length = 1160 px x dollars / 272053.42; colour #b9b2a3
+3	val_MATS	text	$28,000, 4 people, tied	1203	1781	674	62	tables/employers_joined_1958064.tsv rank 9 usd, names
+3	name_Jane Street	text	Jane Street	698	1875	332	62	tables/employers_joined_1958064.tsv rank 11
+3	bar_Jane Street	bar	27250.00	1060	1873	116	74	tables/employers_joined_1958064.tsv rank 11 usd; length = 1160 px x dollars / 272053.42; colour #b9b2a3
+3	val_Jane Street	text	$27,250, 7 people	1200	1875	514	62	tables/employers_joined_1958064.tsv rank 11 usd, names
+3	name_METR	text	METR	857	1969	173	62	tables/employers_joined_1958064.tsv rank 12
+3	bar_METR	bar	24500.00	1060	1967	104	74	tables/employers_joined_1958064.tsv rank 12 usd; length = 1160 px x dollars / 272053.42; colour #b9b2a3
+3	val_METR	text	$24,500, 4 people	1188	1969	531	62	tables/employers_joined_1958064.tsv rank 12 usd, names
+3	apart_title	text	Not employers, shown apart (the form’s own answers), same scale:	130	2071	1894	60	build/build_cards.py (fixed text)
+3	name_Not Employed	text	Not Employed	625	2163	405	62	tables/employers_joined_1958064.tsv rank 1
+3	bar_Not Employed	bar	272053.42	1060	2161	1160	74	tables/employers_joined_1958064.tsv rank 1 usd; length = 1160 px x dollars / 272053.42; colour #ddd8cc
+3	val_Not Employed	text	$272,053, 113 people	2244	2163	612	62	tables/employers_joined_1958064.tsv rank 1 usd, names
+3	name_Self Employed	text	Self Employed	616	2257	414	62	tables/employers_joined_1958064.tsv rank 3
+3	bar_Self Employed	bar	96600.00	1060	2255	412	74	tables/employers_joined_1958064.tsv rank 3 usd; length = 1160 px x dollars / 272053.42; colour #ddd8cc
+3	val_Self Employed	text	$96,600, 44 people	1496	2257	572	62	tables/employers_joined_1958064.tsv rank 3 usd, names
+3	rule_low	rule		130	2363	2740	4	build/build_cards.py (fixed text)
+3	count_line	text	The whole record, every regular report through Sept. 30, 2026: people who name Anthropic as their employer gave 80 gifts from 47 people, $263,000. The committee refunded $108,500. Net $154,500.	130	2403	2740	274	tables/card_numbers.tsv gifts lines, names, gross, refunds total, gifts net
+3	foot	text	Gifts: the committee’s own regular reports through Sept. 30, 2026. Federal Election Commission, Alex Bores for NY (C00923706). Itemized gifts of individuals. Employers are grouped by one key (letters and digits only, upper case, spaces taken out, a legal form such as PBC, INC, LLC or CORP dropped where it is the last word), plus joins by hand where printed strings name one body by its own name; every join is a row of the entry’s table. A gift is that person’s own money. Anthropic’s PAC gave this committee nothing.	130	2706	2740	347	tables/bores_totals.tsv; tables/employers_joined_1958064.tsv; MESSAGE of the gifts study (gifts), point 4; its ruling (joins)

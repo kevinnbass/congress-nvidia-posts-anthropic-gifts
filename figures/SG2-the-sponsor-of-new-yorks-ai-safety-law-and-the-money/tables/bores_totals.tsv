@@ -1,0 +1,41 @@
+row	lines	names	usd	basis
+counted, gross, all regular reports	80	47	263000.00	bores_counted_read.tsv, class counted
+counted, gross, file 1958064 (20251001 to 20251231)	51	28	168500.00	the same
+counted, gross, file 1967248 (20260101 to 20260331)	5	3	17500.00	the same
+counted, gross, file 1982842 (20260401 to 20260603)	21	16	67500.00	the same
+counted, gross, file 1993770 (20260604 to 20260630)	3	3	9500.00	the same
+counted, gross, election note ''	80	47	263000.00	the same; the note is field 22 of the line
+refund lines to givers of counted lines (Schedule B line 20A)	31	31	108500.00	bores_counted_read.tsv, refund lines
+refund lines dated 20260603	1	1	3500.00	the same
+refund lines dated 20260806	30	30	105000.00	the same
+net: gross less the refund lines			154500.00	computed
+names whose net is above zero		46		computed per name
+names whose net is zero or below		1		computed per name
+refund names that give no counted line		0		control: must be 0
+year-end report file 1941843, employer group rank 1: NOTEMPLOYED	165	114	279553.42	employers_read.tsv; printed strings: NOT EMPLOYED | Not Employed
+year-end report file 1941843, employer group rank 2: ANTHROPIC	51	28	168500.00	employers_read.tsv; printed strings: Anthropic | Anthropic PBC | Anthropic Pbc | Anthropic, PBC
+year-end report file 1941843, employer group rank 3: OPENPHILANTHROPY	33	17	95190.00	employers_read.tsv; printed strings: OPEN PHILANTHROPY | Open Philanthropy | Open Philanthropy,
+year-end report file 1941843, employer group rank 4: SELFEMPLOYED	39	30	82500.00	employers_read.tsv; printed strings: SELF EMPLOYED | SELF-EMPLOYED | Self Employed
+year-end report file 1941843, employer group rank 5: OPENAI	19	8	56000.00	employers_read.tsv; printed strings: Open AI | OpenAI
+year-end report file 1941843, employer group rank 6: GOOGLE	18	12	50000.00	employers_read.tsv; printed strings: Google | Google, LLC
+year-end report file 1941843, employer group rank 7: REDWOODRESEARCH	13	7	44900.00	employers_read.tsv; printed strings: Redwood Research
+year-end report file 1941843, employer group rank 8: 80000HOURS	8	4	28000.00	employers_read.tsv; printed strings: 80000 Hours
+year-end report file 1941843, employer group rank 9: METR	7	4	24500.00	employers_read.tsv; printed strings: METR
+year-end report file 1941843, employer group rank 10: MICROSOFT	8	4	23000.00	employers_read.tsv; printed strings: Microsoft
+year-end report file 1958064, employer group rank 1: NOTEMPLOYED	163	113	272053.42	employers_read.tsv; printed strings: NOT EMPLOYED | Not Employed
+year-end report file 1958064, employer group rank 2: ANTHROPIC	51	28	168500.00	employers_read.tsv; printed strings: Anthropic | Anthropic PBC | Anthropic Pbc | Anthropic, PBC
+year-end report file 1958064, employer group rank 3: OPENPHILANTHROPY	32	16	94940.00	employers_read.tsv; printed strings: OPEN PHILANTHROPY | Open Philanthropy | Open Philanthropy,
+year-end report file 1958064, employer group rank 4: SELFEMPLOYED	40	31	85000.00	employers_read.tsv; printed strings: SELF EMPLOYED | SELF-EMPLOYED | Self Employed | Self-Employed
+year-end report file 1958064, employer group rank 5: OPENAI	19	8	56000.00	employers_read.tsv; printed strings: Open AI | OpenAI
+year-end report file 1958064, employer group rank 6: GOOGLE	18	12	50000.00	employers_read.tsv; printed strings: Google | Google, LLC
+year-end report file 1958064, employer group rank 7: REDWOODRESEARCH	13	7	44900.00	employers_read.tsv; printed strings: Redwood Research
+year-end report file 1958064, employer group rank 8: 80000HOURS	8	4	28000.00	employers_read.tsv; printed strings: 80000 Hours
+year-end report file 1958064, employer group rank 9: METR	7	4	24500.00	employers_read.tsv; printed strings: METR
+year-end report file 1958064, employer group rank 10: MICROSOFT	8	4	23000.00	employers_read.tsv; printed strings: Microsoft
+counted, gross, election code G2026 (field 17 of the line)	30		105000.00	bores_election_split.out
+counted, gross, election code P2026 (field 17 of the line)	50		158000.00	bores_election_split.out
+counted lines in my read and in the helper's, by file and line number	80			only mine 0; only the helper's 0
+year-end 2025 report, counted lines with election code G2026 (the helper's counted.tsv, equal to my read line by line)	23	23	80500.00	h_gifts/counted.tsv
+year-end 2025 report, counted lines with election code P2026 (the helper's counted.tsv, equal to my read line by line)	28	28	88000.00	h_gifts/counted.tsv
+year-end 2025 report, names with a general-election gift that have a refund line dated 2026-08-06		23		h_gifts/refunds.tsv against h_gifts/counted.tsv
+counted gifts dated 20251020, the first date of the line	38	20	128000.00	bores_counted_read.tsv
