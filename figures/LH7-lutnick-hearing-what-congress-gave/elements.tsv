@@ -1,0 +1,38 @@
+element_id	part	text	rests_on
+kicker	kicker	Senate Banking · The Lutnick hearing · Dec. 17, 2026	H.date
+title.ink	title	Lutnick to the senators: "you have given me $235 million to run the enforcement and licensing of this department."	quote L1; S.L3; T.quoted
+title.second	title	The President's budget had asked Congress for $303 million.	B26.amount; K25.request
+row1.who	row	Secretary Howard Lutnick	quotes.tsv L1
+row1.when	row	to Sen. Kevin Cramer (R-N.D.), under oath	T.quoted; M.cramer; H.sworn
+row1.text	row	"290 people, that's what we have in the enforcement police" ... "And you have given me $235 million to run the enforcement and licensing of this department. I think it should be 10 times larger."	quotes.tsv L1; S.L2; S.L3
+row1.highlight1	highlight	And you have given me $235 million to run the enforcement and licensing of this department.	quotes.tsv L1; S.L3: the words the title rests on
+row2.who	row	Under Secretary Jeffrey Kessler	K25.who
+row2.when	row	written testimony to the House South and Central Asia Subcommittee, June 12, 2025	K25.who
+row2.text	row	"The 2026 President's Budget builds on these tremendous accomplishments by requesting $303 million for BIS" ... "we would hire almost 200 Export Enforcement Special Agents"	K25.request; K25.agents
+row2.highlight1	highlight	$303 million for BIS	K25.request; F.k25: the request the title's second sentence rests on
+row2.highlight2	highlight	almost 200 Export Enforcement Special Agents	K25.agents: what the request was for
+bars.head	bars	Bureau of Industry and Security, operations and administration: asked and given	B26.amount; L.amount; B27.amount
+bars.1.when	bars	Fiscal 2026	B26.amount
+bars.1.who	bars	requested in the President's Budget	B26.amount
+bars.1.value	bars	$303 million	B26.amount
+bars.1.doc	bars	Budget Appendix, fiscal 2026	B26.amount
+bars.1.bar	bars	(a bar 303 long on the scale of 450, grey)	B26.amount
+bars.2.when	bars	Fiscal 2026	L.amount
+bars.2.who	bars	enacted by Congress	L.amount
+bars.2.value	bars	$235 million	L.amount
+bars.2.doc	bars	Public Law 119-74	L.amount
+bars.2.bar	bars	(a bar 235 long on the scale of 450, accent)	L.amount
+bars.3.when	bars	Fiscal 2027	B27.amount
+bars.3.who	bars	requested in the President's Budget	B27.amount
+bars.3.value	bars	$450 million	B27.amount
+bars.3.doc	bars	Budget Appendix, fiscal 2027	B27.amount
+bars.3.bar	bars	(a bar 450 long on the scale of 450, grey)	B27.amount
+big.rule	big	(the accent rule beside the number)	F.gap
+big.num	big	$68 million	F.gap
+big.label	big	less than the request is what Congress enacted for the Bureau for fiscal 2026 ($303 million asked, $235 million given)	B26.amount; L.amount
+crop1a.picture	crop	crop1a.png	C.crop1a
+crop1b.picture	crop	crop1b.png	C.crop1b
+crop1b.highlight1	highlight	$235,000,000,	C.crop1b
+crops1.gap	crop	...	the lines between the two pieces are left out
+crops1.caption	crop	Public Law 119-74, the Bureau's appropriation for fiscal 2026	L.title
+foot.small1	foot	Sources: Senate Banking Committee webcast, Dec. 17, 2026, the words checked against the sound; Budget Appendix for fiscal 2026 and fiscal 2027; Public Law 119-74; Under Secretary Kessler's written testimony of June 12, 2025.	sources.tsv

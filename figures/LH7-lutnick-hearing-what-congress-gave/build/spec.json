@@ -1,0 +1,85 @@
+{
+ "kicker": "Senate Banking · The Lutnick hearing · Dec. 17, 2026",
+ "headline": [
+  [
+   "Lutnick to the senators: \"{L1.title}\" ",
+   "ink"
+  ],
+  [
+   "The President's budget had asked Congress for $303 million.",
+   "ink"
+  ]
+ ],
+ "rows": [
+  {
+   "who": "Secretary Howard Lutnick",
+   "when": "to Sen. Kevin Cramer (R-N.D.), under oath",
+   "quote_id": "L1",
+   "heavy": true
+  },
+  {
+   "who": "Under Secretary Jeffrey Kessler",
+   "when": "written testimony to the House South and Central Asia Subcommittee, June 12, 2025",
+   "quote_id": "K25",
+   "text": "\"The 2026 President's Budget builds on these tremendous accomplishments by requesting [[$303 million for BIS]]\" ... \"we would hire [[almost 200 Export Enforcement Special Agents]]\""
+  }
+ ],
+ "bars": {
+  "head": "Bureau of Industry and Security, operations and administration: asked and given",
+  "items": [
+   {
+    "key": "B26.amount",
+    "when": "Fiscal 2026",
+    "who": "requested in the President's Budget",
+    "doc": "Budget Appendix, fiscal 2026",
+    "value": 303,
+    "text": "$303 million"
+   },
+   {
+    "key": "L.amount",
+    "when": "Fiscal 2026",
+    "who": "enacted by Congress",
+    "doc": "Public Law 119-74",
+    "value": 235,
+    "text": "$235 million",
+    "accent": true
+   },
+   {
+    "key": "B27.amount",
+    "when": "Fiscal 2027",
+    "who": "requested in the President's Budget",
+    "doc": "Budget Appendix, fiscal 2027",
+    "value": 450,
+    "text": "$450 million"
+   }
+  ]
+ },
+ "number": "$68 million",
+ "number_label": "less than the request is what Congress enacted for the Bureau for fiscal 2026 ($303 million asked, $235 million given)",
+ "crops": [
+  {
+   "images": [
+    "crop1a.png",
+    "crop1b.png"
+   ],
+   "gap": true,
+   "caption": "Public Law 119-74, the Bureau's appropriation for fiscal 2026"
+  }
+ ],
+ "foot_small": [
+  "Sources: Senate Banking Committee webcast, Dec. 17, 2026, the words checked against the sound; Budget Appendix for fiscal 2026 and fiscal 2027; Public Law 119-74; Under Secretary Kessler's written testimony of June 12, 2025."
+ ],
+ "order": [
+  "row1",
+  "bars",
+  "num",
+  "row2",
+  "crops"
+ ],
+ "head_px": 41,
+ "num_px": 88,
+ "row_px": 31,
+ "row_pad": 8,
+ "label_px": 28,
+ "fonts_dir": "build/fonts"
+}

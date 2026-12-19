@@ -1,0 +1,14 @@
+n	where	sentence	rests_on
+1	CARD	At the hearing, under oath, answering Senator Cramer, the Secretary said: "you have given me $235 million to run the enforcement and licensing of this department."	quote L1; S.L3; T.quoted; H.sworn; M.cramer
+2	CARD	The President's Budget for fiscal 2026 asked $303 million for the Bureau of Industry and Security, operations and administration.	B26.amount; B26.year
+3	CARD	Congress enacted $235 million for the same paragraph for fiscal 2026, in Public Law 119-74.	L.amount; L.title; L.heading
+4	CARD	The enacted sum is $68 million less than the request.	F.gap
+5	CARD	The President's Budget for fiscal 2027 asks $450 million for the same paragraph.	B27.amount; B27.year
+6	CARD	The Under Secretary's written testimony of June 12, 2025: the 2026 President's Budget requested $303 million for BIS, the same sum as the Budget Appendix's; with it the Bureau would hire almost 200 Export Enforcement Special Agents.	K25.who; K25.request; K25.agents; F.k25; B26.amount
+T1	TEXT	When the Secretary said it the hearing had run almost three hours: 2 hours 45 minutes by the committee captions' clock, from the first turn's start to the start of the line the title quotes.	CAP.elapsed
+T2	TEXT	The Under Secretary's written testimony of July 14, 2026: the budget requests an increase for the enforcement unit from $122 million in FY26 to $301 million in FY27, "a 147% increase", from 299 positions to 669 positions.	K.who; K.request; K.positions
+T3	TEXT	Public Law 119-74 is dated Jan. 23, 2026 (its page header).	L.date; L.title
+T4	TEXT	The Secretary to Senator Cramer a few minutes earlier (5 minutes by the captions' clock), as heard: "I have tried to double their budget."	S.L4b; CAP.tried
+T5	TEXT	In the committee's captions the word BUDGET stands in 2 turns, both the Secretary's, and in 0 turns of a senator; control: ENTITY LIST or ENTITIES LIST stands in 58 turns, 41 of them not the Secretary's.	CAP.budget; CAP.control
+T6	TEXT	20 of the 24 senators who questioned the Secretary of Commerce have money from Anthropic’s side.	not counted here: card 1 of the entry BH2-senate-banking-lutnick-hearing-six-cards of this repository, whose sentence this is
+T7	TEXT	People who name Anthropic as their employer gave Senator Cramer's committees $57,000.00 (7 gifts, 6 people; reports received through Dec. 9, 2026), by the members' table of the note PN3-note-on-the-members-table-corrected-on-dec-18 of this repository. The card prints no money.	MONEY.cramer
