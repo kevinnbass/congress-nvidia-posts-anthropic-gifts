@@ -249,6 +249,7 @@ Each folder under `figures/` holds one figure as built, the table of every strin
 | All federal giving by people who name each of 21 employers, ranked: Anthropic $17,496,687, second to OpenAI; more than Microsoft, Amazon, Apple, Nvidia and Meta combined. | [figures/WG2-all-federal-giving-21-employers-compared/](figures/WG2-all-federal-giving-21-employers-compared/) |
 | Sen. Kennedy told Lutnick that had the Secretary "followed that rule," Megaspeed would have gotten no advanced Nvidia chips. The rule's own text: nobody had to comply until May 15, 2025. | [figures/LH6-lutnick-hearing-kennedys-rule/](figures/LH6-lutnick-hearing-kennedys-rule/) |
 | Lutnick to the senators: "you have given me $235 million to run the enforcement and licensing of this department." The President's budget had asked Congress for $303 million. | [figures/LH7-lutnick-hearing-what-congress-gave/](figures/LH7-lutnick-hearing-what-congress-gave/) |
+| Sen. Van Hollen told Lutnick it is "pretty clear by the plain language" of the Biden rule that Nvidia would have needed a license for "any of these chips". The plain language: nobody had to comply until May 15, 2025. | [figures/LH11-lutnick-hearing-the-plain-language/](figures/LH11-lutnick-hearing-the-plain-language/) |
 
 ## Notes on posts
 
