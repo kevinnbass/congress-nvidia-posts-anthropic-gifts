@@ -1,0 +1,25 @@
+order	senator	party_state	spoke	label_as_captioned	first_label_cue	segment	how_counted
+1	Tim Scott	R-SC	yes	CHAIR SCOTT:	00:15:13.045	text_1_00077.vtt	by the caption label
+2	Elizabeth Warren	D-MA	yes	SEN. WARREN:	00:24:01.606	text_1_00121.vtt	by the caption label
+3	Mike Crapo	R-ID	yes	SEN. CRAPO:	00:54:16.419	text_1_00272.vtt	by the caption label
+4	Jack Reed	D-RI	yes	SEN. REED:	00:59:56.859	text_1_00300.vtt	by the caption label
+5	Mike Rounds	R-SD	yes	SEN. ROUNDS:	01:06:13.536	text_1_00332.vtt	by the caption label
+6	Mark R. Warner	D-VA	yes	SEN. WARNER:	01:15:05.534	text_1_00376.vtt	by the caption label
+7	Thom Tillis	R-NC	yes	SEN. TILLIS:	01:20:29.124	text_1_00403.vtt	by the caption label
+8	Chris Van Hollen	D-MD	yes	SEN. VAN HOLLEN:	01:27:51.165	text_1_00440.vtt	by the caption label
+9	John Kennedy	R-LA	yes	SEN. KENNEDY:	01:35:10.071	text_1_00476.vtt	by the caption label
+10	Catherine Cortez Masto	D-NV	yes	SEN. CORTEZ MASTO:	01:42:29.193	text_1_00513.vtt	by the caption label
+11	Bill Hagerty	R-TN	yes	SEN. HAGERTY:	01:48:54.561	text_1_00545.vtt	by the caption label
+12	Tina Smith	D-MN	yes	SEN. SMITH:	01:53:00.373	text_1_00566.vtt	by the caption label
+13	Cynthia M. Lummis	R-WY	yes	SEN. LUMMIS:	02:00:28.321	text_1_00603.vtt	by the caption label
+14	Raphael G. Warnock	D-GA	yes	SEN. WARNOCK:	02:06:40.459	text_1_00634.vtt	by the caption label
+15	Katie Boyd Britt	R-AL	yes	SEN. BRITT:	02:13:57.562	text_1_00670.vtt	by the caption label
+16	Andy Kim	D-NJ	yes	SEN. KIM:	02:20:49.574	text_1_00705.vtt	by the caption label
+17	Pete Ricketts	R-NE	yes	SEN. RICKETTS:	02:27:59.437	text_1_00740.vtt	by the caption label
+18	Ruben Gallego	D-AZ	yes	SEN. GALLEGO:	02:34:37.468	text_1_00774.vtt	by the caption label
+19	Jim Banks	R-IN	yes	SEN. BANKS:	02:41:13.864	text_1_00807.vtt	by the caption label
+20	Lisa Blunt Rochester	D-DE	yes	SEN. ALSOBROOKS:	02:49:07.103	text_1_00846.vtt	"the captions label this stretch ""SEN. ALSOBROOKS:""; C-SPAN's captions of the same words carry ""SEN. BLUNT ROCHESTER"", and the chair calls on Senator Alsobrooks only later, after Senator Cramer's turn, where Senator Alsobrooks begins ""GOOD MORNING.""; counted for Lisa Blunt Rochester"
+21	Kevin Cramer	R-ND	yes	SEN. CRAMER:	02:54:05.535	text_1_00871.vtt	by the caption label
+22	Angela D. Alsobrooks	D-MD	yes	SEN. ALSOBROOKS:	03:00:49.205	text_1_00905.vtt	by the caption label, at the first label after the chair calls on Senator Alsobrooks (03:00:47.603); the same label stands earlier on the stretch counted for Lisa Blunt Rochester (row 20)
+23	Bernie Moreno	R-OH	yes	SEN. MORENO:	03:07:56.999	text_1_00940.vtt	by the caption label
+24	David McCormick	R-PA	yes	SEN. MCCORMICK:	03:15:23.211	text_1_00977.vtt	by the caption label

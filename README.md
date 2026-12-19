@@ -244,6 +244,7 @@ Each folder under `figures/` holds one figure as built, the table of every strin
 | Who let China buy the chips? Lutnick answered under oath. Only 2 of 24 senators named the H20. | [figures/LH1-lutnick-hearing-the-h20-exchange/](figures/LH1-lutnick-hearing-the-h20-exchange/) |
 | Warren said Lutnick "refused to enforce our export control laws." The Bureau's annual report: penalties rose 18-fold. | [figures/LH2-lutnick-hearing-the-enforcement-record/](figures/LH2-lutnick-hearing-the-enforcement-record/) |
 | 7 members of Congress back a chip-export bill and are on record for pausing new data centers. | [figures/HK4-chip-export-bill-and-a-data-center-pause-7/](figures/HK4-chip-export-bill-and-a-data-center-pause-7/) |
+| Gallego told Lutnick "you sold us out, just like Jensen sold us out". Nvidia's filings: the H20 license requirement cost Nvidia $4.5 billion. | [figures/LH4-lutnick-hearing-the-accomplice-charge/](figures/LH4-lutnick-hearing-the-accomplice-charge/) |
 
 ## Notes on posts
 

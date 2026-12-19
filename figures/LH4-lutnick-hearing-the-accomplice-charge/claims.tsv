@@ -1,0 +1,10 @@
+n	where	sentence	rests_on
+1	CARD	"Asked by Senator Gallego, Secretary Lutnick said ""I, I restricted the H20 chip, and it cost him four and a half billion dollar write-off."""	quote L3; T.question; T.answer
+2	CARD	"About 3 minutes after that answer Senator Gallego said ""you sold us out, just like Jensen sold us out, to keep Nvidia stock high."""	quote G1; N.minutes_after
+3	CARD	"On Dec. 17, 2026 Senator Gallego posted ""After today's hearing, it's clear he had an accomplice."""	X.post; H.date
+4	CARD	Nvidia's quarterly report ties a $4.5 billion charge to the H20 license requirement of April 2025.	P.informed; P.charge
+5	CARD	In the next quarter Nvidia reported a $4.0 billion reduction in H20 sales and no H20 sales to China-based customers.	P.reduction; P.none; P.outside
+6	CARD	On April 9, 2025 the government told Nvidia that the H20 needs a license for export to China.	P.notice
+7	TEXT	Licenses for the H20 were granted in August 2025; Nvidia reports that the sales were restricted by the PRC government and that it was unable to sell its H20 inventory.	P.licenses; P.unsold
+8	TEXT	The senator's sentence closes a turn about Megaspeed and the Entity List, not about the H20.	T.charge_turn; T.charge_turn_subject
+9	TEXT	In the second quarter Nvidia recognized about $650 million of H20 revenue from a customer outside China.	P.outside

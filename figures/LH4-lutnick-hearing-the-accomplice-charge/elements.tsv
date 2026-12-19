@@ -1,0 +1,26 @@
+element_id	part	text	rests_on
+kicker	kicker	Senate Banking · The Lutnick hearing · Dec. 17, 2026	H.date
+title.ink	title	"Gallego told Lutnick ""you sold us out, just like Jensen sold us out""."	quote G1 (printed_in_the_title)
+title.accent	title	Nvidia's filings: the H20 license requirement cost Nvidia $4.5 billion.	P.informed; P.charge (the accent colour: Nvidia's filed figure)
+row1.who	row	Secretary Howard Lutnick	quotes.tsv L3 (grey, as every speaker's name)
+row1.when	row	to Sen. Gallego	quotes.tsv L3
+row1.text	row	"""... my actions against Jensen Huang. I, I restricted the H20 chip, and it cost him four and a half billion dollar write-off."""	quotes.tsv L3 (the witness's words, set heavier)
+row1.highlight1	highlight	it cost him four and a half billion dollar write-off.	quotes.tsv L3: the words the title and the card rest on
+row2.who	row	Sen. Ruben Gallego (D-Ariz.)	quotes.tsv G1; H.party (grey, as every speaker's name)
+row2.when	row	3 minutes after that answer	N.minutes_after; quotes.tsv G1
+row2.text	row	"""But instead, you sold us out, just like Jensen sold us out, to keep Nvidia stock high."""	quotes.tsv G1
+row2.highlight1	highlight	you sold us out, just like Jensen sold us out,	quotes.tsv G1: the words the title and the card rest on
+row3.who	row	Sen. Gallego	record/x_post_2133616967063888160.tsv; X.post (grey, as every speaker's name)
+row3.when	row	on X, the same day	H.date; X.post
+row3.text	row	"""After today's hearing, it's clear he had an accomplice."""	record/x_post_2133616967063888160.tsv; X.post
+row3.highlight1	highlight	it's clear he had an accomplice.	record/x_post_2133616967063888160.tsv; X.post: the words the title and the card rest on
+big.num	big	$4.5 billion	P.charge
+big.rule	big		the accent rule beside the number: Nvidia's filed figure
+big.label	big	"the charge Nvidia took after the government required a license for H20 sales to China. Nvidia's quarterly report: ""As a result of these new requirements, we incurred a $4.5 billion charge""."	P.informed; P.charge
+panel.head	panel	The next quarter, in the same report	P.period; P.reduction; P.none
+panel.row1.figure	panel	$4.0 billion	P.reduction (the accent colour: Nvidia's filed figure)
+panel.row1.text	panel	"""a $4.0 billion reduction in H20 sales"""	P.reduction
+panel.row2.figure	panel	None	P.none (the accent colour: Nvidia's filed figure)
+panel.row2.text	panel	"""There were no H20 sales to China-based customers in the second quarter."""	P.none
+foot.bold	foot	Nvidia's Form 8-K: on April 9, 2025 the government told Nvidia the H20 needs a license for China.	P.notice
+foot.small1	foot	Sources: Senate Banking Committee webcast, Dec. 17, 2026, the words checked against the sound; Sen. Gallego's post on X of Dec. 17, 2026; Nvidia Form 8-K of April 15, 2025 and Form 10-Q for the quarter ended July 27, 2025.	sources.tsv; H.date; P.signed; P.period

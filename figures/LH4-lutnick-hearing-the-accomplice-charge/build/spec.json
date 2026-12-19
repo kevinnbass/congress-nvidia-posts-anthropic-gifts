@@ -1,0 +1,66 @@
+{
+ "kicker": "Senate Banking · The Lutnick hearing · Dec. 17, 2026",
+ "headline": [
+  [
+   "Gallego told Lutnick \"you sold us out, just like Jensen sold us out\". ",
+   "ink"
+  ],
+  [
+   "Nvidia's filings: the H20 license requirement cost Nvidia $4.5 billion.",
+   "accent"
+  ]
+ ],
+ "rows": [
+  {
+   "who": "Secretary Howard Lutnick",
+   "when": "to Sen. Gallego",
+   "witness": true,
+   "quote_id": "L3",
+   "text": "\"... my actions against Jensen Huang. I, I restricted the H20 chip, and [[it cost him four and a half billion dollar write-off.]]\""
+  },
+  {
+   "who": "Sen. Ruben Gallego (D-Ariz.)",
+   "when": "3 minutes after that answer",
+   "quote_id": "G1",
+   "text": "\"But instead, [[you sold us out, just like Jensen sold us out,]] to keep Nvidia stock high.\""
+  },
+  {
+   "who": "Sen. Gallego",
+   "when": "on X, the same day",
+   "post": "2133616967063888160",
+   "text": "\"After today's hearing, [[it's clear he had an accomplice.]]\""
+  }
+ ],
+ "number": "$4.5 billion",
+ "number_label": "the charge Nvidia took after the government required a license for H20 sales to China. Nvidia's quarterly report: \"As a result of these new requirements, we incurred a $4.5 billion charge\".",
+ "panel": {
+  "heading": "The next quarter, in the same report",
+  "rows": [
+   {
+    "figure": "$4.0 billion",
+    "text": "\"a $4.0 billion reduction in H20 sales\""
+   },
+   {
+    "figure": "None",
+    "text": "\"There were no H20 sales to China-based customers in the second quarter.\""
+   }
+  ]
+ },
+ "foot_bold": "Nvidia's Form 8-K: on April 9, 2025 the government told Nvidia the H20 needs a license for China.",
+ "foot_small": [
+  "Sources: Senate Banking Committee webcast, Dec. 17, 2026, the words checked against the sound; Sen. Gallego's post on X of Dec. 17, 2026; Nvidia Form 8-K of April 15, 2025 and Form 10-Q for the quarter ended July 27, 2025."
+ ],
+ "order": [
+  "rows",
+  "num",
+  "panel"
+ ],
+ "head_px": 52,
+ "num_px": 96,
+ "row_px": 33,
+ "row_pad": 10,
+ "label_px": 30,
+ "pfig_px": 52,
+ "ptext_px": 30,
+ "fonts_dir": "build/fonts"
+}
