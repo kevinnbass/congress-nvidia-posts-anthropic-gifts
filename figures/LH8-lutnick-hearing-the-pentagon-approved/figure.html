@@ -1,0 +1,72 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Senate Banking · The Lutnick hearing · Dec. 17, 2026</title><style>
+@font-face{font-family:newsreader;src:url(build/fonts/newsreader.woff2) format('woff2');font-weight:100 900}
+@font-face{font-family:inter;src:url(build/fonts/inter.woff2) format('woff2');font-weight:100 900}
+*{box-sizing:border-box}
+html,body{margin:0;background:#faf9f5}
+body{width:1200px;font-family:inter,sans-serif;color:#141413;-webkit-font-smoothing:antialiased}
+.card{width:1200px;padding:28px 34px 22px 34px}
+.kicker{display:flex;justify-content:space-between;font-weight:600;font-size:28px;letter-spacing:2.4px;color:#77736a;text-transform:uppercase;padding-bottom:12px;border-bottom:2px solid #e1dcd0}
+h1{font-family:newsreader,serif;font-weight:650;font-size:40px;line-height:1.04;letter-spacing:-0.8px;margin:8px 0 0 0}
+h1 .accent{color:#9a3e20}
+.numrow{display:flex;align-items:stretch;gap:26px;margin:12px 0 4px 0}
+.bar0{width:10px;background:#c96442;flex:none}
+.num{font-family:newsreader,serif;font-weight:650;font-size:84px;line-height:0.95;letter-spacing:-2px;white-space:nowrap;color:#9a3e20}
+.numlabel{font-size:28px;line-height:1.22;color:#141413;align-self:center;font-weight:500}
+.rows{margin-top:12px;border-top:2px solid #e1dcd0}
+.row{padding:6px 0 6px 0;border-bottom:2px solid #e1dcd0}
+.who{font-weight:700;font-size:28px;line-height:1.2;letter-spacing:0.6px;text-transform:uppercase;color:#4a4843}
+.when{font-weight:500;letter-spacing:0;text-transform:none;color:#77736a;margin-left:14px}
+.said{font-size:28px;line-height:1.24;font-weight:400;margin-top:6px}
+.said .hl{background:linear-gradient(transparent 62%, #f3d9cf 62%)}
+.bars{margin-top:20px;border-top:2px solid #e1dcd0;padding-top:6px}
+.brow{display:grid;grid-template-columns:250px 1fr;align-items:center;padding:8px 0;border-bottom:2px solid #e1dcd0}
+.blabel{font-weight:700;font-size:30px;line-height:1.2}
+.bline{display:grid;grid-template-columns:160px 1fr 230px;align-items:center;height:38px}
+.bwhen{font-size:28px;color:#77736a}
+.btrack{display:block;height:24px;position:relative}
+.bar{display:block;height:24px;min-width:3px}
+.bar.a{background:#b9b3a6}
+.bar.b{background:#c96442}
+.bval{font-size:29px;font-weight:600;padding-left:16px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.bnote{font-size:28px;line-height:1.3;color:#4a4843;margin:10px 0 0 0}
+.rowgrid{display:grid;grid-template-columns:1fr 520px;gap:26px;align-items:start;margin-top:6px}
+.rowgrid .said{margin-top:0}
+.rowgrid .left{display:flex;flex-direction:column;justify-content:space-between;align-self:stretch}
+.crop img{display:block;width:100%;border:2px solid #e1dcd0}
+.strip{margin-top:14px;padding:0 0 8px 0;border-bottom:2px solid #e1dcd0}
+.sline{position:relative;display:grid;grid-template-columns:0.8fr 1fr 0.9fr 1.7fr;column-gap:18px}
+.sline:before{content:"";position:absolute;left:8%;right:19%;top:54px;border-top:4px solid #e1dcd0}
+.spt{position:relative;text-align:center}
+.sdate{font-weight:700;font-size:28px;line-height:1.2;color:#9a3e20;height:36px;white-space:nowrap}
+.sdot{display:block;width:28px;height:28px;border-radius:50%;margin:4px auto 6px auto;background:#c96442;border:5px solid #c96442;position:relative}
+.sdot.hollow{background:#faf9f5}
+.sevent{font-size:28px;line-height:1.18;color:#4a4843}
+.sub{padding:4px 0}
+.sub + .sub{margin-top:6px}
+.flow{margin-top:8px;padding:6px 0 8px 0;border-bottom:2px solid #e1dcd0}
+.fhead{font-weight:700;font-size:28px;line-height:1.2;letter-spacing:0.6px;text-transform:uppercase;color:#4a4843;margin-bottom:2px}
+.fgrid{display:grid;grid-template-columns:250px 1fr 300px 230px;align-items:center;column-gap:0}
+.fbox{border:3px solid #4a4843;padding:8px 14px;font-weight:700;font-size:28px;line-height:1.15;text-transform:uppercase;letter-spacing:0.6px;color:#141413;background:#eeebe2}
+.fbox small{display:block;font-size:28px;font-weight:500;text-transform:none;letter-spacing:0;color:#4a4843;margin-top:4px}
+.fmid{padding:0 18px 0 18px}
+.fwords{font-size:28px;line-height:1.2;color:#4a4843;text-align:center;margin-bottom:8px}
+.farrow{position:relative;height:4px;background:#4a4843;margin-right:12px}
+.farrow:after{content:"";position:absolute;right:-14px;top:-10px;border-left:16px solid #4a4843;border-top:12px solid transparent;border-bottom:12px solid transparent}
+.fcol{border-left:4px solid #4a4843;padding-left:16px;display:flex;flex-direction:column;gap:8px}
+.fcol .fbox{padding:4px 14px}
+.fmhead{font-size:28px;line-height:1.2;color:#77736a;padding:0 0 4px 18px;align-self:end}
+.fmarks{display:flex;flex-direction:column;gap:8px;padding-left:18px}
+.fmark{display:flex;align-items:center;gap:12px;height:47px;font-size:28px;font-weight:700}
+.fmark svg{flex:none}
+.fmark.approved{color:#9a3e20}
+.fmark.disagreed{color:#77736a}
+.funder{display:grid;grid-template-columns:250px 1fr 300px 230px;font-size:28px;color:#77736a;margin-top:8px}
+.funder span{grid-column:3 / 5;padding-left:20px}
+.fnote{font-size:28px;line-height:1.25;color:#4a4843;margin:6px 0 0 0}
+.numrow{display:flex;align-items:stretch;gap:26px;margin:8px 0 4px 0}
+.cropblock{margin-top:10px}
+.cropblock img{display:block;width:94%;margin:0 auto;border:2px solid #e1dcd0}
+.cropcap{font-size:28px;line-height:1.25;color:#77736a;margin:6px 0 0 0}
+.footb{font-size:30px;line-height:1.3;font-weight:700;margin:20px 0 0 0}
+.foots{font-size:28px;line-height:1.25;color:#77736a;margin:10px 0 0 0}
+</style><body><div class="card" id="card"><div class="kicker"><span>Senate Banking · The Lutnick hearing · Dec. 17, 2026</span></div><h1><span class="ink">Sen. Cortez Masto told Lutnick that Commerce approved H200 licenses "for all four companies on the Pentagon's Chinese military list." </span><span class="accent">Lutnick under oath: "The Pentagon approved them as well."</span></h1><div class="rows"><div class="row"><div class="who">Sen. Catherine Cortez Masto (D-Nev.)<span class=when>to Secretary Lutnick, after saying the department did not follow the Pentagon</span></div><div class="said">"<span class="hl">you approved H200 licenses for all four companies on the Pentagon's Chinese military list.</span>"</div></div><div class="row"><div class="who">Secretary Howard Lutnick<span class=when>under oath</span></div><div class="said">"<span class="hl">The Pentagon approved them as well.</span> They saw the license. This is interagency, right?"</div></div><div class="row"><div class="sub"><div class="who">Secretary Lutnick<span class=when>to Sen. Cortez Masto, on the Pentagon's list</span></div><div class="said">"You'd have to ask the Pentagon, but <span class="hl">they approved it</span> because these are big companies that do other things."</div></div></div></div><div class="flow"><div class="fhead">Who reviews an export license · 15 CFR 750.3 and 750.4</div><div class="fgrid"><div></div><div></div><div></div><div class="fmhead">the Secretary's sworn account:</div><div class="fbox">Commerce<small>Bureau of Industry and Security</small></div><div class="fmid"><div class="fwords">"have the authority to review any license application"</div><div class="farrow"></div></div><div class="fcol"><div class="fbox">Defense (War)</div><div class="fbox">Energy</div><div class="fbox">State</div></div><div class="fmarks"><div class="fmark approved"><svg width="44" height="44" viewBox="0 0 44 44"><path d="M6 23 L17 34 L38 9" fill="none" stroke="#c96442" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>approved</span></div><div class="fmark approved"><svg width="44" height="44" viewBox="0 0 44 44"><path d="M6 23 L17 34 L38 9" fill="none" stroke="#c96442" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>approved</span></div><div class="fmark disagreed"><svg width="44" height="44" viewBox="0 0 44 44"><path d="M9 9 L35 35 M35 9 L9 35" fill="none" stroke="#77736a" stroke-width="7" stroke-linecap="round"/></svg><span>disagreed</span></div></div></div><div class="funder"><span>each recommends: approve or deny</span></div><p class="fnote">Secretary Lutnick, to Sen. Tillis: "It was just it was just State. The rest approved it, and Energy and War also approved the licenses."</p></div><div class="numrow"><div class="bar0"></div><div class="num">2 of 3</div><div class="numlabel">departments with the authority to review the license approved the H200 licenses, by the Secretary's sworn testimony: War and Energy. State disagreed.</div></div><div class="cropblock"><img src="crop.png" alt=""><p class="cropcap">House Foreign Affairs Committee disclosure, Nov. 19, 2026, page 1. The same page names each of the four as on the Department of War's 1260H list.</p></div><p class="foots">Sources: Senate Banking Committee webcast, Dec. 17, 2026, the words checked against the sound; 15 CFR 750.3 and 750.4; House Foreign Affairs Committee disclosure of Nov. 19, 2026.</p></div><script>window.addEventListener("load",()=>document.fonts.ready.then(()=>{const c=document.getElementById("card");const bad=[...document.querySelectorAll(".num,.kicker span,.bval,.bwhen,.sdate,.fbox,.fmark,.fwords")].filter(e=>e.scrollWidth>e.clientWidth+1).length+[...document.images].filter(i=>!i.complete||i.naturalWidth===0).length;const f=[...document.fonts].filter(x=>x.status==="loaded").map(x=>x.family).join("+");document.title="H="+Math.ceil(c.getBoundingClientRect().height)+";BAD="+bad+";FONTS="+f;}));</script></body></html>

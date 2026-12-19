@@ -1,0 +1,87 @@
+{
+ "kicker": "Senate Banking · The Lutnick hearing · Dec. 17, 2026",
+ "headline": [
+  [
+   "Sen. Cortez Masto told Lutnick that Commerce approved H200 licenses \"for all four companies on the Pentagon's Chinese military list.\" ",
+   "ink"
+  ],
+  [
+   "Lutnick under oath: \"The Pentagon approved them as well.\"",
+   "accent"
+  ]
+ ],
+ "rows": [
+  {
+   "who": "Sen. Catherine Cortez Masto (D-Nev.)",
+   "when": "to Secretary Lutnick, after saying the department did not follow the Pentagon",
+   "quote_id": "C1",
+   "text": "\"[[you approved H200 licenses for all four companies on the Pentagon's Chinese military list.]]\""
+  },
+  {
+   "who": "Secretary Howard Lutnick",
+   "when": "under oath",
+   "quote_id": "L1",
+   "text": "\"[[The Pentagon approved them as well.]] They saw the license. This is interagency, right?\""
+  },
+  {
+   "lines": [
+    {
+     "who": "Secretary Lutnick",
+     "when": "to Sen. Cortez Masto, on the Pentagon's list",
+     "quote_id": "L4",
+     "text": "\"You'd have to ask the Pentagon, but [[they approved it]] because these are big companies that do other things.\""
+    }
+   ]
+  }
+ ],
+ "flow": {
+  "head": "Who reviews an export license · 15 CFR 750.3 and 750.4",
+  "from": "Commerce",
+  "from_sub": "Bureau of Industry and Security",
+  "words": "\"have the authority to review any license application\"",
+  "boxes": [
+   {
+    "dept": "Defense",
+    "box": "Defense (War)",
+    "mark": "approved"
+   },
+   {
+    "dept": "Energy",
+    "box": "Energy",
+    "mark": "approved"
+   },
+   {
+    "dept": "State",
+    "box": "State",
+    "mark": "disagreed"
+   }
+  ],
+  "under": "each recommends: approve or deny",
+  "marks_head": "the Secretary's sworn account:",
+  "note": "Secretary Lutnick, to Sen. Tillis: \"It was just it was just State. The rest approved it, and Energy and War also approved the licenses.\""
+ },
+ "number": "2 of 3",
+ "number_label": "departments with the authority to review the license approved the H200 licenses, by the Secretary's sworn testimony: War and Energy. State disagreed.",
+ "crop": {
+  "image": "crop.png",
+  "caption": "House Foreign Affairs Committee disclosure, Nov. 19, 2026, page 1. The same page names each of the four as on the Department of War's 1260H list."
+ },
+ "foot_small": [
+  "Sources: Senate Banking Committee webcast, Dec. 17, 2026, the words checked against the sound; 15 CFR 750.3 and 750.4; House Foreign Affairs Committee disclosure of Nov. 19, 2026."
+ ],
+ "order": [
+  "rows",
+  "flow",
+  "num",
+  "crop"
+ ],
+ "head_px": 40,
+ "num_px": 84,
+ "row_px": 28,
+ "row_pad": 6,
+ "label_px": 28,
+ "fonts_dir": "build/fonts",
+ "crop_pct": 94,
+ "side_pad": 34,
+ "head_gap": 8
+}

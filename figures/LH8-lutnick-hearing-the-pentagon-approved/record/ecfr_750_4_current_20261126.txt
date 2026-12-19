@@ -1,0 +1,535 @@
+eCFR :: 15 CFR 750.4 -- Procedures for processing license applications.
+Site Feedback
+You are using an unsupported browser
+×
+You are using an unsupported browser. This web site is designed for the current versions of
+Microsoft Edge, Google Chrome, Mozilla Firefox, or Safari.
+×
+Site Feedback
+The Office of the Federal Register publishes documents on behalf of Federal agencies but does not have any authority over their programs. We recommend you directly contact the agency associated with the content in question.
+If you have comments or suggestions on how to improve the www.ecfr.gov website or have questions about using www.ecfr.gov, please choose the 'Website Feedback' button below.
+Website Feedback
+If you would like to comment on the current content, please use the 'Content Feedback' button below for instructions on contacting the issuing agency
+Content Feedback
+If you have questions for the Agency that issued the current document please contact the agency directly.
+×
+Website Feedback
+*
+Your Name
+*
+Email
+Attachment
+*
+How can we help you?
+*
+I am requesting technical help or providing website feedback
+This contact form is only for website help or website suggestions. If you have questions or comments regarding a published document please
+contact the publishing agency. Comments or questions about document content can not be answered by OFR staff. Please do not provide confidential
+information or personal data.
+☰
+Home
+Browse
+Titles
+Agencies
+CFR Updates
+Recent Changes
+Issue Summaries
+Corrections
+Finding Aids
+Parallel Table of Authorities
+Subject Index
+Agency-prepared Indexes
+Reader Aids
+Reader Aids Home
+Using the eCFR Point-in-Time System
+Understanding the eCFR
+Government Policy and OFR Procedures
+Developer Resources
+Recent Site Updates
+My eCFR
+My Subscriptions
+Sign Out
+Sign In / Sign Up
+eCFR
+The Electronic Code of Federal Regulations
+Enhanced Content :: FR Reference
+Enhanced content is provided to the user to provide additional context.
+Enhanced Content :: FR Reference
+Title 15
+This content is from the eCFR and is authoritative but unofficial.
+Displaying title 15, up to date as of 11/24/2026. Title 15 was last amended 11/20/2026.
+view historical versions
+A
+drafting site is available
+for use when drafting amendatory language
+switch to drafting site
+modal#escClose"
+data-suggestions-target="modal">
+Navigate by entering citations or phrases
+(eg:
+suggestions#fillExample"
+class="example badge badge-info">1 CFR 1.1
+suggestions#fillExample"
+class="example badge badge-info">49 CFR 172.101
+suggestions#fillExample"
+class="example badge badge-info">Organization and Purpose
+suggestions#fillExample"
+class="example badge badge-info">1/1.1
+suggestions#fillExample"
+class="example badge badge-info">Regulation Y
+suggestions#fillExample"
+class="example badge badge-info">FAR
+).
+Choosing an item from
+citations and headings
+will bring you directly to the content. Choosing an item from
+full text search results
+will bring you to those results. Pressing enter in the search box
+will also bring you to search results.
+Background and more details are available in the
+Search & Navigation
+guide.
+suggestions#goDefault">
+suggestions#modal"
+placeholder="Enter a search term or CFR reference (eg. fishing or 1 CFR 1.1)"
+aria-label="Search the eCFR"
+data-suggestions-target="nonModalInput"
+name="cfr[reference]"
+id="suggestion_reference">
+suggestions#go">
+suggestions#go">
+placeholder#suggestions"
+placeholder="Enter a search term or CFR reference (eg. fishing or 1 CFR 1.1)"
+aria-label="Search the eCFR"
+data-suggestions-target="nonModalInput"
+name="cfr[reference]"
+id="suggestion">
+placeholder#suggestions">
+placeholder#suggestions"
+aria-label="Search">
+Title 15
+—Commerce and Foreign Trade
+Subtitle B
+—Regulations Relating to Commerce and Foreign Trade
+Chapter VII
+—Bureau of Industry and Security, Department of Commerce
+Subchapter C
+—Export Administration Regulations
+Part 750
+—Application Processing, Issuance, and Denial
+§ 750.4
+Previous
+Next
+Top
+Table of Contents
+Enhanced Content - Table of Contents
+The in-page Table of Contents is available only when multiple sections are being viewed.
+Use the navigation links in the gray bar above to view the table of contents that this content belongs to.
+Enhanced Content - Table of Contents
+Details
+Enhanced Content - Details
+URL
+https://www.ecfr.gov/current/title-15/part-750/section-750.4
+Citation
+15 CFR 750.4
+Agency
+Bureau of Industry and Security, Department of Commerce
+Part 750
+Authority:
+50 U.S.C. 4801-4852
+;
+50 U.S.C. 4601
+et seq.;
+50 U.S.C. 1701
+et seq.;
+Sec. 1503,
+Pub. L. 108-11
+, 117 Stat. 559;
+E.O. 13026
+,
+61 FR 58767
+,
+3 CFR
+, 1996 Comp., p. 228;
+E.O. 13637
+,
+78 FR 16129
+,
+3 CFR
+, 2013 Comp., p. 223; Presidential Determination 2003-23,
+68 FR 26459
+,
+3 CFR
+, 2004 Comp., p. 320.
+Source:
+61 FR 12829
+, Mar. 25, 1996, unless otherwise noted.
+Enhanced Content - Details
+Print/PDF
+Enhanced Content - Print
+Generate PDF
+This content is from the eCFR and may include recent changes applied to the CFR.
+The official, published CFR, is updated annually and available below under
+"Published Edition". You can learn more about the process
+here
+.
+Enhanced Content - Print
+Display Options
+Enhanced Content - Display Options
+Enhanced Content - Display Options
+Subscribe
+Enhanced Content - Subscribe
+Subscribe to:
+15 CFR 750.4
+Via Email:
+-->
+Via RSS:
+-->
+-->
+Enhanced Content - Subscribe
+Timeline
+Enhanced Content - Timeline
+timeline#toggleFilter">
+Show only dates with regulatory amendments (
+)
+9/30/2025
+view on this date
+view change
+introduced
+5/30/2024
+view on this date
+view change
+introduced
+compare to most recent
+4/30/2024
+view on this date
+view change
+introduced
+compare to most recent
+1/19/2021
+view on this date
+view change
+introduced
+compare to most recent
+11/18/2020
+view on this date
+view change
+introduced
+compare to most recent
+1/15/2017
+view on this date
+view change
+introduced
+compare to most recent
+1/10/2017
+view on this date
+view change
+introduced
+compare to most recent
+Enhanced Content - Timeline
+Go to Date
+Enhanced Content - Go to Date
+Date
+Enhanced Content - Go to Date
+Compare Dates
+Enhanced Content - Compare Dates
+Compare
+to
+Show changes as:
+red/green
+purple/orange
+Show strike-through for removed content
+yes
+no
+Enhanced Content - Compare Dates
+Published Edition
+Enhanced Content - Published Edition
+View the most recent official publication:
+View Title 15 on govinfo.gov
+View the PDF for 15 CFR 750.4
+These links go to the official, published CFR, which is updated annually. As a
+result, it may not include the most recent changes applied to the CFR.
+Learn more
+.
+Enhanced Content - Published Edition
+Developer Tools
+Enhanced Content - Developer Tools
+Information and documentation can be found in our
+developer resources
+.
+Enhanced Content - Developer Tools
+eCFR Content
+The
+Code of Federal Regulations
+(CFR) is the official legal print publication containing the codification of the general and permanent rules published in the
+Federal Register
+by the departments and agencies of the Federal Government. The Electronic Code of Federal Regulations (eCFR) is a continuously updated online version of the CFR. It is not an official legal edition of the CFR.
+Learn more
+about the eCFR, its status, and the editorial process.
+§ 750.4 Procedures for processing license applications.
+(
+a
+)
+Overview.
+(
+1
+)
+All license applications will be resolved or referred to the President no later than 90 calendar days from the date of BIS's registration of the license application. Processing times for the purposes of this section are defined in calendar days. The procedures and time limits described in this part apply to all license applications registered on or after February 4, 1996. The procedures and time limits in effect prior to December 6, 1995 will apply to license applications registered prior to February 4, 1996.
+(
+2
+)
+Properly completed license applications will be registered promptly upon receipt by BIS. Registration is defined as the point at which the application is entered into BIS's electronic license processing system. If your application contains deficiencies that prevent BIS from registering your application, BIS will attempt to contact you to correct the deficiencies, however, if BIS is unable to contact you, the license application will be returned without being registered. The specific deficiencies requiring return will be enumerated in a notice accompanying the returned license application. If a license application is registered, but BIS is unable to correct deficiencies crucial to processing the license application, it will be returned without action. The notice will identify the deficiencies and the action necessary to correct the deficiencies. If you decide to resubmit the license application, it will be treated as a new license application when calculating license processing time frames.
+(
+b
+)
+Actions not included in processing time calculations.
+The following actions will not be counted in the time period calculations described in
+paragraph (a)(1)
+of this section for the processing of license applications:
+(
+1
+)
+Agreement by the applicant to the delay.
+BIS may request applicants to provide additional information in support of their license application, respond to questions arising during processing, or accept proposed conditions or riders on their license application. If BIS has provided the applicant with an intent to deny letter described in
+§ 750.6 of this part
+, processing times may be suspended in order to negotiate modifications to a license application and obtain agreement to such modifications from the foreign parties to the license application.
+(
+2
+)
+Pre-license checks.
+BIS conducts pre-license checks in order to establish the identity and reliability of the recipient of the items subject to the EAR that require a license, as well as to substantiate representations made on the license application. The results of the pre-license check, including the U.S. government's inability to conduct the pre-license check due to the end user's or host government's actions, will be considered in determining the outcome of a license application. The time required to conduct a pre-license check is not included in license application processing time calculations according to this paragraph, if the pre-license check is:
+(
+i
+)
+Conducted through government channels, and
+(
+ii
+)
+The request for a pre-license check is made by the Secretary or by another agency within the following time frames:
+(
+A
+)
+The pre-license check is requested within 5 days of the determination that it is necessary; and
+(
+B
+)
+The analysis resulting from the pre-license check is completed and reported to licensing officials within 5 days.
+(
+3
+)
+Government-to-Government assurances.
+Requests for government-to-government assurances of suitable end-use of items approved for export or reexport when failure to obtain such assurances would result in rejection of the license application, provided that:
+(
+i
+)
+The request for such assurances is sent to the Secretary of State within five days of the determination that the assurances are required;
+(
+ii
+)
+The Secretary of State initiates the request of the relevant government within 10 days of receipt of the request for such assurances; and
+(
+iii
+)
+The license is issued within 5 days of the Secretary's receipt of the requested assurances.
+(
+4
+)
+Consultations.
+Consultation with other governments, if such consultation is provided for by a relevant bilateral arrangement or multilateral regime as a precondition for approving a license.
+(
+5
+)
+Multilateral reviews.
+Multilateral review of a license application if such review is required by the relevant multilateral regime.
+(
+6
+)
+Congressional notification.
+Under Section 6(j) of the Export Administration Act, as amended (EAA), the Secretaries of Commerce and State are required to notify appropriate Committees of the Congress 30 days prior to issuing a license to any country designated by the Secretary of State as being terrorist-supporting for any items that could make a significant contribution to the military potential of such countries, or could enhance the ability of such countries to support acts of international terrorism. Accordingly, the issuance of any license subject to this requirement will be delayed for 30 days.
+(
+i
+)
+Designated countries.
+The following countries have been designated by the Secretary of State as terrorist-supporting countries: Iran, North Korea, and Syria.
+(
+ii
+)
+Items subject to notification requirement.
+License applications involving the export or reexport of the following items to the military, police, intelligence or other sensitive end-users are subject to this notification requirement:
+(
+A
+)
+All items controlled for national security reasons;
+(
+B
+)
+All items controlled for chemical and biological weapons proliferation reasons;
+(
+C
+)
+All items controlled for missile technology reasons;
+(
+D
+)
+All items controlled for nuclear nonproliferation reasons; and
+(
+E
+)
+All items controlled by the CCL where the entry heading identifies the items controlled as those contained in the Wassenaar Arrangement Munitions List.
+(
+iii
+)
+Additional notifications.
+The Secretaries of Commerce and State must also notify the appropriate Congressional committees 30 days before a license is issued for the export or reexport of any item controlled on the CCL to a designated country if the Secretary of State determines that the export or reexport “could make a significant contribution to the military potential of such country, including its military logistics capability, or could enhance the ability of such country to support acts of international terrorism.”
+(
+7
+)
+Congressional notification.
+Congressional notification, including any consultations prior to notification, prior to the issuance of an authorization to export when notification is required by § 743.5 of the EAR.
+(
+8
+)
+Satellites for launch.
+Applicant must obtain approval by the Department of Defense of a technology transfer control plan and the National Security Agency of an encryption technology transfer control plan and must make arrangements with the Department of Defense for monitoring of all launch activities.
+(
+c
+)
+Initial processing.
+Within 9 days of license application registration, BIS will, as appropriate:
+(
+1
+)
+Contact the applicant if additional information is required, if the license application is improperly completed, or required support documents are missing, to request additional or corrected information;
+(
+2
+)
+Assure the stated classification on the license application is correct;
+(
+3
+)
+Return the license application if a license is not required with a statement notifying the applicant that a license is not required;
+(
+4
+)
+Approve the license application or notify the applicant of the intent to deny the license application; or
+(
+5
+)
+Refer the license application electronically along with all necessary recommendations and analysis concurrently to all agencies unless the application is subject to a Delegation of Authority. Any relevant information not contained in the electronic file will be simultaneously forwarded in paper copy.
+(
+d
+)
+Review by other agencies and/or interagency groups.
+(
+1
+)
+Within 10 days of receipt of a referral the reviewing agency must advise BIS of any information not contained in the referral as described in
+paragraph (c)(5)
+of this section. BIS will promptly request such information from the applicant. The time that elapses between the date the information is requested by the reviewing agency and the date the information is received by the reviewing agency will not be counted in processing time frames.
+(
+2
+)
+Within 30 days of receipt of the initial referral, the reviewing agency will provide BIS with a recommendation either to approve (with or without conditions or riders) or deny the license application. As appropriate, such a recommendation may be made with the benefit of consultation and/or discussions in interagency groups established to provide expertise and coordinate interagency consultation. These interagency groups consist of:
+(
+i
+)
+The Missile Technology Export Control Group (MTEC).
+The MTEC, chaired by the Department of State, reviews license applications involving items controlled for missile technology reasons. The MTEC also reviews license applications involving items not controlled for missile technology (MT) reasons, but destined for a country and/or end-use/end-user of MT concern.
+(
+ii
+)
+The SubGroup on Nuclear Export Coordination (SNEC).
+The SNEC, chaired by the Department of State, reviews license applications involving items controlled for nuclear nonproliferation reasons. The SNEC also reviews license applications involving items not controlled for nuclear nonproliferation (NP) reasons, but destined for a country and/or end-use/end-user of NP concern.
+(
+iii
+)
+The Shield.
+The Shield, chaired by the Department of State, reviews license applications involving items controlled for chemical and biological weapons reasons. The Shield also reviews license applications involving items not controlled for chemical and biological weapons (CBW) reasons, but destined for a country and/or end-use/end-user of CBW concern.
+(
+iv
+)
+Remote Sensing Interagency Working Group (RSIWG).
+The RSIWG, chaired by the State Department, reviews license applications involving remote sensing spacecraft described in ECCN 9A515.a.1, .a.2, .a.3, or .a.4, sensitive remote sensing components described in 9A515.g, or “technology” described in ECCN 9E515.f.
+(
+e
+)
+Recommendations by reviewing agencies.
+Reviewing agencies recommending denial of a license application must provide a statement of reasons, consistent with the provisions of the EAA or EAR, and cite both the statutory and the regulatory basis for the recommendation to deny. A reviewing agency that fails to provide a recommendation within 30 days with a statement of reasons supported by the statutory and regulatory basis shall be deemed to have no objection to the final decision of BIS.
+(
+f
+)
+Interagency dispute resolution and escalation procedures
+—
+(
+1
+)
+Escalation to the Operating Committee (OC).
+(
+i
+)
+In any instance where the reviewing agencies are not in agreement on final disposition of a license application, it will be escalated to the OC for resolution. The Chair of the OC will consider the recommendations of the reviewing agencies and any information provided by the applicant in person during an open OC session. Each agency will be informed of the Chair's decision on the license application within 14 days after the deadline for receiving agency recommendations.
+(
+ii
+)
+If any agency disagrees with the OC Chair's decision, the agency may escalate the decision by appealing to the Chair of the Advisory Committee on Export Policy for resolution. If such a request for escalation is not made within 5 days of the decision of the OC Chair, the Chair's decision will be final.
+(
+2
+)
+Escalation to the Advisory Committee on Export Policy (ACEP).
+Requests for escalation to the ACEP must be in writing from an official appointed by the President with the advice and consent of the Senate, or a person properly acting in such capacity, and cite both the statutory and the regulatory basis for the appeal. The ACEP will review all relevant information and recommendations. The Chair of the ACEP will inform the reviewing agencies of the majority vote decision of the ACEP within 11 days from the date of receipt of the escalation request. Within 5 days of the decision, any dissenting agency may appeal in writing the ACEP's decision to the Secretary of Commerce in the Secretary's capacity as the Chair of the Export Administration Review Board. The written request must be made by the head of the agency requesting escalation and cite both the statutory and the regulatory basis for the appeal. Within the same period of time, the Secretary may initiate a meeting on his or her own initiative to consider a license application. In the absence of a timely appeal, the decision of the ACEP will be final.
+(
+3
+)
+Escalation to the Export Administration Review Board (EARB).
+The EARB will review all relevant information and recommendations, and such other export control matters as may be appropriate. The Secretary of Commerce will inform the reviewing agencies of the majority vote decision of the EARB within 11 days from the date of receipt of the appeal. Within 5 days of the decision, any agency dissenting from the decision of the EARB may appeal the decision to the President. The appeal must be in writing from the head of the dissenting agency. In the absence of a timely appeal, the decision of the EARB will be final.
+[
+61 FR 12829
+, Mar. 25, 1996, as amended at
+62 FR 25463
+, May 9, 1997;
+69 FR 46079
+, July 30, 2004;
+71 FR 20887
+, Apr. 24, 2006;
+71 FR 51719
+, Aug. 31, 2006;
+72 FR 43532
+, Aug. 6, 2007;
+78 FR 22725
+, Apr. 16, 2013;
+80 FR 43319
+, July 22, 2015;
+82 FR 2881
+, Jan. 10, 2017;
+85 FR 73414
+, Nov. 18, 2020;
+86 FR 4934
+, Jan. 19, 2021;
+89 FR 34708
+, Apr. 30, 2024;
+90 FR 47194
+, Sept. 30, 2025]
+eCFR Content
+Pages
+Home
+Titles
+Search
+Recent Changes
+Corrections
+Reader Aids
+Using the eCFR Point-in-Time System
+Understanding the eCFR
+Government Policy and OFR Procedures
+Developer Resources
+Recent Site Updates
+Information
+About This Site
+Legal Status
+Privacy
+Accessibility
+FOIA
+No Fear Act
+Continuity Information
+My eCFR
+My Subscriptions
+Sign In / Sign Up

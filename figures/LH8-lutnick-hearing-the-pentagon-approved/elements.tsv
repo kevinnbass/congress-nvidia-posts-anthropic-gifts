@@ -1,0 +1,40 @@
+element_id	part	text	rests_on
+kicker	kicker	Senate Banking · The Lutnick hearing · Dec. 17, 2026	H.date
+title.ink	title	Sen. Cortez Masto told Lutnick that Commerce approved H200 licenses "for all four companies on the Pentagon's Chinese military list."	quotes.tsv C1; S.C1; S.lead; H.covered
+title.accent	title	Lutnick under oath: "The Pentagon approved them as well."	quotes.tsv L1; S.L1; H.sworn; H.after
+row1.who	row	Sen. Catherine Cortez Masto (D-Nev.)	quotes.tsv C1; S.C1; M.cortez_masto
+row1.when	row	to Secretary Lutnick, after saying the department did not follow the Pentagon	S.C1; S.lead
+row1.text	row	"you approved H200 licenses for all four companies on the Pentagon's Chinese military list."	quotes.tsv C1; S.C1
+row1.highlight1	highlight	you approved H200 licenses for all four companies on the Pentagon's Chinese military list.	quotes.tsv C1; S.C1: the words the title and the number rest on
+row2.who	row	Secretary Howard Lutnick	quotes.tsv L1; S.L1
+row2.when	row	under oath	H.sworn; H.after
+row2.text	row	"The Pentagon approved them as well. They saw the license. This is interagency, right?"	quotes.tsv L1; S.L1
+row2.highlight1	highlight	The Pentagon approved them as well.	quotes.tsv L1; S.L1: the words the title and the number rest on
+row3.line1.who	row	Secretary Lutnick	quotes.tsv L4; S.L4
+row3.line1.when	row	to Sen. Cortez Masto, on the Pentagon's list	S.C3; S.C3note; LIMITS.md, item 4
+row3.line1.text	row	"You'd have to ask the Pentagon, but they approved it because these are big companies that do other things."	quotes.tsv L4; S.L4
+row3.line1.highlight1	highlight	they approved it	quotes.tsv L4; S.L4: the words the title and the number rest on
+flow.head	flow	Who reviews an export license · 15 CFR 750.3 and 750.4	R3.head; R4.head
+flow.from	flow	Commerce	R3.b1; N.four
+flow.from_sub	flow	Bureau of Industry and Security	R3.head
+flow.words	flow	"have the authority to review any license application"	R3.b1
+flow.marks_head	flow	the Secretary's sworn account:	S.L7; H.sworn; N.approving; N.apart
+flow.box1	flow	Defense (War)	R3.b1; M.war, through it E.2b
+flow.mark1	flow	approved	N.approving; S.L7
+flow.box2	flow	Energy	R3.b1
+flow.mark2	flow	approved	N.approving; S.L7
+flow.box3	flow	State	R3.b1
+flow.mark3	flow	disagreed	N.apart; S.L7
+flow.under	flow	each recommends: approve or deny	R4.d2
+flow.note	flow	Secretary Lutnick, to Sen. Tillis: "It was just it was just State. The rest approved it, and Energy and War also approved the licenses."	quotes.tsv L7; S.L7; H.tillis
+big.rule	big	(the accent rule beside the number)	N.big
+big.num	big	2 of 3	N.big; N.three; N.approving
+big.label	big	departments with the authority to review the license approved the H200 licenses, by the Secretary's sworn testimony: War and Energy. State disagreed.	R3.b1; N.three; N.approving; N.apart; M.war; H.covered
+crop.picture	crop	crop.png	C.crop
+crop.highlight1	highlight	BIS approved	C.crop; H.approved: the words the title rests on
+crop.highlight2	highlight	Alibaba	C.crop; H.approved: the words the title rests on
+crop.highlight3	highlight	Tencent	C.crop; H.approved: the words the title rests on
+crop.highlight4	highlight	Baidu	C.crop; H.approved: the words the title rests on
+crop.highlight5	highlight	BYD	C.crop; H.approved: the words the title rests on
+crop.caption	crop	House Foreign Affairs Committee disclosure, Nov. 19, 2026, page 1. The same page names each of the four as on the Department of War's 1260H list.	H.head; H.approved; H.military; sources.tsv S5
+foot.small1	foot	Sources: Senate Banking Committee webcast, Dec. 17, 2026, the words checked against the sound; 15 CFR 750.3 and 750.4; House Foreign Affairs Committee disclosure of Nov. 19, 2026.	sources.tsv
