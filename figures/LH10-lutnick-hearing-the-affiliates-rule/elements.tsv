@@ -1,0 +1,36 @@
+element_id	part	text	rests_on
+kicker	kicker	Senate Banking · The Lutnick hearing · Dec. 17, 2026	H.date
+title.ink	title	The chairman closed the hearing on Lutnick by announcing a bill "to codify and enforce the affiliates rule".	quotes.tsv S1; S.S1
+title.accent	title	Lutnick's department wrote that rule.	R.agency; H.commerce; S.L2c
+row1.who	row	Chairman Tim Scott (R-S.C.)	quotes.tsv S1; S.S1; M.scott
+row1.when	row	closing the hearing	quotes.tsv S1 (its turn)
+row1.text	row	"Following this hearing, I will introduce legislation to codify and enforce the affiliates rule, alongside stronger know your customer requirements."	quotes.tsv S1; S.S1; M.scott
+row1.highlight1	highlight	to codify and enforce the affiliates rule	quotes.tsv S1; S.S1; M.scott: the words the title quotes
+row2.who	row	Secretary Howard Lutnick	quotes.tsv L1d, L2c; S.L1d; S.L2c; H.oath; M.moreno
+row2.when	row	under oath, to Sen. Bernie Moreno (R-Ohio)	H.oath; M.moreno
+row2.text	row	"It's whack-a-mole where the moles never come above the ground." ... "We wrote the affiliate rule. The entire administration agreed with it, published it, and put it into effect."	quotes.tsv L1d, L2c; S.L1d; S.L2c; H.oath; M.moreno
+row2.highlight1	highlight	We wrote the affiliate rule.	quotes.tsv L1d, L2c; S.L1d; S.L2c; H.oath; M.moreno: the words the title rests on
+row3.who	row	The rule	R.agency; R.title; R.header; R.page
+row3.when	row	Federal Register, Sept. 30, 2025, page 47201 · "Expansion of End-User Controls To Cover Affiliates of Certain Listed Entities"	R.header; R.page; R.title
+row3.text	row	"AGENCY: Bureau of Industry and Security, Department of Commerce. ACTION: Interim final rule."	R.agency; R.title; R.header; R.page
+row3.highlight1	highlight	Bureau of Industry and Security, Department of Commerce	R.agency; R.title; R.header; R.page: the words the title rests on
+crop.picture	crop	crop.png	C.crop
+crop.highlight1	highlight	Affiliates of Certain Listed Entities	C.crop; R.title; R.agency: the words the title rests on
+crop.highlight2	highlight	Bureau of Industry and Security,	C.crop; R.title; R.agency: the words the title rests on
+crop.caption	crop	At right, the page: Federal Register, Vol. 90, No. 187, Sept. 30, 2025, page 47201	R.header; R.page; sources.tsv S3
+strip1.date	strip	Sept. 29, 2025	R.effective
+strip1.point	strip	(a point, drawn as the other three)	R.effective
+strip1.event	strip	Commerce's affiliates rule takes effect	R.effective
+strip2.date	strip	Nov. 10, 2025	U.phase; W.suspend
+strip2.point	strip	(a point, drawn as the other three)	U.phase; W.suspend
+strip2.event	strip	suspended for one year under the trade deal with China	U.phase; W.suspend
+strip3.date	strip	Nov. 9, 2026	E.dates; E.extends
+strip3.point	strip	(a point, drawn as the other three)	E.dates; E.extends
+strip3.event	strip	the suspension is extended to Jan. 10, 2027	E.dates; E.extends
+strip4.date	strip	Dec. 17, 2026	H.date; S.S1
+strip4.point	strip	(a point, drawn as the other three)	H.date; S.S1
+strip4.event	strip	the chairman announces a bill to write the rule into law	H.date; S.S1
+big.rule	big	(the accent rule beside the number)	R.fifty
+big.num	big	50%	R.fifty
+big.label	big	or more owned by listed companies, and a company "will itself automatically be subject to Entity List restrictions": the rule Commerce wrote (effective Sept. 29, 2025; suspended since Nov. 10, 2025)	R.fifty; R.agency; R.effective; U.phase
+foot.small1	foot	Sources: Senate Banking Committee webcast, Dec. 17, 2026, the words checked against the sound; Federal Register, 90 FR 47201 (Sept. 30, 2025), 90 FR 50857 (Nov. 12, 2025) and the rule of Nov. 9, 2026; White House fact sheet of Nov. 1, 2025.	sources.tsv

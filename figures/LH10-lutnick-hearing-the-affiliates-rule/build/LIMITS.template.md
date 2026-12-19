@@ -1,0 +1,25 @@
+# Limits
+
+This card sets the bill the chairman of the Senate Banking Committee, Senator Tim Scott ({PARTY_SCOTT}), announced at the close of the hearing of {HEARING} beside the Secretary of Commerce's words on the affiliates rule and the rule's own dates. Every quotation below from a government file is read by `build/make_record.py` from the held text named in its row of `record.tsv`; every quotation from the hearing stands word for word in column as_heard of its row of the keeper's readings of record (rows S.* of `record.tsv`).
+
+## What cuts against the card
+
+1. The rule the title names is not in effect. It was in effect for {DAYS} days (effective {EFFECTIVE}, row R.effective; suspended from {SUSP_FROM}, row U.phase; row N.days) and by the day of the hearing, {HEARING}, had been suspended for {OFF} days (row N.off), by a rule of the same Bureau, the {AGENCY2} (row U.action), extended on {EXT_FROM} to {EXT_TO} (rows E.dates, E.extends). The White House fact sheet of {WS_DATE}, on the deal on economic and trade relations with China, gives the suspension as part of that deal: "{W_SUSPEND}" (rows W.date, W.suspend). The chairman's bill answers that suspension: the card's title says who wrote the rule, not that the rule is in force, and the card's strip shows the suspension and its extension.
+2. The suspension is the administration's own act, and the Bureau's. The White House fact sheet dated {WS_DATE} says: "{W_SUSPEND}" (rows W.date, W.suspend). The suspension, printed {PRINTED2} under the AGENCY line {AGENCY2}, says: "{U_IMPOSES}" (row U.imposes; the page breaks "one-year" at the end of a line) and "{U_PHASE}" (row U.phase). The same Bureau extended it on {EXT_FROM}, {MONTHS} months after the rule took effect: "{E_EXTENDS}" (row E.extends; rows E.dates, N.ext_months). From the first day of the suspension, {SUSP_FROM}, to the hearing, {HEARING}, are {OFF} days on which the rule was not in effect (row N.off), against {DAYS} days in effect (row N.days); {SPAN} days in all from the effective date (row N.span). The {DAYS} is not printed in the title or as the big number.
+3. The chairman's bill answers the suspension, not the Secretary's authorship. In the same closing, turn {T_S1}, the committee's captions carry that many members of the committee raised valid points about the consequences of suspending the affiliates rule, and that the chairman shares the concerns: captions only, uncorrected and not read against the sound, so given here without quotation marks of speech. The chairman also said, as heard: "{Q_S1B}" (row S.S1b). No bill is named and none is held here: the chairman says a bill will be introduced.
+4. The Secretary named who traded the rule away. After "{Q_L2C_CARD}" the Secretary went on, as heard: "{Q_L2C_A}" "{Q_L2C_B}" (row S.L2c; the reading sets the last words in quotation marks of their own, given here as a second piece, with no word left out). That is the Secretary's account; the fact sheet says only that the United States will suspend the rule (row W.suspend).
+5. "We wrote" and "I wrote the" ... "{Q_L3B}" (rows S.L3, S.L3b; the word or words between the two pieces are not settled by the sound) are the Secretary's words. The rule's own text says the Bureau acted in consultation with other departments: "{R_CONSULT}" (row R.consult).
+6. The Secretary's figures for Huawei differ within the hearing: "{Q_L1E}" (row S.L1e, to Senator Moreno) and "{Q_L4B}" (row S.L4b, to Senator Ricketts). Neither is on the card; no count of Huawei's entries on the list is held here.
+7. The rule's exceptions are not on the card; its reach is, by the figure and a run of its summary's sentence, which says whole: "{R_FIFTY}" (row R.fifty).
+8. A model read the sound: the words of the hearing were read against clips of the committee's webcast by a model, several readings a line (gemini-3.8-flash for every call, as the reading's keeper states; `sources.tsv` rows S2 and S7). No person has listened.
+9. Nothing here says why a senator said something.
+
+Also: the extension's own background gives {EXT_SAYS} as the day the Bureau published the rule (row E.published); the rule as printed is dated {PRINTED} (row R.header), and the card uses the rule's own date. The suspension's first phase was to end {SUSP_END} (row U.phase); the extension's effective date is that same day.
+
+## Money
+
+The card prints no money. `claims.tsv` T13 gives the gifts of people who name Anthropic as their employer to Senator Scott's committees, {MONEY} (row G.scott, from the members' totals of the entry PN3-note-on-the-members-table-corrected-on-dec-18 of this repository, reports received by Dec. 9, 2026). No line here ties a gift to anything a senator said or did.
+
+## The text posted with the card
+
+`claims.tsv` rows marked TEXT list every statement of fact of the three texts posted with the card (the claim, the medium post and the long post; column texts names which), each with the rows of `record.tsv` it rests on. A statement of the texts that no held row carries is not listed as resting on one.

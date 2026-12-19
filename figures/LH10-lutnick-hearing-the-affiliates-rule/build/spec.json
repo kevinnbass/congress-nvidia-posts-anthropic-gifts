@@ -1,0 +1,75 @@
+{
+ "kicker": "Senate Banking · The Lutnick hearing · Dec. 17, 2026",
+ "headline": [
+  [
+   "The chairman closed the hearing on Lutnick by announcing a bill \"to codify and enforce the affiliates rule\". ",
+   "ink"
+  ],
+  [
+   "Lutnick's department wrote that rule.",
+   "accent"
+  ]
+ ],
+ "rows": [
+  {
+   "who": "Chairman Tim Scott (R-S.C.)",
+   "when": "closing the hearing",
+   "quote_id": "S",
+   "text": "\"Following this hearing, I will introduce legislation [[to codify and enforce the affiliates rule]], alongside stronger know your customer requirements.\""
+  },
+  {
+   "who": "Secretary Howard Lutnick",
+   "when": "under oath, to Sen. Bernie Moreno (R-Ohio)",
+   "quote_id": "L",
+   "text": "\"It's whack-a-mole where the moles never come above the ground.\" ... \"[[We wrote the affiliate rule.]] The entire administration agreed with it, published it, and put it into effect.\""
+  },
+  {
+   "who": "The rule",
+   "when": "Federal Register, Sept. 30, 2025, page 47201 · \"Expansion of End-User Controls To Cover Affiliates of Certain Listed Entities\"",
+   "quote_id": "R.agency",
+   "text": "\"AGENCY: [[Bureau of Industry and Security, Department of Commerce]]. ACTION: Interim final rule.\"",
+   "crop": {
+    "image": "crop.png",
+    "caption": "At right, the page: Federal Register, Vol. 90, No. 187, Sept. 30, 2025, page 47201"
+   }
+  }
+ ],
+ "strip": [
+  {
+   "date": "Sept. 29, 2025",
+   "event": "Commerce's affiliates rule takes effect",
+   "key": "R.effective"
+  },
+  {
+   "date": "Nov. 10, 2025",
+   "event": "suspended for one year under the trade deal with China",
+   "key": "U.phase; W.suspend"
+  },
+  {
+   "date": "Nov. 9, 2026",
+   "event": "the suspension is extended to Jan. 10, 2027",
+   "key": "E.dates; E.extends"
+  },
+  {
+   "date": "Dec. 17, 2026",
+   "event": "the chairman announces a bill to write the rule into law",
+   "key": "H.date; S.S1"
+  }
+ ],
+ "number": "50%",
+ "number_label": "or more owned by listed companies, and a company \"will itself automatically be subject to Entity List restrictions\": the rule Commerce wrote (effective Sept. 29, 2025; suspended since Nov. 10, 2025)",
+ "foot_small": [
+  "Sources: Senate Banking Committee webcast, Dec. 17, 2026, the words checked against the sound; Federal Register, 90 FR 47201 (Sept. 30, 2025), 90 FR 50857 (Nov. 12, 2025) and the rule of Nov. 9, 2026; White House fact sheet of Nov. 1, 2025."
+ ],
+ "order": [
+  "rows",
+  "strip",
+  "num"
+ ],
+ "head_px": 46,
+ "num_px": 120,
+ "row_px": 30,
+ "row_pad": 8,
+ "label_px": 28,
+ "fonts_dir": "build/fonts"
+}

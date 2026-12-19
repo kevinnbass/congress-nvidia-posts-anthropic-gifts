@@ -1,0 +1,46 @@
+{
+ "kicker": "Senate Banking · The Lutnick hearing · {HEARING}",
+ "headline": [
+  ["The chairman closed the hearing on Lutnick by announcing a bill \"{TITLE_PIECE}\". ", "ink"],
+  ["Lutnick's department wrote that rule.", "accent"]
+ ],
+ "rows": [
+  {
+   "who": "Chairman Tim Scott ({PARTY_SCOTT})",
+   "when": "closing the hearing",
+   "quote_id": "S",
+   "text": "{SCOTT_ROW}"
+  },
+  {
+   "who": "Secretary Howard Lutnick",
+   "when": "under oath, to Sen. Bernie Moreno ({PARTY_MORENO})",
+   "quote_id": "L",
+   "text": "{LUTNICK_ROW}"
+  },
+  {
+   "who": "The rule",
+   "when": "Federal Register, {PRINTED}, page {FR_PAGE} · \"{TITLE}\"",
+   "quote_id": "R.agency",
+   "text": "\"AGENCY: [[{AGENCY}]]. ACTION: {ACTION}.\"",
+   "crop": {"image": "crop.png", "caption": "At right, the page: Federal Register, Vol. {VOL}, No. {NO}, {PRINTED}, page {FR_PAGE}"}
+  }
+ ],
+ "strip": [
+  {"date": "{EFFECTIVE}", "event": "Commerce's affiliates rule takes effect", "key": "R.effective"},
+  {"date": "{SUSP_FROM}", "event": "suspended for one year under the trade deal with China", "key": "U.phase; W.suspend"},
+  {"date": "{EXT_FROM}", "event": "the suspension is extended to {EXT_TO}", "key": "E.dates; E.extends"},
+  {"date": "{HEARING}", "event": "the chairman announces a bill to write the rule into law", "key": "H.date; S.S1"}
+ ],
+ "number": "{FIFTY}%",
+ "number_label": "or more owned by listed companies, and a company \"{FIFTY_RUN}\": the rule Commerce wrote (effective {EFFECTIVE}; suspended since {SUSP_FROM})",
+ "foot_small": [
+  "Sources: Senate Banking Committee webcast, {HEARING}, {HEARING_WORDS}; Federal Register, {VOL} FR {FR_PAGE} ({PRINTED}), {VOL2} FR {FR_PAGE2} ({PRINTED2}) and the rule of {PRINTED3}; White House fact sheet of {WS_DATE}."
+ ],
+ "order": ["rows", "strip", "num"],
+ "head_px": 46,
+ "num_px": 120,
+ "row_px": 30,
+ "row_pad": 8,
+ "label_px": 28,
+ "fonts_dir": "build/fonts"
+}

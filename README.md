@@ -251,6 +251,7 @@ Each folder under `figures/` holds one figure as built, the table of every strin
 | Lutnick to the senators: "you have given me $235 million to run the enforcement and licensing of this department." The President's budget had asked Congress for $303 million. | [figures/LH7-lutnick-hearing-what-congress-gave/](figures/LH7-lutnick-hearing-what-congress-gave/) |
 | Sen. Van Hollen told Lutnick it is "pretty clear by the plain language" of the Biden rule that Nvidia would have needed a license for "any of these chips". The plain language: nobody had to comply until May 15, 2025. | [figures/LH11-lutnick-hearing-the-plain-language/](figures/LH11-lutnick-hearing-the-plain-language/) |
 | Sen. Cortez Masto told Lutnick that Commerce approved H200 licenses "for all four companies on the Pentagon's Chinese military list." Lutnick under oath: "The Pentagon approved them as well." | [figures/LH8-lutnick-hearing-the-pentagon-approved/](figures/LH8-lutnick-hearing-the-pentagon-approved/) |
+| The chairman closed the hearing on Lutnick by announcing a bill "to codify and enforce the affiliates rule". Lutnick's department wrote that rule. | [figures/LH10-lutnick-hearing-the-affiliates-rule/](figures/LH10-lutnick-hearing-the-affiliates-rule/) |
 
 ## Notes on posts
 
