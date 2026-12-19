@@ -246,6 +246,7 @@ Each folder under `figures/` holds one figure as built, the table of every strin
 | 7 members of Congress back a chip-export bill and are on record for pausing new data centers. | [figures/HK4-chip-export-bill-and-a-data-center-pause-7/](figures/HK4-chip-export-bill-and-a-data-center-pause-7/) |
 | Gallego told Lutnick "you sold us out, just like Jensen sold us out". Nvidia's filings: the H20 license requirement cost Nvidia $4.5 billion. | [figures/LH4-lutnick-hearing-the-accomplice-charge/](figures/LH4-lutnick-hearing-the-accomplice-charge/) |
 | Sen. Kim posted that Lutnick and Trump "don't care about our national security". Lutnick under oath: "National security is personal to me." | [figures/LH5-lutnick-hearing-national-security-is-personal/](figures/LH5-lutnick-hearing-national-security-is-personal/) |
+| All federal giving by people who name each of 21 employers, ranked: Anthropic $17,496,687, second to OpenAI; more than Microsoft, Amazon, Apple, Nvidia and Meta combined. | [figures/WG2-all-federal-giving-21-employers-compared/](figures/WG2-all-federal-giving-21-employers-compared/) |
 
 ## Notes on posts
 

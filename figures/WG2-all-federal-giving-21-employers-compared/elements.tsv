@@ -1,0 +1,103 @@
+element	picture	kind	text_or_value	table	row	column
+ranked_all__five_tech_companies.kicker	ranked_all__five_tech_companies	kicker	POLITICAL GIVING BY EMPLOYER · FEC FILINGS			
+ranked_all__five_tech_companies.black_all	ranked_all__five_tech_companies	sentence_first	People who list Anthropic as their employer gave $17,496,687 in federal political gifts since the start of 2025.	by_employer_category.tsv	anthropic:line 12	ALL
+ranked_all__five_tech_companies.red_a2	ranked_all__five_tech_companies	sentence_second	More than the employees of Microsoft, Amazon, Apple, Nvidia and Meta combined ($16,445,063).	by_employer_category.tsv	microsoft:line 56	ALL
+ranked_all__five_tech_companies.red_a2	ranked_all__five_tech_companies	sentence_second	More than the employees of Microsoft, Amazon, Apple, Nvidia and Meta combined ($16,445,063).	by_employer_category.tsv	amazon:line 78	ALL
+ranked_all__five_tech_companies.red_a2	ranked_all__five_tech_companies	sentence_second	More than the employees of Microsoft, Amazon, Apple, Nvidia and Meta combined ($16,445,063).	by_employer_category.tsv	apple:line 89	ALL
+ranked_all__five_tech_companies.red_a2	ranked_all__five_tech_companies	sentence_second	More than the employees of Microsoft, Amazon, Apple, Nvidia and Meta combined ($16,445,063).	by_employer_category.tsv	nvidia:line 23	ALL
+ranked_all__five_tech_companies.red_a2	ranked_all__five_tech_companies	sentence_second	More than the employees of Microsoft, Amazon, Apple, Nvidia and Meta combined ($16,445,063).	by_employer_category.tsv	meta:line 67	ALL
+ranked_all__five_tech_companies.subtitle	ranked_all__five_tech_companies	subtitle	All federal giving by each employer's people, 21 employers.			
+ranked_all__five_tech_companies.legend_rest	ranked_all__five_tech_companies	legend	Everything else			
+ranked_all__five_tech_companies.legend_super	ranked_all__five_tech_companies	legend	Super PACs and hybrid PACs			
+ranked_all__five_tech_companies.legend_mark	ranked_all__five_tech_companies	legend	Marked: in the sum above			
+ranked_all__five_tech_companies.rank.openai	ranked_all__five_tech_companies	rank_number	1	by_employer_category.tsv	openai:line 34	ALL
+ranked_all__five_tech_companies.label.openai	ranked_all__five_tech_companies	row_label	OpenAI			
+ranked_all__five_tech_companies.value.openai	ranked_all__five_tech_companies	bar_value	$26,564,391	by_employer_category.tsv	openai:line 34	ALL
+ranked_all__five_tech_companies.openai_line	ranked_all__five_tech_companies	row_note	$25,000,000 of OpenAI's total is two gifts of one person to two super PACs on Sept. 12, 2025.	largest_lines.tsv	openai:line 42	amount
+ranked_all__five_tech_companies.openai_line	ranked_all__five_tech_companies	row_note	$25,000,000 of OpenAI's total is two gifts of one person to two super PACs on Sept. 12, 2025.	largest_lines.tsv	openai:line 43	amount
+ranked_all__five_tech_companies.rank.anthropic	ranked_all__five_tech_companies	rank_number	2	by_employer_category.tsv	anthropic:line 12	ALL
+ranked_all__five_tech_companies.rank.anthropic	ranked_all__five_tech_companies	rank_number	2	limits_by_employer.tsv	openai:line 2	possible_doubles_bound+other_employer_filing_dollars
+ranked_all__five_tech_companies.label.anthropic	ranked_all__five_tech_companies	row_label	Anthropic			
+ranked_all__five_tech_companies.value.anthropic	ranked_all__five_tech_companies	bar_value	$17,496,687	by_employer_category.tsv	anthropic:line 12	ALL
+ranked_all__five_tech_companies.rank.google	ranked_all__five_tech_companies	rank_number	3	by_employer_category.tsv	google:line 45	ALL
+ranked_all__five_tech_companies.rank.google	ranked_all__five_tech_companies	rank_number	3	limits_by_employer.tsv	anthropic:line 3	possible_doubles_bound+other_employer_filing_dollars
+ranked_all__five_tech_companies.label.google	ranked_all__five_tech_companies	row_label	Google			
+ranked_all__five_tech_companies.value.google	ranked_all__five_tech_companies	bar_value	$10,325,654	by_employer_category.tsv	google:line 45	ALL
+ranked_all__five_tech_companies.rank.jpmorgan_chase	ranked_all__five_tech_companies	rank_number	4	by_employer_category.tsv	jpmorgan_chase:line 155	ALL
+ranked_all__five_tech_companies.rank.jpmorgan_chase	ranked_all__five_tech_companies	rank_number	4	limits_by_employer.tsv	google:line 4	possible_doubles_bound+other_employer_filing_dollars
+ranked_all__five_tech_companies.label.jpmorgan_chase	ranked_all__five_tech_companies	row_label	JPMorgan Chase			
+ranked_all__five_tech_companies.value.jpmorgan_chase	ranked_all__five_tech_companies	bar_value	$5,768,433	by_employer_category.tsv	jpmorgan_chase:line 155	ALL
+ranked_all__five_tech_companies.rank.boeing	ranked_all__five_tech_companies	rank_number	5	by_employer_category.tsv	boeing:line 177	ALL
+ranked_all__five_tech_companies.rank.boeing	ranked_all__five_tech_companies	rank_number	5	limits_by_employer.tsv	jpmorgan_chase:line 5	possible_doubles_bound+other_employer_filing_dollars
+ranked_all__five_tech_companies.label.boeing	ranked_all__five_tech_companies	row_label	Boeing			
+ranked_all__five_tech_companies.value.boeing	ranked_all__five_tech_companies	bar_value	$4,909,593	by_employer_category.tsv	boeing:line 177	ALL
+ranked_all__five_tech_companies.rank.microsoft	ranked_all__five_tech_companies	rank_number	6	by_employer_category.tsv	microsoft:line 56	ALL
+ranked_all__five_tech_companies.rank.microsoft	ranked_all__five_tech_companies	rank_number	6	limits_by_employer.tsv	boeing:line 6	possible_doubles_bound+other_employer_filing_dollars
+ranked_all__five_tech_companies.mark.microsoft	ranked_all__five_tech_companies	row_mark	Microsoft			
+ranked_all__five_tech_companies.label.microsoft	ranked_all__five_tech_companies	row_label	Microsoft			
+ranked_all__five_tech_companies.value.microsoft	ranked_all__five_tech_companies	bar_value	$4,797,202	by_employer_category.tsv	microsoft:line 56	ALL
+ranked_all__five_tech_companies.rank.lockheed_martin	ranked_all__five_tech_companies	rank_number	7	by_employer_category.tsv	lockheed_martin:line 188	ALL
+ranked_all__five_tech_companies.rank.lockheed_martin	ranked_all__five_tech_companies	rank_number	7	limits_by_employer.tsv	microsoft:line 7	possible_doubles_bound+other_employer_filing_dollars
+ranked_all__five_tech_companies.label.lockheed_martin	ranked_all__five_tech_companies	row_label	Lockheed Martin			
+ranked_all__five_tech_companies.value.lockheed_martin	ranked_all__five_tech_companies	bar_value	$4,424,422	by_employer_category.tsv	lockheed_martin:line 188	ALL
+ranked_all__five_tech_companies.rank.amazon	ranked_all__five_tech_companies	rank_number	8	by_employer_category.tsv	amazon:line 78	ALL
+ranked_all__five_tech_companies.rank.amazon	ranked_all__five_tech_companies	rank_number	8	limits_by_employer.tsv	lockheed_martin:line 8	possible_doubles_bound+other_employer_filing_dollars
+ranked_all__five_tech_companies.mark.amazon	ranked_all__five_tech_companies	row_mark	Amazon			
+ranked_all__five_tech_companies.label.amazon	ranked_all__five_tech_companies	row_label	Amazon			
+ranked_all__five_tech_companies.value.amazon	ranked_all__five_tech_companies	bar_value	$4,156,451	by_employer_category.tsv	amazon:line 78	ALL
+ranked_all__five_tech_companies.rank.goldman_sachs	ranked_all__five_tech_companies	rank_number	9	by_employer_category.tsv	goldman_sachs:line 166	ALL
+ranked_all__five_tech_companies.rank.goldman_sachs	ranked_all__five_tech_companies	rank_number	9	limits_by_employer.tsv	amazon:line 9	possible_doubles_bound+other_employer_filing_dollars
+ranked_all__five_tech_companies.label.goldman_sachs	ranked_all__five_tech_companies	row_label	Goldman Sachs			
+ranked_all__five_tech_companies.value.goldman_sachs	ranked_all__five_tech_companies	bar_value	$3,155,921	by_employer_category.tsv	goldman_sachs:line 166	ALL
+ranked_all__five_tech_companies.rank.walmart	ranked_all__five_tech_companies	rank_number	10	by_employer_category.tsv	walmart:line 210	ALL
+ranked_all__five_tech_companies.rank.walmart	ranked_all__five_tech_companies	rank_number	10	limits_by_employer.tsv	goldman_sachs:line 10	possible_doubles_bound+other_employer_filing_dollars
+ranked_all__five_tech_companies.label.walmart	ranked_all__five_tech_companies	row_label	Walmart			
+ranked_all__five_tech_companies.value.walmart	ranked_all__five_tech_companies	bar_value	$2,961,251	by_employer_category.tsv	walmart:line 210	ALL
+ranked_all__five_tech_companies.rank.att	ranked_all__five_tech_companies	rank_number	11	by_employer_category.tsv	att:line 232	ALL
+ranked_all__five_tech_companies.rank.att	ranked_all__five_tech_companies	rank_number	11	limits_by_employer.tsv	walmart:line 11	possible_doubles_bound+other_employer_filing_dollars
+ranked_all__five_tech_companies.label.att	ranked_all__five_tech_companies	row_label	AT&T			
+ranked_all__five_tech_companies.value.att	ranked_all__five_tech_companies	bar_value	$2,725,963	by_employer_category.tsv	att:line 232	ALL
+ranked_all__five_tech_companies.rank.apple	ranked_all__five_tech_companies	rank_number	12	by_employer_category.tsv	apple:line 89	ALL
+ranked_all__five_tech_companies.rank.apple	ranked_all__five_tech_companies	rank_number	12	limits_by_employer.tsv	att:line 12	possible_doubles_bound+other_employer_filing_dollars
+ranked_all__five_tech_companies.mark.apple	ranked_all__five_tech_companies	row_mark	Apple			
+ranked_all__five_tech_companies.label.apple	ranked_all__five_tech_companies	row_label	Apple			
+ranked_all__five_tech_companies.value.apple	ranked_all__five_tech_companies	bar_value	$2,686,269	by_employer_category.tsv	apple:line 89	ALL
+ranked_all__five_tech_companies.rank.nvidia	ranked_all__five_tech_companies	rank_number	13	by_employer_category.tsv	nvidia:line 23	ALL
+ranked_all__five_tech_companies.rank.nvidia	ranked_all__five_tech_companies	rank_number	13	limits_by_employer.tsv	apple:line 13	possible_doubles_bound+other_employer_filing_dollars
+ranked_all__five_tech_companies.mark.nvidia	ranked_all__five_tech_companies	row_mark	Nvidia			
+ranked_all__five_tech_companies.label.nvidia	ranked_all__five_tech_companies	row_label	Nvidia			
+ranked_all__five_tech_companies.value.nvidia	ranked_all__five_tech_companies	bar_value	$2,494,090	by_employer_category.tsv	nvidia:line 23	ALL
+ranked_all__five_tech_companies.rank.meta	ranked_all__five_tech_companies	rank_number	14	by_employer_category.tsv	meta:line 67	ALL
+ranked_all__five_tech_companies.rank.meta	ranked_all__five_tech_companies	rank_number	14	limits_by_employer.tsv	nvidia:line 14	possible_doubles_bound+other_employer_filing_dollars
+ranked_all__five_tech_companies.mark.meta	ranked_all__five_tech_companies	row_mark	Meta			
+ranked_all__five_tech_companies.label.meta	ranked_all__five_tech_companies	row_label	Meta			
+ranked_all__five_tech_companies.value.meta	ranked_all__five_tech_companies	bar_value	$2,311,051	by_employer_category.tsv	meta:line 67	ALL
+ranked_all__five_tech_companies.rank.comcast	ranked_all__five_tech_companies	rank_number	15	by_employer_category.tsv	comcast:line 221	ALL
+ranked_all__five_tech_companies.rank.comcast	ranked_all__five_tech_companies	rank_number	15	limits_by_employer.tsv	meta:line 15	possible_doubles_bound+other_employer_filing_dollars
+ranked_all__five_tech_companies.label.comcast	ranked_all__five_tech_companies	row_label	Comcast			
+ranked_all__five_tech_companies.value.comcast	ranked_all__five_tech_companies	bar_value	$2,010,972	by_employer_category.tsv	comcast:line 221	ALL
+ranked_all__five_tech_companies.rank.amd	ranked_all__five_tech_companies	rank_number	16	by_employer_category.tsv	amd:line 100	ALL
+ranked_all__five_tech_companies.rank.amd	ranked_all__five_tech_companies	rank_number	16	limits_by_employer.tsv	comcast:line 16	possible_doubles_bound+other_employer_filing_dollars
+ranked_all__five_tech_companies.label.amd	ranked_all__five_tech_companies	row_label	AMD			
+ranked_all__five_tech_companies.value.amd	ranked_all__five_tech_companies	bar_value	$1,515,904	by_employer_category.tsv	amd:line 100	ALL
+ranked_all__five_tech_companies.rank.pfizer	ranked_all__five_tech_companies	rank_number	17	by_employer_category.tsv	pfizer:line 199	ALL
+ranked_all__five_tech_companies.rank.pfizer	ranked_all__five_tech_companies	rank_number	17	limits_by_employer.tsv	amd:line 17	possible_doubles_bound+other_employer_filing_dollars
+ranked_all__five_tech_companies.label.pfizer	ranked_all__five_tech_companies	row_label	Pfizer			
+ranked_all__five_tech_companies.value.pfizer	ranked_all__five_tech_companies	bar_value	$1,225,197	by_employer_category.tsv	pfizer:line 199	ALL
+ranked_all__five_tech_companies.rank.intel	ranked_all__five_tech_companies	rank_number	18	by_employer_category.tsv	intel:line 111	ALL
+ranked_all__five_tech_companies.rank.intel	ranked_all__five_tech_companies	rank_number	18	limits_by_employer.tsv	pfizer:line 18	possible_doubles_bound+other_employer_filing_dollars
+ranked_all__five_tech_companies.label.intel	ranked_all__five_tech_companies	row_label	Intel			
+ranked_all__five_tech_companies.value.intel	ranked_all__five_tech_companies	bar_value	$988,796	by_employer_category.tsv	intel:line 111	ALL
+ranked_all__five_tech_companies.rank.broadcom	ranked_all__five_tech_companies	rank_number	19	by_employer_category.tsv	broadcom:line 144	ALL
+ranked_all__five_tech_companies.rank.broadcom	ranked_all__five_tech_companies	rank_number	19	limits_by_employer.tsv	intel:line 19	possible_doubles_bound+other_employer_filing_dollars
+ranked_all__five_tech_companies.label.broadcom	ranked_all__five_tech_companies	row_label	Broadcom			
+ranked_all__five_tech_companies.value.broadcom	ranked_all__five_tech_companies	bar_value	$910,769	by_employer_category.tsv	broadcom:line 144	ALL
+ranked_all__five_tech_companies.rank.qualcomm	ranked_all__five_tech_companies	rank_number	20	by_employer_category.tsv	qualcomm:line 122	ALL
+ranked_all__five_tech_companies.rank.qualcomm	ranked_all__five_tech_companies	rank_number	20	limits_by_employer.tsv	broadcom:line 20	possible_doubles_bound+other_employer_filing_dollars
+ranked_all__five_tech_companies.label.qualcomm	ranked_all__five_tech_companies	row_label	Qualcomm			
+ranked_all__five_tech_companies.value.qualcomm	ranked_all__five_tech_companies	bar_value	$764,569	by_employer_category.tsv	qualcomm:line 122	ALL
+ranked_all__five_tech_companies.rank.micron	ranked_all__five_tech_companies	rank_number	21	by_employer_category.tsv	micron:line 133	ALL
+ranked_all__five_tech_companies.rank.micron	ranked_all__five_tech_companies	rank_number	21	limits_by_employer.tsv	qualcomm:line 21	possible_doubles_bound+other_employer_filing_dollars
+ranked_all__five_tech_companies.label.micron	ranked_all__five_tech_companies	row_label	Micron			
+ranked_all__five_tech_companies.value.micron	ranked_all__five_tech_companies	bar_value	$257,016	by_employer_category.tsv	micron:line 133	ALL
+ranked_all__five_tech_companies.foot	ranked_all__five_tech_companies	foot	Federal gifts dated Jan. 1, 2025 or later, in filings received to Dec. 9, 2026, by people whose filing names the employer; each gift once; refunds out. Two independent counts agree. A row is what an employer's people gave, not what the company gave.			

@@ -1,0 +1,8 @@
+key	value	how
+committees	7	committees of the list that were candidates' committees at the gift (committees_that_were_candidates_committees_at_the_gift.tsv)
+counted_lines_before_the_change	1227	counted lines dated before the day the committee became a PAC, all 21 employers
+usd_before_the_change	149012.28	their net dollars, counted as super PACs and hybrid PACs (the sum of kind_at_gift_by_employer.tsv)
+usd_of_the_seven_largest_employers	119916.51	google, openai, apple, amazon, anthropic, microsoft, nvidia
+usd_of_the_other_fourteen_employers	29095.77	the sum less those seven
+counted_lines_on_or_after_the_change	45	counted lines dated on or after that day: rightly gifts to a PAC
+usd_on_or_after_the_change	1073.25	their net dollars

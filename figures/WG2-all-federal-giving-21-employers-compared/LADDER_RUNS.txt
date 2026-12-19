@@ -1,0 +1,160 @@
+Round 6, fourth entry (WG2-all-federal-giving-21-employers-compared, A2 only, the study's section E): the entry's own ladder (build/ladder.py), three runs on the final bytes, then one after the entry took this file. 2026-12-19T04:57:08Z start
+== run 1, 2026-12-19T04:57:08Z
+L0 checksums checked               PASS | rebuild --no-draw exit 0 | control: fails as it must
+L1 elements recounted              PASS | rebuild into scratch exit 0; 102 drawn numbers recounted, differ: none | control: fails as it must
+L2 bars on one scale               PASS | worst pixel end off 0.50 px; worst bar off the common scale 0.60 px | control: fails as it must
+L3 ranking equals table            PASS | orders differ in none; B order equals the ruled first seven: True | control: fails as it must
+L4 close rows listed               PASS | pairs within 2 percent missing from the notes: none | control: fails as it must
+L5 ruled words exact               PASS | 6 sentences checked; not equal: none | control: fails as it must
+L6 banned words absent             PASS | 401 strings; banned words: none | control: fails as it must
+L7 no person named                 PASS | 390 card strings against 231 surnames; hits: none | control: fails as it must
+L8 straight quotes                 PASS | curly quotes in: none | control: fails as it must
+L9 text 9 px at 390, in bounds     PASS | smallest text 9.10 px at 390; small or out of bounds: none | control: fails as it must
+L10 rebuild reproducible           PASS | pictures rebuilt in scratch equal the round's: differ none | control: fails as it must
+L11 squarish                       PASS | shape check exit 0 | control: fails as it must
+L12 shared rank numbers            PASS | pictures whose numbers differ from the rule: none; equal to the ruled reading: True | control: fails as it must
+L13 OpenAI line on B               PASS | line on B equal: True; just under OpenAI's bar: True | control: fails as it must
+L14 foot sentences exact (D: round 4 words) PASS | C and D foot sentences equal the ruled words and stand on the cards: True | control: fails as it must
+L15 fonts from the build           PASS | fonts used ['inter.woff2', 'newsreader.woff2']; outside build/fonts: none; licences: True | control: fails as it must
+L16 colours of the look            PASS | table equals the look: True; colours outside the table: none; paper: True | control: fails as it must
+L17 no placeholders                PASS | placeholders: none; text elements not as drawn: none | control: fails as it must
+L18 84 rank rows                   PASS | 84 rank rows; equal to the drawn: True; every id begins "<picture>.": True | control: fails as it must
+L19 claim over 280 stops           PASS | claims {'A1': 189, 'A2': 205, 'B': 279, 'C': 247, 'D': 170}; a planted claim of 200 characters stops it: True | control: fails as it must
+L20 entry words and paths          PASS | forbidden words or paths in the entry: none | control: fails as it must
+L21 dollars and ranks equal prev   PASS | 114 dollar figures and 84 rank numbers of the previous round compared; differ: none  | control: fails as it must
+L22 round 3 ruled words exact      PASS | 8 ruled texts checked; not equal: none | control: fails as it must
+L23 facts file, sources named      PASS | facts file sha256 0c7e6339e142, entry copy equal: True; rows citing a letter or a note: none; the six figures and the date from the facts file: True; rows whose source is not a table of the entry: none | control: fails as it must
+L24 right margin                   PASS | texts past the right margin (x 2865): none | control: fails as it must
+L25 marks in ink, half size        PASS | 9 marks on A1 and A2 (ink dots); measured widths in px {3000: [37], 1200: [15], 390: [4, 5]} (wanted about {3000: 36.0, 1200: 14.4, 390: 4.7}, at least that less 1 px); bad: none | control: fails as it must
+L26 A2 figure not alone            PASS | A2 second sentence lines: ['More than the employees of Microsoft, Amazon,', 'Apple, Nvidia and Meta combined ($16,445,063).'] | control: fails as it must
+L27 forbidden words absent         PASS | forbidden words in the entry, LADDER_RUNS.txt, NOTES_DRAFT.txt, the captions: none | control: fails as it must
+L28 round 4 words exact            PASS | 9 texts of the fourth words file checked; not equal: none | control: fails as it must
+L29 the new facts file in tables/  PASS | tables/study_facts_for_the_card.tsv sha256 0c7e6339e142; equal to the file given: True; earlier file in the entry: none | control: fails as it must
+L30 point 8 words absent           PASS | forbidden words of point 8 and the old foot phrase in the entry and on the pictures: none | control: fails as it must
+L31 A2 dots apart                  PASS | A2: 5 dots, closest paper between two 42.0 px (at least 9.0) | control: fails as it must
+L32 hairlines cross no letter      PASS | 8 row hairlines on A1 and A2, none on B and C; closest letter 4 px; crossing or drawn on B, C: none | control: fails as it must
+L33 rows of text apart on B and C  PASS | least paper between rows: {'B': 2, 'C': 3}; under 4 px: 13 pairs (B rows 1/2 2px, B rows 4/5 3px, B rows 5/6 3px, B rows 10/11 3px, B rows 19/20 3px, C rows 4/5 3px, C rows 6/7 3px, C rows 8/9 3px, C rows 10/11 3px, C rows 11/12 3px, C rows 13/14 3px, C rows 15/16 3px, C rows 19/20 3px); under 2 px: none | control: fails as it must
+L34 B and C at round 3 heights     PASS | row steps (px) {'B': [76.0, 236.0], 'C': [72.0, 73.0]}; off the round-3 pitch: none | control: fails as it must
+L35 A1, A2, D byte for byte        PASS | 18 files of A1, A2 and D against the previous round; differ: none | control: fails as it must
+L36 every string as before         PASS | elements.tsv (476 lines), five claims and 390 drawn strings against the previous round; differ: none | control: fails as it must
+L37 A2 bytes equal round 4         PASS | entry dbaf96d0cd54aaf8, round 4 dbaf96d0cd54aaf8, round folder dbaf96d0cd54aaf8, pinned dbaf96d0cd54aaf8 | control: fails as it must
+L38 entry holds A2 only            PASS | 30 files; not listed: none; missing: none; of A1, B, C, D or the sheet: none; elements 103 lines, A2 only, whole: True; claim_A2 equal: True | control: fails as it must
+L39 study paragraph letter for letter PASS | paragraph sha256 f8696d533343e6c9; found 1 time(s) in LIMITS.md; its own section: True; equal in write_limits.py: True | control: fails as it must
+L40 LIMITS: no name key, cut to A2 PASS | words of the parts that went: none; the one sentence on a name once, under its heading: True | control: fails as it must
+L41 the two study tables in tables/ PASS | ('committees_that_were_candidates_committees_at_the_gift.tsv', 'kind_at_gift_by_employer.tsv'): equal to the given file and pinned, listed: [True, True, True] | control: fails as it must
+L42 other tables as round 5        PASS | 5 tables against round 5's entry; differ: none | control: fails as it must
+L43 refund sentence words only     PASS | sentence in words only: True; figures left: none | control: fails as it must
+L44 entry rebuilds A2 byte for byte PASS | empty folder: rc 0, 7 files written, the seven as named: True, differ: none; copy of the entry: rc 0, every file as before and equal to the entry: True; LIMITS.md equal: True; MANIFEST failing: none; lists every file: True | control: fails as it must
+L45 no path of this machine        PASS | paths of this machine in the entry: none | control: fails as it must
+L46 limits_facts points at the new rows PASS | Google 34500.00, OpenAI 12000.00, read from the file of facts; they add to 46500.00 | control: fails as it must
+L47 study strings letter for letter PASS | 7 checks of the study's strings; failing: none | control: fails as it must
+L49 name section is section E      PASS | 7 checks of the study's strings; failing: none | control: fails as it must
+L48 every LIMITS figure in a table PASS | 113 figures of LIMITS: 86 in a cell, 27 derived from named cells; in no table: none | control: fails as it must
+LADDER: PASS (50 levels)
+== run 1 exit 0
+== run 2, 2026-12-19T04:58:09Z
+L0 checksums checked               PASS | rebuild --no-draw exit 0 | control: fails as it must
+L1 elements recounted              PASS | rebuild into scratch exit 0; 102 drawn numbers recounted, differ: none | control: fails as it must
+L2 bars on one scale               PASS | worst pixel end off 0.50 px; worst bar off the common scale 0.60 px | control: fails as it must
+L3 ranking equals table            PASS | orders differ in none; B order equals the ruled first seven: True | control: fails as it must
+L4 close rows listed               PASS | pairs within 2 percent missing from the notes: none | control: fails as it must
+L5 ruled words exact               PASS | 6 sentences checked; not equal: none | control: fails as it must
+L6 banned words absent             PASS | 401 strings; banned words: none | control: fails as it must
+L7 no person named                 PASS | 390 card strings against 231 surnames; hits: none | control: fails as it must
+L8 straight quotes                 PASS | curly quotes in: none | control: fails as it must
+L9 text 9 px at 390, in bounds     PASS | smallest text 9.10 px at 390; small or out of bounds: none | control: fails as it must
+L10 rebuild reproducible           PASS | pictures rebuilt in scratch equal the round's: differ none | control: fails as it must
+L11 squarish                       PASS | shape check exit 0 | control: fails as it must
+L12 shared rank numbers            PASS | pictures whose numbers differ from the rule: none; equal to the ruled reading: True | control: fails as it must
+L13 OpenAI line on B               PASS | line on B equal: True; just under OpenAI's bar: True | control: fails as it must
+L14 foot sentences exact (D: round 4 words) PASS | C and D foot sentences equal the ruled words and stand on the cards: True | control: fails as it must
+L15 fonts from the build           PASS | fonts used ['inter.woff2', 'newsreader.woff2']; outside build/fonts: none; licences: True | control: fails as it must
+L16 colours of the look            PASS | table equals the look: True; colours outside the table: none; paper: True | control: fails as it must
+L17 no placeholders                PASS | placeholders: none; text elements not as drawn: none | control: fails as it must
+L18 84 rank rows                   PASS | 84 rank rows; equal to the drawn: True; every id begins "<picture>.": True | control: fails as it must
+L19 claim over 280 stops           PASS | claims {'A1': 189, 'A2': 205, 'B': 279, 'C': 247, 'D': 170}; a planted claim of 200 characters stops it: True | control: fails as it must
+L20 entry words and paths          PASS | forbidden words or paths in the entry: none | control: fails as it must
+L21 dollars and ranks equal prev   PASS | 114 dollar figures and 84 rank numbers of the previous round compared; differ: none  | control: fails as it must
+L22 round 3 ruled words exact      PASS | 8 ruled texts checked; not equal: none | control: fails as it must
+L23 facts file, sources named      PASS | facts file sha256 0c7e6339e142, entry copy equal: True; rows citing a letter or a note: none; the six figures and the date from the facts file: True; rows whose source is not a table of the entry: none | control: fails as it must
+L24 right margin                   PASS | texts past the right margin (x 2865): none | control: fails as it must
+L25 marks in ink, half size        PASS | 9 marks on A1 and A2 (ink dots); measured widths in px {3000: [37], 1200: [15], 390: [4, 5]} (wanted about {3000: 36.0, 1200: 14.4, 390: 4.7}, at least that less 1 px); bad: none | control: fails as it must
+L26 A2 figure not alone            PASS | A2 second sentence lines: ['More than the employees of Microsoft, Amazon,', 'Apple, Nvidia and Meta combined ($16,445,063).'] | control: fails as it must
+L27 forbidden words absent         PASS | forbidden words in the entry, LADDER_RUNS.txt, NOTES_DRAFT.txt, the captions: none | control: fails as it must
+L28 round 4 words exact            PASS | 9 texts of the fourth words file checked; not equal: none | control: fails as it must
+L29 the new facts file in tables/  PASS | tables/study_facts_for_the_card.tsv sha256 0c7e6339e142; equal to the file given: True; earlier file in the entry: none | control: fails as it must
+L30 point 8 words absent           PASS | forbidden words of point 8 and the old foot phrase in the entry and on the pictures: none | control: fails as it must
+L31 A2 dots apart                  PASS | A2: 5 dots, closest paper between two 42.0 px (at least 9.0) | control: fails as it must
+L32 hairlines cross no letter      PASS | 8 row hairlines on A1 and A2, none on B and C; closest letter 4 px; crossing or drawn on B, C: none | control: fails as it must
+L33 rows of text apart on B and C  PASS | least paper between rows: {'B': 2, 'C': 3}; under 4 px: 13 pairs (B rows 1/2 2px, B rows 4/5 3px, B rows 5/6 3px, B rows 10/11 3px, B rows 19/20 3px, C rows 4/5 3px, C rows 6/7 3px, C rows 8/9 3px, C rows 10/11 3px, C rows 11/12 3px, C rows 13/14 3px, C rows 15/16 3px, C rows 19/20 3px); under 2 px: none | control: fails as it must
+L34 B and C at round 3 heights     PASS | row steps (px) {'B': [76.0, 236.0], 'C': [72.0, 73.0]}; off the round-3 pitch: none | control: fails as it must
+L35 A1, A2, D byte for byte        PASS | 18 files of A1, A2 and D against the previous round; differ: none | control: fails as it must
+L36 every string as before         PASS | elements.tsv (476 lines), five claims and 390 drawn strings against the previous round; differ: none | control: fails as it must
+L37 A2 bytes equal round 4         PASS | entry dbaf96d0cd54aaf8, round 4 dbaf96d0cd54aaf8, round folder dbaf96d0cd54aaf8, pinned dbaf96d0cd54aaf8 | control: fails as it must
+L38 entry holds A2 only            PASS | 30 files; not listed: none; missing: none; of A1, B, C, D or the sheet: none; elements 103 lines, A2 only, whole: True; claim_A2 equal: True | control: fails as it must
+L39 study paragraph letter for letter PASS | paragraph sha256 f8696d533343e6c9; found 1 time(s) in LIMITS.md; its own section: True; equal in write_limits.py: True | control: fails as it must
+L40 LIMITS: no name key, cut to A2 PASS | words of the parts that went: none; the one sentence on a name once, under its heading: True | control: fails as it must
+L41 the two study tables in tables/ PASS | ('committees_that_were_candidates_committees_at_the_gift.tsv', 'kind_at_gift_by_employer.tsv'): equal to the given file and pinned, listed: [True, True, True] | control: fails as it must
+L42 other tables as round 5        PASS | 5 tables against round 5's entry; differ: none | control: fails as it must
+L43 refund sentence words only     PASS | sentence in words only: True; figures left: none | control: fails as it must
+L44 entry rebuilds A2 byte for byte PASS | empty folder: rc 0, 7 files written, the seven as named: True, differ: none; copy of the entry: rc 0, every file as before and equal to the entry: True; LIMITS.md equal: True; MANIFEST failing: none; lists every file: True | control: fails as it must
+L45 no path of this machine        PASS | paths of this machine in the entry: none | control: fails as it must
+L46 limits_facts points at the new rows PASS | Google 34500.00, OpenAI 12000.00, read from the file of facts; they add to 46500.00 | control: fails as it must
+L47 study strings letter for letter PASS | 7 checks of the study's strings; failing: none | control: fails as it must
+L49 name section is section E      PASS | 7 checks of the study's strings; failing: none | control: fails as it must
+L48 every LIMITS figure in a table PASS | 113 figures of LIMITS: 86 in a cell, 27 derived from named cells; in no table: none | control: fails as it must
+LADDER: PASS (50 levels)
+== run 2 exit 0
+== run 3, 2026-12-19T04:58:51Z
+L0 checksums checked               PASS | rebuild --no-draw exit 0 | control: fails as it must
+L1 elements recounted              PASS | rebuild into scratch exit 0; 102 drawn numbers recounted, differ: none | control: fails as it must
+L2 bars on one scale               PASS | worst pixel end off 0.50 px; worst bar off the common scale 0.60 px | control: fails as it must
+L3 ranking equals table            PASS | orders differ in none; B order equals the ruled first seven: True | control: fails as it must
+L4 close rows listed               PASS | pairs within 2 percent missing from the notes: none | control: fails as it must
+L5 ruled words exact               PASS | 6 sentences checked; not equal: none | control: fails as it must
+L6 banned words absent             PASS | 401 strings; banned words: none | control: fails as it must
+L7 no person named                 PASS | 390 card strings against 231 surnames; hits: none | control: fails as it must
+L8 straight quotes                 PASS | curly quotes in: none | control: fails as it must
+L9 text 9 px at 390, in bounds     PASS | smallest text 9.10 px at 390; small or out of bounds: none | control: fails as it must
+L10 rebuild reproducible           PASS | pictures rebuilt in scratch equal the round's: differ none | control: fails as it must
+L11 squarish                       PASS | shape check exit 0 | control: fails as it must
+L12 shared rank numbers            PASS | pictures whose numbers differ from the rule: none; equal to the ruled reading: True | control: fails as it must
+L13 OpenAI line on B               PASS | line on B equal: True; just under OpenAI's bar: True | control: fails as it must
+L14 foot sentences exact (D: round 4 words) PASS | C and D foot sentences equal the ruled words and stand on the cards: True | control: fails as it must
+L15 fonts from the build           PASS | fonts used ['inter.woff2', 'newsreader.woff2']; outside build/fonts: none; licences: True | control: fails as it must
+L16 colours of the look            PASS | table equals the look: True; colours outside the table: none; paper: True | control: fails as it must
+L17 no placeholders                PASS | placeholders: none; text elements not as drawn: none | control: fails as it must
+L18 84 rank rows                   PASS | 84 rank rows; equal to the drawn: True; every id begins "<picture>.": True | control: fails as it must
+L19 claim over 280 stops           PASS | claims {'A1': 189, 'A2': 205, 'B': 279, 'C': 247, 'D': 170}; a planted claim of 200 characters stops it: True | control: fails as it must
+L20 entry words and paths          PASS | forbidden words or paths in the entry: none | control: fails as it must
+L21 dollars and ranks equal prev   PASS | 114 dollar figures and 84 rank numbers of the previous round compared; differ: none  | control: fails as it must
+L22 round 3 ruled words exact      PASS | 8 ruled texts checked; not equal: none | control: fails as it must
+L23 facts file, sources named      PASS | facts file sha256 0c7e6339e142, entry copy equal: True; rows citing a letter or a note: none; the six figures and the date from the facts file: True; rows whose source is not a table of the entry: none | control: fails as it must
+L24 right margin                   PASS | texts past the right margin (x 2865): none | control: fails as it must
+L25 marks in ink, half size        PASS | 9 marks on A1 and A2 (ink dots); measured widths in px {3000: [37], 1200: [15], 390: [4, 5]} (wanted about {3000: 36.0, 1200: 14.4, 390: 4.7}, at least that less 1 px); bad: none | control: fails as it must
+L26 A2 figure not alone            PASS | A2 second sentence lines: ['More than the employees of Microsoft, Amazon,', 'Apple, Nvidia and Meta combined ($16,445,063).'] | control: fails as it must
+L27 forbidden words absent         PASS | forbidden words in the entry, LADDER_RUNS.txt, NOTES_DRAFT.txt, the captions: none | control: fails as it must
+L28 round 4 words exact            PASS | 9 texts of the fourth words file checked; not equal: none | control: fails as it must
+L29 the new facts file in tables/  PASS | tables/study_facts_for_the_card.tsv sha256 0c7e6339e142; equal to the file given: True; earlier file in the entry: none | control: fails as it must
+L30 point 8 words absent           PASS | forbidden words of point 8 and the old foot phrase in the entry and on the pictures: none | control: fails as it must
+L31 A2 dots apart                  PASS | A2: 5 dots, closest paper between two 42.0 px (at least 9.0) | control: fails as it must
+L32 hairlines cross no letter      PASS | 8 row hairlines on A1 and A2, none on B and C; closest letter 4 px; crossing or drawn on B, C: none | control: fails as it must
+L33 rows of text apart on B and C  PASS | least paper between rows: {'B': 2, 'C': 3}; under 4 px: 13 pairs (B rows 1/2 2px, B rows 4/5 3px, B rows 5/6 3px, B rows 10/11 3px, B rows 19/20 3px, C rows 4/5 3px, C rows 6/7 3px, C rows 8/9 3px, C rows 10/11 3px, C rows 11/12 3px, C rows 13/14 3px, C rows 15/16 3px, C rows 19/20 3px); under 2 px: none | control: fails as it must
+L34 B and C at round 3 heights     PASS | row steps (px) {'B': [76.0, 236.0], 'C': [72.0, 73.0]}; off the round-3 pitch: none | control: fails as it must
+L35 A1, A2, D byte for byte        PASS | 18 files of A1, A2 and D against the previous round; differ: none | control: fails as it must
+L36 every string as before         PASS | elements.tsv (476 lines), five claims and 390 drawn strings against the previous round; differ: none | control: fails as it must
+L37 A2 bytes equal round 4         PASS | entry dbaf96d0cd54aaf8, round 4 dbaf96d0cd54aaf8, round folder dbaf96d0cd54aaf8, pinned dbaf96d0cd54aaf8 | control: fails as it must
+L38 entry holds A2 only            PASS | 30 files; not listed: none; missing: none; of A1, B, C, D or the sheet: none; elements 103 lines, A2 only, whole: True; claim_A2 equal: True | control: fails as it must
+L39 study paragraph letter for letter PASS | paragraph sha256 f8696d533343e6c9; found 1 time(s) in LIMITS.md; its own section: True; equal in write_limits.py: True | control: fails as it must
+L40 LIMITS: no name key, cut to A2 PASS | words of the parts that went: none; the one sentence on a name once, under its heading: True | control: fails as it must
+L41 the two study tables in tables/ PASS | ('committees_that_were_candidates_committees_at_the_gift.tsv', 'kind_at_gift_by_employer.tsv'): equal to the given file and pinned, listed: [True, True, True] | control: fails as it must
+L42 other tables as round 5        PASS | 5 tables against round 5's entry; differ: none | control: fails as it must
+L43 refund sentence words only     PASS | sentence in words only: True; figures left: none | control: fails as it must
+L44 entry rebuilds A2 byte for byte PASS | empty folder: rc 0, 7 files written, the seven as named: True, differ: none; copy of the entry: rc 0, every file as before and equal to the entry: True; LIMITS.md equal: True; MANIFEST failing: none; lists every file: True | control: fails as it must
+L45 no path of this machine        PASS | paths of this machine in the entry: none | control: fails as it must
+L46 limits_facts points at the new rows PASS | Google 34500.00, OpenAI 12000.00, read from the file of facts; they add to 46500.00 | control: fails as it must
+L47 study strings letter for letter PASS | 7 checks of the study's strings; failing: none | control: fails as it must
+L49 name section is section E      PASS | 7 checks of the study's strings; failing: none | control: fails as it must
+L48 every LIMITS figure in a table PASS | 113 figures of LIMITS: 86 in a cell, 27 derived from named cells; in no table: none | control: fails as it must
+LADDER: PASS (50 levels)
+== run 3 exit 0

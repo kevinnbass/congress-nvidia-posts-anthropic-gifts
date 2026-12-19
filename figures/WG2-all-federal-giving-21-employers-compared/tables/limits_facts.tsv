@@ -1,0 +1,57 @@
+id	value	source	how
+unmarked_lines_all	77	tables/limits_by_employer.tsv	sum of unmarked_lines over the 21 employers
+unmarked_dollars_all	16310.25	tables/limits_by_employer.tsv	sum of unmarked_dollars over the 21 employers
+walmart_largest_line_amount	500000.00	tables/limits_by_employer.tsv	walmart largest_line_amount
+walmart_largest_line_employer_field	CEO	tables/limits_by_employer.tsv	walmart largest_line_employer_as_filed
+walmart_largest_line_occupation_field	Walmart	tables/limits_by_employer.tsv	walmart largest_line_occupation_as_filed
+walmart_largest_line_file_line	2017423:18	tables/limits_by_employer.tsv	walmart largest_line_file_line
+possible_doubles_all	138574.91	tables/limits_by_employer.tsv	sum of possible_doubles_bound
+line_11c_lines	4	classes.out of the reconciliation of the two counts of Anthropic	class "line 11(c) lines", lines
+line_11c_dollars	20000.00	classes.out of the reconciliation of the two counts of Anthropic	class "line 11(c) lines", dollars
+memo_own_dollars	7000.00	classes.out of the reconciliation of the two counts of Anthropic	class "memo reattribution: OWN holds", dollars
+net_part_memo	5000.00	classes.out of the reconciliation of the two counts of Anthropic	class "memo reattribution: M counts the gift"
+net_part_refund_zip	3500.00	classes.out of the reconciliation of the two counts of Anthropic	class "refund under another ZIP M does not net"
+net_part_doubles	9156.38	classes.out of the reconciliation of the two counts of Anthropic	class "doubles still in M"
+net_part_doubles_lines	3	classes.out of the reconciliation of the two counts of Anthropic	class "doubles still in M", lines
+net_part_chargeback	500.00	classes.out of the reconciliation of the two counts of Anthropic	class "chargeback M nets twice" (taken off)
+own_count_nets_or_leaves_out	17156.38	classes.out of the reconciliation of the two counts of Anthropic	the four classes above added (5,000.00 + 3,500.00 + 9,156.38 - 500.00)
+own_count_all	17563030.75	tables/study_facts_for_the_card.tsv	key own_count_all_usd
+own_count_difference	66343.62	tables/study_facts_for_the_card.tsv and tables/by_employer_category.tsv	key own_count_all_usd less anthropic ALL dollars
+first_filed_lines	12	tables/study_facts_for_the_card.tsv	key first_filed_lines
+first_filed_dollars	56500.00	tables/study_facts_for_the_card.tsv	key first_filed_usd
+own_members_anthropic	7431430.40	tables/study_facts_for_the_card.tsv	key own_count_members_usd
+own_names_anthropic	345	tables/study_facts_for_the_card.tsv	key own_count_names
+wg1_people_words	About 340 people	tables/study_facts_for_the_card.tsv	key own_count_title_people
+members_row_difference	343731.44	tables/study_facts_for_the_card.tsv	key members_row_difference_usd (equal to own_count_members_usd less anthropic members)
+roster_date	Nov. 26, 2026	tables/study_facts_for_the_card.tsv	key roster_date (2026-11-26), written as month day, year
+roster_members	533	tables/study_facts_for_the_card.tsv	key roster_date, its "read from" words "the <n> members serving on <date>"
+joint_shared_anthropic	509392.55	tables/study_facts_for_the_card.tsv	key joint_shared_with_outside_candidates_anthropic_usd
+joint_one_team_senate_majority	487392.55	tables/study_facts_for_the_card.tsv	key joint_shared_with_outside_candidates_anthropic_usd, its "read from" words
+joint_grow_the_majority	22000.00	tables/study_facts_for_the_card.tsv	key joint_shared_with_outside_candidates_anthropic_usd, its "read from" words
+joint_members_no_outside	13125.00	tables/study_facts_for_the_card.tsv	key joint_members_no_outside_candidate_anthropic_usd
+joint_strongest_america	13000.00	tables/study_facts_for_the_card.tsv	key joint_members_no_outside_candidate_anthropic_usd, its "read from" words
+members_set_ids	1584	MEMBERS_SET.tsv (the roster's committee ids)	distinct committee_id
+em1_members_anthropic	7550361.08	EM1 compare.tsv (figures/EM1-employers-compared)	anthropic dollars_since_2025
+cutoff_last_name_anthropic	3643.56	tables/study_facts_for_the_card.tsv	key cutoff_last_name_anthropic_usd
+anthropic_names_without_zip	349	tables/study_facts_for_the_card.tsv	key anthropic_names_without_zip
+google_names_without_zip	7111	tables/study_facts_for_the_card.tsv	key google_names_without_zip
+conduit_side_anthropic_google	34500.00	tables/study_facts_for_the_card.tsv	key conduit_anthropic_committee_google_usd (seven committee lines under google whose conduit line is under anthropic; files and lines in its "read from")
+conduit_side_anthropic_openai	12000.00	tables/study_facts_for_the_card.tsv	key conduit_anthropic_committee_openai_usd (three committee lines under openai whose conduit line is under anthropic; files and lines in its "read from")
+chc_bold_pac_earmarked_lines_not_mapped	921	tables/study_facts_for_the_card.tsv	key chc_bold_pac_earmarked_lines_not_mapped
+chc_bold_pac_earmarked_usd_not_mapped	15987.60	tables/study_facts_for_the_card.tsv	key chc_bold_pac_earmarked_usd_not_mapped
+chc_bold_pac_committee_lines_beside	116	tables/study_facts_for_the_card.tsv	key chc_bold_pac_committee_lines_beside
+chc_bold_pac_committee_usd_beside	6420.00	tables/study_facts_for_the_card.tsv	key chc_bold_pac_committee_usd_beside
+refunds_under_another_address_lines	6	tables/study_facts_for_the_card.tsv	key refunds_under_another_address_lines
+refunds_under_another_address_usd	10516.54	tables/study_facts_for_the_card.tsv	key refunds_under_another_address_usd
+refunds_under_another_address_openai_usd	7000.00	tables/study_facts_for_the_card.tsv	key refunds_under_another_address_openai_usd
+refunds_under_another_address_microsoft_usd	2110.54	tables/study_facts_for_the_card.tsv	key refunds_under_another_address_microsoft_usd
+refunds_under_another_address_pfizer_usd	1200.00	tables/study_facts_for_the_card.tsv	key refunds_under_another_address_pfizer_usd
+refunds_under_another_address_jpmorgan_chase_usd	206.00	tables/study_facts_for_the_card.tsv	key refunds_under_another_address_jpmorgan_chase_usd
+refund_netted_under_openai_file_2024825_line_210_usd	3500.00	tables/study_facts_for_the_card.tsv	key refund_netted_under_openai_file_2024825_line_210_usd
+meta_part_of_anthropic_committee_lines_usd	110500.00	tables/study_facts_for_the_card.tsv	key meta_part_of_anthropic_committee_lines_usd
+meta_part_names_as_filed	1	tables/study_facts_for_the_card.tsv	key meta_part_names_as_filed
+second_sentence_five_employers_usd	16445062.88	tables/study_facts_for_the_card.tsv	key second_sentence_five_employers_usd
+second_sentence_room_usd	1051624.25	tables/study_facts_for_the_card.tsv	key second_sentence_room_usd
+anthropic_largest_name_net_usd	1984183.01	tables/study_facts_for_the_card.tsv	key anthropic_largest_name_net_usd
+anthropic_largest_name_lines	153	tables/study_facts_for_the_card.tsv	key anthropic_largest_name_lines
+anthropic_without_largest_name_usd	15512504.12	tables/study_facts_for_the_card.tsv	key anthropic_without_largest_name_usd
