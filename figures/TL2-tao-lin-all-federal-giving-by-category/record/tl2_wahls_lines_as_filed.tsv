@@ -1,0 +1,4 @@
+fec_file	form	coverage	committee_name_in_the_file	committee_id	line_in_the_file	form_line	transaction_id	name_as_filed	election_code	date	amount	kind	address	sha256_of_the_file
+1979508	F3A	20260101 to 20260331	Wahls for Iowa	C00907923	4165	SA11AI	12420625	Lin, Tao	P2026	2026-03-23	3500.00	gift	https://docquery.fec.gov/dcdev/posted/1979508.fec	e0d70fd489dc33678b39d505da95b2e7f98605b2e408adbef46857652a87e9ca
+1979508	F3A	20260101 to 20260331	Wahls for Iowa	C00907923	4167	SA11AI	12420626	Lin, Tao	G2026	2026-03-23	3500.00	gift	https://docquery.fec.gov/dcdev/posted/1979508.fec	e0d70fd489dc33678b39d505da95b2e7f98605b2e408adbef46857652a87e9ca
+1994249	F3N	20260514 to 20260630	Wahls for Iowa	C00907923	1853	SB20A	500282416	Lin, Tao	G2026	2026-06-20	3500.00	refund	https://docquery.fec.gov/dcdev/posted/1994249.fec	7bda962fa803736022b3524a681d9420d5ee4e76163b5cc12e028ce346a63e5b

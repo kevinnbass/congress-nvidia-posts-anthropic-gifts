@@ -1,15 +1,19 @@
 table_read	sha256	rows	copied_as	how
-wide_final_by_donor.tsv	d53911a271c15c1b87ae49a3fd6fc9d8caee656da07be2be4387212530e3ea83	13	owner_rows_by_category_and_basis.tsv	rows of the person, byte for byte
-refunds_taken_out.tsv	e59e8f78c4f4c7e05b36ee6e092c4d8ce84f3e10f7935e8e784d2edadb728a0c	1	owner_rows_refunds_taken_out.tsv	rows of the person, byte for byte
+wide_final_by_donor.tsv	1faaff52e9ba5bcb81a863b251d79723fa510cc55a5f2b4dd35b4ea6e0da99a0	14	owner_rows_by_category_and_basis.tsv	rows of the person, byte for byte
+refunds_taken_out.tsv	5773c05fdd7db3e738e5c45b2565be29dd287ea4ae9478c76880ab700fbb4fb2	1	owner_rows_refunds_taken_out.tsv	rows of the person, byte for byte
 donors_full.tsv	96bf43220b99782202d789a3761afb4b38c04bd01fc94590318dab73e9886d5c	1	owner_row_donor_totals.tsv	row of the person, columns person_key, name, counted_usd, state_usd, identity_confidence (its other columns are earlier sums of the study, not the final table)
-CATEGORY_MAP.tsv	88bc3e860a6af6df1b4a674953848ef7b6a35c93df4fe48c5d987849bc62a263	9	category_map.tsv	whole file, byte for byte
-RULING.md	353449741300f316f61de064049648ba46c30f9a4fb3cefe81ca3fca8a0a3c30	1	dates.tsv	the dates words (the phrase "in filings received to ..." of its newest section that gives one)
+CATEGORY_MAP.tsv	caba6f4c65189a2052611e3c99147cb75fc910c4bfe90e90afb70d40905d498b	10	category_map.tsv	whole file, byte for byte
+RULING.md	53f934e6c73e653aaba554653f9920e82c6103f2bb2859d6c390dcd26615c385	1	dates.tsv	the dates words (the phrase "in filings received to ..." of its newest section that gives one)
 wide_all_lines_outside.tsv	4e9e250f4ed839f36048f0bc8f76faa68d4269c1d1bfc2417c5bc3f18d13753d	0	(none: no row of this person)	read for rows of the person
 person_alias.tsv	9e1020d6533a4836ac439c76f4e34338f46e69c5b802ef9372798c936c35ecff	0	(none: no row of this person)	read for rows of the person
 outside_alias.tsv	6a0763bcace2aaf79313ff97871879636eb0038d08fa6ad3c915bade8e0ab701	0	(none: no row of this person)	read for rows of the person
 late_destinations_read.tsv	3785f9db9f1bef09e487c82a85f70f728b2101500ef2df8465ba6b9cc17e0206	0	(none: no row of this person)	read for rows of the person
 donor_gifts.tsv	ef14c16c1855cfda50853ff97f12f52751f6c9f36bc3479056ff66fc97c620c6	68	lines_counted_to_members_and_candidates.tsv	rows of the person; columns filing_path left out
 donor_other_federal.tsv	e5f5c273de3b7cc8fb1138db874a13a382c2a6dd381fde70ffa2af01fb50d80a	38	lines_other_federal.tsv	rows of the person; columns network_link left out
-late_lines_kept.tsv	d941e807ef1625bfd3a9857319732c409109aa502acca77fbfc3b4bfa106af04	1	lines_late_first_filed_after_the_earlier_files.tsv	rows of the person; no column left out
+late_lines_kept.tsv	899c02dae20cb2c8095b66c9e3dc8bbb65a163dd2841a8d720c0f6b6bf4a019c	1	lines_late_first_filed_after_the_earlier_files.tsv	rows of the person; no column left out
 conduit_pac_lines.tsv	425594747514c2587f1d28d8fb9838090cfa3a9d1a6d1580cb80b2f3ec98a344	1	owner_rows_conduit_lines.tsv	rows of the person, byte for byte
 member_lines_not_counted.csv	9c23c0f03fd321a1a3a7f7fab3ca65d25352d274a3061f6d213e90a1f00ebea4	4	lines_member_committees_not_counted.csv	rows of the person whose transaction is one of the counted lines at members' committees naming no employer or another, byte for byte
+section19_cents.tsv	018825f055b4bc5fb761e7106bbc4e15f54ae4b897d88dfe0136aec5c3c88694	1	owner_rows_cents_of_filed_amounts.tsv	rows of the person, byte for byte
+section20_kind_at_gift_date.tsv	8aab3f6c855f6d16204ae20847dbcbdb32221a721dcd0a12a56d5b02375466df	1	owner_rows_kind_at_gift_date.tsv	rows of the committees of the person's lines, byte for byte
+card_rows.tsv (as published before)	5eb88e220a1c7d1dcf6b20dae34973581ee782cb5214fb76ac7144f95a8f8244	8	card_rows_as_published_before.tsv	this entry's rows as published before, byte for byte
+tl2_wahls_lines_as_filed.tsv	587066e9a48db32f2fc035e5a6f30b79d6d19d679b6deadd3760b3e5aac21510	3	tl2_wahls_lines_as_filed.tsv	the study owner's lines as read at the filings, byte for byte

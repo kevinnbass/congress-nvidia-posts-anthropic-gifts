@@ -5,13 +5,14 @@ scope	text	Personal contributions: $439,874 in filings listing Anthropic as empl
 big.num	text	$457,874	T.all_federal_usd
 big.lab	text	all federal gifts on file	T.all_federal_usd
 big.lab.2	text	since Jan. 1, 2025	T.period_start_year
-key.earlier	text	the $286,074 of the earlier card: members of Congress and Scott Wiener	T.earlier_card_usd = members.usd + candidates.usd_scott_wiener
+key.earlier	text	the $286,074 of the earlier card: members of Congress and Scott Wiener	T.earlier_card_usd = members.usd_in_earlier_card + candidates.usd_scott_wiener
 key.zip	text	matched by name and ZIP code	T.matched_by_name_and_zip_usd
 key.unit	text	A line is one entry in a filing.	record/lines_*.tsv
 r01.name	text	Members of Congress	members.name_on_card (record/category_map.tsv)
 r01.usd	text	$279,074	members.usd
 r01.count	text	66 lines, 39 members	members.lines; members.recipients
 r01.bar.red	bar	red 279074.12	members.usd segment red
+r01.bar.ink	bar	ink 0.11	members.usd segment ink
 r02.name	text	Members of Congress, lines that name another employer or none	members_other_lines.name_on_card (record/category_map.tsv)
 r02.usd	text	$13,000	members_other_lines.usd
 r02.count	text	4 lines, 3 committees, 2 more members; matched by name and ZIP code	members_other_lines.lines; members_other_lines.recipients; record/members_of_the_title.tsv (members on lines naming no employer or another only)
@@ -21,10 +22,10 @@ r03.usd	text	$69,300	party.usd
 r03.count	text	6 lines, 4 committees	party.lines; party.recipients
 r03.bar.ink	bar	ink 69300.00	party.usd segment ink
 r04.name	text	Candidates not in Congress	candidates.name_on_card (record/category_map.tsv)
-r04.usd	text	$61,000	candidates.usd
-r04.count	text	18 lines, 14 candidates; $7,000 of it to Scott Wiener	candidates.lines; candidates.recipients; candidates.usd_scott_wiener
+r04.usd	text	$64,500	candidates.usd
+r04.count	text	19 lines, 15 candidates; $7,000 of it to Scott Wiener	candidates.lines; candidates.recipients; candidates.usd_scott_wiener
 r04.bar.red	bar	red 7000.00	candidates.usd segment red
-r04.bar.ink	bar	ink 54000.00	candidates.usd segment ink
+r04.bar.ink	bar	ink 57500.00	candidates.usd segment ink
 r05.name	text	Joint fundraising committees not tied to one member	joint_other.name_on_card (record/category_map.tsv)
 r05.usd	text	$12,000	joint_other.usd
 r05.count	text	2 lines, 1 committee	joint_other.lines; joint_other.recipients
@@ -34,14 +35,14 @@ r06.usd	text	$10,000	other_pacs.usd
 r06.count	text	3 lines, 2 committees; $5,000 matched by name and ZIP code	other_pacs.lines; other_pacs.recipients
 r06.bar.ink	bar	ink 5000.00	other_pacs.usd segment ink
 r06.bar.grey	bar	grey 5000.00	other_pacs.usd segment grey
-r07.name	text	Super PACs and hybrid PACs	super_hybrid.name_on_card (record/category_map.tsv)
-r07.usd	text	$8,500	super_hybrid.usd
-r07.count	text	2 lines, 2 committees	super_hybrid.lines; super_hybrid.recipients
-r07.bar.ink	bar	ink 8500.00	super_hybrid.usd segment ink
-r08.name	text	AnthroPAC	company_pac.name_on_card (record/category_map.tsv)
-r08.usd	text	$5,000	company_pac.usd
-r08.count	text	1 line	company_pac.lines; company_pac.recipients
-r08.bar.ink	bar	ink 5000.00	company_pac.usd segment ink
+r07.name	text	AnthroPAC	company_pac.name_on_card (record/category_map.tsv)
+r07.usd	text	$5,000	company_pac.usd
+r07.count	text	1 line	company_pac.lines; company_pac.recipients
+r07.bar.ink	bar	ink 5000.00	company_pac.usd segment ink
+r08.name	text	Super PACs and hybrid PACs	super_hybrid.name_on_card (record/category_map.tsv)
+r08.usd	text	$5,000	super_hybrid.usd
+r08.count	text	1 line, 1 committee	super_hybrid.lines; super_hybrid.recipients
+r08.bar.ink	bar	ink 5000.00	super_hybrid.usd segment ink
 foot.dates	text	Gifts dated Jan. 1, 2025 or later, in filings received to Dec. 9, 2026. Gift dates March 18, 2025 to Nov. 2, 2026.	T.period_start_year; T.dates_words (record/dates.tsv); T.first_date; T.last_date
 foot.notadded	text	Not added: $11,000 on three lines that may be the same person's.	T.leads_usd; T.leads_lines
 foot.sources	text	Sources: FEC filings.	record/inputs.tsv

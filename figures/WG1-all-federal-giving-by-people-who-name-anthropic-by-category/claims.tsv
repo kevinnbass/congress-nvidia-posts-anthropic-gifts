@@ -11,8 +11,8 @@ n	element_id	sentence	rests_on
 10	r.members.usd	$7,431,430.40	record/categories.tsv members usd
 11	r.members.meta	42.3% · 96 people	record/categories.tsv members share_pct, givers
 12	r.super_hybrid.name	Super PACs and hybrid PACs	record/categories.tsv super_hybrid label; record/CATEGORY_MAP.tsv
-13	r.super_hybrid.usd	$5,500,477.30	record/categories.tsv super_hybrid usd
-14	r.super_hybrid.meta	31.3% · 30 people	record/categories.tsv super_hybrid share_pct, givers
+13	r.super_hybrid.usd	$5,486,352.30	record/categories.tsv super_hybrid usd
+14	r.super_hybrid.meta	31.2% · 29 people	record/categories.tsv super_hybrid share_pct, givers
 15	r.super_hybrid.note	Committees that may take gifts of any size	record/CATEGORY_MAP.tsv super_hybrid what_it_holds
 16	t5.head	THE FIVE LARGEST SINGLE GIFTS IN THIS ROW	record/super_pac_top5.tsv; record/super_pac_row_lines.tsv
 17	t5.1.name	AMODEI, DARIO	record/super_pac_top5.tsv rank 1
@@ -35,10 +35,10 @@ n	element_id	sentence	rests_on
 34	t5.5.date	June 11, 2026	record/super_pac_top5.tsv rank 5
 35	t5.5.cmte	PUBLIC FIRST	record/super_pac_top5.tsv rank 5 (C00930503)
 36	t5.5.usd	$500,000.00	record/super_pac_top5.tsv rank 5
-37	t5.sum	These five: $3,749,900.00 of the row's $5,500,477.30.	record/super_pac_top5.tsv usd summed; categories super_hybrid usd
+37	t5.sum	These five: $3,749,900.00 of the row's $5,486,352.30.	record/super_pac_top5.tsv usd summed; categories super_hybrid usd
 38	r.candidates.name	Candidates not in Congress	record/categories.tsv candidates label; record/CATEGORY_MAP.tsv
-39	r.candidates.usd	$2,368,783.52	record/categories.tsv candidates usd
-40	r.candidates.meta	13.5% · 178 people	record/categories.tsv candidates share_pct, givers
+39	r.candidates.usd	$2,382,908.52	record/categories.tsv candidates usd
+40	r.candidates.meta	13.6% · 178 people	record/categories.tsv candidates share_pct, givers
 41	r.party.name	Party committees	record/categories.tsv party label; record/CATEGORY_MAP.tsv
 42	r.party.usd	$935,119.11	record/categories.tsv party usd
 43	r.party.meta	5.3% · 25 people	record/categories.tsv party share_pct, givers

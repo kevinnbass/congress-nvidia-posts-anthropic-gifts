@@ -1,5 +1,5 @@
 # WG1: all federal giving by people who name Anthropic as employer, by category
 $17,563,030.75 in federal political gifts dated Jan. 1, 2025 or later, in filings received to Dec. 9, 2026, on lines that name Anthropic as employer, from 345 names as filed (about 340 people).
-Members of Congress $7,431,430.40 (42.3%); super PACs and hybrid PACs, committees that may take gifts of any size, $5,500,477.30 (31.3%); the other rows on the card.
+Members of Congress $7,431,430.40 (42.3%); super PACs and hybrid PACs, committees that may take gifts of any size, $5,486,352.30 (31.2%); the other rows on the card.
 There are two pictures, to be posted together in this order: figure.png (card 1 of 2: the whole and its eight rows) and figure_2.png (card 2 of 2: the five largest single gifts in the row of super PACs and hybrid PACs, and the parts of the thin row); figure.html and figure_2.html are the same boxes, positioned. Every text and number is in elements.tsv with the picture it stands on and the record row it rests on; record/ holds the study owner's tables and the lines behind them.
 Read LIMITS.md first; REPRODUCE.md rebuilds the card and CHECKS.md gives the tests.

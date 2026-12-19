@@ -7,7 +7,7 @@ n	element_id	sentence_or_label	rests_on
 6	big.num	$457,874	T.all_federal_usd; record/card_rows.tsv; record/card_totals.tsv
 7	big.lab	all federal gifts on file	T.all_federal_usd; record/card_rows.tsv; record/card_totals.tsv
 8	big.lab.2	since Jan. 1, 2025	T.period_start_year; record/card_rows.tsv; record/card_totals.tsv
-9	key.earlier	the $286,074 of the earlier card: members of Congress and Scott Wiener	T.earlier_card_usd = members.usd + candidates.usd_scott_wiener; record/card_rows.tsv; record/card_totals.tsv
+9	key.earlier	the $286,074 of the earlier card: members of Congress and Scott Wiener	T.earlier_card_usd = members.usd_in_earlier_card + candidates.usd_scott_wiener; record/card_rows.tsv; record/card_totals.tsv
 10	key.zip	matched by name and ZIP code	T.matched_by_name_and_zip_usd; record/card_rows.tsv; record/card_totals.tsv
 11	key.unit	A line is one entry in a filing.	record/lines_*.tsv; record/card_rows.tsv; record/card_totals.tsv
 12	r01.name	Members of Congress	members.name_on_card (record/category_map.tsv); record/card_rows.tsv; record/card_totals.tsv
@@ -20,20 +20,20 @@ n	element_id	sentence_or_label	rests_on
 19	r03.usd	$69,300	party.usd; record/card_rows.tsv; record/card_totals.tsv
 20	r03.count	6 lines, 4 committees	party.lines; party.recipients; record/card_rows.tsv; record/card_totals.tsv
 21	r04.name	Candidates not in Congress	candidates.name_on_card (record/category_map.tsv); record/card_rows.tsv; record/card_totals.tsv
-22	r04.usd	$61,000	candidates.usd; record/card_rows.tsv; record/card_totals.tsv
-23	r04.count	18 lines, 14 candidates; $7,000 of it to Scott Wiener	candidates.lines; candidates.recipients; candidates.usd_scott_wiener; record/card_rows.tsv; record/card_totals.tsv
+22	r04.usd	$64,500	candidates.usd; record/card_rows.tsv; record/card_totals.tsv
+23	r04.count	19 lines, 15 candidates; $7,000 of it to Scott Wiener	candidates.lines; candidates.recipients; candidates.usd_scott_wiener; record/card_rows.tsv; record/card_totals.tsv
 24	r05.name	Joint fundraising committees not tied to one member	joint_other.name_on_card (record/category_map.tsv); record/card_rows.tsv; record/card_totals.tsv
 25	r05.usd	$12,000	joint_other.usd; record/card_rows.tsv; record/card_totals.tsv
 26	r05.count	2 lines, 1 committee	joint_other.lines; joint_other.recipients; record/card_rows.tsv; record/card_totals.tsv
 27	r06.name	Other PACs	other_pacs.name_on_card (record/category_map.tsv); record/card_rows.tsv; record/card_totals.tsv
 28	r06.usd	$10,000	other_pacs.usd; record/card_rows.tsv; record/card_totals.tsv
 29	r06.count	3 lines, 2 committees; $5,000 matched by name and ZIP code	other_pacs.lines; other_pacs.recipients; record/card_rows.tsv; record/card_totals.tsv
-30	r07.name	Super PACs and hybrid PACs	super_hybrid.name_on_card (record/category_map.tsv); record/card_rows.tsv; record/card_totals.tsv
-31	r07.usd	$8,500	super_hybrid.usd; record/card_rows.tsv; record/card_totals.tsv
-32	r07.count	2 lines, 2 committees	super_hybrid.lines; super_hybrid.recipients; record/card_rows.tsv; record/card_totals.tsv
-33	r08.name	AnthroPAC	company_pac.name_on_card (record/category_map.tsv); record/card_rows.tsv; record/card_totals.tsv
-34	r08.usd	$5,000	company_pac.usd; record/card_rows.tsv; record/card_totals.tsv
-35	r08.count	1 line	company_pac.lines; company_pac.recipients; record/card_rows.tsv; record/card_totals.tsv
+30	r07.name	AnthroPAC	company_pac.name_on_card (record/category_map.tsv); record/card_rows.tsv; record/card_totals.tsv
+31	r07.usd	$5,000	company_pac.usd; record/card_rows.tsv; record/card_totals.tsv
+32	r07.count	1 line	company_pac.lines; company_pac.recipients; record/card_rows.tsv; record/card_totals.tsv
+33	r08.name	Super PACs and hybrid PACs	super_hybrid.name_on_card (record/category_map.tsv); record/card_rows.tsv; record/card_totals.tsv
+34	r08.usd	$5,000	super_hybrid.usd; record/card_rows.tsv; record/card_totals.tsv
+35	r08.count	1 line, 1 committee	super_hybrid.lines; super_hybrid.recipients; record/card_rows.tsv; record/card_totals.tsv
 36	foot.dates	Gifts dated Jan. 1, 2025 or later, in filings received to Dec. 9, 2026. Gift dates March 18, 2025 to Nov. 2, 2026.	T.period_start_year; T.dates_words (record/dates.tsv); T.first_date; T.last_date; record/card_rows.tsv; record/card_totals.tsv
 37	foot.notadded	Not added: $11,000 on three lines that may be the same person's.	T.leads_usd; T.leads_lines; record/card_rows.tsv; record/card_totals.tsv
 38	foot.sources	Sources: FEC filings.	record/inputs.tsv; record/card_rows.tsv; record/card_totals.tsv

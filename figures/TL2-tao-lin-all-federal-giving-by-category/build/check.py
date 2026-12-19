@@ -11,7 +11,10 @@
   C7 no machine path or tool name in the entry, this file included: the patterns are held in parts below, so that no file of the
      entry spells them, not even in a pattern list.
 --plant <number|sum|owner|banned|manifest|path|path_in_check> plants a fault in memory; the check it belongs to must then fail.
-Usage: python3 -I -B build/check.py <entry> [--owner <dir> --catmap <file> --lines <dir>] [--texts <dir>] [--plant <name>]
+Usage: python3 -I -B build/check.py <entry> [--owner <dir> --catmap <file> --lines <dir> --ruling <file> --published-before <card_rows.tsv>
+       --lines-as-filed <tl2_wahls_lines_as_filed.tsv>] [--texts <dir>] [--plant <name>]
+(C4 also reads the owner's section19_cents.tsv and section20_kind_at_gift_date.tsv where the record copied rows of them, and the rows as
+published before)
 Exit 0 when every check passes, 1 when one fails."""
 import argparse
 import hashlib
@@ -66,6 +69,8 @@ def main():
     ap.add_argument('--texts')
     ap.add_argument('--ruling')
     ap.add_argument('--late', action='append', default=[])
+    ap.add_argument('--published-before', default='', help='card_rows.tsv of this entry as published before')
+    ap.add_argument('--lines-as-filed', action='append', default=[], help='the owner\'s table of lines as filed that the record copied')
     ap.add_argument('--plant', default='')
     a = ap.parse_args()
     E, P = Path(a.entry), a.plant
@@ -158,6 +163,17 @@ def main():
                 got[1] = got[1][:-1] + ('1' if got[1][-1] != '1' else '2')
             if got != want:
                 F.append(f'C4 record/{name} differs from the rows of {path.name} read now')
+        if (E / 'record' / 'owner_rows_cents_of_filed_amounts.tsv').exists():
+            src2 = {'owner_rows_cents_of_filed_amounts.tsv': own / 'section19_cents.tsv', 'owner_rows_kind_at_gift_date.tsv': own / 'section20_kind_at_gift_date.tsv'}
+            for name, path in src2.items():
+                if not (E / 'record' / name).exists():
+                    continue
+                at = path.read_text(encoding='utf-8').split('\n')
+                got = (E / 'record' / name).read_text(encoding='utf-8').rstrip('\n').split('\n')
+                if got[0] != at[0] or any(g not in at[1:] for g in got[1:]):
+                    F.append(f'C4 record/{name} differs from the rows of {path.name} read now')
+        if a.published_before and (E / 'record' / 'card_rows_as_published_before.tsv').read_bytes() != Path(a.published_before).read_bytes():
+            F.append('C4 record/card_rows_as_published_before.tsv differs from the rows as published')
         mc = E / 'record' / 'lines_member_committees_not_counted.csv'
         if mc.exists():
             import csv
@@ -175,12 +191,21 @@ def main():
         where = {'wide_final_by_donor.tsv': own, 'late_lines_kept.tsv': own, 'wide_all_lines_outside.tsv': own, 'person_alias.tsv': own, 'conduit_pac_lines.tsv': own,
                  'outside_alias.tsv': own, 'late_destinations_read.tsv': own, 'member_lines_not_counted.csv': lns / 'db_csv',
                  'donors_full.tsv': lns, 'donor_gifts.tsv': lns,
-                 'donor_other_federal.tsv': lns, 'CATEGORY_MAP.tsv': Path(a.catmap).parent, 'refunds_taken_out.tsv': own}
+                 'donor_other_federal.tsv': lns, 'CATEGORY_MAP.tsv': Path(a.catmap).parent, 'refunds_taken_out.tsv': own,
+                 'section19_cents.tsv': own, 'section20_kind_at_gift_date.tsv': own}
         if a.ruling:
             where['RULING.md'] = Path(a.ruling).parent
+        for p in a.lines_as_filed:
+            where[Path(p).name] = Path(p).parent
+            if (E / 'record' / Path(p).name).read_bytes() != Path(p).read_bytes():
+                F.append(f'C4 record/{Path(p).name} differs from the owner\'s file')
         for p in a.late:
             where[Path(p).name] = Path(p).parent
         for r in tsv(E / 'record' / 'inputs.tsv'):
+            if r['table_read'] == 'card_rows.tsv (as published before)':
+                if not a.published_before or hashlib.sha256(Path(a.published_before).read_bytes()).hexdigest() != r['sha256']:
+                    F.append('C4 the rows as published before: not given to the check (--published-before), or changed')
+                continue
             if r['table_read'] not in where:
                 F.append(f'C4 {r["table_read"]}: not given to the check (--ruling, --late)')
             elif hashlib.sha256((where[r['table_read']] / r['table_read']).read_bytes()).hexdigest() != r['sha256']:

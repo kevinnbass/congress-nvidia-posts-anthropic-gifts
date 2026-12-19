@@ -39,7 +39,7 @@ claim: 5 items, 0 faults
    planted (one share changed in claim.txt): refused
 walkthrough: 12 items, 0 faults
    planted (one share changed in walkthrough.txt): refused
-manifest: 56 items, 0 faults
+manifest: 57 items, 0 faults
 planted faults: 18 of 18 refused
 check: PASS
 ```

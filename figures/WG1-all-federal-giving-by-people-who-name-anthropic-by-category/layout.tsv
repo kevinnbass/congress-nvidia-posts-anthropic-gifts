@@ -21,15 +21,15 @@ bar	r.members.bar	135	1390	1840	44	0	0	#c96442		0		1
 text	r.members.meta	2255	1372	610	84	70	400	#4a4843	42.3% · 96 people	0	inter:body:0	1
 rule	rule.super_hybrid	135	1464	2730	3	0	0	#e1dcd0		0		1
 text	r.super_hybrid.name	135	1480	1110	92	80	600	#141413	Super PACs and hybrid PACs	0	inter:row_name:0	1
-text	r.super_hybrid.usd	2283	1480	582	92	80	700	#141413	$5,500,477.30	0	inter:row_usd:0	1
-bar	r.super_hybrid.bar	135	1592	1362	44	0	0	#141413		0		1
-text	r.super_hybrid.meta	2270	1574	595	84	70	400	#4a4843	31.3% · 30 people	0	inter:body:0	1
+text	r.super_hybrid.usd	2283	1480	582	92	80	700	#141413	$5,486,352.30	0	inter:row_usd:0	1
+bar	r.super_hybrid.bar	135	1592	1358	44	0	0	#141413		0		1
+text	r.super_hybrid.meta	2270	1574	595	84	70	400	#4a4843	31.2% · 29 people	0	inter:body:0	1
 text	r.super_hybrid.note	135	1660	1402	84	70	400	#4a4843	Committees that may take gifts of any size	0	inter:body:0	1
 rule	rule.candidates	135	1756	2730	3	0	0	#e1dcd0		0		1
 text	r.candidates.name	135	1772	1067	92	80	600	#141413	Candidates not in Congress	0	inter:row_name:0	1
-text	r.candidates.usd	2283	1772	582	92	80	700	#141413	$2,368,783.52	0	inter:row_usd:0	1
-bar	r.candidates.bar	135	1884	587	44	0	0	#141413		0		1
-text	r.candidates.meta	2250	1866	615	84	70	400	#4a4843	13.5% · 178 people	0	inter:body:0	1
+text	r.candidates.usd	2283	1772	582	92	80	700	#141413	$2,382,908.52	0	inter:row_usd:0	1
+bar	r.candidates.bar	135	1884	590	44	0	0	#141413		0		1
+text	r.candidates.meta	2248	1866	617	84	70	400	#4a4843	13.6% · 178 people	0	inter:body:0	1
 rule	rule.party	135	1958	2730	3	0	0	#e1dcd0		0		1
 text	r.party.name	135	1974	681	92	80	600	#141413	Party committees	0	inter:row_name:0	1
 text	r.party.usd	2356	1974	509	92	80	700	#141413	$935,119.11	0	inter:row_usd:0	1
@@ -67,9 +67,9 @@ text	c2.kicker.n	2700	88	165	84	70	600	#77736a	2 / 2	0	inter:kicker:4	2
 rule	c2.rule.kicker	135	202	2730	4	0	0	#e1dcd0		0		2
 text	c2.title	135	268	2699	99	92	650	#141413	Super PACs and hybrid PACs: the five largest single gifts from	0	newsreader:title:0	2
 text	c2.title	135	367	1788	99	92	650	#141413	people who name Anthropic as employer	1	newsreader:title:0	2
-text	c2.big.num	199	529	1462	200	200	650	#141413	$5,500,477.30	0	newsreader:big:0	2
-text	c2.big.label	1741	547	1099	84	70	600	#141413	31.3% of all federal giving on file	0	inter:body_bold:0	2
-text	c2.big.label	1741	631	967	84	70	600	#141413	($17,563,030.75) · 30 people	1	inter:body_bold:0	2
+text	c2.big.num	199	529	1462	200	200	650	#141413	$5,486,352.30	0	newsreader:big:0	2
+text	c2.big.label	1741	547	1100	84	70	600	#141413	31.2% of all federal giving on file	0	inter:body_bold:0	2
+text	c2.big.label	1741	631	965	84	70	600	#141413	($17,563,030.75) · 29 people	1	inter:body_bold:0	2
 accent	c2.big.accent	135	533	12	204	0	0	#c96442		0		2
 rule	c2.rule.top	135	793	2730	4	0	0	#e1dcd0		0		2
 text	t5.1.name	135	845	538	84	70	600	#141413	AMODEI, DARIO	0	inter:body_bold:0	2
@@ -101,7 +101,7 @@ text	t5.5.date	895	1669	453	84	70	400	#4a4843	June 11, 2026	0	inter:body:0	2
 text	t5.5.cmte	1475	1669	467	84	70	400	#4a4843	PUBLIC FIRST	0	inter:body:0	2
 text	t5.5.usd	2420	1669	445	84	70	700	#141413	$500,000.00	0	inter:gift_usd:0	2
 bar	t5.5.bar	135	1771	920	44	0	0	#141413		0		2
-text	t5.sum	135	1871	1852	84	70	600	#9a3e20	These five: $3,749,900.00 of the row's $5,500,477.30.	0	inter:body_bold:0	2
+text	t5.sum	135	1871	1863	84	70	600	#9a3e20	These five: $3,749,900.00 of the row's $5,486,352.30.	0	inter:body_bold:0	2
 rule	c2.rule.conduit	135	2025	2730	4	0	0	#e1dcd0		0		2
 text	c2.conduit.head	135	2073	2107	92	80	600	#141413	Other conduit lines, $38,223.84 (the last row of card 1)	0	inter:row_name:0	2
 text	r.conduit.note	135	2173	2613	84	70	400	#4a4843	Five gifts sent through a conduit for members' committees, not in the Members	0	inter:body:0	2

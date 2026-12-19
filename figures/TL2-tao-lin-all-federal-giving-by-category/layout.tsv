@@ -1,43 +1,42 @@
-element_id	line	size_px	size_at_390	x0	y0	x1	y1	text
-kicker	0	80	10.40	110	111	1875	186	TAO LIN: ALL FEDERAL GIFTS, BY CATEGORY
-title	0	116	15.08	110	231	2871	346	Tao Lin's federal political gifts since Jan. 1, 2025
-title	1	116	15.08	110	352	2448	471	come to $457,874. $292,074 of it went to
-title	2	116	15.08	110	482	2791	597	committees linked to 41 members of Congress.
-scope	0	76	9.88	110	625	2821	705	Personal contributions: $439,874 in filings listing Anthropic as employer;
-scope	1	76	9.88	110	715	2629	794	$18,000 on the same person's lines matched by name and ZIP code.
-big.num	0	300	39.00	110	908	1505	1216	$457,874
-big.lab	0	80	10.40	1575	960	2413	1040	all federal gifts on file
-big.lab.2	0	80	10.40	1575	1053	2273	1131	since Jan. 1, 2025
-key.earlier	0	72	9.36	220	1310	2773	1386	the $286,074 of the earlier card: members of Congress and Scott Wiener
-key.zip	0	72	9.36	220	1411	1318	1478	matched by name and ZIP code
-r01.name	0	82	10.66	110	1565	998	1646	Members of Congress
-r01.usd	0	96	12.48	2437	1551	2890	1651	$279,074
-r01.count	0	72	9.36	110	1676	847	1743	66 lines, 39 members
-r02.name	0	82	10.66	110	1915	1984	1997	Members of Congress, lines that name another
-r02.name	1	82	10.66	110	2011	810	2088	employer or none
-r02.usd	0	96	12.48	2493	1902	2890	2002	$13,000
-r02.count	0	72	9.36	110	2104	2574	2173	4 lines, 3 committees, 2 more members; matched by name and ZIP code
-r03.name	0	82	10.66	110	2343	818	2424	Party committees
-r03.usd	0	96	12.48	2475	2330	2890	2430	$69,300
-r03.count	0	72	9.36	110	2455	836	2522	6 lines, 4 committees
-r04.name	0	82	10.66	110	2694	1215	2776	Candidates not in Congress
-r04.usd	0	96	12.48	2491	2681	2890	2781	$61,000
-r04.count	0	72	9.36	110	2800	1845	2873	18 lines, 14 candidates; $7,000 of it to Scott Wiener
-r05.name	0	82	10.66	110	3044	2226	3126	Joint fundraising committees not tied to one member
-r05.usd	0	96	12.48	2493	3031	2890	3131	$12,000
-r05.count	0	72	9.36	110	3156	780	3223	2 lines, 1 committee
-r06.name	0	82	10.66	110	3398	567	3460	Other PACs
-r06.usd	0	96	12.48	2491	3382	2890	3482	$10,000
-r06.count	0	72	9.36	110	3501	2215	3576	3 lines, 2 committees; $5,000 matched by name and ZIP code
-r07.name	0	82	10.66	110	3746	1257	3827	Super PACs and hybrid PACs
-r07.usd	0	96	12.48	2538	3733	2890	3833	$8,500
-r07.count	0	72	9.36	110	3857	833	3924	2 lines, 2 committees
-r08.name	0	82	10.66	110	4099	550	4161	AnthroPAC
-r08.usd	0	96	12.48	2538	4083	2890	4183	$5,000
-r08.count	0	72	9.36	110	4208	279	4263	1 line
-foot.dates	0	72	9.36	110	4490	2716	4561	Gifts dated Jan. 1, 2025 or later, in filings received to Dec. 9, 2026. Gift dates
-foot.dates	1	72	9.36	110	4577	1197	4643	March 18, 2025 to Nov. 2, 2026.
-foot.notadded	0	72	9.36	110	4665	2336	4740	Not added: $11,000 on three lines that may be the same person's.
-key.unit	0	72	9.36	110	4765	1068	4836	A line is one entry in a filing.
-foot.sources	0	72	9.36	1108	4765	1811	4836	Sources: FEC filings.
-foot.made	0	72	9.36	110	4851	2064	4920	Made by scripts and AI models; not checked by a person.
+element_id	line	size_px	size_at_390	x0	y0	x1	y1	font	color	text
+kicker	0	70	9.10	135	100	1817	165	inter 600	#77736a	TAO LIN: ALL FEDERAL GIFTS, BY CATEGORY
+title	0	96	12.48	135	241	2733	336	newsreader 650	#141413	Tao Lin's federal political gifts since Jan. 1, 2025 come to
+title	1	96	12.48	135	340	2671	435	newsreader 650	#141413	$457,874. $292,074 of it went to committees linked to
+title	2	96	12.48	135	453	1293	547	newsreader 650	#141413	41 members of Congress.
+scope	0	72	9.36	135	596	2599	672	inter 400	#4a4843	Personal contributions: $439,874 in filings listing Anthropic as employer;
+scope	1	72	9.36	135	682	2459	758	inter 400	#4a4843	$18,000 on the same person's lines matched by name and ZIP code.
+big.num	0	200	26.00	199	828	1166	1027	newsreader 650	#141413	$457,874
+big.lab	0	80	10.40	1256	882	2085	961	inter 600	#141413	all federal gifts on file
+big.lab.2	0	80	10.40	1256	975	1949	1051	inter 600	#141413	since Jan. 1, 2025
+key.earlier	0	72	9.36	217	1143	2699	1219	inter 400	#4a4843	the $286,074 of the earlier card: members of Congress and Scott Wiener
+key.zip	0	72	9.36	217	1237	1294	1305	inter 400	#4a4843	matched by name and ZIP code
+r01.name	0	74	9.62	135	1355	929	1429	inter 600	#141413	Members of Congress
+r01.usd	0	78	10.14	2490	1348	2865	1427	inter 700	#141413	$279,074
+r01.count	0	70	9.10	135	1443	851	1508	inter 400	#4a4843	66 lines, 39 members
+r02.name	0	74	9.62	135	1591	2454	1665	inter 600	#141413	Members of Congress, lines that name another employer or none
+r02.usd	0	78	10.14	2541	1584	2865	1663	inter 700	#141413	$13,000
+r02.count	0	70	9.10	135	1678	2530	1745	inter 400	#4a4843	4 lines, 3 committees, 2 more members; matched by name and ZIP code
+r03.name	0	74	9.62	135	1827	765	1898	inter 600	#141413	Party committees
+r03.usd	0	78	10.14	2541	1819	2865	1898	inter 700	#141413	$69,300
+r03.count	0	70	9.10	135	1913	841	1978	inter 400	#4a4843	6 lines, 4 committees
+r04.name	0	74	9.62	135	2062	1122	2135	inter 600	#141413	Candidates not in Congress
+r04.usd	0	78	10.14	2541	2054	2865	2133	inter 700	#141413	$64,500
+r04.count	0	70	9.10	135	2142	1818	2213	inter 400	#4a4843	19 lines, 15 candidates; $7,000 of it to Scott Wiener
+r05.name	0	74	9.62	135	2296	2025	2370	inter 600	#141413	Joint fundraising committees not tied to one member
+r05.usd	0	78	10.14	2541	2289	2865	2368	inter 700	#141413	$12,000
+r05.count	0	70	9.10	135	2383	787	2448	inter 400	#4a4843	2 lines, 1 committee
+r06.name	0	74	9.62	135	2533	543	2589	inter 600	#141413	Other PACs
+r06.usd	0	78	10.14	2541	2524	2865	2603	inter 700	#141413	$10,000
+r06.count	0	70	9.10	135	2613	2181	2686	inter 400	#4a4843	3 lines, 2 committees; $5,000 matched by name and ZIP code
+r07.name	0	74	9.62	135	2768	526	2824	inter 600	#141413	AnthroPAC
+r07.usd	0	78	10.14	2591	2759	2865	2838	inter 700	#141413	$5,000
+r07.count	0	70	9.10	135	2854	299	2908	inter 400	#4a4843	1 line
+r08.name	0	74	9.62	135	3003	1162	3074	inter 600	#141413	Super PACs and hybrid PACs
+r08.usd	0	78	10.14	2591	2995	2865	3074	inter 700	#141413	$5,000
+r08.count	0	70	9.10	135	3089	736	3154	inter 400	#4a4843	1 line, 1 committee
+foot.dates	0	70	9.10	135	3269	2711	3339	inter 600	#141413	Gifts dated Jan. 1, 2025 or later, in filings received to Dec. 9, 2026. Gift dates
+foot.dates	1	70	9.10	135	3355	1209	3420	inter 600	#141413	March 18, 2025 to Nov. 2, 2026.
+foot.notadded	0	70	9.10	135	3436	2342	3509	inter 600	#141413	Not added: $11,000 on three lines that may be the same person's.
+key.unit	0	72	9.36	135	3530	1093	3600	inter 400	#77736a	A line is one entry in a filing.
+foot.sources	0	72	9.36	1127	3530	1830	3600	inter 400	#77736a	Sources: FEC filings.
+foot.made	0	72	9.36	135	3617	2089	3686	inter 400	#77736a	Made by scripts and AI models; not checked by a person.

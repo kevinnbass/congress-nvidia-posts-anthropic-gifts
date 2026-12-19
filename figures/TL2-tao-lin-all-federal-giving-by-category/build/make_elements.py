@@ -62,7 +62,7 @@ def elements(E):
     # the label under the big number, two lines (the owner's words, round 4)
     text('big.lab', 'all federal gifts on file', 'T.all_federal_usd')
     text('big.lab.2', f'since Jan. 1, {Y}', 'T.period_start_year')
-    text('key.earlier', f"the {usd(T['earlier_card_usd'])} of the earlier card: members of Congress and Scott Wiener", 'T.earlier_card_usd = members.usd + candidates.usd_scott_wiener')
+    text('key.earlier', f"the {usd(T['earlier_card_usd'])} of the earlier card: members of Congress and Scott Wiener", 'T.earlier_card_usd = members.usd_in_earlier_card + candidates.usd_scott_wiener')
     text('key.zip', 'matched by name and ZIP code', 'T.matched_by_name_and_zip_usd')
     text('key.unit', 'A line is one entry in a filing.', 'record/lines_*.tsv')
     for r in R:

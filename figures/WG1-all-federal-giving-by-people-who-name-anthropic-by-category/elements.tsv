@@ -12,9 +12,9 @@ r.members.usd	text	$7,431,430.40	record/categories.tsv members usd	1
 r.members.meta	text	42.3% · 96 people	record/categories.tsv members share_pct, givers	1	
 r.members.bar	bar	7431430.40	record/categories.tsv members usd; scale 0 to members	1	
 r.super_hybrid.name	text	Super PACs and hybrid PACs	record/categories.tsv super_hybrid label; record/CATEGORY_MAP.tsv	1	
-r.super_hybrid.usd	text	$5,500,477.30	record/categories.tsv super_hybrid usd	1	
-r.super_hybrid.meta	text	31.3% · 30 people	record/categories.tsv super_hybrid share_pct, givers	1	
-r.super_hybrid.bar	bar	5500477.30	record/categories.tsv super_hybrid usd; scale 0 to members	1	
+r.super_hybrid.usd	text	$5,486,352.30	record/categories.tsv super_hybrid usd	1	
+r.super_hybrid.meta	text	31.2% · 29 people	record/categories.tsv super_hybrid share_pct, givers	1	
+r.super_hybrid.bar	bar	5486352.30	record/categories.tsv super_hybrid usd; scale 0 to members	1	
 r.super_hybrid.note	text	Committees that may take gifts of any size	record/CATEGORY_MAP.tsv super_hybrid what_it_holds	1	
 t5.head	text	THE FIVE LARGEST SINGLE GIFTS IN THIS ROW	record/super_pac_top5.tsv; record/super_pac_row_lines.tsv		
 t5.1.name	text	AMODEI, DARIO	record/super_pac_top5.tsv rank 1	2	
@@ -37,11 +37,11 @@ t5.5.name	text	KRAVEC, SHAUNA	record/super_pac_top5.tsv rank 5	2
 t5.5.date	text	June 11, 2026	record/super_pac_top5.tsv rank 5	2	
 t5.5.cmte	text	PUBLIC FIRST	record/super_pac_top5.tsv rank 5 (C00930503)	2	
 t5.5.usd	text	$500,000.00	record/super_pac_top5.tsv rank 5	2	
-t5.sum	text	These five: $3,749,900.00 of the row's $5,500,477.30.	record/super_pac_top5.tsv usd summed; categories super_hybrid usd	2	
+t5.sum	text	These five: $3,749,900.00 of the row's $5,486,352.30.	record/super_pac_top5.tsv usd summed; categories super_hybrid usd	2	
 r.candidates.name	text	Candidates not in Congress	record/categories.tsv candidates label; record/CATEGORY_MAP.tsv	1	
-r.candidates.usd	text	$2,368,783.52	record/categories.tsv candidates usd	1	
-r.candidates.meta	text	13.5% · 178 people	record/categories.tsv candidates share_pct, givers	1	
-r.candidates.bar	bar	2368783.52	record/categories.tsv candidates usd; scale 0 to members	1	
+r.candidates.usd	text	$2,382,908.52	record/categories.tsv candidates usd	1	
+r.candidates.meta	text	13.6% · 178 people	record/categories.tsv candidates share_pct, givers	1	
+r.candidates.bar	bar	2382908.52	record/categories.tsv candidates usd; scale 0 to members	1	
 r.party.name	text	Party committees	record/categories.tsv party label; record/CATEGORY_MAP.tsv	1	
 r.party.usd	text	$935,119.11	record/categories.tsv party usd	1	
 r.party.meta	text	5.3% · 25 people	record/categories.tsv party share_pct, givers	1	
@@ -70,8 +70,8 @@ kicker.n	text	1 / 2	the place of this picture in the set of two	1	addition
 c2.kicker	text	ALL FEDERAL GIFTS ON FILE SINCE JAN. 1, 2025, BY CATEGORY	record/categories.tsv; record/dates.tsv	2	copy of kicker
 c2.kicker.n	text	2 / 2	the place of this picture in the set of two	2	addition
 c2.title	text	Super PACs and hybrid PACs: the five largest single gifts from people who name Anthropic as employer	round 7's r.super_hybrid.name and t5.head (record/categories.tsv super_hybrid label; record/super_pac_top5.tsv)	2	addition
-c2.big.num	text	$5,500,477.30	record/categories.tsv super_hybrid usd	2	copy of r.super_hybrid.usd
-c2.big.label	text	31.3% of all federal giving on file ($17,563,030.75) · 30 people	record/categories.tsv super_hybrid share_pct, givers; total usd (the whole: the big number of card 1)	2	addition9: r.super_hybrid.meta with its whole
+c2.big.num	text	$5,486,352.30	record/categories.tsv super_hybrid usd	2	copy of r.super_hybrid.usd
+c2.big.label	text	31.2% of all federal giving on file ($17,563,030.75) · 29 people	record/categories.tsv super_hybrid share_pct, givers; total usd (the whole: the big number of card 1)	2	addition9: r.super_hybrid.meta with its whole
 t5.1.bar	bar	1000000.00	record/super_pac_top5.tsv rank 1 usd; scale 0 to rank 1	2	addition: the bar of t5.1.usd
 t5.2.bar	bar	999900.00	record/super_pac_top5.tsv rank 2 usd; scale 0 to rank 1	2	addition: the bar of t5.2.usd
 t5.3.bar	bar	750000.00	record/super_pac_top5.tsv rank 3 usd; scale 0 to rank 1	2	addition: the bar of t5.3.usd

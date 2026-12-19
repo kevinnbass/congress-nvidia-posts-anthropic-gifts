@@ -1,6 +1,6 @@
 field	value
-all_federal_usd	457874.12
-names_anthropic_usd	439874.12
+all_federal_usd	457874.23
+names_anthropic_usd	439874.23
 matched_by_name_and_zip_usd	18000.00
 earlier_card_usd	286074.12
 red_parts_usd	286074.12
@@ -13,11 +13,12 @@ late_usd	10000.00
 late_lines	1
 state_usd	153525.00
 lines	102
+cents_of_filed_amounts_usd	0.11
 first_date	2025-03-18
 last_date	2026-11-02
 period_start_year	2025
 dates_words	in filings received to Dec. 9, 2026
-members_and_other_lines_usd	292074.12
+members_and_other_lines_usd	292074.23
 members_and_other_lines_members	41
 members_on_lines_listing_anthropic	39
 members_added_by_other_lines	2
