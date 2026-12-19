@@ -242,6 +242,7 @@ Each folder under `figures/` holds one figure as built, the table of every strin
 | Two cards. Card 1: About 340 people who name Anthropic as employer gave $17.6 million in federal political gifts since Jan. 1, 2025. Less than half went to committees linked to members of Congress. Card 2: Super PACs and hybrid PACs: the five largest single gifts from people who name Anthropic as employer. | [figures/WG1-all-federal-giving-by-people-who-name-anthropic-by-category/](figures/WG1-all-federal-giving-by-people-who-name-anthropic-by-category/) |
 | Tao Lin's federal political gifts since Jan. 1, 2025 come to $457,874. $292,074 of it went to committees linked to 41 members of Congress. | [figures/TL2-tao-lin-all-federal-giving-by-category/](figures/TL2-tao-lin-all-federal-giving-by-category/) |
 | Who let China buy the chips? Lutnick answered under oath. Only 2 of 24 senators named the H20. | [figures/LH1-lutnick-hearing-the-h20-exchange/](figures/LH1-lutnick-hearing-the-h20-exchange/) |
+| Warren said Lutnick "refused to enforce our export control laws." The Bureau's annual report: penalties rose 18-fold. | [figures/LH2-lutnick-hearing-the-enforcement-record/](figures/LH2-lutnick-hearing-the-enforcement-record/) |
 
 ## Notes on posts
 

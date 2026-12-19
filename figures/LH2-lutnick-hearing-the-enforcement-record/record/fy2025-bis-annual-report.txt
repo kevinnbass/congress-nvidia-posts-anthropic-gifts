@@ -1,0 +1,1766 @@
+Annual Report
+to Congress
+FISCAL YEAR 2025
+
+
+
+
+U.S. Department of Commerce
+Bureau of Industry and Security
+                                       FY 2025 Annual Report
+
+
+
+
+[Page Intentionally Blank]
+
+
+
+
+                       Bureau of Industry and Security | ii
+YEAR IN REVIEW
+Under President Trump and Secretary Lutnick’s Leadership, the Bureau of Industry and
+Security (BIS) is laser-focused on its mission to safeguard sensitive U.S. goods, software, and
+technology. BIS is fulfilling this mission today more effectively than ever.
+
+BIS achievements in 2025 include:
+   • A major ramp-up in enforcement.
+         o In calendar year 2025, BIS imposed penalties of approximately $324 million (civil
+            and criminal). This is an 18-fold increase in the penalties collected in 2024, which
+            were approximately $16 million.
+         o BIS closed out landmark enforcement actions, such as a $95 million penalty on
+            Cadence Design Systems for exporting Electronic Design Automation (EDA)
+            software and hardware to Entity List parties.
+   • Expansion of export controls to cover technology of national security significance.
+         o BIS restricted the export of the Nvidia H20 and equivalent chips, which the Biden
+            Administration had allowed to be exported unlicensed and uncontrolled.
+         o BIS added 142 entities to the Entity List, including companies that enable the
+            development of high-performance computing capabilities and quantum
+            technology, hypersonic weapons programs, and Iran’s procurement of drones.
+         o BIS closed a Biden-era loophole, which had allowed semiconductor
+            manufacturing equipment and consumables to flow to Korean- and Taiwanese-
+            owned fabs in China unlicensed. Now export licenses are required, and the
+            capacity and technology level of the fabs are controlled.
+   • Ending the Biden Administration’s practice of rubber-stamping export license
+      applications.
+         o The Biden Administration granted over 2100 licenses for companies on the Entity
+            List. The majority of these were for SMIC and Huawei.
+         o By contrast, in Q2 through Q4 2025, BIS granted only 16 new licenses to
+            companies on the Entity List, and only for unique situations such as winding
+            down operations in sanctioned countries.
+                                                                           FY 2025 Annual Report
+
+
+
+
+   • Concluding high-quality technology partnership agreements with the United Arab
+     Emirates and Saudi Arabia – ensuring that these key military allies can invest in
+     advanced U.S. semiconductors under strong security conditions.
+   • Eliminating wrongheaded regulations from the previous administration.
+        o BIS repealed a rule on U.S. firearms exports, which had prohibited U.S. firearms
+           exports to 36 countries – ceding overseas markets to foreign firearms
+           manufacturers with no benefit to U.S. national security.
+        o BIS announced the non-enforcement of and rescission plan regarding the AI
+           Diffusion Rule, a sprawling, Biden-era regulatory disaster that would have
+           suffocated the global AI industry and alienated American partners and allies.
+The successes are continuing in 2026, including through a major ramp-up in Export
+Enforcement personnel, and several additional landmark enforcement actions, such as a $252
+million penalty on Applied Materials (the second-largest stand-alone penalty ever imposed by
+BIS), for exporting semiconductor manufacturing equipment to an Entity List party; and the
+criminal case involving the indictment of three Super Micro executives – the largest
+semiconductor smuggling case ever, involving billions of dollars’ worth of U.S. servers routed
+through intermediaries in Southeast Asia.
+
+BIS has also fulfilled its mandate beyond export controls to an extent that is unprecedented.
+For example, BIS has launched more investigations under Section 232 of the Trade Expansion
+Act of 1962 (Section 232) than any prior administration, imposing tariffs on strategic sectors
+such as steel, aluminum, copper, timber and lumber, autos, trucks, pharmaceuticals, and
+semiconductors. This has led to hundreds of billions of dollars in new investment in these
+strategic sectors. In addition, under the mandate of Commerce’s Information and
+Communications Technology Services (ICTS) Rule, BIS is implementing the Connected Vehicles
+Rule to keep foreign adversary technology off of American roadways, starting with model
+year 2027.
+
+
+                                                           Bureau of Industry and Security | 2
+                                                                             FY 2025 Annual Report
+
+
+
+
+Below, each statutory factor for BIS’s annual report (see section 4824(a) of ECRA) is stated
+and addressed.
+
+
+ The effect of controls imposed under this part on exports, reexports, and in-
+country transfers of items in addressing threats to the national security or
+foreign policy of the United States. Including a description of licensing
+processing times.
+
+
+In FY25, U.S. export controls had a positive impact on the national security and foreign policy
+of the United States by ensuring that sensitive dual-use items, emerging technologies, and
+other controlled commodities were not diverted to parties of concern while also supporting
+legitimate commercial activity that reinforces U.S. technological leadership.
+
+BIS also processed export licenses expeditiously. In calendar year 2025, BIS processed
+approximately 30,500 license applications. The average processing time for these licenses
+was 62 days – significantly less than the 90-day statutory benchmark, and approximately the
+same as in calendar year 2024 (60 days). This is despite the 43-day government shutdown in
+Q4 2025, which slowed the review of licenses at Commerce and partner agencies.
+
+
+The impact of such controls on the scientific and technological leadership of
+the United States.
+
+
+U.S. export controls had a positive impact on the scientific and technological leadership of the
+United States in FY25. BIS struck an effective balance between safeguarding sensitive U.S.
+goods, software, and technology and enabling their responsible, compliant use by allies and
+partners worldwide, which helps fuel the American innovation economy. For example, BIS
+
+                                                            Bureau of Industry and Security | 3
+                                                                           FY 2025 Annual Report
+
+
+
+
+played an important role in negotiating AI partnership deals with Saudi Arabia and the United
+Arab Emirates. These deals include commitments to ensure that exports of advanced
+semiconductors to these countries are consistent with U.S. national security while also
+advancing America’s scientific and technological leadership.
+
+The consistency with such controls of exports export controls imposed by other
+countries.
+
+BIS worked throughout FY25 to secure foreign alignment with U.S. export controls. For
+example, BIS coordinated with the Office of the U.S. Trade Representative to secure
+commitments on alignment of export controls in Agreements on Reciprocal Trade with
+multiple countries. These agreements require foreign parties to align with U.S. controls and
+coordinate on export enforcement.
+
+However, in certain areas, there remains a lack of alignment between U.S. controls and those
+of partners and allies. This is a particular concern with respect to semiconductor
+manufacturing equipment and components. Commerce and partner agencies are actively
+engaging with these countries to resolve disparities.
+
+Efforts to provide exporters with compliance assistance, including specific
+actions to assist small and medium-sized businesses.
+
+
+In FY25, BIS’s Office of Exporter Services responded to 35,516 phone and email inquiries, an
+increase of 4,755 from FY24. In addition, individual licensing officers worked directly with
+
+
+
+
+                                                           Bureau of Industry and Security | 4
+                                                                                                             FY 2025 Annual Report
+
+
+
+
+companies to assist in the licensing process and help ensure effective compliance with the
+Export Administration Regulations.
+
+
+A summary of ECRA-related regulatory changes from the prior fiscal year.
+
+
+A list of ECRA-related regulatory changes from January 20, 2025 to September 30, 2025 is
+below. 1
+
+    Publication         Title                                                                                Federal Register
+    Date                                                                                                     Citation
+    02/14/2025          Implementation of Additional Due Diligence Measures                                  90 FR 9604
+                        for Advanced Computing Integrated Circuits;
+                        Amendments and Clarifications; and Extension of
+                        Comment Period; Correction
+    03/28/2025          Additions to the Entity List                                                         90 FR 14046
+    03/28/2025          Additions and Modifications to the Entity List                                       90 FR 14032
+    04/25/2025          Revisions to the Unverified List                                                     90 FR 17339
+    05/13/2025          Department of Commerce Announces Rescission of                                       (press release)
+                        Biden-Era Artificial Intelligence Diffusion Rule,
+                        Strengthens Chip-Related Export Controls
+
+
+
+
+1
+ In addition, BIS published the following rules from October 1, 2024 to January 20, 2025: Implementation of Additional Due
+Diligence Measures for Advanced Computing Integrated Circuits; Amendments and Clarifications; and Extension of Comment
+Period (90 FR 5298); Additions to the Entity List (90 FR 4621); Addition of Entities to and Revision of Entry on the Entity List (90 FR
+4617), Controls on Certain Laboratory Equipment and Related Technology To Address Dual Use Concerns About Biotechnology (90
+FR 4612); Framework for Artificial Intelligence Diffusion (90 FR 4544); and Revisions to the Entity List (90 FR 559).
+
+
+                                                                                     Bureau of Industry and Security | 5
+                                                                              FY 2025 Annual Report
+
+
+
+
+ 05/13/2025      Industry Guidance to Prevent Diversion of Advanced           (guidance)
+                 Computing Integrated Circuits
+ 05/13/2025      BIS Policy Statement on Controls that May Apply to           (guidance)
+                 Advanced Computing Integrated Circuits and Other
+                 Commodities Used to Train AI Models
+ 05/13/2025      Guidance on Application of General Prohibition 10            (guidance)
+                 (GP10) to People’s Republic of China (PRC) Advanced-
+                 Computing Integrated Circuits (ICs)
+ 09/02/2025      Revocation of Validated End-User Authorizations in the       90 FR 42321
+                 People's Republic of China
+ 09/02/2025      Relaxing Export Controls for Syria                           90 FR 42315
+ 09/16/2025      Additions and Revisions to the Entity List                   90 FR 44496
+ 09/30/2025      Expansion of End-User Controls To Cover Affiliates of        90 FR 47201
+                 Certain Listed Entities
+ 09/30/2025      Revision of Firearms License Requirements                    90 FR 47170
+
+
+
+A summary of export enforcement actions, including of actions taken to
+implement end-use monitoring of dual-use, military, and other items subjects to
+the Export Administration Regulations.
+
+BIS’s enforcement of export controls was far stronger in 2025 than 2024, reflecting the Trump
+Administration’s focus on strong enforcement and restoring the power of deterrence.
+
+Three key statistics illustrate this change:
+
+   1. Administrative Penalties Imposed:
+
+
+
+                                                              Bureau of Industry and Security | 6
+                                                                          FY 2025 Annual Report
+
+
+
+
+            Calendar Year 2025 – $108 million
+
+            Calendar Year 2024 – $10 million
+
+   2. Criminal Fines, Forfeitures, and Restitution:
+
+            Calendar year 2025 – $216 million
+
+            Calendar year 2024 – $6 million
+
+   3. Indictments and Arrests:
+
+            Calendar year 2025 – 162 indictments
+
+            Calendar year 2024 – 112 indictments
+
+In addition, under the Trump Administration, BIS has concluded several landmark cases,
+including:
+
+   1. Applied Materials – Per a settlement agreement announced in February 2026, BIS
+      imposed a $252 million administrative penalty against Applied Materials for exporting
+      semiconductor manufacturing equipment to an Entity List party. This was a statutory
+      maximum penalty and the second largest ‘stand-alone’ penalty ever imposed by BIS.
+
+   2. Cadence Design Systems – Per a settlement agreement announced in July 2025, BIS
+      imposed a $95 million administrative penalty against Cadence Design Systems for
+      exporting Electronic Design Automation (EDA) software and hardware to Entity List
+      parties in China critical to that country’s nuclear weapons modernization.
+
+
+                                                          Bureau of Industry and Security | 7
+                                                                            FY 2025 Annual Report
+
+
+
+
+   3. United States v. Liaw, et. al. – Charged in the Southern District of New York in March
+      2026, BIS-OEE was the co-lead investigative agency in this landmark criminal diversion
+      scheme. The indictment accuses three defendants – Yih-Shyan “Wally” Liaw, Ruei-Tsang
+      “Steven” Chang, and Ting-Wei “Willy” Sun – of conspiring to unlawfully export $2.5
+      billion of servers manufactured by Super Micro to China through cut-out companies in
+      Southeast Asia. Defendant Liaw was a Super Micro co-founder, executive vice
+      president, and member of the board. If convicted, the defendants face up to 20 years’
+      imprisonment.
+
+BIS investigations resulted in the criminal convictions of 65 individuals and companies for
+export violations in FY25. These cases led to $83,959,508 in criminal fines, $81,526,291 in
+forfeitures, $5,270,566 in restitution, and 2,668 months of imprisonment.
+
+BIS completed 53 administrative enforcement actions, imposing $108,070,105 in civil
+penalties.
+
+BIS completed a significant number of additional preventive enforcement actions in FY25,
+including the issuance of 455 warning letters, 705 detentions, and 232 seizures. BIS issued 29
+Denial Orders against parties convicted under certain federal statutes following their criminal
+convictions.
+
+In FY25, BIS completed 1,840 end-use checks in 73 countries. Of these, 54 were Pre-License
+Checks (PLCs), which BIS conducts prior to shipment to prevent the export of sensitive items
+to unreliable parties, and 1,786 were Post-Shipment Verifications, which assist the U.S.
+Government in monitoring export transactions to conclusion. Approximately 88% of the
+checks were conducted by BIS Export Control Officers (ECOs) stationed at U.S. Embassies and
+Consulates around the world.
+
+
+                                                            Bureau of Industry and Security | 8
+                                                                             FY 2025 Annual Report
+
+
+
+
+The Anti-Boycott Act of 2018, a subpart of ECRA, encourages, and in specified cases requires,
+U.S. persons to refuse to participate in certain unsanctioned foreign boycotts. BIS, through its
+Office of Antiboycott Compliance (OAC), takes enforcement action against U.S. persons who
+violate the antiboycott provisions set forth in part 760 of the EAR. During FY25, one company
+agreed to pay civil penalties totaling $44,750 to settle allegations that they violated the
+antiboycott provisions of the EAR.
+
+See Appendix B: FY25 Criminal Convictions
+See Appendix C: FY25 Administrative Cases
+See Appendix D: FY25 Summary of Antiboycott Cases
+See Appendix E: FY25 Boycott Requests Reported to the Office of Antiboycott Compliance
+
+A summary of approved license applications to proscribed persons.
+As noted above, the Biden Administration granted over 2,100 licenses for companies on the
+Entity List. The majority of these were for SMIC and Huawei. By contrast, in Q2 through Q4
+2025, BIS has granted only new 16 licenses to companies on the Entity List, and only for
+unusual situations such as winding down operations in sanctioned countries.
+
+Efforts undertaken within the previous year to comply with the requirements of
+section 1759, including any critical technologies identified under such section
+and how or whether such critical technologies were controlled for export.
+
+BIS worked throughout FY25 to identify critical and emerging technologies, take actions to
+address associated national security concerns, and work with foreign partners to address
+threats abroad. This work will lead to the issuance of new export controls on critical
+technologies.
+
+
+
+                                                            Bureau of Industry and Security | 9
+                                                                            FY 2025 Annual Report
+
+
+
+
+A summary of industrial base assessments conducted during the previous year
+by the Department of Commerce, including with respect to counterfeit
+electronics, foundational technologies, and other research and analysis of
+critical technologies and industrial capabilities of key defense-related sectors.
+
+In FY25, the Office of Strategic Industries and Economic Security (SIES) began conducting a
+survey and assessment of the U.S. kinetic munitions supply chain in partnership with the
+Department of War (DoW). This assessment explores barriers that prevent companies from
+operating in the kinetic munitions industrial base, including qualification costs, to inform DoW
+processes and potential modifications to federal acquisition regulations. This BIS survey will
+provide DoW detailed insights to identify which rules and affiliated costs most influence
+participation in the kinetics market.
+
+SIES also began work on a survey and assessment of the U.S. chemical industrial base in
+partnership with the Department of Health & Human Services (HHS). This study focuses on
+suppliers of precursor chemicals (commonly known as key starter materials) used in the
+production of active pharmaceutical ingredients and finished pharmaceutical products. This
+effort constitutes the third HHS-sponsored BIS survey and assessment in the last five years.
+
+
+
+
+                                                           Bureau of Industry and Security | 10
+                                                                         FY 2025 Annual Report
+
+
+
+
+APPENDIX A: CHRONOLOGICAL LISTING OF REGULATORY ACTIONS
+(January 20, 2025 to September 30, 2025)
+  Publication Title                                                      Federal Register
+ Date                                                                    Citation
+ 02/14/2025     Implementation of Additional Due Diligence Measures      90 FR 9604
+                for Advanced Computing Integrated Circuits;
+                Amendments and Clarifications; and Extension of
+                Comment Period; Correction
+ 03/28/2025     Additions to the Entity List                             90 FR 14046
+03/28/2025     Additions and Modifications to the Entity List            90 FR 14032
+04/25/2025     Revisions to the Unverified List                          90 FR 17339
+05/12/2025     Department of Commerce Announces Rescission of            (press release)
+               Biden-Era Artificial Intelligence Diffusion Rule,
+               Strengthens Chip-Related Export Controls
+05/13/2025     Industry Guidance to Prevent Diversion of Advanced        (guidance)
+               Computing Integrated Circuits
+05/13/2025     BIS Policy Statement on Controls that May Apply to        (guidance)
+               Advanced Computing Integrated Circuits and Other
+               Commodities Used to Train AI Models
+05/13/2025     Guidance on Application of General Prohibition 10         (guidance)
+               (GP10) to People’s Republic of China (PRC) Advanced-
+               Computing Integrated Circuits (ICs)
+09/02/2025     Revocation of Validated End-User Authorizations in the    90 FR 42321
+               People's Republic of China
+09/02/2025     Relaxing Export Controls for Syria                        90 FR 42315
+
+
+
+                                                        Bureau of Industry and Security | 11
+                                                                           FY 2025 Annual Report
+
+
+
+
+09/16/2025   Additions and Revisions to the Entity List                    90 FR 44496
+09/30/2025   Expansion of End-User Controls To Cover Affiliates of         90 FR 47201
+             Certain Listed Entities
+09/30/2025   Revision of Firearms License Requirements                     90 FR 47170
+
+
+
+
+                                                          Bureau of Industry and Security | 12
+                                                                                                        FY 2025 Annual Report
+
+
+
+
+ditions to the Entity List
+
+
+       APPENDIX B: CRIMINAL CONVICTIONS DURING
+                   FISCAL YEAR 2025
+Sentencing Defendant          Criminal Charges                          Criminal            Case Details
+Date                                                                    Sanctions
+                                                                       46 months in
+                                                                       prison; three years Trade-based money laundering
+                              One count of conducting an unlicensed of supervised           scheme in which millions of
+             Feliks
+                              money transmitting business in violation release; a $10,000 dollars were funneled through
+10/02/2024   Medvedev
+                              of 18 U.S.C. § 1960                      criminal fine; and a the United States for enterprises
+                                                                       $100 special         in Russia
+                                                                       assessment
+
+                             One count of conspiracy to distribute      14 months in
+             Ruben Quintero- heroin and                                 prison; and three Drones to Mexico
+10/04/2024
+             Martinez        fentanyl in violation of 21 U.S.C. § 846   years of supervised to facilitate narcotics smuggling
+                             and 21 U.S.C § 841                         release
+
+                              One count of conspiracy to engage in
+                              the business of dealing in firearms       84 months in
+                              without a license and to deliver firearms prison; three years
+             David Cruz                                                                     Firearms and components to
+10/04/2024                    to a carrier without written notice in    of supervised
+             Hernandez                                                                      Mexico
+                              violation of 18 U.S.C. § 371; unlawful    release; and a $200
+                              shipment of firearms by an alien in       special assessment
+                              violation of 18 U.S.C. § 922
+                                                                        Six months of home
+                                                                        confinement; two Filing False Electronic Export
+                              One count of submission of false export
+                                                                        years of probation; Information (EEI) in furtherance
+10/15/2024   Iddris Ibrahim   documentation in violation of 13
+                                                                        a $4,000 criminal of stolen vehicle smuggling
+                              U.S.C. § 305
+                                                                        fine; and a $100    operation
+                                                                        special assessment
+
+
+
+
+                                                                                Bureau of Industry and Security | 13
+                                                                                                        FY 2025 Annual Report
+
+
+
+
+                             One count of conspiracy to defraud the
+                             U.S. Government in violation of 18
+                             U.S.C. § 286; one count of conspiracy to
+                             commit wire fraud in violation of 18
+                                                                       15 months in
+                             U.S.C. § 1349; nine counts of wire fraud
+                                                                       prison; three years
+                             in violation of 18 U.S.C. § 1343; seven
+                                                                       of supervised
+                             counts of money laundering in violation                        U.S. Air Force tech-related data
+10/24/2024   Yuksel Senbol                                             release; $296,781 in
+                             of 18 U.S.C. § 1957; five counts of                            to foreign national
+                                                                       restitution; and a
+                             conspiracy to commit export control
+                                                                       $2,500 special
+                             violations and violation of the Export
+                                                                       assessment
+                             Control Reform Act of 2018 in violation
+                             of 50 U.S.C. § 4819; one count of
+                             violation of the Arms Export Control Act
+                             in violation of 22 U.S.C. § 2778
+                             One count of conspiracy to defraud the
+                             United States in violation of 18 U.S.C. §
+                             371; one count of engaging in the
+                             firearms business without a license in
+                             violation of 18 U.S.C. § 922; three
+                             counts of false statement during          27 months in
+                             purchase of a firearm in violation of 18 prison; three years
+                                                                                            Firearms and ammunition to
+11/07/2024   Irvin Rodarte   U.S.C. § 922; one count of violation of of supervised
+                                                                                            Mexico
+                             travel into or within the United States release; and a $700
+                             with the intent to engage in the          special assessment
+                             firearms business without a license in
+                             violation of 18 U.S.C. 924; and one
+                             count of shipping, transport, or receipt
+                             of a firearm with intent to commit a
+                             felony in violation of 18 U.S.C. § 924
+
+                                                                     30 months in
+                             One count of conspiracy to unlawfully prison; three years Aircraft parts to Specially
+             George
+11/15/2024                   export goods from the U.S. in violation of supervised       Designated National in
+             Semerene
+                             of 50 U.S.C. § 1705                     release; and a $100 Venezuela
+                                                                     special assessment
+
+
+
+
+                                                                               Bureau of Industry and Security | 14
+                                                                                                        FY 2025 Annual Report
+
+
+
+
+                                                                      33 months in
+                             One count of international money
+                                                                      prison; three years
+             Stanislav       laundering conspiracy in violation of 18
+11/13/2024                                                            of supervised       Jig grinder to Russia
+             Romanyuk        U.S.C. § 1956
+                                                                      release; and a $100
+                                                                      special assessment
+
+                                                                      Five years of
+                            One count of conspiracy to commit         probation; 25 hours
+11/15/2024   Jonathan Thyng federal offenses in violation of 18       of community        Toxins and chemicals to China
+                            U.S.C. § 371                              service; and a $100
+                                                                      special assessment
+
+                             One count of conspiracy to manufacture
+                             and distribute cocaine in violation of 21
+                             U.S.C. § 846, 841; one count of
+                             conspiracy to manufacture and
+                             distribute cocaine intending, knowing,
+                                                                       192 months in
+                             and with reasonable cause to believe
+                                                                       prison; five years of Export of aircraft in support of
+             Debra Lynn      that the cocaine will be unlawfully
+11/21/2024                                                             supervised release; smuggling and money laundering
+             Mercer-Erwin    imported into the United States in
+                                                                       and a $400 special activities
+                             violation of 21 U.S.C. § 959, 960, 963;
+                                                                       assessment
+                             one count of conspiracy to commit
+                             money laundering in violation of 18
+                             U.S.C. § 1956 and 1957; and one count
+                             of conspiracy to commit money fraud in
+                             violation of 18 U.S.C. §1349, 1343
+                             One count of conspiracy to steal
+                             government property in violation of 18
+                             U.S.C. § 371; one count of conspiracy to 18 months in
+                             commit money laundering in violation prison; three years
+                             of 18 U.S.C. § 1956; two counts of        of supervised         U.S. Government equipment,
+11/21/2024   Richard Allen   money laundering in violation of 18       release; $100,000 in including tactical gear stands, to
+                             U.S.C. § 1956; one count of money         restitution; and a China and Russia
+                             laundering in violation of 18 U.S.C. §    $700 special
+                             1957; two counts of international         assessment
+                             money laundering in violation of 18
+                             U.S.C. § 1956
+
+
+
+
+                                                                               Bureau of Industry and Security | 15
+                                                                                                            FY 2025 Annual Report
+
+
+
+
+                                                                         46 months in
+                               One count of smuggling goods from the prison; two years of
+11/21/2024   Amin Betuni       United States in violation of 18 U.S.C. § supervised release; Firearms parts to Israel
+                               554                                       and a $100 special
+                                                                         assessment
+
+
+                                                                           Three years of
+                               One count of causing the shipment of        probation; and a    Firearms to the Dominican
+11/26/2024   Apolinar Rojas
+                               firearms in violation of 18 U.S.C. § 922    $100 special        Republic
+                                                                           assessment
+
+
+                                                                           24 months in
+                               One count of conspiracy to violate the
+                                                                           prison; and three
+12/16/2024   Vasilii Besedin   Export Control Reform Act in violation                          Aircraft parts to Russia
+                                                                           years of supervised
+                               of 50 U.S.C. § 4819
+                                                                           release
+
+                                                                          Five months in
+                                                                          prison; two years of
+                                                                          supervised release
+                               One count of conspiracy to deal in
+             Demetrius                                                    with first five
+01/15/2025                     firearms without a license in violation of                      Firearms to Canada
+             Randolph, Jr.                                                months in home
+                               18 U.S.C. § 371
+                                                                          detention; and a
+                                                                          $100 special
+                                                                          assessment
+
+                                                                           57 months in
+                               One count of conspiracy to smuggle
+                                                                           prison; three years
+             Jose Garcia-      goods from the United States in
+01/17/2025                                                                 of supervised       Rifle parts to Mexico
+             Cervantes         violation of 18 U.S.C. § 371 and 18
+                                                                           release; and a $100
+                               U.S.C. § 554
+                                                                           special assessment
+
+                               One count of conspiracy to traffic
+                               firearms in violation of 18 U.S.C. § 371;   115 months in
+                               one count of unlawful dealing of            prison; three years
+1/30/2025    Henry Feliz       firearms in violation of 18 U.S.C. § 922;   of supervised       Firearms to Dominican Republic
+                               one count of unlawful transport of          release; and a $300
+                               firearms to an out-of-state recipient in    special assessment
+                               violation of 18 U.S.C. 922
+
+
+
+
+                                                                                   Bureau of Industry and Security | 16
+                                                                                                         FY 2025 Annual Report
+
+
+
+
+                                                                       Four months in
+                              One count of willful violations of the   prison; one year of
+                                                                                           Semiconductor manufacturing
+                              International Emergency Economic         supervised release;
+02/02/2025   Lin Chen                                                                      equipment to Chinese Listed
+                              Powers Act in violation of 50 U.S.C. §   a $5,000 criminal
+                                                                                           Entity
+                              1705                                     fine; and a $100
+                                                                       special assessment
+
+                                                                     40 months in
+                                                                     prison; one year of Components used in UAVs and
+                             One count of conspiracy to violate ECRA
+02/05/2025   Nikolay Goltsev                                         supervised release; guided missile systems and other
+                             in violation of 50 U.S.C. § 4819
+                                                                     and a $100 special weapons to sanctioned entities in
+                                                                     assessment          Russia
+
+                             One count of conspiracy to commit           50 months in
+                             export violations in violation of 18 U.S.C. prison; three years
+             David Cardenas-                                                                 Aircraft to Mexico in support of
+02/06/2025                   § 371 and 554; one count of conspiracy of supervised
+             Ibanez                                                                          narcotics smuggling
+                             to commit money laundering in               release; and a $100
+                             violation of 18 U.S.C. § 1956               special assessment
+
+                                                                        Four years of
+                              One count of conspiracy to defraud the probation; a
+             Nikolay
+02/07/2025                    United States in violation of 18 U.S.C. § $150,000 criminal Electronic components to Russia
+             Grigorev
+                              371                                       fine; and a $100
+                                                                        special assessment
+                              One count of false statement or
+                                                                        70 months in
+                              representation made to
+                                                                        prison; three years
+                              a Department or Agency of the United
+02/11/2025   Kojo Dartey                                                of supervised       Firearms to Ghana
+                              States in violation of 18 U.S.C. § 1001;
+                                                                        release; and a $700
+                              one count of perjury in violation of 18
+                                                                        special assessment
+                              U.S.C. § 1623
+
+                                                                        Two years of
+                              One count of making false statements
+                                                                        probation; and a
+02/11/2025   Kurt Brown       to federal firearms licensee in violation                     Firearms to Canada
+                                                                        $100 special
+                              of 18 U.S.C. § 922
+                                                                        assessment
+
+
+
+
+                                                                                Bureau of Industry and Security | 17
+                                                                                                        FY 2025 Annual Report
+
+
+
+
+                                                                       Time served; three
+                                                                       years of probation
+                              One count of unlawful delivery of        with first 15 months
+                                                                                            Firearms and ammunition to the
+02/20/2025   Eladio Valerio firearms and ammunition to a carrier in in home
+                                                                                            Dominican Republic
+                              violation of 18 U.S.C. § 922             confinement; and a
+                                                                       $100 special
+                                                                       assessment
+                                                                       24 months in
+                                                                       prison; three years
+                                                                       of supervised
+                                                                       release; $15,000
+                              One count of conspiracy in violation of
+02/21/2025   Gal Haimovich                                             criminal fine; a     Aircraft parts to Russia
+                              18 U.S.C. § 371
+                                                                       $2,024,435
+                                                                       forfeiture; and a
+                                                                       $100 special
+                                                                       assessment
+                                                                       60 months in
+                                                                       prison; three years
+             Ray Hunt aka     One count of conspiracy to commit        of supervised
+                                                                                            Petrochemical, energy, industrial
+02/26/2025   Abdolrahman offenses against the United States in         release; a $62,000
+                                                                                            equipment to Iran
+             Hantoosh         violation of 18 U.S.C. § 371             forfeiture; and a
+                                                                       $100 special
+                                                                       assessment
+                                                                       12 months and one
+                              One count of conspiracy to transport     day in prison; three
+                              stolen property in interstate commerce years of supervised
+             Christopher      in violation of 18 U.S.C. § 371; one     release; a $10,000 Laser aiming devices, night vision
+03/06/2025
+             Hagan            count of conspiracy to sell stolen       criminal fine; a     devices, and rifle optics to China
+                              government property in violation of 18 $150,000 forfeiture;
+                              U.S.C. § 371, 18 U.S.C. § 641            and a $200 special
+                                                                       assessment
+                              One count of conspiracy to engage in
+                              the business dealing in firearms without 108 months in
+                              a license and to deliver firearms to a   prison; three years
+             Juan Carlos Cruz                                                               Firearms and components to
+03/07/2025                    carrier without written notice in        of supervised
+             Ramos                                                                          Mexico
+                              violation of 18 U.S.C. § 371; one count release; and a $200
+                              of unlawful shipment of firearms by an special assessment
+                              alien in violation of 18 U.S.C. § 922
+
+
+
+
+                                                                               Bureau of Industry and Security | 18
+                                                                                                       FY 2025 Annual Report
+
+
+
+
+                             One count of conspiracy to traffic in
+                             firearms in violation of 18 U.S.C. § 933;
+                             one count of firearms trafficking in       168 months prison;
+                             violation of 18 U.S.C. § 933; one count three years of
+             Ricardo Sune-                                                                 Firearms to the Dominican
+03/11/2025                   of dealing in firearms without a license supervised release;
+             Giron                                                                         Republic
+                             in violation of 18 U.S.C. § 922; one       and a $400 special
+                             count of illegal and unlawful alien in     assessment
+                             possession of a firearm in violation of 18
+                             U.S.C. § 922
+                                                                        60 months in
+                                                                        probation; a
+                                                                                           Oxygen analyzers, emissometers,
+                             One count of conspiracy to commit          $20,000 criminal
+                                                                                           software, hyperspectral imagers,
+03/14/2025   Richard Shih    offenses against the United States in      fine; an $85,000
+                                                                                           and analytic equipment to
+                             violation of 18 U.S.C. § 371               forfeiture; and a
+                                                                                           Chinese Listed Entities
+                                                                        $100 special
+                                                                        assessment
+
+                                                                      37 months in
+                             One count of aiding and abetting straw prison; three years
+03/28/2025   Edgar Jiminez   purchase of a firearm in violation of 18 of supervised       Firearms to Mexico
+                             U.S.C. § 932                             release; and a $100
+                                                                      special assessment
+
+                             One count of theft of government
+                             property conspiracy in violation of 18
+                                                                        120 months in
+                             U.S.C. §§641 and 371; one count of
+                                                                        prison; three years
+                             interstate transportation of stolen
+                                                                        of supervised         Theft and export of government-
+             Benjamin        property in violation of 18 U.S.C. § 2314;
+04/01/2025                                                              release; $2,367,780 owned optical devices and gas
+             Alvarado        two counts of money launder aiding and
+                                                                        in restitution; and a masks to Mexico and Hong Kong
+                             abetting in violation of 18 U.S.C. §1957;
+                                                                        $500 special
+                             and one count of smuggling goods from
+                                                                        assessment
+                             the United States in violation of 18
+                             U.S.C. § 554
+                                                                        30 months in
+                             One count of theft of government           prison; three years
+                             property conspiracy in violation of 18 of supervised             Theft and export of government-
+04/01/2025   Darius Alston   U.S.C. §§ 371; one count of theft of       release; $618,750 in owned optical devices and gas
+                             government property in violation of 18 restitution; and a masks to Mexico and Hong Kong
+                             U.S.C. §641                                200 special
+                                                                        assessment
+
+
+
+                                                                              Bureau of Industry and Security | 19
+                                                                                                     FY 2025 Annual Report
+
+
+
+
+                                                                     30 months in
+                             One count of theft of government        prison; three years
+                             property conspiracy in violation of 18  of supervised        Theft and export of government-
+04/01/2025   Justin Wallas   U.S.C. §§641 and 371; one count of      release; $618,750 in owned optical devices and gas
+                             theft of government property in         restitution; and a masks to Mexico and Hong Kong
+                             violation of 18 U.S.C. §641             $200 special
+                                                                     assessment
+                                                                     Five years of
+                            One count of theft of government         probation; a $2,000
+                            property conspiracy in violation of 18 criminal fine;         Theft and export of government-
+04/01/2025   Kynyqus Bryant U.S.C. §§641 and 371; one count of       $618,750 in          owned optical devices and gas
+                            theft of government property in          restitution; and a masks to Mexico and Hong Kong
+                            violation of 18 U.S.C. §641              $200 special
+                                                                     assessment
+                                                                     Five years of
+                                                                     probation;
+                            One count of theft of government                              Theft and export of government-
+                                                                     $618,750 in
+04/01/2025   Gabriel Taylor property conspiracy in violation of 18                        owned optical devices and gas
+                                                                     restitution; and a
+                            U.S.C. §§641 and 371                                          masks to Mexico and Hong Kong
+                                                                     $100 special
+                                                                     assessment
+                                                                     70 months in
+                            One count of conspiracy to export items prison; three years
+                            from the United States without a license of supervised
+                            in violation of 50 U.S.C. § 4819; one    release; a
+04/02/2025   Oleg Patsulya                                                                Aircraft parts to Russia
+                            count of conspiracy to commit            $4,582,288
+                            international money laundering in        forfeiture; and a
+                            violation of 18 U.S.C. § 1956            $200 special
+                                                                     assessment
+
+                             One count of failing to provide required Time served; a
+                             information to United States Customs $20,000 criminal
+04/09/2025   Sam Issawi                                                                  Rifle parts to Canada
+                             and Border Protection in violation of 19 fine; and a $25
+                             U.S.C. § 1436                            special assessment
+
+
+
+
+                                                                             Bureau of Industry and Security | 20
+                                                                                                           FY 2025 Annual Report
+
+
+
+
+                                                                         Three years of
+                                                                         probation; six
+                              One count of conspiracy to deal in         months of home
+             Shavonte
+04/15/2025                    firearms without a license in violation of confinement; 100 Firearms to Canada
+             Summers
+                              18 U.S.C. § 371                            hours of community
+                                                                         service; and a $100
+                                                                         special assessment
+
+                                                                      46 months in
+                              One count of aiding and abetting the    prison; three years
+             Jesus                                                                        Firearms and ammunition to
+04/23/2025                    straw purchase of firearms in violation of supervised
+             Hernandez                                                                    Mexico
+                              of 18 U.S.C. § 932                      release; and a $100
+                                                                      special assessment
+
+                                                                         24 months in
+                                                                         prison; two years of
+                                                                         supervised release;
+                              One count of wire fraud in violation of                         Assault rifle to Pakistan as part of
+04/25/2025   Kamran Kirmani                                              a $3,800,000
+                              18 U.S.C. § 1343                                                a Hawala scheme
+                                                                         forfeiture; and a
+                                                                         $100 special
+                                                                         assessment
+                                                                         12 months and one
+                                                                         day in prison; three
+                                                                         years of supervised
+                                                                         release; a $14,000
+                              One count of possession of trade                                Theft of trade secrets and export
+05/08/2025   Liming Li                                                   criminal fine;
+                              secrets in violation of 18 U.S.C. § 1832                        of technology to China
+                                                                         $17,674 in
+                                                                         restitution; and a
+                                                                         $100 special
+                                                                         assessment
+
+                             One count of aiding and abetting the        108 months in
+                             straw purchase of firearms in violation     prison; three years
+             Angel Velasquez
+05/15/2025                   of 18 U.S.C. § 932; one count of aiding     of supervised       Firearms to Mexico
+             Delgado
+                             and abetting firearms trafficking in        release; and a $200
+                             violation of 18 U.S.C. § 933                special assessment
+
+
+
+
+                                                                                 Bureau of Industry and Security | 21
+                                                                                                          FY 2025 Annual Report
+
+
+
+
+                             One count of conspiracy to traffic in
+                             firearms in violation of 18 U.S.C. § 933; 71 months in
+                             three counts of trafficking in firearms in prison; three years
+05/23/2025   Edson Aregullin violation of 18 U.S.C. § 933; and three of supervised          Firearms to Mexico
+                             counts of false statements to a federal release; and a $700
+                             firearms licensee in violation of 18       special assessment
+                             U.S.C. § 922
+
+                                                                         Two years of
+                              One count of violation of the Export       probation; a
+             David
+05/29/2025                    Control Reform Act in violation of 50      $10,000 forfeiture; Accelerometers to Hong Kong
+             Bohmerwald
+                              U.S.C. § 4819                              and a $100 special
+                                                                         assessment
+
+                               Four counts of aircraft fraud in violation
+                                                                          Five years of
+                               of 18 U.S.C. § 38; one count of
+                                                                          probation; a
+             Hansen            conspiracy to defraud the                                       Helicopter parts to the
+06/10/25                                                                  $4,900,000 criminal
+             Helicopters, Inc. Federal Aviaton Administration and                              Philippines
+                                                                          fine; and a $2,000
+                               National Transportation Safety Board in
+                                                                          special assessment
+                               violation of 18 U.S.C. § 371
+                               Three counts of aircraft fraud in
+                               violation of 18 U.S.C. § 38; 68 counts of
+                               employing a mechanic without a
+                               mechanic’s certificate in violation of 49
+                               U.S.C. § 46306; two counts of employing 405 months in
+                               a pilot without a pilot’s certificate in   prison; two years of
+                               violation of 49 U.S.C. § 43606; two        supervised release;
+                               counts of registration violations          a $250,000 criminal Helicopter parts to the
+06/10/2025   John Walker
+                               involving helicopter in violation of 49    fine; a $70,177,513 Philippines
+                               U.S.C. § 43606; one count of conspiracy forfeiture; and a
+                               to commit wire fraud in violation of 18 $9,900 special
+                               U.S.C. § 1349; two counts of wire fraud assessment
+                               in violation of 18 U.S.C. § 1343, 1364
+                               and 3; and two counts of money
+                               laundering in violation of 18 U.S.C. §
+                               1957
+
+
+
+
+                                                                                 Bureau of Industry and Security | 22
+                                                                                                        FY 2025 Annual Report
+
+
+
+
+                                                                      24 months in
+                             One count of aiding and abetting straw prison; three years
+06/12/2025   Jesus Paulino   purchase of a firearm in violation of 18 of supervised       Firearms to Mexico
+                             U.S.C. § 932                             release; and a $100
+                                                                      special assessment
+
+                                                                    18 months in
+                                                                    prison; two years of
+                            One count of straw purchase of firearms
+06/20/2025   Jonathan Borja                                         supervised release; Firearms to Mexico
+                            in violation of 18 U.S.C. § 932
+                                                                    and a $100 special
+                                                                    assessment
+
+                                                                      18 months in
+                            One count of smuggling goods from the prison; three years
+                                                                                          Firearms and ammunition to
+06/26/2025   Videsh Chandoo United States in violation of 18 U.S.C. § of supervised
+                                                                                          Trinidad & Tobago
+                            554                                       release; and a $100
+                                                                      special assessment
+
+                                                                       Time served (15
+                             One count of wire fraud conspiracy in
+                                                                       months in prison);
+                             violation of 18 U.S.C. § 1349 & 1343;
+             Nikolaos                                                  $451,000 in        Oscilloscopes and spectrum
+07/07/2025                   one count of conspiracy to violate the
+             Bogonikolos                                               restitution; and a analyzers to Russia
+                             Export Control Reform Act in violation
+                                                                       $200 special
+                             of 50 U.S.C. § 4819
+                                                                       assessment
+
+                                                                       57 months in
+                                                                       prison; three years
+                             One count of felon in possession of a                         Export of firearms and
+07/08/2025   Joe Cano                                                  of supervised
+                             firearm in violation of 18 U.S.C. § 922                       ammunition to Mexico
+                                                                       release; and a $100
+                                                                       special assessment
+
+                             One count of conspiracy in violation of
+                             18 U.S.C. § 371; one count of attempted
+                             unlawful export in violation of 50 U.S.C.
+                                                                       44 months in
+                             § 1705; one count of attempted
+                                                                       prison; one year of
+                             smuggling of goods from the United
+07/23/2025   Brian Assi                                                supervised release; Blasthole drill and parts to Iran
+                             States in violation of 18 U.S.C. § 554;
+                                                                       and a $500 special
+                             one count of submitting false or
+                                                                       assessment
+                             misleading export information in
+                             violation of 13 U.S.C. § 305; and one
+                             count of conspiracy to commit money
+
+
+                                                                               Bureau of Industry and Security | 23
+                                                                                                       FY 2025 Annual Report
+
+
+
+
+                             laundering in violation of 18 U.S.C. §
+                             1956
+
+
+
+
+                                                                     18 months in
+                             Two counts of aiding and abetting false
+                                                                     prison; two years of
+                             statements on a firearm transaction
+08/07/2025   Jesus Andres                                            supervised release; Firearms to Mexico
+                             record in violation of 18 U.S.C. § 922
+                                                                     and a $200 special
+                             and 924
+                                                                     assessment
+
+                                                                        Three years of
+                                                                        probation; a         Electronic design automation
+                            One count of conspiracy to commit
+             Cadence Design                                             $78,488,507.98       hardware and software and
+08/06/2025                  export violations in violation of 18 U.S.C.
+             Systems, Inc.                                              criminal fine; and a semiconductor design technology
+                            § 371
+                                                                        $400 special         to Chinese Listed Entity
+                                                                        assessment
+
+                                                                      $40,000 criminal
+                             One count of conspiracy to violate the
+                                                                      fine; $13,330 in
+                             Federal Insecticide, Fungicide, and                           Distribution of unregistered
+08/14/2025   ServisMed LLC                                            restitution; and a
+                             Rodenticide Act in violation of 18                            pesticides
+                                                                      $25 special
+                             U.S.C. § 371
+                                                                      assessment
+
+                                                                    30 months in
+                                                                    prison; two years of
+                                                                    supervised release;
+                          One count of smuggling goods into the
+             Jean Wiltene                                           a $20,000 criminal
+08/14/2025                United States in violation of 18 U.S.C. §                      Firearms to Haiti
+             Eugene                                                 fine; 100 hours of
+                          554
+                                                                    community service;
+                                                                    and a $100 special
+                                                                    assessment
+                          One count of conspiracy to violate the
+                          International Emergency Economic
+                                                                    96 months in
+                          Powers Act in violation of 50 U.S.C. §
+                                                                    prison; three years Firearms and ammunition to
+08/18/2025   Shenghua Wen 1705; one count of acting in the United
+                                                                    of supervised        North Korea
+                          States as an illegal agent of a foreign
+                                                                    release
+                          government in violation of 18 U.S.C. §
+                          951
+
+
+
+                                                                              Bureau of Industry and Security | 24
+                                                                                                        FY 2025 Annual Report
+
+
+
+
+                             One count of conspiracy to defraud the 30 months in
+                             United States in violation of 18 U.S.C. § prison; two years of
+                             371; one count of bank fraud conspiracy supervised release;
+              Vadim                                                                         Oscilloscopes and spectrum
+08/19/25                     in violation of 18 U.S.C. § 1349/1344; a $75,547
+              Yermolenko                                                                    analyzers to Russia
+                             one count of conspiracy to violate the forfeiture; and a
+                             Export Control Reform Act in violation $300 special
+                             of 50 U.S.C. § 4819                       assessment
+                                                                       Two years of
+                                                                       probation; 50 hours
+                                                                       of community
+                             One count of conspiracy to defraud the
+                                                                       service; $10,000     Oscilloscopes and spectrum
+08/22/2025    Alexey Brayman United States in violation of 18 U.S.C. §
+                                                                       criminal fine; a     analyzers to Russia
+                             371
+                                                                       $6,000 forfeiture;
+                                                                       and a $100 special
+                                                                       assessment
+
+                               One count of conspiracy in violation of 30 months in
+                               18 U.S.C. § 371; one count of delivery of prison; two years of
+              Ariel Aldair                                                                    Firearms and machine gun
+08/22/2025                     a firearm to a common carrier without supervised release;
+              Lasso Gil                                                                       conversion device to Panama
+                               written notification in violation of 18   and a $200 special
+                               U.S.C. § 922                              assessment
+
+                                                                  18 months in
+                            One count of attempt or conspiracy to prison; three years
+09/09/2025    Gregory Munoz commit wire fraud in violation of 18  of supervised       Toxins and chemicals to China
+                            U.S.C. § 1349                         release; and a $100
+                                                                  special assessment
+
+                                                                         Two years in prison;
+                               One count of conspiracy to defraud the one year of
+09/22/2025    Glenn Stepul     United States in violation of 18 U.S.C. § supervised release; Firearms parts to Ukraine
+                               371                                       and a $100 special
+                                                                         assessment
+
+
+* Two sentencings during FY2025 were sealed by the court and do not appear in this table.
+
+
+
+
+                                                                               Bureau of Industry and Security | 25
+                                                                                                           FY 2025 Annual Report
+
+
+
+
+APPENDIX C: ADMINISTRATIVE CONVICTIONS DURING
+               FISCAL YEAR 2025
+
+
+Order     Respondent                             Case Details                                          Provision Penalty
+Date                                                                                                   Violated [#
+                                                                                                       of
+                                                                                                       violations]
+10/04/24 URAL Airlines JSC                      Temporary denial order (TDO) in matter that                      TDO renewed for
+                                                involved operating multiple aircraft subject to the              one year.
+                                                EAR and classified under ECCN
+                                                9A991, on international flights, including from
+                                                Bishkek, Kyrgyzstan; Dushanbe,
+                                                Tajikistan; Khudzhand, Tajikistan and Tamchy,
+                                                Kyrgyzstan to Russia after March 2, 2022, without
+                                                the required BIS authorization.
+10/29/24 Mahan Airways; Pejman Mahmood TDO in matter that has involved the reexport and                          TDO renewed for
+         Kosarayanifard, a/k/a Kosarian Fard; attempted or intended reexport of U.S.-origin                      one year.
+         Mahmoud Amini; Kerman Aviation, Boeing 747s, false statements to BIS regarding the
+         a/k/a                                  ultimate destination and end-user of these
+         GIE Kerman                             aircraft, and the failure to comply with a BIS order
+         Aviation; Sirjanco Trading LLC;        to return the aircraft to the United States. This
+         Mahan Air General                      matter also has involved exports and reexports, or
+         Trading LLC; Mehdi Bahrami; Al         attempted or intended exports or reexports,
+         Naser Airlines, a/k/a                  during renewal periods of the TDO of U.S.-origin
+         Al-Naser Airlines,                     McDonnell Douglas aircraft, Airbus aircraft with
+         a/k/a Alnaser Airlines and Air Freight U.S-origin engines, U.S.-origin jet engines, and
+         Ltd.;                                  other items subject to the Regulations.
+         Ali Abdullah Alhay, a/k/a Ali Alhay,
+         a/k/a Ali Abdullah Ahmed
+         Alhay; Bahar Safwa General Trading;
+         Sky Blue Bird Group, a/k/a
+         Sky Blue Bird Aviation, a/k/a Sky Blue
+         Bird Ltd., a/k/a Sky
+
+
+
+
+                                                                                 Bureau of Industry and Security | 26
+                                                                                                        FY 2025 Annual Report
+
+
+
+
+         Blue Bird FZC; and Issam Shammout,
+         a/k/a Muhammad Isam
+         Muhammad Anwar Nur Shammout,
+         a/k/a Issam Anwar
+11/01/24 GlobalFoundries U.S. 2 LLC and      Exported from the United States without             764.2(a) [74] Settlement
+         GlobalFoundries U.S. Inc.           authorization from BIS approximately 5,697 silicon                Agreement – civil
+                                             wafers, items subject to the EAR and valued at                    penalty of
+                                             approximately $17,101,679, to SJ Semiconductor                    $500,000.
+                                             (“SJS”), a Chinese company listed on the BIS Entity
+                                             List. The items are classified under Export
+                                             Control Classification Number (“ECCN”) 5A991.g
+                                             and controlled for anti-terrorism reasons, or
+                                             designated EAR99.
+11/05/24 Rossiya Airlines                    TDO in matter that involved prohibited conduct by                 TDO renewed for
+                                             operating aircraft subject to the EAR on flights                  one year.
+                                             into Russia without the required BIS
+                                             authorization, and there are heightened concerns
+                                             of future violations.
+11/15/24 M&M Wireless, Inc., Moheed Latif, Made false and misleading statements and              764.2(g) [4] Settlement
+         Hamza Latif and Abdu Latif Chaudhry falsified material facts for the purpose of         764.2(i) [90] Agreement –
+                                             undervaluing exports; failed to comply                            export privileges
+                                             with recordkeeping requirements.                                  denied for three
+                                                                                                               years, all of which
+                                                                                                               is suspended;
+                                                                                                               complete export
+                                                                                                               compliance
+                                                                                                               training on the
+                                                                                                               Regulations
+                                                                                                               within twelve
+                                                                                                               (12) months.
+12/06/24 Siberian Airlines d/b/a S7 Airlines TDO in matter that involved prohibited conduct by                 TDO renewed for
+                                             operating aircraft subject to the EAR on flights                  one year.
+                                             into Russia without the required BIS
+                                             authorization, and there are heightened concerns
+                                             of future violations.
+12/06/24 Nordwind Airlines                   TDO in matter that involved prohibited conduct by                 TDO renewed for
+                                             operating aircraft subject to the EAR on flights                  one year.
+                                             into Russia without the required BIS
+
+
+
+
+                                                                               Bureau of Industry and Security | 27
+                                                                                                     FY 2025 Annual Report
+
+
+
+
+                                             authorization, and there are heightened concerns
+                                             of future violations.
+12/17/24 Integra Technologies, Inc.          Sold and exported transistors and related           764.2(a) [94] Settlement
+                                             products including Common High Priority List                      Agreement – civil
+                                             (CHPL) items, valued at approximately $6,679,009,                 penalty of
+                                             via two third-party distributors to eight different               $3,300,000, of
+                                             Russian end users without any license or                          which $1,500,000
+                                             authorization from BIS. (EAR99)                                   is suspended.
+12/20/24 The Indium Corporation of America   Exported solder preforms, solder wires and solder 764.2(a) [11] Settlement
+                                             ribbon, valued at $96,505.89 to Russia without                    Agreement – civil
+                                             the required license or other authorization from                  penalty of
+                                             BIS. (EAR99)                                                      $180,000.
+12/20/24 Unicat Catalyst Technologies, LLC   Sold and arranged for the export of catalysts,      764.2(e) [3] Settlement
+                                             valued at $391,182.78, with knowledge that these                  Agreement – civil
+                                             items were intended for the export to Iran                        penalty of
+                                             without the required license or other                             $391,183, of
+                                             authorization. (EAR99)                                            which payment
+                                                                                                               of the OFAC civil
+                                                                                                               penalty pursuant
+                                                                                                               to the terms of
+                                                                                                               the OFAC
+                                                                                                               Settlement
+                                                                                                               Agreement shall
+                                                                                                               be credited
+                                                                                                               towards the
+                                                                                                               $391,183 penalty
+                                                                                                               amount due;
+                                                                                                               three-year
+                                                                                                               suspended denial
+                                                                                                               of export
+                                                                                                               privileges; and
+                                                                                                               provide copies of
+                                                                                                               annual
+                                                                                                               certification and
+                                                                                                               written
+                                                                                                               explanation
+                                                                                                               required under
+                                                                                                               the OFAC
+
+
+
+
+                                                                             Bureau of Industry and Security | 28
+                                                                                               FY 2025 Annual Report
+
+
+
+
+                                                                                                       Settlement
+                                                                                                       Agreement.
+12/31/24 Daniel Ray Lane               Underlying criminal conviction for violating IEEPA Section 1705 Export privileges
+                                       by conspiring to sell sanctioned Iranian           of IEEPA     denied until June
+                                       petroleum/crude oil to a refinery in China.                     11, 2034, under
+                                                                                                       ECRA. (10 years)
+
+12/31/24 Derby Clerfe                  Underlying criminal conviction for violating 18    18 U.S.C. §   Export privileges
+                                       U.S.C. § 371 by conspiring with others to export   371           denied until May
+                                       from the United States to Haiti nine handguns                    30, 2026, under
+                                       without the required licenses and without filing                 ECRA. (2 years)
+                                       Electronic Export
+                                       Information on the Automated Export System.
+
+12/31/24 Eric Nan Kofi Ampong-Coker    Underlying criminal conviction for violating     50 U.S.C. §     Export privileges
+                                       50 U.S.C. § 4819 by knowingly and                4819            denied until
+                                       willfully attempting to export one (1) SCCY                      September 6,
+                                       Industries LL.C., Model CPX-2 9mm handgun; one                   2033, under
+                                       (1) Mossberg 9mm handgun; one (1) Smith &                        ECRA. (10 years)
+                                       Wesson 9mm handgun; one (1) FIS Product,
+                                       Model XD-9 9mm handgun; and one
+                                       (1) Sarsilmaz (Sar Arms), 9mm handgun, which
+                                       weapons were designated under ECCN 0A501
+                                       from the United States to Ghana
+                                       without the required licenses.
+12/31/24 Joel Alejandro Garzo-Corona   Underlying criminal conviction for violating 18  18 U.S.C. §     Export privileges
+                                       U.S.C. § 554(a) by smuggling 2,399 rounds        554(a)          denied until
+                                       of assorted ammunition from the United States to                 February 16,
+                                       Mexico without the required authorization from                   2031, under
+                                       the U.S. Department of Commerce.                                 ECRA. (8 years)
+
+01/17/25 Haas Automation, Inc.         Caused, aided or abetted the shipments of          764.2(b) [41] Settlement
+                                       Computer Numerical Control (CNC) machine           764.2(a) [1] Agreement – civil
+                                       parts, valued at approximately $29,254, to Entity-               penalty of
+                                       Listed parties in Russia and China without the                   $1,500,000, of
+                                       required authorization; filed inaccurate EEI for                 which $9,000 is
+                                       certain shipments to Russia. (EAR99)                             suspended until
+                                                                                                        Haas makes
+                                                                                                        payment of the
+
+
+                                                                       Bureau of Industry and Security | 29
+                                                                                                         FY 2025 Annual Report
+
+
+
+
+                                                                                                                 imposed OFAC
+                                                                                                                 civil penalty;
+                                                                                                                 conduct two
+                                                                                                                 audits of its
+                                                                                                                 export
+                                                                                                                 compliance
+                                                                                                                 program.
+
+01/31/25 Azur Air                               TDO in matter that involved prohibited conduct by                Modified the
+                                                operating aircraft subject to the EAR on flights                 September
+                                                into Russia without the required BIS                             20, 2024 TDO to
+                                                authorization, and there are heightened concerns                 update the
+                                                of future violations.                                            address.
+02/06/25 Kirill Gordei, Apelsin Logistics Inc., TDO in matter that involved the transshipment of                 Initial TDO issued
+         FC Marakanda 7777 LLC, Alinda          U.S.-origin goods to Russia by communicating with                for 180 days.
+         Chemical Trade Company LTD,            parties in Russia and Türkiye to instruct them on
+         Element Uluslararasi Nakliyat Ve Lojis how to circumvent U.S. export controls, falsifying
+         tick Tic. LTD, Astec Astronomy FZCO, shipping documentation, and utilizing freight
+         and AvioChem                           forwarders located abroad in order to transship
+                                                items to Russia.
+03/31/25 ExHigh Air Space Ltd., Geoffrey        TDO in matter that involved prohibited conduct by                Initial TDO issued
+         Chune Omariba, Nader Ali Saboori engaging in a scheme to export, reexport, and                          for 180 days.
+         Haghighi                               transfer (in-country) aircrafts parts to or within
+                                                Russia, including to persons on the Denied
+                                                Person’s List.
+03/31/25 Aviastar-TU                            TDO in matter that involved prohibited conduct by                TDO renewed for
+                                                operating aircraft subject to the EAR on flights                 one year.
+                                                into Russia without the required BIS
+                                                authorization, and there are heightened concerns
+                                                of future violations.
+05/16/25 Arlando Torres                         Underlying criminal conviction for violating 18    18 U.S.C. §   Export privileges
+                                                U.S.C. § 554(a) by smuggling and attempting to     554(a)        denied until
+                                                smuggle from the United States to Mexico, 1,680                  March 1, 2033,
+                                                rounds of 5.56mm ammunition, 1,000 rounds of                     under ECRA. (10
+                                                10mm ammunition, 3,200 rounds of 7.62x39mm                       years)
+                                                ammunition, and 50 rounds of 7.62x25mm
+                                                ammunition.
+
+
+
+
+                                                                                Bureau of Industry and Security | 30
+                                                                                                FY 2025 Annual Report
+
+
+
+
+05/16/25 Carlos Orlando Ledesma          Underlying criminal conviction for violating 18   18 U.S.C. §   Export privileges
+                                         U.S.C. § 371 by conspiring to export stolen       371           denied until May
+                                         outboard engines from the United States to                      23, 2030, under
+                                         Mexico.                                                         ECRA. (7 years)
+
+05/16/25 Osmani Valdivia Perez           Underlying criminal conviction for violating 18   18 U.S.C. §   Export privileges
+                                         U.S.C. § 371 by conspiring to export stolen       371           denied until May
+                                         outboard engines from the United States to                      19, 2030, under
+                                         Mexico.                                                         ECRA. (7 years)
+
+05/16/25 Robert Marrero-Cisneros         Underlying criminal conviction for violating 18   18 U.S.C. §   Export privileges
+                                         U.S.C. § 371 by conspiring to export stolen       371           denied until May
+                                         outboard engines from the United States to                      19, 2030, under
+                                         Mexico.                                                         ECRA. (7 years)
+
+05/16/25 Sergey Karpushkin               Underlying criminal conviction for violating 18   18 U.S.C. §   Export privileges
+                                         U.S.C. § 371 by conspiring with others            371           denied until April
+                                         to purchase and receive over $139 million in                    17, 2034, under
+                                         metal products from companies owned by a                        ECRA. (10 years)
+                                         sanctioned oligarch.
+05/16/25 Steve Trevino                   Underlying criminal conviction for violating 18   18 U.S.C. §   Export privileges
+                                         U.S.C. § 554(a) by smuggling firearms from the    554(a)        denied until
+                                         United States to Mexico.                                        December 19,
+                                                                                                         2033, under
+                                                                                                         ECRA. (10 years)
+
+06/27/25 Alpha and Omega Semiconductor   Exported approximately 1,650 EAR99 power         764.2(a) [4] Settlement
+         Incorporated                    controllers, smart power stages, and demo boards 764.2(e)[11] Agreement – civil
+                                         to Huawei, an entity on BIS Entity List, with                 penalty of
+                                         knowledge that violations would occur. (EAR99)                $4,250,000.
+07/28/25 Cadence Design Systems, Inc.    Exported, and later transferred or attempted to 764.2(a) [3] Settlement
+                                         transfer, Electronic Design Automation (EDA)     764.2(c) [1] Agreement – civil
+                                         hardware and software and semiconductor design 764.2(e) [57] penalty of
+                                         technology, valued at $45,305,317.41 and                      $95,312,000, of
+                                         controlled for Anti-Terrorism reasons, to BIS                 which
+                                         Entity List party National University of Defense              $47,656,000 shall
+                                         Technology (NUDT) in China under the alias                    be suspended
+                                         Central South CAD Center (CSCC) with knowledge                until criminal
+                                                                                                       penalty payment
+
+
+                                                                         Bureau of Industry and Security | 31
+                                                                                         FY 2025 Annual Report
+
+
+
+
+                                  or reason to know that violations would occur.                  is made to the
+                                  (3B991b.2.c, 3D991, 3E991 and EAR99)                            U.S. Department
+                                                                                                  Justice; and
+                                                                                                  complete two
+                                                                                                  internal audits of
+                                                                                                  its export control
+                                                                                                  compliance
+                                                                                                  program.
+07/29/25 Andritz Inc.             Reexported refiner plates, valued at              764.2(a) [36] Settlement
+                                  $3,154,794.36, from an affiliated in German to                  Agreement – civil
+                                  Russia, without the required license or                         penalty of
+                                  authorization from BIS. (EAR99)                                 $1,577,397.18.
+08/26/25 Cesar David Piz Corona   Underlying criminal conviction for violating 18   18 U.S.C. § Export privileges
+                                  U.S.C. § 554(a) by smuggling a Springfield        554(a)        denied until
+                                  Armory XDm 9mm handgun and a Beretta M9                         November 17,
+                                  from the United States to Mexico.                               2028, under
+                                                                                                  ECRA. (5 years)
+
+08/26/25 Fares Abdo Al Eyani      Underlying criminal conviction for violating 18   18 U.S.C. § Export privileges
+                                  U.S.C. § 371 and Section 38 of the AECA by        371 and       denied until
+                                  conspiring and attempting to illegally export or  Section 38 of March 29, 2034,
+                                  cause to be exported defense articles to the      the AECA      ECRA. (10 years)
+                                  Sultanate of Oman, without an export license, and
+                                  in knowing and willful violation of the AECA and
+                                  the International Traffic in Arms Regulations.
+
+08/26/25 Damian Alejandro Vidal   Underlying criminal conviction for violating 18   18 U.S.C. §   Export privileges
+                                  U.S.C. § 554(a) by smuggling one Sig Sauer, model 554(a)        denied until May
+                                  1911 .45 caliber handgun and one Glock, model                   16, 2032, under
+                                  19, 9mm handgun, from the United States to                      ECRA. (8 years)
+                                  Mexico, without having first obtained the
+                                  required licenses.
+08/26/25 Francisco Dario Mora     Underlying criminal conviction for violating 18   18 U.S.C. §   Export privileges
+                                  U.S.C. § 371 and 18 U.S.C. § 554 by conspiring to 371 and 18    denied until May
+                                  smuggle firearms, ammunition and magazines        U.S.C. §      10, 2031, under
+                                  from the United States to Mexico.                 554(a)        ECRA. (10 years)
+
+
+
+
+                                                                  Bureau of Industry and Security | 32
+                                                                                                    FY 2025 Annual Report
+
+
+
+
+08/26/25 Gabriel Daniel Pinnace         Underlying criminal conviction for violating 18        18 U.S.C. §   Export privileges
+                                        U.S.C. § 554(a) by smuggling firearms from the         554(a)        denied until May
+                                        United States to Venezuela.                                          1, 2034, under
+                                                                                                             ECRA. (10 years)
+
+08/26/25 Guadalupe Gil                  Underlying criminal conviction for violating 18  18 U.S.C. §         Export privileges
+                                        U.S.C. § 554(a) by smuggling one thousand (1000) 554(a)              denied until
+                                        rounds of .45 caliber ammunition and two                             November 30,
+                                        thousand (2000) rounds of 9mm ammunition                             2033, under
+                                        from the United States to Mexico.                                    ECRA. (10 years)
+
+08/26/25 Martina Juanita Gil            Underlying criminal conviction for violating 18  18 U.S.C. §         Export privileges
+                                        U.S.C. § 554(a) by smuggling one thousand (1000) 554(a)              denied until
+                                        rounds of .45 caliber ammunition and two                             October 10,
+                                        thousand (2000) rounds of 9mm ammunition                             2028, under
+                                        from the United States to Mexico.                                    ECRA. (5 years)
+
+08/26/25 Imelda Jimenez                 Underlying criminal conviction for violating 18        18 U.S.C. §   Export privileges
+                                        U.S.C. § 554(a) by smuggling firearms from the         554(a)        denied until June
+                                        United States to Mexico.                                             8, 2030, under
+                                                                                                             ECRA. (7 years)
+
+08/26/25 Jessica Alvarado               Underlying criminal conviction for violating 18        18 U.S.C. §   Export privileges
+                                        U.S.C. § 554(a) by smuggling thirty-three 7.62x39      554(a)        denied until April
+                                        caliber rifles, three 5.56 caliber rifles, one Ruger                 18, 2034, under
+                                        .22 caliber carbine rifle, two .45 caliber pistols,                  ECRA. (10 years)
+                                        and thirty-nine ammunition magazines from the
+                                        United States to Mexico, without a license or
+                                        written approval from the U.S. Department of
+                                        Commerce.
+08/26/25 Jose Guadalupe Mejia           Underlying criminal conviction for violating 18        18 U.S.C. §   Export privileges
+                                        U.S.C. § 554(a) by attempting to export 701            554(a)        denied until June
+                                        rounds of assorted ammunition from the United                        11, 2034, under
+                                        States to Mexico, without the required                               ECRA. (10 years)
+                                        authorization from the U.S. Department of
+                                        Commerce.
+08/26/25 Juan Manuel Cervantes-Aceves   Underlying criminal conviction for violating 18        18 U.S.C. §   Export privileges
+                                        U.S.C. § 554(a) by smuggling firearms and              554(a)        denied until
+                                        magazines from the United States to Mexico.                          November 30,
+
+
+                                                                          Bureau of Industry and Security | 33
+                                                                                                  FY 2025 Annual Report
+
+
+
+
+                                                                                                           2033, under
+                                                                                                           ECRA. (10 years)
+
+08/26/25 Kamir Armando Brown Blanchard   Underlying criminal conviction for violating 18    18 U.S.C. §    Export privileges
+                                         U.S.C. § 554(a) by unlawfully exporting firearms   554(a)         denied until July
+                                         from the United States to Panama.                                 12, 2034, under
+                                                                                                           ECRA. (10 years)
+
+08/26/25 Maxim Marchenko                 Underlying criminal conviction for violating 18    18 U.S.C. §    Export privileges
+                                         U.S.C. § 554(a) by unlawfully causing companies in 554(a)         denied until July
+                                         the United States to export OLED micro-displays                   17, 2034, under
+                                         from the United States to Russia.                                 ECRA. (10 years)
+
+08/26/25 Miguel Barrera                  Underlying criminal conviction for violating 18  18 U.S.C. §      Export privileges
+                                         U.S.C. § 554(a) by concealing and exporting from 554(a)           denied until
+                                         the United States, and attempting to export from                  August 6, 2034,
+                                         the United States, firearms and firearms                          under ECRA. (10
+                                         components, knowing that the export of such                       years)
+                                         firearms and firearms components was contrary
+                                         to law.
+08/26/25 Prince Bediako                  Underlying criminal conviction for violating 18  18 U.S.C. §      Export privileges
+                                         U.S.C. § 554(a) by smuggling fraudulently        554(a)           denied until
+                                         obtained vehicles from the United States to                       December 5,
+                                         Ghana.                                                            2030, under
+                                                                                                           ECRA. (7 years)
+
+08/26/25 Vladimir Kuznetsov              Underlying criminal conviction for violating        Section 38 of Export privileges
+                                         Section 38 of the AECA by knowingly and willfully the AECA        denied until April
+                                         exporting and attempting to export from the                       30, 2034, under
+                                         United States to Russia without obtaining                         ECRA. (10 years)
+                                         required U.S. government authorization rifle parts
+                                         and accessories designated as defense articles on
+                                         the United States Munitions List, to wit: one
+                                         Accuracy International AICS AX MK II rifle chassis,
+                                         one “H-S Precision” aluminum rifle stock, one
+                                         “Kinetic Research Group” savage 180-Alpha rifle
+                                         chassis, one Dakota bolt shroud, one Timney
+                                         Sportsman trigger assembly, multiple firearm
+                                         magazines, and other firearms accessories.
+
+
+                                                                         Bureau of Industry and Security | 34
+                                                                                         FY 2025 Annual Report
+
+
+
+
+08/26/25 Chrissie Fier Williams    Underlying criminal conviction for violating 18 18 U.S.C. §   Export privileges
+                                   U.S.C. § 554(a) by attempting to export or send 554(a)        denied until June
+                                   firearms, firearms parts and components, and                  21, 2034, under
+                                   ammunition from the United States to Trinidad &               ECRA. (10 years)
+                                   Tobago without required authorization.
+08/26/25 Pedro Cruz Almeida, Jr.   Underlying criminal conviction for violating 18 18 U.S.C. §   Export privileges
+                                   U.S.C. § 554(a) by smuggling nine hundred (900) 554(a)        denied until
+                                   rounds of Lake City .50 caliber tracer-equipped               August 31, 2033,
+                                   linked ammunition, from the United States to                  under ECRA. (10
+                                   Mexico, without the required authorization from               years)
+                                   the U.S. Department of Commerce.
+08/26/25 Jasmine Desire Gallegos   Underlying criminal conviction for violating 18 18 U.S.C. §   Export privileges
+                                   U.S.C. § 554(a) by smuggling firearms from the  554(a)        denied until
+                                   United States to Mexico.                                      February 14,
+                                                                                                 2034, under
+                                                                                                 ECRA. (10 years)
+
+09/16/25 UTair Aviation JSC        TDO in matter that involved prohibited conduct by             TDO renewed for
+                                   operating aircraft subject to the EAR on flights              one year.
+                                   into Russia without the required BIS
+                                   authorization, and there are heightened concerns
+                                   of future violations.
+09/16/25 PJSC Aeroflot             TDO in matter that involved prohibited conduct by             TDO renewed for
+                                   operating aircraft subject to the EAR on flights              one year.
+                                   into Russia without the required BIS
+                                   authorization, and there are heightened concerns
+                                   of future violations.
+09/16/25 Azur Air                  TDO in matter that involved prohibited conduct by             TDO renewed for
+                                   operating aircraft subject to the EAR on flights              one year.
+                                   into Russia without the required BIS
+                                   authorization, and there are heightened concerns
+                                   of future violations.
+09/30/25 URAL Airlines JSC         TDO in matter that                                            TDO renewed for
+                                   involved operating multiple aircraft subject to the           one year.
+                                   EAR and classified under ECCN
+                                   9A991, on international flights, including from
+                                   Bishkek, Kyrgyzstan; Dushanbe,
+                                   Tajikistan; Khudzhand, Tajikistan and Tamchy,
+
+
+                                                                   Bureau of Industry and Security | 35
+                                                                                                  FY 2025 Annual Report
+
+
+
+
+                                        Kyrgyzstan to Russia after March 2, 2022, without
+                                        the required BIS authorization.
+09/30/25 Luminultra Technologies Inc.   Sold and exported                                   764.2(e) [1]   Settlement
+                                        three PhotonMaster luminometers and twenty- 764.2(g) [1]           Agreement – civil
+                                        five aqueous test kits, designated as EAR99 items                  penalty of
+                                        and valued at $33,661, with knowledge that the                     $685,051;
+                                        items were destined to Iran without the required                   complete export
+                                        license and made false and misleading                              compliance
+                                        representations, statements, and certifications, in                audits annually
+                                        connection with the submission of an EEI filing.                   for three years;
+                                                                                                           employees shall
+                                                                                                           complete export
+                                                                                                           compliance
+                                                                                                           training and be
+                                                                                                           subject to a
+                                                                                                           three-year
+                                                                                                           suspended denial
+                                                                                                           of export
+                                                                                                           privileges.
+09/30/25 Hallewell Ventures, Ltd.       Reexported a Bombardier Global 7500 Aircraft     764.2(a) [1]      Settlement
+                                        from the Maldives to Russia without the required                   Agreement – civil
+                                        BIS license. (ECCN 9A991.b)                                        penalty of
+                                                                                                           $374,474.
+
+
+
+
+                                                                        Bureau of Industry and Security | 36
+                                                                                                FY 2025 Annual Report
+
+
+
+
+  APPENDIX D: SUMMARIES OF ANTIBOYCOTT CASES
+   AND BOYCOTT REQUESTS FOR FISCAL YEAR 2025
+Company Name &           Date Order   Alleged Violations of EAR                               Settlement Amount
+Location                 Signed
+General Dynamics Ordnance 05/29/25    2 x 760.2(d) - Furnishing information about business    $44,750
+and Tactical Systems, Inc.            relationships with boycotted countries or blacklisted
+(Saint Petersburg, FL)                persons
+
+                                      1 x 760.5 - Failure to report receipt of a boycott
+                                      request
+
+
+
+
+                                                                          Bureau of Industry and Security | 37
+                                                                       FY 2025 Annual Report
+
+
+
+
+APPENDIX E: BOYCOTT REQUESTS REPORTED TO
+THE OFFICE OF ANTIBOYCOTT COMPLIANCE FOR
+              FISCAL YEAR 2025
+
+Country                Prohibited   Permissible   Amended       Boycott      Totals
+                       Boycott      Boycott-      Boycott       Exceptions
+                       Requests     Related       Requests
+                                    Requests
+Algeria                0            0             0             3            3
+Bahrain                39           0             0             0            0
+Iraq                   0            1             0             1            41
+Jordan                 9            0             0             0            0
+Kuwait                 1            0             1             18           28
+Lebanon                0            0             0             1            2
+Libya                  1            2             2             2            6
+Oman                   13           1             1             1            4
+Qatar                  8            9             9             29           60
+Saudi Arabia           0            1             1             37           47
+Syria                  0            0             0             0            0
+United Arab Emirates   0            20            17            4            41
+Yemen                  0            0             0             0            0
+
+Total (Arab League     71           34            31            96           232
+members)
+
+
+Bangladesh             1            3             8             73           85
+Iran                   0            0             0             0            0
+
+
+                                                      Bureau of Industry and Security | 38
+                                                                                              FY 2025 Annual Report
+
+
+
+
+Malaysia                         1                1                 0                1429           1431
+Nigeria                          0                0                 0                0              0
+Pakistan                         3                1                 1                226            231
+All other Countries              6                1                 2                178            187
+Total (All countries and         82               40                42               2002           2166
+Arab League members)
+
+
+
+
+Antiboycott Glossary:
+
+Prohibited boycott-related requests describe those requests to take an action that would be
+prohibited under Section 760.2 of the EAR, mainly actions to enforce the secondary and tertiary
+aspects of a foreign unsanctioned boycott.
+
+Permissible boycott-related requests are for actions that fall outside the prohibitions of the EAR but
+still require compliance with some level of a foreign unsanctioned boycott.
+
+Amended boycott-related requests were ones that were prohibited as an initial matter but were
+subsequently adjusted and reclassified as permissible or as falling within an exception under the
+EAR.
+
+Boycott-related exceptions are requests to take actions that would otherwise be prohibited but are
+allowed under Section 760.3 of the EAR.
+
+
+
+
+                                                                        Bureau of Industry and Security | 39
+                                FY 2025 Annual Report
+
+
+
+
+####END OF REPORT####
+
+
+
+
+               Bureau of Industry and Security | 40
+

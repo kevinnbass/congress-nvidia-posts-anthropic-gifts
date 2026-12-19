@@ -1,0 +1,9 @@
+n	where	sentence	rests_on
+1	CARD	In the opening statement Senator Warren said that the Secretary refused to enforce the export control laws.	quote W4; T.opening
+2	CARD	The Bureau of Industry and Security's annual report for fiscal 2025 says penalties of approximately $324 million were imposed in calendar 2025, an 18-fold increase on approximately $16 million in 2024.	P.penalties
+3	CARD	The same report gives 162 indictments in calendar 2025 and 112 in 2024, and 1,840 end-use checks in fiscal 2025; the report for fiscal 2023 gives 1,509 and calls it the highest number in BIS history.	P.indictments; P.checks2025; P.checks2023
+4	CARD	The Secretary's written testimony, page 3, says penalties grew from $16 million in 2024 to $324 million in 2025.	P.testimony
+5	TEXT	The report names a $95 million penalty on Cadence Design Systems for exports to Entity List parties.	P.cadence
+6	TEXT	The report says the Bureau restricted the export of the Nvidia H20, which the Biden Administration had allowed to be exported unlicensed.	P.h20
+7	TEXT	None of these figures was said aloud at the hearing.	N.said_aloud; N.said_aloud_cspan; record/said_aloud.tsv
+8	TEXT	20 of the 24 senators who questioned the Secretary of Commerce have money from Anthropic's side; Anthropic was not named at the hearing.	not counted here: cards 1 and 5 of the entry BH2-senate-banking-lutnick-hearing-six-cards and the entry LH1-lutnick-hearing-the-h20-exchange of this repository

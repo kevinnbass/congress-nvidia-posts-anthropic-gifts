@@ -1,0 +1,30 @@
+element_id	part	text	rests_on
+kicker	kicker	Senate Banking · The Lutnick hearing · Dec. 17, 2026	H.date
+title	title	"Warren said Lutnick ""refused to enforce our export control laws."" The Bureau's annual report: penalties rose 18-fold."	quote W4; P.penalties
+big.num	big	$324 million	P.penalties
+big.label	big	"in export-control penalties in 2025, against $16 million in 2024. The Bureau's annual report calls it ""an 18-fold increase""."	P.penalties
+row1.who	row	Sen. Elizabeth Warren (D-Mass.)	quotes.tsv W4
+row1.when	row	opening statement	T.opening
+row1.text	row	"""... and he refused to enforce our export control laws ..."""	quotes.tsv W4
+row1.highlight1	highlight	and he refused to enforce our export control laws	quotes.tsv W4: the words the title quotes
+bar1.label	bars	Penalties	P.penalties; P.penalties
+bar1.a.when	bars	2024	P.penalties
+bar1.a.value	bars	$16 million	P.penalties
+bar1.b.when	bars	2025	P.penalties
+bar1.b.value	bars	$324 million	P.penalties
+bar2.label	bars	Indictments	P.indictments; P.indictments
+bar2.a.when	bars	2024	P.indictments
+bar2.a.value	bars	112	P.indictments
+bar2.b.when	bars	2025	P.indictments
+bar2.b.value	bars	162	P.indictments
+bar3.label	bars	End-use checks	P.checks2023; P.checks2025
+bar3.a.when	bars	fiscal 2023	P.checks2023
+bar3.a.value	bars	1,509	P.checks2023
+bar3.b.when	bars	fiscal 2025	P.checks2025
+bar3.b.value	bars	1,840	P.checks2025
+bars.note	bars	"The Bureau called fiscal 2023's 1,509 ""the highest number in BIS history""."	P.checks2023
+crop.picture	crop	crop.png	C.crop
+crop.highlight	highlight	In calendar year 2025, BIS imposed penalties of approximately $324 million (civil and criminal). This is an 18-fold increase in the penalties collected in 2024, which were approximately $16 million.	P.penalties: the report's two sentences the number and the bars rest on
+crop.caption	crop	Bureau of Industry and Security, FY 2025 Annual Report, page 3 of the PDF	C.crop; sources.tsv S3
+foot.bold	foot	"Lutnick's written testimony, page 3: penalties ""grew from $16 million in 2024 to $324 million in 2025""."	P.testimony
+foot.small1	foot	Sources: Senate Banking Committee webcast, Dec. 17, 2026, the words checked against the sound; the Bureau's annual reports for fiscal 2025 and 2023; Lutnick's written testimony.	sources.tsv

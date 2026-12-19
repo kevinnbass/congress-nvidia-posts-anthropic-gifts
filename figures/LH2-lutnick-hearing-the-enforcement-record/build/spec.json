@@ -1,0 +1,73 @@
+{
+ "kicker": "Senate Banking · The Lutnick hearing · Dec. 17, 2026",
+ "headline": [
+  [
+   "Warren said Lutnick \"refused to enforce our export control laws.\" ",
+   "ink"
+  ],
+  [
+   "The Bureau's annual report: penalties rose 18-fold.",
+   "accent"
+  ]
+ ],
+ "rows": [
+  {
+   "who": "Sen. Elizabeth Warren (D-Mass.)",
+   "when": "opening statement",
+   "quote_id": "W4",
+   "text": "\"... [[and he refused to enforce our export control laws]] ...\""
+  }
+ ],
+ "number": "$324 million",
+ "number_label": "in export-control penalties in 2025, against $16 million in 2024. The Bureau's annual report calls it \"an 18-fold increase\".",
+ "bars": [
+  {
+   "label": "Penalties",
+   "a_when": "2024",
+   "a_value": 16,
+   "a_text": "$16 million",
+   "b_when": "2025",
+   "b_value": 324,
+   "b_text": "$324 million"
+  },
+  {
+   "label": "Indictments",
+   "a_when": "2024",
+   "a_value": 112,
+   "a_text": "112",
+   "b_when": "2025",
+   "b_value": 162,
+   "b_text": "162"
+  },
+  {
+   "label": "End-use checks",
+   "a_when": "fiscal 2023",
+   "a_value": 1509,
+   "a_text": "1,509",
+   "b_when": "fiscal 2025",
+   "b_value": 1840,
+   "b_text": "1,840"
+  }
+ ],
+ "bars_note": "The Bureau called fiscal 2023's 1,509 \"the highest number in BIS history\".",
+ "crop": {
+  "image": "crop.png",
+  "caption": "Bureau of Industry and Security, FY 2025 Annual Report, page 3 of the PDF"
+ },
+ "foot_bold": "Lutnick's written testimony, page 3: penalties \"grew from $16 million in 2024 to $324 million in 2025\".",
+ "foot_small": [
+  "Sources: Senate Banking Committee webcast, Dec. 17, 2026, the words checked against the sound; the Bureau's annual reports for fiscal 2025 and 2023; Lutnick's written testimony."
+ ],
+ "order": [
+  "rows",
+  "num",
+  "bars",
+  "crop"
+ ],
+ "head_px": 50,
+ "num_px": 104,
+ "row_px": 33,
+ "row_pad": 11,
+ "label_px": 30,
+ "fonts_dir": "build/fonts"
+}

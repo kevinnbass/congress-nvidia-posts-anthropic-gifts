@@ -1,0 +1,7 @@
+key	value	what
+transcript_sha256	6b9cd423ed068fe4c149a21dc50580f78ce54b7647f3963172b4ad66a9c362b9	the copy of C-SPAN's caption transcript these counts were made from
+turns	590	its parts joined into turns by speaker label
+figures.turns	0	turns that carry one of the figures searched (324; 16 MILLION; 18-FOLD; 20-FOLD; 20X; 162; 112; 1,840; 1,509; 95 MILLION; CADENCE)
+near_hit_20_times.turns	1	turns with 20 TIMES, read in the committee's captions as another matter
+control.penalt.turns	5	turns the control PENALT is found in
+control.indictment.turns	7	turns the control INDICTMENT is found in
