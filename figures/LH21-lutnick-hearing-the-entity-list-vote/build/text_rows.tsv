@@ -1,0 +1,33 @@
+texts	sentence	rests_on
+long	The captions identify Megaspeed in questions and remarks from both parties at the December 17 hearing. Examples before Senator Britt’s turn include Senator Jack Reed in turn 83 and Senator Mike Rounds in turn 109.	W.l01; H.date; H.megaspeed; H.parties
+long	Senator Katie Britt asked how a company gets on the Entity List. Blacklist is the writer’s description of a list that imposes license requirements.	W.l02a; W.l02b; H.britt; H.parties; H.career; FR.standard; FR.scope; FR.terms
+long	Britt asked whether a majority or unanimity was required. The wording is a paraphrase of turn 405.	W.l03; H.question; H.britt; H.career
+long	Asked which voting threshold applied, Lutnick replied "I don't know." The statement does not establish what Lutnick knew about any particular company.	W.l04a; W.l04b; H.lutnick; H.answer; H.context; H.question
+long	Lutnick described career staff and a group decision. The quoted passage gives the Secretary’s account of personal involvement. In the Kim exchange Lutnick acknowledged that Commerce could initiate action.	W.l05a; W.l05b; W.l05c; W.l05d; W.l05e; H.career; H.context; H.answer; H.lutnick; H.kim
+long	The writer introduces the committee provisions.	W.l06; FR.panel; FR.vote; EAR.panel; EAR.vote
+long	The End-User Review Committee considers changes to the Entity List. This committee also handles other matters.	W.l07; FR.panel; EAR.panel; EAR.implementation
+long	Commerce chairs the committee.	W.l08; FR.panel; EAR.vote
+long	State, Defense and Energy participate. Treasury participates where appropriate.	W.l09; FR.panel; EAR.panel
+long	Any participating agency may propose an entry. A proposal to the chair and circulation by the chair are distinct. No date of circulation for this case is established here.	W.l10; EAR.proposal; EAR.circulation; FR.panel; H.kim; H.recommendation
+long	The committee decides additions by a majority vote.	W.l11a; W.l11b; FR.vote; EAR.vote
+long	At this committee a removal or modification requires a unanimous vote. Other bodies can decide matters taken to a higher level.	W.l12a; W.l12b; FR.vote; EAR.vote; EAR.publication
+long	This is an invitation to compare the two thresholds.	W.l13; FR.vote
+long	The sentence restates the majority threshold for an addition at the committee.	W.l14; FR.vote; FR.threshold
+long	The line about taking an entry off refers to unanimity at the committee. It does not describe every route for higher review.	W.l15; FR.vote; FR.threshold; EAR.escalate; EAR.publication
+long	A dissatisfied member agency may escalate in steps to the Advisory Committee on Export Policy, the Export Administration Review Board and ultimately the President.	W.l16; EAR.escalate; EAR.deadline; EAR.publication
+long	The two rules for votes at the committee appear in one sentence on printed page 76148.	W.l17; FR.vote; FR.panel
+long	The writer turns to the additions that the November notice reports. The notice does not give the date of a vote.	W.l18; FR.date; FR.effective; FR.total; H.date
+long	The November 25 notice attributes to the committee a decision to add seven entities.	W.l19a; W.l19b; FR.date; FR.total; FR.names
+long	Three principal names in the seven new entries include Megaspeed. The count is specific to this rule. A shared word does not establish common ownership.	W.l20; FR.total; FR.names; FR.megaspeed; FR.megaspeed_names
+long	The notice lists PT Megaspeed International under Malaysia.	W.l21; FR.names; FR.megaspeed_names; FR.amendment
+long	The notice lists Megaspeed International Pte. Ltd. under Singapore.	W.l22; FR.names; FR.megaspeed_names; FR.amendment
+long	The notice lists Megaspeed (Thailand) Co., Ltd. under Thailand.	W.l23; FR.names; FR.megaspeed_names; FR.amendment
+long	The rule took effect November 23, 2026. From that date to the December 17 hearing, seven days remained in November and seventeen followed in December, a difference of 24 calendar days. Publication was November 25.	W.l24; FR.effective; FR.date; H.date
+long	For these entries the notice requires a license for all items subject to the Export Administration Regulations, with a presumption of denial. A savings clause covers certain shipments already in transit.	W.l25a; W.l25b; FR.terms; FR.scope; FR.savings
+long	The notice describes a significant risk of involvement in diversion of advanced computing commodities to unauthorized end uses or end users. The writer refers to the risk of diversion to unauthorized end users.	W.l26; FR.risk; FR.standard
+long	The writer introduces a comparison of the hearing with the rule.	W.l27; H.date; FR.effective
+long	Megaspeed appears repeatedly in the captions. Several turns can belong to one exchange.	W.l28; H.megaspeed; H.parties; H.kim
+long	The rule names Commerce, State, Defense and Energy, and Treasury where appropriate. No attendance or vote tally is inferred.	W.l29; FR.panel; EAR.panel; EAR.vote
+long	The three entries with Megaspeed in the name became effective before the December 17 hearing.	W.l30; FR.effective; FR.total; FR.megaspeed; FR.megaspeed_names; H.date
+long	The closing question contrasts a committee vote with a single official’s decision. Commerce may initiate consideration. Disputes can go beyond the committee.	W.l31; FR.panel; FR.vote; EAR.escalate; EAR.publication; EAR.proposal; H.kim
+long	The closing line invites readers to compare the two thresholds, seven entries and committee composition in the cited materials.	W.l32; FR.vote; FR.names; FR.total; EAR.panel; FR.panel

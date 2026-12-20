@@ -1,0 +1,9 @@
+texts	sentence	rests_on
+	The End-User Review Committee decides whether to add an entry to the Entity List by majority vote. The committee requires unanimity to remove or modify an entry.	FR.vote; FR.threshold; EAR.vote; EAR.background
+	Commerce chairs the committee. State, Defense and Energy participate. Treasury participates where appropriate.	FR.panel; EAR.panel; EAR.vote
+	A member agency dissatisfied with the vote may take the matter to the Advisory Committee on Export Policy.	EAR.escalate; EAR.deadline; EAR.publication
+	The notice was published November 25, 2026. The rule took effect on November 23, 2026.	FR.date; FR.effective; FR.filed
+	Three of the seven entries in this rule contain Megaspeed in the principal name.	FR.total; FR.names; FR.megaspeed; FR.megaspeed_names
+	The notice lists PT Megaspeed International under Malaysia, Megaspeed International Pte. Ltd. under Singapore and Megaspeed (Thailand) Co., Ltd. under Thailand.	FR.names; FR.megaspeed_names; FR.destinations; FR.amendment
+	The rule identifies significant risk of diversion to unauthorized end uses or end users.	FR.risk; FR.standard; FR.terms; FR.savings
+	The published rule describes the voting thresholds and gives no tally.	FR.vote; FR.threshold; FR.vote_words; FR.total

@@ -263,6 +263,7 @@ Each folder under `figures/` holds one figure as built, the table of every strin
 | Sanders and Van Hollen called for a pause on advanced AI. Neither written post names S. 5493. | [figures/LH19-the-pause-bill/](figures/LH19-the-pause-bill/) |
 | On May 8, 2025, the Senate sent S. 1705 to Cramer’s own committee | [figures/LH15-lutnick-hearing-the-bill-in-their-own-committee/](figures/LH15-lutnick-hearing-the-bill-in-their-own-committee/) |
 | Nvidia warned that rivals could gain. In 2026 it told the SEC they had. | [figures/LH20-nvidia-the-ecosystem-warning/](figures/LH20-nvidia-the-ecosystem-warning/) |
+| A majority to add an entry. Unanimity to remove or modify it. | [figures/LH21-lutnick-hearing-the-entity-list-vote/](figures/LH21-lutnick-hearing-the-entity-list-vote/) |
 
 ## Notes on posts
 

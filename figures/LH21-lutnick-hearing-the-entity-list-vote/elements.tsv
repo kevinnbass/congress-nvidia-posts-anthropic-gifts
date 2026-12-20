@@ -1,0 +1,36 @@
+element_id	part	id	kind	text	source	x	y	width	height	style	rests_on
+mast.date	text	mast.date	text	PUBLISHED NOV. 25, 2026	FR.date	1751	54	1114	70	kicker	FR.date
+mast.subject	text	mast.subject	text	ENTITY LIST  ·  VOTING RULES	FR.vote FR.threshold	135	55	1279	56	kicker	FR.vote; FR.threshold
+mast.rule	rule	mast.rule	rule		FR.date FR.vote	135	170	2730	4	rule	FR.date; FR.vote
+title.add	text	title.add	text	A majority to add an entry.	FR.vote FR.threshold	133	250	2087	166	headline	FR.vote; FR.threshold
+title.change	text	title.change	text	Unanimity to remove or modify it.	FR.vote FR.threshold	135	438	2658	166	outcome	FR.vote; FR.threshold
+chair	text	chair	text	Commerce chairs the End-User Review Committee.	FR.panel	135	657	2599	83	intro	FR.panel
+rule.crop	crop	rule.crop	crop	The End-User Review Committee (ERC), composed of representatives of the Departments of Commerce (Chair), State, Defense, Energy and, where appropriate, the Treasury, makes all decisions regarding additions to, removals from, or other modifications to the Entity List. The ERC makes all decisions to add an entry to the Entity List by majority vote and makes all decisions to remove or modify an entry by unanimous vote.	FR.panel FR.vote FR.threshold	135	814	1575	1107	crop1.png	FR.panel; FR.vote; FR.threshold
+panel	text	panel	text	State, Defense and Energy also sit on the committee.	FR.panel	1780	827	875	308	body	FR.panel
+treasury	text	treasury	text	Treasury joins where appropriate.	FR.panel	1780	1222	871	210	body	FR.panel
+committee.rule	rule	committee.rule	rule		FR.panel EAR.escalate	1780	1458	1085	4	rule	FR.panel; EAR.escalate
+escalation	text	escalation	text	A member agency may refer a disputed vote to the Advisory Committee on Export Policy.	EAR.escalate	1780	1517	946	557	body	EAR.escalate
+rule.mark.1	highlight	rule.mark.1	highlight	majority vote	FR.vote FR.threshold	436	1627	508	87	accent at 44%	FR.vote; FR.threshold
+rule.mark.2	highlight	rule.mark.2	highlight	unanimous vote	FR.vote FR.threshold	275	1807	638	87	accent at 44%	FR.vote; FR.threshold
+crop.rule	rule	crop.rule	rule		FR.vote FR.panel	135	1921	1575	4	rule	FR.vote; FR.panel
+record.label	text	record.label	text	Federal Register  ·  91 FR 76148	FR.date FR.vote	135	1972	1120	76	credit	FR.date; FR.vote
+case.rule	rule	case.rule	rule		FR.total FR.date	135	2130	2730	4	rule	FR.total; FR.date
+case.effective	text	case.effective	text	EFFECTIVE NOV. 23, 2026	FR.effective	1765	2199	1100	70	kicker	FR.effective
+case.section	text	case.section	text	THIS RULE’S ADDITIONS	FR.total FR.effective	135	2200	1016	56	kicker	FR.total; FR.effective
+case.bar	rule	case.bar	rule		FR.megaspeed FR.total	135	2324	19	241	accent	FR.megaspeed; FR.total
+case.number	text	case.number	text	3 of 7	FR.total FR.names FR.megaspeed	215	2333	734	204	amount	FR.total; FR.names; FR.megaspeed
+case.label	text	case.label	text	new entries include “Megaspeed” in the name.	FR.total FR.names FR.megaspeed	1110	2336	1430	234	label	FR.total; FR.names; FR.megaspeed
+case.label.emphasis	emphasis	case.label.emphasis	emphasis	“Megaspeed”	FR.total FR.names FR.megaspeed	1110	2462	752	108	accent_text	FR.total; FR.names; FR.megaspeed
+names.top	rule	names.top	rule		FR.names	135	2622	2730	4	rule	FR.names
+case.1.destination	text	case.1.destination	text	Malaysia	FR.names	135	2657	415	95	country	FR.names
+case.1.name	text	case.1.name	text	PT Megaspeed International	FR.names FR.megaspeed	890	2658	1284	95	entity	FR.names; FR.megaspeed
+names.mid1	rule	names.mid1	rule		FR.names	135	2773	2730	4	rule	FR.names
+case.2.destination	text	case.2.destination	text	Singapore	FR.names	135	2808	478	96	country	FR.names
+case.2.name	text	case.2.name	text	Megaspeed International Pte. Ltd.	FR.names FR.megaspeed	890	2809	1531	95	entity	FR.names; FR.megaspeed
+names.mid2	rule	names.mid2	rule		FR.names	135	2924	2730	4	rule	FR.names
+case.3.name	text	case.3.name	text	Megaspeed (Thailand) Co., Ltd.	FR.names FR.megaspeed	890	2952	1428	103	entity	FR.names; FR.megaspeed
+case.3.destination	text	case.3.destination	text	Thailand	FR.names	135	2959	405	76	country	FR.names
+foot.rule	rule	foot.rule	rule		FR.names FR.risk	135	3075	2730	4	rule	FR.names; FR.risk
+risk	text	risk	text	The rule cites a significant risk of diversion of advanced computing commodities to unauthorized end uses or end users.	FR.risk	135	3130	2698	197	foot	FR.risk
+tally	text	tally	text	The rule gives no vote tally.	FR.vote FR.threshold FR.vote_words	135	3358	1125	84	limit	FR.vote; FR.threshold; FR.vote_words
+sources	text	sources	text	91 FR 76148–50  ·  15 CFR part 744, supp. 5	FR.date FR.risk FR.vote_words EAR.escalate	1318	3365	1547	74	credit	FR.date; FR.risk; FR.vote_words; EAR.escalate

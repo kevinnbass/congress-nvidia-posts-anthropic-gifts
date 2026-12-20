@@ -1,0 +1,78 @@
+{
+  "size": [
+    3000,
+    3540
+  ],
+  "sources": {
+    "FR.date": "Federal Register, vol. 91, p. 76148, November 25, 2026",
+    "FR.effective": "91 FR 76148, Dates",
+    "FR.panel": "91 FR 76148, The Entity List, committee membership",
+    "FR.vote": "91 FR 76148, The Entity List, voting sentence",
+    "FR.threshold": "91 FR 76148, voting thresholds for additions, removals and modifications",
+    "FR.names": "91 FR 76149, the seven listed names by destination",
+    "FR.total": "91 FR 76148, decision to add seven entities",
+    "FR.megaspeed": "91 FR 76149, entry names containing Megaspeed",
+    "FR.risk": "91 FR 76149, stated reason for the additions",
+    "EAR.escalate": "15 CFR part 744, supplement no. 5, procedures for committee decisions",
+    "FR.vote_words": "91 FR 76148–50, references to votes in the published rule"
+  },
+  "rules": [
+    ["mast.rule",135,170,2730,4,"rule","FR.date FR.vote"],
+    ["committee.rule",1780,1458,1085,4,"rule","FR.panel EAR.escalate"],
+    ["crop.rule",135,1921,1575,4,"rule","FR.vote FR.panel"],
+    ["case.rule",135,2130,2730,4,"rule","FR.total FR.date"],
+    ["case.bar",135,2324,19,241,"accent","FR.megaspeed FR.total"],
+    ["names.top",135,2622,2730,4,"rule","FR.names"],
+    ["names.mid1",135,2773,2730,4,"rule","FR.names"],
+    ["names.mid2",135,2924,2730,4,"rule","FR.names"],
+    ["foot.rule",135,3075,2730,4,"rule","FR.names FR.risk"]
+  ],
+  "text": [
+    ["mast.subject","kicker",135,110,"ENTITY LIST  ·  VOTING RULES","FR.vote FR.threshold"],
+    ["mast.date","kicker",2865,110,"PUBLISHED NOV. 25, 2026","FR.date","","right"],
+    ["title.add","headline",135,374,"A majority to add an entry.","FR.vote FR.threshold"],
+    ["title.change","outcome",135,562,"Unanimity to remove or modify it.","FR.vote FR.threshold"],
+    ["chair","intro",135,739,"Commerce chairs the End-User Review Committee.","FR.panel"],
+    ["panel","body",1780,902,"State, Defense and\nEnergy also sit on\nthe committee.","FR.panel"],
+    ["treasury","body",1780,1296,"Treasury joins\nwhere appropriate.","FR.panel"],
+    ["escalation","body",1780,1590,"A member agency\nmay refer a disputed\nvote to the Advisory\nCommittee on\nExport Policy.","EAR.escalate"],
+    ["record.label","credit",135,2030,"Federal Register  ·  91 FR 76148","FR.date FR.vote"],
+    ["case.section","kicker",135,2255,"THIS RULE’S ADDITIONS","FR.total FR.effective"],
+    ["case.effective","kicker",2865,2255,"EFFECTIVE NOV. 23, 2026","FR.effective","","right"],
+    ["case.number","amount",215,2534,"3 of 7","FR.total FR.names FR.megaspeed"],
+    ["case.label","label",1110,2421,"new entries include\n“Megaspeed” in the name.","FR.total FR.names FR.megaspeed","“Megaspeed”"],
+    ["case.1.destination","country",135,2732,"Malaysia","FR.names"],
+    ["case.1.name","entity",890,2732,"PT Megaspeed International","FR.names FR.megaspeed"],
+    ["case.2.destination","country",135,2883,"Singapore","FR.names"],
+    ["case.2.name","entity",890,2883,"Megaspeed International Pte. Ltd.","FR.names FR.megaspeed"],
+    ["case.3.destination","country",135,3034,"Thailand","FR.names"],
+    ["case.3.name","entity",890,3034,"Megaspeed (Thailand) Co., Ltd.","FR.names FR.megaspeed"],
+    ["risk","foot",135,3199,"The rule cites a significant risk of diversion of advanced\ncomputing commodities to unauthorized end uses or end users.","FR.risk"],
+    ["tally","limit",135,3423,"The rule gives no vote tally.","FR.vote FR.threshold FR.vote_words"],
+    ["sources","credit",2865,3423,"91 FR 76148–50  ·  15 CFR part 744, supp. 5","FR.date FR.risk FR.vote_words EAR.escalate","","right"]
+  ],
+  "crops": [
+    {
+      "id": "rule",
+      "source": "FR.panel FR.vote FR.threshold",
+      "crop": "crop1.png",
+      "file": "record/2026-23999.pdf",
+      "sha256": "c7601db5e3db0fee2405af5ae4cf25cf3ba1effa374a7b69b923977fbcdd3af1",
+      "page": 1,
+      "box_pt": [
+        395,
+        508,
+        570,
+        631
+      ],
+      "x": 135,
+      "y": 814,
+      "width": 1575,
+      "sentence": "The ERC makes all decisions to add an entry to the Entity List by majority vote and makes all decisions to remove or modify an entry by unanimous vote.",
+      "emphasis": [
+        "majority vote",
+        "unanimous vote"
+      ]
+    }
+  ]
+}
