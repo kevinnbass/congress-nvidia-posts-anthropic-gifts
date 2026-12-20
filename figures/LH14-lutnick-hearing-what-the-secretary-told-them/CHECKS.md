@@ -102,7 +102,7 @@ ok     "Cortez Masto" without its span: expected a fault in layout; faults in: l
 ok     the spans' rule lets them break: expected a fault in layout; faults in: layout, manifest [check: FAIL (15 tests, 2 faults)]
 ok     "18-fold" broken over two lines: expected a fault in layout; faults in: layout, manifest [check: FAIL (15 tests, 2 faults)]
 ok     item 1 not naming LH12 among the entries left out: expected a fault in limits; faults in: limits, manifest [check: FAIL (15 tests, 2 faults)]
-ok     LH2's "2024 was a low year." not copied: expected a fault in limits; faults in: limits, manifest [check: FAIL (15 tests, 2 faults)]
+ok     LH2's "2024 was a low year." not copied: expected a fault in limits; faults in: limits, text, manifest [check: FAIL (15 tests, 3 faults)]
 ok     LH8's "The State Department disagreed" not copied: expected a fault in limits; faults in: limits, manifest [check: FAIL (15 tests, 2 faults)]
 ok     a copied sentence with no row L.* in record.tsv: expected a fault in limits; faults in: limits, manifest [check: FAIL (15 tests, 2 faults)]
 ok     a number in LIMITS.md no row of record.tsv holds: expected a fault in limits; faults in: limits, manifest [check: FAIL (15 tests, 2 faults)]

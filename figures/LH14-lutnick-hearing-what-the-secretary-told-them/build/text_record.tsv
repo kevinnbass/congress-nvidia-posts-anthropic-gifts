@@ -31,7 +31,7 @@ T.pentagon	LH8-lutnick-hearing-the-pentagon-approved	claims.tsv	2	Under oath, th
 T.sworn	LH8-lutnick-hearing-the-pentagon-approved	LIMITS.md	2	That the Pentagon approved the licenses is the Secretary's sworn statement at this hearing
 T.nodoc	LH8-lutnick-hearing-the-pentagon-approved	LIMITS.md	2	No document held here shows the Department of War's recommendation on any H200 license.
 W.brought_claim		the texts	claim; medium	"The senators brought charges to the Lutnick hearing"
-W.three_hours_charges		the texts	long	"The senators had three hours of charges."
+W.three_hours_charges		the texts	long	"At the Senate Banking Committee's hearing, the senators had three hours of charges for Howard Lutnick."
 W.numbers_claim		the texts	claim; medium; long	"Lutnick brought numbers."
 W.set_claim		the texts	claim	"I set seven of"
 W.set		the texts	medium; long	"So I set seven of"
@@ -70,3 +70,5 @@ W.committee		the texts	long	"And a committee that had three hours to check any o
 W.repo		the texts	long	"Check the repo for all seven statements and the record beside each"
 W.chatbot		the texts	long	"paste the link into a chatbot and ask it what Lutnick told your senator."
 W.address		the texts	long	"ask it what Lutnick told your senator. https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts"
+T.lutnick_name	LH1-lutnick-hearing-the-h20-exchange	elements.tsv	row2.who	Secretary Howard Lutnick
+W.low_2024		the texts	long	"And the starting year was a low one: the fiscal year before it had nearly as much in civil penalties as all of last year."

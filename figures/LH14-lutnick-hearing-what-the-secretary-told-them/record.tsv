@@ -91,7 +91,7 @@ T.pentagon	Under oath, the Secretary answered: "The Pentagon approved them as we
 T.sworn	That the Pentagon approved the licenses is the Secretary's sworn statement at this hearing	../LH8-lutnick-hearing-the-pentagon-approved/LIMITS.md, item 2 of "What cuts against the card" (copied letter for letter)	LH8-lutnick-hearing-the-pentagon-approved
 T.nodoc	No document held here shows the Department of War's recommendation on any H200 license.	../LH8-lutnick-hearing-the-pentagon-approved/LIMITS.md, item 2 of "What cuts against the card" (copied letter for letter)	LH8-lutnick-hearing-the-pentagon-approved
 W.brought_claim	"The senators brought charges to the Lutnick hearing"	the texts posted with the card (claim; medium): their own words	
-W.three_hours_charges	"The senators had three hours of charges."	the texts posted with the card (long): their own words	
+W.three_hours_charges	"At the Senate Banking Committee's hearing, the senators had three hours of charges for Howard Lutnick."	the texts posted with the card (long): their own words	
 W.numbers_claim	"Lutnick brought numbers."	the texts posted with the card (claim; medium; long): their own words	
 W.set_claim	"I set seven of"	the texts posted with the card (claim): their own words	
 W.set	"So I set seven of"	the texts posted with the card (medium; long): their own words	
@@ -130,6 +130,8 @@ W.committee	"And a committee that had three hours to check any of it."	the texts
 W.repo	"Check the repo for all seven statements and the record beside each"	the texts posted with the card (long): their own words	
 W.chatbot	"paste the link into a chatbot and ask it what Lutnick told your senator."	the texts posted with the card (long): their own words	
 W.address	"ask it what Lutnick told your senator. https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts"	the texts posted with the card (long): their own words	
+T.lutnick_name	Secretary Howard Lutnick	../LH1-lutnick-hearing-the-h20-exchange/elements.tsv, row row2.who (copied letter for letter)	LH1-lutnick-hearing-the-h20-exchange
+W.low_2024	"And the starting year was a low one: the fiscal year before it had nearly as much in civil penalties as all of last year."	the texts posted with the card (long): their own words	
 L.1.4	Two words for one increase.	../LH2-lutnick-hearing-the-enforcement-record/LIMITS.md, item 4 of "What cuts against the card" (copied letter for letter; printed in this entry's LIMITS.md, item 2, under row 1)	LH2-lutnick-hearing-the-enforcement-record
 L.1.4.2	The Bureau's report says "an 18-fold increase"; the Secretary's written testimony says "a 20-fold increase" (rows P.penalties and P.testimony).	../LH2-lutnick-hearing-the-enforcement-record/LIMITS.md, item 4 of "What cuts against the card" (copied letter for letter; printed in this entry's LIMITS.md, item 2, under row 1)	LH2-lutnick-hearing-the-enforcement-record
 L.1.1	2024 was a low year.	../LH2-lutnick-hearing-the-enforcement-record/LIMITS.md, item 1 of "What cuts against the card" (copied letter for letter; printed in this entry's LIMITS.md, item 2, under row 1)	LH2-lutnick-hearing-the-enforcement-record
