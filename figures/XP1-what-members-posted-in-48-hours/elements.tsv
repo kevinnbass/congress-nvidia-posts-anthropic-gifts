@@ -1,0 +1,103 @@
+element_id	part	drawn	text	rests_on
+kicker	kicker	yes	CONGRESS ON X   ·   94 POSTS   ·   DEC. 17–19, 2026   ·   48 HOURS	labels.kicker; roster.posts
+top	rule	yes	line	layout
+title	title	yes	Whose committees received gifts?	labels.title
+scope1	scope	yes	Posts mentioned AI, chips or export controls, Nvidia, Lutnick or	labels.scope1
+scope2	scope	yes	the Dec. 17 hearing, China and technology, Big Tech or data centers.	labels.scope2
+accent	rule	yes	accent	layout
+distinct	number	yes	49	roster.distinct
+lead	lead	yes	of the 62 members we found had committees	labels.lead; roster.members
+sublead	sublead	yes	that received gifts linked to Anthropic.	labels.sublead
+counts	counts	yes	Employees  39       ·       AnthroPAC  17       ·       Lobbyists  31	labels.counts; roster.employees; roster.anthropac; roster.lobbyists
+line.111	rule	yes	line	layout
+count.111	heading	yes	12	roster.111
+111	heading	yes	All three	labels.111
+name.A000380	name	yes	Gabe Amo	roster.A000380; roster.111
+name.B001305	name	yes	Ted Budd	roster.B001305; roster.111
+name.C001095	name	yes	Tom Cotton	roster.C001095; roster.111
+name.C001096	name	yes	Kevin Cramer	roster.C001096; roster.111
+name.H001101	name	yes	Pat Harrigan	roster.H001101; roster.111
+name.L000607	name	yes	Sam T. Liccardo	roster.L000607; roster.111
+name.M001243	name	yes	David McCormick	roster.M001243; roster.111
+name.M001242	name	yes	Bernie Moreno	roster.M001242; roster.111
+name.R000618	name	yes	Pete Ricketts	roster.R000618; roster.111
+name.S001227	name	yes	Eric Schmitt	roster.S001227; roster.111
+name.S001232	name	yes	Tim Sheehy	roster.S001232; roster.111
+name.T000482	name	yes	Lori Trahan	roster.T000482; roster.111
+line.101	rule	yes	line	layout
+count.101	heading	yes	10	roster.101
+101	heading	yes	Employees + lobbyists	labels.101
+name.C001056	name	yes	John Cornyn	roster.C001056; roster.101
+name.H001089	name	yes	Josh Hawley	roster.H001089; roster.101
+name.H000273	name	yes	John W. Hickenlooper	roster.H000273; roster.101
+name.K000394	name	yes	Andy Kim	roster.K000394; roster.101
+name.K000391	name	yes	Raja Krishnamoorthi	roster.K000391; roster.101
+name.C001113	name	yes	Catherine Cortez Masto	roster.C001113; roster.101
+name.R000608	name	yes	Jacky Rosen	roster.R000608; roster.101
+name.R000579	name	yes	Patrick Ryan	roster.R000579; roster.101
+name.S001208	name	yes	Elissa Slotkin	roster.S001208; roster.101
+name.W000437	name	yes	Roger F. Wicker	roster.W000437; roster.101
+line.100	rule	yes	line	layout
+count.100	heading	yes	14	roster.100
+100	heading	yes	Employees only	labels.100
+name.A000381	name	yes	Yassamin Ansari	roster.A000381; roster.100
+name.B001288	name	yes	Cory A. Booker	roster.B001288; roster.100
+name.M001232	name	yes	April McClain Delaney	roster.M001232; roster.100
+name.G000602	name	yes	Laura Gillen	roster.G000602; roster.100
+name.G000583	name	yes	Josh Gottheimer	roster.G000583; roster.100
+name.H001081	name	yes	Jahana Hayes	roster.H001081; roster.100
+name.K000389	name	yes	Ro Khanna	roster.K000389; roster.100
+name.L000596	name	yes	Anna Paulina Luna	roster.L000596; roster.100
+name.M000133	name	yes	Edward J. Markey	roster.M000133; roster.100
+name.M001238	name	yes	Sarah McBride	roster.M001238; roster.100
+name.M001227	name	yes	Jennifer L. McClellan	roster.M001227; roster.100
+name.S000033	name	yes	Bernard Sanders	roster.S000033; roster.100
+name.S001211	name	yes	Greg Stanton	roster.S001211; roster.100
+name.V000128	name	yes	Chris Van Hollen	roster.V000128; roster.100
+line.110	rule	yes	line	layout
+count.110	heading	yes	3	roster.110
+110	heading	yes	Employees + PAC	labels.110
+name.B001277	name	yes	Richard Blumenthal	roster.B001277; roster.110
+name.F000480	name	yes	Vince Fong	roster.F000480; roster.110
+name.M001225	name	yes	Kevin Mullin	roster.M001225; roster.110
+line.011	rule	yes	line	layout
+count.011	heading	yes	1	roster.011
+011	heading	yes	PAC + lobbyists	labels.011
+name.F000472	name	yes	Scott Franklin	roster.F000472; roster.011
+line.010	rule	yes	line	layout
+count.010	heading	yes	1	roster.010
+010	heading	yes	PAC only	labels.010
+name.S000148	name	yes	Charles E. Schumer	roster.S000148; roster.010
+line.001	rule	yes	line	layout
+count.001	heading	yes	8	roster.001
+001	heading	yes	Lobbyists only	labels.001
+name.B001316	name	yes	Eric Burlison	roster.B001316; roster.001
+name.F000484	name	yes	Randy Fine	roster.F000484; roster.001
+name.G000574	name	yes	Ruben Gallego	roster.G000574; roster.001
+name.M001218	name	yes	Richard McCormick	roster.M001218; roster.001
+name.P000622	name	yes	Jimmy Patronis	roster.P000622; roster.001
+name.S001190	name	yes	Bradley Scott Schneider	roster.S001190; roster.001
+name.T000478	name	yes	Claudia Tenney	roster.T000478; roster.001
+name.W000802	name	yes	Sheldon Whitehouse	roster.W000802; roster.001
+line.000	rule	yes	line	layout
+count.000	heading0	yes	13	roster.000
+000	heading0	yes	No gift on these lines	labels.000
+name.C001072	name	yes	André Carson	roster.C001072; roster.000
+name.C001115	name	yes	Michael Cloud	roster.C001115; roster.000
+name.C001114	name	yes	John R. Curtis	roster.C001114; roster.000
+name.E000301	name	yes	Sarah Elfreth	roster.E000301; roster.000
+name.H001098	name	yes	Abraham J. Hamadeh	roster.H001098; roster.000
+name.H001102	name	yes	Mark Harris	roster.H001102; roster.000
+name.J000305	name	yes	Sara Jacobs	roster.J000305; roster.000
+name.K000400	name	yes	Sydney Kamlager-Dove	roster.K000400; roster.000
+name.L000593	name	yes	Mike Levin	roster.L000593; roster.000
+name.W000797	name	yes	Debbie Wasserman Schultz	roster.W000797; roster.000
+name.T000474	name	yes	Norma J. Torres	roster.T000474; roster.000
+name.W000817	name	yes	Elizabeth Warren	roster.W000817; roster.000
+name.W000795	name	yes	Joe Wilson	roster.W000795; roster.000
+bottom	rule	yes	line	layout
+foot1	foot	yes	Employee ties from filings. Employees and named lobbyists gave personally.	labels.foot1
+foot2	source	yes	Committees include joint fundraisers. Gifts since Jan. 1, 2025.	labels.foot2
+foot3	source	yes	Members' X captions, even brief mentions on any side. Coverage has gaps.	labels.foot3
+foot4	source	yes	X from 8:25:31 PM CST on Dec. 17. FEC and LD-203 cutoffs in 2026	labels.foot4
+foot5	source	yes	Employees Dec. 9     ·     AnthroPAC Oct. 14     ·     Lobbyists June 30	labels.foot5

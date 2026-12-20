@@ -1,0 +1,5 @@
+quotation	source_id	place_in_the_source	printed_in
+AI Researcher	FEC-1952424	FEC file 1952424 line 3, employer field, also in record/fec_lines.tsv	LIMITS.md
+Antropic	FEC-1952424	FEC file 1952424 line 3, occupation field, also in record/fec_lines.tsv	LIMITS.md
+ANTHROPIC	FEC-1994385	FEC file 1994385 line 45, occupation field, also in record/fec_lines.tsv	LIMITS.md
+ANTHROPIC PBC	FEC-1994385	FEC file 1994385 line 48, employer field, also in record/fec_lines.tsv	LIMITS.md

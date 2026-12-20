@@ -1,0 +1,12 @@
+n	where	sentence	rests_on
+1	CARD	We found 94 posts by 62 members of Congress in 48 hours, from Dec. 17 to Dec. 19, 2026.	roster.posts; roster.members; labels.kicker; labels.foot4
+2	CARD	The posts mentioned AI, chips or export controls, Nvidia, Howard Lutnick or the Dec. 17 hearing, China and technology, Big Tech or data centers.	labels.scope1; labels.scope2; labels.foot3
+3	CARD	Of the 62 members we found, 49 had committees that received gifts in at least one of the three categories.	roster.members; roster.distinct; labels.lead; labels.sublead
+4	CARD	Personal gifts classified as coming from Anthropic employees reached committees tied to 39 members.	roster.employees; labels.foot1; labels.foot5
+5	CARD	The study counts 17 members using AnthroPAC’s reports and the adjustments described in the filing notes.	roster.anthropac; labels.foot5
+6	CARD	Lobbyists named in filings for Anthropic gave personally to committees tied to 31 members.	roster.lobbyists; labels.foot1; labels.foot5
+7	CARD	Committees include joint fundraisers and the count begins on Jan. 1, 2025.	labels.foot2
+8	CARD	Committees tied to 12 members appear in all three categories under the study’s filing rules.	roster.111
+9	CARD	For 13 members we found no positive gift amount in these categories.	roster.000
+10	CARD	The search includes brief mentions on all sides and has coverage gaps.	labels.foot3
+11	CARD	The 2026 cutoffs are Dec. 9 for employee reports, Oct. 14 for AnthroPAC reports and June 30 for lobbyist contributions.	labels.foot4; labels.foot5

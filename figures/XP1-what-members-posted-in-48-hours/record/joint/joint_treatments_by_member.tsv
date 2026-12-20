@@ -1,0 +1,63 @@
+member_key	bioguide	member	employee_study_usd	counted_whole_usd	traced_own_usd	notice_usd	share_usd	A_PAC	A_named_lobbyist	emp_study	any_study	emp_traced_own	any_traced_own	emp_drop_whole	any_drop_whole	emp_drop_whole_and_routed_notices	any_drop_whole_and_routed_notices	emp_drop_those_and_share	any_drop_those_and_share
+ricketts	R000618	Pete Ricketts	234500.00	200000.00	67000.00	0.00	34000.00	1	1	1	1	1	1	1	1	1	1	1	1
+cotton	C001095	Tom Cotton	106000.00	67500.00	43000.00	0.00	0.00	1	1	1	1	1	1	1	1	1	1	1	1
+wicker	W000437	Roger F. Wicker	112000.00	75000.00	5000.00	0.00	0.00	0	1	1	1	1	1	1	1	1	1	1	1
+blumenthal	B001277	Richard Blumenthal	107000.00	71000.00	64000.00	0.00	0.00	1	0	1	1	1	1	1	1	1	1	1	1
+mccormick	M001243	David McCormick	91000.00	91000.00	91000.00	0.00	0.00	1	1	1	1	1	1	0	1	0	1	0	1
+hickenlooper	H000273	John W. Hickenlooper	91000.00	60000.00	60000.00	0.00	0.00	0	1	1	1	1	1	1	1	1	1	1	1
+budd	B001305	Ted Budd	86000.00	86000.00	55500.00	0.00	0.00	1	1	1	1	1	1	0	1	0	1	0	1
+vanhollen	V000128	Chris Van Hollen	84000.00	84000.00	84000.00	0.00	0.00	0	0	1	1	1	1	0	0	0	0	0	0
+schmitt	S001227	Eric Schmitt	60123.00	60123.00	12000.00	0.00	0.00	1	1	1	1	1	1	0	1	0	1	0	1
+cramer	C001096	Kevin Cramer	57000.00	50000.00	0.00	0.00	0.00	1	1	1	1	1	1	1	1	1	1	1	1
+sheehy	S001232	Tim Sheehy	52000.00	52000.00	2000.00	0.00	0.00	1	1	1	1	1	1	0	1	0	1	0	1
+mcclellan	M001227	Jennifer L. McClellan	54500.00	0.00	0.00	0.00	0.00	0	0	1	1	1	1	1	1	1	1	1	1
+booker	B001288	Cory A. Booker	48050.00	43000.00	43000.00	0.00	0.00	0	0	1	1	1	1	1	1	1	1	1	1
+trahan	T000482	Lori Trahan	43500.00	0.00	0.00	0.00	0.00	1	1	1	1	1	1	1	1	1	1	1	1
+liccardo	L000607	Sam T. Liccardo	43500.00	24500.00	24500.00	0.00	0.00	1	1	1	1	1	1	1	1	1	1	1	1
+khanna	K000389	Ro Khanna	52300.00	0.00	0.00	0.00	0.00	0	0	1	1	1	1	1	1	1	1	1	1
+mullin	M001225	Kevin Mullin	39000.00	0.00	0.00	0.00	0.00	1	0	1	1	1	1	1	1	1	1	1	1
+ryan	R000579	Patrick Ryan	39000.00	0.00	0.00	0.00	0.00	0	1	1	1	1	1	1	1	1	1	1	1
+krishnamoorthi	K000391	Raja Krishnamoorthi	37035.00	2000.00	2000.00	0.00	0.00	0	1	1	1	1	1	1	1	1	1	1	1
+markey	M000133	Edward J. Markey	36000.00	32500.00	32500.00	3500.00	0.00	0	0	1	1	1	1	1	1	0	0	0	0
+amo	A000380	Gabe Amo	29250.00	0.00	0.00	0.00	0.00	1	1	1	1	1	1	1	1	1	1	1	1
+mcbride	M001238	Sarah McBride	21000.00	0.00	0.00	0.00	0.00	0	0	1	1	1	1	1	1	1	1	1	1
+moreno	M001242	Bernie Moreno	16000.00	16000.00	0.00	0.00	0.00	1	1	1	1	0	1	0	1	0	1	0	1
+gottheimer	G000583	Josh Gottheimer	24000.00	0.00	0.00	0.00	0.00	0	0	1	1	1	1	1	1	1	1	1	1
+ansari	A000381	Yassamin Ansari	14000.00	0.00	0.00	10500.00	0.00	0	0	1	1	1	1	1	1	1	1	1	1
+delaney	M001232	April McClain Delaney	14000.00	0.00	0.00	0.00	0.00	0	0	1	1	1	1	1	1	1	1	1	1
+cornyn	C001056	John Cornyn	7000.00	3500.00	3500.00	0.00	0.00	0	1	1	1	1	1	1	1	1	1	1	1
+rosen	R000608	Jacky Rosen	12000.00	0.00	0.00	0.00	0.00	0	1	1	1	1	1	1	1	1	1	1	1
+slotkin	S001208	Elissa Slotkin	5000.00	0.00	0.00	0.00	0.00	0	1	1	1	1	1	1	1	1	1	1	1
+masto	C001113	Catherine Cortez Masto	10000.00	0.00	0.00	0.00	0.00	0	1	1	1	1	1	1	1	1	1	1	1
+harrigan	H001101	Pat Harrigan	7000.00	0.00	0.00	0.00	0.00	1	1	1	1	1	1	1	1	1	1	1	1
+fong	F000480	Vince Fong	7000.00	0.00	0.00	0.00	0.00	1	0	1	1	1	1	1	1	1	1	1	1
+hawley	H001089	Josh Hawley	7000.00	7000.00	7000.00	0.00	0.00	0	1	1	1	1	1	0	1	0	1	0	1
+kim	K000394	Andy Kim	500.00	500.00	500.00	0.00	0.00	0	1	1	1	1	1	0	1	0	1	0	1
+gillen	G000602	Laura Gillen	6000.00	0.00	0.00	0.00	0.00	0	0	1	1	1	1	1	1	1	1	1	1
+fine	F000484	Randy Fine	0.00	0.00	0.00	0.00	0.00	0	1	0	1	0	1	0	1	0	1	0	1
+franklin	F000472	Scott Franklin	0.00	0.00	0.00	0.00	0.00	1	1	0	1	0	1	0	1	0	1	0	1
+hayes	H001081	Jahana Hayes	3500.00	0.00	0.00	0.00	0.00	0	0	1	1	1	1	1	1	1	1	1	1
+luna	L000596	Anna Paulina Luna	5357.14	0.00	0.00	0.00	1857.14	0	0	1	1	1	1	1	1	1	1	1	1
+patronis	P000622	Jimmy Patronis	0.00	0.00	0.00	0.00	0.00	0	1	0	1	0	1	0	1	0	1	0	1
+schumer	S000148	Charles E. Schumer	0.00	0.00	0.00	0.00	0.00	1	0	0	1	0	1	0	1	0	1	0	1
+stanton	S001211	Greg Stanton	2500.00	0.00	0.00	0.00	0.00	0	0	1	1	1	1	1	1	1	1	1	1
+gallego	G000574	Ruben Gallego	0.00	0.00	0.00	0.00	0.00	0	1	0	1	0	1	0	1	0	1	0	1
+mccormick-ga	M001218	Richard McCormick	0.00	0.00	0.00	0.00	0.00	0	1	0	1	0	1	0	1	0	1	0	1
+burlison	B001316	Eric Burlison	0.00	0.00	0.00	0.00	0.00	0	1	0	1	0	1	0	1	0	1	0	1
+schneider	S001190	Bradley Scott Schneider	0.00	0.00	0.00	0.00	0.00	0	1	0	1	0	1	0	1	0	1	0	1
+tenney	T000478	Claudia Tenney	0.00	0.00	0.00	0.00	0.00	0	1	0	1	0	1	0	1	0	1	0	1
+whitehouse	W000802	Sheldon Whitehouse	0.00	0.00	0.00	0.00	0.00	0	1	0	1	0	1	0	1	0	1	0	1
+sanders	S000033	Bernard Sanders	10.00	0.00	0.00	0.00	0.00	0	0	1	1	1	1	1	1	1	1	1	1
+carson	C001072	André Carson	0.00	0.00	0.00	0.00	0.00	0	0	0	0	0	0	0	0	0	0	0	0
+cloud	C001115	Michael Cloud	0.00	0.00	0.00	0.00	0.00	0	0	0	0	0	0	0	0	0	0	0	0
+curtis	C001114	John R. Curtis	0.00	0.00	0.00	0.00	0.00	0	0	0	0	0	0	0	0	0	0	0	0
+elfreth	E000301	Sarah Elfreth	0.00	0.00	0.00	0.00	0.00	0	0	0	0	0	0	0	0	0	0	0	0
+hamadeh	H001098	Abraham J. Hamadeh	0.00	0.00	0.00	0.00	0.00	0	0	0	0	0	0	0	0	0	0	0	0
+harris-nc	H001102	Mark Harris	0.00	0.00	0.00	0.00	0.00	0	0	0	0	0	0	0	0	0	0	0	0
+jacobs	J000305	Sara Jacobs	0.00	0.00	0.00	0.00	0.00	0	0	0	0	0	0	0	0	0	0	0	0
+kamlagerdove	K000400	Sydney Kamlager-Dove	0.00	0.00	0.00	0.00	0.00	0	0	0	0	0	0	0	0	0	0	0	0
+levin	L000593	Mike Levin	0.00	0.00	0.00	0.00	0.00	0	0	0	0	0	0	0	0	0	0	0	0
+schultz	W000797	Debbie Wasserman Schultz	0.00	0.00	0.00	0.00	0.00	0	0	0	0	0	0	0	0	0	0	0	0
+torres	T000474	Norma J. Torres	0.00	0.00	0.00	0.00	0.00	0	0	0	0	0	0	0	0	0	0	0	0
+warren	W000817	Elizabeth Warren	0.00	0.00	0.00	0.00	0.00	0	0	0	0	0	0	0	0	0	0	0	0
+wilson-sc	W000795	Joe Wilson	0.00	0.00	0.00	0.00	0.00	0	0	0	0	0	0	0	0	0	0	0	0

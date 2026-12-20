@@ -1,0 +1,6 @@
+rule	employee_treatment	members	employees	AnthroPAC	named_lobbyists	any_positive	lost_employee_vs_study	lost_any_vs_study
+study	Study employee line	62	39	17	31	49		
+traced_own	Replace only the 86 gifts counted whole with amounts traced to the member’s own committees	62	38	17	31	49	Bernie Moreno	
+drop_whole	Drop only the 86 employee gifts counted whole at joint fundraisers	62	31	17	31	48	Andy Kim|Bernie Moreno|Chris Van Hollen|David McCormick|Eric Schmitt|Josh Hawley|Ted Budd|Tim Sheehy	Chris Van Hollen
+drop_whole_and_routed_notices	Also drop four campaign notices traced to joint fundraisers	62	30	17	31	47	Andy Kim|Bernie Moreno|Chris Van Hollen|David McCormick|Edward J. Markey|Eric Schmitt|Josh Hawley|Ted Budd|Tim Sheehy	Chris Van Hollen|Edward J. Markey
+drop_those_and_share	Also drop nine shares reported by recipients	62	30	17	31	47	Andy Kim|Bernie Moreno|Chris Van Hollen|David McCormick|Edward J. Markey|Eric Schmitt|Josh Hawley|Ted Budd|Tim Sheehy	Chris Van Hollen|Edward J. Markey

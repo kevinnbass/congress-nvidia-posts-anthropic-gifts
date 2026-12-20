@@ -1,0 +1,8 @@
+sha256	description
+315b19f5c4874fb4730365f2f48dc1e94f3af9a9097f6a53e55f71b78f77457c	The study member list, with the three gift categories. The full table is not in this folder.
+e3cb07588472b7be7a727a413af760400708287a17cd4de2b0bbd0fa79fd6d60	The study list of posts and topics. The source table includes fields outside this folder.
+036a5181a5131996ef1e0699f0f5ed0d2a094489afca8303d928d65141816ca5	The study index of gift records. The full index is not in this folder.
+a449c410f8926694c8877ab73c056b6db6b0abe8e431015c9e46d86aa7d2ad42	The table of reporting cutoffs. The dates are shown on the card.
+9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142	Member names, post IDs and binary indicators in record/roster.tsv.
+37fad9332e80461a27bb8e6045a92292caf66a8a9259dd312bb0838d60bccedb	Fixed wording in record/labels.tsv.
+c0a7165f4063f4b2beb95fda68edb679e258dd75539d09a6cecf1120502f39b1	Drawing instructions and layout in build/build.py.

@@ -1,0 +1,647 @@
+id	value	what	how	read_from_sha256
+R000618.member	Pete Ricketts	Pete Ricketts, member name	record/by_member.tsv, record 2, column member	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+R000618.party	R	Pete Ricketts, party	record/by_member.tsv, record 2, column party	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+R000618.state	NE	Pete Ricketts, state	record/by_member.tsv, record 2, column state	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+R000618.chamber	Senate	Pete Ricketts, chamber	record/by_member.tsv, record 2, column chamber	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+R000618.post_count	1	Pete Ricketts, posts	record/by_member.tsv, record 2, column post_count	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+R000618.A_employee	1	Pete Ricketts, positive employee line	record/by_member.tsv, record 2, column A_employee	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+R000618.A_PAC	1	Pete Ricketts, positive AnthroPAC line	record/by_member.tsv, record 2, column A_PAC	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+R000618.A_named_lobbyist	1	Pete Ricketts, positive named lobbyist line	record/by_member.tsv, record 2, column A_named_lobbyist	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+R000618.A_any	1	Pete Ricketts, at least one positive line	record/by_member.tsv, record 2, column A_any	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+C001095.member	Tom Cotton	Tom Cotton, member name	record/by_member.tsv, record 3, column member	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+C001095.party	R	Tom Cotton, party	record/by_member.tsv, record 3, column party	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+C001095.state	AR	Tom Cotton, state	record/by_member.tsv, record 3, column state	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+C001095.chamber	Senate	Tom Cotton, chamber	record/by_member.tsv, record 3, column chamber	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+C001095.post_count	1	Tom Cotton, posts	record/by_member.tsv, record 3, column post_count	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+C001095.A_employee	1	Tom Cotton, positive employee line	record/by_member.tsv, record 3, column A_employee	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+C001095.A_PAC	1	Tom Cotton, positive AnthroPAC line	record/by_member.tsv, record 3, column A_PAC	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+C001095.A_named_lobbyist	1	Tom Cotton, positive named lobbyist line	record/by_member.tsv, record 3, column A_named_lobbyist	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+C001095.A_any	1	Tom Cotton, at least one positive line	record/by_member.tsv, record 3, column A_any	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+W000437.member	Roger F. Wicker	Roger F. Wicker, member name	record/by_member.tsv, record 4, column member	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+W000437.party	R	Roger F. Wicker, party	record/by_member.tsv, record 4, column party	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+W000437.state	MS	Roger F. Wicker, state	record/by_member.tsv, record 4, column state	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+W000437.chamber	Senate	Roger F. Wicker, chamber	record/by_member.tsv, record 4, column chamber	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+W000437.post_count	1	Roger F. Wicker, posts	record/by_member.tsv, record 4, column post_count	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+W000437.A_employee	1	Roger F. Wicker, positive employee line	record/by_member.tsv, record 4, column A_employee	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+W000437.A_PAC	0	Roger F. Wicker, positive AnthroPAC line	record/by_member.tsv, record 4, column A_PAC	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+W000437.A_named_lobbyist	1	Roger F. Wicker, positive named lobbyist line	record/by_member.tsv, record 4, column A_named_lobbyist	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+W000437.A_any	1	Roger F. Wicker, at least one positive line	record/by_member.tsv, record 4, column A_any	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+B001277.member	Richard Blumenthal	Richard Blumenthal, member name	record/by_member.tsv, record 5, column member	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+B001277.party	D	Richard Blumenthal, party	record/by_member.tsv, record 5, column party	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+B001277.state	CT	Richard Blumenthal, state	record/by_member.tsv, record 5, column state	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+B001277.chamber	Senate	Richard Blumenthal, chamber	record/by_member.tsv, record 5, column chamber	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+B001277.post_count	4	Richard Blumenthal, posts	record/by_member.tsv, record 5, column post_count	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+B001277.A_employee	1	Richard Blumenthal, positive employee line	record/by_member.tsv, record 5, column A_employee	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+B001277.A_PAC	1	Richard Blumenthal, positive AnthroPAC line	record/by_member.tsv, record 5, column A_PAC	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+B001277.A_named_lobbyist	0	Richard Blumenthal, positive named lobbyist line	record/by_member.tsv, record 5, column A_named_lobbyist	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+B001277.A_any	1	Richard Blumenthal, at least one positive line	record/by_member.tsv, record 5, column A_any	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+M001243.member	David McCormick	David McCormick, member name	record/by_member.tsv, record 6, column member	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+M001243.party	R	David McCormick, party	record/by_member.tsv, record 6, column party	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+M001243.state	PA	David McCormick, state	record/by_member.tsv, record 6, column state	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+M001243.chamber	Senate	David McCormick, chamber	record/by_member.tsv, record 6, column chamber	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+M001243.post_count	1	David McCormick, posts	record/by_member.tsv, record 6, column post_count	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+M001243.A_employee	1	David McCormick, positive employee line	record/by_member.tsv, record 6, column A_employee	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+M001243.A_PAC	1	David McCormick, positive AnthroPAC line	record/by_member.tsv, record 6, column A_PAC	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+M001243.A_named_lobbyist	1	David McCormick, positive named lobbyist line	record/by_member.tsv, record 6, column A_named_lobbyist	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+M001243.A_any	1	David McCormick, at least one positive line	record/by_member.tsv, record 6, column A_any	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+H000273.member	John W. Hickenlooper	John W. Hickenlooper, member name	record/by_member.tsv, record 7, column member	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+H000273.party	D	John W. Hickenlooper, party	record/by_member.tsv, record 7, column party	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+H000273.state	CO	John W. Hickenlooper, state	record/by_member.tsv, record 7, column state	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+H000273.chamber	Senate	John W. Hickenlooper, chamber	record/by_member.tsv, record 7, column chamber	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+H000273.post_count	1	John W. Hickenlooper, posts	record/by_member.tsv, record 7, column post_count	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+H000273.A_employee	1	John W. Hickenlooper, positive employee line	record/by_member.tsv, record 7, column A_employee	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+H000273.A_PAC	0	John W. Hickenlooper, positive AnthroPAC line	record/by_member.tsv, record 7, column A_PAC	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+H000273.A_named_lobbyist	1	John W. Hickenlooper, positive named lobbyist line	record/by_member.tsv, record 7, column A_named_lobbyist	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+H000273.A_any	1	John W. Hickenlooper, at least one positive line	record/by_member.tsv, record 7, column A_any	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+B001305.member	Ted Budd	Ted Budd, member name	record/by_member.tsv, record 8, column member	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+B001305.party	R	Ted Budd, party	record/by_member.tsv, record 8, column party	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+B001305.state	NC	Ted Budd, state	record/by_member.tsv, record 8, column state	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+B001305.chamber	Senate	Ted Budd, chamber	record/by_member.tsv, record 8, column chamber	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+B001305.post_count	1	Ted Budd, posts	record/by_member.tsv, record 8, column post_count	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+B001305.A_employee	1	Ted Budd, positive employee line	record/by_member.tsv, record 8, column A_employee	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+B001305.A_PAC	1	Ted Budd, positive AnthroPAC line	record/by_member.tsv, record 8, column A_PAC	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+B001305.A_named_lobbyist	1	Ted Budd, positive named lobbyist line	record/by_member.tsv, record 8, column A_named_lobbyist	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+B001305.A_any	1	Ted Budd, at least one positive line	record/by_member.tsv, record 8, column A_any	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+V000128.member	Chris Van Hollen	Chris Van Hollen, member name	record/by_member.tsv, record 9, column member	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+V000128.party	D	Chris Van Hollen, party	record/by_member.tsv, record 9, column party	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+V000128.state	MD	Chris Van Hollen, state	record/by_member.tsv, record 9, column state	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+V000128.chamber	Senate	Chris Van Hollen, chamber	record/by_member.tsv, record 9, column chamber	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+V000128.post_count	2	Chris Van Hollen, posts	record/by_member.tsv, record 9, column post_count	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+V000128.A_employee	1	Chris Van Hollen, positive employee line	record/by_member.tsv, record 9, column A_employee	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+V000128.A_PAC	0	Chris Van Hollen, positive AnthroPAC line	record/by_member.tsv, record 9, column A_PAC	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+V000128.A_named_lobbyist	0	Chris Van Hollen, positive named lobbyist line	record/by_member.tsv, record 9, column A_named_lobbyist	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+V000128.A_any	1	Chris Van Hollen, at least one positive line	record/by_member.tsv, record 9, column A_any	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+S001227.member	Eric Schmitt	Eric Schmitt, member name	record/by_member.tsv, record 10, column member	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+S001227.party	R	Eric Schmitt, party	record/by_member.tsv, record 10, column party	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+S001227.state	MO	Eric Schmitt, state	record/by_member.tsv, record 10, column state	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+S001227.chamber	Senate	Eric Schmitt, chamber	record/by_member.tsv, record 10, column chamber	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+S001227.post_count	2	Eric Schmitt, posts	record/by_member.tsv, record 10, column post_count	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+S001227.A_employee	1	Eric Schmitt, positive employee line	record/by_member.tsv, record 10, column A_employee	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+S001227.A_PAC	1	Eric Schmitt, positive AnthroPAC line	record/by_member.tsv, record 10, column A_PAC	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+S001227.A_named_lobbyist	1	Eric Schmitt, positive named lobbyist line	record/by_member.tsv, record 10, column A_named_lobbyist	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+S001227.A_any	1	Eric Schmitt, at least one positive line	record/by_member.tsv, record 10, column A_any	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+C001096.member	Kevin Cramer	Kevin Cramer, member name	record/by_member.tsv, record 11, column member	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+C001096.party	R	Kevin Cramer, party	record/by_member.tsv, record 11, column party	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+C001096.state	ND	Kevin Cramer, state	record/by_member.tsv, record 11, column state	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+C001096.chamber	Senate	Kevin Cramer, chamber	record/by_member.tsv, record 11, column chamber	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+C001096.post_count	2	Kevin Cramer, posts	record/by_member.tsv, record 11, column post_count	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+C001096.A_employee	1	Kevin Cramer, positive employee line	record/by_member.tsv, record 11, column A_employee	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+C001096.A_PAC	1	Kevin Cramer, positive AnthroPAC line	record/by_member.tsv, record 11, column A_PAC	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+C001096.A_named_lobbyist	1	Kevin Cramer, positive named lobbyist line	record/by_member.tsv, record 11, column A_named_lobbyist	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+C001096.A_any	1	Kevin Cramer, at least one positive line	record/by_member.tsv, record 11, column A_any	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+S001232.member	Tim Sheehy	Tim Sheehy, member name	record/by_member.tsv, record 12, column member	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+S001232.party	R	Tim Sheehy, party	record/by_member.tsv, record 12, column party	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+S001232.state	MT	Tim Sheehy, state	record/by_member.tsv, record 12, column state	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+S001232.chamber	Senate	Tim Sheehy, chamber	record/by_member.tsv, record 12, column chamber	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+S001232.post_count	1	Tim Sheehy, posts	record/by_member.tsv, record 12, column post_count	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+S001232.A_employee	1	Tim Sheehy, positive employee line	record/by_member.tsv, record 12, column A_employee	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+S001232.A_PAC	1	Tim Sheehy, positive AnthroPAC line	record/by_member.tsv, record 12, column A_PAC	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+S001232.A_named_lobbyist	1	Tim Sheehy, positive named lobbyist line	record/by_member.tsv, record 12, column A_named_lobbyist	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+S001232.A_any	1	Tim Sheehy, at least one positive line	record/by_member.tsv, record 12, column A_any	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+M001227.member	Jennifer L. McClellan	Jennifer L. McClellan, member name	record/by_member.tsv, record 13, column member	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+M001227.party	D	Jennifer L. McClellan, party	record/by_member.tsv, record 13, column party	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+M001227.state	VA	Jennifer L. McClellan, state	record/by_member.tsv, record 13, column state	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+M001227.chamber	House	Jennifer L. McClellan, chamber	record/by_member.tsv, record 13, column chamber	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+M001227.post_count	1	Jennifer L. McClellan, posts	record/by_member.tsv, record 13, column post_count	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+M001227.A_employee	1	Jennifer L. McClellan, positive employee line	record/by_member.tsv, record 13, column A_employee	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+M001227.A_PAC	0	Jennifer L. McClellan, positive AnthroPAC line	record/by_member.tsv, record 13, column A_PAC	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+M001227.A_named_lobbyist	0	Jennifer L. McClellan, positive named lobbyist line	record/by_member.tsv, record 13, column A_named_lobbyist	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+M001227.A_any	1	Jennifer L. McClellan, at least one positive line	record/by_member.tsv, record 13, column A_any	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+B001288.member	Cory A. Booker	Cory A. Booker, member name	record/by_member.tsv, record 14, column member	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+B001288.party	D	Cory A. Booker, party	record/by_member.tsv, record 14, column party	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+B001288.state	NJ	Cory A. Booker, state	record/by_member.tsv, record 14, column state	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+B001288.chamber	Senate	Cory A. Booker, chamber	record/by_member.tsv, record 14, column chamber	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+B001288.post_count	1	Cory A. Booker, posts	record/by_member.tsv, record 14, column post_count	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+B001288.A_employee	1	Cory A. Booker, positive employee line	record/by_member.tsv, record 14, column A_employee	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+B001288.A_PAC	0	Cory A. Booker, positive AnthroPAC line	record/by_member.tsv, record 14, column A_PAC	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+B001288.A_named_lobbyist	0	Cory A. Booker, positive named lobbyist line	record/by_member.tsv, record 14, column A_named_lobbyist	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+B001288.A_any	1	Cory A. Booker, at least one positive line	record/by_member.tsv, record 14, column A_any	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+T000482.member	Lori Trahan	Lori Trahan, member name	record/by_member.tsv, record 15, column member	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+T000482.party	D	Lori Trahan, party	record/by_member.tsv, record 15, column party	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+T000482.state	MA	Lori Trahan, state	record/by_member.tsv, record 15, column state	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+T000482.chamber	House	Lori Trahan, chamber	record/by_member.tsv, record 15, column chamber	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+T000482.post_count	1	Lori Trahan, posts	record/by_member.tsv, record 15, column post_count	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+T000482.A_employee	1	Lori Trahan, positive employee line	record/by_member.tsv, record 15, column A_employee	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+T000482.A_PAC	1	Lori Trahan, positive AnthroPAC line	record/by_member.tsv, record 15, column A_PAC	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+T000482.A_named_lobbyist	1	Lori Trahan, positive named lobbyist line	record/by_member.tsv, record 15, column A_named_lobbyist	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+T000482.A_any	1	Lori Trahan, at least one positive line	record/by_member.tsv, record 15, column A_any	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+L000607.member	Sam T. Liccardo	Sam T. Liccardo, member name	record/by_member.tsv, record 16, column member	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+L000607.party	D	Sam T. Liccardo, party	record/by_member.tsv, record 16, column party	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+L000607.state	CA	Sam T. Liccardo, state	record/by_member.tsv, record 16, column state	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+L000607.chamber	House	Sam T. Liccardo, chamber	record/by_member.tsv, record 16, column chamber	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+L000607.post_count	2	Sam T. Liccardo, posts	record/by_member.tsv, record 16, column post_count	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+L000607.A_employee	1	Sam T. Liccardo, positive employee line	record/by_member.tsv, record 16, column A_employee	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+L000607.A_PAC	1	Sam T. Liccardo, positive AnthroPAC line	record/by_member.tsv, record 16, column A_PAC	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+L000607.A_named_lobbyist	1	Sam T. Liccardo, positive named lobbyist line	record/by_member.tsv, record 16, column A_named_lobbyist	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+L000607.A_any	1	Sam T. Liccardo, at least one positive line	record/by_member.tsv, record 16, column A_any	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+K000389.member	Ro Khanna	Ro Khanna, member name	record/by_member.tsv, record 17, column member	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+K000389.party	D	Ro Khanna, party	record/by_member.tsv, record 17, column party	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+K000389.state	CA	Ro Khanna, state	record/by_member.tsv, record 17, column state	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+K000389.chamber	House	Ro Khanna, chamber	record/by_member.tsv, record 17, column chamber	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+K000389.post_count	2	Ro Khanna, posts	record/by_member.tsv, record 17, column post_count	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+K000389.A_employee	1	Ro Khanna, positive employee line	record/by_member.tsv, record 17, column A_employee	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+K000389.A_PAC	0	Ro Khanna, positive AnthroPAC line	record/by_member.tsv, record 17, column A_PAC	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+K000389.A_named_lobbyist	0	Ro Khanna, positive named lobbyist line	record/by_member.tsv, record 17, column A_named_lobbyist	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+K000389.A_any	1	Ro Khanna, at least one positive line	record/by_member.tsv, record 17, column A_any	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+M001225.member	Kevin Mullin	Kevin Mullin, member name	record/by_member.tsv, record 18, column member	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+M001225.party	D	Kevin Mullin, party	record/by_member.tsv, record 18, column party	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+M001225.state	CA	Kevin Mullin, state	record/by_member.tsv, record 18, column state	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+M001225.chamber	House	Kevin Mullin, chamber	record/by_member.tsv, record 18, column chamber	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+M001225.post_count	1	Kevin Mullin, posts	record/by_member.tsv, record 18, column post_count	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+M001225.A_employee	1	Kevin Mullin, positive employee line	record/by_member.tsv, record 18, column A_employee	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+M001225.A_PAC	1	Kevin Mullin, positive AnthroPAC line	record/by_member.tsv, record 18, column A_PAC	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+M001225.A_named_lobbyist	0	Kevin Mullin, positive named lobbyist line	record/by_member.tsv, record 18, column A_named_lobbyist	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+M001225.A_any	1	Kevin Mullin, at least one positive line	record/by_member.tsv, record 18, column A_any	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+R000579.member	Patrick Ryan	Patrick Ryan, member name	record/by_member.tsv, record 19, column member	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+R000579.party	D	Patrick Ryan, party	record/by_member.tsv, record 19, column party	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+R000579.state	NY	Patrick Ryan, state	record/by_member.tsv, record 19, column state	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+R000579.chamber	House	Patrick Ryan, chamber	record/by_member.tsv, record 19, column chamber	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+R000579.post_count	3	Patrick Ryan, posts	record/by_member.tsv, record 19, column post_count	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+R000579.A_employee	1	Patrick Ryan, positive employee line	record/by_member.tsv, record 19, column A_employee	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+R000579.A_PAC	0	Patrick Ryan, positive AnthroPAC line	record/by_member.tsv, record 19, column A_PAC	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+R000579.A_named_lobbyist	1	Patrick Ryan, positive named lobbyist line	record/by_member.tsv, record 19, column A_named_lobbyist	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+R000579.A_any	1	Patrick Ryan, at least one positive line	record/by_member.tsv, record 19, column A_any	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+K000391.member	Raja Krishnamoorthi	Raja Krishnamoorthi, member name	record/by_member.tsv, record 20, column member	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+K000391.party	D	Raja Krishnamoorthi, party	record/by_member.tsv, record 20, column party	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+K000391.state	IL	Raja Krishnamoorthi, state	record/by_member.tsv, record 20, column state	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+K000391.chamber	House	Raja Krishnamoorthi, chamber	record/by_member.tsv, record 20, column chamber	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+K000391.post_count	2	Raja Krishnamoorthi, posts	record/by_member.tsv, record 20, column post_count	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+K000391.A_employee	1	Raja Krishnamoorthi, positive employee line	record/by_member.tsv, record 20, column A_employee	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+K000391.A_PAC	0	Raja Krishnamoorthi, positive AnthroPAC line	record/by_member.tsv, record 20, column A_PAC	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+K000391.A_named_lobbyist	1	Raja Krishnamoorthi, positive named lobbyist line	record/by_member.tsv, record 20, column A_named_lobbyist	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+K000391.A_any	1	Raja Krishnamoorthi, at least one positive line	record/by_member.tsv, record 20, column A_any	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+M000133.member	Edward J. Markey	Edward J. Markey, member name	record/by_member.tsv, record 21, column member	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+M000133.party	D	Edward J. Markey, party	record/by_member.tsv, record 21, column party	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+M000133.state	MA	Edward J. Markey, state	record/by_member.tsv, record 21, column state	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+M000133.chamber	Senate	Edward J. Markey, chamber	record/by_member.tsv, record 21, column chamber	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+M000133.post_count	1	Edward J. Markey, posts	record/by_member.tsv, record 21, column post_count	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+M000133.A_employee	1	Edward J. Markey, positive employee line	record/by_member.tsv, record 21, column A_employee	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+M000133.A_PAC	0	Edward J. Markey, positive AnthroPAC line	record/by_member.tsv, record 21, column A_PAC	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+M000133.A_named_lobbyist	0	Edward J. Markey, positive named lobbyist line	record/by_member.tsv, record 21, column A_named_lobbyist	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+M000133.A_any	1	Edward J. Markey, at least one positive line	record/by_member.tsv, record 21, column A_any	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+A000380.member	Gabe Amo	Gabe Amo, member name	record/by_member.tsv, record 22, column member	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+A000380.party	D	Gabe Amo, party	record/by_member.tsv, record 22, column party	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+A000380.state	RI	Gabe Amo, state	record/by_member.tsv, record 22, column state	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+A000380.chamber	House	Gabe Amo, chamber	record/by_member.tsv, record 22, column chamber	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+A000380.post_count	1	Gabe Amo, posts	record/by_member.tsv, record 22, column post_count	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+A000380.A_employee	1	Gabe Amo, positive employee line	record/by_member.tsv, record 22, column A_employee	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+A000380.A_PAC	1	Gabe Amo, positive AnthroPAC line	record/by_member.tsv, record 22, column A_PAC	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+A000380.A_named_lobbyist	1	Gabe Amo, positive named lobbyist line	record/by_member.tsv, record 22, column A_named_lobbyist	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+A000380.A_any	1	Gabe Amo, at least one positive line	record/by_member.tsv, record 22, column A_any	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+M001238.member	Sarah McBride	Sarah McBride, member name	record/by_member.tsv, record 23, column member	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+M001238.party	D	Sarah McBride, party	record/by_member.tsv, record 23, column party	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+M001238.state	DE	Sarah McBride, state	record/by_member.tsv, record 23, column state	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+M001238.chamber	House	Sarah McBride, chamber	record/by_member.tsv, record 23, column chamber	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+M001238.post_count	1	Sarah McBride, posts	record/by_member.tsv, record 23, column post_count	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+M001238.A_employee	1	Sarah McBride, positive employee line	record/by_member.tsv, record 23, column A_employee	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+M001238.A_PAC	0	Sarah McBride, positive AnthroPAC line	record/by_member.tsv, record 23, column A_PAC	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+M001238.A_named_lobbyist	0	Sarah McBride, positive named lobbyist line	record/by_member.tsv, record 23, column A_named_lobbyist	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+M001238.A_any	1	Sarah McBride, at least one positive line	record/by_member.tsv, record 23, column A_any	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+M001242.member	Bernie Moreno	Bernie Moreno, member name	record/by_member.tsv, record 24, column member	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+M001242.party	R	Bernie Moreno, party	record/by_member.tsv, record 24, column party	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+M001242.state	OH	Bernie Moreno, state	record/by_member.tsv, record 24, column state	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+M001242.chamber	Senate	Bernie Moreno, chamber	record/by_member.tsv, record 24, column chamber	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+M001242.post_count	1	Bernie Moreno, posts	record/by_member.tsv, record 24, column post_count	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+M001242.A_employee	1	Bernie Moreno, positive employee line	record/by_member.tsv, record 24, column A_employee	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+M001242.A_PAC	1	Bernie Moreno, positive AnthroPAC line	record/by_member.tsv, record 24, column A_PAC	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+M001242.A_named_lobbyist	1	Bernie Moreno, positive named lobbyist line	record/by_member.tsv, record 24, column A_named_lobbyist	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+M001242.A_any	1	Bernie Moreno, at least one positive line	record/by_member.tsv, record 24, column A_any	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+G000583.member	Josh Gottheimer	Josh Gottheimer, member name	record/by_member.tsv, record 25, column member	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+G000583.party	D	Josh Gottheimer, party	record/by_member.tsv, record 25, column party	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+G000583.state	NJ	Josh Gottheimer, state	record/by_member.tsv, record 25, column state	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+G000583.chamber	House	Josh Gottheimer, chamber	record/by_member.tsv, record 25, column chamber	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+G000583.post_count	4	Josh Gottheimer, posts	record/by_member.tsv, record 25, column post_count	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+G000583.A_employee	1	Josh Gottheimer, positive employee line	record/by_member.tsv, record 25, column A_employee	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+G000583.A_PAC	0	Josh Gottheimer, positive AnthroPAC line	record/by_member.tsv, record 25, column A_PAC	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+G000583.A_named_lobbyist	0	Josh Gottheimer, positive named lobbyist line	record/by_member.tsv, record 25, column A_named_lobbyist	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+G000583.A_any	1	Josh Gottheimer, at least one positive line	record/by_member.tsv, record 25, column A_any	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+A000381.member	Yassamin Ansari	Yassamin Ansari, member name	record/by_member.tsv, record 26, column member	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+A000381.party	D	Yassamin Ansari, party	record/by_member.tsv, record 26, column party	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+A000381.state	AZ	Yassamin Ansari, state	record/by_member.tsv, record 26, column state	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+A000381.chamber	House	Yassamin Ansari, chamber	record/by_member.tsv, record 26, column chamber	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+A000381.post_count	2	Yassamin Ansari, posts	record/by_member.tsv, record 26, column post_count	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+A000381.A_employee	1	Yassamin Ansari, positive employee line	record/by_member.tsv, record 26, column A_employee	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+A000381.A_PAC	0	Yassamin Ansari, positive AnthroPAC line	record/by_member.tsv, record 26, column A_PAC	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+A000381.A_named_lobbyist	0	Yassamin Ansari, positive named lobbyist line	record/by_member.tsv, record 26, column A_named_lobbyist	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+A000381.A_any	1	Yassamin Ansari, at least one positive line	record/by_member.tsv, record 26, column A_any	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+M001232.member	April McClain Delaney	April McClain Delaney, member name	record/by_member.tsv, record 27, column member	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+M001232.party	D	April McClain Delaney, party	record/by_member.tsv, record 27, column party	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+M001232.state	MD	April McClain Delaney, state	record/by_member.tsv, record 27, column state	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+M001232.chamber	House	April McClain Delaney, chamber	record/by_member.tsv, record 27, column chamber	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+M001232.post_count	1	April McClain Delaney, posts	record/by_member.tsv, record 27, column post_count	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+M001232.A_employee	1	April McClain Delaney, positive employee line	record/by_member.tsv, record 27, column A_employee	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+M001232.A_PAC	0	April McClain Delaney, positive AnthroPAC line	record/by_member.tsv, record 27, column A_PAC	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+M001232.A_named_lobbyist	0	April McClain Delaney, positive named lobbyist line	record/by_member.tsv, record 27, column A_named_lobbyist	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+M001232.A_any	1	April McClain Delaney, at least one positive line	record/by_member.tsv, record 27, column A_any	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+C001056.member	John Cornyn	John Cornyn, member name	record/by_member.tsv, record 28, column member	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+C001056.party	R	John Cornyn, party	record/by_member.tsv, record 28, column party	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+C001056.state	TX	John Cornyn, state	record/by_member.tsv, record 28, column state	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+C001056.chamber	Senate	John Cornyn, chamber	record/by_member.tsv, record 28, column chamber	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+C001056.post_count	3	John Cornyn, posts	record/by_member.tsv, record 28, column post_count	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+C001056.A_employee	1	John Cornyn, positive employee line	record/by_member.tsv, record 28, column A_employee	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+C001056.A_PAC	0	John Cornyn, positive AnthroPAC line	record/by_member.tsv, record 28, column A_PAC	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+C001056.A_named_lobbyist	1	John Cornyn, positive named lobbyist line	record/by_member.tsv, record 28, column A_named_lobbyist	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+C001056.A_any	1	John Cornyn, at least one positive line	record/by_member.tsv, record 28, column A_any	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+R000608.member	Jacky Rosen	Jacky Rosen, member name	record/by_member.tsv, record 29, column member	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+R000608.party	D	Jacky Rosen, party	record/by_member.tsv, record 29, column party	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+R000608.state	NV	Jacky Rosen, state	record/by_member.tsv, record 29, column state	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+R000608.chamber	Senate	Jacky Rosen, chamber	record/by_member.tsv, record 29, column chamber	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+R000608.post_count	1	Jacky Rosen, posts	record/by_member.tsv, record 29, column post_count	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+R000608.A_employee	1	Jacky Rosen, positive employee line	record/by_member.tsv, record 29, column A_employee	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+R000608.A_PAC	0	Jacky Rosen, positive AnthroPAC line	record/by_member.tsv, record 29, column A_PAC	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+R000608.A_named_lobbyist	1	Jacky Rosen, positive named lobbyist line	record/by_member.tsv, record 29, column A_named_lobbyist	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+R000608.A_any	1	Jacky Rosen, at least one positive line	record/by_member.tsv, record 29, column A_any	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+S001208.member	Elissa Slotkin	Elissa Slotkin, member name	record/by_member.tsv, record 30, column member	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+S001208.party	D	Elissa Slotkin, party	record/by_member.tsv, record 30, column party	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+S001208.state	MI	Elissa Slotkin, state	record/by_member.tsv, record 30, column state	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+S001208.chamber	Senate	Elissa Slotkin, chamber	record/by_member.tsv, record 30, column chamber	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+S001208.post_count	4	Elissa Slotkin, posts	record/by_member.tsv, record 30, column post_count	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+S001208.A_employee	1	Elissa Slotkin, positive employee line	record/by_member.tsv, record 30, column A_employee	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+S001208.A_PAC	0	Elissa Slotkin, positive AnthroPAC line	record/by_member.tsv, record 30, column A_PAC	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+S001208.A_named_lobbyist	1	Elissa Slotkin, positive named lobbyist line	record/by_member.tsv, record 30, column A_named_lobbyist	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+S001208.A_any	1	Elissa Slotkin, at least one positive line	record/by_member.tsv, record 30, column A_any	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+C001113.member	Catherine Cortez Masto	Catherine Cortez Masto, member name	record/by_member.tsv, record 31, column member	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+C001113.party	D	Catherine Cortez Masto, party	record/by_member.tsv, record 31, column party	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+C001113.state	NV	Catherine Cortez Masto, state	record/by_member.tsv, record 31, column state	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+C001113.chamber	Senate	Catherine Cortez Masto, chamber	record/by_member.tsv, record 31, column chamber	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+C001113.post_count	3	Catherine Cortez Masto, posts	record/by_member.tsv, record 31, column post_count	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+C001113.A_employee	1	Catherine Cortez Masto, positive employee line	record/by_member.tsv, record 31, column A_employee	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+C001113.A_PAC	0	Catherine Cortez Masto, positive AnthroPAC line	record/by_member.tsv, record 31, column A_PAC	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+C001113.A_named_lobbyist	1	Catherine Cortez Masto, positive named lobbyist line	record/by_member.tsv, record 31, column A_named_lobbyist	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+C001113.A_any	1	Catherine Cortez Masto, at least one positive line	record/by_member.tsv, record 31, column A_any	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+H001101.member	Pat Harrigan	Pat Harrigan, member name	record/by_member.tsv, record 32, column member	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+H001101.party	R	Pat Harrigan, party	record/by_member.tsv, record 32, column party	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+H001101.state	NC	Pat Harrigan, state	record/by_member.tsv, record 32, column state	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+H001101.chamber	House	Pat Harrigan, chamber	record/by_member.tsv, record 32, column chamber	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+H001101.post_count	1	Pat Harrigan, posts	record/by_member.tsv, record 32, column post_count	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+H001101.A_employee	1	Pat Harrigan, positive employee line	record/by_member.tsv, record 32, column A_employee	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+H001101.A_PAC	1	Pat Harrigan, positive AnthroPAC line	record/by_member.tsv, record 32, column A_PAC	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+H001101.A_named_lobbyist	1	Pat Harrigan, positive named lobbyist line	record/by_member.tsv, record 32, column A_named_lobbyist	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+H001101.A_any	1	Pat Harrigan, at least one positive line	record/by_member.tsv, record 32, column A_any	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+F000480.member	Vince Fong	Vince Fong, member name	record/by_member.tsv, record 33, column member	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+F000480.party	R	Vince Fong, party	record/by_member.tsv, record 33, column party	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+F000480.state	CA	Vince Fong, state	record/by_member.tsv, record 33, column state	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+F000480.chamber	House	Vince Fong, chamber	record/by_member.tsv, record 33, column chamber	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+F000480.post_count	1	Vince Fong, posts	record/by_member.tsv, record 33, column post_count	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+F000480.A_employee	1	Vince Fong, positive employee line	record/by_member.tsv, record 33, column A_employee	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+F000480.A_PAC	1	Vince Fong, positive AnthroPAC line	record/by_member.tsv, record 33, column A_PAC	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+F000480.A_named_lobbyist	0	Vince Fong, positive named lobbyist line	record/by_member.tsv, record 33, column A_named_lobbyist	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+F000480.A_any	1	Vince Fong, at least one positive line	record/by_member.tsv, record 33, column A_any	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+H001089.member	Josh Hawley	Josh Hawley, member name	record/by_member.tsv, record 34, column member	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+H001089.party	R	Josh Hawley, party	record/by_member.tsv, record 34, column party	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+H001089.state	MO	Josh Hawley, state	record/by_member.tsv, record 34, column state	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+H001089.chamber	Senate	Josh Hawley, chamber	record/by_member.tsv, record 34, column chamber	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+H001089.post_count	1	Josh Hawley, posts	record/by_member.tsv, record 34, column post_count	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+H001089.A_employee	1	Josh Hawley, positive employee line	record/by_member.tsv, record 34, column A_employee	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+H001089.A_PAC	0	Josh Hawley, positive AnthroPAC line	record/by_member.tsv, record 34, column A_PAC	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+H001089.A_named_lobbyist	1	Josh Hawley, positive named lobbyist line	record/by_member.tsv, record 34, column A_named_lobbyist	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+H001089.A_any	1	Josh Hawley, at least one positive line	record/by_member.tsv, record 34, column A_any	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+K000394.member	Andy Kim	Andy Kim, member name	record/by_member.tsv, record 35, column member	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+K000394.party	D	Andy Kim, party	record/by_member.tsv, record 35, column party	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+K000394.state	NJ	Andy Kim, state	record/by_member.tsv, record 35, column state	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+K000394.chamber	Senate	Andy Kim, chamber	record/by_member.tsv, record 35, column chamber	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+K000394.post_count	3	Andy Kim, posts	record/by_member.tsv, record 35, column post_count	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+K000394.A_employee	1	Andy Kim, positive employee line	record/by_member.tsv, record 35, column A_employee	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+K000394.A_PAC	0	Andy Kim, positive AnthroPAC line	record/by_member.tsv, record 35, column A_PAC	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+K000394.A_named_lobbyist	1	Andy Kim, positive named lobbyist line	record/by_member.tsv, record 35, column A_named_lobbyist	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+K000394.A_any	1	Andy Kim, at least one positive line	record/by_member.tsv, record 35, column A_any	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+G000602.member	Laura Gillen	Laura Gillen, member name	record/by_member.tsv, record 36, column member	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+G000602.party	D	Laura Gillen, party	record/by_member.tsv, record 36, column party	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+G000602.state	NY	Laura Gillen, state	record/by_member.tsv, record 36, column state	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+G000602.chamber	House	Laura Gillen, chamber	record/by_member.tsv, record 36, column chamber	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+G000602.post_count	1	Laura Gillen, posts	record/by_member.tsv, record 36, column post_count	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+G000602.A_employee	1	Laura Gillen, positive employee line	record/by_member.tsv, record 36, column A_employee	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+G000602.A_PAC	0	Laura Gillen, positive AnthroPAC line	record/by_member.tsv, record 36, column A_PAC	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+G000602.A_named_lobbyist	0	Laura Gillen, positive named lobbyist line	record/by_member.tsv, record 36, column A_named_lobbyist	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+G000602.A_any	1	Laura Gillen, at least one positive line	record/by_member.tsv, record 36, column A_any	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+F000484.member	Randy Fine	Randy Fine, member name	record/by_member.tsv, record 37, column member	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+F000484.party	R	Randy Fine, party	record/by_member.tsv, record 37, column party	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+F000484.state	FL	Randy Fine, state	record/by_member.tsv, record 37, column state	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+F000484.chamber	House	Randy Fine, chamber	record/by_member.tsv, record 37, column chamber	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+F000484.post_count	1	Randy Fine, posts	record/by_member.tsv, record 37, column post_count	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+F000484.A_employee	0	Randy Fine, positive employee line	record/by_member.tsv, record 37, column A_employee	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+F000484.A_PAC	0	Randy Fine, positive AnthroPAC line	record/by_member.tsv, record 37, column A_PAC	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+F000484.A_named_lobbyist	1	Randy Fine, positive named lobbyist line	record/by_member.tsv, record 37, column A_named_lobbyist	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+F000484.A_any	1	Randy Fine, at least one positive line	record/by_member.tsv, record 37, column A_any	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+F000472.member	Scott Franklin	Scott Franklin, member name	record/by_member.tsv, record 38, column member	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+F000472.party	R	Scott Franklin, party	record/by_member.tsv, record 38, column party	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+F000472.state	FL	Scott Franklin, state	record/by_member.tsv, record 38, column state	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+F000472.chamber	House	Scott Franklin, chamber	record/by_member.tsv, record 38, column chamber	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+F000472.post_count	1	Scott Franklin, posts	record/by_member.tsv, record 38, column post_count	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+F000472.A_employee	0	Scott Franklin, positive employee line	record/by_member.tsv, record 38, column A_employee	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+F000472.A_PAC	1	Scott Franklin, positive AnthroPAC line	record/by_member.tsv, record 38, column A_PAC	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+F000472.A_named_lobbyist	1	Scott Franklin, positive named lobbyist line	record/by_member.tsv, record 38, column A_named_lobbyist	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+F000472.A_any	1	Scott Franklin, at least one positive line	record/by_member.tsv, record 38, column A_any	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+H001081.member	Jahana Hayes	Jahana Hayes, member name	record/by_member.tsv, record 39, column member	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+H001081.party	D	Jahana Hayes, party	record/by_member.tsv, record 39, column party	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+H001081.state	CT	Jahana Hayes, state	record/by_member.tsv, record 39, column state	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+H001081.chamber	House	Jahana Hayes, chamber	record/by_member.tsv, record 39, column chamber	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+H001081.post_count	1	Jahana Hayes, posts	record/by_member.tsv, record 39, column post_count	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+H001081.A_employee	1	Jahana Hayes, positive employee line	record/by_member.tsv, record 39, column A_employee	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+H001081.A_PAC	0	Jahana Hayes, positive AnthroPAC line	record/by_member.tsv, record 39, column A_PAC	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+H001081.A_named_lobbyist	0	Jahana Hayes, positive named lobbyist line	record/by_member.tsv, record 39, column A_named_lobbyist	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+H001081.A_any	1	Jahana Hayes, at least one positive line	record/by_member.tsv, record 39, column A_any	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+L000596.member	Anna Paulina Luna	Anna Paulina Luna, member name	record/by_member.tsv, record 40, column member	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+L000596.party	R	Anna Paulina Luna, party	record/by_member.tsv, record 40, column party	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+L000596.state	FL	Anna Paulina Luna, state	record/by_member.tsv, record 40, column state	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+L000596.chamber	House	Anna Paulina Luna, chamber	record/by_member.tsv, record 40, column chamber	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+L000596.post_count	1	Anna Paulina Luna, posts	record/by_member.tsv, record 40, column post_count	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+L000596.A_employee	1	Anna Paulina Luna, positive employee line	record/by_member.tsv, record 40, column A_employee	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+L000596.A_PAC	0	Anna Paulina Luna, positive AnthroPAC line	record/by_member.tsv, record 40, column A_PAC	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+L000596.A_named_lobbyist	0	Anna Paulina Luna, positive named lobbyist line	record/by_member.tsv, record 40, column A_named_lobbyist	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+L000596.A_any	1	Anna Paulina Luna, at least one positive line	record/by_member.tsv, record 40, column A_any	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+P000622.member	Jimmy Patronis	Jimmy Patronis, member name	record/by_member.tsv, record 41, column member	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+P000622.party	R	Jimmy Patronis, party	record/by_member.tsv, record 41, column party	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+P000622.state	FL	Jimmy Patronis, state	record/by_member.tsv, record 41, column state	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+P000622.chamber	House	Jimmy Patronis, chamber	record/by_member.tsv, record 41, column chamber	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+P000622.post_count	1	Jimmy Patronis, posts	record/by_member.tsv, record 41, column post_count	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+P000622.A_employee	0	Jimmy Patronis, positive employee line	record/by_member.tsv, record 41, column A_employee	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+P000622.A_PAC	0	Jimmy Patronis, positive AnthroPAC line	record/by_member.tsv, record 41, column A_PAC	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+P000622.A_named_lobbyist	1	Jimmy Patronis, positive named lobbyist line	record/by_member.tsv, record 41, column A_named_lobbyist	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+P000622.A_any	1	Jimmy Patronis, at least one positive line	record/by_member.tsv, record 41, column A_any	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+S000148.member	Charles E. Schumer	Charles E. Schumer, member name	record/by_member.tsv, record 42, column member	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+S000148.party	D	Charles E. Schumer, party	record/by_member.tsv, record 42, column party	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+S000148.state	NY	Charles E. Schumer, state	record/by_member.tsv, record 42, column state	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+S000148.chamber	Senate	Charles E. Schumer, chamber	record/by_member.tsv, record 42, column chamber	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+S000148.post_count	1	Charles E. Schumer, posts	record/by_member.tsv, record 42, column post_count	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+S000148.A_employee	0	Charles E. Schumer, positive employee line	record/by_member.tsv, record 42, column A_employee	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+S000148.A_PAC	1	Charles E. Schumer, positive AnthroPAC line	record/by_member.tsv, record 42, column A_PAC	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+S000148.A_named_lobbyist	0	Charles E. Schumer, positive named lobbyist line	record/by_member.tsv, record 42, column A_named_lobbyist	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+S000148.A_any	1	Charles E. Schumer, at least one positive line	record/by_member.tsv, record 42, column A_any	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+S001211.member	Greg Stanton	Greg Stanton, member name	record/by_member.tsv, record 43, column member	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+S001211.party	D	Greg Stanton, party	record/by_member.tsv, record 43, column party	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+S001211.state	AZ	Greg Stanton, state	record/by_member.tsv, record 43, column state	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+S001211.chamber	House	Greg Stanton, chamber	record/by_member.tsv, record 43, column chamber	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+S001211.post_count	1	Greg Stanton, posts	record/by_member.tsv, record 43, column post_count	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+S001211.A_employee	1	Greg Stanton, positive employee line	record/by_member.tsv, record 43, column A_employee	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+S001211.A_PAC	0	Greg Stanton, positive AnthroPAC line	record/by_member.tsv, record 43, column A_PAC	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+S001211.A_named_lobbyist	0	Greg Stanton, positive named lobbyist line	record/by_member.tsv, record 43, column A_named_lobbyist	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+S001211.A_any	1	Greg Stanton, at least one positive line	record/by_member.tsv, record 43, column A_any	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+G000574.member	Ruben Gallego	Ruben Gallego, member name	record/by_member.tsv, record 44, column member	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+G000574.party	D	Ruben Gallego, party	record/by_member.tsv, record 44, column party	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+G000574.state	AZ	Ruben Gallego, state	record/by_member.tsv, record 44, column state	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+G000574.chamber	Senate	Ruben Gallego, chamber	record/by_member.tsv, record 44, column chamber	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+G000574.post_count	2	Ruben Gallego, posts	record/by_member.tsv, record 44, column post_count	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+G000574.A_employee	0	Ruben Gallego, positive employee line	record/by_member.tsv, record 44, column A_employee	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+G000574.A_PAC	0	Ruben Gallego, positive AnthroPAC line	record/by_member.tsv, record 44, column A_PAC	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+G000574.A_named_lobbyist	1	Ruben Gallego, positive named lobbyist line	record/by_member.tsv, record 44, column A_named_lobbyist	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+G000574.A_any	1	Ruben Gallego, at least one positive line	record/by_member.tsv, record 44, column A_any	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+M001218.member	Richard McCormick	Richard McCormick, member name	record/by_member.tsv, record 45, column member	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+M001218.party	R	Richard McCormick, party	record/by_member.tsv, record 45, column party	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+M001218.state	GA	Richard McCormick, state	record/by_member.tsv, record 45, column state	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+M001218.chamber	House	Richard McCormick, chamber	record/by_member.tsv, record 45, column chamber	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+M001218.post_count	3	Richard McCormick, posts	record/by_member.tsv, record 45, column post_count	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+M001218.A_employee	0	Richard McCormick, positive employee line	record/by_member.tsv, record 45, column A_employee	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+M001218.A_PAC	0	Richard McCormick, positive AnthroPAC line	record/by_member.tsv, record 45, column A_PAC	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+M001218.A_named_lobbyist	1	Richard McCormick, positive named lobbyist line	record/by_member.tsv, record 45, column A_named_lobbyist	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+M001218.A_any	1	Richard McCormick, at least one positive line	record/by_member.tsv, record 45, column A_any	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+B001316.member	Eric Burlison	Eric Burlison, member name	record/by_member.tsv, record 46, column member	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+B001316.party	R	Eric Burlison, party	record/by_member.tsv, record 46, column party	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+B001316.state	MO	Eric Burlison, state	record/by_member.tsv, record 46, column state	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+B001316.chamber	House	Eric Burlison, chamber	record/by_member.tsv, record 46, column chamber	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+B001316.post_count	1	Eric Burlison, posts	record/by_member.tsv, record 46, column post_count	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+B001316.A_employee	0	Eric Burlison, positive employee line	record/by_member.tsv, record 46, column A_employee	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+B001316.A_PAC	0	Eric Burlison, positive AnthroPAC line	record/by_member.tsv, record 46, column A_PAC	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+B001316.A_named_lobbyist	1	Eric Burlison, positive named lobbyist line	record/by_member.tsv, record 46, column A_named_lobbyist	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+B001316.A_any	1	Eric Burlison, at least one positive line	record/by_member.tsv, record 46, column A_any	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+S001190.member	Bradley Scott Schneider	Bradley Scott Schneider, member name	record/by_member.tsv, record 47, column member	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+S001190.party	D	Bradley Scott Schneider, party	record/by_member.tsv, record 47, column party	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+S001190.state	IL	Bradley Scott Schneider, state	record/by_member.tsv, record 47, column state	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+S001190.chamber	House	Bradley Scott Schneider, chamber	record/by_member.tsv, record 47, column chamber	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+S001190.post_count	1	Bradley Scott Schneider, posts	record/by_member.tsv, record 47, column post_count	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+S001190.A_employee	0	Bradley Scott Schneider, positive employee line	record/by_member.tsv, record 47, column A_employee	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+S001190.A_PAC	0	Bradley Scott Schneider, positive AnthroPAC line	record/by_member.tsv, record 47, column A_PAC	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+S001190.A_named_lobbyist	1	Bradley Scott Schneider, positive named lobbyist line	record/by_member.tsv, record 47, column A_named_lobbyist	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+S001190.A_any	1	Bradley Scott Schneider, at least one positive line	record/by_member.tsv, record 47, column A_any	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+T000478.member	Claudia Tenney	Claudia Tenney, member name	record/by_member.tsv, record 48, column member	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+T000478.party	R	Claudia Tenney, party	record/by_member.tsv, record 48, column party	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+T000478.state	NY	Claudia Tenney, state	record/by_member.tsv, record 48, column state	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+T000478.chamber	House	Claudia Tenney, chamber	record/by_member.tsv, record 48, column chamber	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+T000478.post_count	1	Claudia Tenney, posts	record/by_member.tsv, record 48, column post_count	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+T000478.A_employee	0	Claudia Tenney, positive employee line	record/by_member.tsv, record 48, column A_employee	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+T000478.A_PAC	0	Claudia Tenney, positive AnthroPAC line	record/by_member.tsv, record 48, column A_PAC	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+T000478.A_named_lobbyist	1	Claudia Tenney, positive named lobbyist line	record/by_member.tsv, record 48, column A_named_lobbyist	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+T000478.A_any	1	Claudia Tenney, at least one positive line	record/by_member.tsv, record 48, column A_any	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+W000802.member	Sheldon Whitehouse	Sheldon Whitehouse, member name	record/by_member.tsv, record 49, column member	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+W000802.party	D	Sheldon Whitehouse, party	record/by_member.tsv, record 49, column party	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+W000802.state	RI	Sheldon Whitehouse, state	record/by_member.tsv, record 49, column state	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+W000802.chamber	Senate	Sheldon Whitehouse, chamber	record/by_member.tsv, record 49, column chamber	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+W000802.post_count	3	Sheldon Whitehouse, posts	record/by_member.tsv, record 49, column post_count	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+W000802.A_employee	0	Sheldon Whitehouse, positive employee line	record/by_member.tsv, record 49, column A_employee	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+W000802.A_PAC	0	Sheldon Whitehouse, positive AnthroPAC line	record/by_member.tsv, record 49, column A_PAC	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+W000802.A_named_lobbyist	1	Sheldon Whitehouse, positive named lobbyist line	record/by_member.tsv, record 49, column A_named_lobbyist	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+W000802.A_any	1	Sheldon Whitehouse, at least one positive line	record/by_member.tsv, record 49, column A_any	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+S000033.member	Bernard Sanders	Bernard Sanders, member name	record/by_member.tsv, record 50, column member	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+S000033.party	I	Bernard Sanders, party	record/by_member.tsv, record 50, column party	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+S000033.state	VT	Bernard Sanders, state	record/by_member.tsv, record 50, column state	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+S000033.chamber	Senate	Bernard Sanders, chamber	record/by_member.tsv, record 50, column chamber	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+S000033.post_count	2	Bernard Sanders, posts	record/by_member.tsv, record 50, column post_count	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+S000033.A_employee	1	Bernard Sanders, positive employee line	record/by_member.tsv, record 50, column A_employee	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+S000033.A_PAC	0	Bernard Sanders, positive AnthroPAC line	record/by_member.tsv, record 50, column A_PAC	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+S000033.A_named_lobbyist	0	Bernard Sanders, positive named lobbyist line	record/by_member.tsv, record 50, column A_named_lobbyist	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+S000033.A_any	1	Bernard Sanders, at least one positive line	record/by_member.tsv, record 50, column A_any	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+C001072.member	André Carson	André Carson, member name	record/by_member.tsv, record 51, column member	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+C001072.party	D	André Carson, party	record/by_member.tsv, record 51, column party	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+C001072.state	IN	André Carson, state	record/by_member.tsv, record 51, column state	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+C001072.chamber	House	André Carson, chamber	record/by_member.tsv, record 51, column chamber	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+C001072.post_count	1	André Carson, posts	record/by_member.tsv, record 51, column post_count	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+C001072.A_employee	0	André Carson, positive employee line	record/by_member.tsv, record 51, column A_employee	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+C001072.A_PAC	0	André Carson, positive AnthroPAC line	record/by_member.tsv, record 51, column A_PAC	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+C001072.A_named_lobbyist	0	André Carson, positive named lobbyist line	record/by_member.tsv, record 51, column A_named_lobbyist	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+C001072.A_any	0	André Carson, at least one positive line	record/by_member.tsv, record 51, column A_any	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+C001115.member	Michael Cloud	Michael Cloud, member name	record/by_member.tsv, record 52, column member	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+C001115.party	R	Michael Cloud, party	record/by_member.tsv, record 52, column party	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+C001115.state	TX	Michael Cloud, state	record/by_member.tsv, record 52, column state	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+C001115.chamber	House	Michael Cloud, chamber	record/by_member.tsv, record 52, column chamber	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+C001115.post_count	1	Michael Cloud, posts	record/by_member.tsv, record 52, column post_count	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+C001115.A_employee	0	Michael Cloud, positive employee line	record/by_member.tsv, record 52, column A_employee	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+C001115.A_PAC	0	Michael Cloud, positive AnthroPAC line	record/by_member.tsv, record 52, column A_PAC	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+C001115.A_named_lobbyist	0	Michael Cloud, positive named lobbyist line	record/by_member.tsv, record 52, column A_named_lobbyist	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+C001115.A_any	0	Michael Cloud, at least one positive line	record/by_member.tsv, record 52, column A_any	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+C001114.member	John R. Curtis	John R. Curtis, member name	record/by_member.tsv, record 53, column member	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+C001114.party	R	John R. Curtis, party	record/by_member.tsv, record 53, column party	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+C001114.state	UT	John R. Curtis, state	record/by_member.tsv, record 53, column state	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+C001114.chamber	Senate	John R. Curtis, chamber	record/by_member.tsv, record 53, column chamber	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+C001114.post_count	1	John R. Curtis, posts	record/by_member.tsv, record 53, column post_count	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+C001114.A_employee	0	John R. Curtis, positive employee line	record/by_member.tsv, record 53, column A_employee	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+C001114.A_PAC	0	John R. Curtis, positive AnthroPAC line	record/by_member.tsv, record 53, column A_PAC	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+C001114.A_named_lobbyist	0	John R. Curtis, positive named lobbyist line	record/by_member.tsv, record 53, column A_named_lobbyist	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+C001114.A_any	0	John R. Curtis, at least one positive line	record/by_member.tsv, record 53, column A_any	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+E000301.member	Sarah Elfreth	Sarah Elfreth, member name	record/by_member.tsv, record 54, column member	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+E000301.party	D	Sarah Elfreth, party	record/by_member.tsv, record 54, column party	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+E000301.state	MD	Sarah Elfreth, state	record/by_member.tsv, record 54, column state	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+E000301.chamber	House	Sarah Elfreth, chamber	record/by_member.tsv, record 54, column chamber	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+E000301.post_count	2	Sarah Elfreth, posts	record/by_member.tsv, record 54, column post_count	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+E000301.A_employee	0	Sarah Elfreth, positive employee line	record/by_member.tsv, record 54, column A_employee	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+E000301.A_PAC	0	Sarah Elfreth, positive AnthroPAC line	record/by_member.tsv, record 54, column A_PAC	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+E000301.A_named_lobbyist	0	Sarah Elfreth, positive named lobbyist line	record/by_member.tsv, record 54, column A_named_lobbyist	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+E000301.A_any	0	Sarah Elfreth, at least one positive line	record/by_member.tsv, record 54, column A_any	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+H001098.member	Abraham J. Hamadeh	Abraham J. Hamadeh, member name	record/by_member.tsv, record 55, column member	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+H001098.party	R	Abraham J. Hamadeh, party	record/by_member.tsv, record 55, column party	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+H001098.state	AZ	Abraham J. Hamadeh, state	record/by_member.tsv, record 55, column state	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+H001098.chamber	House	Abraham J. Hamadeh, chamber	record/by_member.tsv, record 55, column chamber	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+H001098.post_count	1	Abraham J. Hamadeh, posts	record/by_member.tsv, record 55, column post_count	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+H001098.A_employee	0	Abraham J. Hamadeh, positive employee line	record/by_member.tsv, record 55, column A_employee	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+H001098.A_PAC	0	Abraham J. Hamadeh, positive AnthroPAC line	record/by_member.tsv, record 55, column A_PAC	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+H001098.A_named_lobbyist	0	Abraham J. Hamadeh, positive named lobbyist line	record/by_member.tsv, record 55, column A_named_lobbyist	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+H001098.A_any	0	Abraham J. Hamadeh, at least one positive line	record/by_member.tsv, record 55, column A_any	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+H001102.member	Mark Harris	Mark Harris, member name	record/by_member.tsv, record 56, column member	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+H001102.party	R	Mark Harris, party	record/by_member.tsv, record 56, column party	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+H001102.state	NC	Mark Harris, state	record/by_member.tsv, record 56, column state	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+H001102.chamber	House	Mark Harris, chamber	record/by_member.tsv, record 56, column chamber	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+H001102.post_count	1	Mark Harris, posts	record/by_member.tsv, record 56, column post_count	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+H001102.A_employee	0	Mark Harris, positive employee line	record/by_member.tsv, record 56, column A_employee	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+H001102.A_PAC	0	Mark Harris, positive AnthroPAC line	record/by_member.tsv, record 56, column A_PAC	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+H001102.A_named_lobbyist	0	Mark Harris, positive named lobbyist line	record/by_member.tsv, record 56, column A_named_lobbyist	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+H001102.A_any	0	Mark Harris, at least one positive line	record/by_member.tsv, record 56, column A_any	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+J000305.member	Sara Jacobs	Sara Jacobs, member name	record/by_member.tsv, record 57, column member	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+J000305.party	D	Sara Jacobs, party	record/by_member.tsv, record 57, column party	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+J000305.state	CA	Sara Jacobs, state	record/by_member.tsv, record 57, column state	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+J000305.chamber	House	Sara Jacobs, chamber	record/by_member.tsv, record 57, column chamber	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+J000305.post_count	1	Sara Jacobs, posts	record/by_member.tsv, record 57, column post_count	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+J000305.A_employee	0	Sara Jacobs, positive employee line	record/by_member.tsv, record 57, column A_employee	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+J000305.A_PAC	0	Sara Jacobs, positive AnthroPAC line	record/by_member.tsv, record 57, column A_PAC	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+J000305.A_named_lobbyist	0	Sara Jacobs, positive named lobbyist line	record/by_member.tsv, record 57, column A_named_lobbyist	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+J000305.A_any	0	Sara Jacobs, at least one positive line	record/by_member.tsv, record 57, column A_any	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+K000400.member	Sydney Kamlager-Dove	Sydney Kamlager-Dove, member name	record/by_member.tsv, record 58, column member	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+K000400.party	D	Sydney Kamlager-Dove, party	record/by_member.tsv, record 58, column party	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+K000400.state	CA	Sydney Kamlager-Dove, state	record/by_member.tsv, record 58, column state	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+K000400.chamber	House	Sydney Kamlager-Dove, chamber	record/by_member.tsv, record 58, column chamber	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+K000400.post_count	1	Sydney Kamlager-Dove, posts	record/by_member.tsv, record 58, column post_count	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+K000400.A_employee	0	Sydney Kamlager-Dove, positive employee line	record/by_member.tsv, record 58, column A_employee	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+K000400.A_PAC	0	Sydney Kamlager-Dove, positive AnthroPAC line	record/by_member.tsv, record 58, column A_PAC	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+K000400.A_named_lobbyist	0	Sydney Kamlager-Dove, positive named lobbyist line	record/by_member.tsv, record 58, column A_named_lobbyist	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+K000400.A_any	0	Sydney Kamlager-Dove, at least one positive line	record/by_member.tsv, record 58, column A_any	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+L000593.member	Mike Levin	Mike Levin, member name	record/by_member.tsv, record 59, column member	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+L000593.party	D	Mike Levin, party	record/by_member.tsv, record 59, column party	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+L000593.state	CA	Mike Levin, state	record/by_member.tsv, record 59, column state	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+L000593.chamber	House	Mike Levin, chamber	record/by_member.tsv, record 59, column chamber	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+L000593.post_count	1	Mike Levin, posts	record/by_member.tsv, record 59, column post_count	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+L000593.A_employee	0	Mike Levin, positive employee line	record/by_member.tsv, record 59, column A_employee	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+L000593.A_PAC	0	Mike Levin, positive AnthroPAC line	record/by_member.tsv, record 59, column A_PAC	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+L000593.A_named_lobbyist	0	Mike Levin, positive named lobbyist line	record/by_member.tsv, record 59, column A_named_lobbyist	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+L000593.A_any	0	Mike Levin, at least one positive line	record/by_member.tsv, record 59, column A_any	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+W000797.member	Debbie Wasserman Schultz	Debbie Wasserman Schultz, member name	record/by_member.tsv, record 60, column member	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+W000797.party	D	Debbie Wasserman Schultz, party	record/by_member.tsv, record 60, column party	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+W000797.state	FL	Debbie Wasserman Schultz, state	record/by_member.tsv, record 60, column state	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+W000797.chamber	House	Debbie Wasserman Schultz, chamber	record/by_member.tsv, record 60, column chamber	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+W000797.post_count	1	Debbie Wasserman Schultz, posts	record/by_member.tsv, record 60, column post_count	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+W000797.A_employee	0	Debbie Wasserman Schultz, positive employee line	record/by_member.tsv, record 60, column A_employee	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+W000797.A_PAC	0	Debbie Wasserman Schultz, positive AnthroPAC line	record/by_member.tsv, record 60, column A_PAC	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+W000797.A_named_lobbyist	0	Debbie Wasserman Schultz, positive named lobbyist line	record/by_member.tsv, record 60, column A_named_lobbyist	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+W000797.A_any	0	Debbie Wasserman Schultz, at least one positive line	record/by_member.tsv, record 60, column A_any	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+T000474.member	Norma J. Torres	Norma J. Torres, member name	record/by_member.tsv, record 61, column member	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+T000474.party	D	Norma J. Torres, party	record/by_member.tsv, record 61, column party	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+T000474.state	CA	Norma J. Torres, state	record/by_member.tsv, record 61, column state	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+T000474.chamber	House	Norma J. Torres, chamber	record/by_member.tsv, record 61, column chamber	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+T000474.post_count	1	Norma J. Torres, posts	record/by_member.tsv, record 61, column post_count	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+T000474.A_employee	0	Norma J. Torres, positive employee line	record/by_member.tsv, record 61, column A_employee	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+T000474.A_PAC	0	Norma J. Torres, positive AnthroPAC line	record/by_member.tsv, record 61, column A_PAC	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+T000474.A_named_lobbyist	0	Norma J. Torres, positive named lobbyist line	record/by_member.tsv, record 61, column A_named_lobbyist	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+T000474.A_any	0	Norma J. Torres, at least one positive line	record/by_member.tsv, record 61, column A_any	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+W000817.member	Elizabeth Warren	Elizabeth Warren, member name	record/by_member.tsv, record 62, column member	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+W000817.party	D	Elizabeth Warren, party	record/by_member.tsv, record 62, column party	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+W000817.state	MA	Elizabeth Warren, state	record/by_member.tsv, record 62, column state	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+W000817.chamber	Senate	Elizabeth Warren, chamber	record/by_member.tsv, record 62, column chamber	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+W000817.post_count	2	Elizabeth Warren, posts	record/by_member.tsv, record 62, column post_count	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+W000817.A_employee	0	Elizabeth Warren, positive employee line	record/by_member.tsv, record 62, column A_employee	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+W000817.A_PAC	0	Elizabeth Warren, positive AnthroPAC line	record/by_member.tsv, record 62, column A_PAC	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+W000817.A_named_lobbyist	0	Elizabeth Warren, positive named lobbyist line	record/by_member.tsv, record 62, column A_named_lobbyist	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+W000817.A_any	0	Elizabeth Warren, at least one positive line	record/by_member.tsv, record 62, column A_any	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+W000795.member	Joe Wilson	Joe Wilson, member name	record/by_member.tsv, record 63, column member	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+W000795.party	R	Joe Wilson, party	record/by_member.tsv, record 63, column party	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+W000795.state	SC	Joe Wilson, state	record/by_member.tsv, record 63, column state	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+W000795.chamber	House	Joe Wilson, chamber	record/by_member.tsv, record 63, column chamber	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+W000795.post_count	1	Joe Wilson, posts	record/by_member.tsv, record 63, column post_count	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+W000795.A_employee	0	Joe Wilson, positive employee line	record/by_member.tsv, record 63, column A_employee	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+W000795.A_PAC	0	Joe Wilson, positive AnthroPAC line	record/by_member.tsv, record 63, column A_PAC	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+W000795.A_named_lobbyist	0	Joe Wilson, positive named lobbyist line	record/by_member.tsv, record 63, column A_named_lobbyist	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+W000795.A_any	0	Joe Wilson, at least one positive line	record/by_member.tsv, record 63, column A_any	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+total.A_employee	39	Members with a positive indicator in A_employee	record/by_member.tsv, sum of column A_employee	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+total.A_PAC	17	Members with a positive indicator in A_PAC	record/by_member.tsv, sum of column A_PAC	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+total.A_named_lobbyist	31	Members with a positive indicator in A_named_lobbyist	record/by_member.tsv, sum of column A_named_lobbyist	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+total.A_any	49	Members with a positive indicator in A_any	record/by_member.tsv, sum of column A_any	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+total.members	62	Members found	record/by_member.tsv, number of distinct Bioguide IDs	65051e84cd69fabc5e376268bac98072c59c89cb5f0e1fe825305c85198cfc10
+total.posts	94	Posts found	record/posts.tsv, number of distinct post IDs	d228c5db093c0ab150ccd929d74c58b7b4b2221936692f34465f68bb403ac76b
+coverage.1	2026-12-18T02:25:31Z	Window opens, inclusive (UTC)	record/coverage.tsv, record 2, value	4f12a5dafecbf81173ea88c9b3899636c9a9b438fcbfef46006f80a4c56adc69
+coverage.2	2026-12-20T02:25:31Z	Window closes, exclusive (UTC)	record/coverage.tsv, record 3, value	4f12a5dafecbf81173ea88c9b3899636c9a9b438fcbfef46006f80a4c56adc69
+coverage.3	981	Registered targets (targets)	record/coverage.tsv, record 4, value	4f12a5dafecbf81173ea88c9b3899636c9a9b438fcbfef46006f80a4c56adc69
+coverage.4	930	Reached with replies requested (targets)	record/coverage.tsv, record 5, value	4f12a5dafecbf81173ea88c9b3899636c9a9b438fcbfef46006f80a4c56adc69
+coverage.5	7	Plain timeline only (targets)	record/coverage.tsv, record 6, value	4f12a5dafecbf81173ea88c9b3899636c9a9b438fcbfef46006f80a4c56adc69
+coverage.6	44	Unresolved (targets)	record/coverage.tsv, record 7, value	4f12a5dafecbf81173ea88c9b3899636c9a9b438fcbfef46006f80a4c56adc69
+coverage.7	37	Among unresolved, errors only (targets)	record/coverage.tsv, record 8, value	4f12a5dafecbf81173ea88c9b3899636c9a9b438fcbfef46006f80a4c56adc69
+coverage.8	7	Among unresolved, empty timelines (targets)	record/coverage.tsv, record 9, value	4f12a5dafecbf81173ea88c9b3899636c9a9b438fcbfef46006f80a4c56adc69
+coverage.9	533	Members on the study roster (members)	record/coverage.tsv, record 10, value	4f12a5dafecbf81173ea88c9b3899636c9a9b438fcbfef46006f80a4c56adc69
+coverage.10	486	Every target reached with replies requested (members)	record/coverage.tsv, record 11, value	4f12a5dafecbf81173ea88c9b3899636c9a9b438fcbfef46006f80a4c56adc69
+coverage.11	44	Partial coverage (members)	record/coverage.tsv, record 12, value	4f12a5dafecbf81173ea88c9b3899636c9a9b438fcbfef46006f80a4c56adc69
+coverage.12	3	No matched account (members)	record/coverage.tsv, record 13, value	4f12a5dafecbf81173ea88c9b3899636c9a9b438fcbfef46006f80a4c56adc69
+coverage.13	1619	Screened (post IDs)	record/coverage.tsv, record 14, value	4f12a5dafecbf81173ea88c9b3899636c9a9b438fcbfef46006f80a4c56adc69
+coverage.14	1525	Excluded (post IDs)	record/coverage.tsv, record 15, value	4f12a5dafecbf81173ea88c9b3899636c9a9b438fcbfef46006f80a4c56adc69
+coverage.15	94	Included (post IDs)	record/coverage.tsv, record 16, value	4f12a5dafecbf81173ea88c9b3899636c9a9b438fcbfef46006f80a4c56adc69
+coverage.16	93	Distinct wordings by author (author and text pairs)	record/coverage.tsv, record 17, value	4f12a5dafecbf81173ea88c9b3899636c9a9b438fcbfef46006f80a4c56adc69
+coverage.17	62	Members found (members)	record/coverage.tsv, record 18, value	4f12a5dafecbf81173ea88c9b3899636c9a9b438fcbfef46006f80a4c56adc69
+coverage.18	6	Members found with incomplete coverage (members)	record/coverage.tsv, record 19, value	4f12a5dafecbf81173ea88c9b3899636c9a9b438fcbfef46006f80a4c56adc69
+scope.1.posts	94	All selected posts, posts	record/sensitivity.tsv, record 2, posts	d35672ac326ff148803e04ec48c32c00695f1a4c7789558f47107a6f427793c2
+scope.1.members	62	All selected posts, members	record/sensitivity.tsv, record 2, members	d35672ac326ff148803e04ec48c32c00695f1a4c7789558f47107a6f427793c2
+scope.1.A_employee	39	All selected posts, A_employee	record/sensitivity.tsv, record 2, A_employee	d35672ac326ff148803e04ec48c32c00695f1a4c7789558f47107a6f427793c2
+scope.1.A_PAC	17	All selected posts, A_PAC	record/sensitivity.tsv, record 2, A_PAC	d35672ac326ff148803e04ec48c32c00695f1a4c7789558f47107a6f427793c2
+scope.1.A_named_lobbyist	31	All selected posts, A_named_lobbyist	record/sensitivity.tsv, record 2, A_named_lobbyist	d35672ac326ff148803e04ec48c32c00695f1a4c7789558f47107a6f427793c2
+scope.1.A_any	49	All selected posts, A_any	record/sensitivity.tsv, record 2, A_any	d35672ac326ff148803e04ec48c32c00695f1a4c7789558f47107a6f427793c2
+scope.2.posts	87	Every registered target reached with replies requested, posts	record/sensitivity.tsv, record 3, posts	d35672ac326ff148803e04ec48c32c00695f1a4c7789558f47107a6f427793c2
+scope.2.members	56	Every registered target reached with replies requested, members	record/sensitivity.tsv, record 3, members	d35672ac326ff148803e04ec48c32c00695f1a4c7789558f47107a6f427793c2
+scope.2.A_employee	36	Every registered target reached with replies requested, A_employee	record/sensitivity.tsv, record 3, A_employee	d35672ac326ff148803e04ec48c32c00695f1a4c7789558f47107a6f427793c2
+scope.2.A_PAC	15	Every registered target reached with replies requested, A_PAC	record/sensitivity.tsv, record 3, A_PAC	d35672ac326ff148803e04ec48c32c00695f1a4c7789558f47107a6f427793c2
+scope.2.A_named_lobbyist	29	Every registered target reached with replies requested, A_named_lobbyist	record/sensitivity.tsv, record 3, A_named_lobbyist	d35672ac326ff148803e04ec48c32c00695f1a4c7789558f47107a6f427793c2
+scope.2.A_any	46	Every registered target reached with replies requested, A_any	record/sensitivity.tsv, record 3, A_any	d35672ac326ff148803e04ec48c32c00695f1a4c7789558f47107a6f427793c2
+scope.3.posts	81	Leave out brief mentions, lists and two inferred bill or industry references, posts	record/sensitivity.tsv, record 4, posts	d35672ac326ff148803e04ec48c32c00695f1a4c7789558f47107a6f427793c2
+scope.3.members	53	Leave out brief mentions, lists and two inferred bill or industry references, members	record/sensitivity.tsv, record 4, members	d35672ac326ff148803e04ec48c32c00695f1a4c7789558f47107a6f427793c2
+scope.3.A_employee	34	Leave out brief mentions, lists and two inferred bill or industry references, A_employee	record/sensitivity.tsv, record 4, A_employee	d35672ac326ff148803e04ec48c32c00695f1a4c7789558f47107a6f427793c2
+scope.3.A_PAC	14	Leave out brief mentions, lists and two inferred bill or industry references, A_PAC	record/sensitivity.tsv, record 4, A_PAC	d35672ac326ff148803e04ec48c32c00695f1a4c7789558f47107a6f427793c2
+scope.3.A_named_lobbyist	26	Leave out brief mentions, lists and two inferred bill or industry references, A_named_lobbyist	record/sensitivity.tsv, record 4, A_named_lobbyist	d35672ac326ff148803e04ec48c32c00695f1a4c7789558f47107a6f427793c2
+scope.3.A_any	42	Leave out brief mentions, lists and two inferred bill or industry references, A_any	record/sensitivity.tsv, record 4, A_any	d35672ac326ff148803e04ec48c32c00695f1a4c7789558f47107a6f427793c2
+scope.4.posts	66	Leave out every brief mention and every qualified subject match, posts	record/sensitivity.tsv, record 5, posts	d35672ac326ff148803e04ec48c32c00695f1a4c7789558f47107a6f427793c2
+scope.4.members	43	Leave out every brief mention and every qualified subject match, members	record/sensitivity.tsv, record 5, members	d35672ac326ff148803e04ec48c32c00695f1a4c7789558f47107a6f427793c2
+scope.4.A_employee	27	Leave out every brief mention and every qualified subject match, A_employee	record/sensitivity.tsv, record 5, A_employee	d35672ac326ff148803e04ec48c32c00695f1a4c7789558f47107a6f427793c2
+scope.4.A_PAC	10	Leave out every brief mention and every qualified subject match, A_PAC	record/sensitivity.tsv, record 5, A_PAC	d35672ac326ff148803e04ec48c32c00695f1a4c7789558f47107a6f427793c2
+scope.4.A_named_lobbyist	23	Leave out every brief mention and every qualified subject match, A_named_lobbyist	record/sensitivity.tsv, record 5, A_named_lobbyist	d35672ac326ff148803e04ec48c32c00695f1a4c7789558f47107a6f427793c2
+scope.4.A_any	35	Leave out every brief mention and every qualified subject match, A_any	record/sensitivity.tsv, record 5, A_any	d35672ac326ff148803e04ec48c32c00695f1a4c7789558f47107a6f427793c2
+scope.5.posts	94	Exclude the reversed and misspelled Stanton employee line only, posts	record/sensitivity.tsv, record 6, posts	d35672ac326ff148803e04ec48c32c00695f1a4c7789558f47107a6f427793c2
+scope.5.members	62	Exclude the reversed and misspelled Stanton employee line only, members	record/sensitivity.tsv, record 6, members	d35672ac326ff148803e04ec48c32c00695f1a4c7789558f47107a6f427793c2
+scope.5.A_employee	38	Exclude the reversed and misspelled Stanton employee line only, A_employee	record/sensitivity.tsv, record 6, A_employee	d35672ac326ff148803e04ec48c32c00695f1a4c7789558f47107a6f427793c2
+scope.5.A_PAC	17	Exclude the reversed and misspelled Stanton employee line only, A_PAC	record/sensitivity.tsv, record 6, A_PAC	d35672ac326ff148803e04ec48c32c00695f1a4c7789558f47107a6f427793c2
+scope.5.A_named_lobbyist	31	Exclude the reversed and misspelled Stanton employee line only, A_named_lobbyist	record/sensitivity.tsv, record 6, A_named_lobbyist	d35672ac326ff148803e04ec48c32c00695f1a4c7789558f47107a6f427793c2
+scope.5.A_any	48	Exclude the reversed and misspelled Stanton employee line only, A_any	record/sensitivity.tsv, record 6, A_any	d35672ac326ff148803e04ec48c32c00695f1a4c7789558f47107a6f427793c2
+joint.employee_study	39	Distinct members, employee_study	record/joint/membership_checks.tsv, sum of column employee_study	7c1ab40599ceac14bea46b56590cc1da33856e646d065891ac9c1c9f6fa951f3
+joint.employee_no_joint	31	Distinct members, employee_no_joint	record/joint/membership_checks.tsv, sum of column employee_no_joint	7c1ab40599ceac14bea46b56590cc1da33856e646d065891ac9c1c9f6fa951f3
+joint.employee_traced_own	38	Distinct members, employee_traced_own	record/joint/membership_checks.tsv, sum of column employee_traced_own	7c1ab40599ceac14bea46b56590cc1da33856e646d065891ac9c1c9f6fa951f3
+joint.any_study	49	Distinct members, any_study	record/joint/membership_checks.tsv, sum of column any_study	7c1ab40599ceac14bea46b56590cc1da33856e646d065891ac9c1c9f6fa951f3
+joint.any_no_joint	48	Distinct members, any_no_joint	record/joint/membership_checks.tsv, sum of column any_no_joint	7c1ab40599ceac14bea46b56590cc1da33856e646d065891ac9c1c9f6fa951f3
+joint.any_traced_own	49	Distinct members, any_traced_own	record/joint/membership_checks.tsv, sum of column any_traced_own	7c1ab40599ceac14bea46b56590cc1da33856e646d065891ac9c1c9f6fa951f3
+joint.count.gifts	86	Joint fundraiser records in gifts	record/joint/gifts.tsv, number of data records	fe816835a62ada9973152be27e603531f66231d62b6915c35343016dc016daba
+joint.count.allocations	177	Joint fundraiser records in allocations	record/joint/allocations.tsv, number of data records	9ea5357fca91b660e181ed66bfe9ed9efd1c4fd7c1090b94521895f13df54769
+joint.count.by_member	19	Joint fundraiser records in by_member	record/joint/by_member.tsv, number of data records	edd191743ed792b05a7a1804e21385d29bd2dc062721bb3793d2c803315706b8
+employee_joint.study.members	62	Study employee line, members	record/joint/joint_treatments.tsv, rule study, column members	8e4336dd56986d87b0dc097c8c82db76cc3081a49f675e1f569bf5eb31fc9f10
+employee_joint.study.employees	39	Study employee line, employees	record/joint/joint_treatments.tsv, rule study, column employees	8e4336dd56986d87b0dc097c8c82db76cc3081a49f675e1f569bf5eb31fc9f10
+employee_joint.study.AnthroPAC	17	Study employee line, AnthroPAC	record/joint/joint_treatments.tsv, rule study, column AnthroPAC	8e4336dd56986d87b0dc097c8c82db76cc3081a49f675e1f569bf5eb31fc9f10
+employee_joint.study.named_lobbyists	31	Study employee line, named_lobbyists	record/joint/joint_treatments.tsv, rule study, column named_lobbyists	8e4336dd56986d87b0dc097c8c82db76cc3081a49f675e1f569bf5eb31fc9f10
+employee_joint.study.any_positive	49	Study employee line, any_positive	record/joint/joint_treatments.tsv, rule study, column any_positive	8e4336dd56986d87b0dc097c8c82db76cc3081a49f675e1f569bf5eb31fc9f10
+employee_joint.traced_own.members	62	Replace only the 86 gifts counted whole with amounts traced to the member’s own committees, members	record/joint/joint_treatments.tsv, rule traced_own, column members	8e4336dd56986d87b0dc097c8c82db76cc3081a49f675e1f569bf5eb31fc9f10
+employee_joint.traced_own.employees	38	Replace only the 86 gifts counted whole with amounts traced to the member’s own committees, employees	record/joint/joint_treatments.tsv, rule traced_own, column employees	8e4336dd56986d87b0dc097c8c82db76cc3081a49f675e1f569bf5eb31fc9f10
+employee_joint.traced_own.AnthroPAC	17	Replace only the 86 gifts counted whole with amounts traced to the member’s own committees, AnthroPAC	record/joint/joint_treatments.tsv, rule traced_own, column AnthroPAC	8e4336dd56986d87b0dc097c8c82db76cc3081a49f675e1f569bf5eb31fc9f10
+employee_joint.traced_own.named_lobbyists	31	Replace only the 86 gifts counted whole with amounts traced to the member’s own committees, named_lobbyists	record/joint/joint_treatments.tsv, rule traced_own, column named_lobbyists	8e4336dd56986d87b0dc097c8c82db76cc3081a49f675e1f569bf5eb31fc9f10
+employee_joint.traced_own.any_positive	49	Replace only the 86 gifts counted whole with amounts traced to the member’s own committees, any_positive	record/joint/joint_treatments.tsv, rule traced_own, column any_positive	8e4336dd56986d87b0dc097c8c82db76cc3081a49f675e1f569bf5eb31fc9f10
+employee_joint.drop_whole.members	62	Drop only the 86 employee gifts counted whole at joint fundraisers, members	record/joint/joint_treatments.tsv, rule drop_whole, column members	8e4336dd56986d87b0dc097c8c82db76cc3081a49f675e1f569bf5eb31fc9f10
+employee_joint.drop_whole.employees	31	Drop only the 86 employee gifts counted whole at joint fundraisers, employees	record/joint/joint_treatments.tsv, rule drop_whole, column employees	8e4336dd56986d87b0dc097c8c82db76cc3081a49f675e1f569bf5eb31fc9f10
+employee_joint.drop_whole.AnthroPAC	17	Drop only the 86 employee gifts counted whole at joint fundraisers, AnthroPAC	record/joint/joint_treatments.tsv, rule drop_whole, column AnthroPAC	8e4336dd56986d87b0dc097c8c82db76cc3081a49f675e1f569bf5eb31fc9f10
+employee_joint.drop_whole.named_lobbyists	31	Drop only the 86 employee gifts counted whole at joint fundraisers, named_lobbyists	record/joint/joint_treatments.tsv, rule drop_whole, column named_lobbyists	8e4336dd56986d87b0dc097c8c82db76cc3081a49f675e1f569bf5eb31fc9f10
+employee_joint.drop_whole.any_positive	48	Drop only the 86 employee gifts counted whole at joint fundraisers, any_positive	record/joint/joint_treatments.tsv, rule drop_whole, column any_positive	8e4336dd56986d87b0dc097c8c82db76cc3081a49f675e1f569bf5eb31fc9f10
+employee_joint.drop_whole_and_routed_notices.members	62	Also drop four campaign notices traced to joint fundraisers, members	record/joint/joint_treatments.tsv, rule drop_whole_and_routed_notices, column members	8e4336dd56986d87b0dc097c8c82db76cc3081a49f675e1f569bf5eb31fc9f10
+employee_joint.drop_whole_and_routed_notices.employees	30	Also drop four campaign notices traced to joint fundraisers, employees	record/joint/joint_treatments.tsv, rule drop_whole_and_routed_notices, column employees	8e4336dd56986d87b0dc097c8c82db76cc3081a49f675e1f569bf5eb31fc9f10
+employee_joint.drop_whole_and_routed_notices.AnthroPAC	17	Also drop four campaign notices traced to joint fundraisers, AnthroPAC	record/joint/joint_treatments.tsv, rule drop_whole_and_routed_notices, column AnthroPAC	8e4336dd56986d87b0dc097c8c82db76cc3081a49f675e1f569bf5eb31fc9f10
+employee_joint.drop_whole_and_routed_notices.named_lobbyists	31	Also drop four campaign notices traced to joint fundraisers, named_lobbyists	record/joint/joint_treatments.tsv, rule drop_whole_and_routed_notices, column named_lobbyists	8e4336dd56986d87b0dc097c8c82db76cc3081a49f675e1f569bf5eb31fc9f10
+employee_joint.drop_whole_and_routed_notices.any_positive	47	Also drop four campaign notices traced to joint fundraisers, any_positive	record/joint/joint_treatments.tsv, rule drop_whole_and_routed_notices, column any_positive	8e4336dd56986d87b0dc097c8c82db76cc3081a49f675e1f569bf5eb31fc9f10
+employee_joint.drop_those_and_share.members	62	Also drop nine shares reported by recipients, members	record/joint/joint_treatments.tsv, rule drop_those_and_share, column members	8e4336dd56986d87b0dc097c8c82db76cc3081a49f675e1f569bf5eb31fc9f10
+employee_joint.drop_those_and_share.employees	30	Also drop nine shares reported by recipients, employees	record/joint/joint_treatments.tsv, rule drop_those_and_share, column employees	8e4336dd56986d87b0dc097c8c82db76cc3081a49f675e1f569bf5eb31fc9f10
+employee_joint.drop_those_and_share.AnthroPAC	17	Also drop nine shares reported by recipients, AnthroPAC	record/joint/joint_treatments.tsv, rule drop_those_and_share, column AnthroPAC	8e4336dd56986d87b0dc097c8c82db76cc3081a49f675e1f569bf5eb31fc9f10
+employee_joint.drop_those_and_share.named_lobbyists	31	Also drop nine shares reported by recipients, named_lobbyists	record/joint/joint_treatments.tsv, rule drop_those_and_share, column named_lobbyists	8e4336dd56986d87b0dc097c8c82db76cc3081a49f675e1f569bf5eb31fc9f10
+employee_joint.drop_those_and_share.any_positive	47	Also drop nine shares reported by recipients, any_positive	record/joint/joint_treatments.tsv, rule drop_those_and_share, column any_positive	8e4336dd56986d87b0dc097c8c82db76cc3081a49f675e1f569bf5eb31fc9f10

@@ -1,0 +1,98 @@
+id	value	what	how	read_from_sha256
+labels.kicker	CONGRESS ON X   ·   {posts} POSTS   ·   DEC. 17–19, 2026   ·   48 HOURS	Members' posts and search window	Fixed wording in record/labels.tsv. Braces identify counts.	37fad9332e80461a27bb8e6045a92292caf66a8a9259dd312bb0838d60bccedb
+labels.title	Whose committees received gifts?	Member roster and donation categories	Fixed wording in record/labels.tsv. Braces identify counts.	37fad9332e80461a27bb8e6045a92292caf66a8a9259dd312bb0838d60bccedb
+labels.scope1	Posts mentioned AI, chips or export controls, Nvidia, Lutnick or	Members' posts and search window	Fixed wording in record/labels.tsv. Braces identify counts.	37fad9332e80461a27bb8e6045a92292caf66a8a9259dd312bb0838d60bccedb
+labels.scope2	the Dec. 17 hearing, China and technology, Big Tech or data centers.	Members' posts and search window	Fixed wording in record/labels.tsv. Braces identify counts.	37fad9332e80461a27bb8e6045a92292caf66a8a9259dd312bb0838d60bccedb
+labels.lead	of the {members} members we found had committees	Member roster and donation categories	Fixed wording in record/labels.tsv. Braces identify counts.	37fad9332e80461a27bb8e6045a92292caf66a8a9259dd312bb0838d60bccedb
+labels.sublead	that received gifts linked to Anthropic.	Member roster and donation categories	Fixed wording in record/labels.tsv. Braces identify counts.	37fad9332e80461a27bb8e6045a92292caf66a8a9259dd312bb0838d60bccedb
+labels.counts	Employees  {employees}       ·       AnthroPAC  {anthropac}       ·       Lobbyists  {lobbyists}	Member roster and donation categories	Fixed wording in record/labels.tsv. Braces identify counts.	37fad9332e80461a27bb8e6045a92292caf66a8a9259dd312bb0838d60bccedb
+labels.111	All three	Member roster and donation categories	Fixed wording in record/labels.tsv. Braces identify counts.	37fad9332e80461a27bb8e6045a92292caf66a8a9259dd312bb0838d60bccedb
+labels.101	Employees + lobbyists	Member roster and donation categories	Fixed wording in record/labels.tsv. Braces identify counts.	37fad9332e80461a27bb8e6045a92292caf66a8a9259dd312bb0838d60bccedb
+labels.100	Employees only	Member roster and donation categories	Fixed wording in record/labels.tsv. Braces identify counts.	37fad9332e80461a27bb8e6045a92292caf66a8a9259dd312bb0838d60bccedb
+labels.110	Employees + PAC	Member roster and donation categories	Fixed wording in record/labels.tsv. Braces identify counts.	37fad9332e80461a27bb8e6045a92292caf66a8a9259dd312bb0838d60bccedb
+labels.011	PAC + lobbyists	Member roster and donation categories	Fixed wording in record/labels.tsv. Braces identify counts.	37fad9332e80461a27bb8e6045a92292caf66a8a9259dd312bb0838d60bccedb
+labels.010	PAC only	Member roster and donation categories	Fixed wording in record/labels.tsv. Braces identify counts.	37fad9332e80461a27bb8e6045a92292caf66a8a9259dd312bb0838d60bccedb
+labels.001	Lobbyists only	Member roster and donation categories	Fixed wording in record/labels.tsv. Braces identify counts.	37fad9332e80461a27bb8e6045a92292caf66a8a9259dd312bb0838d60bccedb
+labels.000	No gift on these lines	Member roster and donation categories	Fixed wording in record/labels.tsv. Braces identify counts.	37fad9332e80461a27bb8e6045a92292caf66a8a9259dd312bb0838d60bccedb
+labels.foot1	Employee ties from filings. Employees and named lobbyists gave personally.	Study donation categories	Fixed wording in record/labels.tsv. Braces identify counts.	37fad9332e80461a27bb8e6045a92292caf66a8a9259dd312bb0838d60bccedb
+labels.foot2	Committees include joint fundraisers. Gifts since Jan. 1, 2025.	Study donation categories	Fixed wording in record/labels.tsv. Braces identify counts.	37fad9332e80461a27bb8e6045a92292caf66a8a9259dd312bb0838d60bccedb
+labels.foot3	Members' X captions, even brief mentions on any side. Coverage has gaps.	Members' posts and search window	Fixed wording in record/labels.tsv. Braces identify counts.	37fad9332e80461a27bb8e6045a92292caf66a8a9259dd312bb0838d60bccedb
+labels.foot4	X from 8:25:31 PM CST on Dec. 17. FEC and LD-203 cutoffs in 2026	Reporting periods	Fixed wording in record/labels.tsv. Braces identify counts.	37fad9332e80461a27bb8e6045a92292caf66a8a9259dd312bb0838d60bccedb
+labels.foot5	Employees Dec. 9     ·     AnthroPAC Oct. 14     ·     Lobbyists June 30	Reporting periods	Fixed wording in record/labels.tsv. Braces identify counts.	37fad9332e80461a27bb8e6045a92292caf66a8a9259dd312bb0838d60bccedb
+roster.A000380	Gabe Amo	Member in group 111	Name and three indicators in record/roster.tsv	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+roster.A000381	Yassamin Ansari	Member in group 100	Name and three indicators in record/roster.tsv	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+roster.B001277	Richard Blumenthal	Member in group 110	Name and three indicators in record/roster.tsv	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+roster.B001288	Cory A. Booker	Member in group 100	Name and three indicators in record/roster.tsv	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+roster.B001305	Ted Budd	Member in group 111	Name and three indicators in record/roster.tsv	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+roster.B001316	Eric Burlison	Member in group 001	Name and three indicators in record/roster.tsv	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+roster.C001072	André Carson	Member in group 000	Name and three indicators in record/roster.tsv	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+roster.C001115	Michael Cloud	Member in group 000	Name and three indicators in record/roster.tsv	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+roster.C001056	John Cornyn	Member in group 101	Name and three indicators in record/roster.tsv	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+roster.C001095	Tom Cotton	Member in group 111	Name and three indicators in record/roster.tsv	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+roster.C001096	Kevin Cramer	Member in group 111	Name and three indicators in record/roster.tsv	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+roster.C001114	John R. Curtis	Member in group 000	Name and three indicators in record/roster.tsv	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+roster.M001232	April McClain Delaney	Member in group 100	Name and three indicators in record/roster.tsv	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+roster.E000301	Sarah Elfreth	Member in group 000	Name and three indicators in record/roster.tsv	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+roster.F000484	Randy Fine	Member in group 001	Name and three indicators in record/roster.tsv	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+roster.F000480	Vince Fong	Member in group 110	Name and three indicators in record/roster.tsv	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+roster.F000472	Scott Franklin	Member in group 011	Name and three indicators in record/roster.tsv	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+roster.G000574	Ruben Gallego	Member in group 001	Name and three indicators in record/roster.tsv	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+roster.G000602	Laura Gillen	Member in group 100	Name and three indicators in record/roster.tsv	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+roster.G000583	Josh Gottheimer	Member in group 100	Name and three indicators in record/roster.tsv	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+roster.H001098	Abraham J. Hamadeh	Member in group 000	Name and three indicators in record/roster.tsv	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+roster.H001101	Pat Harrigan	Member in group 111	Name and three indicators in record/roster.tsv	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+roster.H001102	Mark Harris	Member in group 000	Name and three indicators in record/roster.tsv	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+roster.H001089	Josh Hawley	Member in group 101	Name and three indicators in record/roster.tsv	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+roster.H001081	Jahana Hayes	Member in group 100	Name and three indicators in record/roster.tsv	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+roster.H000273	John W. Hickenlooper	Member in group 101	Name and three indicators in record/roster.tsv	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+roster.J000305	Sara Jacobs	Member in group 000	Name and three indicators in record/roster.tsv	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+roster.K000400	Sydney Kamlager-Dove	Member in group 000	Name and three indicators in record/roster.tsv	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+roster.K000389	Ro Khanna	Member in group 100	Name and three indicators in record/roster.tsv	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+roster.K000394	Andy Kim	Member in group 101	Name and three indicators in record/roster.tsv	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+roster.K000391	Raja Krishnamoorthi	Member in group 101	Name and three indicators in record/roster.tsv	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+roster.L000593	Mike Levin	Member in group 000	Name and three indicators in record/roster.tsv	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+roster.L000607	Sam T. Liccardo	Member in group 111	Name and three indicators in record/roster.tsv	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+roster.L000596	Anna Paulina Luna	Member in group 100	Name and three indicators in record/roster.tsv	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+roster.M000133	Edward J. Markey	Member in group 100	Name and three indicators in record/roster.tsv	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+roster.C001113	Catherine Cortez Masto	Member in group 101	Name and three indicators in record/roster.tsv	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+roster.M001238	Sarah McBride	Member in group 100	Name and three indicators in record/roster.tsv	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+roster.M001227	Jennifer L. McClellan	Member in group 100	Name and three indicators in record/roster.tsv	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+roster.M001243	David McCormick	Member in group 111	Name and three indicators in record/roster.tsv	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+roster.M001218	Richard McCormick	Member in group 001	Name and three indicators in record/roster.tsv	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+roster.M001242	Bernie Moreno	Member in group 111	Name and three indicators in record/roster.tsv	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+roster.M001225	Kevin Mullin	Member in group 110	Name and three indicators in record/roster.tsv	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+roster.P000622	Jimmy Patronis	Member in group 001	Name and three indicators in record/roster.tsv	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+roster.R000618	Pete Ricketts	Member in group 111	Name and three indicators in record/roster.tsv	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+roster.R000608	Jacky Rosen	Member in group 101	Name and three indicators in record/roster.tsv	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+roster.R000579	Patrick Ryan	Member in group 101	Name and three indicators in record/roster.tsv	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+roster.S000033	Bernard Sanders	Member in group 100	Name and three indicators in record/roster.tsv	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+roster.S001227	Eric Schmitt	Member in group 111	Name and three indicators in record/roster.tsv	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+roster.S001190	Bradley Scott Schneider	Member in group 001	Name and three indicators in record/roster.tsv	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+roster.W000797	Debbie Wasserman Schultz	Member in group 000	Name and three indicators in record/roster.tsv	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+roster.S000148	Charles E. Schumer	Member in group 010	Name and three indicators in record/roster.tsv	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+roster.S001232	Tim Sheehy	Member in group 111	Name and three indicators in record/roster.tsv	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+roster.S001208	Elissa Slotkin	Member in group 101	Name and three indicators in record/roster.tsv	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+roster.S001211	Greg Stanton	Member in group 100	Name and three indicators in record/roster.tsv	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+roster.T000478	Claudia Tenney	Member in group 001	Name and three indicators in record/roster.tsv	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+roster.T000474	Norma J. Torres	Member in group 000	Name and three indicators in record/roster.tsv	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+roster.T000482	Lori Trahan	Member in group 111	Name and three indicators in record/roster.tsv	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+roster.V000128	Chris Van Hollen	Member in group 100	Name and three indicators in record/roster.tsv	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+roster.W000817	Elizabeth Warren	Member in group 000	Name and three indicators in record/roster.tsv	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+roster.W000802	Sheldon Whitehouse	Member in group 001	Name and three indicators in record/roster.tsv	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+roster.W000437	Roger F. Wicker	Member in group 101	Name and three indicators in record/roster.tsv	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+roster.W000795	Joe Wilson	Member in group 000	Name and three indicators in record/roster.tsv	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+roster.111	12	Members with combination 111	Employee, AnthroPAC, lobbyist indicators in that order	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+roster.101	10	Members with combination 101	Employee, AnthroPAC, lobbyist indicators in that order	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+roster.100	14	Members with combination 100	Employee, AnthroPAC, lobbyist indicators in that order	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+roster.110	3	Members with combination 110	Employee, AnthroPAC, lobbyist indicators in that order	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+roster.011	1	Members with combination 011	Employee, AnthroPAC, lobbyist indicators in that order	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+roster.010	1	Members with combination 010	Employee, AnthroPAC, lobbyist indicators in that order	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+roster.001	8	Members with combination 001	Employee, AnthroPAC, lobbyist indicators in that order	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+roster.000	13	Members with combination 000	Employee, AnthroPAC, lobbyist indicators in that order	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+roster.employees	39	Members with a positive indicator in employees	Count in record/roster.tsv	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+roster.anthropac	17	Members with a positive indicator in anthropac	Count in record/roster.tsv	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+roster.lobbyists	31	Members with a positive indicator in lobbyists	Count in record/roster.tsv	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+roster.members	62	Distinct Bioguide IDs	Count in record/roster.tsv	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+roster.posts	94	Distinct X post IDs	Count in record/roster.tsv	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+roster.distinct	49	Members with a positive indicator in at least one category	Count in record/roster.tsv	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+layout	rules	Separators and emphasis	Card layout in build/build.py	c0a7165f4063f4b2beb95fda68edb679e258dd75539d09a6cecf1120502f39b1

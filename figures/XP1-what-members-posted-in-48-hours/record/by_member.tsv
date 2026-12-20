@@ -1,0 +1,63 @@
+bioguide	member	member_key	party	chamber	state	post_count	post_ids	A_employee	A_PAC	A_named_lobbyist	A_any	employee_since_2025_usd	pac_since_2025_usd	named_lobbyists_since_2025_usd	member_coverage	topic_list
+R000618	Pete Ricketts	ricketts	R	Senate	NE	1	2133921130075312356	1	1	1	1	234500.00	2000.00	1000.00	partial	chips and export controls
+C001095	Tom Cotton	cotton	R	Senate	AR	1	2134033277568876565	1	1	1	1	106000.00	2500.00	11500.00	all targets reached with replies	China and technology
+W000437	Roger F. Wicker	wicker	R	Senate	MS	1	2134057620700877004	1	0	1	1	112000.00	0.00	1000.00	all targets reached with replies	AI|chips and export controls|China and technology
+B001277	Richard Blumenthal	blumenthal	D	Senate	CT	4	2134071899319910465|2133778258877665380|2133778256079790427|2133778253517410628	1	1	0	1	107000.00	3500.00	0.00	all targets reached with replies	chips and export controls|Nvidia|Lutnick|China and technology|Big Tech
+M001243	David McCormick	mccormick	R	Senate	PA	1	2134010939011629157	1	1	1	1	91000.00	2000.00	5000.00	all targets reached with replies	AI|chips and export controls|Dec 17 hearing|China and technology
+H000273	John W. Hickenlooper	hickenlooper	D	Senate	CO	1	2133932462329717019	1	0	1	1	91000.00	0.00	1000.00	all targets reached with replies	AI
+B001305	Ted Budd	budd	R	Senate	NC	1	2133953031808921647	1	1	1	1	86000.00	2500.00	500.00	partial	AI
+V000128	Chris Van Hollen	vanhollen	D	Senate	MD	2	2134087088882770325|2134065757109563484	1	0	0	1	84000.00	0.00	0.00	all targets reached with replies	AI|AI safety and safeguards|AI development pause|China and technology|Big Tech|data centers
+S001227	Eric Schmitt	schmitt	R	Senate	MO	2	2134018834898247913|2134017474043498860	1	1	1	1	60123.00	1000.00	2000.00	all targets reached with replies	Big Tech
+C001096	Kevin Cramer	cramer	R	Senate	ND	2	2134120872218943802|2133942470639542579	1	1	1	1	57000.00	1000.00	1000.00	all targets reached with replies	AI|chips and export controls|Lutnick|Dec 17 hearing|China and technology
+S001232	Tim Sheehy	sheehy	R	Senate	MT	1	2134122442956456289	1	1	1	1	52000.00	3500.00	1250.00	all targets reached with replies	AI|AI safety and safeguards|AI development pause|China and technology
+M001227	Jennifer L. McClellan	mcclellan	D	House	VA	1	2134429592219697422	1	0	0	1	54500.00	0.00	0.00	all targets reached with replies	Nvidia
+B001288	Cory A. Booker	booker	D	Senate	NJ	1	2134045089345269961	1	0	0	1	48050.00	0.00	0.00	all targets reached with replies	Nvidia
+T000482	Lori Trahan	trahan	D	House	MA	1	2134362430381981770	1	1	1	1	43500.00	3500.00	1000.00	all targets reached with replies	AI|AI safety and safeguards
+L000607	Sam T. Liccardo	liccardo	D	House	CA	2	2134071639868354966|2133951466524045353	1	1	1	1	43500.00	2000.00	500.00	all targets reached with replies	AI|AI safety and safeguards
+K000389	Ro Khanna	khanna	D	House	CA	2	2134434131580719173|2134222401454166080	1	0	0	1	52300.00	0.00	0.00	all targets reached with replies	AI|AI safety and safeguards|AI development pause|China and technology
+M001225	Kevin Mullin	mullin	D	House	CA	1	2134066409978098144	1	1	0	1	39000.00	2000.00	0.00	all targets reached with replies	AI|AI safety and safeguards|Big Tech
+R000579	Patrick Ryan	ryan	D	House	NY	3	2133970081684299923|2133945014459699301|2133945012039950381	1	0	1	1	39000.00	0.00	1000.00	all targets reached with replies	AI|AI safety and safeguards|China and technology|Big Tech
+K000391	Raja Krishnamoorthi	krishnamoorthi	D	House	IL	2	2134350577278525943|2133926515574186117	1	0	1	1	37035.00	0.00	500.00	all targets reached with replies	Nvidia
+M000133	Edward J. Markey	markey	D	Senate	MA	1	2134413341414027696	1	0	0	1	36000.00	0.00	0.00	all targets reached with replies	Big Tech
+A000380	Gabe Amo	amo	D	House	RI	1	2134350205915201809	1	1	1	1	29250.00	3500.00	2500.00	all targets reached with replies	AI|chips and export controls|Lutnick
+M001238	Sarah McBride	mcbride	D	House	DE	1	2134283661214183788	1	0	0	1	21000.00	0.00	0.00	all targets reached with replies	AI
+M001242	Bernie Moreno	moreno	R	Senate	OH	1	2134319853213307099	1	1	1	1	16000.00	3500.00	5000.00	all targets reached with replies	China and technology
+G000583	Josh Gottheimer	gottheimer	D	House	NJ	4	2134317842321612814|2134058627774206435|2134008300186546555|2133970557670482363	1	0	0	1	24000.00	0.00	0.00	all targets reached with replies	AI|AI safety and safeguards|data centers
+A000381	Yassamin Ansari	ansari	D	House	AZ	2	2134075205144158590|2134063923510817149	1	0	0	1	14000.00	0.00	0.00	partial	AI|AI safety and safeguards|Nvidia
+M001232	April McClain Delaney	delaney	D	House	MD	1	2134104401283268893	1	0	0	1	14000.00	0.00	0.00	all targets reached with replies	AI|AI safety and safeguards
+C001056	John Cornyn	cornyn	R	Senate	TX	3	2134299809494315185|2134270516676444604|2133883962133188742	1	0	1	1	7000.00	0.00	6500.00	all targets reached with replies	AI|chips and export controls|Lutnick|Dec 17 hearing|China and technology|data centers
+R000608	Jacky Rosen	rosen	D	Senate	NV	1	2134432288184091034	1	0	1	1	12000.00	0.00	1000.00	all targets reached with replies	AI|AI safety and safeguards|Big Tech
+S001208	Elissa Slotkin	slotkin	D	Senate	MI	4	2134444461065126397|2134072518935805954|2133990002337919094|2133985896714145996	1	0	1	1	5000.00	0.00	7500.00	all targets reached with replies	AI|AI safety and safeguards|chips and export controls|Nvidia|China and technology
+C001113	Catherine Cortez Masto	masto	D	Senate	NV	3	2134467369221210331|2134104642334113823|2133757536033554609	1	0	1	1	10000.00	0.00	2500.00	all targets reached with replies	chips and export controls|Nvidia|Lutnick|Dec 17 hearing|China and technology
+H001101	Pat Harrigan	harrigan	R	House	NC	1	2133986723436924956	1	1	1	1	7000.00	2500.00	1500.00	all targets reached with replies	AI|AI safety and safeguards|China and technology
+F000480	Vince Fong	fong	R	House	CA	1	2134093922339008973	1	1	0	1	7000.00	3500.00	0.00	all targets reached with replies	China and technology
+H001089	Josh Hawley	hawley	R	Senate	MO	1	2134020941877551154	1	0	1	1	7000.00	0.00	1000.00	all targets reached with replies	AI|AI safety and safeguards|Big Tech
+K000394	Andy Kim	kim	D	Senate	NJ	3	2133884431639130586|2133788422724632681|2133762518409470302	1	0	1	1	500.00	0.00	7500.00	all targets reached with replies	Nvidia|Lutnick
+G000602	Laura Gillen	gillen	D	House	NY	1	2133970428527788322	1	0	0	1	6000.00	0.00	0.00	all targets reached with replies	AI
+F000484	Randy Fine	fine	R	House	FL	1	2133759622234223103	0	0	1	1	0.00	0.00	3500.00	all targets reached with replies	chips and export controls|China and technology
+F000472	Scott Franklin	franklin	R	House	FL	1	2133997474121650574	0	1	1	1	0.00	2500.00	1000.00	all targets reached with replies	AI|Big Tech
+H001081	Jahana Hayes	hayes	D	House	CT	1	2134023911247417623	1	0	0	1	3500.00	0.00	0.00	all targets reached with replies	AI|AI safety and safeguards|Big Tech
+L000596	Anna Paulina Luna	luna	R	House	FL	1	2134349726942466415	1	0	0	1	5357.14	0.00	0.00	all targets reached with replies	AI|AI safety and safeguards
+P000622	Jimmy Patronis	patronis	R	House	FL	1	2134147356916330964	0	0	1	1	0.00	0.00	3500.00	all targets reached with replies	Lutnick
+S000148	Charles E. Schumer	schumer	D	Senate	NY	1	2133969315934183777	0	1	0	1	0.00	3500.00	0.00	all targets reached with replies	chips and export controls|Lutnick|China and technology
+S001211	Greg Stanton	stanton	D	House	AZ	1	2134350013547610179	1	0	0	1	2500.00	0.00	0.00	all targets reached with replies	AI|AI safety and safeguards|China and technology
+G000574	Ruben Gallego	gallego	D	Senate	AZ	2	2134345839015243841|2134114047377215773	0	0	1	1	0.00	0.00	1500.00	all targets reached with replies	chips and export controls|Lutnick|Dec 17 hearing|China and technology
+M001218	Richard McCormick	mccormick-ga	R	House	GA	3	2134013777633030617|2133983910958911509|2133961664391221435	0	0	1	1	0.00	0.00	1000.00	all targets reached with replies	AI|chips and export controls|Nvidia|China and technology
+B001316	Eric Burlison	burlison	R	House	MO	1	2134031074753741281	0	0	1	1	0.00	0.00	500.00	all targets reached with replies	AI|data centers
+S001190	Bradley Scott Schneider	schneider	D	House	IL	1	2133954472900497904	0	0	1	1	0.00	0.00	500.00	all targets reached with replies	AI|data centers
+T000478	Claudia Tenney	tenney	R	House	NY	1	2133931230429110323	0	0	1	1	0.00	0.00	500.00	all targets reached with replies	chips and export controls
+W000802	Sheldon Whitehouse	whitehouse	D	Senate	RI	3	2134336569255305642|2134329144452202738|2134007803291558218	0	0	1	1	0.00	0.00	500.00	all targets reached with replies	Lutnick|data centers
+S000033	Bernard Sanders	sanders	I	Senate	VT	2	2134386515488969056|2134033302059204714	1	0	0	1	10.00	0.00	0.00	all targets reached with replies	AI|AI safety and safeguards|AI development pause|China and technology|Big Tech
+C001072	André Carson	carson	D	House	IN	1	2134025722046169488	0	0	0	0	0.00	0.00	0.00	all targets reached with replies	Nvidia|Lutnick
+C001115	Michael Cloud	cloud	R	House	TX	1	2133960227041292572	0	0	0	0	0.00	0.00	0.00	partial	chips and export controls|China and technology
+C001114	John R. Curtis	curtis	R	Senate	UT	1	2133940750488355196	0	0	0	0	0.00	0.00	0.00	all targets reached with replies	AI|AI safety and safeguards
+E000301	Sarah Elfreth	elfreth	D	House	MD	2	2134067698799689926|2134067684736417862	0	0	0	0	0.00	0.00	0.00	all targets reached with replies	AI
+H001098	Abraham J. Hamadeh	hamadeh	R	House	AZ	1	2134349369868788014	0	0	0	0	0.00	0.00	0.00	all targets reached with replies	AI|chips and export controls
+H001102	Mark Harris	harris-nc	R	House	NC	1	2134016091437375953	0	0	0	0	0.00	0.00	0.00	all targets reached with replies	China and technology
+J000305	Sara Jacobs	jacobs	D	House	CA	1	2134009914708435375	0	0	0	0	0.00	0.00	0.00	all targets reached with replies	AI|AI safety and safeguards
+K000400	Sydney Kamlager-Dove	kamlagerdove	D	House	CA	1	2134048008224264621	0	0	0	0	0.00	0.00	0.00	partial	Lutnick
+L000593	Mike Levin	levin	D	House	CA	1	2133989170003542471	0	0	0	0	0.00	0.00	0.00	partial	chips and export controls|Nvidia|Lutnick|Dec 17 hearing|China and technology
+W000797	Debbie Wasserman Schultz	schultz	D	House	FL	1	2133939586099261463	0	0	0	0	0.00	0.00	0.00	all targets reached with replies	Nvidia
+T000474	Norma J. Torres	torres	D	House	CA	1	2134014409001283816	0	0	0	0	0.00	0.00	0.00	all targets reached with replies	AI|AI safety and safeguards
+W000817	Elizabeth Warren	warren	D	Senate	MA	2	2134317788592279760|2133976046525648961	0	0	0	0	0.00	0.00	0.00	all targets reached with replies	AI|chips and export controls|Lutnick|China and technology|data centers
+W000795	Joe Wilson	wilson-sc	R	House	SC	1	2134129250865152070	0	0	0	0	0.00	0.00	0.00	all targets reached with replies	China and technology

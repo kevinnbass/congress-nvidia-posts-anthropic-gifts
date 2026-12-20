@@ -1,0 +1,21 @@
+label	wording	basis	read_from_sha256
+kicker	CONGRESS ON X   ·   {posts} POSTS   ·   DEC. 17–19, 2026   ·   48 HOURS	Members' posts and search window	e3cb07588472b7be7a727a413af760400708287a17cd4de2b0bbd0fa79fd6d60
+title	Whose committees received gifts?	Member roster and donation categories	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+scope1	Posts mentioned AI, chips or export controls, Nvidia, Lutnick or	Members' posts and search window	e3cb07588472b7be7a727a413af760400708287a17cd4de2b0bbd0fa79fd6d60
+scope2	the Dec. 17 hearing, China and technology, Big Tech or data centers.	Members' posts and search window	e3cb07588472b7be7a727a413af760400708287a17cd4de2b0bbd0fa79fd6d60
+lead	of the {members} members we found had committees	Member roster and donation categories	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+sublead	that received gifts linked to Anthropic.	Member roster and donation categories	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+counts	Employees  {employees}       ·       AnthroPAC  {anthropac}       ·       Lobbyists  {lobbyists}	Member roster and donation categories	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+111	All three	Member roster and donation categories	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+101	Employees + lobbyists	Member roster and donation categories	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+100	Employees only	Member roster and donation categories	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+110	Employees + PAC	Member roster and donation categories	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+011	PAC + lobbyists	Member roster and donation categories	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+010	PAC only	Member roster and donation categories	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+001	Lobbyists only	Member roster and donation categories	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+000	No gift on these lines	Member roster and donation categories	9a17c6b3cc05382050f8e106f0d72b717d28d6867d16f7aabac3011e542cb142
+foot1	Employee ties from filings. Employees and named lobbyists gave personally.	Study donation categories	036a5181a5131996ef1e0699f0f5ed0d2a094489afca8303d928d65141816ca5
+foot2	Committees include joint fundraisers. Gifts since Jan. 1, 2025.	Study donation categories	036a5181a5131996ef1e0699f0f5ed0d2a094489afca8303d928d65141816ca5
+foot3	Members' X captions, even brief mentions on any side. Coverage has gaps.	Members' posts and search window	e3cb07588472b7be7a727a413af760400708287a17cd4de2b0bbd0fa79fd6d60
+foot4	X from 8:25:31 PM CST on Dec. 17. FEC and LD-203 cutoffs in 2026	Reporting periods	a449c410f8926694c8877ab73c056b6db6b0abe8e431015c9e46d86aa7d2ad42
+foot5	Employees Dec. 9     ·     AnthroPAC Oct. 14     ·     Lobbyists June 30	Reporting periods	a449c410f8926694c8877ab73c056b6db6b0abe8e431015c9e46d86aa7d2ad42
