@@ -2487,10 +2487,10 @@ bf6c11049068547d25d83fcebabc38f1a5483036df262c7ee63a422201d60156  figures/LH20-n
 907988560108d088c45b14f7e7e1e200734f4e92df5945693cdf5f2a5d3666cf  figures/LH20-nvidia-the-ecosystem-warning/record/originals.tsv
 bce2eeac1c4498f47790d676a566098187c731a58111bf3718e6d04042188bf7  figures/LH20-nvidia-the-ecosystem-warning/record/parts.tsv
 ddeff1b42b7c2447ec4d4c72b943119a36430cd8c0377682778a38832eebec77  figures/LH20-nvidia-the-ecosystem-warning/sources.tsv
-12ae3647398ca6687083a0ac67d97561a04006d760d8540353467ddce7ca0324  figures/LH21-lutnick-hearing-the-entity-list-vote/CHECKS.md
+3e2aa95a0cc6d2d5bbe94e00d570e1113f13a550acd05019ccd99e41cab834b7  figures/LH21-lutnick-hearing-the-entity-list-vote/CHECKS.md
 995bf6f2554560fca3cd36d7296d0b550aedc293f5093c0bc8bcdcb0cda96d39  figures/LH21-lutnick-hearing-the-entity-list-vote/LIMITS.md
-f3932dd886c02e074e043ca79e8289c967bdb59c7f8a250489744b9c8743352b  figures/LH21-lutnick-hearing-the-entity-list-vote/MANIFEST.sha256
-6dda62d4bc91cc71013a4b1ad29f6ef3c98bfbd1d8fcff5d8ebf6ea042a4f43b  figures/LH21-lutnick-hearing-the-entity-list-vote/MANIFEST.tsv
+d2bf313b844a22fa25d8c8b46c4e5b090300d0aad89721ba6c1501fefef4035d  figures/LH21-lutnick-hearing-the-entity-list-vote/MANIFEST.sha256
+39234a844cfb62e80fc3e893cdb713d038f624fd06ebf9e9999db84bd23d148a  figures/LH21-lutnick-hearing-the-entity-list-vote/MANIFEST.tsv
 7038046b976c563b775275bdbe71ba9fa02541d1737f0c5a760375b991b3e17d  figures/LH21-lutnick-hearing-the-entity-list-vote/README.md
 947478cc3144a88efa93f03eec95dcfb3c47df576784e16e498b47db6afdc7a7  figures/LH21-lutnick-hearing-the-entity-list-vote/REPRODUCE.md
 49e1c338a980c7e9403d99c6a38d9d6912b2c697226c6975d477f05534a1b7f7  figures/LH21-lutnick-hearing-the-entity-list-vote/build/card.json
@@ -2505,9 +2505,9 @@ f9fcccb2d8dccca3daedcf66bba258ff5771b791136a79d70d205eba245e8e7c  figures/LH21-l
 f020f953d88a00f35c5f797632a4a13dcd72244f0e0296bf934d3d4d4530d697  figures/LH21-lutnick-hearing-the-entity-list-vote/build/make_manifest.py
 5afd8ca218eb3931fa9ccb7341251fc335c3d41a1847451f9c07d912908304bf  figures/LH21-lutnick-hearing-the-entity-list-vote/build/make_record.py
 0431498532bf0f6d38c16f07721b8e38c02db2f0dedbb457f90621dde31915c1  figures/LH21-lutnick-hearing-the-entity-list-vote/build/rebuild.py
-e1ece204e4283e295ad3d40c86ba9e9a1d1b9f4ae82d4acf6e06a1bfc77fa58e  figures/LH21-lutnick-hearing-the-entity-list-vote/build/text_record.tsv
-c787e35c534106d4e3684f759fc61620913a43326d5f824cd7ec5ce29c5c232e  figures/LH21-lutnick-hearing-the-entity-list-vote/build/text_rows.tsv
-835b17af46844a151c95977013fc10b33a76e3c65a0354a95cb6ed40f07f4b2b  figures/LH21-lutnick-hearing-the-entity-list-vote/claims.tsv
+7fbc99977181b7cfbe1acd509f4726e13dc6b168d89c8d9c1f2ac3da9934417f  figures/LH21-lutnick-hearing-the-entity-list-vote/build/text_record.tsv
+ce0943c8083126ace1a2838c5a4df584c8ab1a10649bed4b331ab7b6b42d36c8  figures/LH21-lutnick-hearing-the-entity-list-vote/build/text_rows.tsv
+61bfe991d84ea0ad7915fb8df61e04e497fd7a2331049111beb9fd0feb05703e  figures/LH21-lutnick-hearing-the-entity-list-vote/claims.tsv
 e1e9161b66c5413fcb17c22ecb9d599f9d20a74501d7e564ab184c8f570bd64d  figures/LH21-lutnick-hearing-the-entity-list-vote/crop1.png
 500db91d554ac3f67f802ec3d7d54a8aaf4b8099220b9578e28c2158209c427b  figures/LH21-lutnick-hearing-the-entity-list-vote/elements.tsv
 495b713ad3ef9bcb0c812676f904ff76af6c885363f4b4ec3445ccd6d6b413ea  figures/LH21-lutnick-hearing-the-entity-list-vote/figure.html
@@ -2515,7 +2515,7 @@ a5882c1c178c061153517c225cff904281abedc7425ca2114a5ebebfaedd2b7e  figures/LH21-l
 23ba9235e0f6a5f2de09194afacb721d327c6d2068c03af11d67e00255275d4d  figures/LH21-lutnick-hearing-the-entity-list-vote/hearing_record.tsv
 51f3fdf772f2d69e5568efc2dc8af3ac41bcc15a4cd269b2f7593c8b7b236865  figures/LH21-lutnick-hearing-the-entity-list-vote/hearing_sources.tsv
 b76eb481086729e771fc397ed6dc05f042ea22865ca70aa727574fc41cca1361  figures/LH21-lutnick-hearing-the-entity-list-vote/quotes.tsv
-afe1ccff8d7859dec68cc225e1feececca5dd2ad3289f117ea715cff1a500ee2  figures/LH21-lutnick-hearing-the-entity-list-vote/record.tsv
+5eb0e480ed1e7dc4c4d0632b895720cdd653a84156c3e86c29a71cc1582b7513  figures/LH21-lutnick-hearing-the-entity-list-vote/record.tsv
 c7601db5e3db0fee2405af5ae4cf25cf3ba1effa374a7b69b923977fbcdd3af1  figures/LH21-lutnick-hearing-the-entity-list-vote/record/2026-23999.pdf
 5c5c30bd1374a6ee977c66588d9a8ccca41491c7e05f8924e493a177488d1968  figures/LH21-lutnick-hearing-the-entity-list-vote/record/banking_hearings.html
 aa729ee5cd8c1023c844494010219751f34a13e3bfba1fbca1fac405db66acdb  figures/LH21-lutnick-hearing-the-entity-list-vote/record/banking_membership.html
