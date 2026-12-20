@@ -1,0 +1,103 @@
+{
+  "size": [
+    3000,
+    3750
+  ],
+  "sources": {
+    "warning": "Tim Teter, Nvidia general counsel, quoted in The New York Times, October 2023, report on chipmakers and restrictions on China sales",
+    "notice": "Nvidia 8-K, April 15, 2025, Item 8.01, notice on April 9",
+    "q2": "Nvidia 10-Q, quarter ended July 27, 2025, cover and Management’s Discussion and Analysis, H20 charge and second-quarter sales",
+    "licenses": "Nvidia 10-Q, quarter ended July 26, 2026, PDF page 55, H20 paragraph beginning “Beginning in August 2025”",
+    "autumn": "Nvidia 10-Q, quarter ended Oct. 26, 2025, PDF page 57, competition in China",
+    "annual": "Nvidia 10-K, year ended Jan. 25, 2026, annual report PDF page 98, competition in China",
+    "summer": "Nvidia 10-Q, quarter ended July 26, 2026, PDF page 55, competition in China"
+  },
+  "rules": [
+    ["mast.rule", 135, 155, 2730, 4, "rule", "warning summer"],
+    ["notice.rule", 135, 881, 2730, 4, "rule", "warning notice"],
+    ["charge.rule", 135, 1142, 2730, 4, "rule", "notice q2"],
+    ["charge.bar", 135, 1296, 20, 194, "accent", "q2"],
+    ["license.rule", 135, 1652, 2730, 4, "rule", "q2 licenses"],
+    ["oct.rule", 135, 1923, 2730, 4, "rule", "licenses autumn"]
+  ],
+  "text": [
+    ["mast.subject", "kicker", 135, 112, "LIMITS ON CHIP SALES TO CHINA", "warning notice"],
+    ["mast.years", "kicker", 2865, 112, "2023–2026", "warning summer", "", "right"],
+    ["title.warning", "headline", 135, 302, "Nvidia warned that rivals could gain.", "warning"],
+    ["title.change", "outcome", 135, 470, "In 2026 it told the SEC they had.", "annual summer"],
+    ["warning.when", "date", 135, 604, "Oct. 2023", "warning"],
+    ["warning.who", "credit", 604, 604, "Tim Teter, Nvidia general counsel, in The New York Times", "warning"],
+    ["warning.words", "quote", 135, 720, "\"What you risk is spurring the development of an\necosystem that's led by competitors\".", "warning", "ecosystem"],
+    ["notice.when", "date", 135, 982, "April 9, 2025", "notice"],
+    ["notice.who", "credit", 135, 1087, "Nvidia 8-K", "notice"],
+    ["notice.action", "body", 825, 982, "The U.S. told Nvidia it needed a license\nto export H20 chips to China.", "notice"],
+    ["q2.when", "date", 135, 1248, "Quarter ended July 27, 2025", "q2"],
+    ["q2.who", "credit", 2865, 1248, "Nvidia 10-Q", "q2", "", "right"],
+    ["q2.amount", "amount", 208, 1465, "$4.5 billion", "q2"],
+    ["q2.category", "label", 1450, 1378, "First-quarter charge for excess H20\ninventory and purchase obligations", "q2"],
+    ["q2.sales", "sales", 135, 1597, "\"There were no H20 sales to China-based customers in the second quarter.\"", "q2", "no H20 sales to China-based customers"],
+    ["license.when", "date", 135, 1764, "Aug. 2025", "licenses"],
+    ["license.who", "credit", 135, 1867, "10-Q to July 2026", "licenses"],
+    ["license.action", "body", 825, 1764, "The U.S. granted H20 licenses, but \"such sales\nwere restricted by the PRC government\".", "licenses"],
+    ["oct.when", "period", 135, 2023, "Quarter ended Oct. 26, 2025", "autumn"],
+    ["oct.who", "credit", 135, 2111, "Nvidia 10-Q  ·  PDF page 57", "autumn"],
+    ["jan.when", "period", 135, 2409, "Year ended Jan. 25, 2026", "annual"],
+    ["jan.who", "credit", 135, 2497, "Nvidia 10-K  ·  PDF page 98", "annual"],
+    ["jul.when", "period", 135, 2852, "Quarter ended July 26, 2026", "summer"],
+    ["jul.who", "credit", 135, 2940, "Nvidia 10-Q  ·  PDF page 55", "summer"],
+    ["jul.words", "summary", 135, 3300, "Nvidia said losing access to China's data center computing\nmarket \"helped our competitors build larger developer\nand customer ecosystems to challenge us worldwide.\"", "summer", "ecosystems"],
+    ["limit.other", "credit", 135, 3616, "Nvidia said it could still ship gaming and workstation GPUs to China.", "summer"],
+    ["limit.names", "limit", 135, 3702, "The passage names no rival and gives no timetable.", "summer"]
+  ],
+  "crops": [
+    {
+      "id": "oct",
+      "source": "autumn",
+      "crop": "crop1.png",
+      "file": "record/nvda-20251026.pdf",
+      "sha256": "624da29ef47b8df3694aaee3874e976f677b24fadb31f27e7337856ac9aa647a",
+      "page": 57,
+      "sentence": "We have effectively been foreclosed from competing in China's data center computing/compute market, and our effective foreclosure from the China market will help our competitors build larger developer and customer ecosystems to challenge us worldwide.",
+      "emphasis": [
+        "will help"
+      ],
+      "detail": "will help our competitors build",
+      "top_offset": 1.8,
+      "detail_y": 1989,
+      "full_y": 2148
+    },
+    {
+      "id": "jan",
+      "source": "annual",
+      "crop": "crop2.png",
+      "file": "record/nvda-20260125.pdf",
+      "sha256": "510a0b90a6ae3751842c5cdcfcf2ca3683e663e718e118c171da190817cfdde1",
+      "page": 98,
+      "sentence": "As of the end of fiscal year 2026, we were effectively foreclosed from competing in China's data center computing/compute market, and our effective foreclosure from the China market helped our competitors build larger developer and customer ecosystems to challenge us worldwide.",
+      "emphasis": [
+        "helped"
+      ],
+      "detail": "helped our competitors build",
+      "top_offset": 1.1,
+      "detail_y": 2375,
+      "full_y": 2534
+    },
+    {
+      "id": "jul",
+      "source": "summer",
+      "crop": "crop3.png",
+      "file": "record/nvda-20260726.pdf",
+      "sha256": "8e15ea330ae814a0320d230981beea110935a7db1d7f973946612bc4f65800a2",
+      "page": 55,
+      "sentence": "As of the end of the second quarter of fiscal year 2027, while we were able to ship uncontrolled products to China, such as gaming and workstation GPUs, we were effectively foreclosed from competing in China’s data center computing/compute market, and our effective foreclosure from the China market helped our competitors build larger developer and customer ecosystems to challenge us worldwide.",
+      "emphasis": [
+        "helped",
+        "ecosystems"
+      ],
+      "detail": "helped our competitors build",
+      "top_offset": 1.8,
+      "detail_y": 2818,
+      "full_y": 2977
+    }
+  ]
+}

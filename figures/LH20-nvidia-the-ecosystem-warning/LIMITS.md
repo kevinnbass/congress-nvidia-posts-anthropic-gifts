@@ -1,0 +1,23 @@
+# What the two accounts establish
+
+1. **Nvidia is the source of the later assessment.** The sentence in the July 2026 quarter’s report names no competitor. It gives no timetable for another company to match Nvidia. The passage offers no independent measure of the size of a competitor’s network or of the effect of export controls. It cannot settle which policy would best serve the United States.
+
+2. **The market matters.** Nvidia described effective exclusion from competition in China’s data center computing market. In the same sentence Nvidia said it could ship uncontrolled products to China, including gaming and workstation GPUs. The passage describes an approval problem involving both the US and Chinese governments.
+
+3. **Huawei appears elsewhere.** The annual report for the year ended January 25, 2026 lists Huawei among Nvidia’s competitors. The December 17 Times story names Huawei in a comparison with telecommunications and describes Nvidia’s argument about demand for Chinese chips. Those references do not identify who gained business in the passage highlighted on this card.
+
+4. **A warning can serve more than one purpose.** The 2023 account quotes one executive, general counsel Tim Teter, during a lobbying campaign. Teter described a risk. The report establishes that a related argument was public by October 2023. It supplies no earliest date and no finding about motive. The Times describes a more specific argument by Jensen Huang and allies a few paragraphs after discussing the April 2025 restriction. That order does not establish the date of the argument. The earlier statement concerned competing ecosystems generally.
+
+5. **The source for Teter is a reprint.** The link and file digest identify the October 5, 2023 page at Chin@Strategy. The 2023 article quotes Teter by name without identifying whom Teter was addressing. The 2026 link and digest identify the Times page itself. The entry preserves short excerpts and references. Quotation marks and apostrophes can differ in shape. The excerpts of Teter and the Chinese restrictions end before commas in the originals. The surrounding sentences supply the final punctuation.
+
+6. **The $4.5 billion was a charge.** Nvidia associated the expense with excess H20 inventory and purchase obligations in the quarter ended April 27, 2025. On April 15 the company had estimated charges of up to approximately $5.5 billion. Neither figure measures lost sales.
+
+7. **Zero has a specific period and customer group.** Nvidia reported no H20 sales to China-based customers in the quarter ended July 27, 2025. In that same quarter Nvidia reported approximately $650 million in H20 revenue from an unrestricted customer outside China. The licenses described on the card came in August.
+
+8. **Licensed sales occurred.** In the filing for the quarter ended October 26, 2025, Nvidia reported approximately $50 million in H20 revenue under those licenses to date. The annual report for the year ended January 25, 2026 reported approximately $60 million under those licenses. The reports update the same revenue measure. Adding the amounts would double count sales. Neither figure belongs in the inventory charge.
+
+9. **H20 and H200 are distinct.** The July 2026 quarter’s report discusses Chinese restrictions on each. The card refers to the August 2025 H20 licenses. The separate H200 account concerns licenses beginning in February 2026.
+
+10. **The wording changed before the July report.** The change concerns this sentence about building larger ecosystems. The October quarter’s filing also says licensing had already benefited some competitors. See PDF page 59, O.already. The reports for the July and October 2025 quarters (PDF pages 48 and 57, respectively) both describe uncertainty over further controls as hurting demand and benefiting rivals that offered alternatives. See J.uncertainty and O.uncertainty. The October 2025 quarter’s filing uses “will help.” The annual report for the year ended January 25, 2026 uses “helped.” The report for the quarter ended July 26, 2026 repeats the past tense. The periods named on the card are reporting periods unless a date identifies an event. The years 2023 and 2026 are calendar labels. Less than three full years separated the October 2023 reprint and the August 2026 filing.
+
+11. **An earlier filing discussed substitution.** In a Form 10-Q signed August 31, 2022, Nvidia warned that a licensing requirement covering products including the A100 and H100 could encourage customers in China to seek other suppliers, even if licenses were granted. The filing mentioned suppliers based in China, Europe and Israel. The Teter quotation supplies the particular word highlighted here.

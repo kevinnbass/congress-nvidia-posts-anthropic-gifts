@@ -1,0 +1,35 @@
+n	where	texts	sentence	rests_on
+1	CARD		In October 2023 the Times quoted Tim Teter, Nvidia’s general counsel, warning of the risk that rivals would lead a new ecosystem.	NY23.warning; NY23.speaker; NY23.date
+2	CARD		Nvidia reported that the US government gave notice on April 9, 2025 of a license requirement for H20 exports to China.	H.notice; H.date
+3	CARD		Nvidia incurred a $4.5 billion H20 charge for excess inventory and purchase obligations in the first quarter of fiscal 2026.	H.charge; J.period; H.requirement; H.estimate
+4	CARD		Nvidia reported zero H20 sales to China-based customers in the following quarter, which ended July 27, 2025. Sales outside China continued.	H.zero; H.outside; J.period
+5	CARD		In August 2025 the US government granted licenses covering certain H20 products and customers. Nvidia later said the Chinese government restricted those sales.	H.licenses; H.restricted; H.revenue50; H.revenue60; Q.period
+6	CARD		The sentence about building larger ecosystems uses the future tense in the October quarter and the past tense in the annual report. Separate passages on licensing and uncertainty already described benefits to some competitors.	Q.forecast; A.past; O.period; A.period; M.tense; J.uncertainty; O.uncertainty; O.already
+7	CARD		In the report for the quarter ended July 26, 2026, Nvidia attributed the growth of competing developer and customer ecosystems in part to exclusion from the Chinese data center computing market.	Q.foreclosure; Q.scope; Q.competitors; Q.period; Q.date
+8	CARD		The two accounts concern a risk in 2023 and Nvidia’s assessment in 2026. The filing passage names no particular beneficiary.	NY23.warning; Q.foreclosure; Q.competitors; M.years; M.tense
+T1	TEXT	long	The Times uses the phrase in the headline and in the body of the story. The reference to this week is relative to December 19, 2026.	W.l01a; W.l01b; W.l01c; NY26.title; NY26.date
+T2	TEXT	long	The Times paraphrased Nvidia’s account of the demand for Chinese chips. The quotation is from the newspaper’s description of that argument.	W.l02a; W.l02b; W.l02c; NY26.demand; NY26.sequence
+T3	TEXT	long	The writer describes looking for earlier warnings about competitors. The 2022 filing concerned a risk of substitution and different chips.	W.l03; NY26.demand; NY23.warning; E.warning
+T4	TEXT	long	The report names Teter and gives the warning. The October 2023 reprint credits the Times.	W.l04; NY23.date; NY23.speaker; NY23.warning
+T5	TEXT	long	Teter described a risk. The quotation ends at the last word before the attribution.	W.l05; NY23.warning
+T6	TEXT	long	The writer asks the reader to retain a word from Teter’s warning.	W.l06; NY23.warning
+T7	TEXT	long	Teter used the singular noun in the 2023 account.	W.l07; NY23.warning
+T8	TEXT	long	On April 9, 2025 Nvidia received notice of the H20 export license requirement for China and other destinations.	W.l08; H.notice; H.date
+T9	TEXT	long	Nvidia incurred a first-quarter charge for excess H20 inventory and purchase obligations. The earlier estimate was higher.	W.l09; H.charge; H.estimate; H.date
+T10	TEXT	long	Nvidia reported no H20 sales to China-based customers for the quarter ended July 27, 2025. The August filing reports sales to a customer outside China.	W.l10; H.zero; H.outside; J.period; J.date
+T11	TEXT	long	The US granted licenses in August 2025 for specific H20 products and customers.	W.l11; H.licenses
+T12	TEXT	long	Nvidia later described restrictions by the Chinese government. The filings also report sales under the H20 licenses. The February 2026 licenses concern a different product.	W.l12; H.restricted; H.revenue50; H.revenue60; H.h200
+T13	TEXT	long	The writer introduces three statements by Nvidia in reporting-period order.	W.l13; Q.forecast; A.past; Q.foreclosure; M.tense
+T14	TEXT	long	The quarter ended October 26, 2025. The risk paragraph described the benefit to competitors in the future tense.	W.l14a; W.l14b; W.l14c; Q.forecast; O.period; O.date; O.already; O.uncertainty; J.uncertainty
+T15	TEXT	long	The specific sentence about building larger ecosystems changed tense. Other passages already described a competitive benefit.	W.l15; Q.forecast; A.past; M.tense; O.period; A.period; M.shift; O.already
+T16	TEXT	long	The phrase will help in one account became helped in the next.	W.l16; Q.forecast; A.past; M.tense
+T17	TEXT	long	The report for the quarter ended July 26, 2026 repeated the past-tense wording.	W.l17; Q.foreclosure; A.past; Q.period; M.tense
+T18	TEXT	long	The three SEC passages use the plural form of the noun.	W.l18; Q.forecast; A.past; Q.foreclosure; M.tense
+T19	TEXT	long	The comparison spans October 2023 to August 2026 and compares singular and plural forms of the same noun.	W.l19; NY23.warning; M.years; Q.foreclosure
+T20	TEXT	long	This is a transition to the writer’s interpretation.	W.l20; NY23.warning; Q.foreclosure
+T21	TEXT	long	Teter described the risk of competitors leading a new ecosystem.	W.l21; NY23.speaker; NY23.warning; NY23.date
+T22	TEXT	long	The filings attribute the competitive benefit to effective exclusion from the Chinese data center computing market. This is the company’s assessment.	W.l22; Q.scope; Q.foreclosure; Q.competitors; A.past; Q.forecast
+T23	TEXT	long	The report on lobbying described an argument about demand for Chinese chips. Teter’s earlier warning concerned competitors more generally.	W.l23; NY26.title; NY26.sequence; NY26.demand; NY23.warning
+T24	TEXT	long	The writer asks about lobbying and forecasting. The two can coexist.	W.l24; NY23.warning; NY26.title; Q.forecast; A.past
+T25	TEXT	long	The question asks readers for an opinion.	W.l25; NY23.warning; A.past
+T26	TEXT	long	The closing invitation points to the two passages and the company filings in this entry.	W.l26; NY23.warning; NY26.demand; H.notice; H.zero; Q.forecast; A.past; Q.foreclosure; M.tense

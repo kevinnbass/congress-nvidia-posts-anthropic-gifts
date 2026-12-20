@@ -1,0 +1,42 @@
+id	source_id	pdf_page	excerpt
+E.date	S8		Date: August 31, 2022
+E.period	S8		For the quarterly period ended July 31, 2022
+H.date	S2	4	Date: April 15, 2025
+J.date	S3	57	Date: August 27, 2025
+J.period	S3	1	For the quarterly period ended July 27, 2025
+O.date	S4	66	Date: November 19, 2025
+O.period	S4	1	For the quarterly period ended October 26, 2025
+A.date	S5	22	The Company’s Annual Report on Form 10-K for Fiscal 2026 filed with the SEC on February 25, 2026
+A.period	S5	89	For the fiscal year ended January 25, 2026
+Q.date	S6	66	Date: August 26, 2026
+Q.period	S6	1	For the quarterly period ended July 26, 2026
+E.products	S8		On August 26, 2022, the U.S. government, or USG, informed us that it has imposed a new license requirement, effective immediately, for any future export to China (including Hong Kong) and Russia of our A100 and forthcoming H100 integrated circuits.
+E.warning	S8		Even if the USG grants the requested licenses, the new requirement may benefit our competitors, as the licensing process will make our sales and support efforts more cumbersome, less certain, and encourage customers in China to pursue alternatives to our products, including semiconductor suppliers based in China, Europe, and Israel.
+NY23.warning	S1		What you risk is spurring the development of an ecosystem that’s led by competitors
+H.notice	S2	3	On April 9, 2025, the U.S. government, or USG, informed NVIDIA Corporation, or the Company, that the USG requires a license for export to China (including Hong Kong and Macau) and D:5 countries, or to companies headquartered or with an ultimate parent therein, of the Company’s H20 integrated circuits and any other circuits achieving the H20’s memory bandwidth, interconnect bandwidth, or combination thereof.
+H.duration	S2	3	On April 14, 2025, the USG informed the Company that the license requirement will be in effect for the indefinite future.
+H.estimate	S2	3	The Company’s first quarter of fiscal year 2026 ends on April 27, 2025. First quarter results are expected to include up to approximately $5.5 billion of charges associated with H20 products for inventory, purchase commitments, and related reserves.
+H.requirement	S3	28	In April 2025, the U.S. government, or USG, informed us that a license is required for exports of our H20 product into the China market.
+H.charge	S3	28	As a result of these new requirements, we incurred a $4.5 billion charge in the first quarter of fiscal year 2026 associated with H20 for excess inventory and purchase obligations, as the demand for H20 diminished.
+H.decline	S3	32	Sequentially, compute revenue declined 1%, driven by a $4.0 billion reduction in H20 sales.
+H.zero	S3	28	There were no H20 sales to China-based customers in the second quarter.
+H.outside	S3	28	In the second quarter, we recognized approximately $650 million of H20 revenue from sales to an unrestricted customer outside of China, resulting in a $180 million release of previously reserved H20 inventory.
+H.licenses	S3	28, 50	In August 2025, the USG granted licenses that would allow us to ship certain H20 products to certain China-based customers, but to date, we have not generated any revenue or shipped any H20 products under those licenses.
+H.revenue50	S4	32, 59	In August 2025, the USG granted licenses that would allow us to ship certain H20 products to certain China-based customers, but to date, we have generated approximately $50 million in H20 revenue under those licenses.
+H.revenue60	S5	98, 114, 124	In August 2025, the USG granted licenses that would allow us to ship certain H20 products to certain China-based customers. We generated approximately $60 million in H20 revenue under those licenses.
+H.restricted	S6	55	Beginning in August 2025, the USG granted licenses that would have allowed us to ship certain H20 products to certain China-based customers, but such sales were restricted by the PRC government, and we were unable to sell our H20 inventory.
+H.h200	S6	55	Beginning in February 2026, the USG granted licenses that would allow us to ship small amounts of H200 products to specific China-based customers, but such sales were restricted by the PRC government, and we have been unable to sell all the products for which we have licenses.
+H.h200_other	S6	35	The U.S. government, or USG, granted licenses that would allow us to ship small amounts of H200 products to specific China-based customers, but such sales were restricted by the PRC government, and we have been unable to sell all the products for which we have licenses.
+H.restriction_count	S6	35, 55	such sales were restricted by the PRC government
+J.uncertainty	S3	48	The possibility of additional export controls has negatively impacted and may in the future negatively impact demand for our products, benefiting competitors that offer alternatives less likely to be restricted by further controls.
+O.uncertainty	S4	57	The possibility of additional export controls has negatively impacted and may in the future negatively impact demand for our products, benefiting competitors that offer alternatives less likely to be restricted by further controls.
+O.already	S4	59	The licensing requirements have already and may in the future benefit certain of our competitors, as the licensing process will make our pre-sale and post-sale technical support efforts more cumbersome and less certain and encourage customers in China, the Middle East, and other regions to pursue alternatives to our products, including semiconductor suppliers based in China, Europe, and Israel.
+Q.forecast	S4	57	We have effectively been foreclosed from competing in China's data center computing/compute market, and our effective foreclosure from the China market will help our competitors build larger developer and customer ecosystems to challenge us worldwide.
+A.past	S5	98, 115	As of the end of fiscal year 2026, we were effectively foreclosed from competing in China's data center computing/compute market, and our effective foreclosure from the China market helped our competitors build larger developer and customer ecosystems to challenge us worldwide.
+A.huawei	S5	97	Our current competitors include: • suppliers and licensors of hardware and software for discrete and integrated GPUs, custom chips and other accelerated computing solutions, including solutions offered for AI, such as Advanced Micro Devices, Inc., or AMD, Huawei Technologies Co. Ltd., or Huawei, and Intel Corporation, or Intel
+Q.foreclosure	S6	55	As of the end of the second quarter of fiscal year 2027, while we were able to ship uncontrolled products to China, such as gaming and workstation GPUs, we were effectively foreclosed from competing in China’s data center computing/compute market, and our effective foreclosure from the China market helped our competitors build larger developer and customer ecosystems to challenge us worldwide.
+Q.scope	S6	55	while we were able to ship uncontrolled products to China, such as gaming and workstation GPUs
+Q.competitors	S6	55	our effective foreclosure from the China market helped our competitors build larger developer and customer ecosystems to challenge us worldwide.
+A.huawei_count	S5	1–175	Huawei
+NY26.title	S7		influence campaign
+NY26.demand	S7		the United States was creating new demand for Chinese-made chips.

@@ -1,0 +1,50 @@
+element_id	part	id	kind	text	source	x	y	width	height	style	rests_on
+mast.subject	text	mast.subject	text	LIMITS ON CHIP SALES TO CHINA	warning notice	135	58	1368	55	kicker	NY23.date; NY23.speaker; NY23.warning; H.notice; H.date
+mast.years	text	mast.years	text	2023–2026	warning summer	2405	58	460	55	kicker	NY23.date; NY23.speaker; NY23.warning; Q.period; Q.date; Q.foreclosure; Q.scope; Q.competitors
+mast.rule	rule	mast.rule	rule		warning summer	135	155	2730	4	rule	NY23.date; NY23.speaker; NY23.warning; Q.period; Q.date; Q.foreclosure; Q.scope; Q.competitors
+title.warning	text	title.warning	text	Nvidia warned that rivals could gain.	warning	135	186	2675	155	headline	NY23.date; NY23.speaker; NY23.warning
+title.change	text	title.change	text	In 2026 it told the SEC they had.	annual summer	135	354	2409	155	outcome	A.period; A.date; A.past; Q.period; Q.date; Q.foreclosure; Q.scope; Q.competitors
+warning.when	text	warning.when	text	Oct. 2023	warning	135	541	397	64	date	NY23.date; NY23.speaker; NY23.warning
+warning.who	text	warning.who	text	Tim Teter, Nvidia general counsel, in The New York Times	warning	604	546	2067	75	credit	NY23.date; NY23.speaker; NY23.warning
+warning.words	text	warning.words	text	"What you risk is spurring the development of an ecosystem that's led by competitors".	warning	135	644	2291	211	quote	NY23.date; NY23.speaker; NY23.warning
+warning.words.emphasis	emphasis	warning.words.emphasis	emphasis	ecosystem	warning	135	766	536	89	accent_text	NY23.date; NY23.speaker; NY23.warning
+notice.rule	rule	notice.rule	rule		warning notice	135	881	2730	4	rule	NY23.date; NY23.speaker; NY23.warning; H.notice; H.date
+notice.action	text	notice.action	text	The U.S. told Nvidia it needed a license to export H20 chips to China.	notice	825	915	1609	189	body	H.notice; H.date
+notice.when	text	notice.when	text	April 9, 2025	notice	135	918	512	81	date	H.notice; H.date
+notice.who	text	notice.who	text	Nvidia 8-K	notice	135	1029	383	60	credit	H.notice; H.date
+charge.rule	rule	charge.rule	rule		notice q2	135	1142	2730	4	rule	H.notice; H.date; J.period; H.requirement; H.charge; H.zero; H.outside
+q2.when	text	q2.when	text	Quarter ended July 27, 2025	q2	135	1185	1130	80	date	J.period; H.requirement; H.charge; H.zero; H.outside
+q2.who	text	q2.who	text	Nvidia 10-Q	q2	2442	1190	423	64	credit	J.period; H.requirement; H.charge; H.zero; H.outside
+charge.bar	rule	charge.bar	rule		q2	135	1296	20	194	accent	J.period; H.requirement; H.charge; H.zero; H.outside
+q2.amount	text	q2.amount	text	$4.5 billion	q2	208	1302	1091	184	amount	J.period; H.requirement; H.charge; H.zero; H.outside
+q2.category	text	q2.category	text	First-quarter charge for excess H20 inventory and purchase obligations	q2	1450	1317	1361	173	label	J.period; H.requirement; H.charge; H.zero; H.outside
+q2.sales	text	q2.sales	text	"There were no H20 sales to China-based customers in the second quarter."	q2	135	1538	2706	75	sales	J.period; H.requirement; H.charge; H.zero; H.outside
+q2.sales.emphasis	emphasis	q2.sales.emphasis	emphasis	no H20 sales to China-based customers	q2	582	1538	1460	61	accent_text	J.period; H.requirement; H.charge; H.zero; H.outside
+license.rule	rule	license.rule	rule		q2 licenses	135	1652	2730	4	rule	J.period; H.requirement; H.charge; H.zero; H.outside; H.licenses; H.restricted; H.revenue50; H.revenue60; Q.period
+license.action	text	license.action	text	The U.S. granted H20 licenses, but "such sales were restricted by the PRC government".	licenses	825	1697	1933	190	body	H.licenses; H.restricted; H.revenue50; H.revenue60; Q.period
+license.when	text	license.when	text	Aug. 2025	licenses	135	1701	416	81	date	H.licenses; H.restricted; H.revenue50; H.revenue60; Q.period
+license.who	text	license.who	text	10-Q to July 2026	licenses	135	1810	648	73	credit	H.licenses; H.restricted; H.revenue50; H.revenue60; Q.period
+oct.rule	rule	oct.rule	rule		licenses autumn	135	1923	2730	4	rule	H.licenses; H.restricted; H.revenue50; H.revenue60; Q.period; O.period; O.date; Q.forecast
+oct.when	text	oct.when	text	Quarter ended Oct. 26, 2025	autumn	135	1962	1111	76	period	O.period; O.date; Q.forecast
+oct.detail	detail	oct.detail	detail	will help our competitors build	autumn	1480	1989	1381	108	crop1.png	O.period; O.date; Q.forecast
+oct.detail.mark.1	highlight	oct.detail.mark.1	highlight	will help	autumn	1482	1989	384	108	accent at 44%	O.period; O.date; Q.forecast
+oct.who	text	oct.who	text	Nvidia 10-Q  ·  PDF page 57	autumn	135	2053	983	75	credit	O.period; O.date; Q.forecast
+oct.crop	crop	oct.crop	crop	We have effectively been foreclosed from competing in China's data center computing/compute market, and our effective foreclosure from the China market will help our competitors build larger developer and customer ecosystems to challenge us worldwide.	autumn	135	2148	2730	171	crop1.png	O.period; O.date; Q.forecast
+oct.mark.1	highlight	oct.mark.1	highlight	will help	autumn	1389	2205	204	57	accent at 44%	O.period; O.date; Q.forecast
+jan.when	text	jan.when	text	Year ended Jan. 25, 2026	annual	135	2348	990	76	period	A.period; A.date; A.past
+jan.detail	detail	jan.detail	detail	helped our competitors build	annual	1480	2375	1241	108	crop2.png	A.period; A.date; A.past
+jan.detail.mark.1	highlight	jan.detail.mark.1	highlight	helped	annual	1482	2375	301	108	accent at 44%	A.period; A.date; A.past
+jan.who	text	jan.who	text	Nvidia 10-K  ·  PDF page 98	annual	135	2439	983	75	credit	A.period; A.date; A.past
+jan.crop	crop	jan.crop	crop	As of the end of fiscal year 2026, we were effectively foreclosed from competing in China's data center computing/compute market, and our effective foreclosure from the China market helped our competitors build larger developer and customer ecosystems to challenge us worldwide.	annual	135	2534	2730	228	crop2.png	A.period; A.date; A.past
+jan.mark.1	highlight	jan.mark.1	highlight	helped	annual	1510	2648	159	57	accent at 44%	A.period; A.date; A.past
+jul.when	text	jul.when	text	Quarter ended July 26, 2026	summer	135	2791	1118	78	period	Q.period; Q.date; Q.foreclosure; Q.scope; Q.competitors
+jul.detail	detail	jul.detail	detail	helped our competitors build	summer	1480	2818	1282	108	crop3.png	Q.period; Q.date; Q.foreclosure; Q.scope; Q.competitors
+jul.detail.mark.1	highlight	jul.detail.mark.1	highlight	helped	summer	1482	2818	309	108	accent at 44%	Q.period; Q.date; Q.foreclosure; Q.scope; Q.competitors
+jul.who	text	jul.who	text	Nvidia 10-Q  ·  PDF page 55	summer	135	2882	986	75	credit	Q.period; Q.date; Q.foreclosure; Q.scope; Q.competitors
+jul.crop	crop	jul.crop	crop	As of the end of the second quarter of fiscal year 2027, while we were able to ship uncontrolled products to China, such as gaming and workstation GPUs, we were effectively foreclosed from competing in China’s data center computing/compute market, and our effective foreclosure from the China market helped our competitors build larger developer and customer ecosystems to challenge us worldwide.	summer	135	2977	2730	229	crop3.png	Q.period; Q.date; Q.foreclosure; Q.scope; Q.competitors
+jul.mark.1	highlight	jul.mark.1	highlight	helped	summer	2183	3091	164	57	accent at 44%	Q.period; Q.date; Q.foreclosure; Q.scope; Q.competitors
+jul.mark.2	highlight	jul.mark.2	highlight	ecosystems	summer	862	3148	270	58	accent at 44%	Q.period; Q.date; Q.foreclosure; Q.scope; Q.competitors
+jul.words	text	jul.words	text	Nvidia said losing access to China's data center computing market "helped our competitors build larger developer and customer ecosystems to challenge us worldwide."	summer	135	3228	2605	309	summary	Q.period; Q.date; Q.foreclosure; Q.scope; Q.competitors
+jul.words.emphasis	emphasis	jul.words.emphasis	emphasis	ecosystems	summer	769	3451	556	85	accent_text	Q.period; Q.date; Q.foreclosure; Q.scope; Q.competitors
+limit.other	text	limit.other	text	Nvidia said it could still ship gaming and workstation GPUs to China.	summer	135	3558	2447	75	credit	Q.period; Q.date; Q.foreclosure; Q.scope; Q.competitors
+limit.names	text	limit.names	text	The passage names no rival and gives no timetable.	summer	135	3644	1899	75	limit	Q.period; Q.date; Q.foreclosure; Q.scope; Q.competitors

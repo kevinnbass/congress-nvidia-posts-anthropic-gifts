@@ -1,0 +1,9 @@
+sentence	rests_on
+In October 2023 the Times quoted Tim Teter, Nvidia’s general counsel, warning of the risk that rivals would lead a new ecosystem.	NY23.warning; NY23.speaker; NY23.date
+Nvidia reported that the US government gave notice on April 9, 2025 of a license requirement for H20 exports to China.	H.notice; H.date
+Nvidia incurred a $4.5 billion H20 charge for excess inventory and purchase obligations in the first quarter of fiscal 2026.	H.charge; J.period; H.requirement; H.estimate
+Nvidia reported zero H20 sales to China-based customers in the following quarter, which ended July 27, 2025. Sales outside China continued.	H.zero; H.outside; J.period
+In August 2025 the US government granted licenses covering certain H20 products and customers. Nvidia later said the Chinese government restricted those sales.	H.licenses; H.restricted; H.revenue50; H.revenue60; Q.period
+The sentence about building larger ecosystems uses the future tense in the October quarter and the past tense in the annual report. Separate passages on licensing and uncertainty already described benefits to some competitors.	Q.forecast; A.past; O.period; A.period; M.tense; J.uncertainty; O.uncertainty; O.already
+In the report for the quarter ended July 26, 2026, Nvidia attributed the growth of competing developer and customer ecosystems in part to exclusion from the Chinese data center computing market.	Q.foreclosure; Q.scope; Q.competitors; Q.period; Q.date
+The two accounts concern a risk in 2023 and Nvidia’s assessment in 2026. The filing passage names no particular beneficiary.	NY23.warning; Q.foreclosure; Q.competitors; M.years; M.tense
