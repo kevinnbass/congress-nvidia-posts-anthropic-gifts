@@ -26,7 +26,7 @@ cover     skipped (public run; --texts FOLDER compares the private files)
 pronoun   ok
 nobreak   ok
 manifest  ok
-public tables; TEXT rows: 36; rows W.*: 37
+public tables; TEXT rows: 33; rows W.*: 34
 check: PASS (16 tests, 0 faults)
 ```
 
@@ -124,7 +124,7 @@ cover     ok
 pronoun   ok
 nobreak   ok
 manifest  ok
-38 paragraphs including the opening candidate; TEXT rows: 36; rows W.*: 37
+34 paragraphs including the opening candidate; TEXT rows: 33; rows W.*: 34
 check: PASS (17 tests, 0 faults)
 ```
 
