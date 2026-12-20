@@ -11,15 +11,15 @@ n	where	texts	sentence	rests_on
 T1	TEXT	claim; medium; long	All three texts quote Cramer asking about the bill by name at the Dec. 17 export controls hearing.	W.c01b; H.date; T.Q1; S.C1c; BILL.title
 T2	TEXT	claim	Senator Kevin Cramer questioned Howard Lutnick. Cramer served on the Senate Banking Committee, to which the Senate referred the bill.	W.c01a; W.c02; H.date; T.Q1; T.Q2; BILL.actions; BILL.p1; CO.cramer; CO.count
 T3	TEXT	claim	The Nov. 17 cosponsor list overlaps the committee roster in 11 places.	W.c03; CO.members; CO.count; BILL.update; sources.tsv S4
-T4	TEXT	claim; medium	The writer asks readers when the committee will take a vote. It makes no prediction about a committee vote.	W.c04; CO.count; BILL.actions; BILL.after; BILL.update
+T4	TEXT	claim; medium	The writer asks readers when the committee will take a vote. It makes no prediction about a committee vote.	W.c04; W.m07; CO.count; BILL.actions; BILL.after; BILL.update
 T5	TEXT	medium	The 11 cosponsored a bill requiring security mechanisms on covered products to implement location verification.	W.m01; CO.members; CO.count; BILL.sec4a1; BILL.sec3_3
 T6	TEXT	medium	Cotton sponsored S. 1705. The other 22 names are cosponsors.	W.m02; BILL.title; BILL.sponsor; BILL.actions; BILL.p1; BILL.cosponsors
-T7	TEXT	medium; long	Introduction and referral were on the same day.	W.m03; BILL.actions; BILL.p1
-T8	TEXT	medium; long	The cosponsorship dates are in the Senate bill file.	W.m04; CO.ranking; CO.cramer; CO.signed
-T9	TEXT	medium; long	The last action listed in the Nov. 17, 2026 Senate file is the referral.	W.m05; BILL.actions; BILL.after; BILL.update; BILL.committees
-T10	TEXT	medium; long	The medium and long versions give the hearing date and identify Howard Lutnick as Commerce Secretary.	W.m06a; H.date; T.Q1; T.Q2; CO.cramer
-T11	TEXT	medium	The first answer began with a qualification about knowing the law.	W.m07; T.Q2; S.L1; S.L1b; S.readings
-T12	TEXT	medium	The praise came in the later answer after the follow-up question about location checks.	W.m08a; W.m08b; T.Q3; S.C2d; S.C2e; S.C2f; T.Q4; S.L2b
+T7	TEXT	medium; long	Introduction and referral were on the same day.	W.m02; W.l03; BILL.actions; BILL.p1
+T8	TEXT	long	The cosponsorship dates are in the Senate bill file.	W.l06; CO.ranking; CO.cramer; CO.signed
+T9	TEXT	medium; long	The last action listed in the Nov. 17, 2026 Senate file is the referral.	W.m03; W.l12; BILL.actions; BILL.after; BILL.update; BILL.committees
+T10	TEXT	medium; long	The medium and long versions give the hearing date and identify Howard Lutnick as Commerce Secretary.	W.m04a; W.l20a; H.date; T.Q1; T.Q2; CO.cramer
+T11	TEXT	medium	The first answer began with a qualification about knowing the law.	W.m05; T.Q2; S.L1; S.L1b; S.readings
+T12	TEXT	medium	The praise came in the later answer after the follow-up question about location checks.	W.m06a; W.m06b; T.Q3; S.C2d; S.C2e; S.C2f; T.Q4; S.L2b
 T13	TEXT	long	The fraction is 11 of 22. It excludes Cotton, the sponsor.	W.l01a; W.l01b; W.l01c; BILL.title; BILL.actions; BILL.cosponsors; CO.count; CO.reverse
 T14	TEXT	long	The proposal covers specified categories of chips and products. The purpose here concerns section 4(a)(1).	W.l02; BILL.title; BILL.actions; BILL.sponsor; BILL.sec4a1; BILL.advanced; BILL.sec3_3
 T15	TEXT	long	The proposed deadline runs from enactment. The provision specifies three types of transactions involving covered products.	W.l04; BILL.sec4a1; BILL.sec3_3; BILL.p1
