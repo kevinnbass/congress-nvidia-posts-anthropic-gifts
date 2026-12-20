@@ -1,0 +1,52 @@
+source_id	what	where	sha256_of_the_copy_read
+G-OP1-ENTRY	OP1 figure manifest	figures/OP1-each-companys-employees-beside-its-own-pac/MANIFEST.tsv	9ed682859c66bd24ef75de3db2eaec4ff29bce5095a1009d6a27460790201ea0
+G-OP1-PACS	Federal PACs by connected organization and reporting period	figures/OP1-each-companys-employees-beside-its-own-pac/record/pacs.tsv	4abf46c5c38c495caaafe3a879035b56aa1cb867fcd3e835d46fd774384e2dc9
+G-OP1-PAC-LINES	Companies’ PAC payments linked to members and recipient adjustments	figures/OP1-each-companys-employees-beside-its-own-pac/record/pac_lines.tsv	b6c90387f1f64e924fd04d8a20e1738ce371250d042856d5aca2cf83ddf872e8
+G-OP1-FOUR-COMMITTEE-COMPARISONS	Two equal receipts and one refund at each of four committees	figures/OP1-each-companys-employees-beside-its-own-pac/record/four_committee_comparisons.tsv	6a92781477c92f78e814adbd69af7e769578c5856ce004aaad89ff7a9bd48a25
+G-OP1-RULES	Scope, thresholds, recipient definition, full period and eligibility	figures/OP1-each-companys-employees-beside-its-own-pac/record/rules.md	6e5d48097ce05f6123a5c3b0ca0b47351c489966adfef9d013d713597cae098f
+G-OP1-PER-COMPANY-CORRECTED	Own PAC, all linked committees, full period A, employee threshold M1	figures/OP1-each-companys-employees-beside-its-own-pac/record/per_company_corrected.tsv	8bc027fe36a6f2bbef96db3f593f2ae0370386a56563d077f967b890e97712bb
+G-OP1-CARD-ROWS	Company counts and ranks before this redraw	figures/OP1-each-companys-employees-beside-its-own-pac/record/card_rows.tsv	4cc6c140c256014835b387965cf8f1bbb584593c3fafb57fa6e6108d0f810399
+G-OP1-LIMITS	Reporting gaps, eligibility, recipient adjustments and alternate treatments	figures/OP1-each-companys-employees-beside-its-own-pac/LIMITS.md	4580730ea15ea41a7bcf565966cc6e64d1401802e50eca6af26167db63697773
+G-OP1-SOURCES	Source files and checksums for the original study	figures/OP1-each-companys-employees-beside-its-own-pac/sources.tsv	1b304f8457787a8bad45e38291de54e87ab3fe79b4701e6030b143623095cb7b
+G-OP2-ENTRY	OP2 figure manifest	figures/OP2-the-own-pac-comparison-two-clearer-drawings/MANIFEST.tsv	4799b2d884de1f2fb93a501e408446a701144baab9bde4886354a55128330c1d
+G-OP2-MIDDLE-COMPANY	Rank by gap after removing Anthropic	figures/OP2-the-own-pac-comparison-two-clearer-drawings/record/middle_company.tsv	b2605c732420866c3316a6a5b1217aff6b5ef4be48e5a0a90a6d08238ece97de
+G-OP2-CARD-ROWS	Original plotted rows, identical to OP1	figures/OP2-the-own-pac-comparison-two-clearer-drawings/record/card_rows.tsv	4cc6c140c256014835b387965cf8f1bbb584593c3fafb57fa6e6108d0f810399
+G-OP2-PER-COMPANY-CORRECTED	Original corrected cells, identical to OP1	figures/OP2-the-own-pac-comparison-two-clearer-drawings/record/per_company_corrected.tsv	8bc027fe36a6f2bbef96db3f593f2ae0370386a56563d077f967b890e97712bb
+G-OP2-LIMITS	Amazon comparison, alternate windows and rank by ratio	figures/OP2-the-own-pac-comparison-two-clearer-drawings/LIMITS.md	31e9f89126fa6a827356e8a3412d4b1599aa808fd9302272a7260911750e3ef9
+G-REPO-MEMBERS	the 533 members serving Nov. 26, 2026	data/members/members.tsv	0d5968a0f4c92d5fcf0c8488ec67c3f04d985fb862991c5129c43716a2717b2b
+G-REPO-COMMITTEES	every committee tied to a member (1,546 rows)	data/controls/reference_committee_coverage.tsv	67b1fbc6bfc1cdd5ced448334e7666f3245dc3c9927b2c9819a86b6b645333d9
+G-REPO-EMPLOYEE-LINES-01	Employee gifts matched by company name in the employer or occupation field of FEC filings, including reversed fields and spelling variants. Gifts since Jan. 1, 2025, archive through Dec. 3, 2026	data/controls/employee_lines/part-01.tsv	5cb37dabf87fa87a4abc97e7650347c77ccb96681fb683c135084abb3c55dcde
+G-REPO-EMPLOYEE-LINES-02	Employee gifts matched by company name in the employer or occupation field of FEC filings, including reversed fields and spelling variants. Gifts since Jan. 1, 2025, archive through Dec. 3, 2026	data/controls/employee_lines/part-02.tsv	1bb71b61193417688a6192df4f9f494a2b78c0209d073b0d29c0daae3c89fc59
+G-REPO-EMPLOYEE-LINES-03	Employee gifts matched by company name in the employer or occupation field of FEC filings, including reversed fields and spelling variants. Gifts since Jan. 1, 2025, archive through Dec. 3, 2026	data/controls/employee_lines/part-03.tsv	08ec68d414fc74bfe10a00f1265366fd51ffda88be88d9354c7eed6702cb55ba
+G-REPO-EMPLOYEE-LINES-04	Employee gifts matched by company name in the employer or occupation field of FEC filings, including reversed fields and spelling variants. Gifts since Jan. 1, 2025, archive through Dec. 3, 2026	data/controls/employee_lines/part-04.tsv	9f6378aea2a6e2314db4a1fa970e79dc157ea4e27ae83880723d2969651aed37
+G-SD6-OUT	Items removed from the employee list	figures/SD6-same-day-employer-bars/record/lines_went.tsv	e8d38110e86eddad9a22e5d3fde7b2218b22a04f2a71ef77c16a7e964edc91fc
+G-SD6-IN	Replacement employee rows	figures/SD6-same-day-employer-bars/record/lines_came.tsv	81ccf2b866bc6a23f67cbc54067d89ff70ff8142d2b26f2a7abea33852e569ec
+T-GAPS	First personal gifts and standing PAC payments, with signed days	figures/APG1-anthropac-and-personal-gifts/record/who_gave_first.tsv	fb11448ed2ecec42f2a6e29f7752505684fcdd47a471a4390894092aca6928f0
+T-DATES	Both first dates with FEC filing and line references	figures/APG2-anthropac-head-start-size-and-who-is-on-its-form/record/timing_73.tsv	08709aaf0d95d9d4fe566416309237f22575163aa2e8e9db93444ac13131ce68
+T-PERIODS	First personal gifts by period	figures/APG2-anthropac-head-start-size-and-who-is-on-its-form/record/head_start.tsv	367da9abd5b9c5483c8d407e6a0b8c6237e331a90b34d0c9258598d524e673e4
+T-REFUNDS	Four recipient committees, refunds and corresponding PAC payments	figures/APG2-anthropac-head-start-size-and-who-is-on-its-form/record/four_committee_comparisons.tsv	6a92781477c92f78e814adbd69af7e769578c5856ce004aaad89ff7a9bd48a25
+T-FORM	FEC Form 1, filing 1957481, item 2, saved as original lines	figures/APG2-anthropac-head-start-size-and-who-is-on-its-form/record/originals/pages.tsv	dbfcc5470a9721efdb41ef871832e78ecf665a1bfa2367f4ad64ffc0b007ed2b
+T-MEMBERS	All members, gifts and net PAC payments	figures/APG1-anthropac-and-personal-gifts/record/members.tsv	e2d5999ecd3e108513eee712e55c832ece19743b2ba3c79e39e692d5cc09e6ff
+T-PAC	All PAC payment, void and refund lines under the study rule	figures/APG1-anthropac-and-personal-gifts/record/pac_lines.tsv	38e1785a251abbcb59c915f8b6e371ecd6def30aa1860bed2159ee9e691792df
+T-ADD	PAC report FEC-2055736 lines through Nov. 23, 2026	figures/APG1-anthropac-and-personal-gifts/record/pac_report_2055736_lines.tsv	bebdb325e19befd2bfea675617d3df3a23b3be50bfdd21d94617eecca2276eb2
+T-LIMITS	Filing dates, committees and counting rules	figures/APG1-anthropac-and-personal-gifts/LIMITS.md	71851ee3869cba27b942faa581d057c8957f3ce534410f29d6331911ca8ee16a
+T-ALT	Study and PAC-only rules, dates and transfer limits	figures/APG2-anthropac-head-start-size-and-who-is-on-its-form/LIMITS.md	4ac5ff4110702a37fe3c676a4c84319779c6744b4cb7e5862516682326925958
+T-FROZEN	Original personal gifts before the Dec. 18, 2026 correction	data/money/frozen_employee_gifts.tsv	4b8c42a28924a692ee10769dc1851f2083369a5ac38f8b4dc737f970d160a6d7
+T-PAYMENTS	AnthroPAC record frozen through Oct. 14, 2026	data/money/anthropac_gifts.tsv	09ec25ca32b28dd71f272e5f94dc1483260969a9c7bc41bf92b8d274108ca37c
+T-COMMITTEES	Full member committee coverage	data/controls/reference_committee_coverage.tsv	67b1fbc6bfc1cdd5ced448334e7666f3245dc3c9927b2c9819a86b6b645333d9
+T-PN3	Dec. 18, 2026 correction and its scope	figures/PN3-note-on-the-members-table-corrected-on-dec-18/NOTE.md	47fb6fa96ae81c9a6f1d477c65f6d5b766f6c7e9eb82932a48ced6561b8ad487
+T-PN3-LINES	Team Moreno rows 39 and 40, used in foot only	figures/PN3-note-on-the-members-table-corrected-on-dec-18/corrections.tsv	dbcf6285a36fc94e725718b94ecacea72003e00b25811633e56838eac7815978
+T-PN3-PAIRS	Corrected table for checking the foot only	figures/PN3-note-on-the-members-table-corrected-on-dec-18/employee_gifts.tsv	51c04345f18d64855807933a39adf72dc45670139dd8ee45ab23f8b71a721ff8
+T4-MEMBERS	Roster with first personal gifts and first PAC payments that stood	figures/APG1-anthropac-and-personal-gifts/record/members.tsv	e2d5999ecd3e108513eee712e55c832ece19743b2ba3c79e39e692d5cc09e6ff
+T4-TIMING	Original date pairs for members with both kinds of gifts	figures/APG1-anthropac-and-personal-gifts/record/who_gave_first.tsv	fb11448ed2ecec42f2a6e29f7752505684fcdd47a471a4390894092aca6928f0
+T4-PAC	Reported payments, voids, refunds and their treatment	figures/APG1-anthropac-and-personal-gifts/record/pac_lines.tsv	38e1785a251abbcb59c915f8b6e371ecd6def30aa1860bed2159ee9e691792df
+T4-TOTALS	Original study totals. T4 uses the personal gifts of any size	figures/APG1-anthropac-and-personal-gifts/record.tsv	0c4ec434de4bd582f9f6fdddfd815873a448c75779a62e55537c3a219b1acebf
+T4-LIMITS	Roster date, gifts period, committee scope and study counting rules	figures/APG1-anthropac-and-personal-gifts/LIMITS.md	71851ee3869cba27b942faa581d057c8957f3ce534410f29d6331911ca8ee16a
+T4-FROZEN	Personal gifts used in the original table	data/money/frozen_employee_gifts.tsv	4b8c42a28924a692ee10769dc1851f2083369a5ac38f8b4dc737f970d160a6d7
+T4-PAYMENTS	PAC payments and reversals through the October report	data/money/anthropac_gifts.tsv	09ec25ca32b28dd71f272e5f94dc1483260969a9c7bc41bf92b8d274108ca37c
+T4-ADD	Additional lines of FEC-2055736 through Nov. 23, 2026	figures/APG1-anthropac-and-personal-gifts/record/pac_report_2055736_lines.tsv	bebdb325e19befd2bfea675617d3df3a23b3be50bfdd21d94617eecca2276eb2
+T4-ROSTER	Members and identifiers used for the cross-check	data/members/members.tsv	0d5968a0f4c92d5fcf0c8488ec67c3f04d985fb862991c5129c43716a2717b2b
+T4-PN3	Dec. 18, 2026 correction. Footnote only	figures/PN3-note-on-the-members-table-corrected-on-dec-18/NOTE.md	47fb6fa96ae81c9a6f1d477c65f6d5b766f6c7e9eb82932a48ced6561b8ad487
+T4-PN3-LINES	Team Moreno lines 39 and 40. Footnote only	figures/PN3-note-on-the-members-table-corrected-on-dec-18/corrections.tsv	dbcf6285a36fc94e725718b94ecacea72003e00b25811633e56838eac7815978
+T4-PN3-TABLE	Full correction for checking the footnote only	figures/PN3-note-on-the-members-table-corrected-on-dec-18/employee_gifts.tsv	51c04345f18d64855807933a39adf72dc45670139dd8ee45ab23f8b71a721ff8
+T4-TRANSFERS	Joint fundraiser gift dates can precede transfers. Qualification only, lines 7 and 37	figures/APG2-anthropac-head-start-size-and-who-is-on-its-form/LIMITS.md	4ac5ff4110702a37fe3c676a4c84319779c6744b4cb7e5862516682326925958

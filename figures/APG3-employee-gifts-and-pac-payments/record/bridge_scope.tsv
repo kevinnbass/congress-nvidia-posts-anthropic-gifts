@@ -1,0 +1,7 @@
+parameter	value	source
+roster_date	2026-11-26	T4-LIMITS
+employee_from	2025-01-01	T4-LIMITS
+correction_date	2026-12-18	T4-PN3
+pac_through	2026-11-23	T4-LIMITS
+employer	Anthropic	T4-LIMITS
+pac	AnthroPAC	T4-LIMITS

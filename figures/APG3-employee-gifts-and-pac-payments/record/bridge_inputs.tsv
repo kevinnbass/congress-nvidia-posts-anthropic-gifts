@@ -1,0 +1,14 @@
+source_id	what	where	sha256_of_the_copy_read	local_copy
+T4-MEMBERS	Roster with first personal gifts and first PAC payments that stood	figures/APG1-anthropac-and-personal-gifts/record/members.tsv	e2d5999ecd3e108513eee712e55c832ece19743b2ba3c79e39e692d5cc09e6ff	record/bridge_members.tsv
+T4-TIMING	Original date pairs for members with both kinds of gifts	figures/APG1-anthropac-and-personal-gifts/record/who_gave_first.tsv	fb11448ed2ecec42f2a6e29f7752505684fcdd47a471a4390894092aca6928f0	record/bridge_who_gave_first.tsv
+T4-PAC	Reported payments, voids, refunds and their treatment	figures/APG1-anthropac-and-personal-gifts/record/pac_lines.tsv	38e1785a251abbcb59c915f8b6e371ecd6def30aa1860bed2159ee9e691792df	record/bridge_pac_lines.tsv
+T4-TOTALS	Original study totals. T4 uses the personal gifts of any size	figures/APG1-anthropac-and-personal-gifts/record.tsv	0c4ec434de4bd582f9f6fdddfd815873a448c75779a62e55537c3a219b1acebf	record/bridge_totals.tsv
+T4-LIMITS	Roster date, gifts period, committee scope and study counting rules	figures/APG1-anthropac-and-personal-gifts/LIMITS.md	71851ee3869cba27b942faa581d057c8957f3ce534410f29d6331911ca8ee16a	-
+T4-FROZEN	Personal gifts used in the original table	data/money/frozen_employee_gifts.tsv	4b8c42a28924a692ee10769dc1851f2083369a5ac38f8b4dc737f970d160a6d7	-
+T4-PAYMENTS	PAC payments and reversals through the October report	data/money/anthropac_gifts.tsv	09ec25ca32b28dd71f272e5f94dc1483260969a9c7bc41bf92b8d274108ca37c	-
+T4-ADD	Additional lines of FEC-2055736 through Nov. 23, 2026	figures/APG1-anthropac-and-personal-gifts/record/pac_report_2055736_lines.tsv	bebdb325e19befd2bfea675617d3df3a23b3be50bfdd21d94617eecca2276eb2	-
+T4-ROSTER	Members and identifiers used for the cross-check	data/members/members.tsv	0d5968a0f4c92d5fcf0c8488ec67c3f04d985fb862991c5129c43716a2717b2b	-
+T4-PN3	Dec. 18, 2026 correction. Footnote only	figures/PN3-note-on-the-members-table-corrected-on-dec-18/NOTE.md	47fb6fa96ae81c9a6f1d477c65f6d5b766f6c7e9eb82932a48ced6561b8ad487	-
+T4-PN3-LINES	Team Moreno lines 39 and 40. Footnote only	figures/PN3-note-on-the-members-table-corrected-on-dec-18/corrections.tsv	dbcf6285a36fc94e725718b94ecacea72003e00b25811633e56838eac7815978	record/bridge_pn3_corrections.tsv
+T4-PN3-TABLE	Full correction for checking the footnote only	figures/PN3-note-on-the-members-table-corrected-on-dec-18/employee_gifts.tsv	51c04345f18d64855807933a39adf72dc45670139dd8ee45ab23f8b71a721ff8	-
+T4-TRANSFERS	Joint fundraiser gift dates can precede transfers. Qualification only, lines 7 and 37	figures/APG2-anthropac-head-start-size-and-who-is-on-its-form/LIMITS.md	4ac5ff4110702a37fe3c676a4c84319779c6744b4cb7e5862516682326925958	-

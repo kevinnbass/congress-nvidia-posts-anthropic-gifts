@@ -1,0 +1,88 @@
+unit	group	in_group	member_key	member	first_personal	first_standing_pac	member_line	timing_row
+1	employee	1	aguilar	Pete Aguilar	2026-02-24	2026-09-25	4	36
+2	employee	2	amo	Gabe Amo	2026-03-04	2026-08-25	8	39
+3	employee	3	banks	Jim Banks	2025-09-04	2026-08-25	20	16
+4	employee	4	blumenthal	Richard Blumenthal	2025-10-25	2026-09-25	42	22
+5	employee	5	britt	Katie Boyd Britt	2026-03-02	2026-09-25	52	37
+6	employee	6	budd	Ted Budd	2026-06-01	2026-09-25	56	49
+7	employee	7	capito	Shelley Moore Capito	2026-04-13	2026-08-25	64	42
+8	employee	8	carter	Troy A. Carter	2026-08-13	2026-09-25	68	56
+9	employee	9	coons	Christopher A. Coons	2025-11-18	2026-07-07	94	25
+10	employee	10	cotton	Tom Cotton	2025-10-25	2026-09-30	98	23
+11	employee	11	cramer	Kevin Cramer	2025-06-27	2026-07-07	101	9
+12	employee	12	crawford	Eric A. "Rick" Crawford	2025-09-11	2026-07-07	105	17
+13	employee	13	cuellar	Henry Cuellar	2026-08-25	2026-09-25	110	57
+14	employee	14	davis	Donald G. Davis	2025-04-23	2026-09-25	115	3
+15	employee	15	emmer	Tom Emmer	2026-06-08	2026-08-06	137	50
+16	employee	16	fong	Vince Fong	2026-06-28	2026-09-18	161	52
+17	employee	17	fry	Russell Fry	2026-08-31	2026-09-25	169	60
+18	employee	18	gonzalez	Vicente Gonzalez	2026-08-25	2026-09-30	187	58
+19	employee	19	gooden	Lance Gooden	2026-09-17	2026-09-25	188	63
+20	employee	20	guthrie	Brett Guthrie	2026-01-26	2026-08-06	201	30
+21	employee	21	hagerty	Bill Hagerty	2025-06-25	2026-09-25	203	8
+22	employee	22	harrigan	Pat Harrigan	2026-05-18	2026-09-25	207	47
+23	employee	23	heinrich	Martin Heinrich	2025-07-26	2026-09-25	214	12
+24	employee	24	hill	J. French Hill	2026-09-10	2026-09-30	218	61
+25	employee	25	himes	James A. Himes	2025-08-28	2026-09-25	219	15
+26	employee	26	hudson	Richard Hudson	2026-09-28	2026-09-30	228	65
+27	employee	27	huizenga	Bill Huizenga	2026-05-20	2026-06-29	230	48
+28	employee	28	husted	Jon Husted	2025-08-05	2026-08-06	233	13
+29	employee	29	kaptur	Marcy Kaptur	2026-08-11	2026-09-30	255	55
+30	employee	30	kelly	Mark Kelly	2025-12-03	2026-09-25	258	27
+31	employee	31	knott	Brad Knott	2026-09-14	2026-09-25	272	62
+32	employee	32	lahood	Darin LaHood	2026-07-16	2026-09-30	276	54
+33	employee	33	lee	Susie Lee	2025-04-23	2026-10-21	286	5
+34	employee	34	lee-fl	Laurel M. Lee	2026-03-03	2026-08-06	287	38
+35	employee	35	liccardo	Sam T. Liccardo	2026-05-06	2026-09-25	292	44
+36	employee	36	lieu	Ted Lieu	2025-06-13	2026-09-25	293	6
+37	employee	37	lofgren	Zoe Lofgren	2026-02-07	2026-09-25	294	32
+38	employee	38	lujan	Ben Ray Luján	2026-08-27	2026-09-25	297	59
+39	employee	39	mast	Brian J. Mast	2025-10-06	2026-07-07	312	18
+40	employee	40	mcclain	Lisa C. McClain	2025-03-29	2026-08-06	318	1
+41	employee	41	mccormick	David McCormick	2026-06-16	2026-09-25	323	51
+42	employee	42	meeks	Gregory W. Meeks	2025-10-10	2026-06-29	330	20
+43	employee	43	moody	Ashley Moody	2026-03-11	2026-08-25	345	40
+44	employee	44	moran	Nathaniel Moran	2026-05-07	2026-09-30	352	45
+45	employee	45	mullin	Kevin Mullin	2026-02-07	2026-09-30	360	34
+46	employee	46	murray	Patty Murray	2025-12-12	2026-06-29	364	28
+47	employee	47	obernolte	Jay Obernolte	2025-11-03	2026-06-29	373	24
+48	employee	48	padilla	Alex Padilla	2025-06-13	2026-10-21	381	7
+49	employee	49	pallone	Frank Pallone, Jr.	2025-10-09	2026-09-25	382	19
+50	employee	50	panetta	Jimmy Panetta	2026-09-30	2026-10-21	384	66
+51	employee	51	pfluger	August Pfluger	2026-03-13	2026-09-25	394	41
+52	employee	52	reed	Jack Reed	2026-02-17	2026-09-25	403	35
+53	employee	53	reschenthaler	Guy Reschenthaler	2026-06-30	2026-09-25	404	53
+54	employee	54	ricketts	Pete Ricketts	2026-05-01	2026-09-25	405	43
+55	employee	55	rivet	Kristen McDonald Rivet	2026-01-19	2026-09-30	409	29
+56	employee	56	rogers	Mike Rogers	2026-05-18	2026-07-07	410	46
+57	employee	57	rounds	Mike Rounds	2025-07-26	2026-07-07	415	11
+58	employee	58	schatz	Brian Schatz	2025-08-28	2026-08-06	429	14
+59	employee	59	schiff	Adam B. Schiff	2025-11-24	2026-08-06	430	26
+60	employee	60	schmitt	Eric Schmitt	2026-09-23	2026-09-25	432	64
+61	employee	61	sheehy	Tim Sheehy	2025-07-16	2026-09-25	447	10
+62	employee	62	smith	Adam Smith	2026-02-07	2026-09-25	453	33
+63	employee	63	trahan	Lori Trahan	2026-02-07	2026-08-06	493	31
+64	employee	64	tran	Derek Tran	2025-04-23	2026-09-25	494	4
+65	employee	65	warner	Mark R. Warner	2025-10-10	2026-07-07	513	21
+66	employee	66	wittman	Robert J. Wittman	2025-03-29	2026-08-06	529	2
+67	pac	1	balderson	Troy Balderson	2026-09-23	2026-08-06	17	71
+68	pac	2	barrett	Tom Barrett	2026-09-14	2026-06-29	24	70
+69	pac	3	hern	Kevin Hern	2026-09-09	2026-08-06	215	69
+70	pac	4	houchin	Erin Houchin	2026-09-03	2026-08-06	224	67
+71	pac	5	letlow	Julia Letlow	2026-10-01	2026-08-06	290	72
+72	pac	6	risch	James E. Risch	2026-09-04	2026-08-27	407	68
+73	pac	7	warnock	Raphael G. Warnock	2026-10-06	2026-09-25	514	73
+74	without	1	baumgartner	Michael Baumgartner	-	2026-09-30	25	-
+75	without	2	bera	Ami Bera	-	2026-09-30	32	-
+76	without	3	bilirakis	Gus M. Bilirakis	-	2026-09-25	38	-
+77	without	4	cantwell	Maria Cantwell	-	2026-09-25	63	-
+78	without	5	conaway	Herbert C. Conaway, Jr.	-	2026-09-25	93	-
+79	without	6	franklin	Scott Franklin	-	2026-09-25	166	-
+80	without	7	menendez	Robert Menendez	-	2026-09-30	333	-
+81	without	8	moore-ut	Blake D. Moore	-	2026-06-29	349	-
+82	without	9	moreno	Bernie Moreno	-	2026-09-25	355	-
+83	without	10	nunn	Zachary Nunn	-	2026-09-30	372	-
+84	without	11	onder	Robert F. Onder, Jr.	-	2026-09-30	378	-
+85	without	12	ruiz	Raul Ruiz	-	2026-09-25	418	-
+86	without	13	schumer	Charles E. Schumer	-	2026-09-25	437	-
+87	without	14	scott-fl	Rick Scott	-	2026-09-25	440	-

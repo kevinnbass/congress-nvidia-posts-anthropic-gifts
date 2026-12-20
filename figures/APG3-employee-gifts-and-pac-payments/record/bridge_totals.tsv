@@ -1,0 +1,57 @@
+id	card	what	value	how
+N	all	members in the study	533	rows of record/members.tsv
+P	all	members AnthroPAC gave to, net of voids and refunds	87	anthropac = yes: net of the member's lines in record/pac_lines.tsv above $0
+P.usd	LIMITS	AnthroPAC dollars to those members, net	215000.00	sum of anthropac_net_usd where anthropac = yes
+O	all	the other members	446	anthropac = no
+A	1	AnthroPAC members with personal gifts	73	anthropac = yes and personal = yes
+A.pct	1	the same, percent	84	A / P, rounded half up
+B	1	other members with personal gifts	135	anthropac = no and personal = yes
+B.pct	1	the same, percent	30	B / O, rounded half up
+X	LIMITS	expected among members alike	45.2	record/strata.tsv: sum of n x K / N over 20 strata
+EN	2	employers compared	21	rows of record/employers.tsv
+E1	2	Anthropic: members AnthroPAC gave to with $1,000 or more in all from people who listed Anthropic as employer	74	record/employers.tsv
+E1.pct	2	the same, percent	85	record/employers.tsv
+E2	2	Anthropic: the other members with $1,000 or more in all	134	record/employers.tsv
+E2.pct	2	the same, percent	30	record/employers.tsv
+EG	2	Anthropic: the gap, in points	55	record/employers.tsv
+EG.next	2	the next largest gap, in points, and its employer	26 Microsoft	record/employers.tsv
+F1	3	personal donors first	66	record/who_gave_first.tsv
+F2	3	AnthroPAC first	7	record/who_gave_first.tsv
+F0	3	same day	0	record/who_gave_first.tsv
+MED	3	median days, first personal gift before first AnthroPAC payment that stood, all with both	192	median of days_personal_before_anthropac
+D1	3	AnthroPAC's first payment	2026-06-29	earliest anthropac_first_standing_date
+RISCH	3	James E. Risch: AnthroPAC's first payment that stood	2026-08-27 FEC-2013792 line 115	record/pac_lines.tsv
+P.pct	4	the members AnthroPAC gave to as a share of the 533, percent	16	P / N, rounded half up
+G.all	4	personal gift dollars since 2025 in the Nov. 26 table	7125312.98	record/dollars_in_the_table.tsv
+G.pick	4	the same, at the members AnthroPAC gave to	3959020.98	record/dollars_in_the_table.tsv
+G.pick.r	4	the same, to the dollar	3,959,021	G.pick rounded
+G.all.r	4	all, to the dollar	7,125,313	G.all rounded
+G.pct	4	the share of the dollars at those members, percent	56	G.pick / G.all, rounded half up
+REF	LIMITS	refunds held in G.all	4: 13000.00	record/refunds_in_the_denominator.tsv
+T0	5	members with 0 of the three markers	204	record/markers.tsv
+T1	5	members with 1 of the three markers	203	record/markers.tsv
+T2	5	members with 2 of the three markers	86	record/markers.tsv
+T3	5	members with 3 of the three markers	40	record/markers.tsv
+T0.has	5	members with 0 of the three markers and personal gifts	51	record/markers.tsv
+T1.has	5	members with 1 of the three markers and personal gifts	64	record/markers.tsv
+T2.has	5	members with 2 of the three markers and personal gifts	56	record/markers.tsv
+T3.has	5	members with 3 of the three markers and personal gifts	37	record/markers.tsv
+T0.pct	5	the same, percent	25	record/markers.tsv
+T1.pct	5	the same, percent	32	record/markers.tsv
+T2.pct	5	the same, percent	65	record/markers.tsv
+T3.pct	5	the same, percent	93	record/markers.tsv
+T.lobby	5	members with a gift from a lobbyist named for Anthropic, Jan. 1, 2025 through June 2026	186	marker_lobbyist_gift = yes
+T.bill	5	members who sponsored a named bill or cosponsored a named bill other than the five omnibus bills	222	marker_named_bill not no
+GV	6	people who listed Anthropic as employer and gave to members since 2025, by the name rules of the blind count	87	record/givers.tsv
+GV.f	6	of the donors, names on AnthroPAC's donor list	48	record/givers.tsv gave_to_anthropac = yes
+GV.o	6	the other givers	39	record/givers.tsv gave_to_anthropac = no
+GV.usd	6	personal dollars to members from those who also gave to AnthroPAC	5837218.70	record/givers.tsv
+GV.usd.r	6	the same, to the dollar	5,837,219	GV.usd rounded
+GV.pct	6	the share of all such dollars, percent	82	GV.usd / G.all, rounded half up
+W	7	members with a personal gift dated before June 29, 2026	135	personal_before_2026_06_29 = yes
+W.p	7	of those members, AnthroPAC recipients	52	and anthropac = yes
+W.pct	7	the same, percent	39	rounded half up
+WO	7	the other members	398	personal_before_2026_06_29 = no
+WO.p	7	of those members, AnthroPAC recipients	35	and anthropac = yes
+WO.pct	7	the same, percent	9	rounded half up
+GIFTS	all	personal gift rows dated 2025 on	1294	personal_gifts_since_2025 summed

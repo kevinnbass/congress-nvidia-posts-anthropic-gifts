@@ -1,0 +1,74 @@
+row	member_key	name	first_personal_date	first_personal_filing	first_personal_line	first_anthropac_date	first_anthropac_filing	first_anthropac_line	days_personal_before_anthropac	who_gave_first
+1	mcclain	Lisa C. McClain	2025-03-29	FEC-1886696	22	2026-08-06	FEC-2013792	94	495	personal donors first
+2	wittman	Robert J. Wittman	2025-03-29	FEC-1887724	11	2026-08-06	FEC-2013792	95	495	personal donors first
+3	davis	Donald G. Davis	2025-04-23	FEC-1892412	transaction SA11AI.31382	2026-09-25	FEC-2031402	144	520	personal donors first
+4	tran	Derek Tran	2025-04-23	FEC-1892412	transaction SA11AI.31381	2026-09-25	FEC-2031402	133	520	personal donors first
+5	lee	Susie Lee	2025-04-23	FEC-1892412	transaction SA11AI.31383	2026-10-21	FEC-2055736	109	546	personal donors first
+6	lieu	Ted Lieu	2025-06-13	FEC-1903262	27	2026-09-25	FEC-2031402	118	469	personal donors first
+7	padilla	Alex Padilla	2025-06-13	FEC-1909062	transaction SA11AI_718970029	2026-10-21	FEC-2055736	105	495	personal donors first
+8	hagerty	Bill Hagerty	2025-06-25	FEC-1909080	211	2026-09-25	FEC-2031402	123	457	personal donors first
+9	cramer	Kevin Cramer	2025-06-27	FEC-1918855	2076	2026-07-07	FEC-2007147	105	375	personal donors first
+10	sheehy	Tim Sheehy	2025-07-16	FEC-1921327	48	2026-09-25	FEC-2031402	106	436	personal donors first
+11	rounds	Mike Rounds	2025-07-26	FEC-1921124	120	2026-07-07	FEC-2007147	102	346	personal donors first
+12	heinrich	Martin Heinrich	2025-07-26	FEC-1920209	860	2026-09-25	FEC-2031402	132	426	personal donors first
+13	husted	Jon Husted	2025-08-05	FEC-1939642	741	2026-08-06	FEC-2013792	99	366	personal donors first
+14	schatz	Brian Schatz	2025-08-28	FEC-1920399	224	2026-08-06	FEC-2013792	100	343	personal donors first
+15	himes	James A. Himes	2025-08-28	FEC-1920779	30	2026-09-25	FEC-2031402	142	393	personal donors first
+16	banks	Jim Banks	2025-09-04	FEC-1920284	1013	2026-08-25	FEC-2013792	110	355	personal donors first
+17	crawford	"Eric A. ""Rick"" Crawford"	2025-09-11	FEC-1919777	37	2026-07-07	FEC-2007147	100	299	personal donors first
+18	mast	Brian J. Mast	2025-10-06	FEC-1932456	692	2026-07-07	FEC-2007147	107	274	personal donors first
+19	pallone	Frank Pallone, Jr.	2025-10-09	FEC-1940119	5	2026-09-25	FEC-2031402	114	351	personal donors first
+20	meeks	Gregory W. Meeks	2025-10-10	FEC-1939817	14	2026-06-29	FEC-1999114	95	262	personal donors first
+21	warner	Mark R. Warner	2025-10-10	FEC-1953256	transaction SA11AI_747508749#1	2026-07-07	FEC-2007147	106	270	personal donors first
+22	blumenthal	Richard Blumenthal	2025-10-25	FEC-1938627	28	2026-09-25	FEC-2031402	127	335	personal donors first
+23	cotton	Tom Cotton	2025-10-25	FEC-1938051	115	2026-09-30	FEC-2031402	160	340	personal donors first
+24	obernolte	Jay Obernolte	2025-11-03	FEC-1945887	65	2026-06-29	FEC-1999114	85	238	personal donors first
+25	coons	Christopher A. Coons	2025-11-18	FEC-1939383	14	2026-07-07	FEC-2007147	101	231	personal donors first
+26	schiff	Adam B. Schiff	2025-11-24	FEC-1943064	33	2026-08-06	FEC-2013792	101	255	personal donors first
+27	kelly	Mark Kelly	2025-12-03	FEC-1953256	transaction SA11AI_759894324	2026-09-25	FEC-2031402	128	296	personal donors first
+28	murray	Patty Murray	2025-12-12	FEC-1941892	2185	2026-06-29	FEC-1999114	91	199	personal donors first
+29	rivet	Kristen McDonald Rivet	2026-01-19	FEC-1964603	25	2026-09-30	FEC-2031402	162	254	personal donors first
+30	guthrie	Brett Guthrie	2026-01-26	FEC-1967348	304	2026-08-06	FEC-2013792	107	192	personal donors first
+31	trahan	Lori Trahan	2026-02-07	FEC-1966917	4	2026-08-06	FEC-2013792	105	180	personal donors first
+32	lofgren	Zoe Lofgren	2026-02-07	FEC-1966576	3	2026-09-25	FEC-2031402	135	230	personal donors first
+33	smith	Adam Smith	2026-02-07	FEC-1952546	3	2026-09-25	FEC-2031402	141	230	personal donors first
+34	mullin	Kevin Mullin	2026-02-07	FEC-1965509	3	2026-09-30	FEC-2031402	151	235	personal donors first
+35	reed	Jack Reed	2026-02-17	FEC-1954800	3	2026-09-25	FEC-2031402	125	220	personal donors first
+36	aguilar	Pete Aguilar	2026-02-24	FEC-1961549	31	2026-09-25	FEC-2031402	140	213	personal donors first
+37	britt	Katie Boyd Britt	2026-03-02	FEC-1961439	40	2026-09-25	FEC-2031402	138	207	personal donors first
+38	lee-fl	Laurel M. Lee	2026-03-03	FEC-1965933	270	2026-08-06	FEC-2013792	106	156	personal donors first
+39	amo	Gabe Amo	2026-03-04	FEC-1965770	164	2026-08-25	FEC-2013792	111	174	personal donors first
+40	moody	Ashley Moody	2026-03-11	FEC-1964260	6989	2026-08-25	FEC-2013792	113	167	personal donors first
+41	pfluger	August Pfluger	2026-03-13	FEC-1964586	28	2026-09-25	FEC-2031402	111	196	personal donors first
+42	capito	Shelley Moore Capito	2026-04-13	FEC-1971808	162	2026-08-25	FEC-2013792	108	134	personal donors first
+43	ricketts	Pete Ricketts	2026-05-01	FEC-1995004	10	2026-09-25	FEC-2031402	103	147	personal donors first
+44	liccardo	Sam T. Liccardo	2026-05-06	FEC-1978536	15	2026-09-25	FEC-2031402	134	142	personal donors first
+45	moran	Nathaniel Moran	2026-05-07	FEC-1995891	338	2026-09-30	FEC-2031402	149	146	personal donors first
+46	rogers	Mike Rogers	2026-05-18	FEC-1997075	33	2026-07-07	FEC-2007147	103	50	personal donors first
+47	harrigan	Pat Harrigan	2026-05-18	FEC-1994748	11	2026-09-25	FEC-2031402	147	130	personal donors first
+48	huizenga	Bill Huizenga	2026-05-20	FEC-2023784	1597	2026-06-29	FEC-1999114	87	40	personal donors first
+49	budd	Ted Budd	2026-06-01	FEC-1993599	37	2026-09-25	FEC-2031402	122	116	personal donors first
+50	emmer	Tom Emmer	2026-06-08	FEC-1995629	145	2026-08-06	FEC-2013792	92	59	personal donors first
+51	mccormick	David McCormick	2026-06-16	FEC-1994328	123	2026-09-25	FEC-2031402	120	101	personal donors first
+52	fong	Vince Fong	2026-06-28	FEC-1994385	transaction A7C50F0A138B24A5DAA1	2026-09-18	FEC-2031402	101	82	personal donors first
+53	reschenthaler	Guy Reschenthaler	2026-06-30	FEC-1995098	37	2026-09-25	FEC-2031402	108	87	personal donors first
+54	lahood	Darin LaHood	2026-07-16	FEC-2025189	31	2026-09-30	FEC-2031402	158	76	personal donors first
+55	kaptur	Marcy Kaptur	2026-08-11	FEC-2023577	1882	2026-09-30	FEC-2031402	152	50	personal donors first
+56	carter	Troy A. Carter	2026-08-13	FEC-2026761	52	2026-09-25	FEC-2031402	115	43	personal donors first
+57	cuellar	Henry Cuellar	2026-08-25	FEC-2027019	771	2026-09-25	FEC-2031402	139	31	personal donors first
+58	gonzalez	Vicente Gonzalez	2026-08-25	FEC-2027443	710	2026-09-30	FEC-2031402	153	36	personal donors first
+59	lujan	Ben Ray Luján	2026-08-27	FEC-2014353	5	2026-09-25	FEC-2031402	124	29	personal donors first
+60	fry	Russell Fry	2026-08-31	FEC-2023512	3	2026-09-25	FEC-2031402	105	25	personal donors first
+61	hill	J. French Hill	2026-09-10	FEC-2026645	7	2026-09-30	FEC-2031402	155	20	personal donors first
+62	knott	Brad Knott	2026-09-14	FEC-2024467	43	2026-09-25	FEC-2031402	137	11	personal donors first
+63	gooden	Lance Gooden	2026-09-17	FEC-2020813	8	2026-09-25	FEC-2031402	136	8	personal donors first
+64	schmitt	Eric Schmitt	2026-09-23	FEC-2025115	13	2026-09-25	FEC-2031402	109	2	personal donors first
+65	hudson	Richard Hudson	2026-09-28	FEC-2023113	53	2026-09-30	FEC-2031402	156	2	personal donors first
+66	panetta	Jimmy Panetta	2026-09-30	FEC-2022291	535	2026-10-21	FEC-2055736	108	21	personal donors first
+67	houchin	Erin Houchin	2026-09-03	FEC-2025311	81	2026-08-06	FEC-2013792	93	-28	AnthroPAC first
+68	risch	James E. Risch	2026-09-04	FEC-2026625	1295	2026-08-27	FEC-2013792	115	-8	AnthroPAC first
+69	hern	Kevin Hern	2026-09-09	FEC-2023059	28	2026-08-06	FEC-2013792	97	-34	AnthroPAC first
+70	barrett	Tom Barrett	2026-09-14	FEC-2023199	175	2026-06-29	FEC-1999114	89	-77	AnthroPAC first
+71	balderson	Troy Balderson	2026-09-23	FEC-2024326	3	2026-08-06	FEC-2013792	98	-48	AnthroPAC first
+72	letlow	Julia Letlow	2026-10-01	FEC-2038826	12	2026-08-06	FEC-2013792	91	-56	AnthroPAC first
+73	warnock	Raphael G. Warnock	2026-10-06	FEC-2038118	7	2026-09-25	FEC-2031402	130	-11	AnthroPAC first

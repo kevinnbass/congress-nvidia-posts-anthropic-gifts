@@ -1,0 +1,112 @@
+member_key	date	usd	kind	committee_id	committee	purpose	filing	line	transaction	what_became_of_it	table
+aguilar	2026-09-25	3500.00	contribution	C00510461	PETE AGUILAR FOR CONGRESS	Direct Contribution	FEC-2031402	140	23345117	stands	data/money/anthropac_gifts.tsv
+amo	2026-08-25	3500.00	contribution	C00866111	AMERICANS MAKING OPPORTUNITIES PAC	Direct Contribution	FEC-2013792	111	23212544	stands	data/money/anthropac_gifts.tsv
+balderson	2026-08-06	2500.00	contribution	C00662650	BALDERSON FOR CONGRESS	Direct Contribution	FEC-2013792	98	23134219	stands	data/money/anthropac_gifts.tsv
+balderson	2026-08-25	1000.00	contribution	C00662650	BALDERSON FOR CONGRESS	Direct Contribution	FEC-2013792	112	23212545	stands	data/money/anthropac_gifts.tsv
+banks	2026-08-25	2500.00	contribution	C00577999	BANKS FOR SENATE	Direct Contribution	FEC-2013792	110	23212543	stands	data/money/anthropac_gifts.tsv
+barrett	2026-06-29	2500.00	contribution	C00793976	TOM BARRETT FOR CONGRESS	Direct Contribution	FEC-1999114	89	22735688	stands	data/money/anthropac_gifts.tsv
+baumgartner	2026-09-30	1500.00	contribution	C00870758	VOTE BAUMGARTNER FOR CONGRESS	Direct Contribution	FEC-2031402	157	23350807	stands	data/money/anthropac_gifts.tsv
+bera	2026-09-30	1500.00	contribution	C00461061	BERA FOR CONGRESS	Direct Contribution	FEC-2031402	150	23350798	stands	data/money/anthropac_gifts.tsv
+bilirakis	2026-09-25	3500.00	contribution	C00408534	BILIRAKIS FOR CONGRESS	Direct Contribution	FEC-2031402	104	23345078	stands	data/money/anthropac_gifts.tsv
+blumenthal	2026-09-25	3500.00	contribution	C00492991	BLUMENTHAL FOR CONNECTICUT	Direct Contribution	FEC-2031402	127	23345101	stands	data/money/anthropac_gifts.tsv
+bluntrochester	2026-08-06	3500.00	contribution	C00843391	LISA BLUNT ROCHESTER FOR SENATE	Direct Contribution	FEC-2013792	102	23134225	undone by the line of 2026-10-21 (FEC-2055736, line 103)	data/money/anthropac_gifts.tsv
+bluntrochester	2026-10-21	-3500.00	void	C00843391	LISA BLUNT ROCHESTER FOR SENATE	Void - Lisa Blunt Rochester For Senate	FEC-2055736	103	23423369	undoes an earlier payment; names no payment: the latest earlier payment of the same amount	record/pac_report_2055736_lines.tsv
+britt	2026-09-25	3500.00	contribution	C00821058	ALABAMA FIRST PAC	Direct Contribution	FEC-2031402	138	23345115	stands	data/money/anthropac_gifts.tsv
+budd	2026-09-25	2500.00	contribution	C00614776	TED BUDD FOR SENATE	Direct Contribution	FEC-2031402	122	23345096	stands	data/money/anthropac_gifts.tsv
+cantwell	2026-09-25	3500.00	contribution	C00349506	FRIENDS OF MARIA	Direct Contribution	FEC-2031402	131	23345105	stands	data/money/anthropac_gifts.tsv
+capito	2026-08-25	3500.00	contribution	C00489336	WILD AND WONDERFUL PAC	Direct Contribution	FEC-2013792	108	23212538	stands	data/money/anthropac_gifts.tsv
+carter	2026-09-25	2500.00	contribution	C00763649	TROY CARTER FOR CONGRESS	Direct Contribution	FEC-2031402	115	23345089	stands	data/money/anthropac_gifts.tsv
+clark	2026-09-25	3500.00	contribution	C00541888	KATHERINE CLARK FOR CONGRESS	Direct Contribution	FEC-2031402	116	23345090	undone by the line of 2026-10-21 (FEC-2055736, line 101)	data/money/anthropac_gifts.tsv
+clark	2026-10-21	-3500.00	void	C00541888	KATHERINE CLARK FOR CONGRESS	Void - Katherine Clark For Congress	FEC-2055736	101	23423367	undoes an earlier payment; names no payment: the latest earlier payment of the same amount	record/pac_report_2055736_lines.tsv
+conaway	2026-09-25	1250.00	contribution	C00859496	HERB CONAWAY FOR CONGRESS	Direct Contribution	FEC-2031402	143	23345122	stands	data/money/anthropac_gifts.tsv
+coons	2026-07-07	2500.00	contribution	C00475392	CHRIS COONS FOR DELAWARE	Direct Contribution	FEC-2007147	101	22761033	stands	data/money/anthropac_gifts.tsv
+cotton	2026-09-30	2500.00	contribution	C00499988	COTTON FOR SENATE, INC.	Direct Contribution	FEC-2031402	160	23350810	stands	data/money/anthropac_gifts.tsv
+cramer	2026-07-07	1000.00	contribution	C00504704	CRAMER FOR SENATE	Direct Contribution	FEC-2007147	105	22761044	stands	data/money/anthropac_gifts.tsv
+crawford	2026-07-07	1000.00	contribution	C00462374	CRAWFORD FOR CONGRESS	Direct Contribution	FEC-2007147	100	22761031	stands	data/money/anthropac_gifts.tsv
+cuellar	2026-09-25	1250.00	contribution	C00371302	TEXANS FOR HENRY CUELLAR CONGRESSIONAL CAMPAIGN	Direct Contribution	FEC-2031402	139	23345116	stands	data/money/anthropac_gifts.tsv
+cuellar	2026-10-21	1250.00	contribution	C00371302	TEXANS FOR HENRY CUELLAR CONGRESSIONAL CAMPAIGN	Direct Contribution	FEC-2055736	106	23423373	stands	record/pac_report_2055736_lines.tsv
+davis	2026-09-25	1250.00	contribution	C00795211	DON DAVIS FOR NC	Direct Contribution	FEC-2031402	144	23345123	stands	data/money/anthropac_gifts.tsv
+emmer	2026-08-06	1000.00	contribution	C00545749	EMMER FOR CONGRESS	Direct Contribution	FEC-2013792	92	23134114	stands	data/money/anthropac_gifts.tsv
+emmer	2026-09-25	2500.00	contribution	C00545749	EMMER FOR CONGRESS	Direct Contribution	FEC-2031402	102	23345076	stands	data/money/anthropac_gifts.tsv
+fong	2026-08-25	3500.00	contribution	C00881490	FOR OUR NATION'S GREATNESS, RESILIENCE, EXCELLENCE, STRENGTH, AND SECURITY (FONGRESS) PAC	Direct Contribution	FEC-2013792	109	23212539	undone by the line of 2026-09-14 (FEC-2031402, line 166)	data/money/anthropac_gifts.tsv
+fong	2026-09-14	-3500.00	void	C00881490	FOR OUR NATION'S GREATNESS, RESILIENCE, EXCELLENCE, STRENGTH, AND SECURITY (FONGRESS) PAC	Void check issued 8/25/26. to Fongress PAC	FEC-2031402	166	23412029	undoes an earlier payment; names the payment of 2026-08-25	data/money/anthropac_gifts.tsv
+fong	2026-09-18	3500.00	contribution	C00881490	FOR OUR NATION'S GREATNESS, RESILIENCE, EXCELLENCE, STRENGTH, AND SECURITY (FONGRESS) PAC	Direct Contribution - ReIssue of Check Dated 8/25/26	FEC-2031402	101	23265055	stands	data/money/anthropac_gifts.tsv
+franklin	2026-09-25	2500.00	contribution	C00742247	SCOTT FRANKLIN FOR CONGRESS	Direct Contribution	FEC-2031402	112	23345086	stands	data/money/anthropac_gifts.tsv
+fry	2026-09-25	2500.00	contribution	C00786657	FRY FOR CONGRESS	Direct Contribution	FEC-2031402	105	23345079	stands	data/money/anthropac_gifts.tsv
+gonzalez	2026-09-30	1500.00	contribution	C00592659	VICENTE GONZALEZ FOR CONGRESS	Direct Contribution	FEC-2031402	153	23350801	stands	data/money/anthropac_gifts.tsv
+gooden	2026-09-25	1000.00	contribution	C00662601	LANCE GOODEN FOR CONGRESS COMMITTEE	Direct Contribution	FEC-2031402	136	23345112	stands	data/money/anthropac_gifts.tsv
+guthrie	2026-08-06	3500.00	contribution	C00445023	GUTHRIE FOR CONGRESS	Direct Contribution	FEC-2013792	107	23136885	stands	data/money/anthropac_gifts.tsv
+hagerty	2026-09-25	2000.00	contribution	C00718627	TEAM HAGERTY	Direct Contribution	FEC-2031402	123	23345097	stands	data/money/anthropac_gifts.tsv
+harrigan	2026-09-25	2500.00	contribution	C00802298	THE PAT HARRIGAN COMMITTEE	Direct Contribution	FEC-2031402	147	23345126	stands	data/money/anthropac_gifts.tsv
+heinrich	2026-09-25	3500.00	contribution	C00434563	MARTIN HEINRICH FOR SENATE	Direct Contribution	FEC-2031402	132	23345106	stands	data/money/anthropac_gifts.tsv
+hern	2026-08-06	1000.00	contribution	C00943142	HERN FOR SENATE	Direct Contribution	FEC-2013792	97	23134218	stands	data/money/anthropac_gifts.tsv
+hill	2026-09-30	1500.00	contribution	C00623512	IN THE ARENA PAC	Direct Contribution	FEC-2031402	155	23350805	stands	data/money/anthropac_gifts.tsv
+himes	2026-09-25	2000.00	contribution	C00434191	HIMES FOR CONGRESS	Direct Contribution	FEC-2031402	142	23345121	stands	data/money/anthropac_gifts.tsv
+houchin	2026-08-06	1000.00	contribution	C00800649	HOUCHIN FOR CONGRESS	Direct Contribution	FEC-2013792	93	23134115	stands	data/money/anthropac_gifts.tsv
+hudson	2026-09-30	2500.00	contribution	C00504522	HUDSON FOR CONGRESS	Direct Contribution	FEC-2031402	156	23350806	stands	data/money/anthropac_gifts.tsv
+huizenga	2026-06-29	2500.00	contribution	C00459297	HUIZENGA FOR CONGRESS	Direct Contribution	FEC-1999114	87	22735685	stands	data/money/anthropac_gifts.tsv
+huizenga	2026-09-30	1000.00	contribution	C00459297	HUIZENGA FOR CONGRESS	Direct Contribution	FEC-2031402	148	23350796	stands	data/money/anthropac_gifts.tsv
+husted	2026-08-06	2500.00	contribution	C00896019	HUSTED FOR SENATE	Direct Contribution	FEC-2013792	99	23134221	stands	data/money/anthropac_gifts.tsv
+kaptur	2026-09-30	1500.00	contribution	C00154625	KAPTUR FOR CONGRESS	Direct Contribution	FEC-2031402	152	23350800	stands	data/money/anthropac_gifts.tsv
+kelly	2026-09-25	3500.00	contribution	C00696526	MARK KELLY FOR SENATE	Direct Contribution	FEC-2031402	128	23345102	stands	data/money/anthropac_gifts.tsv
+knott	2026-09-25	1000.00	contribution	C00855361	BRAD KNOTT FOR CONGRESS	Direct Contribution	FEC-2031402	137	23345114	stands	data/money/anthropac_gifts.tsv
+lahood	2026-09-30	1500.00	contribution	C00575050	LAHOOD FOR CONGRESS	Direct Contribution	FEC-2031402	158	23350808	stands	data/money/anthropac_gifts.tsv
+lee	2026-10-21	1250.00	contribution	C00655613	SUSIE LEE FOR CONGRESS	Direct Contribution	FEC-2055736	109	23423377	stands	record/pac_report_2055736_lines.tsv
+lee-fl	2026-08-06	3500.00	contribution	C00826230	LAUREL LEE VICTORY FUND	Direct Contribution	FEC-2013792	106	23136881	stands	data/money/anthropac_gifts.tsv
+letlow	2026-08-06	1000.00	contribution	C00766428	JULIA LETLOW FOR CONGRESS	Direct Contribution	FEC-2013792	91	23134111	stands	data/money/anthropac_gifts.tsv
+liccardo	2026-09-25	2000.00	contribution	C00858688	LICCARDO FOR CONGRESS	Direct Contribution	FEC-2031402	134	23345110	stands	data/money/anthropac_gifts.tsv
+lieu	2026-09-25	3500.00	contribution	C00556506	TED LIEU FOR CONGRESS	Direct Contribution	FEC-2031402	118	23345092	stands	data/money/anthropac_gifts.tsv
+lofgren	2026-09-25	2000.00	contribution	C00289603	LOFGREN FOR CONGRESS	Direct Contribution	FEC-2031402	135	23345111	stands	data/money/anthropac_gifts.tsv
+lujan	2026-09-25	3500.00	contribution	C00443689	PEOPLE FOR BEN	Direct Contribution	FEC-2031402	124	23345098	stands	data/money/anthropac_gifts.tsv
+mast	2026-07-07	2500.00	contribution	C00632257	MAST FOR CONGRESS	Direct Contribution	FEC-2007147	107	22785513	stands	data/money/anthropac_gifts.tsv
+mcclain	2026-08-06	1000.00	contribution	C00726042	LISA MCCLAIN FOR CONGRESS	Direct Contribution	FEC-2013792	94	23134192	stands	data/money/anthropac_gifts.tsv
+mccormick	2026-09-25	2000.00	contribution	C00851980	FRIENDS OF DAVE MCCORMICK	Direct Contribution	FEC-2031402	120	23345094	stands	data/money/anthropac_gifts.tsv
+meeks	2026-06-29	2500.00	contribution	C00430991	FRIENDS FOR GREGORY MEEKS	Direct Contribution	FEC-1999114	95	22735696	stands	data/money/anthropac_gifts.tsv
+menendez	2026-09-30	1500.00	contribution	C00799767	MENENDEZ FOR CONGRESS	Direct Contribution	FEC-2031402	154	23350804	stands	data/money/anthropac_gifts.tsv
+moody	2026-08-25	2000.00	contribution	C00895763	MOODY FOR FLORIDA	Direct Contribution	FEC-2013792	113	23212604	stands	data/money/anthropac_gifts.tsv
+moore-ut	2026-06-29	2500.00	contribution	C00757922	EXPECT MORE LEADERSHIP PAC	Direct Contribution	FEC-1999114	84	22735640	stands	data/money/anthropac_gifts.tsv
+moran	2026-09-30	2500.00	contribution	C00796086	NATHANIEL MORAN FOR CONGRESS	Direct Contribution	FEC-2031402	149	23350797	stands	data/money/anthropac_gifts.tsv
+moreno	2026-09-25	3500.00	contribution	C00837484	BERNIE MORENO FOR SENATE	Direct Contribution	FEC-2031402	107	23345081	stands	data/money/anthropac_gifts.tsv
+mullin	2026-09-30	2000.00	contribution	C00795005	KEVIN MULLIN FOR CONGRESS	Direct Contribution	FEC-2031402	151	23350799	stands	data/money/anthropac_gifts.tsv
+murray	2026-06-29	3500.00	contribution	C00257642	PEOPLE FOR PATTY MURRAY	Direct Contribution	FEC-1999114	91	22735692	stands	data/money/anthropac_gifts.tsv
+nunn	2026-09-30	2500.00	contribution	C00784389	IOWANS FOR ZACH NUNN	Direct Contribution	FEC-2031402	159	23350809	stands	data/money/anthropac_gifts.tsv
+obernolte	2026-06-29	3500.00	contribution	C00720078	JAY OBERNOLTE FOR CONGRESS	Direct Contribution	FEC-1999114	85	22735683	stands	data/money/anthropac_gifts.tsv
+onder	2026-09-30	2500.00	contribution	C00870238	ONDER FOR CONGRESS	Direct Contribution	FEC-2031402	161	23350811	stands	data/money/anthropac_gifts.tsv
+padilla	2026-09-25	3500.00	contribution	C00765164	ALEX PADILLA FOR SENATE	Direct Contribution	FEC-2031402	129	23345103	undone by the line of 2026-10-21 (FEC-2055736, line 104)	data/money/anthropac_gifts.tsv
+padilla	2026-10-21	-3500.00	void	C00765164	ALEX PADILLA FOR SENATE	Void - Alex Padilla For Senate	FEC-2055736	104	23423370	undoes an earlier payment; names no payment: the latest earlier payment of the same amount	record/pac_report_2055736_lines.tsv
+padilla	2026-10-21	3500.00	contribution	C00771238	DEFEND THE DREAM	Direct Contribution	FEC-2055736	105	23423371	stands	record/pac_report_2055736_lines.tsv
+pallone	2026-09-25	2500.00	contribution	C00226928	PALLONE FOR CONGRESS	Direct Contribution	FEC-2031402	114	23345088	stands	data/money/anthropac_gifts.tsv
+panetta	2026-09-30	1500.00	contribution	C00592154	JIMMY PANETTA FOR CONGRESS	Direct Contribution	FEC-2031402	163	23350813	undone by the line of 2026-10-21 (FEC-2055736, line 107)	data/money/anthropac_gifts.tsv
+panetta	2026-10-21	-1500.00	void	C00592154	JIMMY PANETTA FOR CONGRESS	Void - Jimmy Panetta For Congress	FEC-2055736	107	23423374	undoes an earlier payment; names no payment: the latest earlier payment of the same amount	record/pac_report_2055736_lines.tsv
+panetta	2026-10-21	1500.00	contribution	C00680132	TRIED-AND-TRUE PAC	Direct Contribution	FEC-2055736	108	23423375	stands	record/pac_report_2055736_lines.tsv
+pfluger	2026-09-25	2500.00	contribution	C00719294	AUGUST PFLUGER FOR CONGRESS	Direct Contribution	FEC-2031402	111	23345085	stands	data/money/anthropac_gifts.tsv
+reed	2026-09-25	3500.00	contribution	C00238907	THE REED COMMITTEE	Direct Contribution	FEC-2031402	125	23345099	stands	data/money/anthropac_gifts.tsv
+reschenthaler	2026-09-25	3500.00	contribution	C00657833	GUY FOR CONGRESS	Direct Contribution	FEC-2031402	108	23345082	stands	data/money/anthropac_gifts.tsv
+ricketts	2026-09-25	2000.00	contribution	C00832436	PETE RICKETTS FOR SENATE	Direct Contribution	FEC-2031402	103	23345077	stands	data/money/anthropac_gifts.tsv
+risch	2026-08-06	2500.00	contribution	C00440362	JIM RISCH FOR U.S. SENATE COMMITTEE	Direct Contribution	FEC-2013792	104	23134227	undone by the line of 2026-08-27 (FEC-2013792, line 114)	data/money/anthropac_gifts.tsv
+risch	2026-08-27	-2500.00	void	C00440362	JIM RISCH FOR U.S. SENATE COMMITTEE	Void - 8/6/2026 Contribution	FEC-2013792	114	23213613	undoes an earlier payment; names the payment of 2026-08-06	data/money/anthropac_gifts.tsv
+risch	2026-08-27	2500.00	contribution	C00440362	JIM RISCH FOR U.S. SENATE COMMITTEE	Direct Contribution	FEC-2013792	115	23213614	stands	data/money/anthropac_gifts.tsv
+risch	2026-09-30	2500.00	contribution	C00440362	JIM RISCH FOR U.S. SENATE COMMITTEE	Direct Contribution	FEC-2031402	164	23411995	stands	data/money/anthropac_gifts.tsv
+rivet	2026-09-30	1500.00	contribution	C00864207	KRISTEN FOR MICHIGAN	Direct Contribution	FEC-2031402	162	23350812	stands	data/money/anthropac_gifts.tsv
+rogers	2026-07-07	2500.00	contribution	C00367862	MIKE ROGERS FOR CONGRESS	Direct Contribution	FEC-2007147	103	22761035	stands	data/money/anthropac_gifts.tsv
+rogers	2026-07-07	4000.00	contribution	C00439521	AMERICAN SECURITY PAC	Direct Contribution	FEC-2007147	104	22761041	undone by the line of 2026-08-14 (FEC-2019533, line -)	data/money/anthropac_gifts.tsv
+rogers	2026-08-14	-4000.00	refund reported by the recipient (bulk file, no cents; shown negative)	C00439521	AMERICAN SECURITY PAC		FEC-2019533	-	SB28C.8618	undoes an earlier payment; names no payment: the latest earlier payment of the same amount	data/money/anthropac_gifts.tsv
+rounds	2026-07-07	1500.00	contribution	C00532465	ROUNDS FOR SENATE	Direct Contribution	FEC-2007147	102	22761034	stands	data/money/anthropac_gifts.tsv
+ruiz	2026-09-25	1250.00	contribution	C00502575	DR. RAUL RUIZ FOR CONGRESS	Direct Contribution	FEC-2031402	145	23345124	stands	data/money/anthropac_gifts.tsv
+schatz	2026-08-06	3500.00	contribution	C00540732	SCHATZ FOR SENATE	Direct Contribution	FEC-2013792	100	23134223	stands	data/money/anthropac_gifts.tsv
+schiff	2026-08-06	3500.00	contribution	C00343871	SCHIFF FOR SENATE	Direct Contribution	FEC-2013792	101	23134224	stands	data/money/anthropac_gifts.tsv
+schmitt	2026-09-25	1000.00	contribution	C00826362	WINNING FOR AMERICA PAC	Direct Contribution	FEC-2031402	109	23345083	stands	data/money/anthropac_gifts.tsv
+schumer	2026-09-25	3500.00	contribution	C00346312	FRIENDS OF SCHUMER	Direct Contribution	FEC-2031402	126	23345100	stands	data/money/anthropac_gifts.tsv
+scott-fl	2026-09-25	2500.00	contribution	C00676965	RICK SCOTT FOR FLORIDA	Direct Contribution	FEC-2031402	121	23345095	stands	data/money/anthropac_gifts.tsv
+sheehy	2026-09-25	3500.00	contribution	C00844159	TIM SHEEHY FOR MONTANA	Direct Contribution	FEC-2031402	106	23345080	stands	data/money/anthropac_gifts.tsv
+smith	2026-09-25	2000.00	contribution	C00304709	ADAM SMITH FOR CONGRESS COMMITTEE	Direct Contribution	FEC-2031402	141	23345119	stands	data/money/anthropac_gifts.tsv
+trahan	2026-08-06	3500.00	contribution	C00787317	SPIKE PAC	Direct Contribution	FEC-2013792	105	23134228	stands	data/money/anthropac_gifts.tsv
+tran	2026-09-25	1500.00	contribution	C00851790	DEREK TRAN FOR CONGRESS	Direct Contribution	FEC-2031402	133	23345107	stands	data/money/anthropac_gifts.tsv
+vasquez	2026-09-25	1250.00	contribution	C00789404	GABE VASQUEZ FOR CONGRESS	Direct Contribution	FEC-2031402	146	23345125	undone by the line of 2026-10-21 (FEC-2055736, line 102)	data/money/anthropac_gifts.tsv
+vasquez	2026-10-21	-1250.00	void	C00789404	GABE VASQUEZ FOR CONGRESS	Void - Gabe Vasquez For Congress	FEC-2055736	102	23423368	undoes an earlier payment; names no payment: the latest earlier payment of the same amount	record/pac_report_2055736_lines.tsv
+warner	2026-07-07	2500.00	contribution	C00438713	FRIENDS OF MARK WARNER	Direct Contribution	FEC-2007147	106	22761047	stands	data/money/anthropac_gifts.tsv
+warnock	2026-09-25	2500.00	contribution	C00736876	WARNOCK FOR GEORGIA	Direct Contribution	FEC-2031402	130	23345104	stands	data/money/anthropac_gifts.tsv
+wittman	2026-08-06	1000.00	contribution	C00441014	ROB WITTMAN FOR CONGRESS	Direct Contribution	FEC-2013792	95	23134193	stands	data/money/anthropac_gifts.tsv
+wittman	2026-09-25	2500.00	contribution	C00441014	ROB WITTMAN FOR CONGRESS	Direct Contribution	FEC-2031402	113	23345087	stands	data/money/anthropac_gifts.tsv
+yakym	2026-06-29	1000.00	contribution	C00822767	RUDY FOR INDIANA	Direct Contribution	FEC-1999114	88	22735686	undone by the line of 2026-07-13 (FEC-2025376, line -)	data/money/anthropac_gifts.tsv
+yakym	2026-07-13	-1000.00	refund reported by the recipient (bulk file, no cents; shown negative)	C00822767	RUDY FOR INDIANA		FEC-2025376	-	SB20C.I28278	undoes an earlier payment; names no payment: the latest earlier payment of the same amount	data/money/anthropac_gifts.tsv

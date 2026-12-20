@@ -1,0 +1,3 @@
+action	member_key	seq	person_key	person_key_before	date	committee_id	committee	usd_frozen	usd_corrected	why	gift_file	gift_line	gift_tran	refund_file	refund_line	refund_tran	frozen_line_no	frozen_line
+added	moreno	1	ZIEGLER,DANIEL	ZIEGLER,DANIEL	2026-11-10	C00867010	TEAM MORENO		12000.00	first filed in a report received Nov. 29 to Dec. 9, 2026; committee name from the reference table	2056716	201	SA11A.494896					
+added	moreno	2	LOFGREN,PETER	LOFGREN,PETER	2026-11-19	C00867010	TEAM MORENO		4000.00	first filed in a report received Nov. 29 to Dec. 9, 2026; committee name from the reference table	2056716	103	SA11A.495762					
