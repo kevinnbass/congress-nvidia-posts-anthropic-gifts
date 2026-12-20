@@ -1,0 +1,101 @@
+n	last	party	state	banking	cosponsor_of_s1705	sponsor_of_s1705	sponsorship_date	bioguide_id_in_the_status_file
+1	Alsobrooks	D	MD	yes	yes	no	2026-05-21	A000382
+2	Baldwin	D	WI	no	no	no		
+3	Banks	R	IN	yes	yes	no	2025-09-11	B001299
+4	Barrasso	R	WY	no	no	no		
+5	Bennet	D	CO	no	no	no		
+6	Blackburn	R	TN	no	no	no		
+7	Blumenthal	D	CT	no	no	no		
+8	Blunt Rochester	D	DE	yes	yes	no	2026-11-16	B001303
+9	Booker	D	NJ	no	no	no		
+10	Boozman	R	AR	no	no	no		
+11	Britt	R	AL	yes	no	no		
+12	Budd	R	NC	no	no	no		
+13	Cantwell	D	WA	no	no	no		
+14	Capito	R	WV	no	no	no		
+15	Cassidy	R	LA	no	no	no		
+16	Collins	R	ME	no	no	no		
+17	Coons	D	DE	no	yes	no	2025-11-04	C001088
+18	Cornyn	R	TX	no	no	no		
+19	Cortez Masto	D	NV	yes	yes	no	2026-04-13	C001113
+20	Cotton	R	AR	no	no	yes		C001095
+21	Cramer	R	ND	yes	yes	no	2026-02-26	C001096
+22	Crapo	R	ID	yes	no	no		
+23	Cruz	R	TX	no	no	no		
+24	Curtis	R	UT	no	no	no		
+25	Daines	R	MT	no	no	no		
+26	Duckworth	D	IL	no	no	no		
+27	Durbin	D	IL	no	no	no		
+28	Ernst	R	IA	no	no	no		
+29	Fetterman	D	PA	no	no	no		
+30	Fischer	R	NE	no	no	no		
+31	Gallego	D	AZ	yes	no	no		
+32	Gillibrand	D	NY	no	no	no		
+33	Graham	R	SC	no	no	no		
+34	Grassley	R	IA	no	no	no		
+35	Hagerty	R	TN	yes	no	no		
+36	Hassan	D	NH	no	yes	no	2025-05-20	H001076
+37	Hawley	R	MO	no	yes	no	2025-12-17	H001089
+38	Heinrich	D	NM	no	no	no		
+39	Hern	R	OK	no	no	no		
+40	Hickenlooper	D	CO	no	no	no		
+41	Hirono	D	HI	no	no	no		
+42	Hoeven	R	ND	no	no	no		
+43	Husted	R	OH	no	no	no		
+44	Hyde-Smith	R	MS	no	no	no		
+45	Johnson	R	WI	no	no	no		
+46	Justice	R	WV	no	no	no		
+47	Kaine	D	VA	no	no	no		
+48	Kelly	D	AZ	no	yes	no	2026-06-02	K000377
+49	Kennedy	R	LA	yes	yes	no	2026-04-27	K000393
+50	Kim	D	NJ	yes	no	no		
+51	King	I	ME	no	no	no		
+52	Klobuchar	D	MN	no	no	no		
+53	Lankford	R	OK	no	no	no		
+54	Lee	R	UT	no	no	no		
+55	Luján	D	NM	no	no	no		
+56	Lummis	R	WY	yes	yes	no	2025-06-04	L000571
+57	Markey	D	MA	no	no	no		
+58	Marshall	R	KS	no	no	no		
+59	McConnell	R	KY	no	no	no		
+60	McCormick	R	PA	yes	yes	no	2025-11-04	M001243
+61	Merkley	D	OR	no	no	no		
+62	Moody	R	FL	no	yes	no	2026-06-17	M001244
+63	Moran	R	KS	no	no	no		
+64	Moreno	R	OH	yes	no	no		
+65	Murkowski	R	AK	no	no	no		
+66	Murphy	D	CT	no	no	no		
+67	Murray	D	WA	no	no	no		
+68	Ossoff	D	GA	no	no	no		
+69	Padilla	D	CA	no	no	no		
+70	Paul	R	KY	no	no	no		
+71	Peters	D	MI	no	no	no		
+72	Reed	D	RI	yes	no	no		
+73	Ricketts	R	NE	yes	yes	no	2025-10-30	R000618
+74	Risch	R	ID	no	no	no		
+75	Rosen	D	NV	no	no	no		
+76	Rounds	R	SD	yes	no	no		
+77	Sanders	I	VT	no	no	no		
+78	Schatz	D	HI	no	yes	no	2025-06-16	S001194
+79	Schiff	D	CA	no	no	no		
+80	Schmitt	R	MO	no	yes	no	2026-06-18	S001227
+81	Schumer	D	NY	no	yes	no	2026-06-15	S000148
+82	Scott	R	FL	no	yes	no	2026-06-23	S001217
+83	Scott	R	SC	yes	no	no		
+84	Shaheen	D	NH	no	no	no		
+85	Sheehy	R	MT	no	no	no		
+86	Slotkin	D	MI	no	yes	no	2026-06-02	S001208
+87	Smith	D	MN	yes	no	no		
+88	Sullivan	R	AK	no	no	no		
+89	Thune	R	SD	no	no	no		
+90	Tillis	R	NC	yes	yes	no	2026-05-11	T000476
+91	Tuberville	R	AL	no	yes	no	2026-05-14	T000278
+92	Van Hollen	D	MD	yes	no	no		
+93	Warner	D	VA	yes	no	no		
+94	Warnock	D	GA	yes	no	no		
+95	Warren	D	MA	yes	yes	no	2026-02-12	W000817
+96	Welch	D	VT	no	no	no		
+97	Whitehouse	D	RI	no	no	no		
+98	Wicker	R	MS	no	no	no		
+99	Wyden	D	OR	no	no	no		
+100	Young	R	IN	no	no	no		

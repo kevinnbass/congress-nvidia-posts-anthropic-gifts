@@ -261,6 +261,7 @@ Each folder under `figures/` holds one figure as built, the table of every strin
 | Lutnick to the senators: "you have given me $235 million to run the enforcement and licensing of this department." 20 of the 24 senators on the committee voted for that law. | [figures/LH17-lutnick-hearing-who-gave-him-235-million/](figures/LH17-lutnick-hearing-who-gave-him-235-million/) |
 | Seven things Lutnick told the senators. Each one beside what the record prints. | [figures/LH14-lutnick-hearing-what-the-secretary-told-them/](figures/LH14-lutnick-hearing-what-the-secretary-told-them/) |
 | Sanders and Van Hollen called for a pause on advanced AI. Neither written post names S. 5493. | [figures/LH19-the-pause-bill/](figures/LH19-the-pause-bill/) |
+| On May 8, 2025, the Senate sent S. 1705 to Cramer’s own committee | [figures/LH15-lutnick-hearing-the-bill-in-their-own-committee/](figures/LH15-lutnick-hearing-the-bill-in-their-own-committee/) |
 
 ## Notes on posts
 

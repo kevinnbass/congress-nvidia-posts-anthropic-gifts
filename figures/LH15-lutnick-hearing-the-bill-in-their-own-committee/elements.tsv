@@ -1,0 +1,62 @@
+element_id	part	text	rests_on
+kicker	kicker	Senate Banking · Export controls hearing · Dec. 17, 2026	H.date
+title.ink	title	On May 8, 2025, the Senate sent S. 1705	BILL.title; BILL.actions; BILL.committees; BILL.p1
+title.accent	title	to Cramer’s own committee	BILL.actions; BILL.committees; BILL.p1; CO.members; CO.cramer
+row1.who	row	Sen. Kevin Cramer	quotes.tsv Q1; T.Q1; CO.cramer
+row1.text	row	"Would you support the Chip Security Act?"	quotes.tsv Q1; T.Q1; S.C1c
+row2.who	row	Sec. Howard Lutnick	quotes.tsv Q2; T.Q2; H.date
+row2.text	row	"I don't know the laws well enough, but I think" ... "support that."	quotes.tsv Q2; T.Q2; S.L1; S.L1b
+row3.who	row	Sen. Kevin Cramer	quotes.tsv Q3; T.Q3; CO.cramer
+row3.text	row	"provides incentive to" ... "use location verification mechanisms." ... "Would that be helpful?"	quotes.tsv Q3; T.Q3; S.C2d; S.C2e; S.C2f
+row4.who	row	Sec. Howard Lutnick	quotes.tsv Q4; T.Q4; H.date
+row4.when	row	Later in the exchange	T.Q1; T.Q2; T.Q3; T.Q4
+row4.text	row	"I think we have a rule coming out within the next couple of weeks that will require a chip maker to put location verification software on their chips. I think that's a great idea." ... "I support that."	quotes.tsv Q4; T.Q4; S.L2b; S.L2c
+row4.highlight1	highlight	I support that.	quotes.tsv Q4; T.Q4; S.L2b; S.L2c
+count.head	count	S. 1705 · Chip Security Act · Sen. Cotton and 22 cosponsors	BILL.title; BILL.sponsor; BILL.cosponsors; BILL.update
+count.mark1	mark	(Tim Scott, open, with a tick for the Chairman)	record/roster_24.tsv row 1
+count.mark2	mark	(Mike Crapo, open)	record/roster_24.tsv row 2
+count.mark3	mark	(Mike Rounds, open)	record/roster_24.tsv row 3
+count.mark4	mark	(Thom Tillis, filled, a cosponsor)	record/roster_24.tsv row 4
+count.mark5	mark	(John Kennedy, filled, a cosponsor)	record/roster_24.tsv row 5
+count.mark6	mark	(Bill Hagerty, open)	record/roster_24.tsv row 6
+count.mark7	mark	(Cynthia Lummis, filled, a cosponsor)	record/roster_24.tsv row 7
+count.mark8	mark	(Katie Britt, open)	record/roster_24.tsv row 8
+count.mark9	mark	(Pete Ricketts, filled, a cosponsor)	record/roster_24.tsv row 9
+count.mark10	mark	(Jim Banks, filled, a cosponsor)	record/roster_24.tsv row 10
+count.mark11	mark	(Kevin Cramer, filled, a cosponsor)	record/roster_24.tsv row 11
+count.mark12	mark	(Bernie Moreno, open)	record/roster_24.tsv row 12
+count.mark13	mark	(Dave McCormick, filled, a cosponsor)	record/roster_24.tsv row 13
+count.mark14	mark	(Elizabeth Warren, filled, a cosponsor, with a tick for the Ranking Member)	record/roster_24.tsv row 14
+count.mark15	mark	(Jack Reed, open)	record/roster_24.tsv row 15
+count.mark16	mark	(Mark R. Warner, open)	record/roster_24.tsv row 16
+count.mark17	mark	(Chris Van Hollen, open)	record/roster_24.tsv row 17
+count.mark18	mark	(Catherine Cortez Masto, filled, a cosponsor)	record/roster_24.tsv row 18
+count.mark19	mark	(Tina Smith, open)	record/roster_24.tsv row 19
+count.mark20	mark	(Raphael Warnock, open)	record/roster_24.tsv row 20
+count.mark21	mark	(Andy Kim, open)	record/roster_24.tsv row 21
+count.mark22	mark	(Ruben Gallego, open)	record/roster_24.tsv row 22
+count.mark23	mark	(Lisa Blunt Rochester, filled, a cosponsor)	record/roster_24.tsv row 23
+count.mark24	mark	(Angela Alsobrooks, filled, a cosponsor)	record/roster_24.tsv row 24
+count.legend1	count	Cosponsors (11) · Tillis, Kennedy, Lummis, Ricketts, Banks, Cramer, McCormick, Warren, Cortez Masto, Blunt Rochester, Alsobrooks	CO.count
+count.legend2	count	Other members (13)	CO.others
+count.legend3	count	Chair (Scott) and ranking member (Warren)	CO.chair; CO.ranking
+big.rule	big	(the accent rule beside the number)	CO.count
+big.num	big	11 of 24	CO.count; CO.members
+big.label	big	Senate Banking Committee members appear on the Nov. 17, 2026 cosponsor list.	CO.count; CO.members; BILL.cosponsors; BILL.update
+flow.1.date	flow	May 8, 2025	BILL.actions; BILL.committees; BILL.p1
+flow.1.what	flow	S. 1705 referred to Senate Banking.	BILL.title; BILL.actions; BILL.committees; BILL.p1
+flow.1.point	flow	(a point, accent)	BILL.actions; BILL.committees; BILL.p1
+flow.2.date	flow	Mar. 26, 2026	HR.ordered
+flow.2.what	flow	The House Foreign Affairs Committee voted 42–0 to report a substitute for H.R. 3447.	BILL.related; HR.actions; HR.ordered
+flow.2.point	flow	(a point)	HR.ordered
+flow.3.date	flow	Dec. 16, 2026	ND.vote
+flow.3.what	flow	The House motion to suspend the rules and pass defense bill H.R. 11244 failed 205–216 (two-thirds required). Its “Chip Security Act” subtitle differed from S. 1705.	ND.bill; ND.version; ND.vote; ND.short_title; ND.sec10301; BILL.title; BILL.sec3_3; BILL.sec4a1; ND.sec10303_3; ND.sec10303_2; ND.sec10303_2C; ND.sec10304_2; ND.sec10306_a1; ND.time_limits
+flow.3.point	flow	(a point)	ND.vote
+flow.4.date	flow	Dec. 17, 2026	H.date
+flow.4.what	flow	Lutnick testified on export controls.	H.date; T.Q2; T.Q4
+flow.4.point	flow	(a point)	H.date
+note	note	The Nov. 17, 2026 Senate file lists no action on S. 1705 after referral. A Federal Register search on Dec. 19, 2026, found no Bureau of Industry and Security document with the phrase “location verification”.	BILL.actions; BILL.after; BILL.update; FR.bis_window; FR.bis_all; FR.ctl_rules; FR.ctl_phrase
+crop1.picture	crop	crop1.png	C.crop1; sources.tsv S8
+crop1.highlight1	highlight	introduced the following bill; which was read twice and referred to the Committee on Banking, Housing, and Urban Affairs	C.crop1; BILL.p1
+crop1.caption	crop	S. 1705, as introduced, page 1	BILL.title; BILL.p1; C.crop1
+foot.small1	foot	Banking hearing and roster · GovInfo · Federal Register	sources.tsv

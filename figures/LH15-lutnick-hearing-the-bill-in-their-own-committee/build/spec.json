@@ -1,0 +1,80 @@
+{
+ "kicker": "Senate Banking · Export controls hearing · {hearing_day}",
+ "headline": [
+  [
+   "On {intro_day}, the Senate sent S. {bno}",
+   "ink"
+  ],
+  [
+   "to Cramer’s own committee",
+   "accent"
+  ]
+ ],
+ "rows": [
+  {
+   "who": "Sen. Kevin Cramer",
+   "quote_id": "Q1"
+  },
+  {
+   "who": "Sec. Howard Lutnick",
+   "quote_id": "Q2",
+   "heavy": true
+  },
+  {
+   "who": "Sen. Kevin Cramer",
+   "quote_id": "Q3"
+  },
+  {
+   "who": "Sec. Howard Lutnick",
+   "quote_id": "Q4",
+   "heavy": true,
+   "when": "Later in the exchange"
+  }
+ ],
+ "count": {
+  "head": "S. {bno} · {btitle} · Sen. Cotton and {total_co} cosponsors",
+  "legend": [
+   "Cosponsors ({co}) · {co_names}",
+   "Other members ({others})",
+   "Chair ({chair}) and ranking member ({rank})"
+  ]
+ },
+ "number": "{co} of {members}",
+ "number_label": "Senate Banking Committee members appear on the {upd_day} cosponsor list.",
+ "flow": {
+  "points": [
+   {
+    "date": "{intro_day}",
+    "what": "S. {bno} referred to Senate Banking.",
+    "accent": true
+   },
+   {
+    "date": "{hr_day}",
+    "what": "The House Foreign Affairs Committee voted {hr_yeas}–{hr_nays} to report a substitute for H.R. {hrno}."
+   },
+   {
+    "date": "{nd_day}",
+    "what": "The House motion to suspend the rules and pass defense bill H.R. {nd_no} failed {nd_yeas}–{nd_nays} (two-thirds required). Its “{nd_sub}” subtitle differed from S. {bno}."
+   },
+   {
+    "date": "{hearing_day}",
+    "what": "Lutnick testified on export controls."
+   }
+  ]
+ },
+ "note": "The {upd_day} Senate file lists no action on S. {bno} after referral. A Federal Register search on {fr_day}, found no Bureau of Industry and Security document with the phrase “location verification”.",
+ "crops": [
+  {
+   "image": "crop1.png",
+   "caption": "S. {bno}, as introduced, page 1"
+  }
+ ],
+ "foot_small": [
+  "Banking hearing and roster · GovInfo · Federal Register"
+ ],
+ "head_px": 55,
+ "num_px": 92,
+ "row_px": 29,
+ "label_px": 30,
+ "fonts_dir": "build/fonts"
+}

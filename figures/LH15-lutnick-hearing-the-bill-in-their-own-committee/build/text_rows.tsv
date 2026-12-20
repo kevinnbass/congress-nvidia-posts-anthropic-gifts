@@ -1,0 +1,38 @@
+texts	sentence	rests_on
+claim; medium; long	All three texts quote Cramer asking about the bill by name at the Dec. 17 export controls hearing.	W.c01b; H.date; T.Q1; S.C1c; BILL.title
+claim	Senator Kevin Cramer questioned Howard Lutnick. Cramer served on the Senate Banking Committee, to which the Senate referred the bill.	W.c01a; W.c02; H.date; T.Q1; T.Q2; BILL.actions; BILL.p1; CO.cramer; CO.count
+claim	The Nov. 17 cosponsor list overlaps the committee roster in 11 places.	W.c03; CO.members; CO.count; BILL.update; sources.tsv S4
+claim; medium	The writer asks readers when the committee will take a vote. It makes no prediction about a committee vote.	W.c04; CO.count; BILL.actions; BILL.after; BILL.update
+medium	The 11 cosponsored a bill requiring security mechanisms on covered products to implement location verification.	W.m01; CO.members; CO.count; BILL.sec4a1; BILL.sec3_3
+medium	Cotton sponsored S. 1705. The other 22 names are cosponsors.	W.m02; BILL.title; BILL.sponsor; BILL.actions; BILL.p1; BILL.cosponsors
+medium; long	Introduction and referral were on the same day.	W.m03; BILL.actions; BILL.p1
+medium; long	The cosponsorship dates are in the Senate bill file.	W.m04; CO.ranking; CO.cramer; CO.signed
+medium; long	The last action listed in the Nov. 17, 2026 Senate file is the referral.	W.m05; BILL.actions; BILL.after; BILL.update; BILL.committees
+medium; long	The medium and long versions give the hearing date and identify Howard Lutnick as Commerce Secretary.	W.m06a; H.date; T.Q1; T.Q2; CO.cramer
+medium	The first answer began with a qualification about knowing the law.	W.m07; T.Q2; S.L1; S.L1b; S.readings
+medium	The praise came in the later answer after the follow-up question about location checks.	W.m08a; W.m08b; T.Q3; S.C2d; S.C2e; S.C2f; T.Q4; S.L2b
+long	The fraction is 11 of 22. It excludes Cotton, the sponsor.	W.l01a; W.l01b; W.l01c; BILL.title; BILL.actions; BILL.cosponsors; CO.count; CO.reverse
+long	The proposal covers specified categories of chips and products. The purpose here concerns section 4(a)(1).	W.l02; BILL.title; BILL.actions; BILL.sponsor; BILL.sec4a1; BILL.advanced; BILL.sec3_3
+long	The proposed deadline runs from enactment. The provision specifies three types of transactions involving covered products.	W.l04; BILL.sec4a1; BILL.sec3_3; BILL.p1
+long	Covered products must have a location mechanism before a specified foreign transfer. Feasibility and appropriateness are tied to the date of enactment.	W.l05; BILL.sec4a1; BILL.sec3_3
+long	The recorded action is an order to report a substitute in committee. The Senate file identifies the related bill.	W.l07; BILL.related; HR.actions; HR.ordered; sources.tsv S6
+long	The Nov. 17, 2026 file lists 22 cosponsors and identifies Cotton separately.	W.l08; BILL.sponsor; BILL.cosponsors; BILL.update
+long	The Nov. 17 list is compared with the committee page saved Dec. 19 and the Senate list saved Dec. 7. The 76 outside Banking include Cotton.	W.l09; CO.members; CO.count; CO.comparison; CO.senate_date; CO.senate; BILL.update; sources.tsv S4
+long	Warren is listed as the ranking member, a Democrat and a cosponsor.	W.l10; CO.ranking; CO.party; sources.tsv S4
+long	The Banking roster lists Republican Tim Scott as chairman. The Nov. 17 file does not list Tim Scott as a cosponsor.	W.l11; CO.chair; BILL.update; BILL.cosponsors; sources.tsv S4
+long	The introduced defense bill includes a subtitle of the same name with different provisions.	W.l13; ND.bill; ND.version; ND.short_title; ND.sec10301; ND.time_limits
+long	Section 10306(a)(1) has a one-year deadline subject to the recommendations and feasible techniques. The two bills define coverage separately.	W.l14; ND.version; ND.sec10306_a1; ND.sec10303_3; ND.time_limits
+long	The defense subtitle lists ping-based location verification among several possible mechanisms.	W.l15; ND.sec10303_2; ND.sec10303_2C; ND.sec10306_a1
+long	The three bill-status files give separate histories for S. 1705, H.R. 3447 and H.R. 11244. House roll call 366 concerned the motion on H.R. 11244.	W.l16; ND.vote; ND.bill; ND.after; HR.after; BILL.after; BILL.update; sources.tsv S5; sources.tsv S6; sources.tsv S13; ND.days_before; H.date
+long	The motion required a two-thirds majority.	W.l17; ND.vote
+long	The recorded motion failed on December 16.	W.l18; ND.vote; ND.after
+long	The writer returns to the next day’s hearing.	W.l19; H.date; T.Q1; ND.days_before
+long	Two excerpts of the first reply leave the uncertain words out.	W.l21a; W.l21b; W.l21c; W.l21d; T.Q2; S.L1; S.L1b; S.readings
+long	The follow-up asked whether the method would be helpful. Cramer described an incentive. The requirement in section 4(a)(1) is more specific.	W.l22a; W.l22b; T.Q3; S.C2d; S.C2e; S.C2f; BILL.sec4a1
+long	Lutnick described an expectation about a rule. The words do not announce a date of publication.	W.l21a; W.l23b; W.l23c; T.Q4; S.L2b
+long	The line is from the later answer about location verification and follows the sentence praising the idea.	W.l24a; W.l24b; T.Q3; T.Q4; S.C2f; S.L2b; S.L2c
+long	Lutnick offered to consider legislation and give advice.	W.l25; T.Q4; S.L2d
+long	The writer asks readers to consider the bill before the committee.	W.l26; BILL.actions; CO.count; H.date
+long	The writer asks readers about the wait for a vote on the proposal. The last recorded action cited is bounded by the Nov. 17 update.	W.l27; BILL.actions; BILL.update; BILL.after; CO.count; CO.members; BILL.cosponsors; CO.reverse
+long	The invitation points to the two provisions, committee tally, House vote and names in the entry.	W.l28; BILL.sec4a1; HR.ordered; ND.sec10306_a1; ND.vote; CO.count; BILL.cosponsors
+opener	The alternative opening refers to the referral and the proposed location checks.	W.o01; BILL.p1; BILL.sec4a1; BILL.advanced; CO.cramer; CO.count
