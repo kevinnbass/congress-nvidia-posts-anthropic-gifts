@@ -116,13 +116,27 @@ W.filings_long	"Nvidia's filings say Lutnick's license requirement cost Nvidia $
 W.chair_long	"The chairman closed by promising a bill"	the texts posted with the card (long): their own words	
 W.wrote_long	"Lutnick's department wrote that rule, and it has been suspended since November 2025 under the trade deal with China."	the texts posted with the card (long): their own words	
 W.step	"Step back and look at what this is."	the texts posted with the card (long): their own words	
-W.l1	"A hearing on enforcement where the penalties went up eighteen-fold."	the texts posted with the card (long): their own words	
+W.l1	"A hearing on enforcement after a year of $324 million in penalties."	the texts posted with the card (long): their own words	
 W.l2	"A hearing on a rule whose first deadline came two days after Commerce called it off."	the texts posted with the card (long): their own words	
 W.l3	"A hearing on a sellout where the license requirement cost Nvidia billions."	the texts posted with the card (long): their own words	
 W.l4	"A hearing that ended on a bill to enforce a rule Lutnick's department wrote, suspended under the trade deal."	the texts posted with the card (long): their own words	
-W.q_long	"Did the Senate Banking Committee read the record before it made these charges?"	the texts posted with the card (long): their own words	
+W.q_long	"After the record, which of the seven charges would you still make?"	the texts posted with the card (long): their own words	
 W.repo_chat	"Check the repo for all seven charges and the record beside each, or paste the link into a chatbot and ask it what your senator charged."	the texts posted with the card (long): their own words	
 W.repo_address	"https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts"	the texts posted with the card (long): their own words	
+W.low_year	"2024 was a low year: fiscal 2023 had $303 million in civil penalties."	the texts posted with the card (long): their own words	
+W.post_open	"So I set seven of the charges in the Senate Banking Committee hearing beside the record."	the texts posted with the card (long): their own words	
+W.post_departments	"And so did two other departments. That is on the record."	the texts posted with the card (long): their own words	
+W.post_sellout	"sellout"	the texts posted with the card (long): their own words	
+W.post_question	"Does Congress have any idea what it is talking about?"	the texts posted with the card (long): their own words	
+T.civil2023	$303,401,583 in civil penalties in FY 2023	../LH2-lutnick-hearing-the-enforcement-record/record.tsv, row P.civil2023 (copied letter for letter)	LH2-lutnick-hearing-the-enforcement-record
+T.calendar2025	In calendar year 2025, BIS imposed penalties of approximately $324 million (civil and criminal).	../LH2-lutnick-hearing-the-enforcement-record/record.tsv, row P.penalties (copied letter for letter)	LH2-lutnick-hearing-the-enforcement-record
+T.issuer	Commerce, which issues the license, is not counted	../LH8-lutnick-hearing-the-pentagon-approved/LIMITS.md, item 8 of "What cuts against the card" (copied letter for letter)	LH8-lutnick-hearing-the-pentagon-approved
+T.reviewers	the card's three are Defense, Energy and State.	../LH8-lutnick-hearing-the-pentagon-approved/LIMITS.md, item 6 of "What cuts against the card" (copied letter for letter)	LH8-lutnick-hearing-the-pentagon-approved
+T.state	The State Department disagreed, by the same testimony	../LH8-lutnick-hearing-the-pentagon-approved/LIMITS.md, item 3 of "What cuts against the card" (copied letter for letter)	LH8-lutnick-hearing-the-pentagon-approved
+T.approvers	Defense; Energy	../LH8-lutnick-hearing-the-pentagon-approved/record.tsv, row N.approving (copied letter for letter)	LH8-lutnick-hearing-the-pentagon-approved
+T.lutnick_approvals	Energy and War also approved the licenses.	../LH8-lutnick-hearing-the-pentagon-approved/record.tsv, row S.L7 (copied letter for letter)	LH8-lutnick-hearing-the-pentagon-approved
+T.defense	War = Defense	../LH8-lutnick-hearing-the-pentagon-approved/record.tsv, row M.war (copied letter for letter)	LH8-lutnick-hearing-the-pentagon-approved
+T.recommendation	No document held here shows the Department of War's recommendation on any H200 license.	../LH8-lutnick-hearing-the-pentagon-approved/LIMITS.md, item 2 of "What cuts against the card" (copied letter for letter)	LH8-lutnick-hearing-the-pentagon-approved
 L.1.1	2024 was a low year.	../LH2-lutnick-hearing-the-enforcement-record/LIMITS.md, item 1 of "What cuts against the card" (copied letter for letter; printed in this entry's LIMITS.md, item 2, under row 1)	LH2-lutnick-hearing-the-enforcement-record
 L.1.1.2	The Bureau's report for fiscal 2023 gives "$303,401,583 in civil penalties in FY 2023" (`record.tsv`, row P.civil2023): civil penalties alone, for a fiscal year, close to the whole sum of calendar 2025.	../LH2-lutnick-hearing-the-enforcement-record/LIMITS.md, item 1 of "What cuts against the card" (copied letter for letter; printed in this entry's LIMITS.md, item 2, under row 1)	LH2-lutnick-hearing-the-enforcement-record
 L.1.6	The card does not address the first half of the sentence, and the Bureau's totals are not figures about chip smuggling.	../LH2-lutnick-hearing-the-enforcement-record/LIMITS.md, item 6 of "What cuts against the card" (copied letter for letter; printed in this entry's LIMITS.md, item 2, under row 1)	LH2-lutnick-hearing-the-enforcement-record

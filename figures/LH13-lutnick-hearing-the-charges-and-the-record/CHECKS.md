@@ -46,7 +46,7 @@ ok     "refuted" put in the title: expected a fault in words; faults in: words, 
 ok     "answer" on the card: expected a fault in words; faults in: words, figure, manifest [check: FAIL (17 tests, 3 faults)]
 ok     the count's 3 changed: expected a fault in count; faults in: count, manifest [check: FAIL (17 tests, 2 faults)]
 ok     the count of senators changed: expected a fault in count; faults in: count, manifest [check: FAIL (17 tests, 2 faults)]
-ok     a copied limits sentence changed: expected a fault in limits; faults in: limits, manifest [check: FAIL (17 tests, 2 faults)]
+ok     a copied limits sentence changed: expected a fault in limits; faults in: limits, text, manifest [check: FAIL (17 tests, 3 faults)]
 ok     a copied limits sentence cut: expected a fault in limits; faults in: limits, manifest [check: FAIL (17 tests, 2 faults)]
 ok     LIMITS items swapped: expected a fault in limits; faults in: limits, manifest [check: FAIL (17 tests, 2 faults)]
 ok     a commit changed in sources.tsv: expected a fault in commits; faults in: commits, manifest [check: FAIL (17 tests, 2 faults)]

@@ -62,10 +62,24 @@ W.filings_long		the texts	long	"Nvidia's filings say Lutnick's license requireme
 W.chair_long		the texts	long	"The chairman closed by promising a bill"
 W.wrote_long		the texts	long	"Lutnick's department wrote that rule, and it has been suspended since November 2025 under the trade deal with China."
 W.step		the texts	long	"Step back and look at what this is."
-W.l1		the texts	long	"A hearing on enforcement where the penalties went up eighteen-fold."
+W.l1		the texts	long	"A hearing on enforcement after a year of $324 million in penalties."
 W.l2		the texts	long	"A hearing on a rule whose first deadline came two days after Commerce called it off."
 W.l3		the texts	long	"A hearing on a sellout where the license requirement cost Nvidia billions."
 W.l4		the texts	long	"A hearing that ended on a bill to enforce a rule Lutnick's department wrote, suspended under the trade deal."
-W.q_long		the texts	long	"Did the Senate Banking Committee read the record before it made these charges?"
+W.q_long		the texts	long	"After the record, which of the seven charges would you still make?"
 W.repo_chat		the texts	long	"Check the repo for all seven charges and the record beside each, or paste the link into a chatbot and ask it what your senator charged."
 W.repo_address		the texts	long	"https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts"
+W.low_year		the texts	long	"2024 was a low year: fiscal 2023 had $303 million in civil penalties."
+W.post_open		the texts	long	"So I set seven of the charges in the Senate Banking Committee hearing beside the record."
+W.post_departments		the texts	long	"And so did two other departments. That is on the record."
+W.post_sellout		the texts	long	"sellout"
+W.post_question		the texts	long	"Does Congress have any idea what it is talking about?"
+T.civil2023	LH2-lutnick-hearing-the-enforcement-record	record.tsv	P.civil2023	$303,401,583 in civil penalties in FY 2023
+T.calendar2025	LH2-lutnick-hearing-the-enforcement-record	record.tsv	P.penalties	In calendar year 2025, BIS imposed penalties of approximately $324 million (civil and criminal).
+T.issuer	LH8-lutnick-hearing-the-pentagon-approved	LIMITS.md	8	Commerce, which issues the license, is not counted
+T.reviewers	LH8-lutnick-hearing-the-pentagon-approved	LIMITS.md	6	the card's three are Defense, Energy and State.
+T.state	LH8-lutnick-hearing-the-pentagon-approved	LIMITS.md	3	The State Department disagreed, by the same testimony
+T.approvers	LH8-lutnick-hearing-the-pentagon-approved	record.tsv	N.approving	Defense; Energy
+T.lutnick_approvals	LH8-lutnick-hearing-the-pentagon-approved	record.tsv	S.L7	Energy and War also approved the licenses.
+T.defense	LH8-lutnick-hearing-the-pentagon-approved	record.tsv	M.war	War = Defense
+T.recommendation	LH8-lutnick-hearing-the-pentagon-approved	LIMITS.md	2	No document held here shows the Department of War's recommendation on any H200 license.
