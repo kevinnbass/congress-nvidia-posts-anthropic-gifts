@@ -1,0 +1,42 @@
+committee	member	kind	name	first_period_start	latest_period_end	source	line	sha256
+C00577999	banks	campaign committee	BANKS FOR SENATE	2025-01-01	2026-09-30	data/controls/reference_committee_coverage.tsv	53	67b1fbc6bfc1cdd5ced448334e7666f3245dc3c9927b2c9819a86b6b645333d9
+C00902486	banks	joint fundraising committee	TEAM BANKS	2025-04-01	2026-11-23	data/controls/reference_committee_coverage.tsv	54	67b1fbc6bfc1cdd5ced448334e7666f3245dc3c9927b2c9819a86b6b645333d9
+C00734913	banks	joint fundraising committee	BANKS VICTORY FUND	2025-01-01	2026-11-23	data/controls/reference_committee_coverage.tsv	55	67b1fbc6bfc1cdd5ced448334e7666f3245dc3c9927b2c9819a86b6b645333d9
+C00832469	banks	leadership PAC	BUILDING A NATIONAL KNOWLEDGEABLE SECURITY PAC	2025-01-01	2026-11-23	data/controls/reference_committee_coverage.tsv	56	67b1fbc6bfc1cdd5ced448334e7666f3245dc3c9927b2c9819a86b6b645333d9
+C00499988	cotton	campaign committee	Cotton for Senate	2025-01-01	2026-11-23	data/controls/reference_committee_coverage.tsv	264	67b1fbc6bfc1cdd5ced448334e7666f3245dc3c9927b2c9819a86b6b645333d9
+C00571018	cotton	joint fundraising committee	COTTON VICTORY	2025-01-01	2026-11-23	data/controls/reference_committee_coverage.tsv	265	67b1fbc6bfc1cdd5ced448334e7666f3245dc3c9927b2c9819a86b6b645333d9
+C00774703	cotton	joint fundraising committee	Cotton Majority Committee	2025-01-01	2026-11-23	data/controls/reference_committee_coverage.tsv	266	67b1fbc6bfc1cdd5ced448334e7666f3245dc3c9927b2c9819a86b6b645333d9
+C00296640	cotton	leadership PAC	Republican Majority Fund	2025-01-01	2026-11-23	data/controls/reference_committee_coverage.tsv	267	67b1fbc6bfc1cdd5ced448334e7666f3245dc3c9927b2c9819a86b6b645333d9
+C00764878	cotton	leadership PAC	Republican Majority Fund - State and Local	2025-01-01	2026-11-23	data/controls/reference_committee_coverage.tsv	268	67b1fbc6bfc1cdd5ced448334e7666f3245dc3c9927b2c9819a86b6b645333d9
+C00608398	kennedy	campaign committee	JOHN KENNEDY FOR US	2025-01-01	2026-09-30	data/controls/reference_committee_coverage.tsv	763	67b1fbc6bfc1cdd5ced448334e7666f3245dc3c9927b2c9819a86b6b645333d9
+C00835751	kennedy	joint fundraising committee	FRIENDS OF KENNEDY	2025-01-01	2026-11-23	data/controls/reference_committee_coverage.tsv	764	67b1fbc6bfc1cdd5ced448334e7666f3245dc3c9927b2c9819a86b6b645333d9
+C00800813	kennedy	joint fundraising committee	KENNEDY-GRAHAM VICTORY FUND	2025-01-01	2026-09-30	data/controls/reference_committee_coverage.tsv	765	67b1fbc6bfc1cdd5ced448334e7666f3245dc3c9927b2c9819a86b6b645333d9
+C00634774	kennedy	leadership PAC	COMMON SENSE FOR AMERICA PAC	2025-01-01	2026-11-23	data/controls/reference_committee_coverage.tsv	766	67b1fbc6bfc1cdd5ced448334e7666f3245dc3c9927b2c9819a86b6b645333d9
+C00894824	kennedy	leadership PAC	PELICAN VALUES PAC	2025-01-01	2026-11-23	data/controls/reference_committee_coverage.tsv	767	67b1fbc6bfc1cdd5ced448334e7666f3245dc3c9927b2c9819a86b6b645333d9
+C00648220	kim	campaign committee	Andy Kim for New Jersey	2025-01-01	2026-09-30	data/controls/reference_committee_coverage.tsv	778	67b1fbc6bfc1cdd5ced448334e7666f3245dc3c9927b2c9819a86b6b645333d9
+C00938720	kim	joint fundraising committee	Team Andy Kim	2026-01-01	2026-11-23	data/controls/reference_committee_coverage.tsv	779	67b1fbc6bfc1cdd5ced448334e7666f3245dc3c9927b2c9819a86b6b645333d9
+C00761957	kim	leadership PAC	In Our Hands	2025-01-01	2026-11-23	data/controls/reference_committee_coverage.tsv	780	67b1fbc6bfc1cdd5ced448334e7666f3245dc3c9927b2c9819a86b6b645333d9
+C00851980	mccormick	campaign committee	FRIENDS OF DAVE MCCORMICK	2025-01-01	2026-09-30	data/controls/reference_committee_coverage.tsv	940	67b1fbc6bfc1cdd5ced448334e7666f3245dc3c9927b2c9819a86b6b645333d9
+C00800623	mccormick	campaign committee	DAVE MCCORMICK FOR U.S. SENATE	2025-01-01	2026-09-30	data/controls/reference_committee_coverage.tsv	941	67b1fbc6bfc1cdd5ced448334e7666f3245dc3c9927b2c9819a86b6b645333d9
+C00852012	mccormick	joint fundraising committee	TEAM MCCORMICK	2025-01-01	2026-11-23	data/controls/reference_committee_coverage.tsv	942	67b1fbc6bfc1cdd5ced448334e7666f3245dc3c9927b2c9819a86b6b645333d9
+C00851998	mccormick	leadership PAC	PENNSYLVANIA HONOR	2025-01-01	2026-11-23	data/controls/reference_committee_coverage.tsv	943	67b1fbc6bfc1cdd5ced448334e7666f3245dc3c9927b2c9819a86b6b645333d9
+C00824474	mccormick	leadership PAC	THE AMERICAN RENEWAL PAC	2025-01-01	2025-02-24	data/controls/reference_committee_coverage.tsv	944	67b1fbc6bfc1cdd5ced448334e7666f3245dc3c9927b2c9819a86b6b645333d9
+C00238907	reed	campaign committee	The Reed Committee	2025-01-01	2026-11-23	data/controls/reference_committee_coverage.tsv	1174	67b1fbc6bfc1cdd5ced448334e7666f3245dc3c9927b2c9819a86b6b645333d9
+C00403592	reed	leadership PAC	Narragansett Bay PAC	2025-01-01	2026-11-23	data/controls/reference_committee_coverage.tsv	1175	67b1fbc6bfc1cdd5ced448334e7666f3245dc3c9927b2c9819a86b6b645333d9
+C00832436	ricketts	campaign committee	PETE RICKETTS FOR SENATE	2025-01-01	2026-11-23	data/controls/reference_committee_coverage.tsv	1179	67b1fbc6bfc1cdd5ced448334e7666f3245dc3c9927b2c9819a86b6b645333d9
+C00832949	ricketts	joint fundraising committee	PETE RICKETTS VICTORY FUND	2025-01-01	2026-11-23	data/controls/reference_committee_coverage.tsv	1180	67b1fbc6bfc1cdd5ced448334e7666f3245dc3c9927b2c9819a86b6b645333d9
+C00961375	ricketts	joint fundraising committee	RICKETTS VICTORY	2026-07-01	2026-11-13	data/controls/reference_committee_coverage.tsv	1181	67b1fbc6bfc1cdd5ced448334e7666f3245dc3c9927b2c9819a86b6b645333d9
+C00832501	ricketts	leadership PAC	AMERICAN EXCELLENCE PAC	2025-01-01	2026-11-23	data/controls/reference_committee_coverage.tsv	1182	67b1fbc6bfc1cdd5ced448334e7666f3245dc3c9927b2c9819a86b6b645333d9
+C00367862	rogers	campaign committee	Mike Rogers for Congress	2025-01-01	2026-11-23	data/controls/reference_committee_coverage.tsv	1199	67b1fbc6bfc1cdd5ced448334e7666f3245dc3c9927b2c9819a86b6b645333d9
+C00610055	rogers	joint fundraising committee	MIKE ROGERS VICTORY	2025-01-01	2026-11-23	data/controls/reference_committee_coverage.tsv	1200	67b1fbc6bfc1cdd5ced448334e7666f3245dc3c9927b2c9819a86b6b645333d9
+C00439521	rogers	leadership PAC	AMERICAN SECURITY PAC	2025-01-01	2026-11-23	data/controls/reference_committee_coverage.tsv	1201	67b1fbc6bfc1cdd5ced448334e7666f3245dc3c9927b2c9819a86b6b645333d9
+C00346312	schumer	campaign committee	Friends of Schumer	2025-01-01	2026-09-30	data/controls/reference_committee_coverage.tsv	1272	67b1fbc6bfc1cdd5ced448334e7666f3245dc3c9927b2c9819a86b6b645333d9
+C00348607	schumer	leadership PAC	IMPACT	2025-01-01	2026-11-23	data/controls/reference_committee_coverage.tsv	1273	67b1fbc6bfc1cdd5ced448334e7666f3245dc3c9927b2c9819a86b6b645333d9
+C00304709	smith	campaign committee	Adam Smith for Congress Committee	2025-01-01	2026-11-23	data/controls/reference_committee_coverage.tsv	1316	67b1fbc6bfc1cdd5ced448334e7666f3245dc3c9927b2c9819a86b6b645333d9
+C00492025	smith	leadership PAC	American Defense and Military PAC (ADAM PAC)	2025-01-01	2026-11-23	data/controls/reference_committee_coverage.tsv	1317	67b1fbc6bfc1cdd5ced448334e7666f3245dc3c9927b2c9819a86b6b645333d9
+C00500843	warren	campaign committee	Warren for Senate, Inc.	2025-01-01	2026-09-30	data/controls/reference_committee_coverage.tsv	1490	67b1fbc6bfc1cdd5ced448334e7666f3245dc3c9927b2c9819a86b6b645333d9
+C00916700	warren	joint fundraising committee	Fight & Win Fund	2025-07-01	2026-11-23	data/controls/reference_committee_coverage.tsv	1491	67b1fbc6bfc1cdd5ced448334e7666f3245dc3c9927b2c9819a86b6b645333d9
+C00912543	warren	leadership PAC	Fight PAC	2025-07-01	2026-11-23	data/controls/reference_committee_coverage.tsv	1492	67b1fbc6bfc1cdd5ced448334e7666f3245dc3c9927b2c9819a86b6b645333d9
+C00443218	wicker	campaign committee	Wicker for Senate	2025-01-01	2026-09-30	data/controls/reference_committee_coverage.tsv	1512	67b1fbc6bfc1cdd5ced448334e7666f3245dc3c9927b2c9819a86b6b645333d9
+C00572099	wicker	joint fundraising committee	Wicker Victory Committee	2025-01-01	2026-11-23	data/controls/reference_committee_coverage.tsv	1513	67b1fbc6bfc1cdd5ced448334e7666f3245dc3c9927b2c9819a86b6b645333d9
+C00368696	wicker	leadership PAC	Responsibility and Freedom Work PAC (RFWPAC)	2025-01-01	2026-11-23	data/controls/reference_committee_coverage.tsv	1514	67b1fbc6bfc1cdd5ced448334e7666f3245dc3c9927b2c9819a86b6b645333d9

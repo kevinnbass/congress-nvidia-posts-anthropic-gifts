@@ -1,0 +1,29 @@
+group	company	recipients	pac_status	direct_after_reattribution	own_jfc_before_expenses	employer_total	own_campaign	own_leadership	pac_gross	pac_refund	pac_net	debt_included	pac_campaign_net	pac_leadership_net	source	sha256
+Eight on S.6088	anthropic	8	PAC identified	38500.00	95000.00	133500.00	94200.00	39300.00	0.00	0.00	0.00	0.00	0.00	0.00	JUNE_COMPANY.tsv	6fce2e179dea2a24601c3ca23482a223ce7144019dc80bff15531e3a1eaba2e3
+Eight on S.6088	openai	8	No qualifying PAC identified in committee master	11750.00	6500.00	18250.00	10750.00	7500.00	NA	NA	NA	NA	NA	NA	JUNE_COMPANY.tsv	6fce2e179dea2a24601c3ca23482a223ce7144019dc80bff15531e3a1eaba2e3
+Eight on S.6088	google	8	PAC identified	31313.00	0.00	31313.00	26313.00	5000.00	47500.00	0.00	47500.00	4000.00	24000.00	23500.00	JUNE_COMPANY.tsv	6fce2e179dea2a24601c3ca23482a223ce7144019dc80bff15531e3a1eaba2e3
+Eight on S.6088	microsoft	8	PAC identified	8190.00	10000.00	18190.00	14690.00	3500.00	40500.00	5000.00	35500.00	5000.00	12500.00	23000.00	JUNE_COMPANY.tsv	6fce2e179dea2a24601c3ca23482a223ce7144019dc80bff15531e3a1eaba2e3
+Eight on S.6088	amazon	8	PAC identified	3213.40	0.00	3213.40	3213.40	0.00	37500.00	0.00	37500.00	0.00	8000.00	29500.00	JUNE_COMPANY.tsv	6fce2e179dea2a24601c3ca23482a223ce7144019dc80bff15531e3a1eaba2e3
+Eight on S.6088	meta	8	PAC identified	3725.00	2000.00	5725.00	5725.00	0.00	8000.00	0.00	8000.00	0.00	1500.00	6500.00	JUNE_COMPANY.tsv	6fce2e179dea2a24601c3ca23482a223ce7144019dc80bff15531e3a1eaba2e3
+Eight on S.6088	apple	8	No qualifying PAC identified in committee master	1580.98	1000.00	2580.98	2580.98	0.00	NA	NA	NA	NA	NA	NA	JUNE_COMPANY.tsv	6fce2e179dea2a24601c3ca23482a223ce7144019dc80bff15531e3a1eaba2e3
+Eight on S.6088	nvidia	8	PAC reporting begins after cutoff	86.75	0.00	86.75	86.75	0.00	NA	NA	NA	NA	NA	NA	JUNE_COMPANY.tsv	6fce2e179dea2a24601c3ca23482a223ce7144019dc80bff15531e3a1eaba2e3
+Eight on S.6088	amd	8	PAC identified	250.00	0.00	250.00	250.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00	JUNE_COMPANY.tsv	6fce2e179dea2a24601c3ca23482a223ce7144019dc80bff15531e3a1eaba2e3
+Eight on S.6088	intel	8	PAC identified	1970.00	0.00	1970.00	1970.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00	JUNE_COMPANY.tsv	6fce2e179dea2a24601c3ca23482a223ce7144019dc80bff15531e3a1eaba2e3
+Eight on S.6088	micron	8	PAC identified	0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00	JUNE_COMPANY.tsv	6fce2e179dea2a24601c3ca23482a223ce7144019dc80bff15531e3a1eaba2e3
+Eight on S.6088	qualcomm	8	PAC identified	1003.00	0.00	1003.00	1003.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00	JUNE_COMPANY.tsv	6fce2e179dea2a24601c3ca23482a223ce7144019dc80bff15531e3a1eaba2e3
+Eight on S.6088	dell	8	PAC identified	0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00	JUNE_COMPANY.tsv	6fce2e179dea2a24601c3ca23482a223ce7144019dc80bff15531e3a1eaba2e3
+Eight on S.6088	oracle	8	PAC identified	375.00	47.50	422.50	422.50	0.00	0.00	0.00	0.00	0.00	0.00	0.00	JUNE_COMPANY.tsv	6fce2e179dea2a24601c3ca23482a223ce7144019dc80bff15531e3a1eaba2e3
+Four letter addressees	anthropic	4	PAC identified	141000.00	0.00	141000.00	111000.00	30000.00	6500.00	0.00	6500.00	0.00	2500.00	4000.00	JUNE_COMPANY.tsv	6fce2e179dea2a24601c3ca23482a223ce7144019dc80bff15531e3a1eaba2e3
+Four letter addressees	openai	4	No qualifying PAC identified in committee master	8500.00	0.00	8500.00	8500.00	0.00	NA	NA	NA	NA	NA	NA	JUNE_COMPANY.tsv	6fce2e179dea2a24601c3ca23482a223ce7144019dc80bff15531e3a1eaba2e3
+Four letter addressees	google	4	PAC identified	11500.00	0.00	11500.00	11500.00	0.00	13000.00	0.00	13000.00	0.00	8000.00	5000.00	JUNE_COMPANY.tsv	6fce2e179dea2a24601c3ca23482a223ce7144019dc80bff15531e3a1eaba2e3
+Four letter addressees	microsoft	4	PAC identified	58197.00	0.00	58197.00	52197.00	6000.00	32500.00	0.00	32500.00	0.00	17500.00	15000.00	JUNE_COMPANY.tsv	6fce2e179dea2a24601c3ca23482a223ce7144019dc80bff15531e3a1eaba2e3
+Four letter addressees	amazon	4	PAC identified	10600.00	0.00	10600.00	9100.00	1500.00	40000.00	0.00	40000.00	0.00	14000.00	26000.00	JUNE_COMPANY.tsv	6fce2e179dea2a24601c3ca23482a223ce7144019dc80bff15531e3a1eaba2e3
+Four letter addressees	meta	4	PAC identified	13000.00	0.00	13000.00	13000.00	0.00	9000.00	0.00	9000.00	0.00	9000.00	0.00	JUNE_COMPANY.tsv	6fce2e179dea2a24601c3ca23482a223ce7144019dc80bff15531e3a1eaba2e3
+Four letter addressees	apple	4	No qualifying PAC identified in committee master	0.00	0.00	0.00	0.00	0.00	NA	NA	NA	NA	NA	NA	JUNE_COMPANY.tsv	6fce2e179dea2a24601c3ca23482a223ce7144019dc80bff15531e3a1eaba2e3
+Four letter addressees	nvidia	4	PAC reporting begins after cutoff	0.00	0.00	0.00	0.00	0.00	NA	NA	NA	NA	NA	NA	JUNE_COMPANY.tsv	6fce2e179dea2a24601c3ca23482a223ce7144019dc80bff15531e3a1eaba2e3
+Four letter addressees	amd	4	PAC identified	0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00	JUNE_COMPANY.tsv	6fce2e179dea2a24601c3ca23482a223ce7144019dc80bff15531e3a1eaba2e3
+Four letter addressees	intel	4	PAC identified	0.00	0.00	0.00	0.00	0.00	2500.00	0.00	2500.00	0.00	2500.00	0.00	JUNE_COMPANY.tsv	6fce2e179dea2a24601c3ca23482a223ce7144019dc80bff15531e3a1eaba2e3
+Four letter addressees	micron	4	PAC identified	0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00	JUNE_COMPANY.tsv	6fce2e179dea2a24601c3ca23482a223ce7144019dc80bff15531e3a1eaba2e3
+Four letter addressees	qualcomm	4	PAC identified	0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00	JUNE_COMPANY.tsv	6fce2e179dea2a24601c3ca23482a223ce7144019dc80bff15531e3a1eaba2e3
+Four letter addressees	dell	4	PAC identified	0.00	0.00	0.00	0.00	0.00	10000.00	0.00	10000.00	0.00	5000.00	5000.00	JUNE_COMPANY.tsv	6fce2e179dea2a24601c3ca23482a223ce7144019dc80bff15531e3a1eaba2e3
+Four letter addressees	oracle	4	PAC identified	0.00	0.00	0.00	0.00	0.00	1000.00	0.00	1000.00	0.00	1000.00	0.00	JUNE_COMPANY.tsv	6fce2e179dea2a24601c3ca23482a223ce7144019dc80bff15531e3a1eaba2e3

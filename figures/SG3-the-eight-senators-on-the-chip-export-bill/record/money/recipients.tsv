@@ -1,0 +1,13 @@
+member	bioguide	name	group	role	locator	url	sha256
+cotton	C001095	Tom Cotton	bill	sponsor	S6822 lines 61-68	https://www.govinfo.gov/content/pkg/CREC-2026-12-19/html/CREC-2026-12-19-pt1-PgS6822.htm	c8b4e8c2f329c20ef1a5eff5c007d3066add894b579147e0bc1ec8104f3ba161
+ricketts	R000618	Pete Ricketts	bill	original cosponsor	S6822 lines 61-68	https://www.govinfo.gov/content/pkg/CREC-2026-12-19/html/CREC-2026-12-19-pt1-PgS6822.htm	c8b4e8c2f329c20ef1a5eff5c007d3066add894b579147e0bc1ec8104f3ba161
+banks	B001299	Jim Banks	bill	original cosponsor	S6822 lines 61-68	https://www.govinfo.gov/content/pkg/CREC-2026-12-19/html/CREC-2026-12-19-pt1-PgS6822.htm	c8b4e8c2f329c20ef1a5eff5c007d3066add894b579147e0bc1ec8104f3ba161
+kennedy	K000393	John Kennedy	bill	original cosponsor	S6822 lines 61-68	https://www.govinfo.gov/content/pkg/CREC-2026-12-19/html/CREC-2026-12-19-pt1-PgS6822.htm	c8b4e8c2f329c20ef1a5eff5c007d3066add894b579147e0bc1ec8104f3ba161
+mccormick	M001243	David McCormick	bill	original cosponsor	S6822 lines 61-68	https://www.govinfo.gov/content/pkg/CREC-2026-12-19/html/CREC-2026-12-19-pt1-PgS6822.htm	c8b4e8c2f329c20ef1a5eff5c007d3066add894b579147e0bc1ec8104f3ba161
+schumer	S000148	Charles E. Schumer	bill	original cosponsor	S6822 lines 61-68	https://www.govinfo.gov/content/pkg/CREC-2026-12-19/html/CREC-2026-12-19-pt1-PgS6822.htm	c8b4e8c2f329c20ef1a5eff5c007d3066add894b579147e0bc1ec8104f3ba161
+warren	W000817	Elizabeth Warren	bill	original cosponsor	S6822 lines 61-68	https://www.govinfo.gov/content/pkg/CREC-2026-12-19/html/CREC-2026-12-19-pt1-PgS6822.htm	c8b4e8c2f329c20ef1a5eff5c007d3066add894b579147e0bc1ec8104f3ba161
+kim	K000394	Andy Kim	bill	original cosponsor	S6822 lines 61-68	https://www.govinfo.gov/content/pkg/CREC-2026-12-19/html/CREC-2026-12-19-pt1-PgS6822.htm	c8b4e8c2f329c20ef1a5eff5c007d3066add894b579147e0bc1ec8104f3ba161
+wicker	W000437	Roger F. Wicker	addressees	direct addressee, Armed Services chair	p. 1, Roger Wicker	https://www.itic.org/documents/NDAAExportControlsLetter.pdf	4ea575fba51e90052e9c02493111d7f82dbdb351340a864b8097f5c094f3d2f7
+reed	R000122	Jack Reed	addressees	direct addressee, Armed Services ranking member	p. 1, Jack Reed	https://www.itic.org/documents/NDAAExportControlsLetter.pdf	4ea575fba51e90052e9c02493111d7f82dbdb351340a864b8097f5c094f3d2f7
+rogers	R000575	Mike Rogers	addressees	direct addressee, Armed Services chair	p. 1, Mike Rogers	https://www.itic.org/documents/NDAAExportControlsLetter.pdf	4ea575fba51e90052e9c02493111d7f82dbdb351340a864b8097f5c094f3d2f7
+smith	S000510	Adam Smith	addressees	direct addressee, Armed Services ranking member	p. 1, Adam Smith	https://www.itic.org/documents/NDAAExportControlsLetter.pdf	4ea575fba51e90052e9c02493111d7f82dbdb351340a864b8097f5c094f3d2f7

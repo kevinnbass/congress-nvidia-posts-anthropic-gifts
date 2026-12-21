@@ -1,0 +1,39 @@
+element_id	part	line	text_or_value	evidence	coordinates	sha256
+bounds.kicker	bounds	2	CHIP EXPORT BILL   /   S.6088	record/bill/actions.tsv and record/bill/CARD_ROSTER.tsv	record/art/bounds.tsv	0560ba0e55b598ce30d331123d79b8a3b29cccb37621e3e1214a8179d10f2755
+bounds.chamber	bounds	3	U.S. SENATE	record/bill/actions.tsv and record/bill/CARD_ROSTER.tsv	record/art/bounds.tsv	0560ba0e55b598ce30d331123d79b8a3b29cccb37621e3e1214a8179d10f2755
+bounds.head_1	bounds	4	Gifts listing Anthropic topped those	record/money/chart.tsv and record/money/employers.tsv	record/art/bounds.tsv	0560ba0e55b598ce30d331123d79b8a3b29cccb37621e3e1214a8179d10f2755
+bounds.head_2	bounds	5	listing 13 other tech firms combined	record/money/chart.tsv and record/money/employers.tsv	record/art/bounds.tsv	0560ba0e55b598ce30d331123d79b8a3b29cccb37621e3e1214a8179d10f2755
+bounds.intro_1	bounds	6	Campaign and leadership PAC filings for Sen. Tom Cotton	record/bill/actions.tsv and record/bill/CARD_ROSTER.tsv	record/art/bounds.tsv	0560ba0e55b598ce30d331123d79b8a3b29cccb37621e3e1214a8179d10f2755
+bounds.intro_2	bounds	7	and the bill’s 7 original cosponsors.	record/bill/actions.tsv and record/bill/CARD_ROSTER.tsv	record/art/bounds.tsv	0560ba0e55b598ce30d331123d79b8a3b29cccb37621e3e1214a8179d10f2755
+bounds.gifts	bounds	8	Itemized gifts	record/money/chart.tsv and record/money/employers.tsv	record/art/bounds.tsv	0560ba0e55b598ce30d331123d79b8a3b29cccb37621e3e1214a8179d10f2755
+bounds.period	bounds	9	Jan. 1, 2025 – June 30, 2026	record/money/chart.tsv and record/money/employers.tsv	record/art/bounds.tsv	0560ba0e55b598ce30d331123d79b8a3b29cccb37621e3e1214a8179d10f2755
+bounds.scope	bounds	10	Latest employer field   ·   Selected firms and subsidiaries	record/money/chart.tsv and record/money/employers.tsv	record/art/bounds.tsv	0560ba0e55b598ce30d331123d79b8a3b29cccb37621e3e1214a8179d10f2755
+bounds.reversal	bounds	11	Without joint fundraising, the other firms led.	record/money/chart.tsv and record/money/employers.tsv	record/art/bounds.tsv	0560ba0e55b598ce30d331123d79b8a3b29cccb37621e3e1214a8179d10f2755
+bounds.direct_key	bounds	12	Direct gifts	record/money/chart.tsv and record/money/employers.tsv	record/art/bounds.tsv	0560ba0e55b598ce30d331123d79b8a3b29cccb37621e3e1214a8179d10f2755
+bounds.joint_key	bounds	13	Joint fundraising allocations before costs	record/money/chart.tsv and record/money/employers.tsv	record/art/bounds.tsv	0560ba0e55b598ce30d331123d79b8a3b29cccb37621e3e1214a8179d10f2755
+bounds.anthropic_label	bounds	14	Anthropic	record/money/chart.tsv and record/money/employers.tsv	record/art/bounds.tsv	0560ba0e55b598ce30d331123d79b8a3b29cccb37621e3e1214a8179d10f2755
+bounds.anthropic_total	bounds	15	$133,500	record/money/chart.tsv line 5	record/art/bounds.tsv	0560ba0e55b598ce30d331123d79b8a3b29cccb37621e3e1214a8179d10f2755
+bounds.anthropic_direct	bounds	16	$38,500	record/money/chart.tsv line 2	record/art/bounds.tsv	0560ba0e55b598ce30d331123d79b8a3b29cccb37621e3e1214a8179d10f2755
+bounds.anthropic_joint	bounds	17	$95,000	record/money/chart.tsv line 4	record/art/bounds.tsv	0560ba0e55b598ce30d331123d79b8a3b29cccb37621e3e1214a8179d10f2755
+bounds.others_label	bounds	18	13 other firms combined	record/money/chart.tsv and record/money/employers.tsv	record/art/bounds.tsv	0560ba0e55b598ce30d331123d79b8a3b29cccb37621e3e1214a8179d10f2755
+bounds.others_total	bounds	19	$83,005	record/money/chart.tsv line 15	record/art/bounds.tsv	0560ba0e55b598ce30d331123d79b8a3b29cccb37621e3e1214a8179d10f2755
+bounds.others_direct	bounds	20	$63,457	record/money/chart.tsv line 12	record/art/bounds.tsv	0560ba0e55b598ce30d331123d79b8a3b29cccb37621e3e1214a8179d10f2755
+bounds.others_joint	bounds	21	$19,548	record/money/chart.tsv line 14	record/art/bounds.tsv	0560ba0e55b598ce30d331123d79b8a3b29cccb37621e3e1214a8179d10f2755
+bounds.pac_label	bounds	22	Net receipts from identified	record/money/company_pacs.tsv and record/money/JUNE_FIRMS.tsv	record/art/bounds.tsv	0560ba0e55b598ce30d331123d79b8a3b29cccb37621e3e1214a8179d10f2755
+bounds.pac_label_2	bounds	23	company PACs	record/money/company_pacs.tsv and record/money/JUNE_FIRMS.tsv	record/art/bounds.tsv	0560ba0e55b598ce30d331123d79b8a3b29cccb37621e3e1214a8179d10f2755
+bounds.pac_a	bounds	24	Anthropic	record/money/company_pacs.tsv and record/money/JUNE_FIRMS.tsv	record/art/bounds.tsv	0560ba0e55b598ce30d331123d79b8a3b29cccb37621e3e1214a8179d10f2755
+bounds.pac_a_value	bounds	25	$0	record/money/chart.tsv line 11	record/art/bounds.tsv	0560ba0e55b598ce30d331123d79b8a3b29cccb37621e3e1214a8179d10f2755
+bounds.pac_b	bounds	26	Others	record/money/company_pacs.tsv and record/money/JUNE_FIRMS.tsv	record/art/bounds.tsv	0560ba0e55b598ce30d331123d79b8a3b29cccb37621e3e1214a8179d10f2755
+bounds.pac_b_value	bounds	27	$128,500	record/money/chart.tsv line 21	record/art/bounds.tsv	0560ba0e55b598ce30d331123d79b8a3b29cccb37621e3e1214a8179d10f2755
+bounds.passage	bounds	28	The Senate passed S.6088 by unanimous consent on Dec. 20, 2026.	record/bill/actions.tsv and record/bill/CARD_ROSTER.tsv	record/art/bounds.tsv	0560ba0e55b598ce30d331123d79b8a3b29cccb37621e3e1214a8179d10f2755
+bounds.sources	bounds	29	FEC filings   ·   Senate floor log   ·   Congressional Record	record/bill/actions.tsv and record/bill/CARD_ROSTER.tsv and record/money/source_rows.tsv	record/art/bounds.tsv	0560ba0e55b598ce30d331123d79b8a3b29cccb37621e3e1214a8179d10f2755
+marks.rule_190	marks	2	#e1dcd0	Typography or rule	record/art/marks.tsv	d480ccb30faeb5803c6036c1fe935e2013ba6b605634ae50584408c0640d2c2f
+marks.rule_1230	marks	3	#e1dcd0	Typography or rule	record/art/marks.tsv	d480ccb30faeb5803c6036c1fe935e2013ba6b605634ae50584408c0640d2c2f
+marks.direct_key	marks	4	#141413	record/money/chart.tsv and record/money/employers.tsv	record/art/marks.tsv	d480ccb30faeb5803c6036c1fe935e2013ba6b605634ae50584408c0640d2c2f
+marks.joint_key	marks	5	#c96442	record/money/chart.tsv and record/money/employers.tsv	record/art/marks.tsv	d480ccb30faeb5803c6036c1fe935e2013ba6b605634ae50584408c0640d2c2f
+marks.anthropic_direct	marks	6	38500.00	record/money/chart.tsv line 2	record/art/marks.tsv	d480ccb30faeb5803c6036c1fe935e2013ba6b605634ae50584408c0640d2c2f
+marks.anthropic_joint	marks	7	95000.00	record/money/chart.tsv line 4	record/art/marks.tsv	d480ccb30faeb5803c6036c1fe935e2013ba6b605634ae50584408c0640d2c2f
+marks.others_direct	marks	8	63457.13	record/money/chart.tsv line 12	record/art/marks.tsv	d480ccb30faeb5803c6036c1fe935e2013ba6b605634ae50584408c0640d2c2f
+marks.others_joint	marks	9	19547.50	record/money/chart.tsv line 14	record/art/marks.tsv	d480ccb30faeb5803c6036c1fe935e2013ba6b605634ae50584408c0640d2c2f
+marks.rule_2450	marks	10	#e1dcd0	Typography or rule	record/art/marks.tsv	d480ccb30faeb5803c6036c1fe935e2013ba6b605634ae50584408c0640d2c2f
+marks.rule_2715	marks	11	#e1dcd0	Typography or rule	record/art/marks.tsv	d480ccb30faeb5803c6036c1fe935e2013ba6b605634ae50584408c0640d2c2f

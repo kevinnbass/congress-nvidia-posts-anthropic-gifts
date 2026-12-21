@@ -266,6 +266,7 @@ Each folder under `figures/` holds one figure as built, the table of every strin
 | A majority to add an entry. Unanimity to remove or modify it. | [figures/LH21-lutnick-hearing-the-entity-list-vote/](figures/LH21-lutnick-hearing-the-entity-list-vote/) |
 | Whose committees received gifts? A 48-hour search of posts by members of Congress | [figures/XP1-what-members-posted-in-48-hours/](figures/XP1-what-members-posted-in-48-hours/) |
 | Employee gifts and PAC payments. Eight drawings compare 16 companies and show which gifts came first for AnthroPAC recipients. | [figures/APG3-employee-gifts-and-pac-payments/](figures/APG3-employee-gifts-and-pac-payments/) |
+| The eight senators on the chip export bill. Gifts by employer field with and without joint fundraising, and separate company PAC receipts through June 2026. | [figures/SG3-the-eight-senators-on-the-chip-export-bill/](figures/SG3-the-eight-senators-on-the-chip-export-bill/) |
 
 ## Notes on posts
 
