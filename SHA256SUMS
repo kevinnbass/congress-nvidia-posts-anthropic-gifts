@@ -910,8 +910,8 @@ cf2acad4ccd14ae61d30b3866268eed52febf29ceafb012d9af22d7d6e6b9f4f  figures/BH1-se
 ae597e7c5a12a5aeb558f94918256f657603a4cc1298420d156461ff70000b9d  figures/BH1-senate-banking-hearing-three-lines/sources.tsv
 a2c9e4493ec413601fe0fe9392518d0be02792a3e882ead9800350b70a7a5add  figures/BH2-senate-banking-lutnick-hearing-six-cards/CHECKS.md
 5c1418c02aec5973e84b077c4614c95d84bde3ff7accdb642e2377bb97af9ef6  figures/BH2-senate-banking-lutnick-hearing-six-cards/LIMITS.md
-c82a8e6ca8a7ece67c5d4e8160a959637d85853f195b0779c6f57e92e6bbc919  figures/BH2-senate-banking-lutnick-hearing-six-cards/MANIFEST.sha256
-55c5a4004365757ade1e21681a1a16380fe2f068afc972bad0bf2b1832bdc994  figures/BH2-senate-banking-lutnick-hearing-six-cards/MANIFEST.tsv
+e94d9edffaf3a16aaec217d14f3a244e9e623a54b0177530bf11860e53a46600  figures/BH2-senate-banking-lutnick-hearing-six-cards/MANIFEST.sha256
+a7bfa4f80574bbffeaef2ba6890add679f4adf2ecce81188ea88fb622ffe4cfd  figures/BH2-senate-banking-lutnick-hearing-six-cards/MANIFEST.tsv
 ead88d0a2514a2082cb8fed131ae34eaa3d06b0a50eaa7d0949f53fde431ab06  figures/BH2-senate-banking-lutnick-hearing-six-cards/README.md
 72c8d079e82b1962852a030c1f014199d1c6b9a0c731fb50a6bed838e8d7800f  figures/BH2-senate-banking-lutnick-hearing-six-cards/REPRODUCE.md
 3ce5f2c0b3ac50fadead1c1e04ad87a7808567da1f1569da840adb0d878d06f7  figures/BH2-senate-banking-lutnick-hearing-six-cards/build/build_cards.py
@@ -971,7 +971,7 @@ fb72d9cbe8491bd4f8164ddaeeb95267234a0883b3c04d7e39e064afd64f4f67  figures/BH2-se
 ad1f5ed89191fea6216df3502a71e26c831df9c3f06f87d095d59316cb6e69b4  figures/BH2-senate-banking-lutnick-hearing-six-cards/record/speakers/term_search.tsv
 a4ddbad0229100637b38e8408a6ad67efb1fc8f7d6873eb0d94a4c57fc9b0204  figures/BH2-senate-banking-lutnick-hearing-six-cards/record/speakers/turns.tsv
 d4109c3edea52a5a9409ab431c070b7b734a0bb45db2f8df488287f7adc303e2  figures/BH2-senate-banking-lutnick-hearing-six-cards/record/story.tsv
-892ba2a820b019abab544d1c433ece8a719ac1b5dcaebca997c4d283b66e181f  figures/BH2-senate-banking-lutnick-hearing-six-cards/sources.tsv
+69304da1295289b7596716e4c21f178ca14b29543d05132e99e143b5717d4638  figures/BH2-senate-banking-lutnick-hearing-six-cards/sources.tsv
 fea452385ace7a952a5abd77b2099b562f412a58c9bc16d8d19060c8ce3f2f75  figures/BH3-senate-banking-lutnick-hearing-front-card/CHECKS.md
 f7181fb4087b59b061fee5012b9bdcdc3df6913fd79a9d0e20b0914ee161df3f  figures/BH3-senate-banking-lutnick-hearing-front-card/LIMITS.md
 ad0883599dd5e028ec9e495fe6b1c5cdb03fabac840e8815110199cb37630ce7  figures/BH3-senate-banking-lutnick-hearing-front-card/MANIFEST.sha256
