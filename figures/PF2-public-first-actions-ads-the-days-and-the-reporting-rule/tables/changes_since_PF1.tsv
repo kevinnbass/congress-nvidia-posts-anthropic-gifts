@@ -1,0 +1,17 @@
+what	before	after	changed	why
+films whose words are read	18	20	yes	two films opened on Dec. 24, 2026 (UTC) and read twice each: Blackburn (M4n8sDy9VQ4), Moody "Fighting Back" (dyEMCQ0oduE), which has the same words as "Call Moody"
+members whose ad is read	18	19	yes	Marsha Blackburn
+ads of the nonprofit not read	3	1	yes	the TV ad under the label IN-Banks is left
+rows of the table of ads	21	22	yes	a Google text ad naming Nikki Budzinski, paid for by the super PAC Public First; marked as not the nonprofit's and in no count
+Nikki Budzinski, class of the ask	thanks the member	keep going	yes	the class here is of the sentence that asks the viewer for something ("tell her to keep going"); the ad's own "Thank you" stands before it
+classes of the ask	asks viewers to tell the member to keep going: 14; thanks the member: 3; words not read: 2; asks viewers to tell the member to stand strong: 1	keep fighting: 11; keep going: 5; thank: 2; not read: 1; stand strong: 1	yes	PF1 had one class for "keep going"; here "keep fighting" is a class of its own
+Byron Donalds, TV ordered with no invoice	1008135.00	1392235.00	yes	two Miami orders (WSVN 89457, ASVN 89458) print the product code 1381 and estimate 9015, which stand on orders labelled FL-Donalds and on no other label
+TV ordered with no invoice, under no label	384100.00	0.00	yes	the same two orders
+TV invoiced, all labels	4068383.00	4068383.00	no	no new invoice in the index
+TV on an affidavit, all labels	51100.00	51100.00	no	no new affidavit in the index
+TV ordered with no invoice, all labels	2995370.00	2995370.00	no	none of these orders has an invoice in the index now
+station papers listed, each once	297	298	yes	WFFT's agreement form for the Banks buy, filed Sept. 29, 2026; it prints no dollars and no words of the ad
+Google, films in the nonprofit's own account	20	20	no	Google's export updated Dec. 23, 2026 prints the same rows as that of Nov. 27
+Meta, library ids	21	21	no	not read again: Meta refused; the reading of Nov. 27, 2026 stands
+members on a 2026 ballot	not in PF1	18	yes	new table ballot.tsv
+independent expenditures of the three super PACs	not in PF1	26297916.59	yes	new table super_pacs.tsv

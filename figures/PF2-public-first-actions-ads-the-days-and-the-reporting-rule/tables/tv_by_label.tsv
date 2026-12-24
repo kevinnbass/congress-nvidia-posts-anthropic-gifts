@@ -1,0 +1,18 @@
+label	member	buys_counted	invoiced_usd	on_an_affidavit_usd	ordered_no_invoice_usd	orders_with_no_invoice	order_above_its_invoices_added_nowhere_usd	first_flight_day	last_flight_day	how_the_label_is_tied_to_the_member
+FL-Moody	Ashley Moody	22	1555017.00	0.00	755760.00	8	108075.00	2026-08-19	2026-09-01	the label holds the surname
+FL-Donalds	Byron Donalds	19	923175.00	0.00	1392235.00	10	0.00	2026-07-11	2026-07-24	the label holds the surname
+MO- Hawley	Josh Hawley	21	581560.00	0.00	381805.00	7	0.00	2026-07-11	2026-07-24	17 of the 54 station documents name Josh Hawley as the candidate referred to
+AR-Cotton	Tom Cotton	10	552535.00	0.00	0.00	0	12430.00	2026-07-11	2026-07-24	the label holds the surname
+TX-01	Nathaniel Moran	7	240640.00	0.00	30895.00	2	0.00	2026-07-11	2026-07-24	the stations' forms name Nathaniel Moran as the candidate referred to
+NJ-04	Christopher H. Smith	5	85627.00	0.00	6000.00	1	0.00	2026-08-05	2026-08-25	the label is a district; the sponsor's page of July 17, 2026 lists the member with it, and the Google creative for the member's video is targeted there
+UT-04	Mike Kennedy	5	55450.00	0.00	48420.00	3	0.00	2026-08-05	2026-08-25	the label is a district; the sponsor's page of July 17, 2026 lists the member with it, and the Google creative for the member's video is targeted there
+AL-03	Mike Rogers	4	42554.00	0.00	5700.00	3	0.00	2026-08-05	2026-08-25	the label is a district; the sponsor's page of July 17, 2026 lists the member with it, and the Google creative for the member's video is targeted there
+IN-Banks	Jim Banks	6	9450.00	0.00	242035.00	5	0.00	2026-09-30	2026-10-27	the label holds the surname; the one agreement form on file (WFFT) names no member, and no film is on file
+NY-02	Andrew R. Garbarino	3	9000.00	0.00	6000.00	1	0.00	2026-08-05	2026-08-18	the label is a district; the sponsor's page of July 17, 2026 lists the member with it, and the Google creative for the member's video is targeted there
+FL-21	Brian J. Mast	5	4575.00	0.00	2750.00	3	0.00	2026-08-19	2026-09-01	the label is a district; the sponsor's page of July 17, 2026 lists the member with it, and the Google creative for the member's video is targeted there
+SC-03	Sheri Biggs	4	3750.00	0.00	4375.00	2	0.00	2026-08-05	2026-08-18	the label is a district; the sponsor's page of July 17, 2026 lists the member with it, and the Google creative for the member's video is targeted there
+AZ-08	Abraham J. Hamadeh	5	2300.00	51100.00	4600.00	2	0.00	2026-08-05	2026-08-25	the label is a district; the sponsor's page of July 17, 2026 lists the member with it, and the Google creative for the member's video is targeted there
+OH-08	Warren Davidson	2	1500.00	0.00	2560.00	1	0.00	2026-08-05	2026-08-18	the label is a district; the sponsor's page of July 17, 2026 lists the member with it, and the Google creative for the member's video is targeted there
+MI-02	John R. Moolenaar	4	1250.00	0.00	3660.00	3	0.00	2026-08-05	2026-08-19	the label is a district; the sponsor's page of July 17, 2026 lists the member with it, and the Google creative for the member's video is targeted there
+IN-04	James R. Baird	3	0.00	0.00	108575.00	3	0.00	2026-08-05	2026-08-25	the label is a district; the sponsor's page of July 17, 2026 lists the member with it, and the Google creative for the member's video is targeted there
+TOTAL OF EACH COLUMN		125	4068383.00	51100.00	2995370.00	54	120505.00	2026-07-11	2026-10-27	the three dollar columns are three kinds and are not added to each other

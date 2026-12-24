@@ -1,0 +1,84 @@
+document_id	invoice_no_printed	spots_printed	gross_printed	cash_price_printed	ad_codes_counted	second_count_first_day	second_count_last_day	lines_that_did_not_run	how_read
+326a9fd1-d8fa-4611-883c-eaa46f382699	EY8334872	1305	58349.00		1305	2026-08-05	2026-08-25	0	a program, from the paper's text
+c4b155ad-4c42-4645-80ba-506faf9fe21d	EY8334871	145	18278.00		145	2026-08-06	2026-08-25	0	a program, from the paper's text
+13a4fbb8-e326-4fe5-9f7a-280e5e853cd2		38	44900.00		38	2026-08-20	2026-08-30	0	a program, from the paper's text
+6975657d-df5c-49aa-b8f0-c10174d4e132	5337680-1	164	82200.00		164	2026-07-11	2026-07-24	3	a program, from the paper's text
+ae653046-4808-433f-99e7-5540b8625228	5337725-1	32	2045.00		32	2026-07-12	2026-07-24	15	a program, from the paper's text
+04d4e171-6576-41ab-9f53-691596e16959		46	67000.00		46	2026-07-13	2026-07-19	1	a program, from the paper's text
+b9ac6895-ea25-4331-b3f0-22fc001e759c		36	54500.00		36	2026-07-20	2026-07-24	0	a program, from the paper's text
+abab2f53-2a73-4c9b-b527-752004237054	5337411-1	88	33150.00		88	2026-07-11	2026-07-24	3	a program, from the paper's text
+ee57f6bf-7ee0-4c79-beb2-fe2be67de203	5337411-1	88	33150.00		88	2026-07-11	2026-07-24	3	a program, from the paper's text
+3f5fef10-9be3-418e-a391-6d9391562e84	3309101-1	172	84090.00		172	2026-07-11	2026-07-24	3	a program, from the paper's text
+eddc8cce-48ba-4233-8235-d9949b00c2e4	5337295-1	89	29500.00		89	2026-07-11	2026-07-24	17	a program, from the paper's text
+e069a3dc-b3ed-4add-9907-384f2d0c2c7a	4443538-1	70	35450.00		70	2026-07-11	2026-07-24	1	a program, from the paper's text
+b2af9f19-f99c-417a-9272-ad62eea8d7be	4443538-1	70	35450.00		70	2026-07-11	2026-07-24	1	a program, from the paper's text
+ef3c7bfb-6159-4df1-8113-90e2c1b3f92d	5337744-1	98	50280.00		98	2026-07-11	2026-07-24	7	a program, from the paper's text
+e5b2e2c2-6e86-44d2-a42c-a94fcf723a89	5337426-1	5	1240.00		5	2026-07-12	2026-07-19	0	a program, from the paper's text
+e5368b8f-ee3a-4694-8320-6a4da64f6478	5337302-1	129	30420.00		129	2026-07-11	2026-07-24	11	a program, from the paper's text
+b46c3869-bafa-45da-a000-8710fc96116a	3317418-1	1	800.00		1	2026-08-09	2026-08-09	0	a program, from the paper's text
+1a52c106-3f97-4ce6-91d1-cc3e64411ce3	1972868-1	1	1500.00		1	2026-08-16	2026-08-16	0	a program, from the paper's text
+492797d3-b5e0-4d35-8cd8-ef373b938e80	4483657-1	108	43930.00		108	2026-07-11	2026-07-24	4	a program, from the paper's text
+84d2515b-e6e3-474f-bc18-9c0470e18d21	5337436-1	143	38900.00		143	2026-07-11	2026-07-24	3	a program, from the paper's text
+4dcbcb35-c437-4aab-b917-0b4835f40f62	3309125-1	181	111530.00		181	2026-07-11	2026-07-24	1	a program, from the paper's text
+1c2694e6-0347-4b6f-8589-cf8432acf77f	PQ4483530-1	160	123420.00		160	2026-07-11	2026-07-24	0	a program, from the paper's text
+9bca47d4-6424-49cb-9076-771ae58287c0	5357506-1	28	30600.00		28	2026-08-05	2026-08-25	4	a program, from the paper's text
+00346475-af39-4547-a963-70e50b731534	5337391-1	44	5520.00		44	2026-07-13	2026-07-24	7	a program, from the paper's text
+3475a3ad-7b84-4ce3-a6df-2eebfac6f2f7	520073855	993	42554.00		993	2026-08-05	2026-08-25	0	a program, from the paper's text
+a8ce0b2e-a46a-42d0-8862-6040e370b2a4	N126080262	1	5000.00		1	2026-08-09	2026-08-09	0	a program, from the paper's text
+59d189a1-4b87-486a-90f9-8cd4b3e6ee09	N126080263	1	5000.00		1	2026-08-16	2026-08-16	0	a program, from the paper's text
+e96b4825-96d4-4581-a6ae-600515e3a830	550049107	3	30000.00		3	2026-08-29	2026-08-29	0	a program, from the paper's text
+62eabc5f-dda6-4deb-bd78-e84598ca8db0	110056819	1	4000.00		1	2026-08-09	2026-08-09	0	a program, from the paper's text
+402ef218-6db4-404d-bfbd-9d7a43abe346	110056854	1	4000.00		1	2026-08-16	2026-08-16	0	a program, from the paper's text
+6543d3f5-2a85-4353-88ba-c02ebc421d05	741314-1	3	3750.00		3	2026-08-29	2026-08-29	0	a program, from the paper's text
+71989447-71e3-40b6-a995-50fb86b65262	4443605-1	152	236300.00		152	2026-07-11	2026-07-24	9	a program, from the paper's text
+2ed70159-d8aa-4bc2-8e8c-d5ee570ba894	4455392-2	32	39400.00		32	2026-08-31	2026-09-01	0	a program, from the paper's text
+ac044fb3-a28f-4e1b-b3a6-12bb762e4d6c	4455392-1	154	191900.00		154	2026-08-19	2026-08-30	4	a program, from the paper's text
+fce3f7f3-f6a3-4c19-8aba-0adef930fd08	4577504-1	3	9450.00		3	2026-10-11	2026-10-25	1	a program, from the paper's text
+7960e879-80c7-4ecd-bf8c-13b8ebfa576a	210046025	122	95350.00		122	2026-07-11	2026-07-24	1	a program, from the paper's text
+b0790a6d-6c55-4c7a-a2de-94bfec9741a7	210046413	24	18450.00		24	2026-08-31	2026-09-01	0	a program, from the paper's text
+ed4757a0-c580-46cc-89ac-8f2d401664d9	210046307	122	157500.00		122	2026-08-19	2026-08-30	10	a program, from the paper's text
+05112a0a-5aec-4846-987c-8e137d4fc0cf	1299098-1	50	86950.00		50	2026-08-19	2026-08-23	0	a program, from the paper's text
+6ca898fc-2308-4e1f-8f5f-37c01fec0289	1299098-2	79	152350.00		79	2026-08-24	2026-08-30	1	a program, from the paper's text
+fadc77aa-2ae6-4a04-859a-1dd66f06a3c7	4508255-1	1	750.00		1	2026-08-16	2026-08-16	0	a program, from the paper's text
+b348415f-09e5-4080-8905-f0352f5607eb	739803-1	131	66700.00		131	2026-07-11	2026-07-24	0	a program, from the paper's text
+77698d2c-4484-422f-b6e3-8fb4307b1352	741306-2	20	11850.00		20	2026-08-31	2026-09-01	0	a program, from the paper's text
+cf293893-9033-4504-bd7c-b00943c712d1	741306-1	90	49400.00		90	2026-08-19	2026-08-30	0	a program, from the paper's text
+5848e27f-a3d2-44b3-a77f-d9bc61b277ba	4443636-1	81	35700.00		81	2026-07-12	2026-07-24	1	a program, from the paper's text
+09b23b73-4d9d-49b5-980a-404afd9ec6c5	4455346-1	71	55400.00		71	2026-08-19	2026-08-30	3	a program, from the paper's text
+94856cdb-925f-4894-8c85-15369a40bf5d	4455346-2	14	6600.00		14	2026-08-31	2026-09-01	0	a program, from the paper's text
+c33ee4a1-2c3f-441b-b676-d507a4453193	739806-1	117	118575.00		117	2026-07-14	2026-07-24	13	a program, from the paper's text
+a883e38c-c222-4a82-b794-5b903c629333	741322-1	108	95025.00		108	2026-08-19	2026-08-30	1	a program, from the paper's text
+e4ef3cce-0c10-4396-a507-997726c4bdc5	741322-2	24	19450.00		24	2026-08-31	2026-09-01	0	a program, from the paper's text
+4000ae7b-103f-445d-a083-4f56ff996494	4443632-1	34	9750.00		34	2026-07-13	2026-07-24	4	a program, from the paper's text
+7aac51b9-a1ef-465a-ae9e-ee33d97fd901	4455364-1	32	8320.00		32	2026-08-19	2026-08-28	0	a program, from the paper's text
+c21b6eb8-4409-4a07-adf6-6642d7918bdd	4455364-2	8	2080.00		8	2026-08-31	2026-09-01	0	a program, from the paper's text
+a5f84a0d-91a9-40fd-9778-bd2db8d8a140	1982316-2	19	8370.00		19	2026-08-31	2026-09-01	0	a program, from the paper's text
+d3853b80-75ea-4d1c-b30b-a471962bd499	1982316-1	91	47140.00		91	2026-08-19	2026-08-30	6	a program, from the paper's text
+f5caebd0-5e84-4ccb-9757-0c474d0aa119	4452586-1	1	1575.00		1	2026-08-23	2026-08-23	0	a program, from the paper's text
+29c5f985-fd5d-42e5-8587-62243bcbd136	1294138-1	51	14100.00		51	2026-07-13	2026-07-24	0	a program, from the paper's text
+61bed2c3-0236-465c-b6d6-8353e7702b01		122	147675.00		122	2026-08-20	2026-08-30	0	a program, from the paper's text
+4667dfd6-bb7f-45bc-86c9-807958c09101	3309224-1	114	131000.00		114	2026-07-11	2026-07-24	2	a program, from the paper's text
+bbb30f1a-6a10-494b-b48c-3cf0549a9456	MI26090248	18	26752.50	26100.00	18	2026-08-31	2026-09-01	0	a program, from the paper's text
+c740c742-da5a-47a4-a16c-219fa6a95235	MI26080096	123	105554.50	102980.00	123	2026-08-19	2026-08-30	2	a program, from the paper's text
+ae0e23d2-44ae-4a7d-b590-0329e2d81f99	1960516-1	115	215700.00		115	2026-07-12	2026-07-24	17	a program, from the paper's text
+68f8c56b-7a3c-4894-933d-772d8a520e59	1982308-1	115	246200.00		115	2026-08-19	2026-08-30	5	a program, from the paper's text
+af51b82c-67a3-4836-bd69-e37a1c521e19	11853201	2	3000.00		2	2026-08-29	2026-08-29	0	a program, from the paper's text
+a71ca1b1-60ef-40be-9db9-626abef80942	4507995-1	1	1500.00		1	2026-08-09	2026-08-09	0	a program, from the paper's text
+c1ef7d2f-5fbf-4062-8e08-0936f31d3056	4452626-1	1	3000.00		1	2026-08-09	2026-08-09	0	a program, from the paper's text
+736daf39-73da-4109-a4ee-6268968ba0a4	3317127-1	1	1250.00		1	2026-08-16	2026-08-16	0	a program, from the paper's text
+e995c583-c9b6-496f-b1c7-b26ee17fd963		194	51100.00		194	2026-08-06	2026-08-25	0	a program, from the paper's text
+910a110b-ec91-4894-80e7-c202d42454f6	233335-1	20	24850.00		20	2026-08-05	2026-08-24	0	a program, from the paper's text
+60377468-b785-46dc-b3de-96fcfb4e863b	4484352-1	79	57625.00		79	2026-07-11	2026-07-24	2	a program, from the paper's text
+6dccfe89-52fc-471a-a012-e689ff0df9ae	4443430-1	55	9200.00		55	2026-07-12	2026-07-24	0	a program, from the paper's text
+1813c1d3-2614-4349-bb5c-faebd2da2fa3	4443433-1	99	102800.00		99	2026-07-12	2026-07-24	1	a program, from the paper's text
+a444833e-e64d-4fa8-9d8c-6f8f0ef6898b	772919-1	84	52625.00						by eye, a scan without text (Claude Opus 5.6, an AI model)
+56a6be04-372a-43ef-8e3c-dfe2f37e60a4	4483289-1	148	98900.00		148	2026-07-11	2026-07-24	9	a program, from the paper's text
+97ac80ec-5541-4e98-a3a0-c5a8889e1127	5337379-1	78	8130.00						by eye, a scan without text (Claude Opus 5.6, an AI model)
+56136288-2102-43bb-9fb4-35c4135e854b	5337388-1	44	1780.00						by eye, a scan without text (Claude Opus 5.6, an AI model)
+3b6e77a2-5ca2-4928-924e-c547b485291d	772913-1	56	27900.00						by eye, a scan without text (Claude Opus 5.6, an AI model)
+811e0c81-319a-4ec6-b34e-f94a69944ff1	5337374-1	64	21040.00						by eye, a scan without text (Claude Opus 5.6, an AI model)
+39e165be-8925-4ed6-b162-63987c18e4d5	11735014	41	24465.00		41	2026-07-13	2026-07-19	0	a program, from the paper's text
+e246e5e4-271e-444c-bf23-732a4d930ac9	11779886	35	21875.00		35	2026-07-20	2026-07-24	0	a program, from the paper's text
+efea8cf0-2354-46c5-bfd4-89cd9654ffe8	11734525	7	4990.00		7	2026-07-11	2026-07-12	0	a program, from the paper's text
+438a830d-1fd5-4256-b81c-b4c7710007e8	3309094-1	52	59600.00		52	2026-07-11	2026-07-24	5	a program, from the paper's text
+4727bfef-f5eb-4ee7-8c15-e9a4fa333410	14944321-1	129	90630.00		129	2026-07-11	2026-07-24	7	a program, from the paper's text

@@ -1,0 +1,43 @@
+file	what	rows	sha256_of_the_file_copied
+record/pf1/ads.tsv	PF1 of this repository, its table of the same name, unchanged	21	7b7e8273750f0a822bd08be2bda14a54381728f387a4081b4d7b21912f236a50
+record/pf1/members_named.tsv	PF1 of this repository, its table of the same name, unchanged	20	d90ca475ab3dc67887c55f74225d42804130b979674005cc60eaac2b39835676
+record/pf1/google_creatives_own_account.tsv	PF1 of this repository, its table of the same name, unchanged	20	fbfe4d0906ecb2c5ef6f4a5b6e88af60baacc3b9ec12ebda232b5d1a8650be78
+record/pf1/google_creatives_under_other_accounts.tsv	PF1 of this repository, its table of the same name, unchanged	3	a4cdae60a0e8890cc2d378f96a56002a14462b2e259fef8da18f5a06696d5ef5
+record/pf1/meta_ads.tsv	PF1 of this repository, its table of the same name, unchanged	21	d5dc96bba1e28c521d210555709efac441e83fb73a82ca8df4d2ac062cacfea2
+record/pf1/fec_notice.tsv	PF1 of this repository, its table of the same name, unchanged	4	7e1553a444cf74e88b02d06f06c0d92a86da59a3453a3360ef2fddba7f2c265b
+record/pf1/tv_documents.tsv	PF1 of this repository, its table of the same name, unchanged	245	35848de4eaa56bd8a24cd2ae040a949b2e511568220284085d28dabde8f1d323
+record/pf1/missouri_documents.tsv	PF1 of this repository, its table of the same name, unchanged	56	32a1b2b8d30782de8f506687073783ed6de344cfacc6810ba5791ef06b4d1c2f
+record/pf1/tv_by_label.tsv	PF1 of this repository, its table of the same name, unchanged	21	de7fce2d1cffa00cbb933b425de38a8fd2d8e4c94e6fda705d7575210511c73e
+record/pf1/tv_invoice_added_dec18.tsv	PF1 of this repository, its table of the same name, unchanged	1	5f5d107725fe13a25d224ae68360f2fe6316e49c7668b1dd710f7f8acb2853dc
+record/pf1/label_to_member.tsv	PF1 of this repository, its table of the same name, unchanged	16	f77d2d3ddfc7641f36de97f013aac4ebfde194b6059849e3e4beb1b8928716ab
+record/pf1/closing_frames.tsv	PF1 of this repository, its table of the same name, unchanged	2	d9f80aa9b483b25f22c01a2010934ff6d3e73032a21666fbf35cfcd22988f3ff
+record/pf1/dollars_by_medium.tsv	PF1 of this repository, its table of the same name, unchanged	7	14588bc9247653e30e202e8dbc8c8c06a2567feead7b310dda5b4d17899f3519
+record/pf1/subject_rule_matches.tsv	PF1 of this repository, its table of the same name, unchanged	20	614e8d121a3a9e9f997058373aaf92a2e5bb4f8f5b7f8e7f99ac87382300c102
+record/stations/tv_buys.tsv	the stations' buys outside Missouri, read again Dec. 24, 2026 (UTC)	107	65d0c12364d981e0b6d975ad2923d4d51c568cc5d9b94a4b736880959a7fa169
+record/stations/documents_new.tsv	the one station paper not in PF1	1	1469127da361db35e711aae7e1d37d53c6dbb9553a9885537ed2df7bd4213ec9
+record/stations/banks.tsv	every Indiana paper of the Banks buys	12	69960879c73671d91508a5811b0bb3f7d707327135e4a305b7189c5b5fe39315
+record/stations/orders_without_invoice_checked.tsv	each order with no invoice, looked for again in the index	54	cb69ac4a86a3fac8adca53756c663c24dbfd7601e0f8e518c7204b95c4763ac3
+record/stations/stations_looked_at.tsv	268 stations' pages in the index: the sponsor's rows, and other issue sponsors as a control	268	a12e1f5c08ec67cc100d4c629c2a8987f0b1d182b23b87653b2038eb8b964e93
+record/stations/index_document_ids.tsv	every document id on the index's pages of this sponsor, saved Dec. 24, 2026 (UTC); capitolhillaccess.com, a third party	256	
+record/libraries/google.tsv	Google's political ads export, updated Dec. 23, 2026: the creatives that name a member	24	5954f6d47f44645a9a38ac70a7c1eb2de3c2204bcbcd487f2347647fbb8f0be3
+record/libraries/films.tsv	the saved films: address, length, sha256	26	eb99c3cf425f35d537a42073118f9531316d390758240853edae1545f8bec466
+record/libraries/printed_words.tsv	words of the ads as others print them; the one text ad	8	6068040a104d5e02d5b25c2dc8ecd12652a3a9433d8684431606a846b986e72f
+record/libraries/who_paid.tsv	the paid-for lines and the names on the station papers	22	21217597f514627e7e0ef5fbbcd1913245863b05b52ec1ce1fa01fa45955a526
+record/fec_and_ballot/ballot.tsv	the 2026 ballot, each row with its pages; changed after the copy: Tom Cotton's November result now from the Governor's proclamation	20	a1307ddbce2fd5fa2def395250292415acaf2d6952300e4ee6f4e6483ef28eb5
+record/fec_and_ballot/fec_lines.tsv	the sponsor's one FEC filing	1	9493cd658d613a6943284031d51ff41afc768ffdd43efba8a9209fb7f36fa3ec
+record/fec_and_ballot/super_pacs.tsv	the three super PACs' independent expenditures	19	4e8c27430a6bbe3bc4505f69f134c968124a75ad7fc2cadc6cdeb5228b7324fd
+record/fec_and_ballot/double.tsv	the search for a dollar counted twice	20	5fcb185440508f111a34968314386eb667f91719f3a11791a910d2c185776149
+record/fec_and_ballot/pages_read.tsv	the official and press pages behind the ballot rows, with time and sha256; one row added, the Governor of Arkansas		
+record/readings/films_read.tsv	every film of the sponsor that names a member: its spoken words read twice, its screen text read twice (the two films of Dec. 24: once)	20	
+record/readings/control_film.tsv	the control: a saved ad of a super PAC that asks for a vote	1	
+record/readings/other_cuts_looked_at.tsv	two more cuts of films already read, whose picture differs	2	
+record/stations/spots_read.tsv	every spot of the 83 invoices and affidavits, read from the stations' papers	7672	
+record/stations/invoices_counted_again.tsv	each of these papers: the total it prints, the second count	83	
+record/stations/first_and_last_day_papers.tsv	the paper behind each member's first and last flight day	32	
+record/stations/index_from_sept4.tsv	the index's pages of the stations, papers filed from Sept. 4, 2026 on	79	
+record/rule/pages_read.tsv	the federal rules and the report: address, time, sha256	4	
+record/rule/11cfr-100.29.txt	the text as saved		
+record/rule/11cfr-104.20.txt	the text as saved		
+record/rule/11cfr-109.10.txt	the text as saved		
+record/fec_and_ballot/fec_file_1952561.txt	the text as saved		
+record/stations/papers_with_no_sponsor_opened.tsv	the issue papers of the index's station pages, filed from Sept. 4 on, that print no sponsor there, each opened	5	

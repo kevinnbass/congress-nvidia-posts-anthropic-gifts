@@ -1,0 +1,124 @@
+key	value	table	row	how
+ads_nonprofit	21	tables/ads.tsv	counted = yes	rows counted
+films_read	20	tables/ads.tsv	counted = yes and class_of_the_ask is not "not read"	rows counted
+members_named	20	tables/members.tsv	all rows	rows counted
+members_read	19	tables/members.tsv	films_read above 0	rows counted
+films_praise	20	tables/ads.tsv	counted = yes, praise_or_criticism starts with "praises"	rows counted
+films_vote	0	tables/no_vote_words.tsv	what = a film of the nonprofit, asks_for_a_vote = yes	rows counted
+control_hits	4	tables/no_vote_words.tsv	the row CONTROL	the cell vote_words_found
+keep_fighting	11	tables/members.tsv	class_of_the_ask = keep fighting	rows counted
+keep_going	5	tables/members.tsv	class_of_the_ask = keep going	rows counted
+thank	2	tables/members.tsv	class_of_the_ask = thank	rows counted
+stand_strong	1	tables/members.tsv	class_of_the_ask = stand strong	rows counted
+not_read	1	tables/members.tsv	class_of_the_ask = not read	rows counted
+republicans	18	tables/members.tsv	party = R	rows counted
+democrats	2	tables/members.tsv	party = D	rows counted
+house	15	tables/members.tsv	chamber = House	rows counted
+senate	5	tables/members.tsv	chamber = Senate	rows counted
+on_ballot	18	tables/members.tsv	on_a_2026_ballot = seat held or another office	rows counted
+seat_held	16	tables/members.tsv	on_a_2026_ballot = seat held	rows counted
+another_office	2	tables/members.tsv	on_a_2026_ballot = another office	rows counted
+no_ballot	2	tables/members.tsv	on_a_2026_ballot = not on a ballot	rows counted
+between	14	tables/ballot.tsv	run_days_against_the_ballot = after the primary, before the general	rows counted
+before_primary	3	tables/ballot.tsv	run_days_against_the_ballot starts with before the primary	rows counted
+across_primary	1	tables/ballot.tsv	run_days_against_the_ballot = across the primary	rows counted
+chips	8	tables/members.tsv	subject = export controls on advanced chips	rows counted
+chips_one_text	7	tables/members.tsv	closing_words_that_ask ends with "keep advanced chips out of the wrong hands."	rows counted
+screen_twice	18	record/readings/films_read.tsv	screen_reading_2 is not empty	rows counted
+screen_once	2	record/readings/films_read.tsv	screen_reading_2 is empty	rows counted
+praise_pf1	18	tables/ads.tsv	praise_judged_by starts with PF1	rows counted
+nominee_list	11	tables/ballot.tsv	primary_result starts with won the nomination: on the Clerk's list	rows counted
+tv_invoiced	$4,068,383.00	tables/tv_by_label.tsv	TOTAL OF EACH COLUMN, invoiced_usd	the column summed
+tv_affidavit	$51,100.00	tables/tv_by_label.tsv	TOTAL OF EACH COLUMN, on_an_affidavit_usd	the column summed
+tv_ordered	$2,995,370.00	tables/tv_by_label.tsv	TOTAL OF EACH COLUMN, ordered_no_invoice_usd	the column summed
+tv_orders_n	54	tables/tv_by_label.tsv	TOTAL OF EACH COLUMN, orders_with_no_invoice	the column summed
+moody_invoiced	$1,555,017.00	tables/members.tsv	member = Ashley Moody, tv_invoiced_usd	the cell
+donalds_ordered	$1,392,235.00	tables/members.tsv	member = Byron Donalds, tv_ordered_no_invoice_usd	the cell
+banks_ordered	$242,035.00	tables/members.tsv	member = Jim Banks, tv_ordered_no_invoice_usd	the cell
+banks_invoiced	$9,450.00	tables/members.tsv	member = Jim Banks, tv_invoiced_usd	the cell
+google_low	$487,000.00	tables/google.tsv	whose = the nonprofit, own account; spend_low_usd	the column summed
+google_high	$593,000.00	tables/google.tsv	whose = the nonprofit, own account; spend_high_usd	the column summed
+google_other_low	$13,600.00	tables/google.tsv	whose = the nonprofit's film, in the account of a super PAC; spend_low_usd	the column summed
+google_other_high	$19,200.00	tables/google.tsv	whose = the nonprofit's film, in the account of a super PAC; spend_high_usd	the column summed
+text_low	$1,500.00	tables/google.tsv	ad_type = TEXT, spend_low_usd	the cell
+text_high	$2,000.00	tables/google.tsv	ad_type = TEXT, spend_high_usd	the cell
+meta_named	3	tables/meta.tsv	member is not "names no member"	rows counted
+meta_low	$17,000.00	tables/meta.tsv	the rows that name a member, spend_low_usd	the column summed
+meta_high	$23,000.00	tables/meta.tsv	the rows that name a member, spend_high_usd	the column summed
+meta_unnamed	18	tables/meta.tsv	member = names no member	rows counted
+meta_named_and_not	21	tables/meta.tsv	all rows	rows counted
+fec_usd	$104,964.75	tables/fec.tsv	the one row, amount_usd	the cell
+win_flights	13	tables/windows.tsv	on_a_2026_ballot = seat held, tv_days_from = station papers; every one after the primary and over before the 60 days	rows counted
+win_billed	12	tables/windows.tsv	the same rows, shown_to_have_run begins with yes	rows counted
+win_next_day	3	tables/windows.tsv	the same rows, days_from_the_primary_to_the_first_tv_day = 1	rows counted
+win_last_day	Sept. 1, 2026	tables/windows.tsv	the same rows, tv_last_day	the latest
+win_sixty	Sept. 4, 2026	tables/windows.tsv	sixty_days_before_the_general	the same in every row
+win_notice_member	Nikki Budzinski	tables/windows.tsv	in_an_fec_report = yes	the one row
+win_notice_day	March 9, 2026	tables/windows.tsv	in_an_fec_report = yes	tv_first_day
+win_notice_primary	March 17, 2026	tables/windows.tsv	in_an_fec_report = yes	primary_day
+spots_moody	1,360	tables/tv_spots.tsv	member = Ashley Moody, paper = invoice	rows counted
+spots_moody_first	Aug. 19, 2026	tables/tv_spots.tsv	member = Ashley Moody, paper = invoice, day	the earliest
+spots_moody_last	Sept. 1, 2026	tables/tv_spots.tsv	member = Ashley Moody, paper = invoice, day	the latest
+spots_congress	5,429	tables/windows.tsv	on_a_2026_ballot = seat held, tv_days_from = station papers; spots_on_invoices	the column summed
+spots_congress_members	12	tables/windows.tsv	on_a_2026_ballot = seat held, tv_days_from = station papers, spots_on_invoices above 0	rows counted
+spots_congress_cable	2,443	tables/windows.tsv	on_a_2026_ballot = seat held, tv_days_from = station papers; of_these_on_cable	the column summed
+spots_congress_stations	2,986	tables/windows.tsv	on_a_2026_ballot = seat held, tv_days_from = station papers; spots_on_invoices less of_these_on_cable	the two columns summed
+spots_congress_after_sept1	0	tables/tv_spots.tsv	the members of windows.tsv with on_a_2026_ballot = seat held, tv_days_from = station papers, paper = invoice, day after 2026-09-01	rows counted
+spots_affidavit	194	tables/tv_spots.tsv	paper = affidavit	rows counted
+spots_banks	3	tables/tv_spots.tsv	member = Jim Banks, paper = invoice	rows counted
+spots_all	7,320	tables/tv_spots.tsv	paper = invoice	rows counted
+invoices_once	80	tables/tv_spots_by_invoice.tsv	paper = invoice, in_tv_spots = yes	rows counted
+invoices_twice	2	tables/tv_spots_by_invoice.tsv	in_tv_spots = no, filed twice	rows counted
+invoices_agree	83	tables/tv_spots_by_invoice.tsv	counts_agree = yes	rows counted
+papers_counted	83	tables/tv_spots_by_invoice.tsv	all rows	rows counted
+invoices_card_price	2	tables/tv_spots_by_invoice.tsv	difference_usd is not 0.00	rows counted
+invoices_by_eye	5	tables/tv_spots_by_invoice.tsv	how_read starts with by eye	rows counted
+cable_rogers	993	tables/tv_spots.tsv	member = Mike Rogers, the cable papers	rows counted
+cable_rogers_zones	4	tables/tv_spots.tsv	member = Mike Rogers, the cable papers, the zone in channel_network_or_zone	zones counted
+cable_smith	1,450	tables/tv_spots.tsv	member = Christopher H. Smith, the cable papers	rows counted
+cable_smith_zones	7	tables/tv_spots.tsv	member = Christopher H. Smith, the cable papers, the zone in channel_network_or_zone	zones counted
+control_stations	76	tables/window_control.tsv	part 2	rows counted
+control_seen	71	tables/window_control.tsv	part 2, other_sponsors_issue_papers_filed_from_sept4 above 0	rows counted
+control_nothing	5	tables/window_control.tsv	part 2, other_sponsors_issue_papers_filed_from_sept4 = 0	rows counted
+control_papers	3,698	tables/window_control.tsv	part 2, other_sponsors_issue_papers_filed_from_sept4	the column summed
+own_late	39	record/stations/index_this_sponsor_from_sept4.tsv	all rows	rows counted
+own_late_banks	11	record/stations/index_this_sponsor_from_sept4.tsv	label	rows counted
+own_late_summer	28	record/stations/index_this_sponsor_from_sept4.tsv	label	rows counted
+mast_first_spot	Aug. 23	tables/windows.tsv	member = Brian J. Mast	first_spot_day
+moolenaar_first_spot	Aug. 16	tables/windows.tsv	member = John R. Moolenaar	first_spot_day
+control_unnamed	3	tables/window_control.tsv	part 2, issue_papers_with_no_sponsor_named	the column summed
+control_banks	6	tables/window_control.tsv	part 1	rows counted
+control_banks_seen	5	tables/window_control.tsv	part 1, this_sponsors_papers_filed_from_sept4 above 0	rows counted
+index_lacks	43	tables/tv_documents.tsv	in_the_index_dec24 = no	rows counted
+banks_first	Sept. 30	tables/windows.tsv	member = Jim Banks, tv_first_day	the cell
+banks_last	Oct. 27	tables/windows.tsv	member = Jim Banks, tv_last_day	the cell
+baird_ordered	$108,575.00	tables/members.tsv	member = James R. Baird, tv_ordered_no_invoice_usd	the cell
+baird_orders	3	tables/tv_by_label.tsv	member = James R. Baird, orders_with_no_invoice	the cell
+moody_ordered	$755,760.00	tables/members.tsv	member = Ashley Moody, tv_ordered_no_invoice_usd	the cell
+donalds_first	July 11	tables/ballot.tsv	member = Byron Donalds, first_run_day	the cell
+donalds_last	July 25, 2026	tables/ballot.tsv	member = Byron Donalds, last_run_day	the cell
+donalds_primary	Aug. 18	tables/ballot.tsv	member = Byron Donalds, primary_day	the cell
+second_last_day	Sept. 2, 2026	tables/members.tsv	last_day_seen, all but Jim Banks	the latest
+mast_seen	Aug. 3	tables/members.tsv	member = Brian J. Mast, first_day_seen	the cell
+mast_primary	Aug. 18	tables/members.tsv	member = Brian J. Mast, primary_day	the cell
+moolenaar_seen	Aug. 3	tables/members.tsv	member = John R. Moolenaar, first_day_seen	the cell
+moolenaar_primary	Aug. 4	tables/members.tsv	member = John R. Moolenaar, primary_day	the cell
+cards_phone	20	tables/ads.tsv	counted = yes, a 202 number in closing_card	rows counted
+cards_bill	5	tables/ads.tsv	counted = yes, a bill number in closing_card	rows counted
+cards_bill_members	4	tables/ads.tsv	counted = yes, a bill number in closing_card	members counted
+pacs_with_money	2	tables/super_pacs.tsv	every row with a candidate and usd above 0	PACs counted
+pac_usd	$26,297,916.59	tables/super_pacs.tsv	every row with a candidate, usd	the column summed
+pac_reported	$26,355,636.59	tables/super_pacs.tsv	every row with a candidate, as_reported_usd	the column summed
+pac_taken_back	$57,720.00	tables/super_pacs.tsv	every row with a candidate, taken_back_usd	the column summed
+pac_notice	1971253	build/taken_back.tsv	the one row	amended_notice
+pac_notice_usd	$0.00	build/taken_back.tsv	the one row	notice_usd
+pac_report	2056808	build/taken_back.tsv	the one row	report
+pac_refund_day	April 27, 2026	build/taken_back.tsv	the one row	refund_day
+pac_candidates	16	tables/super_pacs.tsv	every row with a candidate and usd above 0	candidates counted
+pac_of_the_20	0	tables/super_pacs.tsv	one_of_the_20 is not "no"	rows counted
+index_docs	255	tables/tv_documents.tsv	in_the_index_dec24 = yes	rows counted
+tv_docs	298	tables/tv_documents.tsv	all rows	rows counted
+stations_asked	268	record/stations/stations_looked_at.tsv	all rows	rows counted
+index_first_row	2026-02-20	record/stations/stations_looked_at.tsv	first_row, the earliest	the smallest date
+early_rows	0	record/stations/stations_looked_at.tsv	window ends 2026-04-15, sponsor_rows_in_window	the column summed
+orders_looked_again	54	record/stations/orders_without_invoice_checked.tsv	invoice_or_affidavit_now = none in the index	rows counted

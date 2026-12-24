@@ -1,0 +1,22 @@
+label	buys	stations	ordered_gross_latest	buys_with_an_invoice	invoiced_gross	affidavit_of_performance_gross	buys_with_an_order_and_no_invoice	ordered_gross_of_buys_without_invoice	orders_above_their_invoices_added_nowhere	first_flight_day	last_flight_day	ad_ids	how_grouped	from
+FL-Moody	22	22	2415625.00	14	1555017.00	0.00	8	755760.00	108075.00	2026-08-19	2026-09-01	PFAFLSENTV01H	14 buys by rule 1; 7 buys by rule 2; 1 buys by rule 3	the six helpers' buys_checked.tsv
+FL-Donalds	17	17	1931310.00	9	923175.00	0.00	8	1008135.00	0.00	2026-07-11	2026-07-24	PFAFLGTV01H	16 buys by rule 1; 1 buys by rule 2	the six helpers' buys_checked.tsv
+AR-Cotton	10	10	564965.00	10	552535.00	0.00	0	0.00	12430.00	2026-07-11	2026-07-24	PFAARTV01H	9 buys by rule 1; 1 buys by rule 2	the six helpers' buys_checked.tsv
+no label read	4	4	384100.00	0	0.00	0.00	2	384100.00	0.00	2026-07-11	2026-07-24		4 buys by rule 4	the six helpers' buys_checked.tsv
+TX-01	7	7	270295.00	5	240640.00	0.00	2	30895.00	0.00	2026-07-11	2026-07-24	PFATX01TV01H	7 buys by rule 1	the six helpers' buys_checked.tsv
+IN-Banks	6	6	251485.00	1	9450.00	0.00	5	242035.00	0.00	2026-09-30	2026-10-27	PFA26INBTV01H	6 buys by rule 1	the six helpers' buys_checked.tsv
+IN-04	3	3	108575.00	0	0.00	0.00	3	108575.00	0.00	2026-08-05	2026-08-25		3 buys by rule 1	the six helpers' buys_checked.tsv
+UT-04	5	5	103870.00	2	55450.00	0.00	3	48420.00	0.00	2026-08-05	2026-08-25	PFA26UT04TV01H	3 buys by rule 1; 2 buys by rule 3	the six helpers' buys_checked.tsv
+NJ-04	5	4	11000.00	4	85627.00	0.00	1	6000.00	0.00	2026-08-05	2026-08-25	PFA26NJ04TV01H	5 buys by rule 1	the six helpers' buys_checked.tsv
+AL-03	4	4	5700.00	1	42554.00	0.00	3	5700.00	0.00	2026-08-05	2026-08-25	PFA26AL03TV01H	4 buys by rule 1	the six helpers' buys_checked.tsv
+NY-02	3	3	15000.00	2	9000.00	0.00	1	6000.00	0.00	2026-08-05	2026-08-18	PFA26NJ04TV01H;PFA26NY02TV01H	3 buys by rule 1	the six helpers' buys_checked.tsv
+SC-03	4	4	7375.00	2	3750.00	0.00	2	4375.00	0.00	2026-08-05	2026-08-18	PFA26SC03TV01H	4 buys by rule 1	the six helpers' buys_checked.tsv
+FL-21	5	5	7325.00	2	4575.00	0.00	3	2750.00	0.00	2026-08-19	2026-09-01	PFA26FL21TV01H	3 buys by rule 1; 1 buys by rule 2; 1 buys by rule 3	the six helpers' buys_checked.tsv
+AZ-08	5	5	6900.00	2	2300.00	51100.00	2	4600.00	0.00	2026-08-05	2026-08-25	PFA26AZ08TV01H	4 buys by rule 1; 1 buys by rule 2	the six helpers' buys_checked.tsv
+MI-02	5	4	4910.00	1	1250.00	0.00	3	3660.00	0.00	2026-08-05	2026-08-19	PFA26MI02TV01H	4 buys by rule 1; 1 buys by rule 3	the six helpers' buys_checked.tsv
+OH-08	2	2	2560.00	1	1500.00	0.00	1	2560.00	0.00	2026-08-05	2026-08-18	PFA26OH08TV01H	2 buys by rule 1	the six helpers' buys_checked.tsv
+TOTAL outside Missouri	107	80	6090995.00	56	3486823.00	51100.00	47	2613565.00	120505.00	2026-07-11	2026-10-27			sum of the rows above
+MO- Hawley	21	19		14	581560.00	0.00	7	381805.00		2026-07-11	2026-07-24	PFAMOSENTV01H	documents, not buys: the cards record counts per document	members.sqlite issue_ad_placements, counted_as invoice and order_without_invoice
+TOTAL with Missouri					4068383.00	51100.00		2995370.00						sum of the two rows above
+ALL THREE TOGETHER with Missouri (invoiced, on an affidavit, ordered without invoice)					7114853.00									one figure: the three columns added
+INVOICED OR ON AN AFFIDAVIT with Missouri					4119483.00									one figure: the two columns added
